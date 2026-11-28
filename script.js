@@ -3239,12 +3239,12 @@ const listaMedia = [
     { titulo: "Colección Definitiva de Novelas Graficas de Marvel #51: Capitan America: Soldado de Invierno Parte II", categoria: "marvel-edad-moderna-2", editorial: "panini", subtipo: "capitan-america", tipo: "Cómic", poster: "https://i1.whakoom.com/small/08/2f/c8f0d104deba4decb33fc526268726a2.jpg" },
     { titulo: "Colección Definitiva de Novelas Graficas de Marvel #43: Iron Man: Extremis", categoria: "marvel-edad-moderna-2", editorial: "panini", subtipo: "iron-man", tipo: "Cómic", poster: "https://i1.whakoom.com/small/2a/2c/cec1b0b1f43a427c9570bf394765cf52.jpg" },
     { titulo: "Must Have #22: Iron Man: Extremis", categoria: "marvel-edad-moderna-2", editorial: "panini", subtipo: "iron-man", tipo: "Cómic", poster: "https://i1.whakoom.com/small/20/00/81c68c4b7c5d457aa7d05e72ef942f70.jpg" },
+    { titulo: "The Best of Marvel #10: Motorista Fantasma: Autopista al Infierno", categoria: "marvel-edad-moderna-2", editorial: "salvat", subtipo: "ghost-rider", tipo: "Cómic", poster: "https://i1.whakoom.com/large/08/1f/c5632dd69d8d4883bef1ec342b7ad669.jpg" },
     { titulo: "The Best of Marvel #5: Iron Man: Las Cinco Pesadillas", categoria: "marvel-edad-moderna-2", editorial: "salvat", subtipo: "iron-man", tipo: "Cómic", poster: "https://i1.whakoom.com/large/2a/01/f4515b05696348d1902dc977c603425f.jpg" },
     { titulo: "Marvel Grandes Batallas #6: Desunidos", categoria: "marvel-edad-moderna-2", editorial: "salvat", subtipo: "capitan-america,iron-man", tipo: "Cómic", poster: "https://i1.whakoom.com/large/2a/32/17e2aa099752442bad012c154474a5f8" },
     { titulo: "Los Villanos Mas Malvados de Marvel #1: Cráneo Rojo: Zona Roja", categoria: "marvel-edad-moderna-2", editorial: "salvat", subtipo: "capitan-america", tipo: "Cómic", poster: "https://i1.whakoom.com/large/29/23/75649ceab79f4cd4becf9965c516039e" },
     { titulo: "Los Villanos Mas Malvados de Marvel #2: Doctor Doom: Los Libros de Doom", categoria: "marvel-edad-moderna-2", editorial: "salvat", subtipo: "cuatro-fantasticos", tipo: "Cómic", poster: "https://i1.whakoom.com/large/30/2b/c1da6ca73a3647b7939d545c088f1b9c" },
     { titulo: "Colección Definitiva de Novelas Graficas de Marvel #38: Ghost Rider: La Ruta de La Perdicion", categoria: "marvel-edad-moderna-2", editorial: "panini", subtipo: "ghost-rider", tipo: "Cómic", poster: "https://i1.whakoom.com/small/0c/21/70bdc1846e534743a49e0c3eb89f7ef7.jpg" },
-    { titulo: "The Best of Marvel #10: Motorista Fantasma: Autopista al Infierno", categoria: "marvel-edad-moderna-2", editorial: "salvat", subtipo: "ghost-rider", tipo: "Cómic", poster: "https://i1.whakoom.com/large/08/1f/c5632dd69d8d4883bef1ec342b7ad669.jpg" },
     { titulo: "Los Heroes Mas Poderosos de Marvel #38: Ghost Rider", categoria: "marvel-edad-moderna-2", editorial: "salvat", subtipo: "ghost-rider", tipo: "Cómic", poster: "https://i1.whakoom.com/large/27/1c/8b8b95699c9440c584ebfcdf7a077235.jpg" },
     { titulo: "Los Heroes Mas Poderosos de Marvel #47: Nova", categoria: "marvel-edad-moderna-2", editorial: "salvat", tipo: "Cómic", poster: "https://i1.whakoom.com/large/18/1d/05fbb0c593e0496a81a9a77eae2c5026.jpg" },
     { titulo: "Must Have #36: Annihilation", categoria: "marvel-edad-moderna-2", editorial: "panini", subtipo: "annihilation", tipo: "Cómic", poster: "https://i1.whakoom.com/small/04/0b/7d2bc64d019b476ebcb7fbfb9786175f.jpg" },
@@ -37601,35 +37601,128 @@ const RECOPILA_OVNI_EXTRA = {
 // Sirve para detectar el mismo material en colecciones distintas y confirmar el lugar
 // en la línea de tiempo. Solo se carga lo confirmado; lo deducido lleva "(sin confirmar)".
 const RECOPILA_MARVEL = {
-    // Colección Clásica de Marvel (Salvat): un número original por fascículo (Whakoom ed. 678218)
-    "Coleccion Clasica de Marvel #1: El Asombroso Spider-Man: ¡Poder y Responsabilidad!": "Amazing Spider-Man #1 (1963)",
-    "Coleccion Clasica de Marvel #2: Los Cuatro Fantásticos: Prisioneros del Doctor Destino": "Fantastic Four #1 (1961)",
-    "Coleccion Clasica de Marvel #3: Thor: ¡Será Digno el...!": "Journey into Mystery #83 (1962)",
-    "Coleccion Clasica de Marvel #4: Hulk: El Hombre o el Monstruo": "The Incredible Hulk #1 (1962)",
-    "Coleccion Clasica de Marvel #11: Avengers: ¡Y Llegó el Día!": "The Avengers #1 (1963)",
-    "Coleccion Clasica de Marvel #45: Amazing Spider-Man: ¡El Capítulo Final!": "Amazing Spider-Man #33 (1966)",
-    "Coleccion Clasica de Marvel #46: Los Cuatro Fantásticos: ¡La Asombrosa Saga de Estela Plateada!": "Fantastic Four #48 (1966)",
-    "Coleccion Clasica de Marvel #53: Amazing Spider-Man: ¡El Fin del Duende Verde!": "Amazing Spider-Man #39-40 (1966)",
-    "Coleccion Clasica de Marvel #57: X-Men: ¡Por Donde Camina el Juggernaut!": "X-Men #12 (1965)",
-    "Coleccion Clasica de Marvel #61: Spider-Man: ¡El Fin de Spider-Man!": "Amazing Spider-Man #50 (1967)",
+    // Colección Clásica de Marvel (Luppa/Salvat): cada tomo trae ~5 números (Whakoom, fichas "Contiene" de la edición Luppa).
+    // Sin marca = confirmado; "(deducido)" = por el patrón de 5 números por tomo y el título; no se usa para equivalencias.
+    "Coleccion Clasica de Marvel #1: El Asombroso Spider-Man: ¡Poder y Responsabilidad!": "Amazing Fantasy #15, Amazing Spider-Man #1-4 y Strange Tales Annual #2 (1962-63)",
+    "Coleccion Clasica de Marvel #2: Los Cuatro Fantásticos: Prisioneros del Doctor Destino": "Fantastic Four #1-5 (1961-62)",
+    "Coleccion Clasica de Marvel #3: Thor: ¡Será Digno el...!": "Journey into Mystery #83-91 (1962-63)",
+    "Coleccion Clasica de Marvel #4: Hulk: El Hombre o el Monstruo": "Incredible Hulk #1-6 (deducido)",
+    "Coleccion Clasica de Marvel #5: Los Cuatro Fantásticos: El Príncipe Submarino": "Fantastic Four #6-10 (deducido)",
+    "Coleccion Clasica de Marvel #7: Los Cuatro Fantásticos: Amenaza en la Luna": "Fantastic Four #11-15 (1962-63)",
+    "Coleccion Clasica de Marvel #8: Thor 2: Cuentos de Asgard": "Journey into Mystery #92-100 (deducido)",
+    "Coleccion Clasica de Marvel #9: Los Cuatro Fantásticos: Un Skrull entre Nosotros": "Fantastic Four #16-20 (deducido)",
+    "Coleccion Clasica de Marvel #10: Spider-Man: Todos contra la Araña": "Amazing Spider-Man #6-10 (1963-64)",
+    "Coleccion Clasica de Marvel #11: Avengers: ¡Y Llegó el Día!": "Avengers #1-5 (deducido)",
+    "Coleccion Clasica de Marvel #12: X-Men: ¡La Hermandad de los Mutantes!": "X-Men #1-5 (deducido)",
+    "Coleccion Clasica de Marvel #13: Los Cuatro Fantásticos: ¡Prisiones del Faraón!": "Fantastic Four #21-25 (deducido)",
+    "Coleccion Clasica de Marvel #14: Thor: ¡Encantadora y Verdugo!": "Journey into Mystery #101-105 (deducido)",
+    "Coleccion Clasica de Marvel #15: El Asombroso Spider-Man: ¡La Terrible Amenaza del Duende Verde!": "Amazing Spider-Man #11-14 (deducido)",
+    "Coleccion Clasica de Marvel #17: Daredevil: ¡Sin Miedo!": "Daredevil #1-5 (deducido)",
+    "Coleccion Clasica de Marvel #18: Los Cuatro Fantásticos: ¡Hulk contra la Cosa!": "Fantastic Four #26-30 (deducido)",
+    "Coleccion Clasica de Marvel #20: Thor: Un Dios contra Todo": "Journey into Mystery #106-110 (1964)",
+    "Coleccion Clasica de Marvel #21: Amazing Spider-Man: ¡El Sexteto Siniestro!": "Amazing Spider-Man #15-17 (deducido)",
+    "Coleccion Clasica de Marvel #24: X-Men: ¡La Llegada de los Vengadores!": "X-Men #6-10 (deducido)",
+    "Coleccion Clasica de Marvel #26: Los Cuatro Fantásticos: ¡Todo Empezó en la Calle Yancy!": "Fantastic Four #31-35 (deducido)",
+    "Coleccion Clasica de Marvel #28: The Amazing Spider-Man: ¡El Vuelo del Escarabajo!": "Amazing Spider-Man #18-22 (1964-65)",
+    "Coleccion Clasica de Marvel #29: Thor: ¡La Venganza del Dios del Trueno!": "Journey into Mystery #111-115 (deducido)",
+    "Coleccion Clasica de Marvel #30: Los Cuatro Fantásticos: ¡El Cuarteto Terrible!": "Fantastic Four #36-40 (deducido)",
+    "Coleccion Clasica de Marvel #33: Amazing Spider-Man: ¡El Duende y los Gánsteres!": "Amazing Spider-Man #23-27 (deducido)",
+    "Coleccion Clasica de Marvel #34: Los Cuatro Fantásticos: ¡Batalla en el Edificio Baxter!": "Fantastic Four #41-45 (deducido)",
+    "Coleccion Clasica de Marvel #35: Thor: ¡El Juicio de los Dioses!": "Journey into Mystery #116-120 (deducido)",
+    "Coleccion Clasica de Marvel #38: Amazing Spider-Man: ¡Otros Mundos!": "Amazing Spider-Man #28-32 (deducido)",
+    "Coleccion Clasica de Marvel #40: Los Cuatro Fantásticos: ¡Pánico en el Edificio Baxter!": "Fantastic Four #46-50 (deducido)",
+    "Coleccion Clasica de Marvel #42: Thor: ¡Cuando los Inmortales se Encuentran!": "Journey into Mystery #121-125 (deducido)",
+    "Coleccion Clasica de Marvel #45: Amazing Spider-Man: ¡El Capítulo Final!": "Amazing Spider-Man #33-37 (deducido)",
+    "Coleccion Clasica de Marvel #46: Los Cuatro Fantásticos: ¡La Asombrosa Saga de Estela Plateada!": "Fantastic Four #46-50 (1966)",
+    "Coleccion Clasica de Marvel #47: Thor: ¡Aquel al que los Dioses Destruirán!": "Thor #126-130 (deducido)",
+    "Coleccion Clasica de Marvel #53: Amazing Spider-Man: ¡El Fin del Duende Verde!": "Amazing Spider-Man #38-42 (deducido)",
+    "Coleccion Clasica de Marvel #54: Los Cuatro Fantásticos: Este Hombre... ¡Este Monstruo!": "Fantastic Four #56-60 (deducido)",
+    "Coleccion Clasica de Marvel #55: Thor: ¡Donde los Dioses Temen Pisar!": "Thor #131-135 (deducido)",
+    "Coleccion Clasica de Marvel #57: X-Men: ¡Por Donde Camina el Juggernaut!": "X-Men #11-15 (deducido)",
+    "Coleccion Clasica de Marvel #58: Amazing Spider-Man: ¡Donde Acecha el Lagarto!": "Amazing Spider-Man #43-47 (deducido)",
+    "Coleccion Clasica de Marvel #59: Los Cuatro Fantásticos: ¡La Ira del Dr. Muerte!": "Fantastic Four #61-65 (deducido)",
+    "Coleccion Clasica de Marvel #60: X-Men: ¡El Sacrificio Supremo!": "X-Men #16-20 (deducido)",
+    "Coleccion Clasica de Marvel #61: Spider-Man: ¡El Fin de Spider-Man!": "Amazing Spider-Man #48-52 (deducido)",
+    "Coleccion Clasica de Marvel #62: Thor: ¡Si Asgard Cae...!": "Thor #136-140 (deducido)",
+    "Coleccion Clasica de Marvel #64: X-Men: ¡Divididos... Caeremos!": "X-Men #21-25 (deducido)",
+    "Coleccion Clasica de Marvel #65: Los Cuatro Fantásticos: ¡... Aquel que le salvará!": "Fantastic Four #66-70 (deducido)",
+    "Coleccion Clasica de Marvel #69: X-Men: ¡Cuando los Titanes Chocan!": "X-Men #26-30 (deducido)",
+    "Coleccion Clasica de Marvel #70: Thor: ¡Campo de Batalla: La Tierra!": "Thor #141-145 (deducido)",
+    "Coleccion Clasica de Marvel #72: El Asombroso Spider-Man: Llega: El Dr. Octopus": "Amazing Spider-Man #53-57 (deducido)",
+    "Coleccion Clasica de Marvel #73: Los Cuatro Fantásticos: Divide... ¡y Vencerás!": "Fantastic Four #71-75 (deducido)",
+    "Coleccion Clasica de Marvel #75: X-Men: ¡El Hombre de Cobalto!": "X-Men #31-35 (deducido)",
+    "Coleccion Clasica de Marvel #77: Thor: ¡La Ira de Odin!": "Thor #146-150 (deducido)",
+    "Coleccion Clasica de Marvel #79: El Asombroso Spider-Man: ¡Matar a un Hombre Araña!": "Amazing Spider-Man #58-62 (deducido)",
+    "Coleccion Clasica de Marvel #80: Los Cuatro Fantásticos: ¡Donde Vuela Estela Plateada!": "Fantastic Four #76-80 (deducido)",
+    "Coleccion Clasica de Marvel #81: X-Men: ¡La Siniestra Sombra del …Apocalipsis!": "X-Men #36-40 (deducido)",
     // The Best of Marvel (Salvat)
-    "The Best of Marvel #1: Spider-Man: Toda una Vida": "Spider-Man: Life Story #1-6 y Annual #1",
-    "The Best of Marvel #2: X-Men: Dinastía de X / Potencias de X 1": "House of X #1-3 y Powers of X #1-3 (sin confirmar)",
-    "The Best of Marvel #3: Los Vengadores: La Hueste Final": "Marvel Legacy #1, Avengers FCBD One-Shot y Avengers #691-696",
-    "The Best of Marvel #4: Los 4 Fantásticos: El Juicio de Galactus": "Fantastic Four #257-262, Annual #17 y Alpha Flight #4",
-    "The Best of Marvel #5: Iron Man: Las Cinco Pesadillas": "Invincible Iron Man vol.5 #1-7",
-    "The Best of Marvel #6: Hulk de John Byrne": "Incredible Hulk #314-319, Annual #17 y Marvel Fanfare #29",
-    "The Best of Marvel #7: X-Men: Dinastía de X / Potencias de X 2": "House of X #4-6 y Powers of X #4-6 (sin confirmar)",
-    "The Best of Marvel #8: Spider-Man: La Última Cacería de Kraven": "Web of Spider-Man #31-32, Amazing Spider-Man #293-294 y Spectacular Spider-Man #131-132",
-    "The Best of Marvel #9: Los Vengadores: Asalto a la Mansión": "Avengers #273-280",
-    "The Best of Marvel #10: Motorista Fantasma: Autopista al Infierno": "Ghost Rider vol.4 #1-6",
-    "The Best of Marvel #11: Thor: La Balada de Bill Rayos Beta": "Thor #337-340 (sin confirmar)",
-    "The Best of Marvel #12: Daredevil: Marcado por la Muerte": "Daredevil #158-161 y #163-168",
-    "The Best of Marvel #13: Thor: La Saga de Surtur 1": "Mighty Thor #341-347",
-    "The Best of Marvel #14: Spider-Man Noir: Origen": "Spider-Man Noir #1-4, Eyes Without a Face #1-4 y Spider-Geddon: Noir",
-    "The Best of Marvel #15: Masacre Mata el Universo Marvel": "Deadpool Kills the Marvel Universe #1-4 y Again #1-5",
-    "The Best of Marvel #16: Thor: La Saga de Surtur 2": "Mighty Thor (continuación del #13; números sin confirmar)"
+    "The Best of Marvel #1: Spider-Man: Toda una Vida": "Spider-Man: Life Story #1-6 y Annual #1 (2019)",
+    "The Best of Marvel #2: X-Men: Dinastía de X / Potencias de X 1": "House of X #1-3 y Powers of X #1-3 (2019) (sin confirmar)",
+    "The Best of Marvel #3: Los Vengadores: La Hueste Final": "Marvel Legacy #1, Avengers FCBD One-Shot y Avengers #691-696 (2017-18)",
+    "The Best of Marvel #4: Los 4 Fantásticos: El Juicio de Galactus": "Fantastic Four #257-262, Annual #17 y Alpha Flight #4 (1983-84)",
+    "The Best of Marvel #5: Iron Man: Las Cinco Pesadillas": "Invincible Iron Man vol.5 #1-7 (2008)",
+    "The Best of Marvel #6: Hulk de John Byrne": "Incredible Hulk #314-319, Annual #17 y Marvel Fanfare #29 (1986)",
+    "The Best of Marvel #7: X-Men: Dinastía de X / Potencias de X 2": "House of X #4-6 y Powers of X #4-6 (2019-20) (sin confirmar)",
+    "The Best of Marvel #8: Spider-Man: La Última Cacería de Kraven": "Web of Spider-Man #31-32, Amazing Spider-Man #293-294 y Spectacular Spider-Man #131-132 (1987)",
+    "The Best of Marvel #9: Los Vengadores: Asalto a la Mansión": "Avengers #273-280 (1987)",
+    "The Best of Marvel #10: Motorista Fantasma: Autopista al Infierno": "Ghost Rider vol.4 #1-6 (2001-02)",
+    "The Best of Marvel #11: Thor: La Balada de Bill Rayos Beta": "Thor #337-340 (1983) (sin confirmar)",
+    "The Best of Marvel #12: Daredevil: Marcado por la Muerte": "Daredevil #158-161 y #163-168 (1979-80)",
+    "The Best of Marvel #13: Thor: La Saga de Surtur 1": "Mighty Thor #341-347 (1984)",
+    "The Best of Marvel #14: Spider-Man Noir: Origen": "Spider-Man Noir #1-4, Eyes Without a Face #1-4 y Spider-Geddon: Noir (2009-10)",
+    "The Best of Marvel #15: Masacre Mata el Universo Marvel": "Deadpool Kills the Marvel Universe #1-4 y Again #1-5 (2013-14)",
+    "The Best of Marvel #16: Thor: La Saga de Surtur 2": "Mighty Thor (continuación del #13; números sin confirmar) (1984)"
 };
+
+// Interpreta el contenido de RECOPILA_MARVEL como un conjunto de números originales ("serie#n").
+// confirmado = sin "sin confirmar"/"deducido"; completo = todas las piezas se pudieron interpretar.
+function marvelClaveSerie(nombre) {
+    let s = String(nombre).toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g, '');
+    s = s.replace(/\bvol\.?\s*(\d+)/, ' vol$1').replace(/^the\s+/, '');
+    s = s.replace(/[^a-z0-9 ]+/g, ' ').replace(/\s+/g, ' ').trim().replace(/\bvol1\b/, '').trim();
+    if (/^(journey into mystery|mighty thor|thor)$/.test(s)) return 'thor'; // misma numeración corrida (JiM #83-125 -> Thor #126+)
+    return s;
+}
+function marvelParsearContenido(txt) {
+    const confirmado = !/sin confirmar|deducido/i.test(txt);
+    const limpio = String(txt).replace(/\([^)]*\)/g, ' ');
+    let serie = '', completo = true;
+    const issues = new Set();
+    limpio.split(/,|\sy\s/).forEach(p => {
+        p = p.trim();
+        if (!p) return;
+        const m = p.match(/^(.*?)\s*#\s*(\d+)(?:\s*-\s*(\d+))?$/);
+        if (!m) { completo = false; return; }
+        if (m[1].trim()) serie = marvelClaveSerie(m[1]);
+        else if (!serie) { completo = false; return; }
+        const a = +m[2], b = m[3] ? +m[3] : a;
+        for (let n = a; n <= b && n - a < 2000; n++) issues.add(serie + '#' + n);
+    });
+    return { issues, confirmado, completo };
+}
+let _marvelIdx = null;
+function marvelIndice() {
+    if (_marvelIdx) return _marvelIdx;
+    _marvelIdx = {};
+    Object.keys(RECOPILA_MARVEL).forEach(t => {
+        const p = marvelParsearContenido(RECOPILA_MARVEL[t]);
+        if (p.issues.size) _marvelIdx[t] = p;
+    });
+    return _marvelIdx;
+}
+// Títulos cuyo contenido (confirmado y completo) está incluido en el de `titulo`.
+// Dos tomos con el mismo contenido quedan equivalentes en ambos sentidos.
+function marvelTitulosCubiertos(titulo) {
+    const idx = marvelIndice(), a = idx[titulo];
+    if (!a || !a.confirmado) return [];
+    return Object.keys(idx).filter(t => {
+        if (t === titulo) return false;
+        const b = idx[t];
+        if (!b.confirmado || !b.completo) return false;
+        for (const k of b.issues) if (!a.issues.has(k)) return false;
+        return true;
+    });
+}
 
 const RECOPILA_OVNI_PENDIENTES = [
     "Titanes: Fuera de las Sombras (sin Recopila en la página)", "One Operation Joker Vol. 1 (sin Recopila)", "Harley Quinn Vol. 2 y Yo Soy Suicida: sin Recopila en la página",
@@ -37751,6 +37844,8 @@ function titulosEquivalentes(titulo) {
     clavesCubiertas(claveEquivalencia(titulo)).forEach(k => {
         (_equivCache[k] || []).forEach(t => { if (t !== titulo) resultado.add(t); });
     });
+    // Marvel: mismo material en distintas colecciones, según RECOPILA_MARVEL
+    marvelTitulosCubiertos(titulo).forEach(t => { if (_equivComicsSet.has(t)) resultado.add(t); });
     return [...resultado];
 }
 
@@ -37806,7 +37901,9 @@ function calcularRecomendaciones(leidosSet, tengoSet, historial, hoyMs) {
     const leidoTitulo = t => leidosSet.has(t.titulo);
     const clavesLeidas = new Set();
     comics.filter(leidoTitulo).forEach(c => { if (c.clave) clavesCubiertas(c.clave).forEach(k => clavesLeidas.add(k)); });
-    const esLeido = c => leidoTitulo(c) || (c.clave && clavesLeidas.has(c.clave));
+    const marvelLeidos = new Set();
+    comics.filter(leidoTitulo).forEach(c => marvelTitulosCubiertos(c.titulo).forEach(t => marvelLeidos.add(t)));
+    const esLeido = c => leidoTitulo(c) || (c.clave && clavesLeidas.has(c.clave)) || marvelLeidos.has(c.titulo);
 
     // Fecha de lectura más reciente por título (para ponderar recencia)
     const ultimaLectura = {};
