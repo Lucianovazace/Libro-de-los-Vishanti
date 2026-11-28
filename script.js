@@ -6991,7 +6991,7 @@ const colecciones = [
         id: "marvel-edad-plata",
         titulo: "Edad de Plata (1961-1970)",
         categoria: "marvel-argentina",
-        poster: "https://w0.peakpx.com/wallpaper/839/640/HD-wallpaper-ironman-marvel-comics-iron-man-silver-centurion.jpg",
+        poster: "https://i.pinimg.com/736x/7a/9f/c1/7a9fc1e17ed8c1524b7e5724a4e2dd9a.jpg",
         esContenedor: true,
         etiqueta: "Cómic",
         peliculas: []
@@ -37597,6 +37597,40 @@ const RECOPILA_OVNI_EXTRA = {
 
 
 // Tomos cuya página de Ovni todavía no pude encontrar o leer (buscar de nuevo):
+// Contenido (números originales USA) de los tomos de Marvel, por título exacto del sitio.
+// Sirve para detectar el mismo material en colecciones distintas y confirmar el lugar
+// en la línea de tiempo. Solo se carga lo confirmado; lo deducido lleva "(sin confirmar)".
+const RECOPILA_MARVEL = {
+    // Colección Clásica de Marvel (Salvat): un número original por fascículo (Whakoom ed. 678218)
+    "Coleccion Clasica de Marvel #1: El Asombroso Spider-Man: ¡Poder y Responsabilidad!": "Amazing Spider-Man #1 (1963)",
+    "Coleccion Clasica de Marvel #2: Los Cuatro Fantásticos: Prisioneros del Doctor Destino": "Fantastic Four #1 (1961)",
+    "Coleccion Clasica de Marvel #3: Thor: ¡Será Digno el...!": "Journey into Mystery #83 (1962)",
+    "Coleccion Clasica de Marvel #4: Hulk: El Hombre o el Monstruo": "The Incredible Hulk #1 (1962)",
+    "Coleccion Clasica de Marvel #11: Avengers: ¡Y Llegó el Día!": "The Avengers #1 (1963)",
+    "Coleccion Clasica de Marvel #45: Amazing Spider-Man: ¡El Capítulo Final!": "Amazing Spider-Man #33 (1966)",
+    "Coleccion Clasica de Marvel #46: Los Cuatro Fantásticos: ¡La Asombrosa Saga de Estela Plateada!": "Fantastic Four #48 (1966)",
+    "Coleccion Clasica de Marvel #53: Amazing Spider-Man: ¡El Fin del Duende Verde!": "Amazing Spider-Man #39-40 (1966)",
+    "Coleccion Clasica de Marvel #57: X-Men: ¡Por Donde Camina el Juggernaut!": "X-Men #12 (1965)",
+    "Coleccion Clasica de Marvel #61: Spider-Man: ¡El Fin de Spider-Man!": "Amazing Spider-Man #50 (1967)",
+    // The Best of Marvel (Salvat)
+    "The Best of Marvel #1: Spider-Man: Toda una Vida": "Spider-Man: Life Story #1-6 y Annual #1",
+    "The Best of Marvel #2: X-Men: Dinastía de X / Potencias de X 1": "House of X #1-3 y Powers of X #1-3 (sin confirmar)",
+    "The Best of Marvel #3: Los Vengadores: La Hueste Final": "Marvel Legacy #1, Avengers FCBD One-Shot y Avengers #691-696",
+    "The Best of Marvel #4: Los 4 Fantásticos: El Juicio de Galactus": "Fantastic Four #257-262, Annual #17 y Alpha Flight #4",
+    "The Best of Marvel #5: Iron Man: Las Cinco Pesadillas": "Invincible Iron Man vol.5 #1-7",
+    "The Best of Marvel #6: Hulk de John Byrne": "Incredible Hulk #314-319, Annual #17 y Marvel Fanfare #29",
+    "The Best of Marvel #7: X-Men: Dinastía de X / Potencias de X 2": "House of X #4-6 y Powers of X #4-6 (sin confirmar)",
+    "The Best of Marvel #8: Spider-Man: La Última Cacería de Kraven": "Web of Spider-Man #31-32, Amazing Spider-Man #293-294 y Spectacular Spider-Man #131-132",
+    "The Best of Marvel #9: Los Vengadores: Asalto a la Mansión": "Avengers #273-280",
+    "The Best of Marvel #10: Motorista Fantasma: Autopista al Infierno": "Ghost Rider vol.4 #1-6",
+    "The Best of Marvel #11: Thor: La Balada de Bill Rayos Beta": "Thor #337-340 (sin confirmar)",
+    "The Best of Marvel #12: Daredevil: Marcado por la Muerte": "Daredevil #158-161 y #163-168",
+    "The Best of Marvel #13: Thor: La Saga de Surtur 1": "Mighty Thor #341-347",
+    "The Best of Marvel #14: Spider-Man Noir: Origen": "Spider-Man Noir #1-4, Eyes Without a Face #1-4 y Spider-Geddon: Noir",
+    "The Best of Marvel #15: Masacre Mata el Universo Marvel": "Deadpool Kills the Marvel Universe #1-4 y Again #1-5",
+    "The Best of Marvel #16: Thor: La Saga de Surtur 2": "Mighty Thor (continuación del #13; números sin confirmar)"
+};
+
 const RECOPILA_OVNI_PENDIENTES = [
     "Titanes: Fuera de las Sombras (sin Recopila en la página)", "One Operation Joker Vol. 1 (sin Recopila)", "Harley Quinn Vol. 2 y Yo Soy Suicida: sin Recopila en la página",
     
