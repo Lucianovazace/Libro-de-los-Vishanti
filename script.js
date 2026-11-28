@@ -38771,6 +38771,27 @@ function renderizarQueMiro() {
                 { n: 'Batman Begins', r: 11, a: [] },
                 { n: 'The Prestige', r: 12, a: ['i\'m not there', 'no estoy ahi'] }
             ]
+        },
+        {
+            id: 'roberts-rt', grupo: "Filmografías", titulo: "Mejor valoradas de Julia Roberts (Rotten Tomatoes)",
+            sub: "Sus películas por Tomatometer de Rotten Tomatoes (papeles actorales; incluye papeles de voz, como Charlotte en La telaraña de Carlota). Las de igual porcentaje están empatadas.", tipo: 'peliculas', fmt: 'pct',
+            fuente: 'Rotten Tomatoes, guía "All Julia Roberts Movies Ranked by Tomatometer" (editorial.rottentomatoes.com), actualizada el 20 de octubre de 2025, consultada el 28 de noviembre de 2026. Se reordenó por porcentaje porque el orden impreso de la guía no sigue estrictamente los porcentajes. Los porcentajes pueden cambiar con el tiempo.',
+            items: [
+                { n: "The Normal Heart", y: 2014, v: 94, a: ["el corazon normal", "un corazon normal", "normal heart"] },
+                { n: "Erin Brockovich", y: 2000, v: 87, a: ["erin brockovich una mujer audaz", "erin brockovich, una mujer audaz"] },
+                { n: "Wonder", y: 2017, v: 86, a: ["extraordinario", "wonder extraordinario"] },
+                { n: "Notting Hill", y: 1999, v: 84, a: ["un lugar llamado notting hill"] },
+                { n: "Ocean's Eleven", y: 2001, v: 83, a: ["oceans eleven", "ocean's 11", "oceans 11", "ocean 11", "once hombres y un destino", "ocean's eleven: hagan sus apuestas"] },
+                { n: "Charlie Wilson's War", y: 2007, v: 82, a: ["charlie wilsons war", "la guerra de charlie wilson", "guerra de charlie wilson"] },
+                { n: "Ben Is Back", y: 2018, v: 81, a: ["ben esta de vuelta", "ben is back"] },
+                { n: "Confessions of a Dangerous Mind", y: 2002, v: 79, g: 'a', a: ["confesiones de una mente peligrosa"] },
+                { n: "Charlotte's Web", y: 2006, v: 79, g: 'a', a: ["charlottes web", "la telaraña de carlota", "la telarana de carlota", "telaraña de carlota", "telarana de carlota"] },
+                { n: "Everyone Says I Love You", y: 1996, v: 78, a: ["todos dicen te quiero", "todos dicen i love you", "everyone says i love you"] }
+            ],
+            fuera: [
+                { n: "Mystic Pizza", r: 11, a: ["mystic pizza"] },
+                { n: "Michael Collins", r: 12, a: ["michael collins"] }
+            ]
         }
     ];
     // Títulos en español (Latinoamérica/España) y variantes de cada película: se aceptan igual que el original.
@@ -38883,7 +38904,19 @@ function renderizarQueMiro() {
         'Rescue Dawn': ['Rescate al amanecer', 'Rescatando el amanecer'],
         '3:10 to Yuma': ['El tren de las 3:10', 'Tren de las 3:10 a Yuma', '3:10 a Yuma'],
         'The Big Short': ['La gran apuesta'],
-        "Howl's Moving Castle": ['El castillo ambulante', 'El increíble castillo vagabundo', 'El castillo vagabundo']
+        "Howl's Moving Castle": ['El castillo ambulante', 'El increíble castillo vagabundo', 'El castillo vagabundo'],
+        'The Normal Heart': ['El corazón normal', 'Un corazón normal'],
+        'Erin Brockovich': ['Erin Brockovich: una mujer audaz', 'Erin Brockovich, una mujer audaz'],
+        'Wonder': ['Extraordinario', 'Wonder: extraordinario'],
+        'Notting Hill': ['Un lugar llamado Notting Hill'],
+        "Ocean's Eleven": ["Ocean's 11", 'Once hombres y un destino', "Ocean's Eleven: Hagan sus apuestas"],
+        "Charlie Wilson's War": ['La guerra de Charlie Wilson', 'Guerra de Charlie Wilson'],
+        'Ben Is Back': ['Ben está de vuelta'],
+        'Confessions of a Dangerous Mind': ['Confesiones de una mente peligrosa'],
+        "Charlotte's Web": ['La telaraña de Carlota', 'Telaraña de Carlota'],
+        'Everyone Says I Love You': ['Todos dicen te quiero', 'Todos dicen I love you'],
+        'Mystic Pizza': ['Mystic Pizza'],
+        'Michael Collins': ['Michael Collins']
     };
     // Además de lo manual, se suman los demás títulos de la misma película que ya tiene el sitio (ficha + catálogo + alias del juego del póster).
     function t10AliasAutomaticos(it) {
@@ -38937,7 +38970,7 @@ function renderizarQueMiro() {
         sony: { n: 'Sony Pictures', u: T10_W + 'd/d7/Sony_Pictures_logo.svg/330px-Sony_Pictures_logo.svg.png' },
         dreamworks: { n: 'DreamWorks', u: T10_W + 'a/a2/DreamWorks_Pictures.svg/330px-DreamWorks_Pictures.svg.png' },
         illumination: { n: 'Illumination', u: T10_W + 'e/e3/Illumination_Entertainment_logo.svg/330px-Illumination_Entertainment_logo.svg.png' },
-        enlight: { n: 'Enlight Pictures' }, levision: { n: 'Le Vision' }, cfg: { n: 'China Film' }, newmarket: { n: 'Newmarket Films' }, nextwave: { n: 'Next Wave Films' }, gaumont: { n: 'Gaumont British' }, rko: { n: 'RKO Pictures' }, gainsborough: { n: 'Gainsborough Pictures' }, ghibli: { n: 'Studio Ghibli' }, lionsgate: { n: 'Lionsgate' }, selznick: { n: 'Selznick International' }, mgm: { n: 'MGM' }
+        enlight: { n: 'Enlight Pictures' }, levision: { n: 'Le Vision' }, cfg: { n: 'China Film' }, newmarket: { n: 'Newmarket Films' }, nextwave: { n: 'Next Wave Films' }, gaumont: { n: 'Gaumont British' }, rko: { n: 'RKO Pictures' }, gainsborough: { n: 'Gainsborough Pictures' }, ghibli: { n: 'Studio Ghibli' }, lionsgate: { n: 'Lionsgate' }, selznick: { n: 'Selznick International' }, mgm: { n: 'MGM' }, hbo: { n: 'HBO Films' }, miramax: { n: 'Miramax' }
     };
     const T10_ESTUDIO = {
         'Frozen': 'wda', 'Beauty and the Beast': 'disney', 'Moana 2': 'wda', 'Coco': 'pixar', 'Wicked': 'universal', 'Mufasa: The Lion King': 'disney', 'Moana': 'wda', 'Sing': 'illumination',
@@ -38960,7 +38993,9 @@ function renderizarQueMiro() {
         'The Dark Knight Rises': 'wb', 'Following': 'nextwave', 'Batman Begins': 'wb',
         'Shadow of a Doubt': 'universal', 'Young and Innocent': 'gaumont', 'Suspicion': 'rko', 'The Lodger': 'gainsborough', 'Rear Window': 'paramount',
         'Rebecca': 'selznick', 'Strangers on a Train': 'wb', 'The Lady Vanishes': 'gaumont', 'North by Northwest': 'mgm', 'Psycho': 'paramount',
-        'The Boy and the Heron': 'ghibli', 'American Hustle': 'sony', 'Little Women': 'sony', 'The Fighter': 'paramount', 'Rescue Dawn': 'mgm', '3:10 to Yuma': 'lionsgate', 'The Big Short': 'paramount', "Howl's Moving Castle": 'ghibli'
+        'The Boy and the Heron': 'ghibli', 'American Hustle': 'sony', 'Little Women': 'sony', 'The Fighter': 'paramount', 'Rescue Dawn': 'mgm', '3:10 to Yuma': 'lionsgate', 'The Big Short': 'paramount', "Howl's Moving Castle": 'ghibli',
+        'The Normal Heart': 'hbo', 'Erin Brockovich': 'universal', 'Wonder': 'lionsgate', 'Notting Hill': 'universal', "Ocean's Eleven": 'wb', "Charlie Wilson's War": 'universal',
+        'Ben Is Back': 'lionsgate', 'Confessions of a Dangerous Mind': 'miramax', "Charlotte's Web": 'paramount', 'Everyone Says I Love You': 'miramax'
     };
     T10_LISTAS.forEach(l => l.items.forEach(it => { if (T10_ESTUDIO[it.n]) it.e = T10_ESTUDIO[it.n]; }));
     window.T10_LISTAS = T10_LISTAS;
