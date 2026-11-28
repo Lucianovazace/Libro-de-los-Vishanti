@@ -38942,6 +38942,27 @@ function renderizarQueMiro() {
                 { n: "Sing 2", r: 11, a: ["sing 2 ven y canta de nuevo", "sing 2 ven y canta", "sing2", "sing two", "sing 2 sing"] },
                 { n: "Eternals", r: 12, a: ["eternals", "los eternos", "eternos"] }
             ]
+        },
+        {
+            id: 'taq-2020', grupo: 'Taquilla', titulo: "Películas más taquilleras de 2020",
+            sub: "Estrenadas en 2020 (el año de la pandemia, con cines cerrados en buena parte del mundo), por recaudación mundial acumulada.", tipo: 'peliculas',
+            fuente: T10_FUENTE_NUMBERS + ' Fuente específica: ranking mundial de películas estrenadas en 2020 (the-numbers.com/box-office-records/worldwide/all-movies/cumulative/released-in-2020), consultado el 28 de noviembre de 2026.',
+            items: [
+                { n: "Demon Slayer: Kimetsu no Yaiba The Movie Mugen Train", v: 515417627, a: ["demon slayer mugen train", "kimetsu no yaiba mugen train", "mugen train", "demon slayer", "kimetsu no yaiba", "tren infinito", "el tren infinito", "demon slayer el tren infinito", "guardianes de la noche el tren infinito"] },
+                { n: "The Eight Hundred", v: 471325926, a: ["los ochocientos", "ocho cientos", "800", "the 800", "ba bai", "八佰"] },
+                { n: "Bad Boys for Life", v: 424471663, a: ["bad boys 3", "bad boys para siempre", "bad boys para toda la vida", "dos policias rebeldes 3", "bad boys 3 para siempre"] },
+                { n: "Tenet", v: 366273550, a: ["tenet 2020"] },
+                { n: "My People, My Homeland", v: 355710787, a: ["wo he wo de jia xiang", "mi gente mi patria", "mi gente, mi tierra natal", "my people my homeland", "我和我的家乡"] },
+                { n: "Sonic the Hedgehog", v: 302452077, a: ["sonic la pelicula", "sonic 1", "sonic the hedgehog 2020", "sonic: la pelicula"] },
+                { n: "Dolittle", v: 252401451, a: ["el fantastico viaje del doctor dolittle", "doctor dolittle", "dr dolittle", "dolittle 2020", "el fantastico viaje del dr dolittle"] },
+                { n: "Legend of Deification", v: 244717975, a: ["jiang ziya", "jiang zi ya", "la leyenda de la deificacion", "姜子牙", "legend of deification jiang ziya"] },
+                { n: "The Croods: A New Age", v: 222311549, a: ["los croods 2", "los croods una nueva era", "croods 2", "los croods: una nueva era", "the croods a new age", "croods a new age"] },
+                { n: "A Little Red Flower", v: 221820000, a: ["song ni yi duo xiao hong hua", "una pequena flor roja", "little red flower", "送你一朵小红花"] }
+            ],
+            fuera: [
+                { n: "Birds of Prey (And the Fantabulous Emancipation of One Harley Quinn)", r: 11, a: ["birds of prey", "aves de presa", "aves de presa y la fantabulosa emancipacion de harley quinn", "aves de presa y la emancipacion de harley quinn", "birds of prey harley quinn", "aves de presa harley quinn"] },
+                { n: "Shock Wave 2", r: 12, a: ["shock wave 2", "chai dan zhuan jia 2", "拆彈專家2", "onda expansiva 2"] }
+            ]
         }
     ];
     // Títulos en español (Latinoamérica/España) y variantes de cada película: se aceptan igual que el original.
@@ -39127,7 +39148,20 @@ function renderizarQueMiro() {
         'Godzilla vs. Kong': ['Godzilla vs. Kong', 'Godzilla contra Kong', 'Godzilla vs Kong'],
         'Dune': ['Duna', 'Dune: Parte uno', 'Duna: Parte uno'],
         'Sing 2': ['Sing 2: ¡Ven y canta de nuevo!', 'Sing 2: Ven y canta de nuevo', 'Sing 2'],
-        'Eternals': ['Eternals', 'Los Eternos']
+        'Eternals': ['Eternals', 'Los Eternos'],
+        // taq-2020
+        'Demon Slayer: Kimetsu no Yaiba The Movie Mugen Train': ['Demon Slayer: El tren infinito', 'Guardianes de la noche: El tren infinito', 'Kimetsu no Yaiba: El tren infinito'],
+        'The Eight Hundred': ['Los ochocientos', 'Ba Bai'],
+        'Bad Boys for Life': ['Bad Boys para siempre', 'Bad Boys 3'],
+        'Tenet': ['Tenet'],
+        'My People, My Homeland': ['Mi gente, mi patria', 'Wo He Wo De Jia Xiang'],
+        'Sonic the Hedgehog': ['Sonic: La película', 'Sonic'],
+        'Dolittle': ['Dolittle: El fantástico viaje del Dr. Dolittle', 'Dr. Dolittle'],
+        'Legend of Deification': ['Jiang Ziya', 'La leyenda de Jiang Ziya'],
+        'The Croods: A New Age': ['Los Croods 2: Una nueva era', 'Los Croods: Una nueva era', 'Los Croods 2'],
+        'A Little Red Flower': ['Song Ni Yi Duo Xiao Hong Hua', 'Una pequeña flor roja'],
+        'Birds of Prey (And the Fantabulous Emancipation of One Harley Quinn)': ['Aves de presa (y la fantabulosa emancipación de Harley Quinn)', 'Aves de presa', 'Birds of Prey'],
+        'Shock Wave 2': ['Onda expansiva 2', 'Chai Dan Zhuan Jia 2']
     };
     // Además de lo manual, se suman los demás títulos de la misma película que ya tiene el sitio (ficha + catálogo + alias del juego del póster).
     function t10AliasAutomaticos(it) {
@@ -39224,7 +39258,9 @@ function renderizarQueMiro() {
         'The Battle at Lake Changjin II': 'cfg',
         'Puss in Boots: The Last Wish': 'dreamworks',
         'Hi, Mom': 'jingxi', 'No Time to Die': 'mgm', 'The Battle at Lake Changjin': 'cfg', 'F9: The Fast Saga': 'universal', 'Detective Chinatown 3': 'wanda',
-        'Venom: Let There Be Carnage': 'sony', 'Godzilla vs. Kong': 'wb', 'Dune': 'wb'
+        'Venom: Let There Be Carnage': 'sony', 'Godzilla vs. Kong': 'wb', 'Dune': 'wb',
+        'Demon Slayer: Kimetsu no Yaiba The Movie Mugen Train': 'aniplex', 'Bad Boys for Life': 'sony', 'Tenet': 'wb', 'My People, My Homeland': 'cfg',
+        'Sonic the Hedgehog': 'paramount', 'Dolittle': 'universal', 'Legend of Deification': 'enlight', 'The Croods: A New Age': 'dreamworks'
     };
     T10_LISTAS.forEach(l => l.items.forEach(it => { if (T10_ESTUDIO[it.n]) it.e = T10_ESTUDIO[it.n]; }));
     window.T10_LISTAS = T10_LISTAS;
