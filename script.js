@@ -37659,6 +37659,11 @@ const RECOPILA_MARVEL = {
     "Coleccion Clasica de Marvel #23: Vengadores: ¡Kang el Conquistador!": "Avengers #6-10 (1964) (deducido)",
     "Coleccion Clasica de Marvel #43: Daredevil: ¡En una Tierra Salvaje!": "Daredevil #11-15 (1966) (deducido)",
     "Coleccion Clasica de Marvel #49: Daredevil: ¡Llega Spider-Man!": "Daredevil #16-20 (1966) (deducido)",
+    "Coleccion Clasica de Marvel #6: Iron Man 1: El Vengador Dorado": "Tales of Suspense #39-46 (1963) (sin confirmar)",
+    "Coleccion Clasica de Marvel #19: Hulk: ¡De Vuelta a la Vida!": "Tales to Astonish #59-68 (1964-65) (sin confirmar)",
+    "Coleccion Clasica de Marvel #37: Hulk: ¡Bruce Banner es Hulk!": "Tales to Astonish #69-78 (1965) (deducido)",
+    "Coleccion Clasica de Marvel #48: Hulk: ¡Más que un Monstruo, Menos que un Hombre!": "Tales to Astonish #79-88 (1966) (deducido)",
+    "Coleccion Clasica de Marvel #67: Hulk: ¡Aquí está… la Abominación!": "Tales to Astonish #89-98 (1967) (deducido)",
     // The Best of Marvel (Salvat)
     "The Best of Marvel #1: Spider-Man: Toda una Vida": "Spider-Man: Life Story #1-6 y Annual #1 (2019)",
     "The Best of Marvel #2: X-Men: Dinastía de X / Potencias de X 1": "House of X #1-3 y Powers of X #1-3 (2019) (sin confirmar)",

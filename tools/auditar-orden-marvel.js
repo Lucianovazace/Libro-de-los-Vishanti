@@ -17,7 +17,7 @@ const eras = {
 // Estimación del año por serie y número cuando el contenido no trae año (mensual desde el primer número).
 const SERIES = {
   'amazing spider-man': [1, 1963], 'fantastic four': [1, 1961.9], 'thor': [83, 1962.5], 'incredible hulk': [1, 1962.4],
-  'avengers': [1, 1963.7], 'x-men': [1, 1963.7], 'daredevil': [1, 1964.3]
+  'avengers': [1, 1963.7], 'x-men': [1, 1963.7], 'daredevil': [1, 1964.3], 'tales to astonish': [59, 1964.1], 'tales of suspense': [39, 1963.2]
 };
 function anioEstimado(txt) {
   const m = txt.replace(/\([^)]*\)/g, ' ').match(/^(.*?)#\s*(\d+)/);
