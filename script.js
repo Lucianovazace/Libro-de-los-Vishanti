@@ -38686,6 +38686,27 @@ function renderizarQueMiro() {
                 { n: 'Captain America: Civil War', r: 11, a: [] },
                 { n: 'Captain America: The Winter Soldier', r: 11, a: [] }
             ]
+        },
+        {
+            id: 'nolan-rt', grupo: 'Valoraciones', titulo: 'Mejor valoradas de Christopher Nolan',
+            sub: 'Las películas que dirigió Christopher Nolan, por Tomatometer de Rotten Tomatoes. Las de igual porcentaje están empatadas.', tipo: 'peliculas', fmt: 'pct',
+            fuente: 'Rotten Tomatoes, guía "All Christopher Nolan Movies Ranked by Tomatometer" (actualizada el 16/7/2026) y ficha de Christopher Nolan en rottentomatoes.com, consultadas el 28/11/2026. Reordenada por porcentaje (la guía muestra Following 87 % después de Inception 86 %). Empates: 94 %, 93 %, 92 % y 87 %.',
+            items: [
+                { n: 'The Odyssey', y: 2026, v: 94, g: 'g1', a: [] },
+                { n: 'The Dark Knight', y: 2008, v: 94, g: 'g1', a: [] },
+                { n: 'Memento', y: 2000, v: 93, g: 'g2', a: [] },
+                { n: 'Oppenheimer', y: 2023, v: 93, g: 'g2', a: [] },
+                { n: 'Dunkirk', y: 2017, v: 92, g: 'g3', a: [] },
+                { n: 'Insomnia', y: 2002, v: 92, g: 'g3', a: [] },
+                { n: 'The Dark Knight Rises', y: 2012, v: 87, g: 'g4', a: [] },
+                { n: 'Following', y: 1998, v: 87, g: 'g4', a: [] },
+                { n: 'Inception', y: 2010, v: 86, a: [] },
+                { n: 'Batman Begins', y: 2005, v: 85, a: [] }
+            ],
+            fuera: [
+                { n: 'The Prestige', r: 11, a: [] },
+                { n: 'Interstellar', r: 12, a: [] }
+            ]
         }
     ];
     // Títulos en español (Latinoamérica/España) y variantes de cada película: se aceptan igual que el original.
@@ -38760,7 +38781,16 @@ function renderizarQueMiro() {
         'Shang-Chi and the Legend of the Ten Rings': ['Shang-Chi y la leyenda de los Diez Anillos', 'Shang-Chi y la leyenda de los diez anillos', 'Shang-Chi'],
         'The Avengers': ['Los Vengadores', 'Avengers', 'Marvel\'s The Avengers', 'Vengadores', 'Los Vengadores de Marvel', 'Avengers: Los Vengadores'],
         'Guardians of the Galaxy': ['Guardianes de la Galaxia', 'Guardianes de la galaxia', 'Guardians of the Galaxy Vol. 1'],
-        'Captain America: The Winter Soldier': ['Capitán América: El soldado del invierno', 'El soldado del invierno', 'Capitán América y el soldado del invierno', 'Winter Soldier']
+        'Captain America: The Winter Soldier': ['Capitán América: El soldado del invierno', 'El soldado del invierno', 'Capitán América y el soldado del invierno', 'Winter Soldier'],
+        'The Dark Knight': ['El caballero de la noche', 'Batman: El caballero de la noche', 'Batman el caballero de la noche', 'El caballero oscuro', 'Batman: El caballero oscuro'],
+        'Memento': ['Memento', 'Amnesia'],
+        'Dunkirk': ['Dunkerque', 'Dunkirk'],
+        'Insomnia': ['Insomnio', 'Insomnia'],
+        'The Dark Knight Rises': ['El caballero de la noche asciende', 'Batman: El caballero de la noche asciende', 'El caballero oscuro: la leyenda renace', 'La leyenda renace', 'Batman: El caballero de la noche asciende'],
+        'Following': ['Following', 'El seguidor', 'Following (El seguidor)'],
+        'Batman Begins': ['Batman inicia', 'Batman comienza', 'Batman: Inicia', 'Batman: Begins'],
+        'The Prestige': ['El gran truco', 'Prestigio', 'El truco final'],
+        'Interstellar': ['Interestelar', 'Interstellar']
     };
     // Además de lo manual, se suman los demás títulos de la misma película que ya tiene el sitio (ficha + catálogo + alias del juego del póster).
     function t10AliasAutomaticos(it) {
@@ -38814,7 +38844,7 @@ function renderizarQueMiro() {
         sony: { n: 'Sony Pictures', u: T10_W + 'd/d7/Sony_Pictures_logo.svg/330px-Sony_Pictures_logo.svg.png' },
         dreamworks: { n: 'DreamWorks', u: T10_W + 'a/a2/DreamWorks_Pictures.svg/330px-DreamWorks_Pictures.svg.png' },
         illumination: { n: 'Illumination', u: T10_W + 'e/e3/Illumination_Entertainment_logo.svg/330px-Illumination_Entertainment_logo.svg.png' },
-        enlight: { n: 'Enlight Pictures' }, levision: { n: 'Le Vision' }, cfg: { n: 'China Film' }
+        enlight: { n: 'Enlight Pictures' }, levision: { n: 'Le Vision' }, cfg: { n: 'China Film' }, newmarket: { n: 'Newmarket Films' }, nextwave: { n: 'Next Wave Films' }
     };
     const T10_ESTUDIO = {
         'Avengers: Endgame': 'marvel', 'Avatar': 'fox', 'Spider-Man: Brand New Day': 'sony', 'Avatar: The Way of Water': 'fox', 'Titanic': 'fox',
@@ -38831,7 +38861,9 @@ function renderizarQueMiro() {
         'The Aviator': 'wb', 'Inception': 'wb', 'Once Upon a Time… in Hollywood': 'sony', 'The Revenant': 'fox', 'The Wolf of Wall Street': 'paramount',
         'The Great Gatsby': 'wb', 'Shutter Island': 'paramount', 'Ne Zha': 'enlight',
         'Black Panther': 'marvel', 'Iron Man': 'marvel', 'Thor: Ragnarok': 'marvel', 'Spider-Man: Homecoming': 'sony', 'Shang-Chi and the Legend of the Ten Rings': 'marvel',
-        'The Avengers': 'marvel', 'Guardians of the Galaxy': 'marvel'
+        'The Avengers': 'marvel', 'Guardians of the Galaxy': 'marvel',
+        'The Odyssey': 'universal', 'The Dark Knight': 'wb', 'Memento': 'newmarket', 'Dunkirk': 'wb', 'Insomnia': 'wb',
+        'The Dark Knight Rises': 'wb', 'Following': 'nextwave', 'Batman Begins': 'wb'
     };
     T10_LISTAS.forEach(l => l.items.forEach(it => { if (T10_ESTUDIO[it.n]) it.e = T10_ESTUDIO[it.n]; }));
     window.T10_LISTAS = T10_LISTAS;
