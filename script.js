@@ -9555,7 +9555,16 @@ function mostrarDetalleDiaCalendario(fechaISO, titulos) {
     listaEl.innerHTML = '';
     titulos.forEach(titulo => {
         const info = buscarInfoPorTitulo(titulo);
-        if (!info) return; // por si el título cambió/se eliminó desde entonces
+        if (!info) {
+            // El título cambió de nombre o se eliminó desde entonces: se muestra igual para que el día no quede vacío.
+            const li = document.createElement('div');
+            li.className = 'tarjeta-media vista';
+            const h = document.createElement('h3'); h.textContent = titulo;
+            const p = document.createElement('p'); p.textContent = 'Este título ya no está en el sitio con ese nombre';
+            li.append(h, p);
+            listaEl.appendChild(li);
+            return;
+        }
         const textoBoton = info.esVideojuego ? 'Jugado ✓' : 'Visto ✓';
         listaEl.insertAdjacentHTML('beforeend', `
             <div class="tarjeta-media vista" data-accion="${info.esVideojuego ? 'jugado' : 'visto'}">
