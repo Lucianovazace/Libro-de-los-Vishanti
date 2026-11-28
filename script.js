@@ -37622,7 +37622,7 @@ const EQUIV_ALIAS_GRUPOS = [
     ['batman un mal dia 9 la broma asesina', 'batman la broma asesina'],
     ['batman y los outsiders 1', 'batman y los outsiders'],
     // Ovni Press <-> Salvat (mismo tomo con otro nombre)
-    ['liga de la justicia contra el escuadron suicida', 'escuadron suicida contra la liga de la justicia'],
+    ['liga de la justicia contra el escuadron suicida', 'escuadron suicida contra la liga de la justicia', 'liga de la justicia contra escuadron suicida'],
     ['escuadron suicida vol 1 la camara negra', 'escuadron suicida la camara negra'],
     ['batman vol 1 yo soy gotham', 'batman yo soy gotham'],
     ['superman vol 1 hijo de superman', 'superman el hijo de superman'],
@@ -37631,8 +37631,19 @@ const EQUIV_ALIAS_GRUPOS = [
     ['superman vol 2 las pruebas del superhijo', 'superman las pruebas del superhijo'],
     ['superhijos vol 1 cuando sea mayor', 'superhijos cuando sea mayor'],
     ['batman caballero maldito', 'caballero maldito'],
-    ['la muerte de spider man', 'ultimate spider man la muerte de spider man']
+    ['la muerte de spider man', 'ultimate spider man la muerte de spider man'],
+    // Mismo tomo con otro nombre/colección (revisión 28/11/2026)
+    ['starman los pecados del padre', 'starman vol 1 pecados del padre'],
+    ['la edad de oro', 'la edad de oro edicion absoluta'],
+    ['nuevos avengers la fuga', 'los nuevos avengers la fuga'],
+    ['thanos origen', 'thanos el origen'],
+    ['uncanny x men dias del futuro pasado', 'x men dias del futuro pasado']
 ];
+// Títulos puntuales cuya clave automática los confunde con otro tomo (ej. HyV #30
+// es el Vol. 1 de Crisis en Tierras Infinitas aunque su título no lo diga).
+const EQUIV_TITULO_CLAVE = {
+    'DC Coleccion Heroes y Villanos #30: Crisis en Tierras Infinitas': 'crisis en tierras infinitas vol 1'
+};
 // Ediciones completas que en otra edición vienen partidas en tomos: marcar
 // la completa implica sus partes, pero una parte NO implica la completa ni
 // a las otras partes.
@@ -37644,6 +37655,10 @@ const EQUIV_ALIAS_PARTES = [
     // Ovni incluye además Legends #1-6; el Salvat (HyV #45) es Suicide Squad #1-8 + Secret Origins #14
     { todo: ['leyendas escuadron suicida'], partes: [['escuadron suicida prueba de fuego']] },
     { todo: ['flashpoint absoluto'], partes: [['flashpoint']] },
+    // Crisis en Tierras Infinitas completa (ECC / Ovni / Salvat Esenciales #2) = HyV #30 + #35
+    { todo: ['crisis en tierras infinitas'], partes: [['crisis en tierras infinitas vol 1'], ['crisis en tierras infinitas vol 2']] },
+    // Crisis Infinita completa (Esenciales #5) = HyV #44 + #48
+    { todo: ['crisis infinita'], partes: [['crisis infinita vol 1'], ['crisis infinita vol 2']] },
     { todo: ['aquaman ano uno'], partes: [['aquaman el tiempo y la marea']] },
     { todo: ['batman de grant morrison vol 1 batman e hijo'], partes: [['batman batman e hijo']] },
     { todo: ['batman el detective'], partes: [['batman detective parte 1'], ['batman detective parte 2']] },
@@ -37666,6 +37681,7 @@ const EQUIV_PARTES_DE_TODO = (() => {
     return m;
 })();
 function claveEquivalencia(titulo) {
+    if (EQUIV_TITULO_CLAVE[titulo]) return EQUIV_TITULO_CLAVE[titulo];
     const k = recoNormalizarClave(titulo);
     return EQUIV_ALIAS_MAPA[k] || k;
 }
