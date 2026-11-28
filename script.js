@@ -38858,6 +38858,27 @@ function renderizarQueMiro() {
                 { n: 'Captain America: Civil War', r: 11, a: [] },
                 { n: 'Zodiac', r: 11, a: [] }
             ]
+        },
+        {
+            id: 'taq-2025', grupo: 'Taquilla', titulo: "Películas más taquilleras de 2025",
+            sub: "Estrenadas en 2025, por recaudación mundial acumulada.", tipo: 'peliculas',
+            fuente: T10_FUENTE_NUMBERS + ' Fuente específica: ranking mundial de películas estrenadas en 2025 (the-numbers.com/box-office-records/worldwide/all-movies/cumulative/released-in-2025).',
+            items: [
+                { n: "Ne Zha 2", v: 2003786333, a: ["nezha 2", "ne zha 2 el nino demonio"] },
+                { n: "Zootopia 2", v: 1870309291, a: ["zootropolis 2", "zootopia 2 2025"] },
+                { n: "Avatar: Fire and Ash", v: 1490386712, a: ["avatar fuego y cenizas", "avatar 3", "avatar fire and ash", "fire and ash", "fuego y cenizas"] },
+                { n: "Lilo & Stitch", v: 1038027526, a: ["lilo y stitch", "lilo and stitch", "lilo stitch"] },
+                { n: "A Minecraft Movie", v: 960387780, a: ["minecraft la pelicula", "una pelicula de minecraft", "minecraft movie", "minecraft"] },
+                { n: "Jurassic World Rebirth", v: 872446516, a: ["jurassic world el renacer", "jurassic world renacer", "jurassic world rebirth", "jurassic world 4"] },
+                { n: "Demon Slayer: Kimetsu no Yaiba Infinity Castle", v: 793497728, a: ["demon slayer", "kimetsu no yaiba", "infinity castle", "castillo infinito", "la fortaleza infinita", "demon slayer infinity castle", "kimetsu no yaiba el castillo infinito"] },
+                { n: "How to Train Your Dragon", v: 636619383, a: ["como entrenar a tu dragon", "como entrenar a tu dragon 2025", "httyd", "how to train your dragon 2025"] },
+                { n: "F1: The Movie", v: 634142436, a: ["f1 la pelicula", "f1", "f1 the movie"] },
+                { n: "Superman", v: 618723803, a: ["superman 2025", "superman legacy"] }
+            ],
+            fuera: [
+                { n: "Mission: Impossible – The Final Reckoning", r: 11, a: ["mision imposible sentencia final", "mision imposible la sentencia final", "mission impossible the final reckoning", "mission impossible final reckoning", "the final reckoning"] },
+                { n: "Wicked: For Good", r: 12, a: ["wicked por siempre", "wicked parte 2", "wicked parte dos", "wicked for good", "wicked part two"] }
+            ]
         }
     ];
     // Títulos en español (Latinoamérica/España) y variantes de cada película: se aceptan igual que el original.
@@ -39004,7 +39025,17 @@ function renderizarQueMiro() {
         'Batman Returns': ['Batman regresa', 'Batman vuelve', 'Batman: El regreso', 'Batman, el regreso'],
         'Richard III': ['Ricardo III'],
         'Short Cuts': ['Vidas cruzadas'],
-        'Zodiac': ['Zodíaco', 'Zodiaco']
+        'Zodiac': ['Zodíaco', 'Zodiaco'],
+        'Avatar: Fire and Ash': ['Avatar: Fuego y cenizas', 'Avatar 3: Fuego y cenizas'],
+        'Lilo & Stitch': ['Lilo y Stitch', 'Lilo & Stitch 2025'],
+        'A Minecraft Movie': ['Minecraft: La película', 'Una película de Minecraft'],
+        'Jurassic World Rebirth': ['Jurassic World: El renacer', 'Jurassic World Renacer'],
+        'Demon Slayer: Kimetsu no Yaiba Infinity Castle': ['Demon Slayer: Kimetsu no Yaiba La fortaleza infinita', 'Guardianes de la noche: Kimetsu no Yaiba – Castillo infinito', 'Demon Slayer: Castillo infinito'],
+        'How to Train Your Dragon': ['Cómo entrenar a tu dragón', 'Cómo entrenar a tu dragón (2025)'],
+        'F1: The Movie': ['F1: La película', 'F1 La película'],
+        'Superman': ['Superman (2025)', 'Superman de James Gunn'],
+        'Mission: Impossible – The Final Reckoning': ['Misión: Imposible – Sentencia final', 'Misión imposible: La sentencia final', 'Mission: Impossible - The Final Reckoning'],
+        'Wicked: For Good': ['Wicked: Por siempre', 'Wicked: Parte 2', 'Wicked parte dos']
     };
     // Además de lo manual, se suman los demás títulos de la misma película que ya tiene el sitio (ficha + catálogo + alias del juego del póster).
     function t10AliasAutomaticos(it) {
@@ -39058,7 +39089,7 @@ function renderizarQueMiro() {
         sony: { n: 'Sony Pictures', u: T10_W + 'd/d7/Sony_Pictures_logo.svg/330px-Sony_Pictures_logo.svg.png' },
         dreamworks: { n: 'DreamWorks', u: T10_W + 'a/a2/DreamWorks_Pictures.svg/330px-DreamWorks_Pictures.svg.png' },
         illumination: { n: 'Illumination', u: T10_W + 'e/e3/Illumination_Entertainment_logo.svg/330px-Illumination_Entertainment_logo.svg.png' },
-        enlight: { n: 'Enlight Pictures' }, newline: { n: 'New Line Cinema' }, levision: { n: 'Le Vision' }, cfg: { n: 'China Film' }, newmarket: { n: 'Newmarket Films' }, nextwave: { n: 'Next Wave Films' }, gaumont: { n: 'Gaumont British' }, rko: { n: 'RKO Pictures' }, gainsborough: { n: 'Gainsborough Pictures' }, ghibli: { n: 'Studio Ghibli' }, lionsgate: { n: 'Lionsgate' }, selznick: { n: 'Selznick International' }, mgm: { n: 'MGM' }, hbo: { n: 'HBO Films' }, miramax: { n: 'Miramax' }
+        enlight: { n: 'Enlight Pictures' }, newline: { n: 'New Line Cinema' }, levision: { n: 'Le Vision' }, cfg: { n: 'China Film' }, newmarket: { n: 'Newmarket Films' }, nextwave: { n: 'Next Wave Films' }, gaumont: { n: 'Gaumont British' }, rko: { n: 'RKO Pictures' }, gainsborough: { n: 'Gainsborough Pictures' }, ghibli: { n: 'Studio Ghibli' }, lionsgate: { n: 'Lionsgate' }, selznick: { n: 'Selznick International' }, mgm: { n: 'MGM' }, hbo: { n: 'HBO Films' }, miramax: { n: 'Miramax' }, aniplex: { n: 'Aniplex' }
     };
     const T10_ESTUDIO = {
         'Frozen': 'wda', 'Beauty and the Beast': 'disney', 'Moana 2': 'wda', 'Coco': 'pixar', 'Wicked': 'universal', 'Mufasa: The Lion King': 'disney', 'Moana': 'wda', 'Sing': 'illumination',
@@ -39087,7 +39118,9 @@ function renderizarQueMiro() {
         'Gravity': 'wb', 'Three Kings': 'wb', 'Good Night, and Good Luck.': 'wb', 'Out of Sight': 'universal', 'Fantastic Mr. Fox': 'fox', 'Michael Clayton': 'wb',
         'Up in the Air': 'paramount', 'The Descendants': 'fox', 'Hail, Caesar!': 'universal', 'The Ides of March': 'sony',
         'Wonder Woman': 'wb', 'Shazam!': 'wb', 'The Suicide Squad': 'wb', 'A History of Violence': 'newline', 'Superman II': 'wb', 'Superman (1978)': 'wb', 'The Batman': 'wb',
-        'Richard III': 'mgm', 'Short Cuts': 'newline', 'True Believer': 'sony', "Baby, It's You": 'paramount'
+        'Richard III': 'mgm', 'Short Cuts': 'newline', 'True Believer': 'sony', "Baby, It's You": 'paramount',
+        'Avatar: Fire and Ash': 'fox', 'Lilo & Stitch': 'disney', 'A Minecraft Movie': 'wb', 'Jurassic World Rebirth': 'universal',
+        'Demon Slayer: Kimetsu no Yaiba Infinity Castle': 'aniplex', 'How to Train Your Dragon': 'universal', 'F1: The Movie': 'wb', 'Superman': 'wb'
     };
     T10_LISTAS.forEach(l => l.items.forEach(it => { if (T10_ESTUDIO[it.n]) it.e = T10_ESTUDIO[it.n]; }));
     window.T10_LISTAS = T10_LISTAS;
