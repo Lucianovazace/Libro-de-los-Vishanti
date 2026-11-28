@@ -38963,6 +38963,27 @@ function renderizarQueMiro() {
                 { n: "Birds of Prey (And the Fantabulous Emancipation of One Harley Quinn)", r: 11, a: ["birds of prey", "aves de presa", "aves de presa y la fantabulosa emancipacion de harley quinn", "aves de presa y la emancipacion de harley quinn", "birds of prey harley quinn", "aves de presa harley quinn"] },
                 { n: "Shock Wave 2", r: 12, a: ["shock wave 2", "chai dan zhuan jia 2", "拆彈專家2", "onda expansiva 2"] }
             ]
+        },
+        {
+            id: 'taq-2018', grupo: "Taquilla", titulo: "Películas más taquilleras de 2018",
+            sub: "Estrenadas en 2018, por recaudación mundial acumulada.", tipo: 'peliculas',
+            fuente: T10_FUENTE_NUMBERS + ' Fuente específica: ranking mundial de películas estrenadas en 2018 (the-numbers.com/box-office-records/worldwide/all-movies/cumulative/released-in-2018).',
+            items: [
+                { n: "Avengers: Infinity War", y: 2018, v: 2048158241, a: ["vengadores infinity war", "los vengadores infinity war", "infinity war", "guerra infinita", "vengadores guerra infinita", "avengers infinity war"] },
+                { n: "Black Panther", y: 2018, v: 1334157082, a: ["pantera negra"] },
+                { n: "Jurassic World: Fallen Kingdom", y: 2018, v: 1312314775, a: ["jurassic world el reino caido", "jurassic world reino caido", "el reino caido", "jurassic world 2", "fallen kingdom", "jurassic world el reino caído"] },
+                { n: "Incredibles 2", y: 2018, v: 1242805359, a: ["los increibles 2", "increibles 2", "los increíbles 2"] },
+                { n: "Aquaman", y: 2018, v: 1148861807, a: ["aquaman 2018"] },
+                { n: "Bohemian Rhapsody", y: 2018, v: 879088897, a: ["rapsodia bohemia", "bohemian rapsody"] },
+                { n: "Venom", y: 2018, v: 857429119, a: ["venom 2018", "venom 1"] },
+                { n: "Deadpool 2", y: 2018, v: 786362370, a: ["deadpool dos"] },
+                { n: "Mission: Impossible – Fallout", y: 2018, v: 786269620, a: ["mision imposible fallout", "mision imposible repercusion", "mission impossible fallout", "mision imposible 6", "mission impossible 6", "fallout"] },
+                { n: "Fantastic Beasts: The Crimes of Grindelwald", y: 2018, v: 655755901, a: ["animales fantasticos los crimenes de grindelwald", "los crimenes de grindelwald", "animales fantasticos 2", "crimes of grindelwald", "fantastic beasts 2"] }
+            ],
+            fuera: [
+                { n: "Ant-Man and the Wasp", r: 11, a: ["ant-man y la avispa", "antman y la avispa", "ant man y la avispa", "ant-man and the wasp", "antman and the wasp", "hombre hormiga y la avispa"] },
+                { n: "Ready Player One", r: 12, a: ["ready player one jugador 1", "jugador numero 1", "jugador n1", "ready player 1"] }
+            ]
         }
     ];
     // Títulos en español (Latinoamérica/España) y variantes de cada película: se aceptan igual que el original.
@@ -39161,7 +39182,17 @@ function renderizarQueMiro() {
         'The Croods: A New Age': ['Los Croods 2: Una nueva era', 'Los Croods: Una nueva era', 'Los Croods 2'],
         'A Little Red Flower': ['Song Ni Yi Duo Xiao Hong Hua', 'Una pequeña flor roja'],
         'Birds of Prey (And the Fantabulous Emancipation of One Harley Quinn)': ['Aves de presa (y la fantabulosa emancipación de Harley Quinn)', 'Aves de presa', 'Birds of Prey'],
-        'Shock Wave 2': ['Onda expansiva 2', 'Chai Dan Zhuan Jia 2']
+        'Shock Wave 2': ['Onda expansiva 2', 'Chai Dan Zhuan Jia 2'],
+        'Jurassic World: Fallen Kingdom': ['Jurassic World: El reino caído', 'Jurassic World 2', 'El reino caído'],
+        'Incredibles 2': ['Los Increíbles 2', 'Increíbles 2'],
+        'Aquaman': ['Aquaman'],
+        'Bohemian Rhapsody': ['Rapsodia bohemia', 'Bohemian Rhapsody'],
+        'Venom': ['Venom'],
+        'Deadpool 2': ['Deadpool 2'],
+        'Mission: Impossible – Fallout': ['Misión: Imposible – Repercusión', 'Misión imposible 6', 'Mission Impossible Fallout'],
+        'Fantastic Beasts: The Crimes of Grindelwald': ['Animales fantásticos: Los crímenes de Grindelwald', 'Animales fantásticos 2'],
+        'Ant-Man and the Wasp': ['Ant-Man y la Avispa', 'Hombre Hormiga y la Avispa'],
+        'Ready Player One': ['Ready Player One: Comienza el juego', 'Ready Player One', 'Jugador N.º 1']
     };
     // Además de lo manual, se suman los demás títulos de la misma película que ya tiene el sitio (ficha + catálogo + alias del juego del póster).
     function t10AliasAutomaticos(it) {
@@ -39260,7 +39291,9 @@ function renderizarQueMiro() {
         'Hi, Mom': 'jingxi', 'No Time to Die': 'mgm', 'The Battle at Lake Changjin': 'cfg', 'F9: The Fast Saga': 'universal', 'Detective Chinatown 3': 'wanda',
         'Venom: Let There Be Carnage': 'sony', 'Godzilla vs. Kong': 'wb', 'Dune': 'wb',
         'Demon Slayer: Kimetsu no Yaiba The Movie Mugen Train': 'aniplex', 'Bad Boys for Life': 'sony', 'Tenet': 'wb', 'My People, My Homeland': 'cfg',
-        'Sonic the Hedgehog': 'paramount', 'Dolittle': 'universal', 'Legend of Deification': 'enlight', 'The Croods: A New Age': 'dreamworks'
+        'Sonic the Hedgehog': 'paramount', 'Dolittle': 'universal', 'Legend of Deification': 'enlight', 'The Croods: A New Age': 'dreamworks',
+        'Jurassic World: Fallen Kingdom': 'universal', 'Incredibles 2': 'pixar', 'Aquaman': 'wb', 'Bohemian Rhapsody': 'fox', 'Venom': 'sony', 'Deadpool 2': 'fox',
+        'Mission: Impossible – Fallout': 'paramount', 'Fantastic Beasts: The Crimes of Grindelwald': 'wb'
     };
     T10_LISTAS.forEach(l => l.items.forEach(it => { if (T10_ESTUDIO[it.n]) it.e = T10_ESTUDIO[it.n]; }));
     window.T10_LISTAS = T10_LISTAS;
