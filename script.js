@@ -38814,6 +38814,28 @@ function renderizarQueMiro() {
                 { n: "Ocean's Eleven", r: 11, a: [] },
                 { n: 'The Thin Red Line', r: 12, a: [] }
             ]
+        },
+        {
+            id: 'dc-rt', grupo: 'Valoraciones', titulo: 'Mejor valoradas de DC Comics',
+            sub: 'Películas de DC Comics en live action (DCU, DCEU, Nolan, Burton, Superman clásico, The Batman y otras), sin animación, por Tomatometer de Rotten Tomatoes. Las de igual porcentaje están empatadas.',
+            tipo: 'peliculas', fmt: 'pct',
+            fuente: 'Rotten Tomatoes, guía "DC Comics Movies Ranked by Tomatometer" (Alex Vo, publicada el 22/10/2026, editorial.rottentomatoes.com), consultada el 28/11/2026. Se excluyeron las animadas (Teen Titans GO! to the Movies, The LEGO Batman Movie, Mask of the Phantasm, etc.) y se reordenó por porcentaje porque la guía no lo respeta estrictamente. La guía incluye adaptaciones de sellos de DC (Vertigo/Paradox) como A History of Violence. Empates: 90 %, 88 %, 87 % y 85 %. Los porcentajes pueden cambiar con el tiempo.',
+            items: [
+                { n: 'The Dark Knight', y: 2008, v: 94, a: [] },
+                { n: 'Wonder Woman', y: 2017, v: 93, a: [] },
+                { n: 'Shazam!', y: 2019, v: 90, g: 'g1', a: ['shazam'] },
+                { n: 'The Suicide Squad', y: 2021, v: 90, g: 'g1', a: [] },
+                { n: 'A History of Violence', y: 2005, v: 88, g: 'g2', a: [] },
+                { n: 'Superman II', y: 1980, v: 88, g: 'g2', a: ['superman 2'] },
+                { n: 'The Dark Knight Rises', y: 2012, v: 87, g: 'g3', a: [] },
+                { n: 'Superman (1978)', y: 1978, v: 87, g: 'g3', a: ['superman 1978', 'superman the movie', 'superman la pelicula', 'superman: la pelicula'] },
+                { n: 'The Batman', y: 2022, v: 85, g: 'g4', a: [] },
+                { n: 'Batman Begins', y: 2005, v: 85, g: 'g4', a: [] }
+            ],
+            fuera: [
+                { n: 'Superman (2025)', r: 11, a: ['superman', 'superman 2025'] },
+                { n: 'Batman Returns', r: 12, a: [] }
+            ]
         }
     ];
     // Títulos en español (Latinoamérica/España) y variantes de cada película: se aceptan igual que el original.
@@ -38949,7 +38971,15 @@ function renderizarQueMiro() {
         'The Descendants': ['Los descendientes', 'Descendientes'],
         'Hail, Caesar!': ['¡Salve, César!', 'Salve, César', 'Salve Cesar', '¡Ave, César!', 'Ave Cesar'],
         'The Ides of March': ['Los idus de marzo', 'Idus de marzo', 'Los idus de marzo: Ides of March'],
-        'The Thin Red Line': ['La delgada línea roja', 'La delgada linea roja', 'Delgada línea roja', 'Thin red line']
+        'The Thin Red Line': ['La delgada línea roja', 'La delgada linea roja', 'Delgada línea roja', 'Thin red line'],
+        'Wonder Woman': ['La Mujer Maravilla', 'Mujer Maravilla'],
+        'Shazam!': ['¡Shazam!'],
+        'The Suicide Squad': ['El Escuadrón Suicida', 'El escuadron suicida', 'The Suicide Squad: Escuadrón suicida'],
+        'A History of Violence': ['Una historia violenta', 'Una historia de violencia'],
+        'Superman II': ['Superman II: La aventura continúa', 'Superman 2: la aventura continua', 'Superman II la aventura continua'],
+        'Superman (1978)': ['Superman: La película', 'Superman, la película'],
+        'The Batman': ['El Batman'],
+        'Batman Returns': ['Batman regresa', 'Batman vuelve', 'Batman: El regreso', 'Batman, el regreso']
     };
     // Además de lo manual, se suman los demás títulos de la misma película que ya tiene el sitio (ficha + catálogo + alias del juego del póster).
     function t10AliasAutomaticos(it) {
@@ -39003,7 +39033,7 @@ function renderizarQueMiro() {
         sony: { n: 'Sony Pictures', u: T10_W + 'd/d7/Sony_Pictures_logo.svg/330px-Sony_Pictures_logo.svg.png' },
         dreamworks: { n: 'DreamWorks', u: T10_W + 'a/a2/DreamWorks_Pictures.svg/330px-DreamWorks_Pictures.svg.png' },
         illumination: { n: 'Illumination', u: T10_W + 'e/e3/Illumination_Entertainment_logo.svg/330px-Illumination_Entertainment_logo.svg.png' },
-        enlight: { n: 'Enlight Pictures' }, levision: { n: 'Le Vision' }, cfg: { n: 'China Film' }, newmarket: { n: 'Newmarket Films' }, nextwave: { n: 'Next Wave Films' }, gaumont: { n: 'Gaumont British' }, rko: { n: 'RKO Pictures' }, gainsborough: { n: 'Gainsborough Pictures' }, ghibli: { n: 'Studio Ghibli' }, lionsgate: { n: 'Lionsgate' }, selznick: { n: 'Selznick International' }, mgm: { n: 'MGM' }, hbo: { n: 'HBO Films' }, miramax: { n: 'Miramax' }
+        enlight: { n: 'Enlight Pictures' }, newline: { n: 'New Line Cinema' }, levision: { n: 'Le Vision' }, cfg: { n: 'China Film' }, newmarket: { n: 'Newmarket Films' }, nextwave: { n: 'Next Wave Films' }, gaumont: { n: 'Gaumont British' }, rko: { n: 'RKO Pictures' }, gainsborough: { n: 'Gainsborough Pictures' }, ghibli: { n: 'Studio Ghibli' }, lionsgate: { n: 'Lionsgate' }, selznick: { n: 'Selznick International' }, mgm: { n: 'MGM' }, hbo: { n: 'HBO Films' }, miramax: { n: 'Miramax' }
     };
     const T10_ESTUDIO = {
         'Frozen': 'wda', 'Beauty and the Beast': 'disney', 'Moana 2': 'wda', 'Coco': 'pixar', 'Wicked': 'universal', 'Mufasa: The Lion King': 'disney', 'Moana': 'wda', 'Sing': 'illumination',
@@ -39030,7 +39060,8 @@ function renderizarQueMiro() {
         'The Normal Heart': 'hbo', 'Erin Brockovich': 'universal', 'Wonder': 'lionsgate', 'Notting Hill': 'universal', "Ocean's Eleven": 'wb', "Charlie Wilson's War": 'universal',
         'Ben Is Back': 'lionsgate', 'Confessions of a Dangerous Mind': 'miramax', "Charlotte's Web": 'paramount', 'Everyone Says I Love You': 'miramax',
         'Gravity': 'wb', 'Three Kings': 'wb', 'Good Night, and Good Luck.': 'wb', 'Out of Sight': 'universal', 'Fantastic Mr. Fox': 'fox', 'Michael Clayton': 'wb',
-        'Up in the Air': 'paramount', 'The Descendants': 'fox', 'Hail, Caesar!': 'universal', 'The Ides of March': 'sony'
+        'Up in the Air': 'paramount', 'The Descendants': 'fox', 'Hail, Caesar!': 'universal', 'The Ides of March': 'sony',
+        'Wonder Woman': 'wb', 'Shazam!': 'wb', 'The Suicide Squad': 'wb', 'A History of Violence': 'newline', 'Superman II': 'wb', 'Superman (1978)': 'wb', 'The Batman': 'wb'
     };
     T10_LISTAS.forEach(l => l.items.forEach(it => { if (T10_ESTUDIO[it.n]) it.e = T10_ESTUDIO[it.n]; }));
     window.T10_LISTAS = T10_LISTAS;
