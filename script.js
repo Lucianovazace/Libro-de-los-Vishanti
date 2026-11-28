@@ -38749,6 +38749,28 @@ function renderizarQueMiro() {
                 { n: 'Mamma Mia!', r: 11, a: ['mamma mia', 'mama mia'] },
                 { n: 'The Little Mermaid', r: 12, a: ['la sirenita'] }
             ]
+        },
+        {
+            id: 'bale-rt', grupo: 'Valoraciones', titulo: 'Mejor valoradas de Christian Bale',
+            sub: 'Las películas en las que actuó Christian Bale (incluye sus papeles de voz en The Boy and the Heron y Howl\'s Moving Castle), por Tomatometer de Rotten Tomatoes. Las de igual porcentaje están empatadas.',
+            tipo: 'peliculas', fmt: 'pct',
+            fuente: 'Rotten Tomatoes, guía "All Christian Bale Movies Ranked" (publicada el 6/3/2026) y ficha de Christian Bale en rottentomatoes.com, consultadas el 28/11/2026. Reordenada por porcentaje (la guía no respeta estrictamente el orden). Incluye papeles de voz. Empates: 92 %, 90 % y 87 %; The Prestige e I\'m Not There también empatan en 77 % (puestos 12 y 13).',
+            items: [
+                { n: 'The Boy and the Heron', y: 2023, v: 96, a: [] },
+                { n: 'The Dark Knight', y: 2008, v: 94, a: [] },
+                { n: 'American Hustle', y: 2013, v: 92, g: 'g1', a: [] },
+                { n: 'Little Women', y: 1994, v: 92, g: 'g1', a: [] },
+                { n: 'The Fighter', y: 2010, v: 91, a: [] },
+                { n: 'Rescue Dawn', y: 2007, v: 90, g: 'g2', a: [] },
+                { n: '3:10 to Yuma', y: 2007, v: 90, g: 'g2', a: [] },
+                { n: 'The Big Short', y: 2015, v: 89, a: [] },
+                { n: 'Howl\'s Moving Castle', y: 2004, v: 87, g: 'g3', a: [] },
+                { n: 'The Dark Knight Rises', y: 2012, v: 87, g: 'g3', a: [] }
+            ],
+            fuera: [
+                { n: 'Batman Begins', r: 11, a: [] },
+                { n: 'The Prestige', r: 12, a: ['i\'m not there', 'no estoy ahi'] }
+            ]
         }
     ];
     // Títulos en español (Latinoamérica/España) y variantes de cada película: se aceptan igual que el original.
@@ -38853,7 +38875,15 @@ function renderizarQueMiro() {
         'North by Northwest': ['Con la muerte en los talones', 'Intriga internacional'],
         'Psycho': ['Psicosis', 'Psicópata'],
         'The 39 Steps': ['Los 39 escalones', 'Los treinta y nueve escalones'],
-        'Notorious': ['Tuyo es mi corazón', 'Encadenados']
+        'Notorious': ['Tuyo es mi corazón', 'Encadenados'],
+        'The Boy and the Heron': ['El niño y la garza', 'El nino y la garza'],
+        'American Hustle': ['La gran estafa americana', 'American Hustle: el gran estafador', 'Escándalo americano'],
+        'Little Women': ['Mujercitas'],
+        'The Fighter': ['El vencedor', 'El luchador'],
+        'Rescue Dawn': ['Rescate al amanecer', 'Rescatando el amanecer'],
+        '3:10 to Yuma': ['El tren de las 3:10', 'Tren de las 3:10 a Yuma', '3:10 a Yuma'],
+        'The Big Short': ['La gran apuesta'],
+        "Howl's Moving Castle": ['El castillo ambulante', 'El increíble castillo vagabundo', 'El castillo vagabundo']
     };
     // Además de lo manual, se suman los demás títulos de la misma película que ya tiene el sitio (ficha + catálogo + alias del juego del póster).
     function t10AliasAutomaticos(it) {
@@ -38907,7 +38937,7 @@ function renderizarQueMiro() {
         sony: { n: 'Sony Pictures', u: T10_W + 'd/d7/Sony_Pictures_logo.svg/330px-Sony_Pictures_logo.svg.png' },
         dreamworks: { n: 'DreamWorks', u: T10_W + 'a/a2/DreamWorks_Pictures.svg/330px-DreamWorks_Pictures.svg.png' },
         illumination: { n: 'Illumination', u: T10_W + 'e/e3/Illumination_Entertainment_logo.svg/330px-Illumination_Entertainment_logo.svg.png' },
-        enlight: { n: 'Enlight Pictures' }, levision: { n: 'Le Vision' }, cfg: { n: 'China Film' }, newmarket: { n: 'Newmarket Films' }, nextwave: { n: 'Next Wave Films' }, gaumont: { n: 'Gaumont British' }, rko: { n: 'RKO Pictures' }, gainsborough: { n: 'Gainsborough Pictures' }, selznick: { n: 'Selznick International' }, mgm: { n: 'MGM' }
+        enlight: { n: 'Enlight Pictures' }, levision: { n: 'Le Vision' }, cfg: { n: 'China Film' }, newmarket: { n: 'Newmarket Films' }, nextwave: { n: 'Next Wave Films' }, gaumont: { n: 'Gaumont British' }, rko: { n: 'RKO Pictures' }, gainsborough: { n: 'Gainsborough Pictures' }, ghibli: { n: 'Studio Ghibli' }, lionsgate: { n: 'Lionsgate' }, selznick: { n: 'Selznick International' }, mgm: { n: 'MGM' }
     };
     const T10_ESTUDIO = {
         'Frozen': 'wda', 'Beauty and the Beast': 'disney', 'Moana 2': 'wda', 'Coco': 'pixar', 'Wicked': 'universal', 'Mufasa: The Lion King': 'disney', 'Moana': 'wda', 'Sing': 'illumination',
@@ -38929,7 +38959,8 @@ function renderizarQueMiro() {
         'The Odyssey': 'universal', 'The Dark Knight': 'wb', 'Memento': 'newmarket', 'Dunkirk': 'wb', 'Insomnia': 'wb',
         'The Dark Knight Rises': 'wb', 'Following': 'nextwave', 'Batman Begins': 'wb',
         'Shadow of a Doubt': 'universal', 'Young and Innocent': 'gaumont', 'Suspicion': 'rko', 'The Lodger': 'gainsborough', 'Rear Window': 'paramount',
-        'Rebecca': 'selznick', 'Strangers on a Train': 'wb', 'The Lady Vanishes': 'gaumont', 'North by Northwest': 'mgm', 'Psycho': 'paramount'
+        'Rebecca': 'selznick', 'Strangers on a Train': 'wb', 'The Lady Vanishes': 'gaumont', 'North by Northwest': 'mgm', 'Psycho': 'paramount',
+        'The Boy and the Heron': 'ghibli', 'American Hustle': 'sony', 'Little Women': 'sony', 'The Fighter': 'paramount', 'Rescue Dawn': 'mgm', '3:10 to Yuma': 'lionsgate', 'The Big Short': 'paramount', "Howl's Moving Castle": 'ghibli'
     };
     T10_LISTAS.forEach(l => l.items.forEach(it => { if (T10_ESTUDIO[it.n]) it.e = T10_ESTUDIO[it.n]; }));
     window.T10_LISTAS = T10_LISTAS;
