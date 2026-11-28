@@ -38836,6 +38836,28 @@ function renderizarQueMiro() {
                 { n: 'Superman (2025)', r: 11, a: ['superman', 'superman 2025'] },
                 { n: 'Batman Returns', r: 12, a: [] }
             ]
+        },
+        {
+            id: 'rdj-rt', grupo: 'Valoraciones', titulo: 'Mejor valoradas de Robert Downey Jr.',
+            sub: 'Sus películas con papel actoral, por Tomatometer de Rotten Tomatoes. Quedan fuera el documental "Sr." (97 %, aparece como él mismo y productor) y los títulos sin estrenar. Las de igual porcentaje están empatadas.',
+            tipo: 'peliculas', fmt: 'pct',
+            fuente: 'Rotten Tomatoes, guía "All Robert Downey Jr. Movies Ranked" (editorial.rottentomatoes.com, publicada el 21/7/2023) contrastada con la ficha de Robert Downey Jr. y las fichas individuales de cada película en rottentomatoes.com (Richard III 96, Short Cuts 95, True Believer 95, Iron Man 94, Baby, It\'s You 94, Zodiac 90; Good Night, and Good Luck. 94 según la ficha de George Clooney; Endgame, Oppenheimer, Homecoming, The Avengers y Civil War coinciden con la ficha del actor), consultadas el 28 de noviembre de 2026. Se reordenó por porcentaje porque el orden de la guía no lo respeta.',
+            items: [
+                { n: 'Richard III', y: 1995, v: 96, a: [] },
+                { n: 'Short Cuts', y: 1993, v: 95, g: 'g1', a: [] },
+                { n: 'True Believer', y: 1989, v: 95, g: 'g1', a: [] },
+                { n: 'Avengers: Endgame', y: 2019, v: 94, g: 'g2', a: [] },
+                { n: 'Iron Man', y: 2008, v: 94, g: 'g2', a: [] },
+                { n: 'Good Night, and Good Luck.', y: 2005, v: 94, g: 'g2', a: ['good night and good luck'] },
+                { n: "Baby, It's You", y: 1983, v: 94, g: 'g2', a: ['baby its you'] },
+                { n: 'Oppenheimer', y: 2023, v: 93, a: [] },
+                { n: 'Spider-Man: Homecoming', y: 2017, v: 92, a: [] },
+                { n: 'The Avengers', y: 2012, v: 91, a: ['marvels the avengers'] }
+            ],
+            fuera: [
+                { n: 'Captain America: Civil War', r: 11, a: [] },
+                { n: 'Zodiac', r: 11, a: [] }
+            ]
         }
     ];
     // Títulos en español (Latinoamérica/España) y variantes de cada película: se aceptan igual que el original.
@@ -38979,7 +39001,10 @@ function renderizarQueMiro() {
         'Superman II': ['Superman II: La aventura continúa', 'Superman 2: la aventura continua', 'Superman II la aventura continua'],
         'Superman (1978)': ['Superman: La película', 'Superman, la película'],
         'The Batman': ['El Batman'],
-        'Batman Returns': ['Batman regresa', 'Batman vuelve', 'Batman: El regreso', 'Batman, el regreso']
+        'Batman Returns': ['Batman regresa', 'Batman vuelve', 'Batman: El regreso', 'Batman, el regreso'],
+        'Richard III': ['Ricardo III'],
+        'Short Cuts': ['Vidas cruzadas'],
+        'Zodiac': ['Zodíaco', 'Zodiaco']
     };
     // Además de lo manual, se suman los demás títulos de la misma película que ya tiene el sitio (ficha + catálogo + alias del juego del póster).
     function t10AliasAutomaticos(it) {
@@ -39061,7 +39086,8 @@ function renderizarQueMiro() {
         'Ben Is Back': 'lionsgate', 'Confessions of a Dangerous Mind': 'miramax', "Charlotte's Web": 'paramount', 'Everyone Says I Love You': 'miramax',
         'Gravity': 'wb', 'Three Kings': 'wb', 'Good Night, and Good Luck.': 'wb', 'Out of Sight': 'universal', 'Fantastic Mr. Fox': 'fox', 'Michael Clayton': 'wb',
         'Up in the Air': 'paramount', 'The Descendants': 'fox', 'Hail, Caesar!': 'universal', 'The Ides of March': 'sony',
-        'Wonder Woman': 'wb', 'Shazam!': 'wb', 'The Suicide Squad': 'wb', 'A History of Violence': 'newline', 'Superman II': 'wb', 'Superman (1978)': 'wb', 'The Batman': 'wb'
+        'Wonder Woman': 'wb', 'Shazam!': 'wb', 'The Suicide Squad': 'wb', 'A History of Violence': 'newline', 'Superman II': 'wb', 'Superman (1978)': 'wb', 'The Batman': 'wb',
+        'Richard III': 'mgm', 'Short Cuts': 'newline', 'True Believer': 'sony', "Baby, It's You": 'paramount'
     };
     T10_LISTAS.forEach(l => l.items.forEach(it => { if (T10_ESTUDIO[it.n]) it.e = T10_ESTUDIO[it.n]; }));
     window.T10_LISTAS = T10_LISTAS;
