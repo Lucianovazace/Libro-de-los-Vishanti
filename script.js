@@ -38665,6 +38665,27 @@ function renderizarQueMiro() {
                 { n: 'The Aviator', r: 11, a: ['el aviador', 'aviator'] },
                 { n: 'Gangs of New York', r: 12, a: ['pandillas de nueva york'] }
             ]
+        },
+        {
+            id: 'marvel-rt', grupo: 'Valoraciones', titulo: 'Mejor valoradas de Marvel Studios (Rotten Tomatoes)',
+            sub: 'Películas del MCU producidas por Marvel Studios (incluye las de Spider-Man coproducidas con Sony), por Tomatometer de Rotten Tomatoes. Las de igual porcentaje están empatadas.', tipo: 'peliculas', fmt: 'pct',
+            fuente: 'Rotten Tomatoes, guía "All 38 Marvel MCU Movies Ranked" (Alex Vo, publicada el 31/7/2026), consultada el 28/11/2026. Puestos 11 a 13 empatados con 90 %.',
+            items: [
+                { n: 'Black Panther', y: 2018, v: 96, a: ['pantera negra'] },
+                { n: 'Avengers: Endgame', y: 2019, v: 94, g: 'g1', a: [] },
+                { n: 'Iron Man', y: 2008, v: 94, g: 'g1', a: ['iron man: el hombre de hierro', 'el hombre de hierro', 'ironman'] },
+                { n: 'Thor: Ragnarok', y: 2017, v: 93, g: 'g2', a: [] },
+                { n: 'Spider-Man: No Way Home', y: 2021, v: 93, g: 'g2', a: [] },
+                { n: 'Spider-Man: Homecoming', y: 2017, v: 92, g: 'g3', a: [] },
+                { n: 'Shang-Chi and the Legend of the Ten Rings', y: 2021, v: 92, g: 'g3', a: [] },
+                { n: 'Spider-Man: Far From Home', y: 2019, v: 91, g: 'g4', a: [] },
+                { n: 'The Avengers', y: 2012, v: 91, g: 'g4', a: [] },
+                { n: 'Guardians of the Galaxy', y: 2014, v: 91, g: 'g4', a: [] }
+            ],
+            fuera: [
+                { n: 'Captain America: Civil War', r: 11, a: [] },
+                { n: 'Captain America: The Winter Soldier', r: 11, a: [] }
+            ]
         }
     ];
     // Títulos en español (Latinoamérica/España) y variantes de cada película: se aceptan igual que el original.
@@ -38731,7 +38752,15 @@ function renderizarQueMiro() {
         'Spider-Man: Brand New Day': ['Spider-Man: Un nuevo día', 'Spider-Man Un nuevo día'],
         'Batman v Superman: Dawn of Justice': ['Batman vs Superman', 'Batman vs Superman: El origen de la justicia', 'Batman v Superman'],
         'Rogue One: A Star Wars Story': ['Rogue One', 'Star Wars: Rogue One'],
-        'Star Wars: The Force Awakens': ['Star Wars: El despertar de la fuerza', 'El despertar de la fuerza']
+        'Star Wars: The Force Awakens': ['Star Wars: El despertar de la fuerza', 'El despertar de la fuerza'],
+        'Black Panther': ['Pantera Negra', 'Black Panther: Pantera Negra'],
+        'Iron Man': ['Iron Man: El hombre de hierro', 'El hombre de hierro', 'Ironman'],
+        'Thor: Ragnarok': ['Thor: Ragnarok', 'Thor Ragnarok', 'Thor: Ragnarök'],
+        'Spider-Man: Homecoming': ['Spider-Man: De regreso a casa', 'Spider-Man: Homecoming', 'De regreso a casa', 'Spiderman homecoming'],
+        'Shang-Chi and the Legend of the Ten Rings': ['Shang-Chi y la leyenda de los Diez Anillos', 'Shang-Chi y la leyenda de los diez anillos', 'Shang-Chi'],
+        'The Avengers': ['Los Vengadores', 'Avengers', 'Marvel\'s The Avengers', 'Vengadores', 'Los Vengadores de Marvel', 'Avengers: Los Vengadores'],
+        'Guardians of the Galaxy': ['Guardianes de la Galaxia', 'Guardianes de la galaxia', 'Guardians of the Galaxy Vol. 1'],
+        'Captain America: The Winter Soldier': ['Capitán América: El soldado del invierno', 'El soldado del invierno', 'Capitán América y el soldado del invierno', 'Winter Soldier']
     };
     // Además de lo manual, se suman los demás títulos de la misma película que ya tiene el sitio (ficha + catálogo + alias del juego del póster).
     function t10AliasAutomaticos(it) {
@@ -38800,7 +38829,9 @@ function renderizarQueMiro() {
         'Saving Private Ryan': 'dreamworks', 'Captain Phillips': 'sony', 'That Thing You Do!': 'fox',
         'One Battle After Another': 'wb', 'Killers of the Flower Moon': 'paramount', 'The Departed': 'wb', "What's Eating Gilbert Grape": 'paramount', 'Django Unchained': 'sony',
         'The Aviator': 'wb', 'Inception': 'wb', 'Once Upon a Time… in Hollywood': 'sony', 'The Revenant': 'fox', 'The Wolf of Wall Street': 'paramount',
-        'The Great Gatsby': 'wb', 'Shutter Island': 'paramount', 'Ne Zha': 'enlight'
+        'The Great Gatsby': 'wb', 'Shutter Island': 'paramount', 'Ne Zha': 'enlight',
+        'Black Panther': 'marvel', 'Iron Man': 'marvel', 'Thor: Ragnarok': 'marvel', 'Spider-Man: Homecoming': 'sony', 'Shang-Chi and the Legend of the Ten Rings': 'marvel',
+        'The Avengers': 'marvel', 'Guardians of the Galaxy': 'marvel'
     };
     T10_LISTAS.forEach(l => l.items.forEach(it => { if (T10_ESTUDIO[it.n]) it.e = T10_ESTUDIO[it.n]; }));
     window.T10_LISTAS = T10_LISTAS;
