@@ -38707,6 +38707,27 @@ function renderizarQueMiro() {
                 { n: 'The Prestige', r: 11, a: [] },
                 { n: 'Interstellar', r: 12, a: [] }
             ]
+        },
+        {
+            id: 'hitchcock-rt', grupo: 'Valoraciones', titulo: 'Mejor valoradas de Alfred Hitchcock',
+            sub: 'Las películas que dirigió Alfred Hitchcock, por Tomatometer de Rotten Tomatoes. Las de igual porcentaje están empatadas.', tipo: 'peliculas', fmt: 'pct',
+            fuente: 'Rotten Tomatoes, guía "51 Alfred Hitchcock Movies, Ranked by Tomatometer" (actualizada el 15/12/2025), consultada el 28/11/2026. Reordenada por porcentaje (la guía no sigue estrictamente los porcentajes: por ejemplo, Young and Innocent, Suspicion y The Lodger con 100 % figuran en los puestos 21-23). Empates: 100 %, 98 % y 97 %; el de 97 % cierra justo en el puesto 10 (el siguiente grupo, con 96 %, queda fuera).',
+            items: [
+                { n: 'Shadow of a Doubt', y: 1943, v: 100, g: 'g1', a: [] },
+                { n: 'Young and Innocent', y: 1937, v: 100, g: 'g1', a: [] },
+                { n: 'Suspicion', y: 1941, v: 100, g: 'g1', a: [] },
+                { n: 'The Lodger', y: 1927, v: 100, g: 'g1', a: [] },
+                { n: 'Rear Window', y: 1954, v: 99, a: [] },
+                { n: 'Rebecca', y: 1940, v: 98, g: 'g2', a: [] },
+                { n: 'Strangers on a Train', y: 1951, v: 98, g: 'g2', a: [] },
+                { n: 'The Lady Vanishes', y: 1938, v: 98, g: 'g2', a: [] },
+                { n: 'North by Northwest', y: 1959, v: 97, g: 'g3', a: [] },
+                { n: 'Psycho', y: 1960, v: 97, g: 'g3', a: [] }
+            ],
+            fuera: [
+                { n: 'The 39 Steps', r: 11, a: [] },
+                { n: 'Notorious', r: 11, a: [] }
+            ]
         }
     ];
     // Títulos en español (Latinoamérica/España) y variantes de cada película: se aceptan igual que el original.
@@ -38790,7 +38811,19 @@ function renderizarQueMiro() {
         'Following': ['Following', 'El seguidor', 'Following (El seguidor)'],
         'Batman Begins': ['Batman inicia', 'Batman comienza', 'Batman: Inicia', 'Batman: Begins'],
         'The Prestige': ['El gran truco', 'Prestigio', 'El truco final'],
-        'Interstellar': ['Interestelar', 'Interstellar']
+        'Interstellar': ['Interestelar', 'Interstellar'],
+        'Shadow of a Doubt': ['La sombra de una duda', 'Sombra de duda'],
+        'Young and Innocent': ['Joven e inocente', 'Inocente y joven', 'Inocencia y juventud'],
+        'Suspicion': ['Sospecha', 'Sospechas'],
+        'The Lodger': ['El inquilino', 'El huésped', 'El enemigo de las rubias'],
+        'Rear Window': ['La ventana indiscreta', 'Ventana indiscreta', 'La ventana trasera'],
+        'Rebecca': ['Rebeca', 'Rebeca, la mujer inolvidable'],
+        'Strangers on a Train': ['Extraños en un tren', 'Pacto siniestro'],
+        'The Lady Vanishes': ['La dama desaparece', 'Alarma en el expreso', 'Una dama desaparece'],
+        'North by Northwest': ['Con la muerte en los talones', 'Intriga internacional'],
+        'Psycho': ['Psicosis', 'Psicópata'],
+        'The 39 Steps': ['Los 39 escalones', 'Los treinta y nueve escalones'],
+        'Notorious': ['Tuyo es mi corazón', 'Encadenados']
     };
     // Además de lo manual, se suman los demás títulos de la misma película que ya tiene el sitio (ficha + catálogo + alias del juego del póster).
     function t10AliasAutomaticos(it) {
@@ -38844,7 +38877,7 @@ function renderizarQueMiro() {
         sony: { n: 'Sony Pictures', u: T10_W + 'd/d7/Sony_Pictures_logo.svg/330px-Sony_Pictures_logo.svg.png' },
         dreamworks: { n: 'DreamWorks', u: T10_W + 'a/a2/DreamWorks_Pictures.svg/330px-DreamWorks_Pictures.svg.png' },
         illumination: { n: 'Illumination', u: T10_W + 'e/e3/Illumination_Entertainment_logo.svg/330px-Illumination_Entertainment_logo.svg.png' },
-        enlight: { n: 'Enlight Pictures' }, levision: { n: 'Le Vision' }, cfg: { n: 'China Film' }, newmarket: { n: 'Newmarket Films' }, nextwave: { n: 'Next Wave Films' }
+        enlight: { n: 'Enlight Pictures' }, levision: { n: 'Le Vision' }, cfg: { n: 'China Film' }, newmarket: { n: 'Newmarket Films' }, nextwave: { n: 'Next Wave Films' }, gaumont: { n: 'Gaumont British' }, rko: { n: 'RKO Pictures' }, gainsborough: { n: 'Gainsborough Pictures' }, selznick: { n: 'Selznick International' }, mgm: { n: 'MGM' }
     };
     const T10_ESTUDIO = {
         'Avengers: Endgame': 'marvel', 'Avatar': 'fox', 'Spider-Man: Brand New Day': 'sony', 'Avatar: The Way of Water': 'fox', 'Titanic': 'fox',
@@ -38863,7 +38896,9 @@ function renderizarQueMiro() {
         'Black Panther': 'marvel', 'Iron Man': 'marvel', 'Thor: Ragnarok': 'marvel', 'Spider-Man: Homecoming': 'sony', 'Shang-Chi and the Legend of the Ten Rings': 'marvel',
         'The Avengers': 'marvel', 'Guardians of the Galaxy': 'marvel',
         'The Odyssey': 'universal', 'The Dark Knight': 'wb', 'Memento': 'newmarket', 'Dunkirk': 'wb', 'Insomnia': 'wb',
-        'The Dark Knight Rises': 'wb', 'Following': 'nextwave', 'Batman Begins': 'wb'
+        'The Dark Knight Rises': 'wb', 'Following': 'nextwave', 'Batman Begins': 'wb',
+        'Shadow of a Doubt': 'universal', 'Young and Innocent': 'gaumont', 'Suspicion': 'rko', 'The Lodger': 'gainsborough', 'Rear Window': 'paramount',
+        'Rebecca': 'selznick', 'Strangers on a Train': 'wb', 'The Lady Vanishes': 'gaumont', 'North by Northwest': 'mgm', 'Psycho': 'paramount'
     };
     T10_LISTAS.forEach(l => l.items.forEach(it => { if (T10_ESTUDIO[it.n]) it.e = T10_ESTUDIO[it.n]; }));
     window.T10_LISTAS = T10_LISTAS;
