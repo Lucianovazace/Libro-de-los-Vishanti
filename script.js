@@ -38921,6 +38921,27 @@ function renderizarQueMiro() {
                 { n: "Moon Man", r: 11, a: ["独行月球", "the lonely moon", "moonman", "moon man 2022"] },
                 { n: "Fantastic Beasts: The Secrets of Dumbledore", r: 12, a: ["animales fantasticos los secretos de dumbledore", "los secretos de dumbledore", "animales fantasticos 3", "secrets of dumbledore"] }
             ]
+        },
+        {
+            id: 'taq-2021', grupo: "Taquilla por año", titulo: "Películas más taquilleras de 2021",
+            sub: "Estrenadas en 2021, por recaudación mundial acumulada.", tipo: 'peliculas',
+            fuente: T10_FUENTE_NUMBERS,
+            items: [
+                { n: "Spider-Man: No Way Home", v: 1921206586, a: ["spiderman no way home", "no way home", "spiderman sin camino a casa", "spider-man sin camino a casa", "sin camino a casa"] },
+                { n: "Hi, Mom", v: 767409308, a: ["hi mom", "你好, 李焕英", "你好李焕英", "ni hao li huan ying", "hola mama", "hello li huanying", "hello, li huanying"] },
+                { n: "No Time to Die", v: 758929771, a: ["sin tiempo para morir", "007 sin tiempo para morir", "james bond sin tiempo para morir", "no time to die 007"] },
+                { n: "The Battle at Lake Changjin", v: 754917908, a: ["la batalla del lago changjin", "batalla del lago changjin", "battle at lake changjin", "changjin", "battle of lake changjin", "the battle of lake changjin"] },
+                { n: "F9: The Fast Saga", v: 720631345, a: ["rapidos y furiosos 9", "fast and furious 9", "fast & furious 9", "f9", "fast 9", "rapidos y furiosos 9 la saga", "f9 la saga"] },
+                { n: "Detective Chinatown 3", v: 699083426, a: ["detective chinatown iii", "tang ren jie tan an 3", "唐人街探案3", "detective chinatown 3 唐人街探案3"] },
+                { n: "Venom: Let There Be Carnage", v: 501546922, a: ["venom habra matanza", "venom 2", "venom let there be carnage", "venom 2 habra matanza", "venom: habra matanza"] },
+                { n: "Godzilla vs. Kong", v: 470116094, a: ["godzilla vs kong", "godzilla contra kong", "godzilla versus kong", "godzilla y kong", "godzilla vs. kong"] },
+                { n: "Shang-Chi and the Legend of the Ten Rings", v: 432233010, a: [] },
+                { n: "Dune", v: 429550066, a: ["duna", "dune 2021", "duna 2021", "dune part one", "dune parte uno", "duna parte uno"] }
+            ],
+            fuera: [
+                { n: "Sing 2", r: 11, a: ["sing 2 ven y canta de nuevo", "sing 2 ven y canta", "sing2", "sing two", "sing 2 sing"] },
+                { n: "Eternals", r: 12, a: ["eternals", "los eternos", "eternos"] }
+            ]
         }
     ];
     // Títulos en español (Latinoamérica/España) y variantes de cada película: se aceptan igual que el original.
@@ -39096,7 +39117,17 @@ function renderizarQueMiro() {
         'The Battle at Lake Changjin II': ['La batalla del lago Changjin II', 'Water Gate Bridge'],
         'Puss in Boots: The Last Wish': ['El gato con botas: El último deseo', 'Gato con botas 2'],
         'Moon Man': ['独行月球', 'Moon Man'],
-        'Fantastic Beasts: The Secrets of Dumbledore': ['Animales fantásticos: Los secretos de Dumbledore', 'Animales fantásticos 3']
+        'Fantastic Beasts: The Secrets of Dumbledore': ['Animales fantásticos: Los secretos de Dumbledore', 'Animales fantásticos 3'],
+        'Hi, Mom': ['Hola, mamá', 'Hi Mom', '你好，李焕英'],
+        'No Time to Die': ['Sin tiempo para morir', '007: Sin tiempo para morir'],
+        'The Battle at Lake Changjin': ['La batalla del lago Changjin', 'Batalla del lago Changjin'],
+        'F9: The Fast Saga': ['Rápidos y Furiosos 9', 'Fast & Furious 9', 'F9'],
+        'Detective Chinatown 3': ['Detective Chinatown 3', '唐人街探案3'],
+        'Venom: Let There Be Carnage': ['Venom: Habrá matanza', 'Venom 2'],
+        'Godzilla vs. Kong': ['Godzilla vs. Kong', 'Godzilla contra Kong', 'Godzilla vs Kong'],
+        'Dune': ['Duna', 'Dune: Parte uno', 'Duna: Parte uno'],
+        'Sing 2': ['Sing 2: ¡Ven y canta de nuevo!', 'Sing 2: Ven y canta de nuevo', 'Sing 2'],
+        'Eternals': ['Eternals', 'Los Eternos']
     };
     // Además de lo manual, se suman los demás títulos de la misma película que ya tiene el sitio (ficha + catálogo + alias del juego del póster).
     function t10AliasAutomaticos(it) {
@@ -39150,7 +39181,7 @@ function renderizarQueMiro() {
         sony: { n: 'Sony Pictures', u: T10_W + 'd/d7/Sony_Pictures_logo.svg/330px-Sony_Pictures_logo.svg.png' },
         dreamworks: { n: 'DreamWorks', u: T10_W + 'a/a2/DreamWorks_Pictures.svg/330px-DreamWorks_Pictures.svg.png' },
         illumination: { n: 'Illumination', u: T10_W + 'e/e3/Illumination_Entertainment_logo.svg/330px-Illumination_Entertainment_logo.svg.png' },
-        enlight: { n: 'Enlight Pictures' }, newline: { n: 'New Line Cinema' }, levision: { n: 'Le Vision' }, cfg: { n: 'China Film' }, newmarket: { n: 'Newmarket Films' }, nextwave: { n: 'Next Wave Films' }, gaumont: { n: 'Gaumont British' }, rko: { n: 'RKO Pictures' }, gainsborough: { n: 'Gainsborough Pictures' }, ghibli: { n: 'Studio Ghibli' }, lionsgate: { n: 'Lionsgate' }, selznick: { n: 'Selznick International' }, mgm: { n: 'MGM' }, hbo: { n: 'HBO Films' }, miramax: { n: 'Miramax' }, aniplex: { n: 'Aniplex' }
+        enlight: { n: 'Enlight Pictures' }, jingxi: { n: 'Beijing Jingxi Culture' }, wanda: { n: 'Wanda Pictures' }, newline: { n: 'New Line Cinema' }, levision: { n: 'Le Vision' }, cfg: { n: 'China Film' }, newmarket: { n: 'Newmarket Films' }, nextwave: { n: 'Next Wave Films' }, gaumont: { n: 'Gaumont British' }, rko: { n: 'RKO Pictures' }, gainsborough: { n: 'Gainsborough Pictures' }, ghibli: { n: 'Studio Ghibli' }, lionsgate: { n: 'Lionsgate' }, selznick: { n: 'Selznick International' }, mgm: { n: 'MGM' }, hbo: { n: 'HBO Films' }, miramax: { n: 'Miramax' }, aniplex: { n: 'Aniplex' }
     };
     const T10_ESTUDIO = {
         'Frozen': 'wda', 'Beauty and the Beast': 'disney', 'Moana 2': 'wda', 'Coco': 'pixar', 'Wicked': 'universal', 'Mufasa: The Lion King': 'disney', 'Moana': 'wda', 'Sing': 'illumination',
@@ -39191,7 +39222,9 @@ function renderizarQueMiro() {
         'Black Panther: Wakanda Forever': 'marvel',
         'Thor: Love and Thunder': 'marvel',
         'The Battle at Lake Changjin II': 'cfg',
-        'Puss in Boots: The Last Wish': 'dreamworks'
+        'Puss in Boots: The Last Wish': 'dreamworks',
+        'Hi, Mom': 'jingxi', 'No Time to Die': 'mgm', 'The Battle at Lake Changjin': 'cfg', 'F9: The Fast Saga': 'universal', 'Detective Chinatown 3': 'wanda',
+        'Venom: Let There Be Carnage': 'sony', 'Godzilla vs. Kong': 'wb', 'Dune': 'wb'
     };
     T10_LISTAS.forEach(l => l.items.forEach(it => { if (T10_ESTUDIO[it.n]) it.e = T10_ESTUDIO[it.n]; }));
     window.T10_LISTAS = T10_LISTAS;
