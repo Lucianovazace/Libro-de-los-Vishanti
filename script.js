@@ -38900,6 +38900,27 @@ function renderizarQueMiro() {
                 { n: "Successor", r: 11, a: ["抓娃娃", "zhua wa wa", "successor 2024"] },
                 { n: "Venom: The Last Dance", r: 12, a: ["venom el ultimo baile", "venom 3", "venom the last dance", "venom ultimo baile"] }
             ]
+        },
+        {
+            id: 'taq-2022', grupo: 'Taquilla', titulo: "Películas más taquilleras de 2022",
+            sub: "Estrenadas en 2022, por recaudación mundial acumulada.", tipo: 'peliculas',
+            fuente: T10_FUENTE_NUMBERS + ' Ranking "2022 Top-Grossing Worldwide Movies" (the-numbers.com/box-office-records/worldwide/all-movies/cumulative/released-in-2022).',
+            items: [
+                { n: "Avatar: The Way of Water", v: 2322902023, a: ["avatar el camino del agua", "el camino del agua", "way of water", "avatar 2"] },
+                { n: "Top Gun: Maverick", v: 1452163362, a: ["top gun maverick", "top gun 2", "top gun: maverick"] },
+                { n: "Jurassic World: Dominion", v: 1004004592, a: ["jurassic world dominion", "jurassic world el dominio", "jurassic world dominio", "el dominio", "jurassic world 3"] },
+                { n: "Doctor Strange in the Multiverse of Madness", v: 955775804, a: ["doctor strange en el multiverso de la locura", "doctor strange multiverso de la locura", "doctor strange 2", "multiverse of madness", "multiverso de la locura"] },
+                { n: "Minions: The Rise of Gru", v: 941962518, a: ["minions el origen de gru", "minions el nacimiento de gru", "minions 2", "rise of gru", "el origen de gru"] },
+                { n: "Black Panther: Wakanda Forever", v: 859208836, a: ["pantera negra wakanda forever", "pantera negra wakanda por siempre", "pantera negra 2", "wakanda forever", "wakanda por siempre"] },
+                { n: "The Batman", v: 772512903, a: ["batman", "el batman", "the batman 2022"] },
+                { n: "Thor: Love and Thunder", v: 760928081, a: ["thor amor y trueno", "amor y trueno", "thor 4", "love and thunder"] },
+                { n: "The Battle at Lake Changjin II", v: 515456809, a: ["la batalla del lago changjin 2", "batalla del lago changjin ii", "battle at lake changjin 2", "water gate bridge", "changjin ii", "changjin 2"] },
+                { n: "Puss in Boots: The Last Wish", v: 486180500, a: ["el gato con botas el ultimo deseo", "gato con botas el ultimo deseo", "el gato con botas 2", "el ultimo deseo", "last wish"] }
+            ],
+            fuera: [
+                { n: "Moon Man", r: 11, a: ["独行月球", "the lonely moon", "moonman", "moon man 2022"] },
+                { n: "Fantastic Beasts: The Secrets of Dumbledore", r: 12, a: ["animales fantasticos los secretos de dumbledore", "los secretos de dumbledore", "animales fantasticos 3", "secrets of dumbledore"] }
+            ]
         }
     ];
     // Títulos en español (Latinoamérica/España) y variantes de cada película: se aceptan igual que el original.
@@ -39065,7 +39086,17 @@ function renderizarQueMiro() {
         'Kung Fu Panda 4': ['Kung Fu Panda 4'],
         'Sonic the Hedgehog 3': ['Sonic 3: La película', 'Sonic 3'],
         'Successor': ['抓娃娃', 'Zhua wa wa'],
-        'Venom: The Last Dance': ['Venom: El último baile', 'Venom 3']
+        'Venom: The Last Dance': ['Venom: El último baile', 'Venom 3'],
+        'Top Gun: Maverick': ['Top Gun: Maverick', 'Top Gun 2'],
+        'Jurassic World: Dominion': ['Jurassic World: Dominio', 'Jurassic World 3'],
+        'Doctor Strange in the Multiverse of Madness': ['Doctor Strange en el multiverso de la locura', 'Doctor Strange 2'],
+        'Minions: The Rise of Gru': ['Minions: El origen de Gru', 'Minions 2'],
+        'Black Panther: Wakanda Forever': ['Pantera Negra: Wakanda por siempre', 'Pantera Negra 2'],
+        'Thor: Love and Thunder': ['Thor: Amor y trueno', 'Thor 4'],
+        'The Battle at Lake Changjin II': ['La batalla del lago Changjin II', 'Water Gate Bridge'],
+        'Puss in Boots: The Last Wish': ['El gato con botas: El último deseo', 'Gato con botas 2'],
+        'Moon Man': ['独行月球', 'Moon Man'],
+        'Fantastic Beasts: The Secrets of Dumbledore': ['Animales fantásticos: Los secretos de Dumbledore', 'Animales fantásticos 3']
     };
     // Además de lo manual, se suman los demás títulos de la misma película que ya tiene el sitio (ficha + catálogo + alias del juego del póster).
     function t10AliasAutomaticos(it) {
@@ -39152,7 +39183,15 @@ function renderizarQueMiro() {
         'Avatar: Fire and Ash': 'fox', 'Lilo & Stitch': 'disney', 'A Minecraft Movie': 'wb', 'Jurassic World Rebirth': 'universal',
         'Demon Slayer: Kimetsu no Yaiba Infinity Castle': 'aniplex', 'How to Train Your Dragon': 'universal', 'F1: The Movie': 'wb', 'Superman': 'wb',
         'Inside Out 2': 'pixar', 'Deadpool & Wolverine': 'marvel', 'Despicable Me 4': 'illumination', 'Dune: Part Two': 'wb',
-        'Godzilla x Kong: The New Empire': 'wb', 'Kung Fu Panda 4': 'dreamworks', 'Sonic the Hedgehog 3': 'paramount'
+        'Godzilla x Kong: The New Empire': 'wb', 'Kung Fu Panda 4': 'dreamworks', 'Sonic the Hedgehog 3': 'paramount',
+        'Top Gun: Maverick': 'paramount',
+        'Jurassic World: Dominion': 'universal',
+        'Doctor Strange in the Multiverse of Madness': 'marvel',
+        'Minions: The Rise of Gru': 'illumination',
+        'Black Panther: Wakanda Forever': 'marvel',
+        'Thor: Love and Thunder': 'marvel',
+        'The Battle at Lake Changjin II': 'cfg',
+        'Puss in Boots: The Last Wish': 'dreamworks'
     };
     T10_LISTAS.forEach(l => l.items.forEach(it => { if (T10_ESTUDIO[it.n]) it.e = T10_ESTUDIO[it.n]; }));
     window.T10_LISTAS = T10_LISTAS;
