@@ -38879,6 +38879,27 @@ function renderizarQueMiro() {
                 { n: "Mission: Impossible – The Final Reckoning", r: 11, a: ["mision imposible sentencia final", "mision imposible la sentencia final", "mission impossible the final reckoning", "mission impossible final reckoning", "the final reckoning"] },
                 { n: "Wicked: For Good", r: 12, a: ["wicked por siempre", "wicked parte 2", "wicked parte dos", "wicked for good", "wicked part two"] }
             ]
+        },
+        {
+            id: 'taq-2024', grupo: 'Taquilla', titulo: "Películas más taquilleras de 2024",
+            sub: "Estrenadas en 2024, por recaudación mundial acumulada.", tipo: 'peliculas',
+            fuente: T10_FUENTE_NUMBERS + ' Fuente específica: ranking mundial de películas estrenadas en 2024 (the-numbers.com/box-office-records/worldwide/all-movies/cumulative/released-in-2024).',
+            items: [
+                { n: "Inside Out 2", v: 1698863816, a: ["intensamente 2", "intensa-mente 2", "del reves 2", "inside out 2"] },
+                { n: "Deadpool & Wolverine", v: 1338073645, a: ["deadpool y wolverine", "deadpool and wolverine", "deadpool 3", "deadpool wolverine"] },
+                { n: "Moana 2", v: 1059242164, a: ["moana 2 un mar de aventuras", "vaiana 2"] },
+                { n: "Despicable Me 4", v: 986718942, a: ["mi villano favorito 4", "gru 4 mi villano favorito", "gru mi villano favorito 4", "despicable me 4"] },
+                { n: "Wicked", v: 758729195, a: ["wicked parte 1", "wicked parte uno", "wicked part one"] },
+                { n: "Mufasa: The Lion King", v: 722631756, a: ["mufasa el rey leon", "mufasa"] },
+                { n: "Dune: Part Two", v: 715206195, a: ["dune parte dos", "dune 2", "dune part two", "duna parte dos", "duna 2"] },
+                { n: "Godzilla x Kong: The New Empire", v: 572505338, a: ["godzilla y kong el nuevo imperio", "godzilla x kong el nuevo imperio", "godzilla vs kong 2", "godzilla x kong", "godzilla y kong"] },
+                { n: "Kung Fu Panda 4", v: 555594079, a: ["kung fu panda 4"] },
+                { n: "Sonic the Hedgehog 3", v: 489615622, a: ["sonic 3 la pelicula", "sonic 3", "sonic the hedgehog 3", "sonic 3 la película"] }
+            ],
+            fuera: [
+                { n: "Successor", r: 11, a: ["抓娃娃", "zhua wa wa", "successor 2024"] },
+                { n: "Venom: The Last Dance", r: 12, a: ["venom el ultimo baile", "venom 3", "venom the last dance", "venom ultimo baile"] }
+            ]
         }
     ];
     // Títulos en español (Latinoamérica/España) y variantes de cada película: se aceptan igual que el original.
@@ -39035,7 +39056,16 @@ function renderizarQueMiro() {
         'F1: The Movie': ['F1: La película', 'F1 La película'],
         'Superman': ['Superman (2025)', 'Superman de James Gunn'],
         'Mission: Impossible – The Final Reckoning': ['Misión: Imposible – Sentencia final', 'Misión imposible: La sentencia final', 'Mission: Impossible - The Final Reckoning'],
-        'Wicked: For Good': ['Wicked: Por siempre', 'Wicked: Parte 2', 'Wicked parte dos']
+        'Wicked: For Good': ['Wicked: Por siempre', 'Wicked: Parte 2', 'Wicked parte dos'],
+        // taq-2024
+        'Deadpool & Wolverine': ['Deadpool y Wolverine', 'Deadpool 3'],
+        'Despicable Me 4': ['Mi villano favorito 4', 'Gru 4: Mi villano favorito'],
+        'Dune: Part Two': ['Dune: Parte Dos', 'Duna: Parte Dos', 'Dune 2'],
+        'Godzilla x Kong: The New Empire': ['Godzilla y Kong: El nuevo imperio', 'Godzilla x Kong: El nuevo imperio'],
+        'Kung Fu Panda 4': ['Kung Fu Panda 4'],
+        'Sonic the Hedgehog 3': ['Sonic 3: La película', 'Sonic 3'],
+        'Successor': ['抓娃娃', 'Zhua wa wa'],
+        'Venom: The Last Dance': ['Venom: El último baile', 'Venom 3']
     };
     // Además de lo manual, se suman los demás títulos de la misma película que ya tiene el sitio (ficha + catálogo + alias del juego del póster).
     function t10AliasAutomaticos(it) {
@@ -39120,7 +39150,9 @@ function renderizarQueMiro() {
         'Wonder Woman': 'wb', 'Shazam!': 'wb', 'The Suicide Squad': 'wb', 'A History of Violence': 'newline', 'Superman II': 'wb', 'Superman (1978)': 'wb', 'The Batman': 'wb',
         'Richard III': 'mgm', 'Short Cuts': 'newline', 'True Believer': 'sony', "Baby, It's You": 'paramount',
         'Avatar: Fire and Ash': 'fox', 'Lilo & Stitch': 'disney', 'A Minecraft Movie': 'wb', 'Jurassic World Rebirth': 'universal',
-        'Demon Slayer: Kimetsu no Yaiba Infinity Castle': 'aniplex', 'How to Train Your Dragon': 'universal', 'F1: The Movie': 'wb', 'Superman': 'wb'
+        'Demon Slayer: Kimetsu no Yaiba Infinity Castle': 'aniplex', 'How to Train Your Dragon': 'universal', 'F1: The Movie': 'wb', 'Superman': 'wb',
+        'Inside Out 2': 'pixar', 'Deadpool & Wolverine': 'marvel', 'Despicable Me 4': 'illumination', 'Dune: Part Two': 'wb',
+        'Godzilla x Kong: The New Empire': 'wb', 'Kung Fu Panda 4': 'dreamworks', 'Sonic the Hedgehog 3': 'paramount'
     };
     T10_LISTAS.forEach(l => l.items.forEach(it => { if (T10_ESTUDIO[it.n]) it.e = T10_ESTUDIO[it.n]; }));
     window.T10_LISTAS = T10_LISTAS;
