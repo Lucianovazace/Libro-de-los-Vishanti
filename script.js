@@ -38728,10 +38728,40 @@ function renderizarQueMiro() {
                 { n: 'The 39 Steps', r: 11, a: [] },
                 { n: 'Notorious', r: 11, a: [] }
             ]
+        },
+        {
+            id: 'musicales-pop', grupo: 'Géneros', titulo: 'Musicales más populares',
+            sub: 'Criterio alternativo: IMDb (índice de popularidad / votos) no se pudo leer, así que se usan los musicales más taquilleros del mundo según The Numbers (recaudación mundial acumulada, sin ajustar por inflación).', tipo: 'peliculas',
+            fuente: 'The Numbers, "Top Musical Worldwide" (the-numbers.com/box-office-records/worldwide/all-movies/genres/musical), consultado el 28/11/2026. Reemplaza al índice de popularidad de IMDb, que estaba bloqueado. La fuente se actualiza todos los días, así que el ranking puede cambiar.',
+            items: [
+                { n: 'Frozen II', y: 2019, v: 1451653316, a: ['frozen 2'] },
+                { n: 'Frozen', y: 2013, v: 1270089468, a: ['frozen el reino del hielo'] },
+                { n: 'Beauty and the Beast', y: 2017, v: 1259761686, a: ['la bella y la bestia', 'bella y bestia'] },
+                { n: 'Moana 2', y: 2024, v: 1059135998, a: ['moana 2 un mar de aventuras', 'vaiana 2'] },
+                { n: 'Coco', y: 2017, v: 796397165, a: [] },
+                { n: 'Wicked', y: 2024, v: 755332716, a: ['wicked parte 1', 'wicked part one'] },
+                { n: 'Mufasa: The Lion King', y: 2024, v: 722626084, a: ['mufasa el rey leon', 'mufasa'] },
+                { n: 'Moana', y: 2016, v: 684654985, a: [] },
+                { n: 'Wonka', y: 2023, v: 634681815, a: [] },
+                { n: 'Sing', y: 2016, v: 631064182, a: ['sing quien puede cantar', 'sing 1'] }
+            ],
+            fuera: [
+                { n: 'Mamma Mia!', r: 11, a: ['mamma mia', 'mama mia'] },
+                { n: 'The Little Mermaid', r: 12, a: ['la sirenita'] }
+            ]
         }
     ];
     // Títulos en español (Latinoamérica/España) y variantes de cada película: se aceptan igual que el original.
     const T10_ES = {
+        'Frozen': ['Frozen: Una aventura congelada', 'Frozen una aventura congelada', 'Frozen el reino del hielo'],
+        'Beauty and the Beast': ['La Bella y la Bestia', 'Bella y la Bestia'],
+        'Moana 2': ['Moana 2: Un mar de aventuras', 'Vaiana 2'],
+        'Coco': ['Coco: Una aventura musical'],
+        'Wicked': ['Wicked: Parte 1', 'Wicked parte uno', 'Wicked Part One'],
+        'Mufasa: The Lion King': ['Mufasa: El Rey León', 'Mufasa el rey leon', 'Mufasa'],
+        'Wonka': ['Wonka: La película'],
+        'Sing': ['Sing: ¡Quién puede cantar!', 'Sing quien puede cantar', 'Sing 1'],
+        'Mamma Mia!': ['Mamma Mia', 'Mamma mía', '¡Mamma mía!'],
         'Avatar: The Way of Water': ['Avatar 2: El camino del agua'],
         'Ne Zha 2': ['Nezha 2', 'Ne Zha 2 El niño demonio'],
         'Zootopia': ['Zootrópolis', 'Zootopia: Una nueva ciudad', 'Zootopia una nueva ciudad'],
@@ -38880,6 +38910,7 @@ function renderizarQueMiro() {
         enlight: { n: 'Enlight Pictures' }, levision: { n: 'Le Vision' }, cfg: { n: 'China Film' }, newmarket: { n: 'Newmarket Films' }, nextwave: { n: 'Next Wave Films' }, gaumont: { n: 'Gaumont British' }, rko: { n: 'RKO Pictures' }, gainsborough: { n: 'Gainsborough Pictures' }, selznick: { n: 'Selznick International' }, mgm: { n: 'MGM' }
     };
     const T10_ESTUDIO = {
+        'Frozen': 'wda', 'Beauty and the Beast': 'disney', 'Moana 2': 'wda', 'Coco': 'pixar', 'Wicked': 'universal', 'Mufasa: The Lion King': 'disney', 'Moana': 'wda', 'Sing': 'illumination',
         'Avengers: Endgame': 'marvel', 'Avatar': 'fox', 'Spider-Man: Brand New Day': 'sony', 'Avatar: The Way of Water': 'fox', 'Titanic': 'fox',
         'Star Wars: The Force Awakens': 'lucasfilm', 'Avengers: Infinity War': 'marvel', 'Ne Zha 2': 'enlight', 'Spider-Man: No Way Home': 'sony', 'Zootopia 2': 'wda',
         'Captain America: Civil War': 'marvel', 'Rogue One: A Star Wars Story': 'lucasfilm', 'Finding Dory': 'pixar', 'Zootopia': 'wda', 'The Jungle Book': 'disney',
