@@ -38984,6 +38984,27 @@ function renderizarQueMiro() {
                 { n: "Ant-Man and the Wasp", r: 11, a: ["ant-man y la avispa", "antman y la avispa", "ant man y la avispa", "ant-man and the wasp", "antman and the wasp", "hombre hormiga y la avispa"] },
                 { n: "Ready Player One", r: 12, a: ["ready player one jugador 1", "jugador numero 1", "jugador n1", "ready player 1"] }
             ]
+        },
+        {
+            id: 'taq-2017', grupo: "Taquilla", titulo: "Películas más taquilleras de 2017",
+            sub: "Estrenadas en 2017, por recaudación mundial acumulada.", tipo: 'peliculas',
+            fuente: T10_FUENTE_NUMBERS + ' Fuente específica: ranking mundial de películas estrenadas en 2017 (the-numbers.com/box-office-records/worldwide/all-movies/cumulative/released-in-2017), consultado el 28 de noviembre de 2026.',
+            items: [
+                { n: "Star Wars: The Last Jedi", y: 2017, v: 1322581071, a: ["star wars los ultimos jedi", "los ultimos jedi", "star wars episodio viii", "star wars episodio 8", "star wars 8", "the last jedi", "last jedi", "star wars ep. viii: the last jedi", "star wars episode viii the last jedi"] },
+                { n: "Beauty and the Beast", y: 2017, v: 1259761686, a: ["la bella y la bestia", "bella y la bestia", "beauty and the beast 2017"] },
+                { n: "The Fate of the Furious", y: 2017, v: 1197690321, a: ["rapidos y furiosos 8", "fast and furious 8", "fast & furious 8", "fate of the furious", "rapidos y furiosos 8 el destino"] },
+                { n: "Despicable Me 3", y: 2017, v: 1035366726, a: ["mi villano favorito 3", "mi villano favorito tres", "gru mi villano favorito 3", "despicable me three"] },
+                { n: "Jumanji: Welcome to the Jungle", y: 2017, v: 961632807, a: ["jumanji bienvenidos a la jungla", "bienvenidos a la jungla", "jumanji welcome to the jungle", "welcome to the jungle", "jumanji 2017"] },
+                { n: "Spider-Man: Homecoming", y: 2017, v: 883830222, a: ["spiderman homecoming", "spider-man de regreso a casa", "spiderman de regreso a casa", "de regreso a casa", "homecoming"] },
+                { n: "Guardians of the Galaxy Vol. 2", y: 2017, v: 869087963, a: ["guardianes de la galaxia vol. 2", "guardianes de la galaxia 2", "guardianes de la galaxia vol 2", "guardians of the galaxy 2", "guardians of the galaxy vol 2", "gotg 2"] },
+                { n: "Thor: Ragnarok", y: 2017, v: 850482778, a: ["thor ragnarok", "thor: ragnarök", "thor 3"] },
+                { n: "Wonder Woman", y: 2017, v: 822963408, a: ["la mujer maravilla", "mujer maravilla", "wonder woman 2017"] },
+                { n: "Coco", y: 2017, v: 796135836, a: ["coco una aventura musical", "coco: una aventura musical"] }
+            ],
+            fuera: [
+                { n: "Pirates of the Caribbean: Dead Men Tell No Tales", r: 11, a: ["piratas del caribe la venganza de salazar", "la venganza de salazar", "piratas del caribe 5", "pirates of the caribbean 5", "dead men tell no tales", "piratas del caribe los muertos no cuentan cuentos"] },
+                { n: "Wolf Warrior 2", r: 12, a: ["wolf warrior ii", "战狼2", "wolf warrior 2 2017", "zhan lang 2"] }
+            ]
         }
     ];
     // Títulos en español (Latinoamérica/España) y variantes de cada película: se aceptan igual que el original.
@@ -39192,7 +39213,14 @@ function renderizarQueMiro() {
         'Mission: Impossible – Fallout': ['Misión: Imposible – Repercusión', 'Misión imposible 6', 'Mission Impossible Fallout'],
         'Fantastic Beasts: The Crimes of Grindelwald': ['Animales fantásticos: Los crímenes de Grindelwald', 'Animales fantásticos 2'],
         'Ant-Man and the Wasp': ['Ant-Man y la Avispa', 'Hombre Hormiga y la Avispa'],
-        'Ready Player One': ['Ready Player One: Comienza el juego', 'Ready Player One', 'Jugador N.º 1']
+        'Ready Player One': ['Ready Player One: Comienza el juego', 'Ready Player One', 'Jugador N.º 1'],
+        'Star Wars: The Last Jedi': ['Star Wars: Los últimos Jedi', 'Los últimos Jedi', 'Star Wars Episodio VIII', 'Star Wars 8'],
+        'The Fate of the Furious': ['Rápidos y Furiosos 8', 'Fast & Furious 8', 'Fast and Furious 8'],
+        'Despicable Me 3': ['Mi villano favorito 3', 'Gru: Mi villano favorito 3'],
+        'Jumanji: Welcome to the Jungle': ['Jumanji: Bienvenidos a la jungla', 'Bienvenidos a la jungla'],
+        'Guardians of the Galaxy Vol. 2': ['Guardianes de la Galaxia Vol. 2', 'Guardianes de la Galaxia 2'],
+        'Pirates of the Caribbean: Dead Men Tell No Tales': ['Piratas del Caribe: La venganza de Salazar', 'La venganza de Salazar', 'Piratas del Caribe 5'],
+        'Wolf Warrior 2': ['Wolf Warrior II', 'Lobo guerrero 2']
     };
     // Además de lo manual, se suman los demás títulos de la misma película que ya tiene el sitio (ficha + catálogo + alias del juego del póster).
     function t10AliasAutomaticos(it) {
@@ -39293,7 +39321,8 @@ function renderizarQueMiro() {
         'Demon Slayer: Kimetsu no Yaiba The Movie Mugen Train': 'aniplex', 'Bad Boys for Life': 'sony', 'Tenet': 'wb', 'My People, My Homeland': 'cfg',
         'Sonic the Hedgehog': 'paramount', 'Dolittle': 'universal', 'Legend of Deification': 'enlight', 'The Croods: A New Age': 'dreamworks',
         'Jurassic World: Fallen Kingdom': 'universal', 'Incredibles 2': 'pixar', 'Aquaman': 'wb', 'Bohemian Rhapsody': 'fox', 'Venom': 'sony', 'Deadpool 2': 'fox',
-        'Mission: Impossible – Fallout': 'paramount', 'Fantastic Beasts: The Crimes of Grindelwald': 'wb'
+        'Mission: Impossible – Fallout': 'paramount', 'Fantastic Beasts: The Crimes of Grindelwald': 'wb',
+        'Star Wars: The Last Jedi': 'lucasfilm', 'The Fate of the Furious': 'universal', 'Despicable Me 3': 'illumination', 'Jumanji: Welcome to the Jungle': 'sony', 'Guardians of the Galaxy Vol. 2': 'marvel'
     };
     T10_LISTAS.forEach(l => l.items.forEach(it => { if (T10_ESTUDIO[it.n]) it.e = T10_ESTUDIO[it.n]; }));
     window.T10_LISTAS = T10_LISTAS;
