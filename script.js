@@ -39005,6 +39005,27 @@ function renderizarQueMiro() {
                 { n: "Pirates of the Caribbean: Dead Men Tell No Tales", r: 11, a: ["piratas del caribe la venganza de salazar", "la venganza de salazar", "piratas del caribe 5", "pirates of the caribbean 5", "dead men tell no tales", "piratas del caribe los muertos no cuentan cuentos"] },
                 { n: "Wolf Warrior 2", r: 12, a: ["wolf warrior ii", "战狼2", "wolf warrior 2 2017", "zhan lang 2"] }
             ]
+        },
+        {
+            id: 'taq-2015', grupo: 'Taquilla', titulo: "Películas más taquilleras de 2015",
+            sub: "Estrenadas en 2015, por recaudación mundial acumulada.", tipo: 'peliculas',
+            fuente: T10_FUENTE_NUMBERS + ' Ranking "Top 2015 Worldwide" (the-numbers.com/box-office-records/worldwide/all-movies/cumulative/released-in-2015).',
+            items: [
+                { n: 'Star Wars: The Force Awakens', y: 2015, v: 2056046835, a: ['star wars el despertar de la fuerza', 'el despertar de la fuerza', 'the force awakens', 'force awakens', 'star wars episodio vii', 'star wars episodio 7', 'star wars 7'] },
+                { n: 'Jurassic World', y: 2015, v: 1671063641, a: ['jurassic world mundo jurasico', 'mundo jurasico'] },
+                { n: 'Furious 7', y: 2015, v: 1510065395, a: ['rapidos y furiosos 7', 'fast and furious 7', 'fast furious 7', 'furious seven'] },
+                { n: 'Avengers: Age of Ultron', y: 2015, v: 1395316979, a: ['vengadores la era de ultron', 'los vengadores la era de ultron', 'la era de ultron', 'age of ultron', 'avengers 2'] },
+                { n: 'Minions', y: 2015, v: 1157271759, a: ['los minions', 'minions la pelicula'] },
+                { n: 'Spectre', y: 2015, v: 879077344, a: ['007 spectre', 'james bond spectre', 'spectre 007'] },
+                { n: 'Inside Out', y: 2015, v: 858752226, a: ['intensamente', 'intensa-mente', 'del reves', 'intensamente 1'] },
+                { n: 'Mission: Impossible - Rogue Nation', y: 2015, v: 688858992, a: ['mision imposible nacion secreta', 'nacion secreta', 'mission impossible rogue nation', 'rogue nation', 'mision imposible 5', 'mission impossible 5'] },
+                { n: 'The Martian', y: 2015, v: 653609107, a: ['mision rescate', 'marte', 'el marciano', 'martian'] },
+                { n: 'The Hunger Games: Mockingjay - Part 2', y: 2015, v: 650534509, a: ['los juegos del hambre sinsajo parte 2', 'sinsajo parte 2', 'mockingjay part 2', 'hunger games mockingjay part 2', 'los juegos del hambre 4'] }
+            ],
+            fuera: [
+                { n: 'Fifty Shades of Grey', r: 11, a: ['cincuenta sombras de grey', '50 sombras de grey', 'fifty shades'] },
+                { n: 'Cinderella', r: 12, a: ['la cenicienta', 'cenicienta', 'cenicienta 2015'] }
+            ]
         }
     ];
     // Títulos en español (Latinoamérica/España) y variantes de cada película: se aceptan igual que el original.
@@ -39220,7 +39241,18 @@ function renderizarQueMiro() {
         'Jumanji: Welcome to the Jungle': ['Jumanji: Bienvenidos a la jungla', 'Bienvenidos a la jungla'],
         'Guardians of the Galaxy Vol. 2': ['Guardianes de la Galaxia Vol. 2', 'Guardianes de la Galaxia 2'],
         'Pirates of the Caribbean: Dead Men Tell No Tales': ['Piratas del Caribe: La venganza de Salazar', 'La venganza de Salazar', 'Piratas del Caribe 5'],
-        'Wolf Warrior 2': ['Wolf Warrior II', 'Lobo guerrero 2']
+        'Wolf Warrior 2': ['Wolf Warrior II', 'Lobo guerrero 2'],
+        'Jurassic World': ['Jurassic World: Mundo jurásico', 'Mundo jurásico', 'Jurassic World mundo jurasico'],
+        'Furious 7': ['Rápidos y Furiosos 7', 'Fast & Furious 7', 'Fast and Furious 7', 'Furious Seven', 'Rápidos y furiosos siete'],
+        'Avengers: Age of Ultron': ['Los Vengadores: La era de Ultrón', 'Vengadores: La era de Ultrón', 'Avengers: La era de Ultrón', 'La era de Ultrón', 'Avengers 2', 'Age of Ultron'],
+        'Minions': ['Los Minions', 'Minions: La película', 'Minions la pelicula'],
+        'Spectre': ['007 Spectre', 'James Bond: Spectre', 'Spectre 007', '007: Spectre'],
+        'Inside Out': ['Intensamente', 'Intensa-Mente', 'Del revés', 'Intensamente 1'],
+        'Mission: Impossible - Rogue Nation': ['Misión: Imposible - Nación secreta', 'Misión Imposible: Nación secreta', 'Mision imposible nacion secreta', 'Nación secreta', 'Mission Impossible 5', 'Rogue Nation'],
+        'The Martian': ['Misión rescate', 'Marte (The Martian)', 'Mision rescate', 'Marte', 'El marciano'],
+        'The Hunger Games: Mockingjay - Part 2': ['Los juegos del hambre: Sinsajo - Parte 2', 'Los juegos del hambre Sinsajo parte 2', 'Los juegos del hambre: Sinsajo Parte 2', 'Sinsajo parte 2', 'Mockingjay Part 2', 'The Hunger Games Mockingjay Part 2', 'Los juegos del hambre 4'],
+        'Fifty Shades of Grey': ['Cincuenta sombras de Grey', '50 sombras de Grey', 'Cincuenta sombras de Grey 1', 'Fifty Shades'],
+        'Cinderella': ['La Cenicienta', 'Cenicienta', 'Cenicienta 2015', 'La Cenicienta 2015'],
     };
     // Además de lo manual, se suman los demás títulos de la misma película que ya tiene el sitio (ficha + catálogo + alias del juego del póster).
     function t10AliasAutomaticos(it) {
@@ -39322,7 +39354,8 @@ function renderizarQueMiro() {
         'Sonic the Hedgehog': 'paramount', 'Dolittle': 'universal', 'Legend of Deification': 'enlight', 'The Croods: A New Age': 'dreamworks',
         'Jurassic World: Fallen Kingdom': 'universal', 'Incredibles 2': 'pixar', 'Aquaman': 'wb', 'Bohemian Rhapsody': 'fox', 'Venom': 'sony', 'Deadpool 2': 'fox',
         'Mission: Impossible – Fallout': 'paramount', 'Fantastic Beasts: The Crimes of Grindelwald': 'wb',
-        'Star Wars: The Last Jedi': 'lucasfilm', 'The Fate of the Furious': 'universal', 'Despicable Me 3': 'illumination', 'Jumanji: Welcome to the Jungle': 'sony', 'Guardians of the Galaxy Vol. 2': 'marvel'
+        'Star Wars: The Last Jedi': 'lucasfilm', 'The Fate of the Furious': 'universal', 'Despicable Me 3': 'illumination', 'Jumanji: Welcome to the Jungle': 'sony', 'Guardians of the Galaxy Vol. 2': 'marvel',
+        'Jurassic World': 'universal', 'Furious 7': 'universal', 'Avengers: Age of Ultron': 'marvel', 'Minions': 'illumination', 'Spectre': 'sony', 'Inside Out': 'pixar', 'Mission: Impossible - Rogue Nation': 'paramount', 'The Martian': 'fox', 'The Hunger Games: Mockingjay - Part 2': 'lionsgate',
     };
     T10_LISTAS.forEach(l => l.items.forEach(it => { if (T10_ESTUDIO[it.n]) it.e = T10_ESTUDIO[it.n]; }));
     window.T10_LISTAS = T10_LISTAS;
