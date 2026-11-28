@@ -38792,6 +38792,28 @@ function renderizarQueMiro() {
                 { n: "Mystic Pizza", r: 11, a: ["mystic pizza"] },
                 { n: "Michael Collins", r: 12, a: ["michael collins"] }
             ]
+        },
+        {
+            id: 'clooney-rt', grupo: 'Valoraciones', titulo: 'Mejor valoradas de George Clooney',
+            sub: 'Sus películas con papel actoral, por Tomatometer de Rotten Tomatoes (incluye el papel de voz en Fantastic Mr. Fox). Quedan fuera las producciones de televisión o emisiones en vivo (como Fail Safe, 2000) y las apariciones como él mismo en documentales. Las de igual porcentaje están empatadas.',
+            tipo: 'peliculas', fmt: 'pct',
+            fuente: 'Rotten Tomatoes, guía "All George Clooney Movies Ranked by Tomatometer" (editorial.rottentomatoes.com, actualizada el 31/3/2023) contrastada con la ficha de George Clooney y las fichas de cada película en rottentomatoes.com, consultadas el 28 de noviembre de 2026. Se reordenó por porcentaje porque el orden de la guía no lo respeta. Incluye un papel de voz (Fantastic Mr. Fox). Se excluyó Fail Safe (2000), producción de televisión de Warner Bros. Television con solo 5 críticas (100 %). Empate: 94 % (Three Kings, Good Night, and Good Luck. y Out of Sight). Los porcentajes pueden cambiar con el tiempo.',
+            items: [
+                { n: 'Gravity', y: 2013, v: 96, a: [] },
+                { n: 'Three Kings', y: 1999, v: 94, g: 'g1', a: [] },
+                { n: 'Good Night, and Good Luck.', y: 2005, v: 94, g: 'g1', a: ['good night and good luck'] },
+                { n: 'Out of Sight', y: 1998, v: 94, g: 'g1', a: [] },
+                { n: 'Fantastic Mr. Fox', y: 2009, v: 93, a: ['fantastic mr fox'] },
+                { n: 'Michael Clayton', y: 2007, v: 91, a: [] },
+                { n: 'Up in the Air', y: 2009, v: 90, a: [] },
+                { n: 'The Descendants', y: 2011, v: 87, a: [] },
+                { n: 'Hail, Caesar!', y: 2016, v: 86, a: ['hail caesar'] },
+                { n: 'The Ides of March', y: 2011, v: 84, a: ['ides of march'] }
+            ],
+            fuera: [
+                { n: "Ocean's Eleven", r: 11, a: [] },
+                { n: 'The Thin Red Line', r: 12, a: [] }
+            ]
         }
     ];
     // Títulos en español (Latinoamérica/España) y variantes de cada película: se aceptan igual que el original.
@@ -38916,7 +38938,18 @@ function renderizarQueMiro() {
         "Charlotte's Web": ['La telaraña de Carlota', 'Telaraña de Carlota'],
         'Everyone Says I Love You': ['Todos dicen te quiero', 'Todos dicen I love you'],
         'Mystic Pizza': ['Mystic Pizza'],
-        'Michael Collins': ['Michael Collins']
+        'Michael Collins': ['Michael Collins'],
+        'Gravity': ['Gravedad'],
+        'Three Kings': ['Tres reyes', 'Los tres reyes', 'Three Kings: Tres reyes'],
+        'Good Night, and Good Luck.': ['Buenas noches, y buena suerte', 'Buenas noches y buena suerte', 'Good Night and Good Luck'],
+        'Out of Sight': ['Un romance muy peligroso', 'Fuera de vista', 'Out of sight un romance muy peligroso'],
+        'Fantastic Mr. Fox': ['El fantástico Sr. Zorro', 'El fantastico Sr Zorro', 'El fantástico señor Zorro', 'El fantastico senor zorro', 'El fantástico Mr. Fox', 'Fantástico Sr. Zorro'],
+        'Michael Clayton': ['Michael Clayton'],
+        'Up in the Air': ['Amor sin escalas', 'Up in the air amor sin escalas', 'Amor sin escala'],
+        'The Descendants': ['Los descendientes', 'Descendientes'],
+        'Hail, Caesar!': ['¡Salve, César!', 'Salve, César', 'Salve Cesar', '¡Ave, César!', 'Ave Cesar'],
+        'The Ides of March': ['Los idus de marzo', 'Idus de marzo', 'Los idus de marzo: Ides of March'],
+        'The Thin Red Line': ['La delgada línea roja', 'La delgada linea roja', 'Delgada línea roja', 'Thin red line']
     };
     // Además de lo manual, se suman los demás títulos de la misma película que ya tiene el sitio (ficha + catálogo + alias del juego del póster).
     function t10AliasAutomaticos(it) {
@@ -38995,7 +39028,9 @@ function renderizarQueMiro() {
         'Rebecca': 'selznick', 'Strangers on a Train': 'wb', 'The Lady Vanishes': 'gaumont', 'North by Northwest': 'mgm', 'Psycho': 'paramount',
         'The Boy and the Heron': 'ghibli', 'American Hustle': 'sony', 'Little Women': 'sony', 'The Fighter': 'paramount', 'Rescue Dawn': 'mgm', '3:10 to Yuma': 'lionsgate', 'The Big Short': 'paramount', "Howl's Moving Castle": 'ghibli',
         'The Normal Heart': 'hbo', 'Erin Brockovich': 'universal', 'Wonder': 'lionsgate', 'Notting Hill': 'universal', "Ocean's Eleven": 'wb', "Charlie Wilson's War": 'universal',
-        'Ben Is Back': 'lionsgate', 'Confessions of a Dangerous Mind': 'miramax', "Charlotte's Web": 'paramount', 'Everyone Says I Love You': 'miramax'
+        'Ben Is Back': 'lionsgate', 'Confessions of a Dangerous Mind': 'miramax', "Charlotte's Web": 'paramount', 'Everyone Says I Love You': 'miramax',
+        'Gravity': 'wb', 'Three Kings': 'wb', 'Good Night, and Good Luck.': 'wb', 'Out of Sight': 'universal', 'Fantastic Mr. Fox': 'fox', 'Michael Clayton': 'wb',
+        'Up in the Air': 'paramount', 'The Descendants': 'fox', 'Hail, Caesar!': 'universal', 'The Ides of March': 'sony'
     };
     T10_LISTAS.forEach(l => l.items.forEach(it => { if (T10_ESTUDIO[it.n]) it.e = T10_ESTUDIO[it.n]; }));
     window.T10_LISTAS = T10_LISTAS;
