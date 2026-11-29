@@ -39069,6 +39069,27 @@ function renderizarQueMiro() {
                 { n: 'Interstellar', r: 11, a: ['interestelar'] },
                 { n: 'How to Train Your Dragon 2', r: 12, a: ['como entrenar a tu dragon 2', 'httyd 2'] }
             ]
+        },
+        {
+            id: 'oscar-2010s', grupo: 'Premios', titulo: "Ganadoras del Oscar a Mejor Película, década de 2010",
+            sub: "Las diez ganadoras del Oscar a Mejor Película estrenadas entre 2010 y 2019 (premios entregados en 2011-2020). No hay un ranking numérico: la lista va por año de estreno, de la más antigua (puesto 1) a la más reciente (puesto 10), y el dato de cada fila es el año de la película. Fuera quedan las dos ganadoras anteriores (estrenos de 2009 y 2008).", tipo: 'peliculas', fmt: 'anio',
+            fuente: 'ABC7, "Oscar best picture winners list" (abc7.com/post/oscar-best-picture-winners-list-heres-every-movie-win/15874643/), versión de marzo de 2026, consultada el 29/11/2026: indica el año de estreno de cada ganadora. Orden de ganadoras contrastado con The Hollywood Reporter, "Best Picture Oscar Winners of the 2010s", y MovieWeb (2023). Wikipedia no pudo leerse en esta corrida.',
+            items: [
+                { n: "The King's Speech", y: 2010, v: 2010, a: ['el discurso del rey', 'discurso del rey', 'kings speech'] },
+                { n: 'The Artist', y: 2011, v: 2011, a: ['el artista', 'artista'] },
+                { n: 'Argo', y: 2012, v: 2012, a: ['argo'] },
+                { n: '12 Years a Slave', y: 2013, v: 2013, a: ['12 años de esclavitud', 'doce años de esclavitud', 'twelve years a slave'] },
+                { n: 'Birdman', y: 2014, v: 2014, a: ['birdman o la inesperada virtud de la ignorancia', 'birdman or the unexpected virtue of ignorance', 'la inesperada virtud de la ignorancia'] },
+                { n: 'Spotlight', y: 2015, v: 2015, a: ['spotlight en primera plana', 'en primera plana'] },
+                { n: 'Moonlight', y: 2016, v: 2016, a: ['moonlight sob la luz de la luna', 'moonlight bajo la luz de la luna', 'luz de luna'] },
+                { n: 'The Shape of Water', y: 2017, v: 2017, a: ['la forma del agua', 'forma del agua', 'shape of water'] },
+                { n: 'Green Book', y: 2018, v: 2018, a: ['green book una amistad sin fronteras', 'una amistad sin fronteras', 'libro verde'] },
+                { n: 'Parasite', y: 2019, v: 2019, a: ['parasitos', 'parásitos', 'gisaengchung'] }
+            ],
+            fuera: [
+                { n: 'The Hurt Locker', r: 11, a: ['en tierra hostil', 'tierra hostil'] },
+                { n: 'Slumdog Millionaire', r: 12, a: ['quien quiere ser millonario', 'slumdog millonario', 'millonario slumdog'] }
+            ]
         }
     ];
     // Títulos en español (Latinoamérica/España) y variantes de cada película: se aceptan igual que el original.
@@ -39315,6 +39336,10 @@ function renderizarQueMiro() {
         'Dawn of the Planet of the Apes': ['El planeta de los simios: Confrontación', 'Amanecer del planeta de los simios'],
         'The Amazing Spider-Man 2': ['El sorprendente Hombre Araña 2', 'El asombroso Hombre Araña 2'],
         'Big Hero 6': ['Big Hero 6', 'Grandes héroes'],
+        "The King's Speech": ['El discurso del rey'], 'The Artist': ['El artista'], 'Argo': ['Argo'], '12 Years a Slave': ['12 años de esclavitud', 'Doce años de esclavitud'],
+        'Birdman': ['Birdman o (La inesperada virtud de la ignorancia)', 'Birdman'], 'Spotlight': ['Spotlight: En primera plana', 'Spotlight'], 'Moonlight': ['Moonlight: Sob la luz de la luna', 'Moonlight: Bajo la luz de la luna'],
+        'The Shape of Water': ['La forma del agua'], 'Green Book': ['Green Book: Una amistad sin fronteras', 'Green Book'], 'Parasite': ['Parásitos', 'Parasite'],
+        'The Hurt Locker': ['En tierra hostil'], 'Slumdog Millionaire': ['¿Quién quiere ser millonario?', 'Slumdog Millionaire'],
     };
     // Además de lo manual, se suman los demás títulos de la misma película que ya tiene el sitio (ficha + catálogo + alias del juego del póster).
     function t10AliasAutomaticos(it) {
@@ -39368,7 +39393,7 @@ function renderizarQueMiro() {
         sony: { n: 'Sony Pictures', u: T10_W + 'd/d7/Sony_Pictures_logo.svg/330px-Sony_Pictures_logo.svg.png' },
         dreamworks: { n: 'DreamWorks', u: T10_W + 'a/a2/DreamWorks_Pictures.svg/330px-DreamWorks_Pictures.svg.png' },
         illumination: { n: 'Illumination', u: T10_W + 'e/e3/Illumination_Entertainment_logo.svg/330px-Illumination_Entertainment_logo.svg.png' },
-        enlight: { n: 'Enlight Pictures' }, jingxi: { n: 'Beijing Jingxi Culture' }, wanda: { n: 'Wanda Pictures' }, newline: { n: 'New Line Cinema' }, levision: { n: 'Le Vision' }, cfg: { n: 'China Film' }, newmarket: { n: 'Newmarket Films' }, nextwave: { n: 'Next Wave Films' }, gaumont: { n: 'Gaumont British' }, rko: { n: 'RKO Pictures' }, gainsborough: { n: 'Gainsborough Pictures' }, ghibli: { n: 'Studio Ghibli' }, lionsgate: { n: 'Lionsgate' }, selznick: { n: 'Selznick International' }, mgm: { n: 'MGM' }, hbo: { n: 'HBO Films' }, miramax: { n: 'Miramax' }, aniplex: { n: 'Aniplex' }
+        enlight: { n: 'Enlight Pictures' }, jingxi: { n: 'Beijing Jingxi Culture' }, wanda: { n: 'Wanda Pictures' }, newline: { n: 'New Line Cinema' }, levision: { n: 'Le Vision' }, cfg: { n: 'China Film' }, newmarket: { n: 'Newmarket Films' }, nextwave: { n: 'Next Wave Films' }, gaumont: { n: 'Gaumont British' }, rko: { n: 'RKO Pictures' }, gainsborough: { n: 'Gainsborough Pictures' }, ghibli: { n: 'Studio Ghibli' }, lionsgate: { n: 'Lionsgate' }, selznick: { n: 'Selznick International' }, mgm: { n: 'MGM' }, hbo: { n: 'HBO Films' }, miramax: { n: 'Miramax' }, aniplex: { n: 'Aniplex' }, twc: { n: 'The Weinstein Company' }, a24: { n: 'A24' }, neon: { n: 'Neon' }, openroad: { n: 'Open Road Films' }
     };
     const T10_ESTUDIO = {
         'Frozen': 'wda', 'Beauty and the Beast': 'disney', 'Moana 2': 'wda', 'Coco': 'pixar', 'Wicked': 'universal', 'Mufasa: The Lion King': 'disney', 'Moana': 'wda', 'Sing': 'illumination',
@@ -39420,14 +39445,14 @@ function renderizarQueMiro() {
         'Jurassic World': 'universal', 'Furious 7': 'universal', 'Avengers: Age of Ultron': 'marvel', 'Minions': 'illumination', 'Spectre': 'sony', 'Inside Out': 'pixar', 'Mission: Impossible - Rogue Nation': 'paramount', 'The Martian': 'fox', 'The Hunger Games: Mockingjay - Part 2': 'lionsgate',
         'How to Train Your Dragon (2010)': 'dreamworks', 'The Wild Robot': 'dreamworks', 'Chicken Run': 'dreamworks', 'Wallace & Gromit: The Curse of the Were-Rabbit': 'dreamworks',
         'Forgotten Island': 'dreamworks', 'How to Train Your Dragon 2': 'dreamworks', 'Antz': 'dreamworks', 'Orion and the Dark': 'dreamworks', 'How to Train Your Dragon: The Hidden World': 'dreamworks',
-        'Transformers: Age of Extinction': 'paramount', 'The Hobbit: The Battle of the Five Armies': 'wb', 'The Hunger Games: Mockingjay - Part 1': 'lionsgate', 'Maleficent': 'disney', 'X-Men: Days of Future Past': 'fox', 'Captain America: The Winter Soldier': 'marvel', 'Dawn of the Planet of the Apes': 'fox', 'The Amazing Spider-Man 2': 'sony', 'Big Hero 6': 'wda',
+        'Transformers: Age of Extinction': 'paramount', 'The Hobbit: The Battle of the Five Armies': 'wb', 'The Hunger Games: Mockingjay - Part 1': 'lionsgate', 'Maleficent': 'disney', 'X-Men: Days of Future Past': 'fox', 'Captain America: The Winter Soldier': 'marvel', 'Dawn of the Planet of the Apes': 'fox', 'The Amazing Spider-Man 2': 'sony', 'Big Hero 6': 'wda', "The King's Speech": 'twc', 'The Artist': 'twc', 'Argo': 'wb', '12 Years a Slave': 'fox', 'Birdman': 'fox', 'Spotlight': 'openroad', 'Moonlight': 'a24', 'The Shape of Water': 'fox', 'Green Book': 'universal', 'Parasite': 'neon',
     };
     T10_LISTAS.forEach(l => l.items.forEach(it => { if (T10_ESTUDIO[it.n]) it.e = T10_ESTUDIO[it.n]; }));
     window.T10_LISTAS = T10_LISTAS;
     const MAX_ERRORES = 5;
     const $ = id => document.getElementById(id);
     const norm = s => String(s).toLowerCase().normalize('NFD').replace(/[̀-ͯ]/g, '').replace(/[^a-z0-9]/g, '');
-    const fmtV = (v, f) => f === 'pct' ? v + '%' : v >= 1e9 ? 'US$ ' + (v / 1e9).toFixed(2).replace('.', ',') + ' mil M' : 'US$ ' + Math.round(v / 1e6).toLocaleString('es-AR') + ' M';
+    const fmtV = (v, f) => f === 'anio' ? String(v) : f === 'pct' ? v + '%' : v >= 1e9 ? 'US$ ' + (v / 1e9).toFixed(2).replace('.', ',') + ' mil M' : 'US$ ' + Math.round(v / 1e6).toLocaleString('es-AR') + ' M';
     let lista = null, estado = null;
 
     function distancia(a, b) {
