@@ -39026,6 +39026,28 @@ function renderizarQueMiro() {
                 { n: 'Fifty Shades of Grey', r: 11, a: ['cincuenta sombras de grey', '50 sombras de grey', 'fifty shades'] },
                 { n: 'Cinderella', r: 12, a: ['la cenicienta', 'cenicienta', 'cenicienta 2015'] }
             ]
+        },
+        {
+            id: 'dreamworks-anim-rt', grupo: 'Valoraciones', titulo: "Mejor valoradas de DreamWorks Animation",
+            sub: "Largometrajes de DreamWorks Animation por Tomatometer de Rotten Tomatoes. Las de igual porcentaje están empatadas. La primera es la película animada de 2010 (no el remake de 2025).",
+            tipo: 'peliculas', fmt: 'pct',
+            fuente: 'Rotten Tomatoes, guía "All DreamWorks Animation Movies Ranked by Tomatometer" (editorial.rottentomatoes.com/guide/all-dreamworks-animation-movies-ranked, publicada el 25/9/2026), consultada el 29/11/2026. Los puestos 11 y 12 (Shrek 2 y Shrek, 89%) están empatados entre sí, por debajo del 90% del puesto 10.',
+            items: [
+                { n: 'How to Train Your Dragon (2010)', v: 99, a: ['how to train your dragon', 'como entrenar a tu dragon', 'httyd', 'como entrenar a tu dragon 1'] },
+                { n: 'The Wild Robot', y: 2024, v: 97, g: 'g1', a: ['robot salvaje', 'robot salvaje la pelicula', 'wild robot', 'el robot salvaje'] },
+                { n: 'Chicken Run', y: 2000, v: 97, g: 'g1', a: ['evasion en la granja', 'chicken run evasion en la granja', 'fuga de gallina', 'chicken run 1'] },
+                { n: 'Puss in Boots: The Last Wish', y: 2022, v: 95, g: 'g2', a: ['el gato con botas el ultimo deseo', 'gato con botas el ultimo deseo', 'el gato con botas 2', 'el ultimo deseo', 'last wish'] },
+                { n: 'Wallace & Gromit: The Curse of the Were-Rabbit', y: 2005, v: 95, g: 'g2', a: ['wallace y gromit la maldicion de las verduras', 'la maldicion de las verduras', 'wallace and gromit the curse of the were-rabbit', 'wallace and gromit', 'wallace y gromit', 'curse of the were-rabbit'] },
+                { n: 'Forgotten Island', y: 2026, v: 94, a: ['la isla olvidada', 'isla olvidada'] },
+                { n: 'How to Train Your Dragon 2', y: 2014, v: 92, g: 'g3', a: ['como entrenar a tu dragon 2', 'httyd 2'] },
+                { n: 'Antz', y: 1998, v: 92, g: 'g3', a: ['hormigaz', 'z la hormiga', 'antz hormigaz'] },
+                { n: 'Orion and the Dark', y: 2024, v: 91, a: ['orion y la oscuridad', 'orion y la noche', 'orion and dark'] },
+                { n: 'How to Train Your Dragon: The Hidden World', y: 2019, v: 90, a: ['como entrenar a tu dragon 3', 'como entrenar a tu dragon el mundo oculto', 'como entrenar a tu dragon el mundo escondido', 'the hidden world', 'httyd 3'] }
+            ],
+            fuera: [
+                { n: 'Shrek 2', r: 11, a: ['shrek dos'] },
+                { n: 'Shrek', r: 12, a: ['shrek 1', 'shrek uno'] }
+            ]
         }
     ];
     // Títulos en español (Latinoamérica/España) y variantes de cada película: se aceptan igual que el original.
@@ -39253,6 +39275,17 @@ function renderizarQueMiro() {
         'The Hunger Games: Mockingjay - Part 2': ['Los juegos del hambre: Sinsajo - Parte 2', 'Los juegos del hambre Sinsajo parte 2', 'Los juegos del hambre: Sinsajo Parte 2', 'Sinsajo parte 2', 'Mockingjay Part 2', 'The Hunger Games Mockingjay Part 2', 'Los juegos del hambre 4'],
         'Fifty Shades of Grey': ['Cincuenta sombras de Grey', '50 sombras de Grey', 'Cincuenta sombras de Grey 1', 'Fifty Shades'],
         'Cinderella': ['La Cenicienta', 'Cenicienta', 'Cenicienta 2015', 'La Cenicienta 2015'],
+        'How to Train Your Dragon (2010)': ['Cómo entrenar a tu dragón', 'Cómo entrenar a tu dragón (2010)'],
+        'The Wild Robot': ['Robot salvaje', 'El robot salvaje'],
+        'Chicken Run': ['Evasión en la granja', 'Chicken Run: Evasión en la granja'],
+        'Wallace & Gromit: The Curse of the Were-Rabbit': ['Wallace y Gromit: La maldición de las verduras', 'La maldición de las verduras'],
+        'Forgotten Island': ['La isla olvidada'],
+        'How to Train Your Dragon 2': ['Cómo entrenar a tu dragón 2'],
+        'Antz': ['Hormigaz', 'Z, la hormiga'],
+        'Orion and the Dark': ['Orión y la oscuridad', 'Orión y la noche'],
+        'How to Train Your Dragon: The Hidden World': ['Cómo entrenar a tu dragón 3', 'Cómo entrenar a tu dragón: El mundo oculto'],
+        'Shrek 2': ['Shrek 2', 'Shrek dos'],
+        'Shrek': ['Shrek'],
     };
     // Además de lo manual, se suman los demás títulos de la misma película que ya tiene el sitio (ficha + catálogo + alias del juego del póster).
     function t10AliasAutomaticos(it) {
@@ -39356,6 +39389,8 @@ function renderizarQueMiro() {
         'Mission: Impossible – Fallout': 'paramount', 'Fantastic Beasts: The Crimes of Grindelwald': 'wb',
         'Star Wars: The Last Jedi': 'lucasfilm', 'The Fate of the Furious': 'universal', 'Despicable Me 3': 'illumination', 'Jumanji: Welcome to the Jungle': 'sony', 'Guardians of the Galaxy Vol. 2': 'marvel',
         'Jurassic World': 'universal', 'Furious 7': 'universal', 'Avengers: Age of Ultron': 'marvel', 'Minions': 'illumination', 'Spectre': 'sony', 'Inside Out': 'pixar', 'Mission: Impossible - Rogue Nation': 'paramount', 'The Martian': 'fox', 'The Hunger Games: Mockingjay - Part 2': 'lionsgate',
+        'How to Train Your Dragon (2010)': 'dreamworks', 'The Wild Robot': 'dreamworks', 'Chicken Run': 'dreamworks', 'Wallace & Gromit: The Curse of the Were-Rabbit': 'dreamworks',
+        'Forgotten Island': 'dreamworks', 'How to Train Your Dragon 2': 'dreamworks', 'Antz': 'dreamworks', 'Orion and the Dark': 'dreamworks', 'How to Train Your Dragon: The Hidden World': 'dreamworks',
     };
     T10_LISTAS.forEach(l => l.items.forEach(it => { if (T10_ESTUDIO[it.n]) it.e = T10_ESTUDIO[it.n]; }));
     window.T10_LISTAS = T10_LISTAS;
