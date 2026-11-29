@@ -39048,6 +39048,27 @@ function renderizarQueMiro() {
                 { n: 'Shrek 2', r: 11, a: ['shrek dos'] },
                 { n: 'Shrek', r: 12, a: ['shrek 1', 'shrek uno'] }
             ]
+        },
+        {
+            id: 'taq-2014', grupo: 'Taquilla', titulo: "Películas más taquilleras de 2014",
+            sub: "Estrenadas en 2014, por recaudación mundial acumulada.", tipo: 'peliculas',
+            fuente: T10_FUENTE_NUMBERS + ' Ranking "Top 2014 Worldwide" (the-numbers.com/box-office-records/worldwide/all-movies/cumulative/released-in-2014).',
+            items: [
+                { n: 'Transformers: Age of Extinction', y: 2014, v: 1104054072, a: ['transformers la era de la extincion', 'transformers 4', 'la era de la extincion', 'age of extinction'] },
+                { n: 'The Hobbit: The Battle of the Five Armies', y: 2014, v: 940323039, a: ['el hobbit la batalla de los cinco ejercitos', 'la batalla de los cinco ejercitos', 'battle of the five armies', 'the hobbit 3', 'el hobbit 3'] },
+                { n: 'Guardians of the Galaxy', y: 2014, v: 770882395, a: ['guardianes de la galaxia', 'guardians of the galaxy vol 1'] },
+                { n: 'The Hunger Games: Mockingjay - Part 1', y: 2014, v: 766575131, a: ['los juegos del hambre sinsajo parte 1', 'sinsajo parte 1', 'mockingjay part 1', 'hunger games mockingjay part 1', 'los juegos del hambre 3'] },
+                { n: 'Maleficent', y: 2014, v: 758536735, a: ['malefica', 'maléfica'] },
+                { n: 'X-Men: Days of Future Past', y: 2014, v: 747862775, a: ['x-men dias del futuro pasado', 'xmen dias del futuro pasado', 'dias del futuro pasado', 'days of future past'] },
+                { n: 'Captain America: The Winter Soldier', y: 2014, v: 714401889, a: ['capitan america el soldado de invierno', 'el soldado del invierno', 'winter soldier', 'capitan america 2'] },
+                { n: 'Dawn of the Planet of the Apes', y: 2014, v: 710644566, a: ['el planeta de los simios revolucion', 'planeta de los simios revolucion', 'amanecer del planeta de los simios', 'el amanecer del planeta de los simios'] },
+                { n: 'The Amazing Spider-Man 2', y: 2014, v: 709672746, a: ['el sorprendente hombre arana 2', 'the amazing spiderman 2', 'amazing spider-man 2', 'spiderman 2 2014', 'el asombroso hombre arana 2'] },
+                { n: 'Big Hero 6', y: 2014, v: 646584368, a: ['grandes heroes', 'big hero six'] }
+            ],
+            fuera: [
+                { n: 'Interstellar', r: 11, a: ['interestelar'] },
+                { n: 'How to Train Your Dragon 2', r: 12, a: ['como entrenar a tu dragon 2', 'httyd 2'] }
+            ]
         }
     ];
     // Títulos en español (Latinoamérica/España) y variantes de cada película: se aceptan igual que el original.
@@ -39286,6 +39307,14 @@ function renderizarQueMiro() {
         'How to Train Your Dragon: The Hidden World': ['Cómo entrenar a tu dragón 3', 'Cómo entrenar a tu dragón: El mundo oculto'],
         'Shrek 2': ['Shrek 2', 'Shrek dos'],
         'Shrek': ['Shrek'],
+        'Transformers: Age of Extinction': ['Transformers: La era de la extinción', 'Transformers 4'],
+        'The Hobbit: The Battle of the Five Armies': ['El Hobbit: La batalla de los cinco ejércitos', 'El Hobbit 3'],
+        'The Hunger Games: Mockingjay - Part 1': ['Los juegos del hambre: Sinsajo - Parte 1', 'Los juegos del hambre Sinsajo parte 1'],
+        'Maleficent': ['Maléfica', 'Malefica'],
+        'X-Men: Days of Future Past': ['X-Men: Días del futuro pasado', 'X-Men Días del futuro pasado'],
+        'Dawn of the Planet of the Apes': ['El planeta de los simios: Confrontación', 'Amanecer del planeta de los simios'],
+        'The Amazing Spider-Man 2': ['El sorprendente Hombre Araña 2', 'El asombroso Hombre Araña 2'],
+        'Big Hero 6': ['Big Hero 6', 'Grandes héroes'],
     };
     // Además de lo manual, se suman los demás títulos de la misma película que ya tiene el sitio (ficha + catálogo + alias del juego del póster).
     function t10AliasAutomaticos(it) {
@@ -39391,6 +39420,7 @@ function renderizarQueMiro() {
         'Jurassic World': 'universal', 'Furious 7': 'universal', 'Avengers: Age of Ultron': 'marvel', 'Minions': 'illumination', 'Spectre': 'sony', 'Inside Out': 'pixar', 'Mission: Impossible - Rogue Nation': 'paramount', 'The Martian': 'fox', 'The Hunger Games: Mockingjay - Part 2': 'lionsgate',
         'How to Train Your Dragon (2010)': 'dreamworks', 'The Wild Robot': 'dreamworks', 'Chicken Run': 'dreamworks', 'Wallace & Gromit: The Curse of the Were-Rabbit': 'dreamworks',
         'Forgotten Island': 'dreamworks', 'How to Train Your Dragon 2': 'dreamworks', 'Antz': 'dreamworks', 'Orion and the Dark': 'dreamworks', 'How to Train Your Dragon: The Hidden World': 'dreamworks',
+        'Transformers: Age of Extinction': 'paramount', 'The Hobbit: The Battle of the Five Armies': 'wb', 'The Hunger Games: Mockingjay - Part 1': 'lionsgate', 'Maleficent': 'disney', 'X-Men: Days of Future Past': 'fox', 'Captain America: The Winter Soldier': 'marvel', 'Dawn of the Planet of the Apes': 'fox', 'The Amazing Spider-Man 2': 'sony', 'Big Hero 6': 'wda',
     };
     T10_LISTAS.forEach(l => l.items.forEach(it => { if (T10_ESTUDIO[it.n]) it.e = T10_ESTUDIO[it.n]; }));
     window.T10_LISTAS = T10_LISTAS;
