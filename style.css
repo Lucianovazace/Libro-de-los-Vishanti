@@ -2345,3 +2345,9 @@ h2 {
 .mi-linea-titulo { color: #fff; }
 .mi-linea-estado { font-size: 11px; color: #aaa; }
 .mi-linea-rep { font-size: 11px; color: #e6a23c; }
+.comics-atajos { margin-bottom: 14px; }
+.mi-linea-item { flex-wrap: wrap; }
+.mi-linea-item.hito { background: linear-gradient(90deg, #3a2f10, #1a1d24 70%); border: 1px solid #f1c40f; box-shadow: 0 0 10px rgba(241,196,15,.35); }
+.mi-linea-item.hito::before { background: #f1c40f; width: 14px; height: 14px; margin-top: -7px; left: -24px; box-shadow: 0 0 6px #f1c40f; }
+.mi-linea-hito { flex-basis: 100%; font-size: 11px; font-weight: bold; letter-spacing: .5px; text-transform: uppercase; color: #f1c40f; }
+.mi-linea-texto { flex: 1; min-width: 0; }

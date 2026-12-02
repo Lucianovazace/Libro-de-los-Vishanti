@@ -38135,6 +38135,38 @@ const LT_ERAS = {
     'marvel-universo-ultimate':  { u: 'Marvel', n: 'Línea aparte: Universo Ultimate',  r: 20 },
     'marvel-realidades-alternativas': { u: 'Marvel', n: 'Línea aparte: Realidades alternativas', r: 21 }
 };
+
+// Cómics "antes y después": los que cambian el estado de las cosas. Se
+// resaltan en la línea de tiempo. [regex sobre el título, etiqueta]
+const LT_HITOS = [
+    [/^Esenciales DC #2: Crisis en Tierras Infinitas|^DC Coleccion Heroes y Villanos #(30|35): Crisis en Tierras Infinitas|^Crisis en Tierras Infinitas/i, 'Crisis en Tierras Infinitas: termina el universo Pre-Crisis'],
+    [/Batman: Año Uno$|Superman: El Hombre de Acero/i, 'Reinicio Post-Crisis'],
+    [/Hora Cero/i, 'Hora Cero: Crisis en el Tiempo'],
+    [/Crisis de Identidad/i, 'Crisis de Identidad'],
+    [/Crisis Infinita( Vol\. \d|: Vol \d)|Esenciales DC #5: Crisis Infinita/i, 'Crisis Infinita'],
+    [/Crisis Final/i, 'Crisis Final'],
+    [/Flashpoint(?! Beyond)/i, 'Flashpoint: nace el universo de los Nuevos 52'],
+    [/El Nuevo Universo DC (Comienza|Empieza) Aqu/i, 'Arranque de los Nuevos 52'],
+    [/^Universo DC Renacimiento/i, 'Renacimiento DC'],
+    [/Noches Oscuras: Metal Vol\. 1|Doomsday Clock: Primera Parte/i, 'Antes y después en el multiverso DC'],
+    [/Death Metal #1$/i, 'Death Metal: se rearma el multiverso'],
+    [/^Frontera Infinita$/i, 'Infinite Frontier'],
+    [/Superhéroes Marvel: Guerras Secretas Parte I$|Superheroes Marvel: Guerras Secretas Parte I$/i, 'Guerras Secretas (1984)'],
+    [/F[eé]nix Oscuro/i, 'La Saga del Fénix Oscuro'],
+    [/Guantelete del Infinito/i, 'El Guantelete del Infinito'],
+    [/Avengers: Separados|Must Have #2 Avengers: Separados|Desunidos$/i, 'Avengers Desunidos'],
+    [/Dinastia (de )?M$/i, 'Dinastía M'],
+    [/(Guerra Civil|Civil War)$|: Civil War: Parte [12]$/i, 'Civil War'],
+    [/Invasi[oó]n Secreta/i, 'Invasión Secreta'],
+    [/Reinado Oscuro/i, 'Reinado Oscuro'],
+    [/(^|: )El Sitio$/i, 'El Sitio'],
+    [/Avengers vs X-Men(?!: Consecuencias)/i, 'Avengers vs X-Men']
+];
+function ltHito(titulo) {
+    if (/Universo Araña|Clarín/.test(titulo)) return null;
+    for (const [re, etiqueta] of LT_HITOS) if (re.test(titulo)) return etiqueta;
+    return null;
+}
 let ltFiltroUniverso = 'todo';
 let ltOcultarLeidos = false;
 function ltEsc(s) { return String(s).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;'); }
@@ -38217,7 +38249,9 @@ function renderizarMiLinea() {
                 const c = x.c;
                 const esSig = sig && sig.titulo === c.titulo;
                 const rep = (c.repetidos || []).map(r => `<div class="mi-linea-rep">🔁 Mismo material que «${ltEsc(r.titulo)}», que también tenés</div>`).join('');
-                html += `<li class="mi-linea-item ${c.leido ? 'leido' : ''} ${esSig ? 'siguiente' : ''}">
+                const hito = ltHito(c.titulo) || (c.repetidos || []).map(r => ltHito(r.titulo)).find(Boolean);
+                html += `<li class="mi-linea-item ${c.leido ? 'leido' : ''} ${esSig ? 'siguiente' : ''} ${hito ? 'hito' : ''}">
+                    ${hito ? `<div class="mi-linea-hito">⭐ Antes y después · ${ltEsc(hito)}</div>` : ''}
                     <img loading="lazy" src="${ltEsc(c.poster || '')}" alt="">
                     <div class="mi-linea-texto">
                         <span class="mi-linea-titulo">${ltEsc(c.titulo)}</span>
@@ -38231,6 +38265,13 @@ function renderizarMiLinea() {
     });
     if (!cont.innerHTML) cont.innerHTML = '<p style="color:#aaa; padding:20px 0;">No hay nada para mostrar con este filtro.</p>';
 }
+
+(function conectarVolverComics() {
+    ['btn-volver-recomendaciones', 'btn-volver-mi-linea'].forEach(id => {
+        const b = document.getElementById(id);
+        if (b) b.addEventListener('click', () => cambiarSeccion(document.getElementById('seccion-comics')));
+    });
+})();
 
 (function conectarMiLinea() {
     const btn = document.getElementById('btn-mi-linea');
