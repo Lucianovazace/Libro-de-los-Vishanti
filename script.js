@@ -9309,6 +9309,8 @@ function propagarTengoAVistos(titulo) {
     if (bib && !bib.classList.contains('oculto') && typeof generarBiblioteca === 'function') generarBiblioteca();
     const secReco = document.getElementById('seccion-recomendaciones');
     if (secReco && !secReco.classList.contains('oculto') && typeof renderizarRecomendaciones === 'function') renderizarRecomendaciones();
+    const secLinea = document.getElementById('seccion-mi-linea');
+    if (secLinea && !secLinea.classList.contains('oculto') && typeof renderizarMiLinea === 'function') renderizarMiLinea();
     const secMiro = document.getElementById('seccion-que-miro');
     if (secMiro && !secMiro.classList.contains('oculto') && typeof renderizarQueMiro === 'function') renderizarQueMiro();
 }
@@ -38101,6 +38103,151 @@ function renderizarRecomendaciones() {
             this.classList.add('activo');
             recoFiltroActivo = this.getAttribute('data-criterio');
             renderizarRecomendaciones();
+        });
+    });
+})();
+
+// ==========================================
+// MI LÍNEA DE TIEMPO: orden de lectura con lo que el usuario TIENE
+// ==========================================
+// Toma los cómics marcados "Lo tengo", los ordena cronológicamente (era y
+// posición dentro de la era, tal como están ordenados en el catálogo) y
+// separa Marvel de DC. Si tenés el mismo material en dos tomos (según las
+// equivalencias y RECOPILA_MARVEL) se muestra uno solo y el otro queda
+// como "repetido". Lo leído sale tildado y el primer pendiente de cada
+// universo queda marcado como "seguí por acá".
+const LT_ERAS = {
+    'pre-crisis-dc':             { u: 'DC',     n: 'Pre-Crisis',                       r: 1 },
+    'post-crisis-dc':            { u: 'DC',     n: 'Post-Crisis',                      r: 2 },
+    'nuevos-52-orden-lectura':   { u: 'DC',     n: 'Nuevos 52',                        r: 3, s: 0 },
+    'los-nuevos-52-dc-argentina':{ u: 'DC',     n: 'Nuevos 52',                        r: 3, s: 1 },
+    'renacimiento-dc':           { u: 'DC',     n: 'Renacimiento',                     r: 4 },
+    'infinite-frontier-dc':      { u: 'DC',     n: 'Infinite Frontier',                r: 5 },
+    'dawn-of-dc':                { u: 'DC',     n: 'Dawn of DC',                       r: 6 },
+    'absolute-dc':               { u: 'DC',     n: 'Absolute DC',                      r: 7 },
+    'green-lantern-hal-jordan':  { u: 'DC',     n: 'Línea aparte: Green Lantern (Hal Jordan)', r: 20 },
+    'elseworlds-otros-dc':       { u: 'DC',     n: 'Línea aparte: Elseworlds y otros', r: 21 },
+    'marvel-edad-plata':         { u: 'Marvel', n: 'Edad de Plata (1961-1970)',        r: 1 },
+    'marvel-edad-bronce':        { u: 'Marvel', n: 'Edad de Bronce (1970-1986)',       r: 2 },
+    'marvel-edad-moderna-1':     { u: 'Marvel', n: 'Edad Moderna I (1986-2000)',       r: 3 },
+    'marvel-edad-moderna-2':     { u: 'Marvel', n: 'Edad Moderna II (2000-2010)',      r: 4 },
+    'marvel-actualidad':         { u: 'Marvel', n: 'Actualidad (2010 en adelante)',    r: 5 },
+    'marvel-universo-ultimate':  { u: 'Marvel', n: 'Línea aparte: Universo Ultimate',  r: 20 },
+    'marvel-realidades-alternativas': { u: 'Marvel', n: 'Línea aparte: Realidades alternativas', r: 21 }
+};
+let ltFiltroUniverso = 'todo';
+let ltOcultarLeidos = false;
+function ltEsc(s) { return String(s).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;'); }
+
+function calcularMiLinea(tengoSet, vistosSet) {
+    const { comics } = recoPrepararCatalogo();
+    const propios = comics.filter(c => tengoSet.has(c.titulo) && LT_ERAS[c.cat]);
+    const cubreCache = {};
+    const cubre = t => cubreCache[t] || (cubreCache[t] = new Set(marvelTitulosCubiertos(t)));
+    // Duplicados: material que ya trae otro tomo que también tenés
+    propios.forEach(a => {
+        for (const b of propios) {
+            if (a === b) continue;
+            const mismaClave = a.clave && a.clave === b.clave;
+            const bCubreA = cubre(b.titulo).has(a.titulo) || (a.clave && b.clave && a.clave !== b.clave && clavesCubiertas(b.clave).includes(a.clave));
+            const aCubreB = cubre(a.titulo).has(b.titulo) || (a.clave && b.clave && a.clave !== b.clave && clavesCubiertas(a.clave).includes(b.clave));
+            if (mismaClave || (bCubreA && aCubreB)) { if (b.idx < a.idx) { a.dupDe = b; break; } }
+            else if (bCubreA) { a.dupDe = b; break; }
+        }
+    });
+    propios.forEach(c => {
+        c.leido = vistosSet.has(c.titulo) || titulosEquivalentes(c.titulo).some(t => vistosSet.has(t));
+    });
+    const grupos = { Marvel: [], DC: [] };
+    const porEra = {};
+    propios.forEach(c => {
+        const m = LT_ERAS[c.cat];
+        const k = m.u + '|' + m.r + '|' + m.n;
+        if (!porEra[k]) { porEra[k] = { u: m.u, r: m.r, nombre: m.n, items: [] }; grupos[m.u].push(porEra[k]); }
+        porEra[k].items.push({ c, s: m.s || 0 });
+    });
+    ['Marvel', 'DC'].forEach(u => {
+        grupos[u].sort((a, b) => a.r - b.r);
+        grupos[u].forEach(e => e.items.sort((a, b) => a.s - b.s || a.c.idx - b.c.idx));
+        // El primer pendiente (no repetido) de la línea principal, o de las líneas aparte si no hay otro
+        let siguiente = null;
+        for (const e of grupos[u]) {
+            for (const x of e.items) { if (!x.c.dupDe && !x.c.leido) { siguiente = x.c; break; } }
+            if (siguiente) break;
+        }
+        grupos[u].siguiente = siguiente;
+    });
+    // Duplicados cuelgan del tomo que los cubre
+    propios.forEach(a => { if (a.dupDe) (a.dupDe.repetidos = a.dupDe.repetidos || []).push(a); });
+    return grupos;
+}
+
+function renderizarMiLinea() {
+    const cont = document.getElementById('mi-linea-contenido');
+    const aviso = document.getElementById('mi-linea-aviso');
+    const resumen = document.getElementById('mi-linea-resumen');
+    if (!cont) return;
+    cont.innerHTML = '';
+    resumen.innerHTML = '';
+    const grupos = calcularMiLinea(titulosTengoGuardados, titulosVistosGuardados);
+    const total = ['Marvel', 'DC'].reduce((n, u) => n + grupos[u].reduce((m, e) => m + e.items.length, 0), 0);
+    if (!titulosTengoGuardados.size || !total) {
+        if (aviso) aviso.textContent = 'Todavía no marcaste ningún cómic de Marvel o DC como «Lo tengo». Marcalos desde Cómics (botón 📘) y acá aparece el orden en que te conviene leerlos.';
+        return;
+    }
+    if (aviso) aviso.textContent = 'Armado con los cómics que marcaste como «Lo tengo» en este navegador, en orden cronológico dentro de cada universo. Lo leído sale tildado y, si tenés el mismo material en dos tomos, uno solo cuenta.';
+    const universos = ltFiltroUniverso === 'todo' ? ['Marvel', 'DC'] : [ltFiltroUniverso];
+    universos.forEach(u => {
+        const eras = grupos[u];
+        if (!eras.length) return;
+        const principales = eras.reduce((arr, e) => arr.concat(e.items.filter(x => !x.c.dupDe)), []);
+        const leidos = principales.filter(x => x.c.leido).length;
+        const sig = eras.siguiente;
+        resumen.insertAdjacentHTML('beforeend', `
+            <div class="mi-linea-card-resumen mi-linea-${u.toLowerCase()}">
+                <strong>${u}</strong>: ${principales.length} tomos tuyos · ${leidos} leídos
+                ${sig ? `<br>👉 Seguí por: <em>${ltEsc(sig.titulo)}</em>` : (principales.length ? '<br>🏁 Leíste todo lo que tenés' : '')}
+            </div>`);
+        let html = `<h3 class="mi-linea-universo mi-linea-${u.toLowerCase()}">${u}</h3>`;
+        eras.forEach(e => {
+            const filas = e.items.filter(x => !x.c.dupDe && !(ltOcultarLeidos && x.c.leido));
+            if (!filas.length) return;
+            html += `<div class="mi-linea-era"><h4>${ltEsc(e.nombre)}</h4><ol class="mi-linea-lista">`;
+            filas.forEach(x => {
+                const c = x.c;
+                const esSig = sig && sig.titulo === c.titulo;
+                const rep = (c.repetidos || []).map(r => `<div class="mi-linea-rep">🔁 Mismo material que «${ltEsc(r.titulo)}», que también tenés</div>`).join('');
+                html += `<li class="mi-linea-item ${c.leido ? 'leido' : ''} ${esSig ? 'siguiente' : ''}">
+                    <img loading="lazy" src="${ltEsc(c.poster || '')}" alt="">
+                    <div class="mi-linea-texto">
+                        <span class="mi-linea-titulo">${ltEsc(c.titulo)}</span>
+                        <span class="mi-linea-estado">${c.leido ? '✅ Leído' : (esSig ? '👉 Seguí por acá' : '📗 Por leer')}</span>
+                        ${rep}
+                    </div></li>`;
+            });
+            html += '</ol></div>';
+        });
+        cont.insertAdjacentHTML('beforeend', html);
+    });
+    if (!cont.innerHTML) cont.innerHTML = '<p style="color:#aaa; padding:20px 0;">No hay nada para mostrar con este filtro.</p>';
+}
+
+(function conectarMiLinea() {
+    const btn = document.getElementById('btn-mi-linea');
+    const sec = document.getElementById('seccion-mi-linea');
+    if (btn && sec) btn.addEventListener('click', () => { renderizarMiLinea(); cambiarSeccion(sec); });
+    document.querySelectorAll('.btn-filtro-linea').forEach(b => {
+        b.addEventListener('click', function () {
+            if (this.dataset.toggle === 'leidos') {
+                ltOcultarLeidos = !ltOcultarLeidos;
+                this.classList.toggle('activo', ltOcultarLeidos);
+                this.textContent = ltOcultarLeidos ? 'Mostrar leídos' : 'Ocultar leídos';
+            } else {
+                document.querySelectorAll('.btn-filtro-linea[data-universo]').forEach(x => x.classList.remove('activo'));
+                this.classList.add('activo');
+                ltFiltroUniverso = this.dataset.universo;
+            }
+            renderizarMiLinea();
         });
     });
 })();

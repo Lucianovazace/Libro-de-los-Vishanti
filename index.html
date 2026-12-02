@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Libro de los Vishanti</title>
 <script>if(new Date().getMonth()===10)document.documentElement.classList.add('musicales-activo');</script>
-<link rel="stylesheet" href="style.css?v=20261129c">
+<link rel="stylesheet" href="style.css?v=20261129d">
 <script src="https://www.gstatic.com/firebasejs/10.7.1/firebase-app-compat.js"></script>
 <script src="https://www.gstatic.com/firebasejs/10.7.1/firebase-auth-compat.js"></script>
 <script src="https://www.gstatic.com/firebasejs/10.7.1/firebase-firestore-compat.js"></script>
@@ -29,6 +29,7 @@
         <button id="btn-biblioteca" class="btn-nav" style="background-color: #28a745;">Mi Biblioteca 📚</button>
         <button id="btn-calendario" class="btn-nav" style="background-color: #ff9f43;">Calendario 📅</button>
         <button id="btn-recomendaciones" class="btn-nav" style="background-color: #8e44ad;">¿Qué leo? 🎯</button>
+        <button id="btn-mi-linea" class="btn-nav" style="background-color: #2980b9;">Mi línea de tiempo 🧭</button>
         <button id="btn-que-miro" class="btn-nav" style="background-color: #c0392b;">¿Qué miro? 🍿</button>
         <button id="btn-logros" class="btn-nav" style="background-color: #f1c40f; color: #1a1d24;">Logros 🏆</button>
         <button id="btn-comics" class="btn-nav" style="background-color: #e74c3c;">Cómics 💥</button>
@@ -23322,6 +23323,20 @@
         <div class="grilla-biblioteca" id="grilla-recomendaciones"></div>
     </section>
 
+    <!-- SECCIÓN: MI LÍNEA DE TIEMPO (orden de lectura con lo que tengo) -->
+    <section id="seccion-mi-linea" class="oculto">
+        <h2>Mi línea de tiempo 🧭</h2>
+        <p id="mi-linea-aviso" style="font-size:12px; color:#aaa; margin-bottom:12px;"></p>
+        <div class="filtros-seccion">
+            <button class="btn-filtro-linea activo" data-universo="todo">Marvel y DC</button>
+            <button class="btn-filtro-linea" data-universo="Marvel">Marvel</button>
+            <button class="btn-filtro-linea" data-universo="DC">DC</button>
+            <button class="btn-filtro-linea" id="btn-linea-ocultar-leidos" data-toggle="leidos">Ocultar leídos</button>
+        </div>
+        <div id="mi-linea-resumen" class="mi-linea-resumen"></div>
+        <div id="mi-linea-contenido"></div>
+    </section>
+
     <!-- SECCIÓN: RECOMENDACIONES DE PELÍCULAS Y SERIES -->
     <section id="seccion-que-miro" class="oculto">
         <h2>¿Qué miro? 🍿</h2>
@@ -25786,6 +25801,6 @@
 <div id="contenedor-notificaciones-logros"></div>
 
 <script src="futbol-data.js"></script>
-<script src="script.js?v=20261129c"></script>
+<script src="script.js?v=20261129d"></script>
 </body>
 </html>
