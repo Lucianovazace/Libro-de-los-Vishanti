@@ -37900,7 +37900,13 @@ const RECOPILA_MARVEL = {
     "Must Have #34: X-Men: Cisma": "X-Men: Schism #1-5 y X-Men: Regenesis #1 (2011)",
     "Must Have #35: Silver Surfer: Requiem": "Silver Surfer: Requiem #1-4 (2007)",
     "Must Have #36: Annihilation": "Annihilation #1-6 (2006-07)",
-    "Must Have #37: X-Men: Genesis Mutante 2.0": "X-Men Vol. 2 #1-7 (1991-92)"
+    "Must Have #37: X-Men: Genesis Mutante 2.0": "X-Men Vol. 2 #1-7 (1991-92)",
+    "Secret Wars #1: Volumen 1": "Secret Wars #0-3, Battleworld #1-2 y Secret Wars Journal #1 (2015) (sin confirmar)",
+    "Secret Wars #2: Volumen 2": "Secret Wars #4-6, Battleworld #3 y Secret Wars Journal #2-3 (2015) (sin confirmar)",
+    "Secret Wars #3: Guerra Civil + Inhumanos": "Secret Wars: Civil War #1-5 y Inhumans: Attilan Rising #1-5 (2015)",
+    "Secret Wars #4: Hulk": "Planet Hulk #1-5 y Future Imperfect #1-5 (2015) (sin confirmar)",
+    "Secret Wars #5: Spider-Man": "Amazing Spider-Man: Renew Your Vows #1-5 y Secret Wars: Spider-Island #1-5 (2015)",
+    "Secret Wars #6: Guardianes de La Galaxia": "Guardians of Knowhere #1-4 y Star-Lord and Kitty Pryde #1-3 (2015)"
 };
 
 // Interpreta el contenido de RECOPILA_MARVEL como un conjunto de números originales ("serie#n").
