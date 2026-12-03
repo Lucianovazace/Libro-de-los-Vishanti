@@ -3253,7 +3253,6 @@ const listaMedia = [
     { titulo: "Los Villanos Mas Malvados de Marvel #4: MODOK: Equipo de Supervillanos MODOK's 11", categoria: "marvel-edad-moderna-2", editorial: "salvat", subtipo: "", tipo: "Cómic", poster: "https://i1.whakoom.com/large/16/35/1f3a5b5fc8ea45b6a30ca197fe958969" },
     { titulo: "Los Villanos Mas Malvados de Marvel #8: Venom: Origen Oscuro", categoria: "marvel-edad-moderna-2", editorial: "salvat", subtipo: "venom,spider-man", tipo: "Cómic", poster: "https://i1.whakoom.com/large/26/06/58a4b9812719400dae6e7665682786a8" },
     { titulo: "Deadpool y Wolverine #1: Deadpool vs. Wolverine", categoria: "marvel-edad-moderna-2", editorial: "ovni", subtipo: "deadpool,x-men", tipo: "Cómic", poster: "https://acdn-us.mitiendanube.com/stores/004/072/631/products/deadpool-wolverine-2026-1000x1000_1-6e744c7a90a060c82617818770271746-640-0.webp" },
-    { titulo: "Deadpool y Wolverine #3: Deadpool: Todo en Familia", categoria: "marvel-edad-moderna-2", editorial: "ovni", subtipo: "deadpool", tipo: "Cómic", poster: "https://acdn-us.mitiendanube.com/stores/004/072/631/products/deadpool-wolverine-2026-1000x1000_3-cd38b835fa511cfe2e17818795660745-640-0.webp" },
     { titulo: "Deadpool y Wolverine #4: Wolverine: Primera Generación", categoria: "marvel-edad-moderna-2", editorial: "ovni", subtipo: "x-men", tipo: "Cómic", poster: "https://acdn-us.mitiendanube.com/stores/004/072/631/products/deadpool-wolverine-2026-1000x1000_4-08e0f2724315301f8917818799158595-640-0.webp" },
     { titulo: "Deadpool y Wolverine #9: Wolverine: Para Rusia con Amor", categoria: "marvel-edad-moderna-2", editorial: "ovni", subtipo: "x-men", tipo: "Cómic", poster: "https://acdn-us.mitiendanube.com/stores/004/072/631/products/deadpool-wolverine-2026-1000x1000_9-09-6c59a422d2eda62c6617818827525137-640-0.webp" },
     { titulo: "Colección Definitiva de Novelas Graficas de Marvel #49: El Increible Hulk: Planeta Hulk Parte 1", categoria: "marvel-edad-moderna-2", editorial: "panini", subtipo: "hulk", tipo: "Cómic", poster: "https://i1.whakoom.com/small/21/04/b1a70bb128124b0ba237153ca5d34a49.jpg" },
@@ -3371,6 +3370,7 @@ const listaMedia = [
     { titulo: "Los Heroes Mas Poderosos de Marvel #77: Venom (Flash Thompson)", categoria: "marvel-actualidad", editorial: "salvat", subtipo: "venom", tipo: "Cómic", poster: "https://i1.whakoom.com/large/17/3c/e9a793e71810402890cd9dcafe081d9b.jpg" },
     { titulo: "Colección Definitiva de Novelas Graficas de Marvel #75: Deadpool Hace Equipo", categoria: "marvel-actualidad", editorial: "panini", subtipo: "deadpool", tipo: "Cómic", poster: "https://i1.whakoom.com/small/0c/29/e696e58fde294712a54998cbb756f57a.jpg" },
     { titulo: "Colección Definitiva de Novelas Graficas de Marvel #76: El Miedo Mismo: Los Intrepidos Parte Uno", categoria: "marvel-actualidad", editorial: "panini", subtipo: "iron-man,capitan-america,thor", tipo: "Cómic", poster: "https://i1.whakoom.com/small/3f/13/a6c54edde79c468aa25b01e4ecea661c.jpg" },
+    { titulo: "Deadpool y Wolverine #3: Deadpool: Todo en Familia", categoria: "marvel-actualidad", editorial: "ovni", subtipo: "deadpool", tipo: "Cómic", poster: "https://acdn-us.mitiendanube.com/stores/004/072/631/products/deadpool-wolverine-2026-1000x1000_3-cd38b835fa511cfe2e17818795660745-640-0.webp" },
     { titulo: "Colección Definitiva de Novelas Graficas de Marvel #77: El Miedo Mismo: Los Intrepidos Parte Dos", categoria: "marvel-actualidad", editorial: "panini", subtipo: "iron-man,capitan-america,thor", tipo: "Cómic", poster: "https://i1.whakoom.com/small/0f/03/7cca2280c08243aca1545ae939ded7a3.jpg" },
     { titulo: "Colección Definitiva de Novelas Graficas de Marvel #78: Aniquiladores", categoria: "marvel-actualidad", editorial: "panini", subtipo: "aniquiladores", tipo: "Cómic", poster: "https://i1.whakoom.com/small/0b/08/5bcab8e58446415fa8962fc845fe6d8b.jpg" },
     { titulo: "Colección Definitiva de Novelas Graficas de Marvel #79: El Increible Hulk: Separados", categoria: "marvel-actualidad", editorial: "panini", subtipo: "hulk", tipo: "Cómic", poster: "https://i1.whakoom.com/small/38/32/d04db50cafbf4625930ca2b55b5d4e58.jpg" },
@@ -38000,7 +38000,14 @@ const RECOPILA_MARVEL = {
     "Superior Spider-Man #12: Nacion Goblin Conclusion": "Superior Spider-Man #30-31 (2014) (sin confirmar)",
     "Deadpool y Wolverine #8: X-Men '92: Lilapalooza": "X-Men '92 Vol. 2 #6-10 (2016-17)",
     "Deadpool y Wolverine #9: Wolverine: Para Rusia con Amor": "Wolverine: First Class #5-8 y Uncanny X-Men #139-140 (2008, 1980)",
-    "Deadpool y Wolverine #10: X-Men '92: La Era de Krakoa": "X-Men '92: House of XCII #1-5 (2022)"
+    "Deadpool y Wolverine #10: X-Men '92: La Era de Krakoa": "X-Men '92: House of XCII #1-5 (2022)",
+    "Deadpool y Wolverine #1: Deadpool vs. Wolverine": "Wolverine: Origins #21-25 y Deadpool #1000 (2 historias) (2008-10)",
+    "Deadpool y Wolverine #2: X-Men '92: La Saga Continúa": "X-Men '92 #1-4 (2015)",
+    "Deadpool y Wolverine #3: Deadpool: Todo en Familia": "Deadpool & Cable #26, Deadpool Family #1, Cable #25 y Wolverine Annual #1995 (2011, 1995)",
+    "Deadpool y Wolverine #4: Wolverine: Primera Generación": "Wolverine: First Class #1-4 y X-Men vs. Hulk #1 (2008-09)",
+    "Deadpool y Wolverine #5: X-Men '92: Génesis X-Trema": "X-Men '92 Vol. 2 #1-5 (2016)",
+    "Deadpool y Wolverine #6: Wolverine: Parche": "Wolverine: Patch #1-5 y Wolverine Vol. 2 #10 (2022, 1989)",
+    "Deadpool y Wolverine #7: Deadpool: Juegos Mentales": "Deadpool & Wolverine: Slash 'em Up #1, Deadpool Vol. 3 #27, Wolverine Annual #1999 y Cable & Deadpool #43-44 (2024, 1999, 2007)"
 };
 
 // Interpreta el contenido de RECOPILA_MARVEL como un conjunto de números originales ("serie#n").
