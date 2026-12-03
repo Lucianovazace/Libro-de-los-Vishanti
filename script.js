@@ -37986,7 +37986,12 @@ const RECOPILA_MARVEL = {
     "Marvel Grandes Batallas #17: La Guerra Kree-Skrull: Parte 2": "Avengers #94-97 y What If? #20 (1971-80)",
     "Marvel Grandes Batallas #18: Los Vengadores vs. X-Men: Parte 3": "Avengers vs. X-Men #8-12 y AVX: Versus #2 (2012) (sin confirmar)",
     "Marvel Grandes Batallas #19: Planeta Hulk: Parte 3": "Incredible Hulk #102-105 y #100 (historia secundaria) (2006-07), Amazing Fantasy Vol. 2 #15 (Mastermind Excello) (2005)",
-    "Marvel Grandes Batallas #20: Miedo Encarnado: Parte 2": "Fear Itself #5-7, Fear Itself: The Worthy #1 y Shame Itself #1 (2011-12) (sin confirmar)"
+    "Marvel Grandes Batallas #20: Miedo Encarnado: Parte 2": "Fear Itself #5-7, Fear Itself: The Worthy #1 y Shame Itself #1 (2011-12) (sin confirmar)",
+    "Superior Spider-Man #1": "Superior Spider-Man #1-2 y Avenging Spider-Man #16 (2013) (deducido)",
+    "Superior Spider-Man #2": "Superior Spider-Man #3-4 y Avenging Spider-Man #17 (2013) (deducido)",
+    "Superior Spider-Man #3": "Superior Spider-Man #5-6 y Avenging Spider-Man #18-19 (2013)",
+    "Superior Spider-Man #4: Mente Traumada": "Superior Spider-Man #7-9 (2013)",
+    "Superior Spider.Man #6: Sin Salida": "Superior Spider-Man #11-13 (2013) (sin confirmar)"
 };
 
 // Interpreta el contenido de RECOPILA_MARVEL como un conjunto de números originales ("serie#n").
