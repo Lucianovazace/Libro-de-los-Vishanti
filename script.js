@@ -37966,7 +37966,14 @@ const RECOPILA_MARVEL = {
     "Los Heroes Mas Poderosos de Marvel #97: Spider-Man - Superior": "Superior Spider-Man #1, Superior Spider-Man Team-Up #1-4 y Scarlet Spider Vol. 2 #20 (2013) (sin confirmar)",
     "Los Heroes Mas Poderosos de Marvel #98: Ms. Marvel (Kamala Khan)": "Ms. Marvel Vol. 3 #1 y #6-11 (2014-15)",
     "Los Heroes Mas Poderosos de Marvel #99: Silk": "Amazing Spider-Man Vol. 3 #4 y Silk #1-7 (2014-15)",
-    "Los Heroes Mas Poderosos de Marvel #100: Spider-Gwen": "Edge of Spider-Verse #2 y Web Warriors #1-5 (2014-16)"
+    "Los Heroes Mas Poderosos de Marvel #100: Spider-Gwen": "Edge of Spider-Verse #2 y Web Warriors #1-5 (2014-16)",
+    "Marvel Grandes Batallas #1: Civil War: Parte 1": "Civil War #1-3 y Civil War: Front Line #1-6 (The Accused) (2006)",
+    "Marvel Grandes Batallas #2: Los Vengadores vs. X-Men: Parte 1": "Point One #1 (Harbinger), Avengers vs. X-Men #0-3 y AVX: Versus #1 (Iron Man vs. Magneto) (2011-12)",
+    "Marvel Grandes Batallas #3: La Era de Ultrón: Parte 1": "Avengers Vol. 4 #12.1 y Age of Ultron #1-4 (2011-13)",
+    "Marvel Grandes Batallas #4: Planeta Hulk: Parte 1": "Incredible Hulk #92-96 y Giant-Size Hulk #1 (Banner War) (2006)",
+    "Marvel Grandes Batallas #5: El Guantelete del Infinito: Parte 1": "Infinity Gauntlet #1-3 (1991)",
+    "Marvel Grandes Batallas #6: Desunidos": "Avengers #500-503 y Avengers Finale #1 (2004-05)",
+    "Marvel Grandes Batallas #7: Invasión Secreta: Parte 1": "New Avengers: Illuminati Vol. 2 #1 y #5, New Avengers #40, Secret Invasion Prologue y Secret Invasion #1-3 (2007-08)"
 };
 
 // Interpreta el contenido de RECOPILA_MARVEL como un conjunto de números originales ("serie#n").
