@@ -3165,7 +3165,6 @@ const listaMedia = [
     { titulo: "Los Heroes Mas Poderosos de Marvel #1: Avengers", categoria: "marvel-edad-moderna-1", editorial: "salvat", subtipo: "iron-man,capitan-america,thor", tipo: "Cómic", poster: "https://i1.whakoom.com/small/35/12/3bb46f07d8e84d7ebdab1e0861b703ce.jpg" },
     { titulo: "Colección Definitiva de Novelas Gráficas de Marvel #20: Daredevil: Demonio Guardian", categoria: "marvel-edad-moderna-1", editorial: "panini", subtipo: "daredevil", tipo: "Cómic", poster: "https://i1.whakoom.com/large/2a/2a/c15cf3b471a440f5a1b3ac658736e170.jpg" },
     { titulo: "Must Have #33: Daredevil: Diablo Guardian", categoria: "marvel-edad-moderna-1", editorial: "panini", subtipo: "daredevil", tipo: "Cómic", poster: "https://i1.whakoom.com/small/28/23/3f3372aa0da04147b7b2e846bc83956b.jpg" },
-    { titulo: "Marvel Excelsior #25: Avengers: El Enemigo Interior", categoria: "marvel-edad-moderna-1", editorial: "panini", subtipo: "iron-man,capitan-america,thor", tipo: "Cómic", poster: "https://i1.whakoom.com/small/36/3e/9b49ecf0c51f490c9466f810cd710edb.jpg" },
     // --- EDAD MODERNA II ---
     { titulo: "Los Heroes Mas Poderosos de Marvel #4: Hulk", categoria: "marvel-edad-moderna-2", editorial: "salvat", subtipo: "hulk", tipo: "Cómic", poster: "https://i1.whakoom.com/large/23/15/9c089b5d146b41838517156721658e48.jpg" },
     { titulo: "Los Heroes Mas Poderosos de Marvel #5: Iron Man", categoria: "marvel-edad-moderna-2", editorial: "salvat", subtipo: "iron-man", tipo: "Cómic", poster: "https://i1.whakoom.com/large/0b/1f/90f97e8c2b33478cab7d09ee1a150858.jpg" },
@@ -3393,6 +3392,7 @@ const listaMedia = [
     { titulo: "Colección Definitiva de Novelas Graficas de Marvel #90: Avengers vs X-Men: Consecuencias", categoria: "marvel-actualidad", editorial: "panini", subtipo: "iron-man,capitan-america,thor,x-men", tipo: "Cómic", poster: "https://i1.whakoom.com/small/27/21/429b617071b842c682dae79338cfb698.jpg" },
     { titulo: "Marvel Grandes Batallas #3: La Era de Ultrón: Parte 1", categoria: "marvel-actualidad", editorial: "salvat", subtipo: "iron-man,capitan-america", tipo: "Cómic", poster: "https://i1.whakoom.com/large/0b/13/b155b04fe9054b90a8394e36e6a14984" },
     { titulo: "Marvel Grandes Batallas #9: La Era de Ultrón: Parte 2", categoria: "marvel-actualidad", editorial: "salvat", subtipo: "iron-man,capitan-america", tipo: "Cómic", poster: "https://i1.whakoom.com/large/36/16/7e6aa01d61d843acb496cfe4af5f3cd5" },
+    { titulo: "Marvel Excelsior #25: Avengers: El Enemigo Interior", categoria: "marvel-actualidad", editorial: "panini", subtipo: "iron-man,capitan-america,thor", tipo: "Cómic", poster: "https://i1.whakoom.com/small/36/3e/9b49ecf0c51f490c9466f810cd710edb.jpg" },
     { titulo: "Los Heroes Mas Poderosos de Marvel #18: Carol Danvers (Ms Marvel / Capitana Marvel)", categoria: "marvel-actualidad", editorial: "salvat", subtipo: "capitana-marvel,ms-marvel", tipo: "Cómic", poster: "https://i1.whakoom.com/large/04/23/edda6c65b8e94189893d179721a4fa62.jpg" },
     { titulo: "Los Heroes Mas Poderosos de Marvel #12: X-Men", categoria: "marvel-actualidad", editorial: "salvat", subtipo: "x-men", tipo: "Cómic", poster: "https://i1.whakoom.com/large/1e/3d/d1de8048dcc446ad8ee08287f1d6f979.jpg" },
     { titulo: "Colección Definitiva de Novelas Graficas de Marvel #91: Hawkeye: Mi Vida Como Arma", categoria: "marvel-actualidad", editorial: "panini", subtipo: "hawkeye", tipo: "Cómic", poster: "https://i1.whakoom.com/small/1c/1c/ff2b4f47c79343db8376793cfc715ad2.jpg" },
@@ -3433,9 +3433,6 @@ const listaMedia = [
     { titulo: "Marvel Excelsior #18: Thanos: Origen", categoria: "marvel-actualidad", editorial: "panini", subtipo: "thanos", tipo: "Cómic", poster: "https://http2.mlstatic.com/D_NQ_NP_787292-MLA80596063658_112024-O.webp" },
     { titulo: "Must Have #6: Thanos: El Origen", categoria: "marvel-actualidad", editorial: "panini", subtipo: "thanos", tipo: "Cómic", poster: "https://i1.whakoom.com/small/06/27/7ff22d0bb6694368a6892718dce79c9d.jpg" },
     { titulo: "Marvel Excelsior #19: Vision", categoria: "marvel-actualidad", editorial: "panini", subtipo: "vision", tipo: "Cómic", poster: "https://nubecomics.com/wp-content/uploads/2020/11/vision.jpg" },
-    { titulo: "Marvel Excelsior #23: La Vida de La Capitana Marvel", categoria: "marvel-actualidad", editorial: "panini", subtipo: "capitana-marvel", tipo: "Cómic", poster: "https://http2.mlstatic.com/D_NQ_NP_604486-MLA77214838619_062024-O.webp" },
-    { titulo: "Marvel Excelsior #28: La Caceria de Wolverine", categoria: "marvel-actualidad", editorial: "panini", subtipo: "wolverine", tipo: "Cómic", poster: "https://i1.whakoom.com/small/29/3e/696990731f424365afa761cdc8068294.jpg" },
-    { titulo: "Marvel Excelsior #29: El Regreso de Wolverine", categoria: "marvel-actualidad", editorial: "panini", subtipo: "wolverine", tipo: "Cómic", poster: "https://http2.mlstatic.com/D_NQ_NP_857542-MLA77093063831_062024-O.webp" },
     { titulo: "Marvel Excelsior #31: X-Men: Exterminio", categoria: "marvel-actualidad", editorial: "panini", subtipo: "x-men", tipo: "Cómic", poster: "https://acdn-us.mitiendanube.com/stores/001/390/450/products/marvel-excelsior-30-x-men-exterminio-tapa-blanda-b34cb93094c3be9db616993962536926-480-0.webp" },
     { titulo: "Marvel Excelsior #32: Universo Venom", categoria: "marvel-actualidad", editorial: "panini", subtipo: "venom", tipo: "Cómic", poster: "https://http2.mlstatic.com/D_NQ_NP_839537-MLA48439956496_122021-O.webp" },
     { titulo: "Marvel Excelsior #35: Venomizado", categoria: "marvel-actualidad", editorial: "panini", subtipo: "venom", tipo: "Cómic", poster: "https://http2.mlstatic.com/D_NQ_NP_865443-MLA95622972910_102025-O.webp" },
@@ -3469,6 +3466,9 @@ const listaMedia = [
     { titulo: "Marvel Excelsior #16: El Invencible Iron Man: La Busqueda de Tony Stark", categoria: "marvel-actualidad", editorial: "panini", subtipo: "iron-man", tipo: "Cómic", poster: "https://http2.mlstatic.com/D_NQ_NP_2X_852237-MLA42492325286_072020-F.webp" },
     { titulo: "Marvel Excelsior #15: X-Men: Resurrecion del Fenix", categoria: "marvel-actualidad", editorial: "panini", subtipo: "x-men", tipo: "Cómic", poster: "https://http2.mlstatic.com/D_NQ_NP_745030-MLA28469672883_102018-O.webp" },
     { titulo: "Marvel Excelsior #17: Venom: Primer Anfitrion", categoria: "marvel-actualidad", editorial: "panini", subtipo: "venom", tipo: "Cómic", poster: "https://i1.whakoom.com/small/20/01/b8edfce352b54c60aa302574cfdcca72.jpg" },
+    { titulo: "Marvel Excelsior #28: La Caceria de Wolverine", categoria: "marvel-actualidad", editorial: "panini", subtipo: "wolverine", tipo: "Cómic", poster: "https://i1.whakoom.com/small/29/3e/696990731f424365afa761cdc8068294.jpg" },
+    { titulo: "Marvel Excelsior #23: La Vida de La Capitana Marvel", categoria: "marvel-actualidad", editorial: "panini", subtipo: "capitana-marvel", tipo: "Cómic", poster: "https://http2.mlstatic.com/D_NQ_NP_604486-MLA77214838619_062024-O.webp" },
+    { titulo: "Marvel Excelsior #29: El Regreso de Wolverine", categoria: "marvel-actualidad", editorial: "panini", subtipo: "wolverine", tipo: "Cómic", poster: "https://http2.mlstatic.com/D_NQ_NP_857542-MLA77093063831_062024-O.webp" },
     { titulo: "Avengers - Los Heroes Mas Poderosos de La Tierra #0: La Amenaza Final", categoria: "marvel-actualidad", editorial: "ovni", subtipo: "iron-man,capitan-america,thor", tipo: "Cómic", poster: "https://i1.whakoom.com/small/2e/0b/55e93a9fa7bf48c29ea9e829d5cd5315.jpg" },
     { titulo: "Avengers - Los Heroes Mas Poderosos de La Tierra #1: La Guerra de Los Vampiros", categoria: "marvel-actualidad", editorial: "ovni", subtipo: "iron-man,capitan-america,thor", tipo: "Cómic", poster: "https://i1.whakoom.com/small/37/25/63ea1617beeb439b8c67ebb79581440c.jpg" },
     { titulo: "Avengers - Los Heroes Mas Poderosos de La Tierra #2: La Guerra de Los Reinos", categoria: "marvel-actualidad", editorial: "ovni", subtipo: "iron-man,capitan-america,thor", tipo: "Cómic", poster: "https://i1.whakoom.com/small/2b/0c/32c968461c9d45558f24f9866de9381d.jpg" },
@@ -37850,7 +37850,14 @@ const RECOPILA_MARVEL = {
     "Marvel Excelsior #18: Thanos: Origen": "Thanos Rising #1-5 (2013)",
     "Marvel Excelsior #20: La Muerte de Wolverine": "Death of Wolverine #1-4 (2014)",
     "Marvel Excelsior #21: X-Men: El Regreso de Longshot": "X-Men Vol. 2 #8-11 y Ghost Rider Vol. 3 #26-27 (1992)",
-    "Marvel Excelsior #22: Avengers: Cruzada del Infinito": "Infinity Crusade #1-6 (1993)"
+    "Marvel Excelsior #22: Avengers: Cruzada del Infinito": "Infinity Crusade #1-6 (1993)",
+    "Marvel Excelsior #23: La Vida de La Capitana Marvel": "Life of Captain Marvel #1-5 (2018)",
+    "Marvel Excelsior #24: Avengers: La Busqueda de Thanos": "Silver Surfer Vol. 3 #34-38 y The Thanos Quest #1-2 (1990)",
+    "Marvel Excelsior #25: Avengers: El Enemigo Interior": "Avengers: The Enemy Within #1, Captain Marvel Vol. 7 #13-14 y Avengers Assemble Vol. 2 #16-17 (2013)",
+    "Marvel Excelsior #26: Avengers: Separados": "Avengers #500-503 y Avengers Finale #1 (2004) (sin confirmar)",
+    "Marvel Excelsior #27: Avengers: Las Guerras Asgardianas": "Avengers Prime #1-5 (2010-11)",
+    "Marvel Excelsior #28: La Caceria de Wolverine": "Hunt for Wolverine #1, Hunt for Wolverine: Mystery in Madripoor #1-4 y Hunt for Wolverine: Dead Ends #1 (2018)",
+    "Marvel Excelsior #29: El Regreso de Wolverine": "Return of Wolverine #1-5 (2018-19)"
 };
 
 // Interpreta el contenido de RECOPILA_MARVEL como un conjunto de números originales ("serie#n").
