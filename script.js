@@ -37891,7 +37891,14 @@ const RECOPILA_MARVEL = {
     "Must Have #25: Los Cuatro Fantasticos: Resuelvelo Todo": "Fantastic Four #570-574 (2009-10)",
     "Must Have #26: Spider-Man: De Regreso a Casa": "Amazing Spider-Man Vol. 2 #30-35 (2001)",
     "Must Have #27: Deadpool: La Guerra de Wade Wilson": "Deadpool: Wade Wilson's War #1-4 (2010)",
-    "Must Have #28: The New Mutants: La Saga del Oso Mistico": "New Mutants #18-21 (1984)"
+    "Must Have #28: The New Mutants: La Saga del Oso Mistico": "New Mutants #18-21 (1984)",
+    "Must Have #29: Capitan America: La Muerte del Sueño": "Captain America Vol. 5 #25-30 (2007)",
+    "Must Have #30: Guardianes de La Galaxia: Avengers Cosmicos": "Guardians of the Galaxy Vol. 3 #0.1 y #1-3 y Guardians of the Galaxy: Tomorrow's Avengers #1 (2013)",
+    "Must Have #31: Avengers Forever": "Avengers Forever #1-12 (1998-2000)",
+    "Must Have #32: Wolverine: Enemigo del Estado": "Wolverine Vol. 3 #20-32 (2004-05)",
+    "Must Have #33: Daredevil: Diablo Guardian": "Daredevil Vol. 2 #1-8 y Daredevil #1/2 (1998-99)",
+    "Must Have #34: X-Men: Cisma": "X-Men: Schism #1-5 y X-Men: Regenesis #1 (2011)",
+    "Must Have #35: Silver Surfer: Requiem": "Silver Surfer: Requiem #1-4 (2007)"
 };
 
 // Interpreta el contenido de RECOPILA_MARVEL como un conjunto de números originales ("serie#n").
