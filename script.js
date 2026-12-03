@@ -37806,7 +37806,14 @@ const RECOPILA_MARVEL = {
     "Colección Definitiva de Novelas Graficas de Marvel #79: El Increible Hulk: Separados": "Incredible Hulk Vol. 3 #1-7 (2011-12) (sin confirmar)",
     "Colección Definitiva de Novelas Graficas de Marvel #80: Wolverine y Los X.Men: Regenesis": "Wolverine and the X-Men #1-7 (2011-12) (sin confirmar)",
     "Colección Definitiva de Novelas Graficas de Marvel #81: Los Defensores: Quebrador de Mundos": "Defenders Vol. 4 #1-6 (2012) (sin confirmar)",
-    "Colección Definitiva de Novelas Graficas de Marvel #82: Avengers: Reunidos": "Avengers Assemble #1-8 (2012) (sin confirmar)"
+    "Colección Definitiva de Novelas Graficas de Marvel #82: Avengers: Reunidos": "Avengers Assemble #1-8 (2012) (sin confirmar)",
+    "Coleccion Definitivo de Novelas Graficas de Marvel #83: Heridas de Guerra": "Battle Scars #1-6 (2012) (sin confirmar)",
+    "Colección Definitiva de Novelas Graficas de Marvel #84: El Asombroso Spider-Man: isla Araña - Primera Parte": "Amazing Spider-Man #666-669, Venom Vol. 2 #6 y Spider-Island: Deadly Foes #1 (2011)",
+    "Colección Definitiva de Novelas Graficas de Marvel #85: El Asombroso Spider-Man: Isla Araña - Segunda Parte": "Amazing Spider-Man #670-672 y Venom Vol. 2 #7-8 (2011)",
+    "Colección Definitiva de Novelas Graficas de Marvel #86: Avengers vs X-Men: Primera Parte": "Avengers vs. X-Men #0-4 y AVX: Versus #1-2 (2012)",
+    "Colección Definitiva de Novelas Graficas de Marvel #87: Avengers vs X-Men: Segunda Parte": "Avengers vs. X-Men #5-8 y AVX: Versus #3-4 (2012)",
+    "Colección Definitiva de Novelas Graficas de Marvel #88 Avengers vs X-Men: Tercera Parte": "Avengers vs. X-Men #9-12 y AVX: Versus #5-6 (2012)",
+    "Colección Definitiva de Novelas Graficas de Marvel #89: Avengers: Fin de Los Tiempos": "Avengers Vol. 4 #31-34 (2012-13) (sin confirmar)"
 };
 
 // Interpreta el contenido de RECOPILA_MARVEL como un conjunto de números originales ("serie#n").
