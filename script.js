@@ -37884,7 +37884,14 @@ const RECOPILA_MARVEL = {
     "Must Have #18: Planeta Hulk": "Incredible Hulk Vol. 2 #92-105, Giant-Size Hulk Vol. 2 #1 y Amazing Fantasy Vol. 2 #15 (2006-07)",
     "Must Have #19: Daredevil: Padre": "Daredevil: Father #1-6 (2004-06)",
     "Must Have #20: X-Men: La Saga de Dark Phoenix": "Uncanny X-Men #129-137 (1980)",
-    "Must Have #21: Spider-Man: Negocios Familiares": "Amazing Spider-Man: Family Business (novela gráfica) (2014)"
+    "Must Have #21: Spider-Man: Negocios Familiares": "Amazing Spider-Man: Family Business (novela gráfica) (2014)",
+    "Must Have #22: Iron Man: Extremis": "Iron Man Vol. 4 #1-6 (2005-06)",
+    "Must Have #23: Capitan America: Winter Soldier": "Captain America Vol. 5 #8-9 y #11-14 (2005-06)",
+    "Must Have #24: Spider-Man: La Ultima Caceria de Kraven": "Web of Spider-Man #31-32, Amazing Spider-Man #293-294 y Spectacular Spider-Man #131-132 (1987)",
+    "Must Have #25: Los Cuatro Fantasticos: Resuelvelo Todo": "Fantastic Four #570-574 (2009-10)",
+    "Must Have #26: Spider-Man: De Regreso a Casa": "Amazing Spider-Man Vol. 2 #30-35 (2001)",
+    "Must Have #27: Deadpool: La Guerra de Wade Wilson": "Deadpool: Wade Wilson's War #1-4 (2010)",
+    "Must Have #28: The New Mutants: La Saga del Oso Mistico": "New Mutants #18-21 (1984)"
 };
 
 // Interpreta el contenido de RECOPILA_MARVEL como un conjunto de números originales ("serie#n").
