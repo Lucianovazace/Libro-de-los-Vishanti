@@ -37622,6 +37622,7 @@ const RECOPILA_MARVEL = {
     "Colección Definitiva de Novelas Graficas de Marvel #XV: X-Men: Ocaso de Los Mutantes": "X-Men #50-59 (1968-69) (sin confirmar)",
     "Coleccion Defintiiva de Novelas Graficas de Marvel #XVI: X-Men: A La Sombra de Sauron": "X-Men #60-66 y Amazing Adventures #11 (1969-72) (sin confirmar)",
     "Colección Definitiva de Novelas Graficas de Marvel #XVII: El Invencible Iron Man: El Principio del Fin": "Invincible Iron Man #14-23 (1969-70) (sin confirmar)",
+    "Colección Definitiva de Novelas Graficas de Marvel #XVIII: Origenes Marvel: Los Setenta": "Marvel Premiere #1, Hero for Hire #1, Marvel Spotlight #5, Marvel Premiere #15-16, Incredible Hulk #181, Nova #1, Captain Britain Weekly #1-2, Marvel Spotlight #32 y Savage She-Hulk #1 (1972-80) (sin confirmar)",
     "Coleccion Clasica de Marvel #74: Daredevil: Electro, ¡Y los Emisarios del Mal!": "Daredevil #33-38 (1967-68)",
     "Coleccion Clasica de Marvel #66: Daredevil: ¡Stilt-Man Ataca de Nuevo!": "Daredevil #28-32 y Daredevil Annual #1 (1967)",
     "Coleccion Clasica de Marvel #56: Daredevil: ¡El Misterio del Cazador Nocturno!": "Daredevil #22-27 (1966-67)",
