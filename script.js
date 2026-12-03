@@ -3269,6 +3269,7 @@ const listaMedia = [
     { titulo: "Colección Definitiva de Novelas Graficas de Marvel #45: Eternos", categoria: "marvel-edad-moderna-2", editorial: "panini", subtipo: "eternos", tipo: "Cómic", poster: "https://i1.whakoom.com/small/10/3b/3f13d5b1ff1f4ce6a67dcb2e38af6cb7.jpg" },
     { titulo: "Colección Marvel 80 Años #6: Nuevos Horizontes", categoria: "marvel-edad-moderna-2", editorial: "clarin", subtipo: "", tipo: "Cómic", poster: "https://i1.whakoom.com/small/0f/24/f76616270dc94cb1886992d6ba93bf36.jpg" },
     { titulo: "Colección Definitiva de Novelas Graficas de Marvel #42: Guerra Civil", categoria: "marvel-edad-moderna-2", editorial: "panini", subtipo: "iron-man,capitan-america,spider-man", tipo: "Cómic", poster: "https://i1.whakoom.com/small/02/1a/9c84d1cd8025447886d3977132e0602d.jpg" },
+    { titulo: "Colección Definitiva de Novelas Graficas de Marvel #47: Doctor Strange: El Juramento", categoria: "marvel-edad-moderna-2", editorial: "panini", subtipo: "doctor-strange", tipo: "Cómic", poster: "https://i1.whakoom.com/small/1c/16/941ec80d9967456cbda4d62a15fb167e.jpg" },
     { titulo: "Must Have #1: Civil War", categoria: "marvel-edad-moderna-2", editorial: "panini", subtipo: "iron-man,capitan-america,spider-man", tipo: "Cómic", poster: "https://i1.whakoom.com/large/2e/3c/eb9414b922ea4bb08da1f6cc6a5d3f00.jpg" },
     { titulo: "Marvel Excelsior #2: Civil War", categoria: "marvel-edad-moderna-2", editorial: "panini", subtipo: "iron-man,capitan-america,spider-man", tipo: "Cómic", poster: "https://i1.whakoom.com/small/32/33/267ca3ebf1e04726a07ba61349136f90.jpg" },
     { titulo: "Colección Marvel 80 Años #7: Guerra Civil", categoria: "marvel-edad-moderna-2", editorial: "clarin", subtipo: "", tipo: "Cómic", poster: "https://i1.whakoom.com/small/36/3d/04fe5c074d2a41bda419fc91338ca593.jpg" },
@@ -3299,7 +3300,6 @@ const listaMedia = [
     { titulo: "Los Heroes Mas Poderosos de Marvel #28: Iron Fist", categoria: "marvel-edad-moderna-2", editorial: "salvat", tipo: "Cómic", poster: "https://i1.whakoom.com/large/07/18/0cd13664b1c347d0a1e754dbe58a9ada.jpg" },
     { titulo: "Los Heroes Mas Poderosos de Marvel #29: Blade", categoria: "marvel-edad-moderna-2", editorial: "salvat", tipo: "Cómic", poster: "https://i1.whakoom.com/large/12/08/6353697e6b4c4ca8a5bf540bfbcde352.jpg" },
     { titulo: "Marvel Excelsior #8: Mythos", categoria: "marvel-edad-moderna-2", editorial: "panini", subtipo: "spider-man,hulk,cuatro-fantasticos,ghost-rider,capitan-america,x-men", tipo: "Cómic", poster: "https://entelequia.com.ar/storage/product_arch/2019/07/3378.webp" },
-    { titulo: "Colección Definitiva de Novelas Graficas de Marvel #47: Doctor Strange: El Juramento", categoria: "marvel-edad-moderna-2", editorial: "panini", subtipo: "doctor-strange", tipo: "Cómic", poster: "https://i1.whakoom.com/small/1c/16/941ec80d9967456cbda4d62a15fb167e.jpg" },
     { titulo: "Colección Definitiva de Novelas Graficas de Marvel #48: Capitan America: El Elegido", categoria: "marvel-edad-moderna-2", editorial: "panini", subtipo: "capitan-america", tipo: "Cómic", poster: "https://i1.whakoom.com/small/00/2d/005c69df4bb046b49226a36bc3363f8b.jpg" },
     { titulo: "Colección Definitiva de Novelas Graficas de Marvel #52: Thor: Renacido", categoria: "marvel-edad-moderna-2", editorial: "panini", subtipo: "thor", tipo: "Cómic", poster: "https://i1.whakoom.com/small/19/07/67f91d707f7f4008a465a107071d1304.jpg" },
     { titulo: "Colección Definitiva de Novelas Graficas de Marvel #53: La Muerte del Capitan America", categoria: "marvel-edad-moderna-2", editorial: "panini", subtipo: "capitan-america", tipo: "Cómic", poster: "https://i1.whakoom.com/small/20/0a/bb04887e7b0a48df8aacc92b7f4429c6.jpg" },
@@ -37758,7 +37758,14 @@ const RECOPILA_MARVEL = {
     "Colección Definitiva de Novelas Graficas de Marvel #30: She-Hulk: Verde y Soltera": "She-Hulk #1-6 (2004)",
     "Colección Definitiva de Novelas Graficas de Marvel #31: Nuevos Avengers: La Fuga": "New Avengers #1-6 (2005)",
     "Colección Definitiva de Novelas Graficas de Marvel #32: Dinastia M": "House of M #1-8 (2005)",
-    "Colección Definitiva de Novelas Graficas de Marvel #33: Los Ultimates: Superhumano": "Ultimates #1-6 (2002)"
+    "Colección Definitiva de Novelas Graficas de Marvel #33: Los Ultimates: Superhumano": "Ultimates #1-6 (2002)",
+    "Colección Definitiva de Novelas Graficas de Marvel #41: Marvel Zombies": "Marvel Zombies #1-5 (2005-06)",
+    "Colección Definitiva de Novelas Graficas de Marvel #42: Guerra Civil": "Civil War #1-7 (2006-07)",
+    "Colección Definitiva de Novelas Graficas de Marvel #43: Iron Man: Extremis": "Iron Man Vol. 4 #1-6 (2005-06)",
+    "Colección Definitiva de Novelas Graficas de Marvel #44: Capitan America: Soldado del Invierno": "Captain America Vol. 5 #1-7 (2005)",
+    "Colección Definitiva de Novelas Graficas de Marvel #45: Eternos": "Eternals Vol. 3 #1-7 (2006-07)",
+    "Colección Definitiva de Novelas Graficas de Marvel #46: Cuatro Fantasticos: El Fin": "Fantastic Four: The End #1-6 (2006-07)",
+    "Colección Definitiva de Novelas Graficas de Marvel #47: Doctor Strange: El Juramento": "Doctor Strange: The Oath #1-5 (2006-07)"
 };
 
 // Interpreta el contenido de RECOPILA_MARVEL como un conjunto de números originales ("serie#n").
