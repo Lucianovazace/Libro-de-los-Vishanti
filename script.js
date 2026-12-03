@@ -37825,7 +37825,12 @@ const RECOPILA_MARVEL = {
     "Colección Definitiva de Novelas Graficas de Marvel #98: Nuevos Avengers: Todo Muere": "New Avengers Vol. 3 #1-6 (2013) (sin confirmar)",
     "Coleccion de Novelas Graficas de Marvel #99: Superior Spider-Man: Mi Propio Peor Enemigo": "Amazing Spider-Man #699 y Superior Spider-Man #1-5 (2012-13) (sin confirmar)",
     "Coleccion de Novelas Graficas de Marvel #100: Guardianes de La Galaxia: Avengers Cosmicos": "Guardians of the Galaxy Vol. 3 #0.1 y #1-3 y Guardians of the Galaxy: Tomorrow's Avengers #1 (2013) (sin confirmar)",
-    "Coleccion de Novelas Graficas de Marvel #101: Nova: Origenes": "Nova Vol. 5 #1-5 y Marvel Now! Point One #1 (2012-13) (sin confirmar)"
+    "Coleccion de Novelas Graficas de Marvel #101: Nova: Origenes": "Nova Vol. 5 #1-5 y Marvel Now! Point One #1 (2012-13) (sin confirmar)",
+    "Coleccion Definitiva de Novelas Graficas de Marvel #104: Avengers Arena: Matar o Morir": "Avengers Arena #1-7 (2012-13)",
+    "Coleccion Definitiva de Novelas Graficas de Marvel #105: Ms. Marvel: Fuera de lo Normal": "Ms. Marvel Vol. 3 #1-5 y All-New Marvel Now! Point One #1 (2014) (sin confirmar)",
+    "Coleccion Definitiva de Novelas Graficas de Marvel #106: Silver Surfer: Nuevo Amanecer": "Silver Surfer Vol. 6 #1-5 (2014) (sin confirmar)",
+    "Coleccion Definitiva de Novelas Graficas de Marvel #107: El Nuevo Ghost Rider: Motores de Venganza": "All-New Ghost Rider #1-5 (2014) (sin confirmar)",
+    "Coleccion Definitiva de Novelas Graficas de Marvel #110: La Muerte de Wolverine": "Death of Wolverine #1-4 (2014) (sin confirmar)"
 };
 
 // Interpreta el contenido de RECOPILA_MARVEL como un conjunto de números originales ("serie#n").
