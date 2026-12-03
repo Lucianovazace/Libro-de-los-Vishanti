@@ -37772,7 +37772,14 @@ const RECOPILA_MARVEL = {
     "Colección Definitiva de Novelas Graficas de Marvel #44: Capitan America: Soldado del Invierno": "Captain America Vol. 5 #1-7 (2005)",
     "Colección Definitiva de Novelas Graficas de Marvel #45: Eternos": "Eternals Vol. 3 #1-7 (2006-07)",
     "Colección Definitiva de Novelas Graficas de Marvel #46: Cuatro Fantasticos: El Fin": "Fantastic Four: The End #1-6 (2006-07)",
-    "Colección Definitiva de Novelas Graficas de Marvel #47: Doctor Strange: El Juramento": "Doctor Strange: The Oath #1-5 (2006-07)"
+    "Colección Definitiva de Novelas Graficas de Marvel #47: Doctor Strange: El Juramento": "Doctor Strange: The Oath #1-5 (2006-07)",
+    "Colección Definitiva de Novelas Graficas de Marvel #48: Capitan America: El Elegido": "Captain America: The Chosen #1-6 (2007-08)",
+    "Colección Definitiva de Novelas Graficas de Marvel #49: El Increible Hulk: Planeta Hulk Parte 1": "Incredible Hulk Vol. 2 #92-99 (2006) (sin confirmar)",
+    "Colección Definitiva de Novelas Graficas de Marvel #50: El Increible Hulk: Planeta Hulk Parte 2": "Incredible Hulk Vol. 2 #100-105 (2007) (sin confirmar)",
+    "Colección Definitiva de Novelas Graficas de Marvel #51: Capitan America: Soldado de Invierno Parte II": "Captain America Vol. 5 #8-9 y #11-14 (2005-06) (sin confirmar)",
+    "Colección Definitiva de Novelas Graficas de Marvel #52: Thor: Renacido": "Thor Vol. 3 #1-6 (2007-08) (sin confirmar)",
+    "Colección Definitiva de Novelas Graficas de Marvel #53: La Muerte del Capitan America": "Captain America Vol. 5 #25 y Fallen Son: The Death of Captain America #1-5 (2007) (sin confirmar)",
+    "Colección Definitiva de Novelas Graficas de Marvel #54: Guerra Mundial Hulk": "World War Hulk #1-5 (2007-08) (sin confirmar)"
 };
 
 // Interpreta el contenido de RECOPILA_MARVEL como un conjunto de números originales ("serie#n").
