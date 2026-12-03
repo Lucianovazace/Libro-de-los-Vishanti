@@ -37906,7 +37906,11 @@ const RECOPILA_MARVEL = {
     "Secret Wars #3: Guerra Civil + Inhumanos": "Secret Wars: Civil War #1-5 y Inhumans: Attilan Rising #1-5 (2015)",
     "Secret Wars #4: Hulk": "Planet Hulk #1-5 y Future Imperfect #1-5 (2015) (sin confirmar)",
     "Secret Wars #5: Spider-Man": "Amazing Spider-Man: Renew Your Vows #1-5 y Secret Wars: Spider-Island #1-5 (2015)",
-    "Secret Wars #6: Guardianes de La Galaxia": "Guardians of Knowhere #1-4 y Star-Lord and Kitty Pryde #1-3 (2015)"
+    "Secret Wars #6: Guardianes de La Galaxia": "Guardians of Knowhere #1-4 y Star-Lord and Kitty Pryde #1-3 (2015)",
+    "Secret Wars #13: Uncanny X-Men": "House of M #1-4 y Inferno #1-5 (2015) (sin confirmar)",
+    "Secret Wars #14: Era de Ultron vs Marvel Zombies": "Age of Ultron vs. Marvel Zombies #1-4 (2015) (sin confirmar)",
+    "Secret Wars #15: X-Men ´92": "X-Men '92 Infinite Comics #1-8 (2015) (sin confirmar)",
+    "Secret Wars #16:  Volumen 3": "Secret Wars #7-9 y Secret Wars Journal #4-5 (2015) (sin confirmar)"
 };
 
 // Interpreta el contenido de RECOPILA_MARVEL como un conjunto de números originales ("serie#n").
