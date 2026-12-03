@@ -38157,6 +38157,21 @@ const RECOPILA_MARVEL = {
     "Marvel Ultimate Edicion Integral #18: The Ultimates 02: Dioses y Monstruos": "Ultimates 2 #1-6 (2005) (sin confirmar)",
     "Marvel Ultimate Edicion Integral #19: The Ultimates 03: El Gran Robo de America": "Ultimates 2 #7-13 y Ultimates Annual #1 (2005-07) (sin confirmar)",
     "Marvel Ultimate Edicion Integral #20: Ultimate Spider-Man 08: Matanza": "Ultimate Spider-Man #60-71 (2004-05) (sin confirmar)",
+    "Colección Guerra Civil #1: Rumbo al Capitolio": "Amazing Spider-Man #529-531 y Civil War #1 (2006)",
+    "Colección Guerra Civil #2: Los Illuminati": "Fantastic Four #536-537, New Avengers: Illuminati #1 y Civil War: Choosing Sides #1 (2006)",
+    "Colección Guerra Civil #3: Desunidos": "Wolverine Vol. 3 #42, Amazing Spider-Man #532, Civil War #2 y New Avengers #21 (2006)",
+    "Colección Guerra Civil #4: Escogiendo Bando": "Wolverine Vol. 3 #43, Amazing Spider-Man #533, Fantastic Four #538 y Civil War: X-Men #1 (2006)",
+    "Colección Guerra Civil #5: Mercenarios": "Civil War #3, Cable & Deadpool #30, New Avengers #22 y Wolverine Vol. 3 #44 (2006)",
+    "Colección Guerra Civil #6: Pelea en las Calles": "Amazing Spider-Man #534, Fantastic Four #539, Civil War: X-Men #2 y New Avengers #23 (2006)",
+    "Colección Guerra Civil #7: Mutantes": "Wolverine Vol. 3 #45, Cable & Deadpool #31, Civil War: X-Men #3 y Civil War #4 (2006)",
+    "Colección Guerra Civil #8: Tambores de Guerra": "Wolverine Vol. 3 #46, Captain America Vol. 5 #22, Cable & Deadpool #32 y Amazing Spider-Man #535 (2006)",
+    "Colección Guerra Civil #9: La Venganza de Wolverine": "Fantastic Four #540, Civil War: X-Men #4, Wolverine Vol. 3 #47 y Captain America Vol. 5 #23 (2006)",
+    "Colección Guerra Civil #10: Amigo Enemigo": "New Avengers #24-25, Civil War #5 y Iron Man Vol. 4 #13 (2006)",
+    "Colección Guerra Civil #11: El Diario de Punisher": "Punisher: War Journal Vol. 2 #1, Amazing Spider-Man #536 y Black Panther Vol. 4 #22 (2006)",
+    "Colección Guerra Civil #12: Crímenes de Guerra": "Captain America Vol. 5 #24, Civil War: War Crimes #1 y Iron Man Vol. 4 #14 (2006)",
+    "Colección Guerra Civil #13: Crímenes de Guerra II": "Fantastic Four #541, Black Panther Vol. 4 #23, Punisher: War Journal Vol. 2 #2 y Civil War #6 (2006-07)",
+    "Colección Guerra Civil #14: Crímenes de Guerra III": "Amazing Spider-Man #537, Fantastic Four #542, Punisher: War Journal Vol. 2 #3 y Black Panther Vol. 4 #24 (2007)",
+    "Colección Guerra Civil #15: Rendición": "Civil War #7, Amazing Spider-Man #538 y Black Panther Vol. 4 #25 (2007)"
 };
 
 // "Contiene" de DC (misma lógica y mismo formato que RECOPILA_MARVEL): título EXACTO del tomo del sitio -> números
