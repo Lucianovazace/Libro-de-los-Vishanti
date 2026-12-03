@@ -3460,6 +3460,9 @@ const listaMedia = [
     { titulo: "Must Have #8: La Muerte de Wolverine", categoria: "marvel-actualidad", editorial: "panini", subtipo: "wolverine", tipo: "Cómic", poster: "https://i1.whakoom.com/small/13/26/ca54af0b40bd4b7bacb1ba4e7ab94559.jpg" },
     { titulo: "Marvel Excelsior #20: La Muerte de Wolverine", categoria: "marvel-actualidad", editorial: "panini", subtipo: "wolverine", tipo: "Cómic", poster: "https://revisterianippur.com/wp-content/uploads/2024/01/muerte-wolv.webp" },
     { titulo: "Marvel Excelsior #34: Civil War II", categoria: "marvel-actualidad", editorial: "panini", subtipo: "iron-man,capitan-america,spider-man", tipo: "Cómic", poster: "https://http2.mlstatic.com/D_NQ_NP_637689-MLA48687686631_122021-O.webp" },
+    { titulo: "Deadpool y Wolverine #2: X-Men '92: La Saga Continúa", categoria: "marvel-actualidad", editorial: "ovni", subtipo: "x-men", tipo: "Cómic", poster: "https://acdn-us.mitiendanube.com/stores/004/072/631/products/deadpool-wolverine-2026-1000x1000_2-15d9ba82ce68c97b5517821488048166-640-0.webp" },
+    { titulo: "Deadpool y Wolverine #5: X-Men '92: Génesis X-Trema", categoria: "marvel-actualidad", editorial: "ovni", subtipo: "x-men", tipo: "Cómic", poster: "https://acdn-us.mitiendanube.com/stores/004/072/631/products/deadpool-wolverine-2026-1000x1000_5-6182babf2f199fd16117821488281082-640-0.webp" },
+    { titulo: "Deadpool y Wolverine #8: X-Men '92: Lilapalooza", categoria: "marvel-actualidad", editorial: "ovni", subtipo: "x-men", tipo: "Cómic", poster: "https://acdn-us.mitiendanube.com/stores/004/072/631/products/deadpool-wolverine-2026-1000x1000_8-9cc9c64661f74783e817821488461983-640-0.webp" },
     { titulo: "Marvel Excelsior #16: El Invencible Iron Man: La Busqueda de Tony Stark", categoria: "marvel-actualidad", editorial: "panini", subtipo: "iron-man", tipo: "Cómic", poster: "https://http2.mlstatic.com/D_NQ_NP_2X_852237-MLA42492325286_072020-F.webp" },
     { titulo: "Marvel Excelsior #15: X-Men: Resurrecion del Fenix", categoria: "marvel-actualidad", editorial: "panini", subtipo: "x-men", tipo: "Cómic", poster: "https://http2.mlstatic.com/D_NQ_NP_745030-MLA28469672883_102018-O.webp" },
     { titulo: "Marvel Excelsior #17: Venom: Primer Anfitrion", categoria: "marvel-actualidad", editorial: "panini", subtipo: "venom", tipo: "Cómic", poster: "https://i1.whakoom.com/small/20/01/b8edfce352b54c60aa302574cfdcca72.jpg" },
@@ -3516,9 +3519,6 @@ const listaMedia = [
     { titulo: "The Best of Marvel #3: Los Vengadores: La Hueste Final", categoria: "marvel-actualidad", editorial: "salvat", subtipo: "iron-man,thor,hulk,capitan-america", tipo: "Cómic", poster: "https://i1.whakoom.com/large/32/3c/d996afb3c6234cb2b5ed519d3400b00d.jpg" },
     { titulo: "The Best of Marvel #2: X-Men: Dinastía de X / Potencias de X 1", categoria: "marvel-actualidad", editorial: "salvat", subtipo: "x-men", tipo: "Cómic", poster: "https://i1.whakoom.com/large/3f/19/4600ddaf09a44341b8afb6b505190536.jpg" },
     { titulo: "The Best of Marvel #7: X-Men: Dinastía de X / Potencias de X 2", categoria: "marvel-actualidad", editorial: "salvat", subtipo: "x-men", tipo: "Cómic", poster: "https://i1.whakoom.com/large/3f/13/ca68199481eb4b4bb21ffd553fac5fa3.jpg" },
-    { titulo: "Deadpool y Wolverine #2: X-Men '92: La Saga Continúa", categoria: "marvel-actualidad", editorial: "ovni", subtipo: "x-men", tipo: "Cómic", poster: "https://acdn-us.mitiendanube.com/stores/004/072/631/products/deadpool-wolverine-2026-1000x1000_2-15d9ba82ce68c97b5517821488048166-640-0.webp" },
-    { titulo: "Deadpool y Wolverine #5: X-Men '92: Génesis X-Trema", categoria: "marvel-actualidad", editorial: "ovni", subtipo: "x-men", tipo: "Cómic", poster: "https://acdn-us.mitiendanube.com/stores/004/072/631/products/deadpool-wolverine-2026-1000x1000_5-6182babf2f199fd16117821488281082-640-0.webp" },
-    { titulo: "Deadpool y Wolverine #8: X-Men '92: Lilapalooza", categoria: "marvel-actualidad", editorial: "ovni", subtipo: "x-men", tipo: "Cómic", poster: "https://acdn-us.mitiendanube.com/stores/004/072/631/products/deadpool-wolverine-2026-1000x1000_8-9cc9c64661f74783e817821488461983-640-0.webp" },
     { titulo: "Deadpool y Wolverine #10: X-Men '92: La Era de Krakoa", categoria: "marvel-actualidad", editorial: "ovni", subtipo: "x-men", tipo: "Cómic", poster: "https://acdn-us.mitiendanube.com/stores/004/072/631/products/deadpool-wolverine-2026-1000x1000_10-f45f6514ce4eab888a17821488681767-640-0.webp" },
     { titulo: "Deadpool y Wolverine #6: Wolverine: Parche", categoria: "marvel-actualidad", editorial: "ovni", subtipo: "x-men", tipo: "Cómic", poster: "https://acdn-us.mitiendanube.com/stores/004/072/631/products/deadpool-wolverine-2026-1000x1000_6-1ecf17b2212573634d17818811205566-640-0.webp" },
     { titulo: "Deadpool y Wolverine #7: Deadpool: Juegos Mentales", categoria: "marvel-actualidad", editorial: "ovni", subtipo: "deadpool", tipo: "Cómic", poster: "https://acdn-us.mitiendanube.com/stores/004/072/631/products/deadpool-wolverine-2026-1000x1000_7-90635457bfed2942f917818815167690-640-0.webp" },
@@ -37997,7 +37997,10 @@ const RECOPILA_MARVEL = {
     "Superior Spider-Man #9": "Superior Spider-Man #20-21 (2013) (sin confirmar)",
     "Superior Spider-Man #10: Las Horas Mas Oscuras": "Superior Spider-Man #22-26 (2013-14) (sin confirmar)",
     "Superior Spider-Man #11:  Nacion Goblin #1": "Superior Spider-Man #27-29 (2014) (sin confirmar)",
-    "Superior Spider-Man #12: Nacion Goblin Conclusion": "Superior Spider-Man #30-31 (2014) (sin confirmar)"
+    "Superior Spider-Man #12: Nacion Goblin Conclusion": "Superior Spider-Man #30-31 (2014) (sin confirmar)",
+    "Deadpool y Wolverine #8: X-Men '92: Lilapalooza": "X-Men '92 Vol. 2 #6-10 (2016-17)",
+    "Deadpool y Wolverine #9: Wolverine: Para Rusia con Amor": "Wolverine: First Class #5-8 y Uncanny X-Men #139-140 (2008, 1980)",
+    "Deadpool y Wolverine #10: X-Men '92: La Era de Krakoa": "X-Men '92: House of XCII #1-5 (2022)"
 };
 
 // Interpreta el contenido de RECOPILA_MARVEL como un conjunto de números originales ("serie#n").
