@@ -37786,7 +37786,14 @@ const RECOPILA_MARVEL = {
     "Colección Definitiva de Novelas Graficas de Marvel #58: Iron Man: Las Cinco Pesadillas": "Invincible Iron Man #1-7 (2008-09)",
     "Colección Definitiva de Novelas Graficas de Marvel #59: El Sitio": "Siege #1-4 y Siege: The Cabal #1 (2010)",
     "Colección Definitiva de Novelas Graficas de Marvel #60: Astonishing Thor": "Astonishing Thor #1-5 (2011)",
-    "Colección Definitiva de Novelas Graficas de Marvel #61: Avengers: Las Guerras Asgardianas": "Avengers Prime #1-5 (2010-11)"
+    "Colección Definitiva de Novelas Graficas de Marvel #61: Avengers: Las Guerras Asgardianas": "Avengers Prime #1-5 (2010-11)",
+    "Colección Definitiva de Novelas Graficas de Marvel #62: Avengers Secretos: Mision a Marte": "Secret Avengers #1-5 (2010)",
+    "Colección Definitiva de Novelas Graficas de Marvel #63: Deadpool: La Guerra de Wade Wilson": "Deadpool: Wade Wilson's War #1-4 (2010) (sin confirmar)",
+    "Colección Definitiva de Novelas Graficas de Marvel #64: El Imperativo Thanos": "The Thanos Imperative: Ignition #1, The Thanos Imperative #1-6 y The Thanos Imperative: Devastation #1 (2010-11) (sin confirmar)",
+    "Colección Definitiva de Novelas Graficas de Marvel #65: Shadowland": "Shadowland #1-5 (2010) (sin confirmar)",
+    "Colección Definitiva de Novelas Graficas de Marvel # 66 Avengers: La Cruzada de Los NIños": "Uncanny X-Men #526, Avengers: The Children's Crusade #1-9 y Avengers: The Children's Crusade - Young Avengers #1 (2010-12) (sin confirmar)",
+    "Colección Definitiva de Novelas Graficas de Marvel #67: Hulk: Tierra Quemada": "Hulk Vol. 2 #25-30 (2010-11) (sin confirmar)",
+    "Colección Definitiva de Novelas Graficas de Marvel #68: Venom": "Venom Vol. 2 #1-5 (2011)"
 };
 
 // Interpreta el contenido de RECOPILA_MARVEL como un conjunto de números originales ("serie#n").
