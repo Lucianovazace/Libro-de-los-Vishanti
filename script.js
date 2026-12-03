@@ -3101,7 +3101,6 @@ const listaMedia = [
     { titulo: "Marvel Excelsior #6: Elektra: Asesina", categoria: "marvel-edad-moderna-1", editorial: "panini", subtipo: "daredevil", tipo: "Cómic", poster: "https://http2.mlstatic.com/D_NQ_NP_942846-MLU69754853582_062023-O.webp" },
     { titulo: "Must Have #7: Daredevil: El Hombre Sin Miedo", categoria: "marvel-edad-moderna-1", editorial: "panini", subtipo: "daredevil", tipo: "Cómic", poster: "https://i1.whakoom.com/small/1f/09/e2d17883bc0a4282ad71e684179af974.jpg" },
     { titulo: "Must Have #13: Marvels", categoria: "marvel-edad-moderna-1", editorial: "panini", subtipo: "spider-man,thor,iron-man", tipo: "Cómic", poster: "https://i1.whakoom.com/small/3b/06/77844475f1854bcbbd115a0f734c4d48.jpg" },
-    { titulo: "Marvel Excelsior #15: X-Men: Resurrecion del Fenix", categoria: "marvel-edad-moderna-1", editorial: "panini", subtipo: "x-men", tipo: "Cómic", poster: "https://http2.mlstatic.com/D_NQ_NP_745030-MLA28469672883_102018-O.webp" },
     { titulo: "Los Villanos Mas Malvados de Marvel #7: Apocalipsis: El Nacimiento de Apocalipsis", categoria: "marvel-edad-moderna-1", editorial: "salvat", subtipo: "x-men", tipo: "Cómic", poster: "https://i1.whakoom.com/large/10/2d/f47690711b324f9288111ebad021b91d" },
     { titulo: "Los Villanos Mas Malvados de Marvel #3: Magneto: La Guerra de Magneto", categoria: "marvel-edad-moderna-1", editorial: "salvat", subtipo: "x-men", tipo: "Cómic", poster: "https://i1.whakoom.com/large/16/13/80b0e75ebcc34c339a84745663fb63ea" },
     { titulo: "Must Have #37: X-Men: Genesis Mutante 2.0", categoria: "marvel-edad-moderna-1", editorial: "panini", subtipo: "x-men", tipo: "Cómic", poster: "https://i1.whakoom.com/small/34/1d/dbbbe4b1ec88493fae98a2053a996022.jpg" },
@@ -3469,6 +3468,7 @@ const listaMedia = [
     { titulo: "Coleccion Definitiva de Novelas Graficas de Marvel #110: La Muerte de Wolverine", categoria: "marvel-actualidad", editorial: "panini", subtipo: "wolverine", tipo: "Cómic", poster: "https://i1.whakoom.com/small/06/2a/cfb083900a564e1483f7651dfb308421.jpg" },
     { titulo: "Must Have #8: La Muerte de Wolverine", categoria: "marvel-actualidad", editorial: "panini", subtipo: "wolverine", tipo: "Cómic", poster: "https://i1.whakoom.com/small/13/26/ca54af0b40bd4b7bacb1ba4e7ab94559.jpg" },
     { titulo: "Marvel Excelsior #20: La Muerte de Wolverine", categoria: "marvel-actualidad", editorial: "panini", subtipo: "wolverine", tipo: "Cómic", poster: "https://revisterianippur.com/wp-content/uploads/2024/01/muerte-wolv.webp" },
+    { titulo: "Marvel Excelsior #15: X-Men: Resurrecion del Fenix", categoria: "marvel-actualidad", editorial: "panini", subtipo: "x-men", tipo: "Cómic", poster: "https://http2.mlstatic.com/D_NQ_NP_745030-MLA28469672883_102018-O.webp" },
     { titulo: "Avengers - Los Heroes Mas Poderosos de La Tierra #0: La Amenaza Final", categoria: "marvel-actualidad", editorial: "ovni", subtipo: "iron-man,capitan-america,thor", tipo: "Cómic", poster: "https://i1.whakoom.com/small/2e/0b/55e93a9fa7bf48c29ea9e829d5cd5315.jpg" },
     { titulo: "Avengers - Los Heroes Mas Poderosos de La Tierra #1: La Guerra de Los Vampiros", categoria: "marvel-actualidad", editorial: "ovni", subtipo: "iron-man,capitan-america,thor", tipo: "Cómic", poster: "https://i1.whakoom.com/small/37/25/63ea1617beeb439b8c67ebb79581440c.jpg" },
     { titulo: "Avengers - Los Heroes Mas Poderosos de La Tierra #2: La Guerra de Los Reinos", categoria: "marvel-actualidad", editorial: "ovni", subtipo: "iron-man,capitan-america,thor", tipo: "Cómic", poster: "https://i1.whakoom.com/small/2b/0c/32c968461c9d45558f24f9866de9381d.jpg" },
@@ -37838,7 +37838,13 @@ const RECOPILA_MARVEL = {
     "Marvel Excelsior #5: Daredevil: Elektra Vive De Nuevo + Amor y Furia": "Marvel Graphic Novel #24 y Elektra Lives Again (1986-90)",
     "Marvel Excelsior #6: Elektra: Asesina": "Elektra: Assassin #1-8 (1986-87)",
     "Marvel Excelsior #7: X-Men: Genesis Mutante": "X-Men Vol. 2 #1-7 (1991-92)",
-    "Marvel Excelsior #8: Mythos": "Mythos: X-Men #1, Mythos: Hulk #1, Mythos: Ghost Rider #1, Mythos: Spider-Man #1, Mythos: Fantastic Four #1 y Mythos: Captain America #1 (2006-08)"
+    "Marvel Excelsior #8: Mythos": "Mythos: X-Men #1, Mythos: Hulk #1, Mythos: Ghost Rider #1, Mythos: Spider-Man #1, Mythos: Fantastic Four #1 y Mythos: Captain America #1 (2006-08)",
+    "Marvel Excelsior #9: La Muerte del Capitan America": "Captain America Vol. 5 #25 y Fallen Son: The Death of Captain America #1-5 (2007)",
+    "Marvel Excelsior #10: Spider-Man: Azul": "Spider-Man: Blue #1-6 (2002-03)",
+    "Marvel Excelsior #12: Avengers: La Guerra del Infinito": "Infinity War #1-6 (1992)",
+    "Marvel Excelsior #13: Avengers vs X-Men": "Avengers vs. X-Men #0-12 y AVX: Consequences #1-5 (2012)",
+    "Marvel Excelsior #14: Avengers: El Guantelete del Infinito": "Infinity Gauntlet #1-6 (1991) (sin confirmar)",
+    "Marvel Excelsior #15: X-Men: Resurrecion del Fenix": "Phoenix Resurrection: The Return of Jean Grey #1-5 (2017-18)"
 };
 
 // Interpreta el contenido de RECOPILA_MARVEL como un conjunto de números originales ("serie#n").
