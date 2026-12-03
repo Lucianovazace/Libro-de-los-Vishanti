@@ -3434,9 +3434,9 @@ const listaMedia = [
     { titulo: "Must Have #6: Thanos: El Origen", categoria: "marvel-actualidad", editorial: "panini", subtipo: "thanos", tipo: "Cómic", poster: "https://i1.whakoom.com/small/06/27/7ff22d0bb6694368a6892718dce79c9d.jpg" },
     { titulo: "Marvel Excelsior #19: Vision", categoria: "marvel-actualidad", editorial: "panini", subtipo: "vision", tipo: "Cómic", poster: "https://nubecomics.com/wp-content/uploads/2020/11/vision.jpg" },
     { titulo: "Marvel Excelsior #32: Universo Venom", categoria: "marvel-actualidad", editorial: "panini", subtipo: "venom", tipo: "Cómic", poster: "https://http2.mlstatic.com/D_NQ_NP_839537-MLA48439956496_122021-O.webp" },
-    { titulo: "Must Have #21: Spider-Man: Negocios Familiares", categoria: "marvel-actualidad", editorial: "panini", subtipo: "spider-man", tipo: "Cómic", poster: "https://i1.whakoom.com/small/29/37/231b189bf9f74cda89bbc5069af789ba.jpg" },
     { titulo: "Coleccion Definitiva de Novelas Graficas de Marvel #104: Avengers Arena: Matar o Morir", categoria: "marvel-actualidad", editorial: "panini", subtipo: "avengers-arena", tipo: "Cómic", poster: "https://i1.whakoom.com/small/26/0f/253e1dfaa3834d26b70cf5af4540649a.jpg" },
     { titulo: "Coleccion Definitiva de Novelas Graficas de Marvel #105: Ms. Marvel: Fuera de lo Normal", categoria: "marvel-actualidad", editorial: "panini", subtipo: "ms-marvel", tipo: "Cómic", poster: "https://i1.whakoom.com/small/0f/02/a41b1ed170994cb2834c8bbb4a6eefa4.jpg" },
+    { titulo: "Must Have #21: Spider-Man: Negocios Familiares", categoria: "marvel-actualidad", editorial: "panini", subtipo: "spider-man", tipo: "Cómic", poster: "https://i1.whakoom.com/small/29/37/231b189bf9f74cda89bbc5069af789ba.jpg" },
     { titulo: "Los Heroes Mas Poderosos de Marvel #98: Ms. Marvel (Kamala Khan)", categoria: "marvel-actualidad", editorial: "salvat", subtipo: "ms-marvel", tipo: "Cómic", poster: "https://i1.whakoom.com/large/37/3f/3782e4bb70da4e26bc27cfe3e71d93e1.jpg" },
     { titulo: "Coleccion Definitiva de Novelas Graficas de Marvel #106: Silver Surfer: Nuevo Amanecer", categoria: "marvel-actualidad", editorial: "panini", subtipo: "silver-surfer", tipo: "Cómic", poster: "https://i1.whakoom.com/small/0f/36/cd993120adfd42ffa82f0c04e2fa8e6a.jpg" },
     { titulo: "Coleccion Definitiva de Novelas Graficas de Marvel #107: El Nuevo Ghost Rider: Motores de Venganza", categoria: "marvel-actualidad", editorial: "panini", subtipo: "ghost-rider", tipo: "Cómic", poster: "https://i1.whakoom.com/small/1b/06/e0800c8cdae840de8e1578a3893126eb.jpg" },
@@ -37877,7 +37877,14 @@ const RECOPILA_MARVEL = {
     "Must Have #11: Invasion Secreta": "Secret Invasion #1-8 (2008-09)",
     "Must Have #12: Avengers: Ultron Ilimitado": "Avengers Vol. 3 #0 y #19-22 (1999)",
     "Must Have #13: Marvels": "Marvels #0-4 y Marvels: Epilogue #1 (1994 y 2019)",
-    "Must Have #14: Venom: Origen Oscuro": "Venom: Dark Origin #1-5 (2008-09)"
+    "Must Have #14: Venom: Origen Oscuro": "Venom: Dark Origin #1-5 (2008-09)",
+    "Must Have #15: Los Nuevos Avengers: La Fuga": "New Avengers #1-6 (2005)",
+    "Must Have #16: X-Men: Dias del Futuro Pasado": "Uncanny X-Men #138-143 (1980-81)",
+    "Must Have #17: El Guantelete del Infinito": "Infinity Gauntlet #1-6 (1991)",
+    "Must Have #18: Planeta Hulk": "Incredible Hulk Vol. 2 #92-105, Giant-Size Hulk Vol. 2 #1 y Amazing Fantasy Vol. 2 #15 (2006-07)",
+    "Must Have #19: Daredevil: Padre": "Daredevil: Father #1-6 (2004-06)",
+    "Must Have #20: X-Men: La Saga de Dark Phoenix": "Uncanny X-Men #129-137 (1980)",
+    "Must Have #21: Spider-Man: Negocios Familiares": "Amazing Spider-Man: Family Business (novela gráfica) (2014)"
 };
 
 // Interpreta el contenido de RECOPILA_MARVEL como un conjunto de números originales ("serie#n").
