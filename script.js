@@ -38245,7 +38245,7 @@ const RECOPILA_MARVEL = {
     "Marvel Ultimate Edicion Integral #3: The Ultimates 01: Vengadores": "Ultimates #1-13 (2002-04) (sin confirmar)",
     "Marvel Ultimate Edicion Integral #4: Ultimate Spider-Man 02: Un Mundo Compartido": "Ultimate Marvel Team-Up #1-8 (2001) (sin confirmar)",
     "Marvel Ultimate Edicion Integral #5: Ultimate Fantastic Four 01: Lo Fantastico": "Ultimate Fantastic Four #1-12 (2004-05) (sin confirmar)",
-    "Marvel Ultimate Edicion integral #6: Ultimate Spider-Man 03: Problemas Por Duplicado": "Ultimate Spider-Man #14-27 (2001-02) (sin confirmar)",
+    "Marvel Ultimate Edicion integral #6: Ultimate Spider-Man 03: Problemas Por Duplicado": "Ultimate Spider-Man #14-27 (2001-02)",
     "Marvel Ultimate Edicion Integral #7: Ultimate X-Men 02: Gira Mundial": "Ultimate X-Men #13-25 (2002-03) (sin confirmar)",
     "Marvel Ultimate Edicion Integral #8 Ultimate Spider-Man 04: Encuentros Extraños": "Ultimate Marvel Team-Up #9-16 y Ultimate Spider-Man Super Special #1 (2001-02) (sin confirmar)",
     "Marvel Ultimate Edicion Integral #9: Ultimate X-Men 03: El Retorno del Rey": "Ultimate War #1-4 y Ultimate X-Men #26-33 (2003) (sin confirmar)",
@@ -38274,7 +38274,8 @@ const RECOPILA_MARVEL = {
     "Colección Guerra Civil #12: Crímenes de Guerra": "Captain America Vol. 5 #24, Civil War: War Crimes #1 y Iron Man Vol. 4 #14 (2006)",
     "Colección Guerra Civil #13: Crímenes de Guerra II": "Fantastic Four #541, Black Panther Vol. 4 #23, Punisher: War Journal Vol. 2 #2 y Civil War #6 (2006-07)",
     "Colección Guerra Civil #14: Crímenes de Guerra III": "Amazing Spider-Man #537, Fantastic Four #542, Punisher: War Journal Vol. 2 #3 y Black Panther Vol. 4 #24 (2007)",
-    "Colección Guerra Civil #15: Rendición": "Civil War #7, Amazing Spider-Man #538 y Black Panther Vol. 4 #25 (2007)"
+    "Colección Guerra Civil #15: Rendición": "Civil War #7, Amazing Spider-Man #538 y Black Panther Vol. 4 #25 (2007)",
+    "Ultimate Spider-Man Vol. 1 (Ovni)": "Ultimate Spider-Man Vol. 3 #1-6 (2024)",
 };
 
 // "Contiene" de DC (misma lógica y mismo formato que RECOPILA_MARVEL): título EXACTO del tomo del sitio -> números
