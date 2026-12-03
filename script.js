@@ -38016,6 +38016,7 @@ const RECOPILA_MARVEL = {
     "Superior Spider-Man #2": "Superior Spider-Man #3-4 y Avenging Spider-Man #17 (2013) (deducido)",
     "Superior Spider-Man #3": "Superior Spider-Man #5-6 y Avenging Spider-Man #18-19 (2013)",
     "Superior Spider-Man #4: Mente Traumada": "Superior Spider-Man #7-9 (2013)",
+    "Superior Spider-Man #5": "Superior Spider-Man #10 y Avenging Spider-Man #20-22 (2013)",
     "Superior Spider.Man #6: Sin Salida": "Superior Spider-Man #11-13 (2013) (sin confirmar)",
     "Superior Spider-Man #7: Corre Goblin, Corre": "Superior Spider-Man #14-16 (2013) (deducido)",
     "Superior Spider-Man #8": "Superior Spider-Man #17-19 (2013) (deducido)",
