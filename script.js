@@ -37793,7 +37793,13 @@ const RECOPILA_MARVEL = {
     "Colección Definitiva de Novelas Graficas de Marvel #65: Shadowland": "Shadowland #1-5 (2010) (sin confirmar)",
     "Colección Definitiva de Novelas Graficas de Marvel # 66 Avengers: La Cruzada de Los NIños": "Uncanny X-Men #526, Avengers: The Children's Crusade #1-9 y Avengers: The Children's Crusade - Young Avengers #1 (2010-12) (sin confirmar)",
     "Colección Definitiva de Novelas Graficas de Marvel #67: Hulk: Tierra Quemada": "Hulk Vol. 2 #25-30 (2010-11) (sin confirmar)",
-    "Colección Definitiva de Novelas Graficas de Marvel #68: Venom": "Venom Vol. 2 #1-5 (2011)"
+    "Colección Definitiva de Novelas Graficas de Marvel #68: Venom": "Venom Vol. 2 #1-5 (2011)",
+    "Colección Definitiva de Novelas Graficas de Marvel #69: Ultimate Spider-Man: La Muerte de Spider-Man": "Ultimate Spider-Man #153-160 (2011)",
+    "Colección Definitiva de Novelas Graficas de Marvel #70: El Miedo Mismo Primera Parte": "Fear Itself: Book of the Skull #1, Fear Itself #1-3 y Fear Itself: The Worthy #1 (2011)",
+    "Colección Definitiva de Novelas Graficas de Marvel #71: El Miedo Mismo Segunda Parte": "Fear Itself #4-7 y Fear Itself 7.1: Captain America #1 (2011-12)",
+    "Colección Definitiva de Novelas Graficas de Marvel #72: X-Men: Ruptura": "X-Men: Schism #1-5, Generation Hope #10-11 y X-Men: Regenesis #1 (2011)",
+    "Colección Definitiva de Novelas Graficas de Marvel #73: Daredevil: Sonido y Furia": "Daredevil Vol. 3 #1-6 (2011-12)",
+    "Colección Definitiva de Novelas Graficas de Marvel #74: Ultimate Comics Spider-Man: ¿Quien es Miles Morales?": "Ultimate Comics Fallout #4 y Ultimate Comics Spider-Man #1-5 (2011-12)"
 };
 
 // Interpreta el contenido de RECOPILA_MARVEL como un conjunto de números originales ("serie#n").
