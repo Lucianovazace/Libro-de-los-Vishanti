@@ -37606,7 +37606,7 @@ const RECOPILA_MARVEL = {
     // Colección Clásica de Marvel (Luppa/Salvat): cada tomo trae ~5 números (Whakoom, fichas "Contiene" de la edición Luppa).
     // Sin marca = confirmado; "(deducido)" = por el patrón de 5 números por tomo y el título; no se usa para equivalencias.
     "Colección Definitiva de Novelas Graficas de Marvel #I: Origenes Marvel: Los Sesenta": "Fantastic Four #1, Tales to Astonish #27 y #44, Incredible Hulk #1, Amazing Fantasy #15, Tales of Suspense #39, Avengers #1 y #4, X-Men #1 y Daredevil #1 (1961-64)",
-    "Colección Definitiva de Novelas Graficas de Marvel #II: Thor: Historias de Asgard": "Journey into Mystery #97-125 y Mighty Thor #126-145 (1963-67) (sin confirmar)",
+    "Colección Definitiva de Novelas Graficas de Marvel #II: Thor: Historias de Asgard": "Thor: Tales of Asgard #1-6 (1963-67) (recolorea los complementos de Journey into Mystery #97-125 y Mighty Thor #126-145; miniserie de 2009)",
     "Colección Definitiva de Novelas Graficas de Marvel #III: Doctor Strange: Nombre Anonimo, Tiempo Eterno": "Strange Tales #130-146 (1965-66)",
     "Colección Definitiva de Novelas Graficas de Marvel #IV: Cuatro Fantasticos: La Llegada de Galactus": "Fantastic Four #48-50 (1966)",
     "Colección Definitiva de Novelas Graficas de Marvel #V: Cuatro Fantasticos: El Dia del Juicio": "Fantastic Four #52-60 (1966-67)",
