@@ -37799,7 +37799,14 @@ const RECOPILA_MARVEL = {
     "Colección Definitiva de Novelas Graficas de Marvel #71: El Miedo Mismo Segunda Parte": "Fear Itself #4-7 y Fear Itself 7.1: Captain America #1 (2011-12)",
     "Colección Definitiva de Novelas Graficas de Marvel #72: X-Men: Ruptura": "X-Men: Schism #1-5, Generation Hope #10-11 y X-Men: Regenesis #1 (2011)",
     "Colección Definitiva de Novelas Graficas de Marvel #73: Daredevil: Sonido y Furia": "Daredevil Vol. 3 #1-6 (2011-12)",
-    "Colección Definitiva de Novelas Graficas de Marvel #74: Ultimate Comics Spider-Man: ¿Quien es Miles Morales?": "Ultimate Comics Fallout #4 y Ultimate Comics Spider-Man #1-5 (2011-12)"
+    "Colección Definitiva de Novelas Graficas de Marvel #74: Ultimate Comics Spider-Man: ¿Quien es Miles Morales?": "Ultimate Comics Fallout #4 y Ultimate Comics Spider-Man #1-5 (2011-12)",
+    "Colección Definitiva de Novelas Graficas de Marvel #76: El Miedo Mismo: Los Intrepidos Parte Uno": "Fear Itself: The Fearless #1-6 (2011-12)",
+    "Colección Definitiva de Novelas Graficas de Marvel #77: El Miedo Mismo: Los Intrepidos Parte Dos": "Fear Itself: The Fearless #7-12 (2012) (deducido)",
+    "Colección Definitiva de Novelas Graficas de Marvel #78: Aniquiladores": "Annihilators #1-4 (2011) (sin confirmar)",
+    "Colección Definitiva de Novelas Graficas de Marvel #79: El Increible Hulk: Separados": "Incredible Hulk Vol. 3 #1-7 (2011-12) (sin confirmar)",
+    "Colección Definitiva de Novelas Graficas de Marvel #80: Wolverine y Los X.Men: Regenesis": "Wolverine and the X-Men #1-7 (2011-12) (sin confirmar)",
+    "Colección Definitiva de Novelas Graficas de Marvel #81: Los Defensores: Quebrador de Mundos": "Defenders Vol. 4 #1-6 (2012) (sin confirmar)",
+    "Colección Definitiva de Novelas Graficas de Marvel #82: Avengers: Reunidos": "Avengers Assemble #1-8 (2012) (sin confirmar)"
 };
 
 // Interpreta el contenido de RECOPILA_MARVEL como un conjunto de números originales ("serie#n").
