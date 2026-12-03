@@ -37613,6 +37613,8 @@ const RECOPILA_MARVEL = {
     "Colección Definitiva de Novelas Graficas de Marvel #VI: El Asombroso Spider-Man: Spider-Man Nunca Mas": "Amazing Spider-Man #44-50 (1967)",
     "Colección Definitiva de Novelas Graficas de Marvel #VII: El Invencible Iron Man: Tragedia y Triunfo": "Tales of Suspense #91-99, Iron Man and Sub-Mariner #1 y Invincible Iron Man #1-4 (1967-68)",
     "Colección Definitiva de Novelas Graficas de Marvel #VIII: Nick Fury: Agente de S.H.I.E.L.D. Parte Uno": "Strange Tales #150-162 (1966-67)",
+    "Colección Definitiva de Novelas Graficas de Marvel #IX: Nick Fury: Agente de S.H.I.E.L.D. Parte Dos": "Strange Tales #163-168 y Nick Fury, Agent of S.H.I.E.L.D. #1-5 (1967-68) (sin confirmar)",
+    "Colección Definitiva de Novelas Graficas de Marvel #X: Inhumanos": "Thor #146-152 y Amazing Adventures #1-10 (1967-71) (sin confirmar)",
     "Coleccion Clasica de Marvel #74: Daredevil: Electro, ¡Y los Emisarios del Mal!": "Daredevil #33-38 (1967-68)",
     "Coleccion Clasica de Marvel #66: Daredevil: ¡Stilt-Man Ataca de Nuevo!": "Daredevil #28-32 y Daredevil Annual #1 (1967)",
     "Coleccion Clasica de Marvel #56: Daredevil: ¡El Misterio del Cazador Nocturno!": "Daredevil #22-27 (1966-67)",
