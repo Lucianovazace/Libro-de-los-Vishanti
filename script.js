@@ -3037,10 +3037,10 @@ const listaMedia = [
     { titulo: "Colección Definitiva de Novelas Graficas de Marvel #XXV: Vida y Muerte del Capitan Marvel Segunda Parte", categoria: "marvel-edad-bronce", editorial: "panini", subtipo: "capitan-marvel", tipo: "Cómic", poster: "https://i1.whakoom.com/small/20/1f/f9ee6715ae3f4017a414f9d603aced7c.jpg" },
     { titulo: "Colección Definitiva de Novelas Graficas de Marvel #XXXI: Deathlok: Origenes", categoria: "marvel-edad-bronce", editorial: "panini", subtipo: "deathlok", tipo: "Cómic", poster: "https://i1.whakoom.com/small/2f/30/db8fa610cd7d45af8b8d08cc91b9fdd1.jpg" },
     { titulo: "Colección Definitiva de Novelas Graficas de Marvel #XL: Daredevil: Marcado Para El Asesinato", categoria: "marvel-edad-bronce", editorial: "panini", subtipo: "daredevil", tipo: "Cómic", poster: "https://i1.whakoom.com/small/18/31/19d0e7b0d6c24e72b5f1bc8d602234a1.jpg" },
+    { titulo: "Los Heroes Mas Poderosos de Marvel #62: Los Invasores", categoria: "marvel-edad-bronce", editorial: "salvat", tipo: "Cómic", poster: "https://i1.whakoom.com/large/06/0d/8708f291da31425ab9271ccc67d1067d.jpg" },
     { titulo: "The Best of Marvel #12: Daredevil: Marcado por la Muerte", categoria: "marvel-edad-bronce", editorial: "salvat", subtipo: "daredevil", tipo: "Cómic", poster: "https://i1.whakoom.com/large/2c/15/a9371b27364e4534b4e05ce77dd9e97e.jpg" },
     { titulo: "Colección Definitiva de Novelas Graficas de Marvel #XXXII: Warlock: Primera Parte", categoria: "marvel-edad-bronce", editorial: "panini", subtipo: "warlock", tipo: "Cómic", poster: "https://i1.whakoom.com/small/09/2a/34780793e2144723a953fbcaba5608df.jpg" },
     { titulo: "Colección Definitiva de Novelas Graficas de Marvel #XXXIV: Uncanny X-Men: Segundo Genesis", categoria: "marvel-edad-bronce", editorial: "panini", subtipo: "x-men", tipo: "Cómic", poster: "https://i1.whakoom.com/small/3a/0c/efe9f1be28ab416eae4e54c89bc10bd1.jpg" },
-    { titulo: "Los Heroes Mas Poderosos de Marvel #62: Los Invasores", categoria: "marvel-edad-bronce", editorial: "salvat", tipo: "Cómic", poster: "https://i1.whakoom.com/large/06/0d/8708f291da31425ab9271ccc67d1067d.jpg" },
     { titulo: "Los Heroes Mas Poderosos de Marvel #90: Killraven", categoria: "marvel-edad-bronce", editorial: "salvat", tipo: "Cómic", poster: "https://i1.whakoom.com/large/17/32/35289f1fa2ba4bc485fbe6b25723579e.jpg" },
     { titulo: "Los Heroes Mas Poderosos de Marvel #92: Deathlok", categoria: "marvel-edad-bronce", editorial: "salvat", tipo: "Cómic", poster: "https://i1.whakoom.com/large/20/1e/66ad957012f343b7a2d9864d8af0e0e1.jpg" },
     { titulo: "Colección Definitiva de Novelas Graficas de Marvel #XXXV: Iron Fist: La Busqueda de Colleen Wing", categoria: "marvel-edad-bronce", editorial: "panini", subtipo: "iron-fist", tipo: "Cómic", poster: "https://i1.whakoom.com/small/31/11/b7b2176587a44b9ba8529956fc28d265.jpg" },
@@ -3145,8 +3145,8 @@ const listaMedia = [
     { titulo: "Marvel Excelsior #4: Marvels", categoria: "marvel-edad-moderna-1", editorial: "panini", subtipo: "spider-man,thor,iron-man", tipo: "Cómic", poster: "https://http2.mlstatic.com/D_NQ_NP_721658-MLA26101929319_092017-O.webp" },
     { titulo: "Must Have #13: Marvels", categoria: "marvel-edad-moderna-1", editorial: "panini", subtipo: "spider-man,thor,iron-man", tipo: "Cómic", poster: "https://i1.whakoom.com/small/3b/06/77844475f1854bcbbd115a0f734c4d48.jpg" },
     { titulo: "Colección Definitiva de Novelas Gráficas de Marvel #12: Marvels", categoria: "marvel-edad-moderna-1", editorial: "panini", subtipo: "spider-man,thor,iron-man", tipo: "Cómic", poster: "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTJdPSveSEqCEVac1CJp3A8Jd5hb7_jN065kvjGUlFDA3oIxVUWPQ0DGQlK&s=10" },
-    { titulo: "Colección Definitiva de Novelas Gráficas de Marvel #13: El Poderoso Thor: En Busqueda de Los Dioses", categoria: "marvel-edad-moderna-1", editorial: "panini", subtipo: "thor", tipo: "Cómic", poster: "https://i1.whakoom.com/large/1f/26/fe5b23eeab3c4c7d893903097059e86c.jpg" },
     { titulo: "Los Heroes Mas Poderosos de Marvel #61: Generacion X", categoria: "marvel-edad-moderna-1", editorial: "salvat", tipo: "Cómic", poster: "https://i1.whakoom.com/large/3d/26/42f7b92f0e5d4d73a73961dc79600eb2.jpg" },
+    { titulo: "Colección Definitiva de Novelas Gráficas de Marvel #13: El Poderoso Thor: En Busqueda de Los Dioses", categoria: "marvel-edad-moderna-1", editorial: "panini", subtipo: "thor", tipo: "Cómic", poster: "https://i1.whakoom.com/large/1f/26/fe5b23eeab3c4c7d893903097059e86c.jpg" },
     { titulo: "Los Heroes Mas Poderosos de Marvel #85: Jean Grey", categoria: "marvel-edad-moderna-1", editorial: "salvat", tipo: "Cómic", poster: "https://i1.whakoom.com/large/08/1c/d278425c44444ef89916fb6773baf0d7.jpg" },
     { titulo: "Los Heroes Mas Poderosos de Marvel #71: Profesor X", categoria: "marvel-edad-moderna-1", editorial: "salvat", tipo: "Cómic", poster: "https://i1.whakoom.com/large/13/06/57efdfbc13ad442ea47054b866395621.jpg" },
     { titulo: "Coleccion Spider-Man: Universo Araña #6: Venom: Protector Letal", categoria: "marvel-edad-moderna-1", editorial: "ovni", subtipo: "venom", tipo: "Cómic", poster: "https://acdn-us.mitiendanube.com/stores/001/184/069/products/06_venom_protector_letal_cov1-b897a892df1b7515d216645158859126-1024-1024.webp" },
@@ -37922,7 +37922,14 @@ const RECOPILA_MARVEL = {
     "Los Heroes Mas Poderosos de Marvel #52: Cloak & Dagger": "Spectacular Spider-Man #64 y Cloak and Dagger #1-4 (1982-83)",
     "Los Heroes Mas Poderosos de Marvel #54: Maquina de Guerra": "War Machine Vol. 2 #1-5 y Iron Man #281-284 (2009, 1992) (sin confirmar)",
     "Los Heroes Mas Poderosos de Marvel #55: Spider-Girl": "What If Vol. 2 #105 y Spider-Girl #1-7 (1998-99)",
-    "Los Heroes Mas Poderosos de Marvel #56: Marvel Boy": "Marvel Boy Vol. 2 #1-6 (2000-01)"
+    "Los Heroes Mas Poderosos de Marvel #56: Marvel Boy": "Marvel Boy Vol. 2 #1-6 (2000-01)",
+    "Los Heroes Mas Poderosos de Marvel #57: Sentry": "Sentry #1-5, Sentry/Fantastic Four #1, Sentry/Spider-Man #1, Sentry/Hulk #1, Sentry/X-Men #1 y Sentry vs. The Void #1 (2000-01)",
+    "Los Heroes Mas Poderosos de Marvel #58: Jessica Jones": "The Pulse #1-5 y New Avengers Annual #1 (2004-06)",
+    "Los Heroes Mas Poderosos de Marvel #59: El Soldado de Invierno": "Winter Soldier: The Bitter March #1-5 y Captain America Vol. 5 #6 (2014, 2005)",
+    "Los Heroes Mas Poderosos de Marvel #60: Jovenes Avengers": "Young Avengers Presents #1-6 y Young Avengers #1 (2008, 2005)",
+    "Los Heroes Mas Poderosos de Marvel #61: Generacion X": "Generation X #1-6 (1994-95)",
+    "Los Heroes Mas Poderosos de Marvel #62: Los Invasores": "Giant-Size Invaders #1, Invaders #1-6 y Marvel Premiere #29-30 (1975-76)",
+    "Los Heroes Mas Poderosos de Marvel #63: Avengers Costa Oeste": "West Coast Avengers #1-4 y Avengers West Coast #89-91 (1984-93)"
 };
 
 // Interpreta el contenido de RECOPILA_MARVEL como un conjunto de números originales ("serie#n").
