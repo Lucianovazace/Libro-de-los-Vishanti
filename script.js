@@ -37820,7 +37820,12 @@ const RECOPILA_MARVEL = {
     "Colección Definitiva de Novelas Graficas de Marvel #93: Los Cuatro Fantasticos: Viajeros": "Fantastic Four Vol. 4 #1-8 (2012-13)",
     "Colección Definitiva de Novelas Graficas de Marvel #94: Capitan America: Perdido en La Dimension Z": "Captain America Vol. 7 #1-10 (2013)",
     "Colección Definitiva de Novelas Graficas de Marvel #95: Thor Dios del Trueno: Carnicero de Los Dioses": "Thor: God of Thunder #1-5 (2012-13)",
-    "Colección Definitiva de Novelas Graficas de Marvel #96: Avengers: Mundo Avenger": "Avengers Vol. 5 #1-6 (2012-13)"
+    "Colección Definitiva de Novelas Graficas de Marvel #96: Avengers: Mundo Avenger": "Avengers Vol. 5 #1-6 (2012-13)",
+    "Colección Definitiva de Novelas Graficas de Marvel #97: Jovenes Avengers: Estilo > Substancia": "Young Avengers Vol. 2 #1-5 y Marvel Now! Point One #1 (2012-13) (sin confirmar)",
+    "Colección Definitiva de Novelas Graficas de Marvel #98: Nuevos Avengers: Todo Muere": "New Avengers Vol. 3 #1-6 (2013) (sin confirmar)",
+    "Coleccion de Novelas Graficas de Marvel #99: Superior Spider-Man: Mi Propio Peor Enemigo": "Amazing Spider-Man #699 y Superior Spider-Man #1-5 (2012-13) (sin confirmar)",
+    "Coleccion de Novelas Graficas de Marvel #100: Guardianes de La Galaxia: Avengers Cosmicos": "Guardians of the Galaxy Vol. 3 #0.1 y #1-3 y Guardians of the Galaxy: Tomorrow's Avengers #1 (2013) (sin confirmar)",
+    "Coleccion de Novelas Graficas de Marvel #101: Nova: Origenes": "Nova Vol. 5 #1-5 y Marvel Now! Point One #1 (2012-13) (sin confirmar)"
 };
 
 // Interpreta el contenido de RECOPILA_MARVEL como un conjunto de números originales ("serie#n").
