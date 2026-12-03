@@ -37603,6 +37603,20 @@ const RECOPILA_OVNI_EXTRA = {
 // Sirve para detectar el mismo material en colecciones distintas y confirmar el lugar
 // en la línea de tiempo. Solo se carga lo confirmado; lo deducido lleva "(sin confirmar)".
 const RECOPILA_MARVEL = {
+    // Coleccionable Clarín Spider-Man: Whakoom bloqueado (429, 3/12/2026). #4-6 y #11-15 de Goodreads; #1-3, #7 y #10 deducidos; faltan #8-9.
+    "Coleccionable Clarín Spider-Man #1: El Otro (Evoluciona o Muere) Parte 1": "Friendly Neighborhood Spider-Man #1-2, Marvel Knights Spider-Man #19 y Amazing Spider-Man #525 (2005) (sin confirmar)",
+    "Coleccionable Clarín Spider-Man #2: El Otro (Evoluciona o Muere) Parte 2": "Marvel Knights Spider-Man #20-21, Amazing Spider-Man #526 y Friendly Neighborhood Spider-Man #3 (2005-06) (sin confirmar)",
+    "Coleccionable Clarín Spider-Man #3: El Otro (Evoluciona o Muere) Parte 3": "Amazing Spider-Man #527-528, Friendly Neighborhood Spider-Man #4 y Marvel Knights Spider-Man #22 (2006) (sin confirmar)",
+    "Coleccionable Clarín Spider-Man #4: Guerra Civil Parte 1": "Amazing Spider-Man #529-532 (2006) (sin confirmar)",
+    "Coleccionable Clarín Spider-Man #5: Guerra Civil Parte 2": "Civil War #1-2 y Amazing Spider-Man #533-534 (2006) (sin confirmar)",
+    "Coleccionable Clarín Spider-Man #6: Guerra Civil Parte 3": "Civil War #3-4 y Amazing Spider-Man #535-536 (2006) (sin confirmar)",
+    "Coleccionable Clarín Spider-Man #7: Guerra Civil Parte 4": "Civil War #5-7 y Amazing Spider-Man #537-538 (2006-07) (sin confirmar)",
+    "Coleccionable Clarín Spider-Man #10: Un Día Más (One More Day)": "Amazing Spider-Man #544-545, Friendly Neighborhood Spider-Man #24 y Sensational Spider-Man #41 (2007) (sin confirmar)",
+    "Coleccionable Clarín Spider-Man #11: Un Nuevo Día Parte 1": "Amazing Spider-Man #546-548 (2008) (más Spider-Man: Brand New Day en Marvel Spotlight) (sin confirmar)",
+    "Coleccionable Clarín Spider-Man #12: Un Nuevo Día Parte 2": "Amazing Spider-Man #549-552 (2008) (sin confirmar)",
+    "Coleccionable Clarín Spider-Man #13: Un Nuevo Día Parte 3": "Amazing Spider-Man #553-556 (2008) (sin confirmar)",
+    "Coleccionable Clarín Spider-Man #14: Un Nuevo Día Parte 4": "Amazing Spider-Man #557-560 (2008) (sin confirmar)",
+    "Coleccionable Clarín Spider-Man #15: Un Nuevo Día Parte 5": "Amazing Spider-Man #561-564 (2008) (sin confirmar)",
     // Avengers Marvel Now! (Ovni): Whakoom no disponible (límite de pedidos, 3/12/2026). Datos de Goodreads (slugs) y por continuidad; faltan #6 y #11-13.
     "Avengers Marvel Now! #1: Mundo Avenger [1 de 3]": "Avengers #1-3 (2012-13) (sin confirmar)",
     "Avengers Marvel Now! #2: Los Nuevos Avengers": "Avengers #4-5 y New Avengers #1 (2013) (sin confirmar)",
