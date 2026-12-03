@@ -3099,7 +3099,6 @@ const listaMedia = [
     { titulo: "Los Heroes Mas Poderosos de Marvel #81: Quasar", categoria: "marvel-edad-moderna-1", editorial: "salvat", tipo: "Cómic", poster: "https://i1.whakoom.com/large/0c/14/0e7897cafdc84c47b31cb07f49e03c33.jpg" },
     { titulo: "Los Heroes Mas Poderosos de Marvel #67: Namor", categoria: "marvel-edad-moderna-1", editorial: "salvat", tipo: "Cómic", poster: "https://i1.whakoom.com/large/2d/25/95abe4bee0a34952bdc478d1dfd9aae2.jpg" },
     { titulo: "Marvel Excelsior #6: Elektra: Asesina", categoria: "marvel-edad-moderna-1", editorial: "panini", subtipo: "daredevil", tipo: "Cómic", poster: "https://http2.mlstatic.com/D_NQ_NP_942846-MLU69754853582_062023-O.webp" },
-    { titulo: "Must Have #13: Marvels", categoria: "marvel-edad-moderna-1", editorial: "panini", subtipo: "spider-man,thor,iron-man", tipo: "Cómic", poster: "https://i1.whakoom.com/small/3b/06/77844475f1854bcbbd115a0f734c4d48.jpg" },
     { titulo: "Los Villanos Mas Malvados de Marvel #7: Apocalipsis: El Nacimiento de Apocalipsis", categoria: "marvel-edad-moderna-1", editorial: "salvat", subtipo: "x-men", tipo: "Cómic", poster: "https://i1.whakoom.com/large/10/2d/f47690711b324f9288111ebad021b91d" },
     { titulo: "Los Villanos Mas Malvados de Marvel #3: Magneto: La Guerra de Magneto", categoria: "marvel-edad-moderna-1", editorial: "salvat", subtipo: "x-men", tipo: "Cómic", poster: "https://i1.whakoom.com/large/16/13/80b0e75ebcc34c339a84745663fb63ea" },
     { titulo: "Must Have #37: X-Men: Genesis Mutante 2.0", categoria: "marvel-edad-moderna-1", editorial: "panini", subtipo: "x-men", tipo: "Cómic", poster: "https://i1.whakoom.com/small/34/1d/dbbbe4b1ec88493fae98a2053a996022.jpg" },
@@ -3144,6 +3143,7 @@ const listaMedia = [
     { titulo: "Marvel Excelsior #22: Avengers: Cruzada del Infinito", categoria: "marvel-edad-moderna-1", editorial: "panini", subtipo: "iron-man,capitan-america,thor", tipo: "Cómic", poster: "https://http2.mlstatic.com/D_NQ_NP_626962-MLA73071719816_112023-O.webp" },
     { titulo: "Must Have #7: Daredevil: El Hombre Sin Miedo", categoria: "marvel-edad-moderna-1", editorial: "panini", subtipo: "daredevil", tipo: "Cómic", poster: "https://i1.whakoom.com/small/1f/09/e2d17883bc0a4282ad71e684179af974.jpg" },
     { titulo: "Marvel Excelsior #4: Marvels", categoria: "marvel-edad-moderna-1", editorial: "panini", subtipo: "spider-man,thor,iron-man", tipo: "Cómic", poster: "https://http2.mlstatic.com/D_NQ_NP_721658-MLA26101929319_092017-O.webp" },
+    { titulo: "Must Have #13: Marvels", categoria: "marvel-edad-moderna-1", editorial: "panini", subtipo: "spider-man,thor,iron-man", tipo: "Cómic", poster: "https://i1.whakoom.com/small/3b/06/77844475f1854bcbbd115a0f734c4d48.jpg" },
     { titulo: "Colección Definitiva de Novelas Gráficas de Marvel #12: Marvels", categoria: "marvel-edad-moderna-1", editorial: "panini", subtipo: "spider-man,thor,iron-man", tipo: "Cómic", poster: "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTJdPSveSEqCEVac1CJp3A8Jd5hb7_jN065kvjGUlFDA3oIxVUWPQ0DGQlK&s=10" },
     { titulo: "Colección Definitiva de Novelas Gráficas de Marvel #13: El Poderoso Thor: En Busqueda de Los Dioses", categoria: "marvel-edad-moderna-1", editorial: "panini", subtipo: "thor", tipo: "Cómic", poster: "https://i1.whakoom.com/large/1f/26/fe5b23eeab3c4c7d893903097059e86c.jpg" },
     { titulo: "Los Heroes Mas Poderosos de Marvel #61: Generacion X", categoria: "marvel-edad-moderna-1", editorial: "salvat", tipo: "Cómic", poster: "https://i1.whakoom.com/large/3d/26/42f7b92f0e5d4d73a73961dc79600eb2.jpg" },
@@ -37870,7 +37870,14 @@ const RECOPILA_MARVEL = {
     "Must Have #4: Wolverine: El Viejo Logan": "Wolverine Vol. 3 #66-72 y Wolverine: Old Man Logan Giant-Size #1 (2008-09)",
     "Must Have #5: Deadpool Mata al Universo Marvel": "Deadpool Kills the Marvel Universe #1-4 (2012)",
     "Must Have #6: Thanos: El Origen": "Thanos Rising #1-5 (2013)",
-    "Must Have #7: Daredevil: El Hombre Sin Miedo": "Daredevil: The Man Without Fear #1-5 (1993-94)"
+    "Must Have #7: Daredevil: El Hombre Sin Miedo": "Daredevil: The Man Without Fear #1-5 (1993-94)",
+    "Must Have #8: La Muerte de Wolverine": "Death of Wolverine #1-4 (2014)",
+    "Must Have #9: Dinastia de M": "House of M #1-8 (2005)",
+    "Must Have #10: Spider-Man/Black Cat: El Mal Que Hacen Los Hombres": "Spider-Man/Black Cat: The Evil That Men Do #1-6 (2002-06)",
+    "Must Have #11: Invasion Secreta": "Secret Invasion #1-8 (2008-09)",
+    "Must Have #12: Avengers: Ultron Ilimitado": "Avengers Vol. 3 #0 y #19-22 (1999)",
+    "Must Have #13: Marvels": "Marvels #0-4 y Marvels: Epilogue #1 (1994 y 2019)",
+    "Must Have #14: Venom: Origen Oscuro": "Venom: Dark Origin #1-5 (2008-09)"
 };
 
 // Interpreta el contenido de RECOPILA_MARVEL como un conjunto de números originales ("serie#n").
