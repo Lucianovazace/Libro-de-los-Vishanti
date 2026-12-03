@@ -38036,6 +38036,15 @@ const RECOPILA_MARVEL = {
     "Deadpool y Wolverine #7: Deadpool: Juegos Mentales": "Deadpool & Wolverine: Slash 'em Up #1, Deadpool Vol. 3 #27, Wolverine Annual #1999 y Cable & Deadpool #43-44 (2024, 1999, 2007)"
 };
 
+// "Contiene" de DC (misma lógica y mismo formato que RECOPILA_MARVEL): título EXACTO del tomo del sitio -> números
+// originales que reúne. Formato: "Serie #a-b, Otra #n y #c-d (años)". Para distinguir volúmenes de una misma serie
+// se escribe "Vol. N" en el nombre (ej. "The Flash Vol. 2 #1-10", "Batman Vol. 3 #1-8"); sin "Vol." es el vol. 1.
+// Lo que el parser no lee (#0.1, "Annual 1999", etc.) va dentro de "(más ...)". Marcas "(sin confirmar)"/"(deducido)"
+// cuentan para el orden pero no generan equivalencias. Se cargan los mismos tomos que el índice de RECOPILA_MARVEL.
+const RECOPILA_DC = {
+};
+
+
 // Interpreta el contenido de RECOPILA_MARVEL como un conjunto de números originales ("serie#n").
 // confirmado = sin "sin confirmar"/"deducido"; completo = todas las piezas se pudieron interpretar.
 function marvelClaveSerie(nombre) {
@@ -38066,10 +38075,10 @@ let _marvelIdx = null;
 function marvelIndice() {
     if (_marvelIdx) return _marvelIdx;
     _marvelIdx = {};
-    Object.keys(RECOPILA_MARVEL).forEach(t => {
-        const p = marvelParsearContenido(RECOPILA_MARVEL[t]);
+    [RECOPILA_MARVEL, RECOPILA_DC].forEach(mapa => Object.keys(mapa).forEach(t => {
+        const p = marvelParsearContenido(mapa[t]);
         if (p.issues.size) _marvelIdx[t] = p;
-    });
+    }));
     return _marvelIdx;
 }
 // Títulos cuyo contenido (confirmado y completo) está incluido en el de `titulo`.
