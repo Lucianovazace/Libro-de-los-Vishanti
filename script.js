@@ -37813,7 +37813,14 @@ const RECOPILA_MARVEL = {
     "Colección Definitiva de Novelas Graficas de Marvel #86: Avengers vs X-Men: Primera Parte": "Avengers vs. X-Men #0-4 y AVX: Versus #1-2 (2012)",
     "Colección Definitiva de Novelas Graficas de Marvel #87: Avengers vs X-Men: Segunda Parte": "Avengers vs. X-Men #5-8 y AVX: Versus #3-4 (2012)",
     "Colección Definitiva de Novelas Graficas de Marvel #88 Avengers vs X-Men: Tercera Parte": "Avengers vs. X-Men #9-12 y AVX: Versus #5-6 (2012)",
-    "Colección Definitiva de Novelas Graficas de Marvel #89: Avengers: Fin de Los Tiempos": "Avengers Vol. 4 #31-34 (2012-13) (sin confirmar)"
+    "Colección Definitiva de Novelas Graficas de Marvel #89: Avengers: Fin de Los Tiempos": "Avengers Vol. 4 #31-34 (2012-13) (sin confirmar)",
+    "Colección Definitiva de Novelas Graficas de Marvel #90: Avengers vs X-Men: Consecuencias": "AVX: Consequences #1-5 (2012) (sin confirmar)",
+    "Colección Definitiva de Novelas Graficas de Marvel #91: Hawkeye: Mi Vida Como Arma": "Hawkeye Vol. 4 #1-5 y Young Avengers Presents #6 (2012-13)",
+    "Colección Definitiva de Novelas Graficas de Marvel #92: Uncanny X-Men: La Sombra Roja": "Uncanny Avengers #1-5 (2012-13)",
+    "Colección Definitiva de Novelas Graficas de Marvel #93: Los Cuatro Fantasticos: Viajeros": "Fantastic Four Vol. 4 #1-8 (2012-13)",
+    "Colección Definitiva de Novelas Graficas de Marvel #94: Capitan America: Perdido en La Dimension Z": "Captain America Vol. 7 #1-10 (2013)",
+    "Colección Definitiva de Novelas Graficas de Marvel #95: Thor Dios del Trueno: Carnicero de Los Dioses": "Thor: God of Thunder #1-5 (2012-13)",
+    "Colección Definitiva de Novelas Graficas de Marvel #96: Avengers: Mundo Avenger": "Avengers Vol. 5 #1-6 (2012-13)"
 };
 
 // Interpreta el contenido de RECOPILA_MARVEL como un conjunto de números originales ("serie#n").
