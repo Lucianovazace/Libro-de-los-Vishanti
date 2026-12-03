@@ -3099,7 +3099,6 @@ const listaMedia = [
     { titulo: "Los Heroes Mas Poderosos de Marvel #81: Quasar", categoria: "marvel-edad-moderna-1", editorial: "salvat", tipo: "Cómic", poster: "https://i1.whakoom.com/large/0c/14/0e7897cafdc84c47b31cb07f49e03c33.jpg" },
     { titulo: "Los Heroes Mas Poderosos de Marvel #67: Namor", categoria: "marvel-edad-moderna-1", editorial: "salvat", tipo: "Cómic", poster: "https://i1.whakoom.com/large/2d/25/95abe4bee0a34952bdc478d1dfd9aae2.jpg" },
     { titulo: "Marvel Excelsior #6: Elektra: Asesina", categoria: "marvel-edad-moderna-1", editorial: "panini", subtipo: "daredevil", tipo: "Cómic", poster: "https://http2.mlstatic.com/D_NQ_NP_942846-MLU69754853582_062023-O.webp" },
-    { titulo: "Must Have #7: Daredevil: El Hombre Sin Miedo", categoria: "marvel-edad-moderna-1", editorial: "panini", subtipo: "daredevil", tipo: "Cómic", poster: "https://i1.whakoom.com/small/1f/09/e2d17883bc0a4282ad71e684179af974.jpg" },
     { titulo: "Must Have #13: Marvels", categoria: "marvel-edad-moderna-1", editorial: "panini", subtipo: "spider-man,thor,iron-man", tipo: "Cómic", poster: "https://i1.whakoom.com/small/3b/06/77844475f1854bcbbd115a0f734c4d48.jpg" },
     { titulo: "Los Villanos Mas Malvados de Marvel #7: Apocalipsis: El Nacimiento de Apocalipsis", categoria: "marvel-edad-moderna-1", editorial: "salvat", subtipo: "x-men", tipo: "Cómic", poster: "https://i1.whakoom.com/large/10/2d/f47690711b324f9288111ebad021b91d" },
     { titulo: "Los Villanos Mas Malvados de Marvel #3: Magneto: La Guerra de Magneto", categoria: "marvel-edad-moderna-1", editorial: "salvat", subtipo: "x-men", tipo: "Cómic", poster: "https://i1.whakoom.com/large/16/13/80b0e75ebcc34c339a84745663fb63ea" },
@@ -3143,6 +3142,7 @@ const listaMedia = [
     { titulo: "Colección Definitiva de Novelas Gráficas de Marvel #11: El Increible Hulk: Gritos Silenciosos", categoria: "marvel-edad-moderna-1", editorial: "panini", subtipo: "hulk", tipo: "Cómic", poster: "https://d22fxaf9t8d39k.cloudfront.net/ceec52fa5b47714b380bb34d1ac78403503d8724703fc5fef5f00df7bc4583f2223891.jpg" },
     { titulo: "Colección Definitiva de Novelas Gráficas de Marvel #10: Wolverine: Arma X", categoria: "marvel-edad-moderna-1", editorial: "panini", subtipo: "wolverine", tipo: "Cómic", poster: "https://revisterianippur.com/wp-content/uploads/2024/04/01-0002.webp" },
     { titulo: "Marvel Excelsior #22: Avengers: Cruzada del Infinito", categoria: "marvel-edad-moderna-1", editorial: "panini", subtipo: "iron-man,capitan-america,thor", tipo: "Cómic", poster: "https://http2.mlstatic.com/D_NQ_NP_626962-MLA73071719816_112023-O.webp" },
+    { titulo: "Must Have #7: Daredevil: El Hombre Sin Miedo", categoria: "marvel-edad-moderna-1", editorial: "panini", subtipo: "daredevil", tipo: "Cómic", poster: "https://i1.whakoom.com/small/1f/09/e2d17883bc0a4282ad71e684179af974.jpg" },
     { titulo: "Marvel Excelsior #4: Marvels", categoria: "marvel-edad-moderna-1", editorial: "panini", subtipo: "spider-man,thor,iron-man", tipo: "Cómic", poster: "https://http2.mlstatic.com/D_NQ_NP_721658-MLA26101929319_092017-O.webp" },
     { titulo: "Colección Definitiva de Novelas Gráficas de Marvel #12: Marvels", categoria: "marvel-edad-moderna-1", editorial: "panini", subtipo: "spider-man,thor,iron-man", tipo: "Cómic", poster: "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTJdPSveSEqCEVac1CJp3A8Jd5hb7_jN065kvjGUlFDA3oIxVUWPQ0DGQlK&s=10" },
     { titulo: "Colección Definitiva de Novelas Gráficas de Marvel #13: El Poderoso Thor: En Busqueda de Los Dioses", categoria: "marvel-edad-moderna-1", editorial: "panini", subtipo: "thor", tipo: "Cómic", poster: "https://i1.whakoom.com/large/1f/26/fe5b23eeab3c4c7d893903097059e86c.jpg" },
@@ -37862,7 +37862,15 @@ const RECOPILA_MARVEL = {
     "Marvel Excelsior #31: X-Men: Exterminio": "Extermination #1-5 (2018-19)",
     "Marvel Excelsior #33: La Muerte de La Poderosa Thor": "Mighty Thor #700-706 y The Mighty Thor: At the Gates of Valhalla #1 (2017-18)",
     "Marvel Excelsior #34: Civil War II": "Civil War II #0-8, Civil War II: The Accused #1, Civil War II: The Fallen #1 y Civil War II: The Oath #1 (2016-17)",
-    "Marvel Excelsior #35: Venomizado": "Venomized #1-5 (2018)"
+    "Marvel Excelsior #35: Venomizado": "Venomized #1-5 (2018)",
+    // Colección Marvel Must Have (Panini): fichas de la edición Panini (misma numeración en España) y comiquerías.
+    "Must Have #1: Civil War": "Civil War #1-7 (2006-07)",
+    "Must Have #2 Avengers: Separados": "Avengers #500-503 y Avengers Finale #1 (2004)",
+    "Must Have #3: Spider-Man: Universo-Araña": "Amazing Spider-Man Vol. 3 #9-15 (2014-15)",
+    "Must Have #4: Wolverine: El Viejo Logan": "Wolverine Vol. 3 #66-72 y Wolverine: Old Man Logan Giant-Size #1 (2008-09)",
+    "Must Have #5: Deadpool Mata al Universo Marvel": "Deadpool Kills the Marvel Universe #1-4 (2012)",
+    "Must Have #6: Thanos: El Origen": "Thanos Rising #1-5 (2013)",
+    "Must Have #7: Daredevil: El Hombre Sin Miedo": "Daredevil: The Man Without Fear #1-5 (1993-94)"
 };
 
 // Interpreta el contenido de RECOPILA_MARVEL como un conjunto de números originales ("serie#n").
