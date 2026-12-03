@@ -38105,6 +38105,27 @@ const RECOPILA_MARVEL = {
     "Marvel Ultimate Edicion Integral #56: Cataciclismo: La Batalla Final de Los Ultimates": "Hunger #1-4, Cataclysm: The Ultimates' Last Stand #1-5, Cataclysm: Ultimate Spider-Man #1-3 y Survive #1 (más Cataclysm #0.1) (2013-14) (sin confirmar)",
     "Marvel Ultimate Edicion Integral #57: Jovenes Ultimates: Poder por Poder": "All-New Ultimates #1-12 (2014-15) (sin confirmar)",
     "Marvel Ultimate Edicion Integral #58: Ultimate Fantastic Four 06: Los Mas Extraños del Mundo": "Ultimate FF #1-6 (2014) (sin confirmar)",
+    // Marvel Ultimate Edicion Integral #1-20 (Salvat): sin confirmar en Whakoom (bloqueado por 429).
+    "Marvel Ultimate Edicion Integral #1: Ultimate Spider-Man 01: Poder y Responsabilidad": "Ultimate Spider-Man #1-13 (2000-01) (sin confirmar)",
+    "Marvel Ultimate Edicion Integral #2: Ultimate X-Men 01: La Gente del Mañana": "Ultimate X-Men #1-12 (2001-02) (sin confirmar)",
+    "Marvel Ultimate Edicion Integral #3: The Ultimates 01: Vengadores": "Ultimates #1-13 (2002-04) (sin confirmar)",
+    "Marvel Ultimate Edicion Integral #4: Ultimate Spider-Man 02: Un Mundo Compartido": "Ultimate Marvel Team-Up #1-8 (2001) (sin confirmar)",
+    "Marvel Ultimate Edicion Integral #5: Ultimate Fantastic Four 01: Lo Fantastico": "Ultimate Fantastic Four #1-12 (2004-05) (sin confirmar)",
+    "Marvel Ultimate Edicion integral #6: Ultimate Spider-Man 03: Problemas Por Duplicado": "Ultimate Spider-Man #14-27 (2001-02) (sin confirmar)",
+    "Marvel Ultimate Edicion Integral #7: Ultimate X-Men 02: Gira Mundial": "Ultimate X-Men #13-25 (2002-03) (sin confirmar)",
+    "Marvel Ultimate Edicion Integral #8 Ultimate Spider-Man 04: Encuentros Extraños": "Ultimate Marvel Team-Up #9-16 y Ultimate Spider-Man Super Special #1 (2001-02) (sin confirmar)",
+    "Marvel Ultimate Edicion Integral #9: Ultimate X-Men 03: El Retorno del Rey": "Ultimate War #1-4 y Ultimate X-Men #26-33 (2003) (sin confirmar)",
+    "Marvel Ultimate Edicion Integral #10: Ultimate Spider-Man 05: Veneno": "Ultimate Spider-Man #28-39 (2002-03) (sin confirmar)",
+    "Marvel Ultimate Edicion Integral #11: Ultimate Galactus: La Pesadilla": "Ultimate Nightmare #1-5, Ultimate Secret #1-4 y Ultimate Extinction #1-5 (2004-06) (sin confirmar)",
+    "Marvel Ultimate Edicion Integral #12: Ultimate Adventures: El Duo Definitivo": "Ultimate Adventures #1-6 (2002-03) (sin confirmar)",
+    "Marvel Ultimate Edicion Integral #13: Ultimate Daredevil & Elektra: Justicia Para el Diablo": "Ultimate Daredevil and Elektra #1-4 y Ultimate Elektra #1-5 (2003-05) (sin confirmar)",
+    "Marvel Ultimate Edicion Integral #14: Ultimate Spider-Man 06: Los Seis Siniestros": "Ultimate Spider-Man #40-46 y Ultimate Six #1-7 (2003-04) (sin confirmar)",
+    "Marvel Ultimate Edicion Integral #15: Ultimate Fantastic Four 02: Zona N": "Ultimate Fantastic Four #13-20 y Ultimate Fantastic Four Annual #1 (2005) (sin confirmar)",
+    "Marvel Ultimate Edicion Integral #16: Ultimate X-Men 04: Blockbuster": "Ultimate X-Men #34-45 (2003-04) (sin confirmar)",
+    "Marvel Ultimate Edicion Integral #17: Ultimate Spider-Man 07: Gatas y Reyes": "Ultimate Spider-Man #47-59 (2003-04) (sin confirmar)",
+    "Marvel Ultimate Edicion Integral #18: The Ultimates 02: Dioses y Monstruos": "Ultimates 2 #1-6 (2005) (sin confirmar)",
+    "Marvel Ultimate Edicion Integral #19: The Ultimates 03: El Gran Robo de America": "Ultimates 2 #7-13 y Ultimates Annual #1 (2005-07) (sin confirmar)",
+    "Marvel Ultimate Edicion Integral #20: Ultimate Spider-Man 08: Matanza": "Ultimate Spider-Man #60-71 (2004-05) (sin confirmar)",
 };
 
 // "Contiene" de DC (misma lógica y mismo formato que RECOPILA_MARVEL): título EXACTO del tomo del sitio -> números
