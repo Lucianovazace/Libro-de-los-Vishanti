@@ -37980,7 +37980,13 @@ const RECOPILA_MARVEL = {
     "Marvel Grandes Batallas #11: Civil War: Parte 2": "Civil War #4-7 y Civil War: Front Line #7-10 (2006-07) (sin confirmar)",
     "Marvel Grandes Batallas #12: Los Vengadores vs. X-Men: Parte 2": "Avengers vs. X-Men #4-7 y AVX: Versus #1-2 (2012) (sin confirmar)",
     "Marvel Grandes Batallas #13: Invasión Secreta: Parte 2": "Secret Invasion #4-8 (2008-09) (sin confirmar)",
-    "Marvel Grandes Batallas #14: Planeta Hulk: Parte 2": "Incredible Hulk #97-101 (2006-07) (sin confirmar)"
+    "Marvel Grandes Batallas #14: Planeta Hulk: Parte 2": "Incredible Hulk #97-101 (2006-07) (sin confirmar)",
+    "Marvel Grandes Batallas #15: El Guantelete del Infinito: Parte 2": "Infinity Gauntlet #4-6 (1991) (sin confirmar)",
+    "Marvel Grandes Batallas #16: Reinado Oscuro": "Secret Invasion: Dark Reign #1, Dark Reign: The Cabal #1, Dark Reign: The List - Avengers #1, Dark Reign: The List - Daredevil #1, Dark Reign: The List - Wolverine #1 y Dark Reign: The List - Amazing Spider-Man #1 (2008-09) (sin confirmar)",
+    "Marvel Grandes Batallas #17: La Guerra Kree-Skrull: Parte 2": "Avengers #94-97 y What If? #20 (1971-80)",
+    "Marvel Grandes Batallas #18: Los Vengadores vs. X-Men: Parte 3": "Avengers vs. X-Men #8-12 y AVX: Versus #2 (2012) (sin confirmar)",
+    "Marvel Grandes Batallas #19: Planeta Hulk: Parte 3": "Incredible Hulk #102-105 y #100 (historia secundaria) (2006-07), Amazing Fantasy Vol. 2 #15 (Mastermind Excello) (2005)",
+    "Marvel Grandes Batallas #20: Miedo Encarnado: Parte 2": "Fear Itself #5-7, Fear Itself: The Worthy #1 y Shame Itself #1 (2011-12) (sin confirmar)"
 };
 
 // Interpreta el contenido de RECOPILA_MARVEL como un conjunto de números originales ("serie#n").
