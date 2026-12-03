@@ -38085,7 +38085,26 @@ const RECOPILA_MARVEL = {
     "Spider-Man: La Colección Definitiva #37: Vuelta a casa": "Amazing Spider-Man Vol. 2 #30-35 y #37-38 (2001-02) (sin confirmar)",
     "Spider-Man: La Colección Definitiva #38: El mal que hacen los hombres": "Spider-Man/Black Cat: The Evil That Men Do #1-6 (2002-06) (sin confirmar)",
     "Spider-Man: La Colección Definitiva #39: La telaraña de Spiderman": "Spider-Man's Tangled Web #1-6 y #13 (2001-02) (sin confirmar)",
-    "Spider-Man: La Colección Definitiva #40: Hasta que las estrellas se congelen": "Amazing Spider-Man Vol. 2 #36 y #38-45 (2001-02) (sin confirmar)"
+    "Spider-Man: La Colección Definitiva #40: Hasta que las estrellas se congelen": "Amazing Spider-Man Vol. 2 #36 y #38-45 (2001-02) (sin confirmar)",
+    // Marvel Ultimate Edición Integral #41-58 (Revisteria Nippur y deducción; falta verificar en Whakoom).
+    "Marvel Ultimate Edicion Integral #41: Ultimate Vengadores 01: Craneo Rojo": "Ultimate Comics Avengers #1-12 (2009-10) (sin confirmar)",
+    "Marvel Ultimate Edicion Integral #42: Ultimate Spider-Man 16: Enemigo Definitivo": "Ultimate Comics Enemy #1-4, Ultimate Comics Mystery #1-4 y Ultimate Comics Doom #1-4 (2010-11) (sin confirmar)",
+    "Marvel Ultimate Edicion Integral #43: Ultimate Iron Man & Capitan America & Thor": "Ultimate Comics Armor Wars #1-4, Ultimate Comics Captain America #1-4 y Ultimate Comics Thor #1-4 (2009-11) (sin confirmar)",
+    "Marvel Ultimate Edicion Integral #44: Ultimate Vengadores 02: Nuevos Ultimates": "Ultimate Comics New Ultimates #1-5 y Ultimate Comics Avengers #13-18 (2010-11) (sin confirmar)",
+    "Marvel Ultimate Edicion Integral #45: Ultimate Spider-Man 17: La Muerte de Spider-Man": "Ultimate Spider-Man #150-160 (más Vol. 2 #15) (2010-11) (sin confirmar)",
+    "Marvel Ultimate Edicion Integral #46: Ultimate Vengadores 03: La Muerte de Spider-Man": "Ultimate Comics Avengers vs New Ultimates #1-6 y Ultimate Comics Fallout #1-6 (2011) (sin confirmar)",
+    "Marvel Ultimate Edicion Integral #47: Ultimate Spider-Man 18: El Nuevo Spider-Man": "Ultimate Comics Spider-Man #1-12 (2011-12) (sin confirmar)",
+    "Marvel Ultimate Edicion Integral #48: The Ultimates 05: La Republica Esta Ardiendo": "Ultimate Comics Ultimates #1-12 y Ultimate Comics Hawkeye #1-4 (2011-12) (sin confirmar)",
+    "Marvel Ultimate Edicion Integral #49: Ultimate X-Men 09: El Futuro es Hoy": "Ultimate Comics X-Men #1-12 (2011-12) (sin confirmar)",
+    "Marvel Ultimate Edicion Integral #50: The Ultimates 06: Divididos Caemos, Unidos Resistimos": "Ultimate Comics Ultimates #13-24 (más #18.1) (2012-13) (sin confirmar)",
+    "Marvel Ultimate Edicion Integral #51: Ultimate Spider-Man 19: Spider-Men": "Spider-Men #1-5 y Ultimate Comics Spider-Man #13-18 (2012) (sin confirmar)",
+    "Marvel Ultimate Edicion Integral #52: Ultimate X-Men 10\" Dividimos Caemos, Unidos Resistimos": "Ultimate Comics X-Men #13-23 (más #18.1) (2012-13) (sin confirmar)",
+    "Marvel Ultimate Edicion Integral #53: Ultimate Spider-Man 20: La Guerra de Veneno": "Ultimate Comics Spider-Man #19-28 (más #16.1) (2012-13) (sin confirmar)",
+    "Marvel Ultimate Edicion Integral #54: The Ultimates 07: Ultimates Desunidos": "Ultimate Comics Iron Man #1-4 y Ultimate Comics Ultimates #25-30 (2012-13) (sin confirmar)",
+    "Marvel Ultimate Edicion Integral #55: Ultimate X-Men 11: Recursos Naturales": "Ultimate Comics X-Men #24-33, Ultimate Comics Wolverine #1-4 y Cataclysm: Ultimate X-Men #1-3 (2013-14) (sin confirmar)",
+    "Marvel Ultimate Edicion Integral #56: Cataciclismo: La Batalla Final de Los Ultimates": "Hunger #1-4, Cataclysm: The Ultimates' Last Stand #1-5, Cataclysm: Ultimate Spider-Man #1-3 y Survive #1 (más Cataclysm #0.1) (2013-14) (sin confirmar)",
+    "Marvel Ultimate Edicion Integral #57: Jovenes Ultimates: Poder por Poder": "All-New Ultimates #1-12 (2014-15) (sin confirmar)",
+    "Marvel Ultimate Edicion Integral #58: Ultimate Fantastic Four 06: Los Mas Extraños del Mundo": "Ultimate FF #1-6 (2014) (sin confirmar)",
 };
 
 // "Contiene" de DC (misma lógica y mismo formato que RECOPILA_MARVEL): título EXACTO del tomo del sitio -> números
