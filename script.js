@@ -37779,7 +37779,14 @@ const RECOPILA_MARVEL = {
     "Colección Definitiva de Novelas Graficas de Marvel #51: Capitan America: Soldado de Invierno Parte II": "Captain America Vol. 5 #8-9 y #11-14 (2005-06) (sin confirmar)",
     "Colección Definitiva de Novelas Graficas de Marvel #52: Thor: Renacido": "Thor Vol. 3 #1-6 (2007-08) (sin confirmar)",
     "Colección Definitiva de Novelas Graficas de Marvel #53: La Muerte del Capitan America": "Captain America Vol. 5 #25 y Fallen Son: The Death of Captain America #1-5 (2007) (sin confirmar)",
-    "Colección Definitiva de Novelas Graficas de Marvel #54: Guerra Mundial Hulk": "World War Hulk #1-5 (2007-08) (sin confirmar)"
+    "Colección Definitiva de Novelas Graficas de Marvel #54: Guerra Mundial Hulk": "World War Hulk #1-5 (2007-08) (sin confirmar)",
+    "Colección Definitiva de Novelas Graficas de Marvel #55: Thunderbolts: Fe en Los Monstruos": "Thunderbolts #110-115 y Civil War: Choosing Sides #1 (2006-07)",
+    "Colección Definitiva de Novelas Graficas de Marvel #56: Wolverine: El Viejo Logan": "Wolverine Vol. 3 #66-72 y Wolverine: Old Man Logan Giant-Size #1 (2008-09)",
+    "Colección Definitiva de Novelas Graficas de Marvel #57: Invasion Secreta": "Secret Invasion #1-8 (2008-09)",
+    "Colección Definitiva de Novelas Graficas de Marvel #58: Iron Man: Las Cinco Pesadillas": "Invincible Iron Man #1-7 (2008-09)",
+    "Colección Definitiva de Novelas Graficas de Marvel #59: El Sitio": "Siege #1-4 y Siege: The Cabal #1 (2010)",
+    "Colección Definitiva de Novelas Graficas de Marvel #60: Astonishing Thor": "Astonishing Thor #1-5 (2011)",
+    "Colección Definitiva de Novelas Graficas de Marvel #61: Avengers: Las Guerras Asgardianas": "Avengers Prime #1-5 (2010-11)"
 };
 
 // Interpreta el contenido de RECOPILA_MARVEL como un conjunto de números originales ("serie#n").
