@@ -37605,6 +37605,7 @@ const RECOPILA_OVNI_EXTRA = {
 const RECOPILA_MARVEL = {
     // Colección Clásica de Marvel (Luppa/Salvat): cada tomo trae ~5 números (Whakoom, fichas "Contiene" de la edición Luppa).
     // Sin marca = confirmado; "(deducido)" = por el patrón de 5 números por tomo y el título; no se usa para equivalencias.
+    "Colección Definitiva de Novelas Graficas de Marvel #I: Origenes Marvel: Los Sesenta": "Fantastic Four #1, Tales to Astonish #27 y #44, Incredible Hulk #1, Amazing Fantasy #15, Tales of Suspense #39, Avengers #1 y #4, X-Men #1 y Daredevil #1 (1961-64)",
     "Coleccion Clasica de Marvel #74: Daredevil: Electro, ¡Y los Emisarios del Mal!": "Daredevil #33-38 (1967-68)",
     "Coleccion Clasica de Marvel #66: Daredevil: ¡Stilt-Man Ataca de Nuevo!": "Daredevil #28-32 y Daredevil Annual #1 (1967)",
     "Coleccion Clasica de Marvel #56: Daredevil: ¡El Misterio del Cazador Nocturno!": "Daredevil #22-27 (1966-67)",
