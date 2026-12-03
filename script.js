@@ -37973,7 +37973,14 @@ const RECOPILA_MARVEL = {
     "Marvel Grandes Batallas #4: Planeta Hulk: Parte 1": "Incredible Hulk #92-96 y Giant-Size Hulk #1 (Banner War) (2006)",
     "Marvel Grandes Batallas #5: El Guantelete del Infinito: Parte 1": "Infinity Gauntlet #1-3 (1991)",
     "Marvel Grandes Batallas #6: Desunidos": "Avengers #500-503 y Avengers Finale #1 (2004-05)",
-    "Marvel Grandes Batallas #7: Invasión Secreta: Parte 1": "New Avengers: Illuminati Vol. 2 #1 y #5, New Avengers #40, Secret Invasion Prologue y Secret Invasion #1-3 (2007-08)"
+    "Marvel Grandes Batallas #7: Invasión Secreta: Parte 1": "New Avengers: Illuminati Vol. 2 #1 y #5, New Avengers #40, Secret Invasion Prologue y Secret Invasion #1-3 (2007-08)",
+    "Marvel Grandes Batallas #8: Miedo Encarnado: Parte 1": "Fear Itself: Sin's Past #1, Fear Itself: Book of the Skull #1 y Fear Itself #1-4 (2011) (sin confirmar)",
+    "Marvel Grandes Batallas #9: La Era de Ultrón: Parte 2": "Age of Ultron #5-10 (2013)",
+    "Marvel Grandes Batallas #10: La Guerra Kree-Skrull: Parte 1": "Avengers #89-93 (1971) (sin confirmar)",
+    "Marvel Grandes Batallas #11: Civil War: Parte 2": "Civil War #4-7 y Civil War: Front Line #7-10 (2006-07) (sin confirmar)",
+    "Marvel Grandes Batallas #12: Los Vengadores vs. X-Men: Parte 2": "Avengers vs. X-Men #4-7 y AVX: Versus #1-2 (2012) (sin confirmar)",
+    "Marvel Grandes Batallas #13: Invasión Secreta: Parte 2": "Secret Invasion #4-8 (2008-09) (sin confirmar)",
+    "Marvel Grandes Batallas #14: Planeta Hulk: Parte 2": "Incredible Hulk #97-101 (2006-07) (sin confirmar)"
 };
 
 // Interpreta el contenido de RECOPILA_MARVEL como un conjunto de números originales ("serie#n").
