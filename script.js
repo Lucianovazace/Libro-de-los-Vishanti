@@ -39193,7 +39193,7 @@ const RECOPILA_DC = {
     "Batman: El Mundo": "Batman: The World #1 (2021) (más historia inédita de la edición argentina)",
     "Batman: El Regreso del Caballero Oscuro": "Batman: The Dark Knight Returns #1-4 (1986)",
     "Batman: Último Caballero en la Tierra": "Batman: Last Knight on Earth #1-3 (2019)",
-    "Batman: Joker": "Joker Graphic Novel #1 (2008) (Joker, de Azzarello y Bermejo)",
+    "Batman: Joker": "Joker: Novela Gráfica #1 (2008)",
     "Batman: Europa": "Batman: Europa #1-4 (2015-16)",
     "Harleen": "Harleen #1-3 (2019)",
     "V de Vendetta": "V for Vendetta #1-10 (1988-89)",
