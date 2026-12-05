@@ -1074,7 +1074,7 @@ const listaMedia = [
     { titulo: "Anatomía de una Caída", categoria: "oscar-2024", subtipo: "mejor-pelicula", tipo: "Película", poster: "https://image.tmdb.org/t/p/original/1ho0d4LNZw3Y0voeKmSvPSgJOJ2.jpg" },
     { titulo: "Barbie", categoria: "oscar-2024", subtipo: "mejor-pelicula", tipo: "Película", poster: "https://image.tmdb.org/t/p/original/dekMkQf0kqAmztUca9lX5e5Pjbp.jpg" },
     { titulo: "La Zona de Interés", categoria: "oscar-2024", subtipo: "mejor-pelicula", tipo: "Película", poster: "https://cdn.posteritati.com/posters/000/000/071/328/the-zone-of-interest-md-web.jpg" },
-    { titulo: "Killers of the Flower Moon", categoria: "oscar-2024", subtipo: "mejor-pelicula", tipo: "Película", poster: "https://image.tmdb.org/t/p/original/vhkmvm2tm4HBec28JET6nBU7b7x.jpg" },
+    { titulo: "Killers of the Flower Moon", categoria: "oscar-2024", subtipo: "mejor-pelicula", tipo: "Película", fichaTecnicaId: "killers-of-the-flower-moon-2023", poster: "https://image.tmdb.org/t/p/original/vhkmvm2tm4HBec28JET6nBU7b7x.jpg" },
     { titulo: "The Holdovers", categoria: "oscar-2024", subtipo: "mejor-pelicula", tipo: "Película", poster: "https://cdng.europosters.eu/pod_public/1300/317446.jpg" },
     { titulo: "Maestro", categoria: "oscar-2024", subtipo: "mejor-pelicula", tipo: "Película", poster: "https://imgproxy.domestika.org/unsafe/w:820/plain/src://content-items/015/204/521/Maestro%20poster-original.jpg?1711983664" },
     { titulo: "Poor Things", categoria: "oscar-2024", subtipo: "mejor-pelicula", tipo: "Película", poster: "https://cdng.europosters.eu/pod_public/1300/317259.jpg" },
@@ -1083,7 +1083,7 @@ const listaMedia = [
     // --- OSCAR 2024: MEJOR DIRECCIÓN ---
     { titulo: "Oppenheimer", categoria: "oscar-2024", subtipo: "mejor-direccion", tipo: "Película", poster: "https://image.tmdb.org/t/p/original/lrcuwcNiiZjoB68fzvSOPwu9JWv.jpg" },
     { titulo: "Anatomía de una Caída", categoria: "oscar-2024", subtipo: "mejor-direccion", tipo: "Película", poster: "https://image.tmdb.org/t/p/original/1ho0d4LNZw3Y0voeKmSvPSgJOJ2.jpg" },
-    { titulo: "Killers of the Flower Moon", categoria: "oscar-2024", subtipo: "mejor-direccion", tipo: "Película", poster: "https://image.tmdb.org/t/p/original/vhkmvm2tm4HBec28JET6nBU7b7x.jpg" },
+    { titulo: "Killers of the Flower Moon", categoria: "oscar-2024", subtipo: "mejor-direccion", tipo: "Película", fichaTecnicaId: "killers-of-the-flower-moon-2023", poster: "https://image.tmdb.org/t/p/original/vhkmvm2tm4HBec28JET6nBU7b7x.jpg" },
     { titulo: "Poor Things", categoria: "oscar-2024", subtipo: "mejor-direccion", tipo: "Película", poster: "https://cdng.europosters.eu/pod_public/1300/317259.jpg" },
     { titulo: "La Zona de Interés", categoria: "oscar-2024", subtipo: "mejor-direccion", tipo: "Película", poster: "https://cdn.posteritati.com/posters/000/000/071/328/the-zone-of-interest-md-web.jpg" },
 
@@ -1096,7 +1096,7 @@ const listaMedia = [
 
     // --- OSCAR 2024: MEJOR ACTRIZ ---
     { titulo: "Poor Things", categoria: "oscar-2024", subtipo: "mejor-actriz", tipo: "Película", poster: "https://cdng.europosters.eu/pod_public/1300/317259.jpg" },
-    { titulo: "Killers of the Flower Moon", categoria: "oscar-2024", subtipo: "mejor-actriz", tipo: "Película", poster: "https://image.tmdb.org/t/p/original/vhkmvm2tm4HBec28JET6nBU7b7x.jpg" },
+    { titulo: "Killers of the Flower Moon", categoria: "oscar-2024", subtipo: "mejor-actriz", tipo: "Película", fichaTecnicaId: "killers-of-the-flower-moon-2023", poster: "https://image.tmdb.org/t/p/original/vhkmvm2tm4HBec28JET6nBU7b7x.jpg" },
     { titulo: "Anatomía de una Caída", categoria: "oscar-2024", subtipo: "mejor-actriz", tipo: "Película", poster: "https://image.tmdb.org/t/p/original/1ho0d4LNZw3Y0voeKmSvPSgJOJ2.jpg" },
     { titulo: "Maestro", categoria: "oscar-2024", subtipo: "mejor-actriz", tipo: "Película", poster: "https://imgproxy.domestika.org/unsafe/w:820/plain/src://content-items/015/204/521/Maestro%20poster-original.jpg?1711983664" },
     { titulo: "Nyad", categoria: "oscar-2024", subtipo: "mejor-actriz", tipo: "Película", poster: "https://image.tmdb.org/t/p/original/tfalAkshPxzt11MAblQzL32A9ES.jpg" },
@@ -1321,7 +1321,7 @@ const listaMedia = [
     { titulo: "Empire of the Sun", categoria: "steven-spielberg", subtipo: "1980", tipo: "Película", fichaTecnicaId: "empire-of-the-sun-1987", poster: "https://www.originalfilmart.com/cdn/shop/products/empire_of_the_sun_1987_original_film_art_aab1ca68-019d-4182-baaf-b2cb25bc7ef0_5000x.jpg?v=1677881129" },
     { titulo: "Indiana Jones y La Última Cruzada", categoria: "steven-spielberg", subtipo: "1980", tipo: "Película", fichaTecnicaId: "indiana-jones-last-crusade-1989", poster: "https://www.vintagemovieposters.co.uk/wp-content/uploads/2021/06/IMG_2497-scaled.jpeg" },
     { titulo: "Always", categoria: "steven-spielberg", subtipo: "1980", tipo: "Película", fichaTecnicaId: "always-1989", poster: "https://m.media-amazon.com/images/M/MV5BMTgzNDE0MTYzNF5BMl5BanBnXkFtZTgwMjU4MzkwMzE@._V1_.jpg" },
-    { titulo: "Killers of the Flower Moon", categoria: "martin-scorsese", subtipo: "2020", tipo: "Película", poster: "https://image.tmdb.org/t/p/original/vhkmvm2tm4HBec28JET6nBU7b7x.jpg" },
+    { titulo: "Killers of the Flower Moon", categoria: "martin-scorsese", subtipo: "2020", tipo: "Película", fichaTecnicaId: "killers-of-the-flower-moon-2023", poster: "https://image.tmdb.org/t/p/original/vhkmvm2tm4HBec28JET6nBU7b7x.jpg" },
     { titulo: "Shutter Island", categoria: "martin-scorsese", subtipo: "2010", tipo: "Película", poster: "https://image.tmdb.org/t/p/original/nrmXQ0zcZUL8jFLrakWc90IR8z9.jpg" },
     { titulo: "Hugo", categoria: "martin-scorsese", subtipo: "2010", tipo: "Película", poster: "https://m.media-amazon.com/images/M/MV5BMjAzNzk5MzgyNF5BMl5BanBnXkFtZTcwOTE4NDU5Ng@@._V1_.jpg" },
     { titulo: "The Wolf of Wall Street", categoria: "martin-scorsese", subtipo: "2010", tipo: "Película", poster: "https://m.media-amazon.com/images/M/MV5BMjIxMjgxNTk0MF5BMl5BanBnXkFtZTgwNjIyOTg2MDE@.V1.jpg" },
@@ -1482,7 +1482,7 @@ const listaMedia = [
 
     // --- LEONARDO DI CAPRIO (con filtros por década) ---
     { titulo: "Don't Look Up", categoria: "leonardo-dicaprio", subtipo: "2020", tipo: "Película", poster: "https://m.media-amazon.com/images/M/MV5BMmRkYWNkM2ItYWM5Ny00M2QxLWEwMmMtMzk3M2RhNTU1MWQxXkEyXkFqcGc@.V1.jpg" },
-    { titulo: "Killers of the Flower Moon", categoria: "leonardo-dicaprio", subtipo: "2020", tipo: "Película", poster: "https://image.tmdb.org/t/p/original/vhkmvm2tm4HBec28JET6nBU7b7x.jpg" },
+    { titulo: "Killers of the Flower Moon", categoria: "leonardo-dicaprio", subtipo: "2020", tipo: "Película", fichaTecnicaId: "killers-of-the-flower-moon-2023", poster: "https://image.tmdb.org/t/p/original/vhkmvm2tm4HBec28JET6nBU7b7x.jpg" },
     { titulo: "One Battle After Another", categoria: "leonardo-dicaprio", subtipo: "2020", tipo: "Película", poster: "https://pics.filmaffinity.com/One_Battle_After_Another-992235034-large.jpg" },
     { titulo: "Shutter Island", categoria: "leonardo-dicaprio", subtipo: "2010", tipo: "Película", poster: "https://image.tmdb.org/t/p/original/nrmXQ0zcZUL8jFLrakWc90IR8z9.jpg" },
     { titulo: "Inception", categoria: "leonardo-dicaprio", subtipo: "2010", tipo: "Película", fichaTecnicaId: "inception-2010", poster: "https://image.tmdb.org/t/p/original/xlaY2zyzMfkhk0HSC5VUwzoZPU1.jpg" },
@@ -2400,6 +2400,19 @@ const listaMedia = [
     { titulo: "Honey Don’t!", categoria: "chris-evans", subtipo: "2020", tipo: "Película", fichaTecnicaId: "honey-dont-2025", poster: "https://image.tmdb.org/t/p/w500/fJm3kmd9NLZWypMas7g34oNFgbk.jpg" },
     { titulo: "Materialists", categoria: "chris-evans", subtipo: "2020", tipo: "Película", poster: "https://images.justwatch.com/poster/329711270/s718/materialists.jpg" },
     { titulo: "Sacrifice", categoria: "chris-evans", subtipo: "2020", tipo: "Película", fichaTecnicaId: "sacrifice-2026", poster: "https://image.tmdb.org/t/p/w500/aq09lGYP1rK0tzse4dJRvYK87od.jpg" },
+    { titulo: "The War with Grandpa", categoria: "robert-de-niro", subtipo: "2020", tipo: "Película", fichaTecnicaId: "the-war-with-grandpa-2020", poster: "https://image.tmdb.org/t/p/w500/bf0iXmSvZdJitc3kCJQpba26RoO.jpg" },
+    { titulo: "The Comeback Trail", categoria: "robert-de-niro", subtipo: "2020", tipo: "Película", fichaTecnicaId: "the-comeback-trail-2021", poster: "https://image.tmdb.org/t/p/w500/gxsvZDA79tUGgSu1GsuRzkmaubZ.jpg" },
+    { titulo: "Amsterdam", categoria: "robert-de-niro", subtipo: "2020", tipo: "Película", fichaTecnicaId: "amsterdam-2022", poster: "https://image.tmdb.org/t/p/w500/6sJcVzGCwrDCBMV0DU6eRzA2UxM.jpg" },
+    { titulo: "Savage Salvation", categoria: "robert-de-niro", subtipo: "2020", tipo: "Película", fichaTecnicaId: "savage-salvation-2022", poster: "https://image.tmdb.org/t/p/w500/fJRt3mmZEvf8gQzoNLzjPtWpc9o.jpg" },
+    { titulo: "Killers of the Flower Moon", categoria: "robert-de-niro", subtipo: "2020", tipo: "Película", fichaTecnicaId: "killers-of-the-flower-moon-2023", poster: "https://image.tmdb.org/t/p/w500/64CvprgI5DFGtr6tOgsOwkoC36t.jpg" },
+    { titulo: "About My Father", categoria: "robert-de-niro", subtipo: "2020", tipo: "Película", fichaTecnicaId: "about-my-father-2023", poster: "https://image.tmdb.org/t/p/w500/eHcXyH207gLJCMLECRlBtXDK12X.jpg" },
+    { titulo: "Nada", categoria: "robert-de-niro", subtipo: "2020", tipo: "Serie", fichaTecnicaId: "nada-serie", poster: "https://image.tmdb.org/t/p/w500/bUxZlbn2AUtspEYLVaRPNJYEcDI.jpg" },
+    { titulo: "Ezra", categoria: "robert-de-niro", subtipo: "2020", tipo: "Película", fichaTecnicaId: "ezra-2024", poster: "https://image.tmdb.org/t/p/w500/yEtLVTC06qq2hUvNEgKoiGsDiwr.jpg" },
+    { titulo: "Zero Day", categoria: "robert-de-niro", subtipo: "2020", tipo: "Serie", fichaTecnicaId: "zero-day-serie", poster: "https://image.tmdb.org/t/p/w500/wzjhT1956l6RjHKxvBHGjHDWoTh.jpg" },
+    { titulo: "The Alto Knights", categoria: "robert-de-niro", subtipo: "2020", tipo: "Película", fichaTecnicaId: "the-alto-knights-2025", poster: "https://image.tmdb.org/t/p/w500/iEC90nU51HdV4259JdIHbKMB732.jpg" },
+    { titulo: "Tin Soldier", categoria: "robert-de-niro", subtipo: "2020", tipo: "Película", fichaTecnicaId: "tin-soldier-2025", poster: "https://image.tmdb.org/t/p/w500/qLkCGx2ksewuPIVJeMxqvaNBwJf.jpg" },
+    { titulo: "The Whisper Man", categoria: "robert-de-niro", subtipo: "2020", tipo: "Película", fichaTecnicaId: "the-whisper-man-2026", poster: "https://image.tmdb.org/t/p/w500/k8kf57cQCmErNVmrQI9k3UterIk.jpg" },
+    { titulo: "Focker In-Law", categoria: "robert-de-niro", subtipo: "2020", tipo: "Película", fichaTecnicaId: "focker-in-law-2026", poster: "https://image.tmdb.org/t/p/w500/vBxGn6U9U7FuO8Zs6Zpc3GRDelZ.jpg" },
     { titulo: "Wilde", categoria: "orlando-bloom", subtipo: "1990", tipo: "Película", fichaTecnicaId: "wilde-1997", poster: "https://image.tmdb.org/t/p/w500/66ieZHIIOkeQAjAi4ekFpcCLozA.jpg" },
     { titulo: "Black Hawk Down", categoria: "orlando-bloom", subtipo: "2000", tipo: "Película", fichaTecnicaId: "black-hawk-down-2001", poster: "https://image.tmdb.org/t/p/w500/7fU5dSqKRL4XHeEUz62rCKBfYok.jpg" },
     { titulo: "The Lord of the Rings: The Fellowship of the Ring", categoria: "orlando-bloom", subtipo: "2000", tipo: "Película", fichaTecnicaId: "lotr-fellowship-of-the-ring-2001", poster: "https://image.tmdb.org/t/p/w500/zBp7asKSnwi65rjIRWrWDltJ7cI.jpg" },
@@ -2442,7 +2455,7 @@ const listaMedia = [
     { titulo: "School Ties", categoria: "brendan-fraser", subtipo: "1990", tipo: "Película", fichaTecnicaId: "school-ties-1992", poster: "https://image.tmdb.org/t/p/w500/A0JFDj7boz192meixPkaFV07JTY.jpg" },
     { titulo: "Extraordinary Measures", categoria: "brendan-fraser", subtipo: "2010", tipo: "Película", fichaTecnicaId: "extraordinary-measures-2010", poster: "https://image.tmdb.org/t/p/w500/3KoxLZ2yeGSIHgQdE0PUU8Z6J7w.jpg" },
     { titulo: "The Whale", categoria: "brendan-fraser", subtipo: "2020", tipo: "Película", poster: "https://image.tmdb.org/t/p/original/bPlmqR1cgK8bYIo8aAVw69KkzxX.jpg" },
-    { titulo: "Killers of the Flower Moon", categoria: "brendan-fraser", subtipo: "2020", tipo: "Película", poster: "https://image.tmdb.org/t/p/original/vhkmvm2tm4HBec28JET6nBU7b7x.jpg" },
+    { titulo: "Killers of the Flower Moon", categoria: "brendan-fraser", subtipo: "2020", tipo: "Película", fichaTecnicaId: "killers-of-the-flower-moon-2023", poster: "https://image.tmdb.org/t/p/original/vhkmvm2tm4HBec28JET6nBU7b7x.jpg" },
     { titulo: "Innocent Lies", categoria: "keira-knightley", subtipo: "1990", tipo: "Película", fichaTecnicaId: "innocent-lies-1995", poster: "https://image.tmdb.org/t/p/w500/3zCmSYYlf4uPqaYIn1JR9UnNA74.jpg" },
     { titulo: "A Village Affair", categoria: "keira-knightley", subtipo: "1990", tipo: "Película", fichaTecnicaId: "a-village-affair-1995", poster: "https://image.tmdb.org/t/p/w500/xJLt850kWTpdbDxURSLO69ARTYt.jpg" },
     { titulo: "The Treasure Seekers", categoria: "keira-knightley", subtipo: "1990", tipo: "Película", fichaTecnicaId: "the-treasure-seekers-1996", poster: "https://image.tmdb.org/t/p/w500/5tThnSi17gOMWLZGhehyvFL3vlo.jpg" },
@@ -6506,6 +6519,16 @@ const colecciones = [
         peliculas: []
     },
     {
+        id: "robert-de-niro",
+        titulo: "Robert De Niro",
+        categoria: "actores",
+        poster: "https://image.tmdb.org/t/p/w500/wzjhT1956l6RjHKxvBHGjHDWoTh.jpg",
+        esContenedor: true,
+        etiqueta: "Actor",
+        progresoCategoria: "robert-de-niro",
+        peliculas: []
+    },
+    {
         id: "orlando-bloom",
         titulo: "Orlando Bloom",
         categoria: "actores",
@@ -10245,6 +10268,7 @@ function abrirColeccion(colId) {
         'chris-pratt': '.btn-filtro-chrispratt[data-tipo="2020"]',
         'chris-evans': '.btn-filtro-chrisevans[data-tipo="2020"]',
         'orlando-bloom': '.btn-filtro-orlandobloom[data-tipo="2020"]',
+        'robert-de-niro': '.btn-filtro-deniro[data-tipo="2020"]',
         'brendan-fraser': '.btn-filtro-brendanfraser[data-tipo="2020"]',
         'hugh-jackman': '.btn-filtro-jackman[data-tipo="2020"]',
         'olivia-colman': '.btn-filtro-colman[data-tipo="2020"]',
@@ -10536,6 +10560,7 @@ function renderizarContenido() {
         "chris-pratt": "seccion-chris-pratt",
         "chris-evans": "seccion-chris-evans",
         "orlando-bloom": "seccion-orlando-bloom",
+        "robert-de-niro": "seccion-robert-de-niro",
         "brendan-fraser": "seccion-brendan-fraser",
         "hugh-jackman": "seccion-hugh-jackman",
         "olivia-colman": "seccion-olivia-colman",
@@ -13390,6 +13415,13 @@ if(btnVolverEmmaCorrin) {
 const btnVolverChrisPratt = document.getElementById('btn-volver-chris-pratt');
 if(btnVolverChrisPratt) {
     btnVolverChrisPratt.addEventListener('click', () => {
+        cambiarSeccion(document.getElementById('seccion-actores'));
+    });
+}
+
+const btnVolverRobertDeNiro = document.getElementById('btn-volver-robert-de-niro');
+if(btnVolverRobertDeNiro) {
+    btnVolverRobertDeNiro.addEventListener('click', () => {
         cambiarSeccion(document.getElementById('seccion-actores'));
     });
 }
@@ -18058,6 +18090,18 @@ if (btnVolverFichaHawkeyeSerie) {
     }
 });
 
+["the-war-with-grandpa-2020", "the-comeback-trail-2021", "savage-salvation-2022", "killers-of-the-flower-moon-2023", "about-my-father-2023", "nada-serie", "ezra-2024", "zero-day-serie", "the-alto-knights-2025", "tin-soldier-2025", "the-whisper-man-2026", "focker-in-law-2026"].forEach(id => {
+    const btn = document.getElementById('btn-volver-ficha-' + id);
+    if (btn) {
+        btn.addEventListener('click', () => {
+            const seccionFicha = document.getElementById('seccion-ficha-' + id);
+            const idOrigen = seccionFicha ? seccionFicha.dataset.origen : '';
+            const seccionOrigen = idOrigen ? document.getElementById(idOrigen) : null;
+            cambiarSeccion(seccionOrigen || document.getElementById('seccion-robert-de-niro'));
+        });
+    }
+});
+
 ["wilde-1997", "lotr-fellowship-of-the-ring-2001", "lotr-two-towers-2002", "ned-kelly-2003", "lotr-return-of-the-king-2003", "the-calcium-kid-2004", "troy-2004", "haven-2004", "kingdom-of-heaven-2005", "elizabethtown-2005", "love-and-other-disasters-2006", "new-york-i-love-you-2009", "sympathy-for-delicious-2010", "main-street-2010", "the-good-doctor-2011", "the-three-musketeers-2011", "zulu-2013", "hobbit-desolation-of-smaug-2013", "hobbit-battle-of-five-armies-2014", "digging-for-fire-2015", "unlocked-2017", "smart-chase-2017", "tour-de-pharmacy-2017", "carnival-row-serie", "the-outpost-2020", "romans-2017", "needle-in-a-timestack-2021", "the-prince-2021-serie", "gran-turismo-2023", "red-right-hand-2024", "peppas-cinema-party-2024", "the-cut-2025", "deep-cover-2025", "bucking-fastard-2026"].forEach(id => {
     const btn = document.getElementById('btn-volver-ficha-' + id);
     if (btn) {
@@ -18086,6 +18130,18 @@ const FICHAS_TECNICAS_TITULOS = {
     "the-treasure-seekers-1996": "The Treasure Seekers",
     "coming-home-1998-serie": "Coming Home",
     "oliver-twist-1999-serie": "Oliver Twist",
+    "the-war-with-grandpa-2020": "The War with Grandpa",
+    "the-comeback-trail-2021": "The Comeback Trail",
+    "savage-salvation-2022": "Savage Salvation",
+    "killers-of-the-flower-moon-2023": "Killers of the Flower Moon",
+    "about-my-father-2023": "About My Father",
+    "nada-serie": "Nada",
+    "ezra-2024": "Ezra",
+    "zero-day-serie": "Zero Day",
+    "the-alto-knights-2025": "The Alto Knights",
+    "tin-soldier-2025": "Tin Soldier",
+    "the-whisper-man-2026": "The Whisper Man",
+    "focker-in-law-2026": "Focker In-Law",
     "wilde-1997": "Wilde",
     "lotr-fellowship-of-the-ring-2001": "The Lord of the Rings: The Fellowship of the Ring",
     "lotr-two-towers-2002": "The Lord of the Rings: The Two Towers",
@@ -19330,6 +19386,141 @@ function inyectarReparto(seccionFichaId, elenco, director) {
 }
 
 const REPARTO_PELICULAS = {
+    "the-war-with-grandpa-2020": {
+        director: "Tim Hill",
+        elenco: [
+            { actor: "Robert De Niro", personaje: "Ed" },
+            { actor: "Uma Thurman", personaje: "Sally" },
+            { actor: "Rob Riggle", personaje: "Arthur" },
+            { actor: "Oakes Fegley", personaje: "Peter" },
+            { actor: "Laura Marano", personaje: "Mia" },
+            { actor: "Cheech Marin", personaje: "Danny" },
+            { actor: "Jane Seymour", personaje: "Diane" }
+        ]
+    },
+    "the-comeback-trail-2021": {
+        director: "George Gallo",
+        elenco: [
+            { actor: "Robert De Niro", personaje: "Max Barber" },
+            { actor: "Morgan Freeman", personaje: "Reggie Fontaine" },
+            { actor: "Tommy Lee Jones", personaje: "Duke Montana" },
+            { actor: "Zach Braff", personaje: "Walter Creason" },
+            { actor: "Emile Hirsch", personaje: "James Moore" },
+            { actor: "Kate Katzman", personaje: "Megan Albert" }
+        ]
+    },
+    "savage-salvation-2022": {
+        director: "Randall Emmett",
+        elenco: [
+            { actor: "Jack Huston", personaje: "Shelby John" },
+            { actor: "Robert De Niro", personaje: "Sheriff Church" },
+            { actor: "John Malkovich", personaje: "Peter" },
+            { actor: "Willa Fitzgerald", personaje: "Ruby Red" },
+            { actor: "Quavo", personaje: "Coyote" }
+        ]
+    },
+    "killers-of-the-flower-moon-2023": {
+        director: "Martin Scorsese",
+        elenco: [
+            { actor: "Leonardo DiCaprio", personaje: "Ernest Burkhart" },
+            { actor: "Robert De Niro", personaje: "William Hale" },
+            { actor: "Lily Gladstone", personaje: "Mollie Burkhart" },
+            { actor: "Jesse Plemons", personaje: "Tom White" },
+            { actor: "Tantoo Cardinal", personaje: "Lizzie Q" },
+            { actor: "John Lithgow", personaje: "Fiscal Peter Leaward" },
+            { actor: "Brendan Fraser", personaje: "W.S. Hamilton" }
+        ]
+    },
+    "about-my-father-2023": {
+        director: "Laura Terruso",
+        elenco: [
+            { actor: "Sebastian Maniscalco", personaje: "Sebastian Maniscalco" },
+            { actor: "Robert De Niro", personaje: "Salvo Maniscalco" },
+            { actor: "Leslie Bibb", personaje: "Ellie Collins" },
+            { actor: "Anders Holm", personaje: "Lucky Collins" },
+            { actor: "David Rasche", personaje: "Bill Collins" },
+            { actor: "Kim Cattrall", personaje: "Tigger Collins" }
+        ]
+    },
+    "nada-serie": {
+        director: "Mariano Cohn, Gastón Duprat (creadores)",
+        elenco: [
+            { actor: "Luis Brandoni", personaje: "Manuel" },
+            { actor: "María José Cabrera", personaje: "Antonia" },
+            { actor: "Robert De Niro", personaje: "Vincent Parisi" },
+            { actor: "Enrique Piñeyro", personaje: "Ignacio" },
+            { actor: "Silvia Kutika", personaje: "Grace" }
+        ]
+    },
+    "ezra-2024": {
+        director: "Tony Goldwyn",
+        elenco: [
+            { actor: "Bobby Cannavale", personaje: "Max Bernal" },
+            { actor: "William A. Fitzgerald", personaje: "Ezra Bernal" },
+            { actor: "Robert De Niro", personaje: "Stan Bernal" },
+            { actor: "Rose Byrne", personaje: "Jenna" },
+            { actor: "Vera Farmiga", personaje: "Grace" },
+            { actor: "Whoopi Goldberg", personaje: "Jayne" },
+            { actor: "Rainn Wilson", personaje: "Nick" }
+        ]
+    },
+    "zero-day-serie": {
+        director: "Eric Newman, Noah Oppenheim, Michael S. Schmidt (creadores)",
+        elenco: [
+            { actor: "Robert De Niro", personaje: "George Mullen" },
+            { actor: "Jesse Plemons", personaje: "Roger Carlson" },
+            { actor: "Lizzy Caplan", personaje: "Alexandra Mullen" },
+            { actor: "Connie Britton", personaje: "Valerie Whitesell" },
+            { actor: "Joan Allen", personaje: "Sheila Mullen" },
+            { actor: "Bill Camp", personaje: "Jeremy Lasch" },
+            { actor: "Dan Stevens", personaje: "Evan Green" }
+        ]
+    },
+    "the-alto-knights-2025": {
+        director: "Barry Levinson",
+        elenco: [
+            { actor: "Robert De Niro", personaje: "Vito Genovese / Frank Costello" },
+            { actor: "Debra Messing", personaje: "Bobbie Costello" },
+            { actor: "Cosmo Jarvis", personaje: "Vincent Gigante" },
+            { actor: "Kathrine Narducci", personaje: "Anna Genovese" },
+            { actor: "Michael Rispoli", personaje: "Albert Anastasia" }
+        ]
+    },
+    "tin-soldier-2025": {
+        director: "Brad Furman",
+        elenco: [
+            { actor: "Scott Eastwood", personaje: "Nash Cavanaugh" },
+            { actor: "Jamie Foxx", personaje: "The Bokushi" },
+            { actor: "Robert De Niro", personaje: "Emmanuel Ashburn" },
+            { actor: "Nora Arnezeder", personaje: "Evoli" },
+            { actor: "John Leguizamo", personaje: "Luke" },
+            { actor: "Shamier Anderson", personaje: "Jackson" }
+        ]
+    },
+    "the-whisper-man-2026": {
+        director: "James Ashcroft",
+        elenco: [
+            { actor: "Robert De Niro", personaje: "Peter Willis" },
+            { actor: "Michelle Monaghan", personaje: "Amanda Beck" },
+            { actor: "Adam Scott", personaje: "Tom Kennedy" },
+            { actor: "Acston Luca Porto", personaje: "Jake Kennedy" },
+            { actor: "Michael Keaton", personaje: "Frank Carter" },
+            { actor: "Owen Teague", personaje: "Frank Carter Jr." },
+            { actor: "Hamish Linklater", personaje: "Norman Collins" }
+        ]
+    },
+    "focker-in-law-2026": {
+        director: "John Hamburg",
+        elenco: [
+            { actor: "Ben Stiller", personaje: "Greg Focker" },
+            { actor: "Robert De Niro", personaje: "Jack Byrnes" },
+            { actor: "Ariana Grande", personaje: "Olivia Jones" },
+            { actor: "Skyler Gisondo", personaje: "Henry Focker" },
+            { actor: "Teri Polo", personaje: "Pam Byrnes-Focker" },
+            { actor: "Beanie Feldstein", personaje: "Samantha Focker" },
+            { actor: "Eduardo Franco", personaje: "Eduardo Villalobos" }
+        ]
+    },
     "wilde-1997": {
         director: "Brian Gilbert",
         elenco: [
@@ -33938,6 +34129,16 @@ botonesFiltroChrisPratt.forEach(boton => {
     });
 });
 inicializarFiltroTipoActor('seccion-chris-pratt', 'btn-filtro-chrispratt');
+
+const botonesFiltroRobertDeNiro = document.querySelectorAll('.btn-filtro-deniro');
+botonesFiltroRobertDeNiro.forEach(boton => {
+    boton.addEventListener('click', function() {
+        botonesFiltroRobertDeNiro.forEach(b => b.classList.remove('activo'));
+        this.classList.add('activo');
+        aplicarFiltroTipoYDecadaActor('seccion-robert-de-niro', 'btn-filtro-deniro');
+    });
+});
+inicializarFiltroTipoActor('seccion-robert-de-niro', 'btn-filtro-deniro');
 
 const botonesFiltroOrlandoBloom = document.querySelectorAll('.btn-filtro-orlandobloom');
 botonesFiltroOrlandoBloom.forEach(boton => {
