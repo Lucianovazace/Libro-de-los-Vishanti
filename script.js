@@ -1689,6 +1689,26 @@ const listaMedia = [
     { titulo: "Blue Moon", categoria: "margaret-qualley", subtipo: "2020", tipo: "Película", fichaTecnicaId: "blue-moon-2025", poster: "https://image.tmdb.org/t/p/original/AetJmEIrhww0xnfktYgNl6ztDrl.jpg" },
     { titulo: "How to Make a Killing", categoria: "margaret-qualley", subtipo: "2020", tipo: "Película", fichaTecnicaId: "how-to-make-a-killing-2026", poster: "https://image.tmdb.org/t/p/w500/vxMeKC7o5Gi8IHMi6lUgsdprTqv.jpg" },
     { titulo: "The Dog Stars", categoria: "margaret-qualley", subtipo: "2020", tipo: "Película", fichaTecnicaId: "the-dog-stars-2026", poster: "https://image.tmdb.org/t/p/original/A7i16oDi03qrKep5pBfuTWNUTb.jpg" },
+    { titulo: "Harry Potter and the Sorcerer's Stone", categoria: "emma-watson", subtipo: "2000", tipo: "Película", fichaTecnicaId: "hp-piedra-filosofal-2001", poster: "https://image.tmdb.org/t/p/w500/kZModq4nvmXhSmXdMJWSmbqWXhH.jpg" },
+    { titulo: "Harry Potter and the Chamber of Secrets", categoria: "emma-watson", subtipo: "2000", tipo: "Película", fichaTecnicaId: "hp-camara-secreta-2002", poster: "https://image.tmdb.org/t/p/w500/hYQH148afEHMYZpNdvBu7w4goU6.jpg" },
+    { titulo: "Harry Potter and the Prisoner of Azkaban", categoria: "emma-watson", subtipo: "2000", tipo: "Película", fichaTecnicaId: "hp-prisionero-azkaban-2004", poster: "https://image.tmdb.org/t/p/w500/1Gn7IvMu4koGY2vEEPP1jPqe6gd.jpg" },
+    { titulo: "Harry Potter and the Goblet of Fire", categoria: "emma-watson", subtipo: "2000", tipo: "Película", fichaTecnicaId: "hp-caliz-de-fuego-2005", poster: "https://image.tmdb.org/t/p/w500/66hYnHiYsZDykIeCzHxLlTTmx1k.jpg" },
+    { titulo: "Harry Potter and the Order of the Phoenix", categoria: "emma-watson", subtipo: "2000", tipo: "Película", fichaTecnicaId: "hp-orden-del-fenix-2007", poster: "https://image.tmdb.org/t/p/w500/psq8gGEFyoBrprrOZ7S0HeJYWnv.jpg" },
+    { titulo: "Ballet Shoes", categoria: "emma-watson", subtipo: "2000", tipo: "Película", fichaTecnicaId: "ballet-shoes-2007", poster: "https://image.tmdb.org/t/p/w500/l16RX2uEiTj35lNudkvBBhkLrwu.jpg" },
+    { titulo: "The Tale of Despereaux", categoria: "emma-watson", subtipo: "2000", tipo: "Película", fichaTecnicaId: "tale-of-despereaux-2008", poster: "https://image.tmdb.org/t/p/w500/gSfR30A3kopjpylF4pMX0ehuHqZ.jpg" },
+    { titulo: "Harry Potter and the Half-Blood Prince", categoria: "emma-watson", subtipo: "2000", tipo: "Película", fichaTecnicaId: "hp-misterio-del-principe-2009", poster: "https://image.tmdb.org/t/p/w500/7gAB4UV00GpzJyP2SDPRJIJjF1G.jpg" },
+    { titulo: "Harry Potter and the Deathly Hallows: Part 1", categoria: "emma-watson", subtipo: "2010", tipo: "Película", fichaTecnicaId: "hp-reliquias-parte-1-2010", poster: "https://image.tmdb.org/t/p/w500/mZmeuaX9am1huFXSNebsHNhS7KO.jpg" },
+    { titulo: "Harry Potter and the Deathly Hallows: Part 2", categoria: "emma-watson", subtipo: "2010", tipo: "Película", fichaTecnicaId: "hp-reliquias-parte-2-2011", poster: "https://image.tmdb.org/t/p/w500/ogklaSzphIHcrDWh8PjXMVECo8G.jpg" },
+    { titulo: "My Week with Marilyn", categoria: "emma-watson", subtipo: "2010", tipo: "Película", fichaTecnicaId: "my-week-with-marilyn-2011", poster: "https://image.tmdb.org/t/p/w500/rzaifrJoGEcButHxSOymJJywNku.jpg" },
+    { titulo: "The Perks of Being a Wallflower", categoria: "emma-watson", subtipo: "2010", tipo: "Película", fichaTecnicaId: "perks-of-being-a-wallflower-2012", poster: "https://image.tmdb.org/t/p/w500/yVzICByuHhwD1hWUKYBu25xFPwN.jpg" },
+    { titulo: "The Bling Ring", categoria: "emma-watson", subtipo: "2010", tipo: "Película", fichaTecnicaId: "the-bling-ring-2013", poster: "https://image.tmdb.org/t/p/w500/nTsoUG6RzpcefTOKK1GSAaemWOG.jpg" },
+    { titulo: "This Is the End", categoria: "emma-watson", subtipo: "2010", tipo: "Película", fichaTecnicaId: "this-is-the-end-2013", poster: "https://image.tmdb.org/t/p/w500/2XBQpUlwdPB05mmTdbzOGuROqo1.jpg" },
+    { titulo: "Noah", categoria: "emma-watson", subtipo: "2010", tipo: "Película", fichaTecnicaId: "noah-2014", poster: "https://image.tmdb.org/t/p/w500/trtD17IqSWV9Nbn4OILztc9GuCX.jpg" },
+    { titulo: "Regression", categoria: "emma-watson", subtipo: "2010", tipo: "Película", fichaTecnicaId: "regression-2015", poster: "https://image.tmdb.org/t/p/w500/bnHKzKz5aRjG97TkLqTp1VjrUDT.jpg" },
+    { titulo: "Colonia", categoria: "emma-watson", subtipo: "2010", tipo: "Película", fichaTecnicaId: "colonia-2015", poster: "https://image.tmdb.org/t/p/w500/g0mAWtwMFOZMOi020fhbmRhdmWK.jpg" },
+    { titulo: "The Circle", categoria: "emma-watson", subtipo: "2010", tipo: "Película", fichaTecnicaId: "the-circle-2017", poster: "https://image.tmdb.org/t/p/w500/kMGlqDzXhFRE0pI8SmQnUoBP4mZ.jpg" },
+    { titulo: "Beauty and the Beast", categoria: "emma-watson", subtipo: "2010", tipo: "Película", fichaTecnicaId: "beauty-and-the-beast-2017", poster: "https://image.tmdb.org/t/p/original/ipT5D2WunRYwFq4uqGjUCOHE2Jh.jpg" },
+    { titulo: "Little Women", categoria: "emma-watson", subtipo: "2010", tipo: "Película", fichaTecnicaId: "little-women-2019", poster: "https://m.media-amazon.com/images/I/61TK-+geKPL.AC_UF894,1000_QL80.jpg" },
     { titulo: "Velvet Goldmine", categoria: "ewan-mcgregor", subtipo: "1990", tipo: "Película", fichaTecnicaId: "velvet-goldmine-1998", poster: "https://image.tmdb.org/t/p/w500/4EJkObEJFvXCuoVqOP7XBXGqdQ1.jpg" },
     { titulo: "Star Wars: Episodio I - La Amenaza Fantasma", categoria: "ewan-mcgregor", subtipo: "1990", tipo: "Película", fichaTecnicaId: "sw-episodio-1", poster: "https://postercity.com.ar/wp-content/uploads/2017/08/Episode1.jpg" },
     { titulo: "Moulin Rouge!", categoria: "ewan-mcgregor", subtipo: "2000", tipo: "Película", fichaTecnicaId: "moulin-rouge-2001", poster: "https://image.tmdb.org/t/p/original/ugPzOWtGVHLeHkiJLlN19hLM9yK.jpg" },
@@ -5273,6 +5293,16 @@ const colecciones = [
         peliculas: []
     },
     {
+        id: "emma-watson",
+        titulo: "Emma Watson",
+        categoria: "actores",
+        poster: "https://image.tmdb.org/t/p/w500/yVzICByuHhwD1hWUKYBu25xFPwN.jpg",
+        esContenedor: true,
+        etiqueta: "Actriz",
+        progresoCategoria: "emma-watson",
+        peliculas: []
+    },
+    {
         id: "ewan-mcgregor",
         titulo: "Ewan McGregor",
         categoria: "actores",
@@ -5963,14 +5993,14 @@ const colecciones = [
         categoria: "mundo-magico",
         poster: "https://i.pinimg.com/originals/d5/06/c4/d506c42eb2c4ae09648d2e5e704cc4da.jpg",
         peliculas: [
-            { titulo: "Harry Potter y La Piedra Filosofal", poster: "https://www.originalfilmart.com/cdn/shop/files/harry_potter_and_the_sorcerers_stone_2001_original_film_art_5000x.webp?v=1684872812" },
-            { titulo: "Harry Potter y La Cámara Secreta", poster: "https://www.originalfilmart.com/cdn/shop/products/harry_potter_and_the_chamber_of_secrets_teaser_2002_original_film_art_5de45c44-7cae-43ab-acbe-16f0d3bebaa3_5000x.webp?v=1679945053" },
-            { titulo: "Harry Potter y El Prisionero de Azkaban", poster: "https://image.tmdb.org/t/p/original/aWxwnYoe8p2d2fcxOqtvAtJ72Rw.jpg" },
-            { titulo: "Harry Potter y El Cáliz de Fuego", poster: "https://image.tmdb.org/t/p/original/66hYnHiYsZDykIeCzHxLlTTmx1k.jpg" },
-            { titulo: "Harry Potter y La Orden del Fénix", poster: "https://cdn.europosters.eu/image/1300/229630.jpg" },
-            { titulo: "Harry Potter y El Misterio del Príncipe Mestizo", poster: "https://m.media-amazon.com/images/M/MV5BNzU3NDg4NTAyNV5BMl5BanBnXkFtZTcwOTg2ODg1Mg@@._V1_.jpg" },
-            { titulo: "Harry Potter y Las Reliquias de La Muerte: Parte Uno", poster: "https://m.media-amazon.com/images/I/71T7tbAYKrL.jpg" },
-            { titulo: "Harry Potter y Las Reliquias de La Muerte: Parte Dos", poster: "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSSYI-dZ6-HWYhl44XeuN5IkKUUi4tFJH1SpUPczU-zIhJ_JmRgBSXGpUs-&s=10" }
+            { titulo: "Harry Potter y La Piedra Filosofal", fichaTecnicaId: "hp-piedra-filosofal-2001", poster: "https://www.originalfilmart.com/cdn/shop/files/harry_potter_and_the_sorcerers_stone_2001_original_film_art_5000x.webp?v=1684872812" },
+            { titulo: "Harry Potter y La Cámara Secreta", fichaTecnicaId: "hp-camara-secreta-2002", poster: "https://www.originalfilmart.com/cdn/shop/products/harry_potter_and_the_chamber_of_secrets_teaser_2002_original_film_art_5de45c44-7cae-43ab-acbe-16f0d3bebaa3_5000x.webp?v=1679945053" },
+            { titulo: "Harry Potter y El Prisionero de Azkaban", fichaTecnicaId: "hp-prisionero-azkaban-2004", poster: "https://image.tmdb.org/t/p/original/aWxwnYoe8p2d2fcxOqtvAtJ72Rw.jpg" },
+            { titulo: "Harry Potter y El Cáliz de Fuego", fichaTecnicaId: "hp-caliz-de-fuego-2005", poster: "https://image.tmdb.org/t/p/original/66hYnHiYsZDykIeCzHxLlTTmx1k.jpg" },
+            { titulo: "Harry Potter y La Orden del Fénix", fichaTecnicaId: "hp-orden-del-fenix-2007", poster: "https://cdn.europosters.eu/image/1300/229630.jpg" },
+            { titulo: "Harry Potter y El Misterio del Príncipe Mestizo", fichaTecnicaId: "hp-misterio-del-principe-2009", poster: "https://m.media-amazon.com/images/M/MV5BNzU3NDg4NTAyNV5BMl5BanBnXkFtZTcwOTg2ODg1Mg@@._V1_.jpg" },
+            { titulo: "Harry Potter y Las Reliquias de La Muerte: Parte Uno", fichaTecnicaId: "hp-reliquias-parte-1-2010", poster: "https://m.media-amazon.com/images/I/71T7tbAYKrL.jpg" },
+            { titulo: "Harry Potter y Las Reliquias de La Muerte: Parte Dos", fichaTecnicaId: "hp-reliquias-parte-2-2011", poster: "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSSYI-dZ6-HWYhl44XeuN5IkKUUi4tFJH1SpUPczU-zIhJ_JmRgBSXGpUs-&s=10" }
         ]
     },
     {
@@ -8942,6 +8972,7 @@ function abrirColeccion(colId) {
         'florence-pugh': '.btn-filtro-pugh[data-tipo="2020"]',
         'emma-stone': '.btn-filtro-stone[data-tipo="2020"]',
         'margaret-qualley': '.btn-filtro-qualley[data-tipo="2020"]',
+        'emma-watson': '.btn-filtro-watson[data-tipo="2010"]',
         'ewan-mcgregor': '.btn-filtro-mcgregor[data-tipo="2020"]',
         'jenna-ortega': '.btn-filtro-ortega[data-tipo="2020"]',
         'michael-fassbender': '.btn-filtro-fassbender[data-tipo="2020"]',
@@ -9211,6 +9242,7 @@ function renderizarContenido() {
         "florence-pugh": "seccion-florence-pugh",
         "emma-stone": "seccion-emma-stone",
         "margaret-qualley": "seccion-margaret-qualley",
+        "emma-watson": "seccion-emma-watson",
         "ewan-mcgregor": "seccion-ewan-mcgregor",
         "jenna-ortega": "seccion-jenna-ortega",
         "michael-fassbender": "seccion-michael-fassbender",
@@ -10572,6 +10604,22 @@ botonesFiltroBiblioteca.forEach(boton => {
 // idFicha -> títulos alternativos separados por "|". Para sumar uno nuevo, agregá una línea.
 // ==========================================
 const TITULOS_ES_BUSQUEDA = {
+    "hp-piedra-filosofal-2001": "Harry Potter y La Piedra Filosofal",
+    "hp-camara-secreta-2002": "Harry Potter y La Cámara Secreta",
+    "hp-prisionero-azkaban-2004": "Harry Potter y El Prisionero de Azkaban",
+    "hp-caliz-de-fuego-2005": "Harry Potter y El Cáliz de Fuego",
+    "hp-orden-del-fenix-2007": "Harry Potter y La Orden del Fénix",
+    "tale-of-despereaux-2008": "Despereaux: Un pequeño gran héroe",
+    "hp-misterio-del-principe-2009": "Harry Potter y El Misterio del Príncipe Mestizo",
+    "hp-reliquias-parte-1-2010": "Harry Potter y Las Reliquias de La Muerte: Parte Uno",
+    "hp-reliquias-parte-2-2011": "Harry Potter y Las Reliquias de La Muerte: Parte Dos",
+    "my-week-with-marilyn-2011": "Mi semana con Marilyn",
+    "perks-of-being-a-wallflower-2012": "Las ventajas de ser invisible",
+    "the-bling-ring-2013": "Ladrones de la fama",
+    "this-is-the-end-2013": "Este es el Fin",
+    "noah-2014": "Noé",
+    "regression-2015": "Regresión",
+    "the-circle-2017": "El círculo",
     "incredible-hulk": "El Increíble Hulk",
     "capitan-america-1": "Capitán América: El Primer Vengador",
     "avengers-1": "Los Vengadores|Vengadores",
@@ -11865,6 +11913,13 @@ if(btnVolverFlorencePugh) {
 const btnVolverMargaretQualley = document.getElementById('btn-volver-margaret-qualley');
 if(btnVolverMargaretQualley) {
     btnVolverMargaretQualley.addEventListener('click', () => {
+        cambiarSeccion(document.getElementById('seccion-actores'));
+    });
+}
+
+const btnVolverEmmaWatson = document.getElementById('btn-volver-emma-watson');
+if(btnVolverEmmaWatson) {
+    btnVolverEmmaWatson.addEventListener('click', () => {
         cambiarSeccion(document.getElementById('seccion-actores'));
     });
 }
@@ -16292,6 +16347,18 @@ if (btnVolverFichaHawkeyeSerie) {
     }
 });
 
+["hp-piedra-filosofal-2001", "hp-camara-secreta-2002", "hp-prisionero-azkaban-2004", "hp-caliz-de-fuego-2005", "hp-orden-del-fenix-2007", "ballet-shoes-2007", "tale-of-despereaux-2008", "hp-misterio-del-principe-2009", "hp-reliquias-parte-1-2010", "hp-reliquias-parte-2-2011", "my-week-with-marilyn-2011", "perks-of-being-a-wallflower-2012", "the-bling-ring-2013", "this-is-the-end-2013", "noah-2014", "regression-2015", "colonia-2015", "the-circle-2017"].forEach(id => {
+    const btn = document.getElementById('btn-volver-ficha-' + id);
+    if (btn) {
+        btn.addEventListener('click', () => {
+            const seccionFicha = document.getElementById('seccion-ficha-' + id);
+            const idOrigen = seccionFicha ? seccionFicha.dataset.origen : '';
+            const seccionOrigen = idOrigen ? document.getElementById(idOrigen) : null;
+            cambiarSeccion(seccionOrigen || document.getElementById('seccion-emma-watson'));
+        });
+    }
+});
+
 const btnVolverFichaLegoJurassicWorld = document.getElementById('btn-volver-ficha-lego-jurassic-world');
 
 
@@ -16303,6 +16370,24 @@ const btnVolverFichaLegoJurassicWorld = document.getElementById('btn-volver-fich
 // nueva, mientras el juego ya esté agregado a alguna colección.
 // ==========================================
 const FICHAS_TECNICAS_TITULOS = {
+    "hp-piedra-filosofal-2001": "Harry Potter and the Sorcerer's Stone",
+    "hp-camara-secreta-2002": "Harry Potter and the Chamber of Secrets",
+    "hp-prisionero-azkaban-2004": "Harry Potter and the Prisoner of Azkaban",
+    "hp-caliz-de-fuego-2005": "Harry Potter and the Goblet of Fire",
+    "hp-orden-del-fenix-2007": "Harry Potter and the Order of the Phoenix",
+    "ballet-shoes-2007": "Ballet Shoes",
+    "tale-of-despereaux-2008": "The Tale of Despereaux",
+    "hp-misterio-del-principe-2009": "Harry Potter and the Half-Blood Prince",
+    "hp-reliquias-parte-1-2010": "Harry Potter and the Deathly Hallows: Part 1",
+    "hp-reliquias-parte-2-2011": "Harry Potter and the Deathly Hallows: Part 2",
+    "my-week-with-marilyn-2011": "My Week with Marilyn",
+    "perks-of-being-a-wallflower-2012": "The Perks of Being a Wallflower",
+    "the-bling-ring-2013": "The Bling Ring",
+    "this-is-the-end-2013": "This Is the End",
+    "noah-2014": "Noah",
+    "regression-2015": "Regression",
+    "colonia-2015": "Colonia",
+    "the-circle-2017": "The Circle",
     "iron-man": "Iron Man",
     "incredible-hulk": "The Incredible Hulk",
     "lego-batman-legacy": "LEGO Batman: Legacy of the Dark Knight",
@@ -17182,6 +17267,224 @@ function inyectarReparto(seccionFichaId, elenco, director) {
 }
 
 const REPARTO_PELICULAS = {
+    "hp-piedra-filosofal-2001": {
+        director: "Chris Columbus",
+        elenco: [
+            { actor: "Daniel Radcliffe", personaje: "Harry Potter" },
+            { actor: "Rupert Grint", personaje: "Ron Weasley" },
+            { actor: "Emma Watson", personaje: "Hermione Granger" },
+            { actor: "Richard Harris", personaje: "Albus Dumbledore" },
+            { actor: "Tom Felton", personaje: "Draco Malfoy" },
+            { actor: "Alan Rickman", personaje: "Severus Snape" },
+            { actor: "Robbie Coltrane", personaje: "Rubeus Hagrid" },
+            { actor: "Maggie Smith", personaje: "Minerva McGonagall" }
+        ]
+    },
+    "hp-camara-secreta-2002": {
+        director: "Chris Columbus",
+        elenco: [
+            { actor: "Daniel Radcliffe", personaje: "Harry Potter" },
+            { actor: "Rupert Grint", personaje: "Ron Weasley" },
+            { actor: "Emma Watson", personaje: "Hermione Granger" },
+            { actor: "Kenneth Branagh", personaje: "Gilderoy Lockhart" },
+            { actor: "Toby Jones", personaje: "Dobby (voz)" },
+            { actor: "Robbie Coltrane", personaje: "Rubeus Hagrid" },
+            { actor: "Richard Harris", personaje: "Albus Dumbledore" },
+            { actor: "Alan Rickman", personaje: "Severus Snape" }
+        ]
+    },
+    "hp-prisionero-azkaban-2004": {
+        director: "Alfonso Cuarón",
+        elenco: [
+            { actor: "Daniel Radcliffe", personaje: "Harry Potter" },
+            { actor: "Rupert Grint", personaje: "Ron Weasley" },
+            { actor: "Emma Watson", personaje: "Hermione Granger" },
+            { actor: "Gary Oldman", personaje: "Sirius Black" },
+            { actor: "David Thewlis", personaje: "Remus Lupin" },
+            { actor: "Michael Gambon", personaje: "Albus Dumbledore" },
+            { actor: "Alan Rickman", personaje: "Severus Snape" },
+            { actor: "Robbie Coltrane", personaje: "Rubeus Hagrid" }
+        ]
+    },
+    "hp-caliz-de-fuego-2005": {
+        director: "Mike Newell",
+        elenco: [
+            { actor: "Daniel Radcliffe", personaje: "Harry Potter" },
+            { actor: "Rupert Grint", personaje: "Ron Weasley" },
+            { actor: "Emma Watson", personaje: "Hermione Granger" },
+            { actor: "Brendan Gleeson", personaje: "Alastor Moody" },
+            { actor: "Michael Gambon", personaje: "Albus Dumbledore" },
+            { actor: "Robert Pattinson", personaje: "Cedric Diggory" },
+            { actor: "Ralph Fiennes", personaje: "Lord Voldemort" },
+            { actor: "Alan Rickman", personaje: "Severus Snape" }
+        ]
+    },
+    "hp-orden-del-fenix-2007": {
+        director: "David Yates",
+        elenco: [
+            { actor: "Daniel Radcliffe", personaje: "Harry Potter" },
+            { actor: "Rupert Grint", personaje: "Ron Weasley" },
+            { actor: "Emma Watson", personaje: "Hermione Granger" },
+            { actor: "Imelda Staunton", personaje: "Dolores Umbridge" },
+            { actor: "Helena Bonham Carter", personaje: "Bellatrix Lestrange" },
+            { actor: "Gary Oldman", personaje: "Sirius Black" },
+            { actor: "Michael Gambon", personaje: "Albus Dumbledore" },
+            { actor: "Alan Rickman", personaje: "Severus Snape" }
+        ]
+    },
+    "ballet-shoes-2007": {
+        director: "Sandra Goldbacher",
+        elenco: [
+            { actor: "Emma Watson", personaje: "Pauline Fossil" },
+            { actor: "Yasmin Paige", personaje: "Petrova Fossil" },
+            { actor: "Lucy Boynton", personaje: "Posy Fossil" },
+            { actor: "Emilia Fox", personaje: "Sylvia Brown" },
+            { actor: "Victoria Wood", personaje: "Nana" },
+            { actor: "Richard Griffiths", personaje: "Great Uncle Matthew" }
+        ]
+    },
+    "tale-of-despereaux-2008": {
+        director: "Sam Fell, Robert Stevenhagen",
+        elenco: [
+            { actor: "Matthew Broderick", personaje: "Despereaux (voz)" },
+            { actor: "Dustin Hoffman", personaje: "Roscuro (voz)" },
+            { actor: "Emma Watson", personaje: "Princesa Pea (voz)" },
+            { actor: "Tracey Ullman", personaje: "Miggery Sow (voz)" },
+            { actor: "Kevin Kline", personaje: "Chef Andre (voz)" },
+            { actor: "Sigourney Weaver", personaje: "Narradora (voz)" }
+        ]
+    },
+    "hp-misterio-del-principe-2009": {
+        director: "David Yates",
+        elenco: [
+            { actor: "Daniel Radcliffe", personaje: "Harry Potter" },
+            { actor: "Rupert Grint", personaje: "Ron Weasley" },
+            { actor: "Emma Watson", personaje: "Hermione Granger" },
+            { actor: "Jim Broadbent", personaje: "Horace Slughorn" },
+            { actor: "Michael Gambon", personaje: "Albus Dumbledore" },
+            { actor: "Tom Felton", personaje: "Draco Malfoy" },
+            { actor: "Alan Rickman", personaje: "Severus Snape" },
+            { actor: "Bonnie Wright", personaje: "Ginny Weasley" }
+        ]
+    },
+    "hp-reliquias-parte-1-2010": {
+        director: "David Yates",
+        elenco: [
+            { actor: "Daniel Radcliffe", personaje: "Harry Potter" },
+            { actor: "Emma Watson", personaje: "Hermione Granger" },
+            { actor: "Rupert Grint", personaje: "Ron Weasley" },
+            { actor: "Helena Bonham Carter", personaje: "Bellatrix Lestrange" },
+            { actor: "Alan Rickman", personaje: "Severus Snape" },
+            { actor: "Ralph Fiennes", personaje: "Lord Voldemort" },
+            { actor: "Bill Nighy", personaje: "Rufus Scrimgeour" }
+        ]
+    },
+    "hp-reliquias-parte-2-2011": {
+        director: "David Yates",
+        elenco: [
+            { actor: "Daniel Radcliffe", personaje: "Harry Potter" },
+            { actor: "Emma Watson", personaje: "Hermione Granger" },
+            { actor: "Rupert Grint", personaje: "Ron Weasley" },
+            { actor: "Ralph Fiennes", personaje: "Lord Voldemort" },
+            { actor: "Alan Rickman", personaje: "Severus Snape" },
+            { actor: "Michael Gambon", personaje: "Albus Dumbledore" },
+            { actor: "Warwick Davis", personaje: "Griphook / Filius Flitwick" }
+        ]
+    },
+    "my-week-with-marilyn-2011": {
+        director: "Simon Curtis",
+        elenco: [
+            { actor: "Michelle Williams", personaje: "Marilyn Monroe" },
+            { actor: "Eddie Redmayne", personaje: "Colin Clark" },
+            { actor: "Kenneth Branagh", personaje: "Laurence Olivier" },
+            { actor: "Emma Watson", personaje: "Lucy" },
+            { actor: "Julia Ormond", personaje: "Vivien Leigh" },
+            { actor: "Dominic Cooper", personaje: "Milton Greene" },
+            { actor: "Judi Dench", personaje: "Sybil Thorndike" }
+        ]
+    },
+    "perks-of-being-a-wallflower-2012": {
+        director: "Stephen Chbosky",
+        elenco: [
+            { actor: "Logan Lerman", personaje: "Charlie" },
+            { actor: "Emma Watson", personaje: "Sam" },
+            { actor: "Ezra Miller", personaje: "Patrick" },
+            { actor: "Mae Whitman", personaje: "Mary Elizabeth" },
+            { actor: "Kate Walsh", personaje: "Madre" },
+            { actor: "Dylan McDermott", personaje: "Padre" },
+            { actor: "Nina Dobrev", personaje: "Candace" }
+        ]
+    },
+    "the-bling-ring-2013": {
+        director: "Sofia Coppola",
+        elenco: [
+            { actor: "Katie Chang", personaje: "Rebecca" },
+            { actor: "Israel Broussard", personaje: "Marc" },
+            { actor: "Emma Watson", personaje: "Nicki" },
+            { actor: "Taissa Farmiga", personaje: "Sam" },
+            { actor: "Claire Julien", personaje: "Chloe" },
+            { actor: "Leslie Mann", personaje: "Laurie" }
+        ]
+    },
+    "this-is-the-end-2013": {
+        director: "Seth Rogen, Evan Goldberg",
+        elenco: [
+            { actor: "James Franco", personaje: "James Franco" },
+            { actor: "Jonah Hill", personaje: "Jonah Hill" },
+            { actor: "Seth Rogen", personaje: "Seth Rogen" },
+            { actor: "Jay Baruchel", personaje: "Jay Baruchel" },
+            { actor: "Danny McBride", personaje: "Danny McBride" },
+            { actor: "Craig Robinson", personaje: "Craig Robinson" },
+            { actor: "Michael Cera", personaje: "Michael Cera" },
+            { actor: "Emma Watson", personaje: "Emma Watson" }
+        ]
+    },
+    "noah-2014": {
+        director: "Darren Aronofsky",
+        elenco: [
+            { actor: "Russell Crowe", personaje: "Noé" },
+            { actor: "Jennifer Connelly", personaje: "Naameh" },
+            { actor: "Ray Winstone", personaje: "Tubal-Caín" },
+            { actor: "Anthony Hopkins", personaje: "Matusalén" },
+            { actor: "Emma Watson", personaje: "Ila" },
+            { actor: "Logan Lerman", personaje: "Cam" },
+            { actor: "Douglas Booth", personaje: "Sem" }
+        ]
+    },
+    "regression-2015": {
+        director: "Alejandro Amenábar",
+        elenco: [
+            { actor: "Ethan Hawke", personaje: "Bruce Kenner" },
+            { actor: "Emma Watson", personaje: "Angela Gray" },
+            { actor: "David Thewlis", personaje: "Kenneth Raines" },
+            { actor: "Dale Dickey", personaje: "Rose Gray" },
+            { actor: "David Dencik", personaje: "John Gray" },
+            { actor: "Devon Bostick", personaje: "Roy Gray" }
+        ]
+    },
+    "colonia-2015": {
+        director: "Florian Gallenberger",
+        elenco: [
+            { actor: "Emma Watson", personaje: "Lena" },
+            { actor: "Daniel Brühl", personaje: "Daniel" },
+            { actor: "Michael Nyqvist", personaje: "Paul Schäfer" },
+            { actor: "Richenda Carey", personaje: "Gisela" },
+            { actor: "Vicky Krieps", personaje: "Ursel" },
+            { actor: "Julian Ovenden", personaje: "Roman" }
+        ]
+    },
+    "the-circle-2017": {
+        director: "James Ponsoldt",
+        elenco: [
+            { actor: "Emma Watson", personaje: "Mae Holland" },
+            { actor: "Tom Hanks", personaje: "Eamon Bailey" },
+            { actor: "John Boyega", personaje: "Ty Lafitte" },
+            { actor: "Karen Gillan", personaje: "Annie Allerton" },
+            { actor: "Ellar Coltrane", personaje: "Mercer" },
+            { actor: "Patton Oswalt", personaje: "Tom Stenton" },
+            { actor: "Bill Paxton", personaje: "Vinnie Holland" }
+        ]
+    },
     "nosferatu-1922": {
         director: "F.W. Murnau",
         elenco: [
@@ -24867,6 +25170,16 @@ botonesFiltroQualley.forEach(boton => {
     });
 });
 inicializarFiltroTipoActor('seccion-margaret-qualley', 'btn-filtro-qualley');
+
+const botonesFiltroWatson = document.querySelectorAll('.btn-filtro-watson');
+botonesFiltroWatson.forEach(boton => {
+    boton.addEventListener('click', function() {
+        botonesFiltroWatson.forEach(b => b.classList.remove('activo'));
+        this.classList.add('activo');
+        aplicarFiltroTipoYDecadaActor('seccion-emma-watson', 'btn-filtro-watson');
+    });
+});
+inicializarFiltroTipoActor('seccion-emma-watson', 'btn-filtro-watson');
 
 const botonesFiltroMcgregor = document.querySelectorAll('.btn-filtro-mcgregor');
 botonesFiltroMcgregor.forEach(boton => {
