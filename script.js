@@ -1889,6 +1889,60 @@ const listaMedia = [
     { titulo: "Jimpa", categoria: "olivia-colman", subtipo: "2020", tipo: "Película", fichaTecnicaId: "jimpa-2025", poster: "https://image.tmdb.org/t/p/w500/giSERsYBGUcfj9ctB0h9d5ympo8.jpg" },
     { titulo: "Wicker", categoria: "olivia-colman", subtipo: "2020", tipo: "Película", fichaTecnicaId: "wicker-2026", poster: "https://image.tmdb.org/t/p/w500/1LLAI48AJwlWOd6IE6La0OXieBt.jpg" },
     { titulo: "Pride and Prejudice", categoria: "olivia-colman", subtipo: "2020", tipo: "Serie", fichaTecnicaId: "pride-and-prejudice-2026-serie", poster: "https://image.tmdb.org/t/p/w500/bXXPLMqdWikH5KfdgKcClTssgzQ.jpg" },
+    { titulo: "Poliladron", categoria: "diego-peretti", subtipo: "1990", tipo: "Serie", fichaTecnicaId: "poliladron-serie", poster: "https://image.tmdb.org/t/p/w500/4DMrnaOGrOz13G7QzfDocJc8SoW.jpg" },
+    { titulo: "El sueño de los héroes", categoria: "diego-peretti", subtipo: "1990", tipo: "Película", fichaTecnicaId: "el-sueno-de-los-heroes-1997", poster: "https://image.tmdb.org/t/p/w500/bPBsaEwC8r6uBL9h9x23YzuX1eI.jpg" },
+    { titulo: "R.R.D.T.", categoria: "diego-peretti", subtipo: "1990", tipo: "Serie", fichaTecnicaId: "rrdt-serie", poster: "https://image.tmdb.org/t/p/w500/86z8cRdkpqbRqNv9vLRNZiwQHCm.jpg" },
+    { titulo: "Cohen vs. Rosi", categoria: "diego-peretti", subtipo: "1990", tipo: "Película", fichaTecnicaId: "cohen-vs-rosi-1998", poster: "https://image.tmdb.org/t/p/w500/1mBpRqjSw9phNvCKvxzWyedj5t8.jpg" },
+    { titulo: "Mala época", categoria: "diego-peretti", subtipo: "1990", tipo: "Película", fichaTecnicaId: "mala-epoca-1998", poster: "https://image.tmdb.org/t/p/w500/eNnV8g9YwbmY8C0OHOHrCrtllHc.jpg" },
+    { titulo: "Gasoleros", categoria: "diego-peretti", subtipo: "1990", tipo: "Serie", fichaTecnicaId: "gasoleros-serie", poster: "https://image.tmdb.org/t/p/w500/96bDKOI5hVjGVzGclTq0URa5hAC.jpg" },
+    { titulo: "Alma mía", categoria: "diego-peretti", subtipo: "1990", tipo: "Película", fichaTecnicaId: "alma-mia-1999", poster: "https://image.tmdb.org/t/p/w500/fkHRuwwoA8dpJ27RzyfaPMQ0Lcl.jpg" },
+    { titulo: "Campeones de la vida", categoria: "diego-peretti", subtipo: "1990", tipo: "Serie", fichaTecnicaId: "campeones-de-la-vida-serie", poster: "https://image.tmdb.org/t/p/w500/w7yWwLFu8BEfUEnpJKDCNeV01xp.jpg" },
+    { titulo: "Los Pintín al rescate", categoria: "diego-peretti", subtipo: "2000", tipo: "Película", fichaTecnicaId: "los-pintin-al-rescate-2000", poster: "https://image.tmdb.org/t/p/w500/fMNcpu6Df8REaDeRDYvNl7FnxmT.jpg" },
+    { titulo: "Taxi, un encuentro", categoria: "diego-peretti", subtipo: "2000", tipo: "Película", fichaTecnicaId: "taxi-un-encuentro-2001", poster: "https://image.tmdb.org/t/p/w500/sEZImYrKt1zw9ovrwqEI7SuDzcS.jpg" },
+    { titulo: "Culpables", categoria: "diego-peretti", subtipo: "2000", tipo: "Serie", fichaTecnicaId: "culpables-serie", poster: "https://image.tmdb.org/t/p/w500/ijuX8qFmbUsWgHIyg7thyokbHXA.jpg" },
+    { titulo: "Los simuladores", categoria: "diego-peretti", subtipo: "2000", tipo: "Serie", fichaTecnicaId: "los-simuladores-serie", poster: "https://image.tmdb.org/t/p/w500/xGDNHABcl6x1Ulx7Azxg9Dq0ZHL.jpg" },
+    { titulo: "El fondo del mar", categoria: "diego-peretti", subtipo: "2000", tipo: "Película", fichaTecnicaId: "el-fondo-del-mar-2003", poster: "https://image.tmdb.org/t/p/w500/rdfn8WiPfc5wDGrce2orDBlE1li.jpg" },
+    { titulo: "No sos vos, soy yo", categoria: "diego-peretti", subtipo: "2000", tipo: "Película", fichaTecnicaId: "no-sos-vos-soy-yo-2004", poster: "https://image.tmdb.org/t/p/w500/3rKUFeBDBOAr3fc3bx25g730tBw.jpg" },
+    { titulo: "Locas de amor", categoria: "diego-peretti", subtipo: "2000", tipo: "Serie", fichaTecnicaId: "locas-de-amor-serie", poster: "https://image.tmdb.org/t/p/w500/5y1FtekUh5Jzoyktj1vQCJIB8sx.jpg" },
+    { titulo: "Tiempo de valientes", categoria: "diego-peretti", subtipo: "2000", tipo: "Película", fichaTecnicaId: "tiempo-de-valientes-2005", poster: "https://image.tmdb.org/t/p/w500/ZZ00teEWJMPEAqSYJ6xIxNTu4q.jpg" },
+    { titulo: "Botines", categoria: "diego-peretti", subtipo: "2000", tipo: "Serie", fichaTecnicaId: "botines-serie", poster: "https://image.tmdb.org/t/p/w500/3UGZ9Jeccg8gQVFJQhOmu5auO1k.jpg" },
+    { titulo: "Criminal", categoria: "diego-peretti", subtipo: "2000", tipo: "Serie", fichaTecnicaId: "criminal-peretti-serie", poster: "https://image.tmdb.org/t/p/w500/pYksK1G5Vux6VXA6wDmAkdciias.jpg" },
+    { titulo: "Sos mi vida", categoria: "diego-peretti", subtipo: "2000", tipo: "Serie", fichaTecnicaId: "sos-mi-vida-serie", poster: "https://image.tmdb.org/t/p/w500/rQmPTq6haMhx98jGVjfm9mcuab6.jpg" },
+    { titulo: "¿Quién dice que es fácil?", categoria: "diego-peretti", subtipo: "2000", tipo: "Película", fichaTecnicaId: "quien-dice-que-es-facil-2007", poster: "https://image.tmdb.org/t/p/w500/bqVB5ahlIuYcflmRdIp5PX59JwW.jpg" },
+    { titulo: "El hombre que volvió de la muerte", categoria: "diego-peretti", subtipo: "2000", tipo: "Serie", fichaTecnicaId: "el-hombre-que-volvio-de-la-muerte-serie", poster: "https://image.tmdb.org/t/p/w500/i8lt04TgyaiRE9O8lIudfBl8cRe.jpg" },
+    { titulo: "Cuestión de sexo", categoria: "diego-peretti", subtipo: "2000", tipo: "Serie", fichaTecnicaId: "cuestion-de-sexo-serie", poster: "https://image.tmdb.org/t/p/w500/238e8B47AYjjsNPht0EoMQZUDks.jpg" },
+    { titulo: "La señal", categoria: "diego-peretti", subtipo: "2000", tipo: "Película", fichaTecnicaId: "la-senal-2007", poster: "https://image.tmdb.org/t/p/w500/x7JFpxMSJHaKf9KmzU1iFYcAjda.jpg" },
+    { titulo: "Música en espera", categoria: "diego-peretti", subtipo: "2000", tipo: "Película", fichaTecnicaId: "musica-en-espera-2009", poster: "https://image.tmdb.org/t/p/w500/u3vdqyOMsxt9GX4DLgQuEH1f2dg.jpg" },
+    { titulo: "Al final del camino", categoria: "diego-peretti", subtipo: "2000", tipo: "Película", fichaTecnicaId: "al-final-del-camino-2009", poster: "https://image.tmdb.org/t/p/w500/zaPqMVNvVKW00iZNgbYj8a7fcN1.jpg" },
+    { titulo: "Revelaciones", categoria: "diego-peretti", subtipo: "2000", tipo: "Película", fichaTecnicaId: "revelaciones-2009", poster: "https://image.tmdb.org/t/p/w500/chNkpWIJM8P3tFufaqlrtPlvnmG.jpg" },
+    { titulo: "Un amor", categoria: "diego-peretti", subtipo: "2010", tipo: "Película", fichaTecnicaId: "un-amor-2011", poster: "https://image.tmdb.org/t/p/w500/A0WEsVEH64WJWzXGqxpmZODTaFZ.jpg" },
+    { titulo: "Maktub", categoria: "diego-peretti", subtipo: "2010", tipo: "Película", fichaTecnicaId: "maktub-2011", poster: "https://image.tmdb.org/t/p/w500/jGCqZkmHl8I3VmgmoKvu2JTbQPG.jpg" },
+    { titulo: "En fuera de juego", categoria: "diego-peretti", subtipo: "2010", tipo: "Película", fichaTecnicaId: "en-fuera-de-juego-2012", poster: "https://image.tmdb.org/t/p/w500/5smhyrxsIRdGcU6RMsBTv5PTWa8.jpg" },
+    { titulo: "En terapia", categoria: "diego-peretti", subtipo: "2010", tipo: "Serie", fichaTecnicaId: "en-terapia-serie", poster: "https://image.tmdb.org/t/p/w500/pDuxKzou9AUKfth41DF2radfEAe.jpg" },
+    { titulo: "La reconstrucción", categoria: "diego-peretti", subtipo: "2010", tipo: "Película", fichaTecnicaId: "la-reconstruccion-2013", poster: "https://image.tmdb.org/t/p/w500/x5g7vmorVDcT5v8pt6JFra5O3u7.jpg" },
+    { titulo: "Wakolda", categoria: "diego-peretti", subtipo: "2010", tipo: "Película", fichaTecnicaId: "wakolda-2013", poster: "https://image.tmdb.org/t/p/w500/x5FaEJgVrl2xf9FOuQ99svRCGC9.jpg" },
+    { titulo: "Showroom", categoria: "diego-peretti", subtipo: "2010", tipo: "Película", fichaTecnicaId: "showroom-2014", poster: "https://image.tmdb.org/t/p/w500/m0Nf8rGsXklcksfyZeSGjJGqdSG.jpg" },
+    { titulo: "Papeles en el viento", categoria: "diego-peretti", subtipo: "2010", tipo: "Película", fichaTecnicaId: "papeles-en-el-viento-2015", poster: "https://image.tmdb.org/t/p/w500/1rJjtxIbNpbdoBJEuEjZnEQhB87.jpg" },
+    { titulo: "Sin hijos", categoria: "diego-peretti", subtipo: "2010", tipo: "Película", fichaTecnicaId: "sin-hijos-2015", poster: "https://image.tmdb.org/t/p/w500/8ABPcRThqfqv7o9ohhkLKEc6gZ2.jpg" },
+    { titulo: "Mecánica popular", categoria: "diego-peretti", subtipo: "2010", tipo: "Película", fichaTecnicaId: "mecanica-popular-2015", poster: "https://image.tmdb.org/t/p/w500/yLDmSj74o9oOvUCjoEVu6SEK2LL.jpg" },
+    { titulo: "La noche que mi madre mató a mi padre", categoria: "diego-peretti", subtipo: "2010", tipo: "Película", fichaTecnicaId: "la-noche-que-mi-madre-mato-a-mi-padre-2016", poster: "https://image.tmdb.org/t/p/w500/26d92U7nFllkctJwmoC3BJx4T94.jpg" },
+    { titulo: "Casi leyendas", categoria: "diego-peretti", subtipo: "2010", tipo: "Película", fichaTecnicaId: "casi-leyendas-2017", poster: "https://image.tmdb.org/t/p/w500/bVYRx5RuL2TGYIqZEAfHwRoA0N7.jpg" },
+    { titulo: "Mamá se fue de viaje", categoria: "diego-peretti", subtipo: "2010", tipo: "Película", fichaTecnicaId: "mama-se-fue-de-viaje-2017", poster: "https://image.tmdb.org/t/p/w500/g1S3IDPcoXvG7k0AAbDxLXGMe0P.jpg" },
+    { titulo: "Re loca", categoria: "diego-peretti", subtipo: "2010", tipo: "Película", fichaTecnicaId: "re-loca-2018", poster: "https://image.tmdb.org/t/p/w500/lXveJGpaQsUGPmUc1RQE9VhNkie.jpg" },
+    { titulo: "Iniciales S.G.", categoria: "diego-peretti", subtipo: "2010", tipo: "Película", fichaTecnicaId: "iniciales-sg-2019", poster: "https://image.tmdb.org/t/p/w500/kWROlpAf9BaJpZ2aqkNrzDAeNkm.jpg" },
+    { titulo: "El robo del siglo", categoria: "diego-peretti", subtipo: "2020", tipo: "Película", fichaTecnicaId: "el-robo-del-siglo-2020", poster: "https://image.tmdb.org/t/p/w500/acQ5lwnQGwre8n3m8JzTTcNKc5h.jpg" },
+    { titulo: "La noche mágica", categoria: "diego-peretti", subtipo: "2020", tipo: "Película", fichaTecnicaId: "la-noche-magica-2021", poster: "https://image.tmdb.org/t/p/w500/bZrIS3l76RUTDKC8bugYfwJ1PlS.jpg" },
+    { titulo: "El reino", categoria: "diego-peretti", subtipo: "2020", tipo: "Serie", fichaTecnicaId: "el-reino-serie", poster: "https://image.tmdb.org/t/p/w500/jQZIZcmkSFPL1QEMjQgqXKKFb44.jpg" },
+    { titulo: "Hoy se arregla el mundo", categoria: "diego-peretti", subtipo: "2020", tipo: "Película", fichaTecnicaId: "hoy-se-arregla-el-mundo-2022", poster: "https://image.tmdb.org/t/p/w500/A6IBGLkjytDfZTIF0Q2TbsOUSNn.jpg" },
+    { titulo: "Ecos de un crimen", categoria: "diego-peretti", subtipo: "2020", tipo: "Película", fichaTecnicaId: "ecos-de-un-crimen-2022", poster: "https://image.tmdb.org/t/p/w500/1ilviUUwqRzWDgOYqjZTmlUFbxR.jpg" },
+    { titulo: "La ira de Dios", categoria: "diego-peretti", subtipo: "2020", tipo: "Película", fichaTecnicaId: "la-ira-de-dios-2022", poster: "https://image.tmdb.org/t/p/w500/kjDb1UWIJI06vdV9W0Of6f9JD9W.jpg" },
+    { titulo: "Más respeto que soy tu madre", categoria: "diego-peretti", subtipo: "2020", tipo: "Película", fichaTecnicaId: "mas-respeto-que-soy-tu-madre-2022", poster: "https://image.tmdb.org/t/p/w500/tFL9IuEwA35xmG3kSKFEWxWJDaz.jpg" },
+    { titulo: "Doble discurso", categoria: "diego-peretti", subtipo: "2020", tipo: "Película", fichaTecnicaId: "doble-discurso-2023", poster: "https://image.tmdb.org/t/p/w500/a3mMwp42qXaA4DLNcXvNO0u01Pi.jpg" },
+    { titulo: "Puntos suspensivos", categoria: "diego-peretti", subtipo: "2020", tipo: "Película", fichaTecnicaId: "puntos-suspensivos-2024", poster: "https://image.tmdb.org/t/p/w500/ocjn8hNYT6fQcwpuypEuWIPoKSQ.jpg" },
+    { titulo: "La muerte de un comediante", categoria: "diego-peretti", subtipo: "2020", tipo: "Película", fichaTecnicaId: "la-muerte-de-un-comediante-2025", poster: "https://image.tmdb.org/t/p/w500/16rliuHwPXsDk4TEwPV5hPACam8.jpg" },
+    { titulo: "Risa y la cabina del viento", categoria: "diego-peretti", subtipo: "2020", tipo: "Película", fichaTecnicaId: "risa-y-la-cabina-del-viento-2026", poster: "https://image.tmdb.org/t/p/w500/spXydlcZIHs2u8cKuyimNwTXtqJ.jpg" },
+    { titulo: "La casa", categoria: "diego-peretti", subtipo: "2020", tipo: "Película", fichaTecnicaId: "la-casa-2026", poster: "https://image.tmdb.org/t/p/w500/2E1fgmdvozawFWKcEwTraBQhw1o.jpg" },
+    { titulo: "Lo dejamos acá", categoria: "diego-peretti", subtipo: "2020", tipo: "Película", fichaTecnicaId: "lo-dejamos-aca-2026", poster: "https://image.tmdb.org/t/p/w500/vaok2Dm7suKG2gEY2cKBXL4OMYf.jpg" },
     { titulo: "He nacido en la ribera", categoria: "ricardo-darin", subtipo: "1970", tipo: "Película", fichaTecnicaId: "he-nacido-en-la-ribera-1972", poster: "https://image.tmdb.org/t/p/w500/hTLYIRLk1SEzZDzvsayJjwuZDnR.jpg" },
     { titulo: "Así es la vida", categoria: "ricardo-darin", subtipo: "1970", tipo: "Película", fichaTecnicaId: "asi-es-la-vida-1977", poster: "https://image.tmdb.org/t/p/w500/xtOk6K7O4DghBhxopVX9EnCIyMu.jpg" },
     { titulo: "La nueva cigarra", categoria: "ricardo-darin", subtipo: "1970", tipo: "Película", fichaTecnicaId: "la-nueva-cigarra-1977", poster: "https://image.tmdb.org/t/p/w500/1gbvy9FPXSMryOUzeqEyBmoaZRL.jpg" },
@@ -5849,6 +5903,16 @@ const colecciones = [
         peliculas: []
     },
     {
+        id: "diego-peretti",
+        titulo: "Diego Peretti",
+        categoria: "actores",
+        poster: "https://image.tmdb.org/t/p/w500/3rKUFeBDBOAr3fc3bx25g730tBw.jpg",
+        esContenedor: true,
+        etiqueta: "Actor",
+        progresoCategoria: "diego-peretti",
+        peliculas: []
+    },
+    {
         id: "ricardo-darin",
         titulo: "Ricardo Darín",
         categoria: "actores",
@@ -9605,6 +9669,7 @@ function abrirColeccion(colId) {
         'emma-watson': '.btn-filtro-watson[data-tipo="2010"]',
         'hugh-jackman': '.btn-filtro-jackman[data-tipo="2020"]',
         'olivia-colman': '.btn-filtro-colman[data-tipo="2020"]',
+        'diego-peretti': '.btn-filtro-peretti[data-tipo="2020"]',
         'ricardo-darin': '.btn-filtro-darin[data-tipo="2020"]',
         'anya-taylor-joy': '.btn-filtro-anya[data-tipo="2020"]',
         'zendaya': '.btn-filtro-zendaya[data-tipo="2020"]',
@@ -9883,6 +9948,7 @@ function renderizarContenido() {
         "hugh-jackman": "seccion-hugh-jackman",
         "olivia-colman": "seccion-olivia-colman",
         "anya-taylor-joy": "seccion-anya-taylor-joy",
+        "diego-peretti": "seccion-diego-peretti",
         "ricardo-darin": "seccion-ricardo-darin",
         "zendaya": "seccion-zendaya",
         "emma-corrin": "seccion-emma-corrin",
@@ -12609,6 +12675,13 @@ if(btnVolverHughJackman) {
 const btnVolverOliviaColman = document.getElementById('btn-volver-olivia-colman');
 if(btnVolverOliviaColman) {
     btnVolverOliviaColman.addEventListener('click', () => {
+        cambiarSeccion(document.getElementById('seccion-actores'));
+    });
+}
+
+const btnVolverPeretti = document.getElementById('btn-volver-diego-peretti');
+if(btnVolverPeretti) {
+    btnVolverPeretti.addEventListener('click', () => {
         cambiarSeccion(document.getElementById('seccion-actores'));
     });
 }
@@ -17150,6 +17223,18 @@ if (btnVolverFichaHawkeyeSerie) {
     }
 });
 
+["el-sueno-de-los-heroes-1997", "cohen-vs-rosi-1998", "mala-epoca-1998", "alma-mia-1999", "poliladron-serie", "rrdt-serie", "gasoleros-serie", "campeones-de-la-vida-serie", "los-pintin-al-rescate-2000", "taxi-un-encuentro-2001", "culpables-serie", "los-simuladores-serie", "el-fondo-del-mar-2003", "no-sos-vos-soy-yo-2004", "locas-de-amor-serie", "tiempo-de-valientes-2005", "botines-serie", "criminal-peretti-serie", "sos-mi-vida-serie", "quien-dice-que-es-facil-2007", "el-hombre-que-volvio-de-la-muerte-serie", "cuestion-de-sexo-serie", "musica-en-espera-2009", "al-final-del-camino-2009", "revelaciones-2009", "un-amor-2011", "maktub-2011", "en-fuera-de-juego-2012", "en-terapia-serie", "la-reconstruccion-2013", "wakolda-2013", "showroom-2014", "papeles-en-el-viento-2015", "sin-hijos-2015", "mecanica-popular-2015", "la-noche-que-mi-madre-mato-a-mi-padre-2016", "casi-leyendas-2017", "mama-se-fue-de-viaje-2017", "re-loca-2018", "iniciales-sg-2019", "el-robo-del-siglo-2020", "la-noche-magica-2021", "el-reino-serie", "hoy-se-arregla-el-mundo-2022", "ecos-de-un-crimen-2022", "la-ira-de-dios-2022", "mas-respeto-que-soy-tu-madre-2022", "doble-discurso-2023", "puntos-suspensivos-2024", "la-muerte-de-un-comediante-2025", "risa-y-la-cabina-del-viento-2026", "la-casa-2026"].forEach(id => {
+    const btn = document.getElementById('btn-volver-ficha-' + id);
+    if (btn) {
+        btn.addEventListener('click', () => {
+            const seccionFicha = document.getElementById('seccion-ficha-' + id);
+            const idOrigen = seccionFicha ? seccionFicha.dataset.origen : '';
+            const seccionOrigen = idOrigen ? document.getElementById(idOrigen) : null;
+            cambiarSeccion(seccionOrigen || document.getElementById('seccion-diego-peretti'));
+        });
+    }
+});
+
 ["he-nacido-en-la-ribera-1972", "asi-es-la-vida-1977", "la-nueva-cigarra-1977", "la-rabona-1979", "los-exitos-del-amor-1979", "la-carpa-del-amor-1979", "juventud-sin-barreras-1979", "la-playa-del-amor-1980", "la-cancion-de-buenos-aires-1980", "la-discoteca-del-amor-1980", "abierto-dia-y-noche-1981", "el-desquite-1983", "la-rosales-1984", "apenas-reflejos-1986", "te-amo-1986", "expreso-a-la-emboscada-1986", "revancha-de-un-amigo-1987", "the-stranger-1987", "me-sobra-un-marido-1987", "estrellita-mia-serie", "perdido-por-perdido-1993", "mi-cunado-serie", "el-faro-del-sur-1998", "el-mismo-amor-la-misma-lluvia-1999", "nueve-reinas-2000", "la-fuga-2001", "el-hijo-de-la-novia-2001", "samy-y-yo-2002", "kamchatka-2002", "luna-de-avellaneda-2004", "el-aura-2005", "la-educacion-de-las-hadas-2007", "xxy-2007", "la-senal-2007", "amorosa-soledad-2009", "el-secreto-de-sus-ojos-2009", "el-baile-de-la-victoria-2009", "el-destino-del-lukong-2009", "carancho-2010", "un-cuento-chino-2011", "elefante-blanco-2012", "una-pistola-en-cada-mano-2012", "tesis-sobre-un-homicidio-2013", "septimo-2013", "relatos-salvajes-2014", "torrente-5-2014", "violet-2014", "truman-2015", "koblic-2016", "nieve-negra-2017", "la-cordillera-2017", "todos-lo-saben-2018", "el-amor-menos-pensado-2018", "la-odisea-de-los-giles-2019", "argentina-1985-2022", "el-eternauta-serie", "lo-dejamos-aca-2026"].forEach(id => {
     const btn = document.getElementById('btn-volver-ficha-' + id);
     if (btn) {
@@ -18313,6 +18398,515 @@ function inyectarReparto(seccionFichaId, elenco, director) {
 }
 
 const REPARTO_PELICULAS = {
+    "el-sueno-de-los-heroes-1997": {
+        director: "Sergio Renán",
+        elenco: [
+            { actor: "Germán Palacios", personaje: "Emilio Gauna" },
+            { actor: "Soledad Villamil", personaje: "Clara" },
+            { actor: "Lito Cruz", personaje: "Valerga" },
+            { actor: "Fabián Vena", personaje: "Antúnez" },
+            { actor: "Fernando Fernán Gómez", personaje: "Taboada" },
+            { actor: "Diego Peretti", personaje: "Maidana" }
+        ]
+    },
+    "cohen-vs-rosi-1998": {
+        director: "Daniel Barone",
+        elenco: [
+            { actor: "Alfredo Alcón", personaje: "Américo / Mirta" },
+            { actor: "Adrián Suar", personaje: "Ariel Cohen" },
+            { actor: "Laura Novoa", personaje: "Carla Rosi" },
+            { actor: "Pepe Soriano", personaje: "Elías Cohen" },
+            { actor: "Roberto Carnaghi", personaje: "Gianfranco Rosi" },
+            { actor: "Diego Peretti", personaje: "Ernesto, el camarógrafo" }
+        ]
+    },
+    "mala-epoca-1998": {
+        director: "Mariano De Rosa, Rodrigo Moreno, Salvador Roselli y Nicolás Saad",
+        elenco: [
+            { actor: "Diego Peretti", personaje: "Antonio" },
+            { actor: "Virginia Innocenti", personaje: "Carmen" },
+            { actor: "Pablo Vega", personaje: "Oscar" },
+            { actor: "Daniel Valenzuela", personaje: "Omar" },
+            { actor: "Nicolás Leivas", personaje: "Santiago" }
+        ]
+    },
+    "alma-mia-1999": {
+        director: "Daniel Barone",
+        elenco: [
+            { actor: "Araceli González", personaje: "Alma" },
+            { actor: "Pablo Echarri", personaje: "Leo" },
+            { actor: "Diego Peretti", personaje: "Mario" },
+            { actor: "Héctor Bidonde", personaje: "Vito" },
+            { actor: "Rita Cortese", personaje: "Tita" },
+            { actor: "Valeria Bertuccelli", personaje: "Fanny" }
+        ]
+    },
+    "poliladron-serie": {
+        director: "Adrián Suar (creador)",
+        elenco: [
+            { actor: "Adrián Suar", personaje: "Gustavo \"El Nene\" Carrizo" },
+            { actor: "Laura Novoa", personaje: "Verónica Vega" },
+            { actor: "Diego Peretti", personaje: "Rodolfo \"Tarta\" Gómez" },
+            { actor: "Roberto Mosca", personaje: "Dana" },
+            { actor: "Adriana Aizemberg", personaje: "Celia" }
+        ]
+    },
+    "rrdt-serie": {
+        director: "Adrián Suar (creador)",
+        elenco: [
+            { actor: "Carlos Calvo", personaje: "Rodolfo Rojas" },
+            { actor: "China Zorrilla", personaje: "Cristina" },
+            { actor: "Pepe Soriano", personaje: "Isidro Rojas" },
+            { actor: "Nancy Dupláa", personaje: "Carolina Ferré" },
+            { actor: "Diego Peretti", personaje: "Mario \"Goma\"" }
+        ]
+    },
+    "gasoleros-serie": {
+        director: "Adrián Suar (creador)",
+        elenco: [
+            { actor: "Juan Leyrado", personaje: "Héctor Panigassi" },
+            { actor: "Mercedes Morán", personaje: "Roxy Presutti" },
+            { actor: "Dady Brieva", personaje: "Tucho" },
+            { actor: "Nicolás Cabré", personaje: "Alejo" },
+            { actor: "Diego Peretti", personaje: "Arturo Ferreti" }
+        ]
+    },
+    "campeones-de-la-vida-serie": {
+        director: "Adrián Suar (creador)",
+        elenco: [
+            { actor: "Soledad Silveyra", personaje: "Clara Ulloa" },
+            { actor: "Osvaldo Laport", personaje: "Guido Guevara" },
+            { actor: "Mariano Martínez", personaje: "Valentín D'Alessandro" },
+            { actor: "Laura Azcurra", personaje: "Camila Grande" },
+            { actor: "Diego Peretti", personaje: "Sandro Ulloa" }
+        ]
+    },
+    "los-pintin-al-rescate-2000": {
+        director: "Franco Bíttolo",
+        elenco: [
+            { actor: "Arturo Maly", personaje: "Jorba Tarjat (voz)" },
+            { actor: "Alfredo Casero", personaje: "Cacho (voz)" },
+            { actor: "Diego Peretti", personaje: "Tacho (voz)" },
+            { actor: "Rosario Sánchez Almada", personaje: "Luna (voz)" }
+        ]
+    },
+    "taxi-un-encuentro-2001": {
+        director: "Gabriela David",
+        elenco: [
+            { actor: "Diego Peretti", personaje: "Esteban \"Gato\"" },
+            { actor: "Josefina Vitón", personaje: "Laura" },
+            { actor: "Miguel Guerberof", personaje: "Padre" },
+            { actor: "Pochi Ducasse", personaje: "Abuela" }
+        ]
+    },
+    "culpables-serie": {
+        director: "Adrián Suar (creador)",
+        elenco: [
+            { actor: "Mercedes Morán", personaje: "Cecilia \"Chechu\" Groisman" },
+            { actor: "Diego Peretti", personaje: "Claudio" },
+            { actor: "Alfredo Casero", personaje: "Aníbal Villini" },
+            { actor: "Gabriela Toscano", personaje: "Daniela Trimarco" },
+            { actor: "Soledad Villamil", personaje: "Adriana Juárez" }
+        ]
+    },
+    "los-simuladores-serie": {
+        director: "Damián Szifron (creador)",
+        elenco: [
+            { actor: "Federico D'Elía", personaje: "Mario Santos" },
+            { actor: "Diego Peretti", personaje: "Emilio Ravenna" },
+            { actor: "Alejandro Fiore", personaje: "Pablo Lamponne" },
+            { actor: "Martín Seefeld", personaje: "Gabriel Medina" }
+        ]
+    },
+    "el-fondo-del-mar-2003": {
+        director: "Damián Szifron",
+        elenco: [
+            { actor: "Daniel Hendler", personaje: "Ezequiel Toledo" },
+            { actor: "Dolores Fonzi", personaje: "Ana" },
+            { actor: "Gustavo Garzón", personaje: "Aníbal" },
+            { actor: "José Palomino", personaje: "Máximo" },
+            { actor: "Diego Peretti", personaje: "Ñaca" }
+        ]
+    },
+    "no-sos-vos-soy-yo-2004": {
+        director: "Juan Taratuto",
+        elenco: [
+            { actor: "Diego Peretti", personaje: "Javier" },
+            { actor: "Soledad Villamil", personaje: "María" },
+            { actor: "Cecilia Dopazo", personaje: "Julia" },
+            { actor: "Marcos Mundstock", personaje: "Analista" }
+        ]
+    },
+    "locas-de-amor-serie": {
+        director: "Adrián Suar (creador)",
+        elenco: [
+            { actor: "Leticia Brédice", personaje: "Simona" },
+            { actor: "Julieta Díaz", personaje: "Juana" },
+            { actor: "Soledad Villamil", personaje: "María Eva" },
+            { actor: "Diego Peretti", personaje: "Martín Uribelarrea" },
+            { actor: "Alfredo Casero", personaje: "Roque" }
+        ]
+    },
+    "tiempo-de-valientes-2005": {
+        director: "Damián Szifron",
+        elenco: [
+            { actor: "Diego Peretti", personaje: "Mariano Silverstein" },
+            { actor: "Luis Luque", personaje: "Alfredo Díaz" },
+            { actor: "Oscar Ferreiro", personaje: "Levonian" },
+            { actor: "Gabriela Izcovich", personaje: "Diana" }
+        ]
+    },
+    "botines-serie": {
+        director: "Adrián Suar (creador)",
+        elenco: [
+            { actor: "Nacha Guevara", personaje: "Reparto" },
+            { actor: "Rodrigo de la Serna", personaje: "Reparto" },
+            { actor: "Nicolás Cabré", personaje: "Reparto" },
+            { actor: "Luis Machín", personaje: "Reparto" },
+            { actor: "Diego Peretti", personaje: "Varios personajes" }
+        ]
+    },
+    "criminal-peretti-serie": {
+        director: "Marcelo Tinelli y Sebastián Ortega (creadores)",
+        elenco: [
+            { actor: "Diego Peretti", personaje: "Alejandro Ruiz" },
+            { actor: "Inés Estévez", personaje: "Reparto" },
+            { actor: "Walter Quiroz", personaje: "Reparto" },
+            { actor: "Tina Serrano", personaje: "Reparto" },
+            { actor: "Cristina Banegas", personaje: "Reparto" }
+        ]
+    },
+    "sos-mi-vida-serie": {
+        director: "Adrián Suar (creador)",
+        elenco: [
+            { actor: "Natalia Oreiro", personaje: "Esperanza \"La Monita\" Muñoz" },
+            { actor: "Facundo Arana", personaje: "Martín Quesada" },
+            { actor: "Carlos Belloso", personaje: "Quique Ferreti" },
+            { actor: "Carla Peterson", personaje: "Constanza" },
+            { actor: "Diego Peretti", personaje: "Aldo Pelussi" }
+        ]
+    },
+    "quien-dice-que-es-facil-2007": {
+        director: "Juan Taratuto",
+        elenco: [
+            { actor: "Diego Peretti", personaje: "Aldo" },
+            { actor: "Carolina Peleritti", personaje: "Andrea" },
+            { actor: "Laura Pamplona", personaje: "Griselda" },
+            { actor: "Daniel Rabinovich", personaje: "Simón" },
+            { actor: "Carlos Portaluppi", personaje: "Esteban" }
+        ]
+    },
+    "el-hombre-que-volvio-de-la-muerte-serie": {
+        director: "Basada en la obra de Abel Santacruz y Narciso Ibáñez Menta",
+        elenco: [
+            { actor: "Diego Peretti", personaje: "Elmer Van Hess" },
+            { actor: "Nancy Dupláa", personaje: "Erika Ortiz" },
+            { actor: "Mario Pasik", personaje: "Branco Morel" },
+            { actor: "Luis Machín", personaje: "Dante Mortensen" }
+        ]
+    },
+    "cuestion-de-sexo-serie": {
+        director: "David Abajo, Ramón Tarrés y David Fernández (creadores)",
+        elenco: [
+            { actor: "Guillermo Toledo", personaje: "Diego" },
+            { actor: "Pilar Castro", personaje: "Alba" },
+            { actor: "Carmen Ruiz", personaje: "Elena" },
+            { actor: "Xúlio Abonjo", personaje: "Gabi" },
+            { actor: "Diego Peretti", personaje: "Bernardo" }
+        ]
+    },
+    "musica-en-espera-2009": {
+        director: "Hernán Goldfrid",
+        elenco: [
+            { actor: "Natalia Oreiro", personaje: "Paula Otero" },
+            { actor: "Diego Peretti", personaje: "Ezequiel Font" },
+            { actor: "Norma Aleandro", personaje: "Madre de Paula" },
+            { actor: "Rafael Spregelburd", personaje: "Acosta" }
+        ]
+    },
+    "al-final-del-camino-2009": {
+        director: "Roberto Santiago",
+        elenco: [
+            { actor: "Fernando Tejero", personaje: "Nacho" },
+            { actor: "Malena Alterio", personaje: "Pilar" },
+            { actor: "Javier Gutiérrez", personaje: "José" },
+            { actor: "Diego Peretti", personaje: "Olmo" }
+        ]
+    },
+    "revelaciones-2009": {
+        director: "Jorge Nisco",
+        elenco: [
+            { actor: "Diego Peretti", personaje: "Guillermo Correa" },
+            { actor: "Andrea Pietra", personaje: "Reparto" },
+            { actor: "Guillermo Francella", personaje: "Reparto" },
+            { actor: "Florencia Raggi", personaje: "Reparto" },
+            { actor: "Martín Piroyansky", personaje: "Reparto" }
+        ]
+    },
+    "un-amor-2011": {
+        director: "Paula Hernández",
+        elenco: [
+            { actor: "Diego Peretti", personaje: "Bruno" },
+            { actor: "Elena Roger", personaje: "Lisa" },
+            { actor: "Luis Ziembrowski", personaje: "Lalo" },
+            { actor: "Alan Daicz", personaje: "Bruno (joven)" }
+        ]
+    },
+    "maktub-2011": {
+        director: "Paco Arango",
+        elenco: [
+            { actor: "Diego Peretti", personaje: "Manolo" },
+            { actor: "Aitana Sánchez-Gijón", personaje: "Beatriz" },
+            { actor: "Goya Toledo", personaje: "Mari Luz" },
+            { actor: "Rosa María Sardà", personaje: "Guadalupe" },
+            { actor: "Amparo Baró", personaje: "Merche" }
+        ]
+    },
+    "en-fuera-de-juego-2012": {
+        director: "David Marqués",
+        elenco: [
+            { actor: "Fernando Tejero", personaje: "Javi" },
+            { actor: "Diego Peretti", personaje: "Diego Garrido" },
+            { actor: "Hugo Silva", personaje: "Hugo" },
+            { actor: "Chino Darín", personaje: "Gustavo César" },
+            { actor: "Laura Pamplona", personaje: "Gema" }
+        ]
+    },
+    "en-terapia-serie": {
+        director: "Basada en la serie de Hagai Levi",
+        elenco: [
+            { actor: "Diego Peretti", personaje: "Guillermo Montes" },
+            { actor: "Norma Aleandro", personaje: "Lucía Aranda" },
+            { actor: "Dolores Fonzi", personaje: "Ana" },
+            { actor: "Leonardo Sbaraglia", personaje: "Martín" },
+            { actor: "Julieta Cardinali", personaje: "Marina" }
+        ]
+    },
+    "la-reconstruccion-2013": {
+        director: "Juan Taratuto",
+        elenco: [
+            { actor: "Diego Peretti", personaje: "Eduardo" },
+            { actor: "Claudia Fontán", personaje: "Andrea" },
+            { actor: "Alfredo Casero", personaje: "Mario" },
+            { actor: "María Casali", personaje: "Ana" }
+        ]
+    },
+    "wakolda-2013": {
+        director: "Lucía Puenzo",
+        elenco: [
+            { actor: "Àlex Brendemühl", personaje: "Médico alemán" },
+            { actor: "Natalia Oreiro", personaje: "Eva" },
+            { actor: "Diego Peretti", personaje: "Enzo" },
+            { actor: "Elena Roger", personaje: "Nora Eldoc" },
+            { actor: "Florencia Bado", personaje: "Lilith" }
+        ]
+    },
+    "showroom-2014": {
+        director: "Fernando Molnar",
+        elenco: [
+            { actor: "Diego Peretti", personaje: "Diego" },
+            { actor: "Pablo Seijo", personaje: "Francisco" },
+            { actor: "Roberto Catarineu", personaje: "Tío Oscar" },
+            { actor: "Andrea Garrote", personaje: "Diana" }
+        ]
+    },
+    "papeles-en-el-viento-2015": {
+        director: "Juan Taratuto",
+        elenco: [
+            { actor: "Diego Peretti", personaje: "Fernando" },
+            { actor: "Pablo Echarri", personaje: "Mauricio" },
+            { actor: "Pablo Rago", personaje: "El Ruso" },
+            { actor: "Diego Torres", personaje: "El Mono" }
+        ]
+    },
+    "sin-hijos-2015": {
+        director: "Ariel Winograd",
+        elenco: [
+            { actor: "Diego Peretti", personaje: "Gabriel" },
+            { actor: "Maribel Verdú", personaje: "Vicky" },
+            { actor: "Guadalupe Manent", personaje: "Sofía" },
+            { actor: "Martín Piroyansky", personaje: "Keko" },
+            { actor: "Horacio Fontova", personaje: "Oscar" }
+        ]
+    },
+    "mecanica-popular-2015": {
+        director: "Alejandro Agresti",
+        elenco: [
+            { actor: "Alejandro Awada", personaje: "Mario Zavadikner" },
+            { actor: "Marina Glezer", personaje: "Silvia" },
+            { actor: "Romina Ricci", personaje: "Silvia" },
+            { actor: "Diego Peretti", personaje: "Carreras" },
+            { actor: "Patricio Contreras", personaje: "Reparto" }
+        ]
+    },
+    "la-noche-que-mi-madre-mato-a-mi-padre-2016": {
+        director: "Inés París",
+        elenco: [
+            { actor: "Belén Rueda", personaje: "Isabel" },
+            { actor: "Diego Peretti", personaje: "Diego Peretti" },
+            { actor: "Eduard Fernández", personaje: "Ángel" },
+            { actor: "María Pujalte", personaje: "Susana" },
+            { actor: "Fele Martínez", personaje: "Carlos" }
+        ]
+    },
+    "casi-leyendas-2017": {
+        director: "Gabriel Nesci",
+        elenco: [
+            { actor: "Diego Peretti", personaje: "Javier" },
+            { actor: "Diego Torres", personaje: "Lucas" },
+            { actor: "Santiago Segura", personaje: "Axel" },
+            { actor: "Claudia Fontán", personaje: "Abril" },
+            { actor: "Florencia Bertotti", personaje: "Sol" }
+        ]
+    },
+    "mama-se-fue-de-viaje-2017": {
+        director: "Ariel Winograd",
+        elenco: [
+            { actor: "Diego Peretti", personaje: "Víctor Garbo" },
+            { actor: "Carla Peterson", personaje: "Vera" },
+            { actor: "Martín Lacour", personaje: "Bruno" },
+            { actor: "Agustina Cabo", personaje: "Lara" }
+        ]
+    },
+    "re-loca-2018": {
+        director: "Martino Zaidelis",
+        elenco: [
+            { actor: "Natalia Oreiro", personaje: "Pilar" },
+            { actor: "Fernán Mirás", personaje: "Javier" },
+            { actor: "Diego Torres", personaje: "Pablo" },
+            { actor: "Gimena Accardi", personaje: "Sofía" },
+            { actor: "Diego Peretti", personaje: "Psiquiatra" }
+        ]
+    },
+    "iniciales-sg-2019": {
+        director: "Rania Attieh y Daniel García",
+        elenco: [
+            { actor: "Diego Peretti", personaje: "Sergio Garcés" },
+            { actor: "Julianne Nicholson", personaje: "Jane" },
+            { actor: "Malena Sánchez", personaje: "Olga" },
+            { actor: "Daniel Fanego", personaje: "Narrador" }
+        ]
+    },
+    "el-robo-del-siglo-2020": {
+        director: "Ariel Winograd",
+        elenco: [
+            { actor: "Guillermo Francella", personaje: "Mario Vitette" },
+            { actor: "Diego Peretti", personaje: "Fernando Araujo" },
+            { actor: "Luis Luque", personaje: "Miguel Sileo" },
+            { actor: "Pablo Rago", personaje: "El Marciano" },
+            { actor: "Rafael Ferro", personaje: "Beto" }
+        ]
+    },
+    "la-noche-magica-2021": {
+        director: "Gastón Portal",
+        elenco: [
+            { actor: "Natalia Oreiro", personaje: "Kira" },
+            { actor: "Diego Peretti", personaje: "Nicola" },
+            { actor: "Pablo Rago", personaje: "Cachete" },
+            { actor: "Esteban Bigliardi", personaje: "Juan" },
+            { actor: "Isabela Palópoli", personaje: "Alicia" }
+        ]
+    },
+    "el-reino-serie": {
+        director: "Marcelo Piñeyro y Claudia Piñeiro (creadores)",
+        elenco: [
+            { actor: "Diego Peretti", personaje: "Emilio Vázquez Pena" },
+            { actor: "Chino Darín", personaje: "Julio Clamens" },
+            { actor: "Mercedes Morán", personaje: "Elena" },
+            { actor: "Nancy Dupláa", personaje: "Roberta Candia" },
+            { actor: "Joaquín Furriel", personaje: "Rubén Osorio" },
+            { actor: "Peter Lanzani", personaje: "Tadeo" }
+        ]
+    },
+    "hoy-se-arregla-el-mundo-2022": {
+        director: "Ariel Winograd",
+        elenco: [
+            { actor: "Leonardo Sbaraglia", personaje: "David \"El Griego\" Samarás" },
+            { actor: "Benjamín Otero", personaje: "Benito" },
+            { actor: "Natalia Oreiro", personaje: "Silvina" },
+            { actor: "Charo López", personaje: "Yani" },
+            { actor: "Luis Luque", personaje: "Guido" },
+            { actor: "Diego Peretti", personaje: "Billy" }
+        ]
+    },
+    "ecos-de-un-crimen-2022": {
+        director: "Cristian Bernard",
+        elenco: [
+            { actor: "Diego Peretti", personaje: "Julián Lemar" },
+            { actor: "Julieta Cardinali", personaje: "Valeria" },
+            { actor: "Carla Quevedo", personaje: "Ana" },
+            { actor: "Carola Reyna", personaje: "Mercedes" },
+            { actor: "Diego Cremonesi", personaje: "Reparto" }
+        ]
+    },
+    "la-ira-de-dios-2022": {
+        director: "Sebastián Schindel",
+        elenco: [
+            { actor: "Diego Peretti", personaje: "Kloster" },
+            { actor: "Juan Minujín", personaje: "Esteban" },
+            { actor: "Macarena Achaga", personaje: "Luciana" },
+            { actor: "Mónica Antonópulos", personaje: "Mercedes" },
+            { actor: "Guillermo Arengo", personaje: "Padre" }
+        ]
+    },
+    "mas-respeto-que-soy-tu-madre-2022": {
+        director: "Marcos Carnevale",
+        elenco: [
+            { actor: "Diego Peretti", personaje: "Américo \"El Nonno\" Bertotti" },
+            { actor: "Florencia Peña", personaje: "Mirta" },
+            { actor: "Guillermo Arengo", personaje: "Zacarías" },
+            { actor: "Ángela Torres", personaje: "Sofía" },
+            { actor: "Agustín Battioni", personaje: "Caio" }
+        ]
+    },
+    "doble-discurso-2023": {
+        director: "Hernán Guerschuny",
+        elenco: [
+            { actor: "Diego Peretti", personaje: "El Griego" },
+            { actor: "Julieta Cardinali", personaje: "Camila" },
+            { actor: "Rafael Ferro", personaje: "Ricardo Prat" },
+            { actor: "Franco Rizzaro", personaje: "Cándido" },
+            { actor: "Jorge Suárez", personaje: "Miguel Prat" }
+        ]
+    },
+    "puntos-suspensivos-2024": {
+        director: "David Marqués",
+        elenco: [
+            { actor: "Diego Peretti", personaje: "Leo Valdivia" },
+            { actor: "José Coronado", personaje: "Jota Montalvo" },
+            { actor: "Cecilia Suárez", personaje: "Victoria" },
+            { actor: "Georgina Amorós", personaje: "Adriana" }
+        ]
+    },
+    "la-muerte-de-un-comediante-2025": {
+        director: "Diego Peretti y Javier Beltramino",
+        elenco: [
+            { actor: "Diego Peretti", personaje: "Juan Debré" },
+            { actor: "Malena Villa", personaje: "Lena" },
+            { actor: "Marioska Fabián Nuñez", personaje: "Bonnie" },
+            { actor: "Chuck Hargrove", personaje: "Steve Joyce" }
+        ]
+    },
+    "risa-y-la-cabina-del-viento-2026": {
+        director: "Juan Cabral",
+        elenco: [
+            { actor: "Elena Romero", personaje: "Risa" },
+            { actor: "Diego Peretti", personaje: "Esteban" },
+            { actor: "Cazzu", personaje: "Sara" },
+            { actor: "Joaquín Furriel", personaje: "Rodrigo" },
+            { actor: "Gustavo Garzón", personaje: "Antonio" }
+        ]
+    },
+    "la-casa-2026": {
+        director: "Gustavo Triviño",
+        elenco: [
+            { actor: "Diego Peretti", personaje: "Hugo Vaca" },
+            { actor: "César Troncoso", personaje: "Reparto" },
+            { actor: "Fabián Arenillas", personaje: "Reparto" },
+            { actor: "Guillermo Arengo", personaje: "Reparto" },
+            { actor: "Mariano Argento", personaje: "Reparto" }
+        ]
+    },
     "he-nacido-en-la-ribera-1972": {
         director: "Catrano Catrani",
         elenco: [
@@ -28763,6 +29357,16 @@ botonesFiltroColman.forEach(boton => {
 });
 inicializarFiltroTipoActor('seccion-olivia-colman', 'btn-filtro-colman');
 
+const botonesFiltroPeretti = document.querySelectorAll('.btn-filtro-peretti');
+botonesFiltroPeretti.forEach(boton => {
+    boton.addEventListener('click', function() {
+        botonesFiltroPeretti.forEach(b => b.classList.remove('activo'));
+        this.classList.add('activo');
+        aplicarFiltroTipoYDecadaActor('seccion-diego-peretti', 'btn-filtro-peretti');
+    });
+});
+inicializarFiltroTipoActor('seccion-diego-peretti', 'btn-filtro-peretti');
+
 const botonesFiltroDarin = document.querySelectorAll('.btn-filtro-darin');
 botonesFiltroDarin.forEach(boton => {
     boton.addEventListener('click', function() {
@@ -30786,6 +31390,7 @@ const filmografiasGrilla = {
     "miley cyrus": ["Guardianes de La Galaxia Vol. 2"],
     "david hasselhoff": ["Guardianes de La Galaxia Vol. 2"],
     "michael keaton": ["Spider-Man: Homecoming", "Jackie Brown", "The Flash", "Batman 1989", "Batman Returns"],
+    "diego peretti": ["Poliladron", "El sueño de los héroes", "R.R.D.T.", "Cohen vs. Rosi", "Mala época", "Gasoleros", "Alma mía", "Campeones de la vida", "Los Pintín al rescate", "Taxi, un encuentro", "Culpables", "Los simuladores", "El fondo del mar", "No sos vos, soy yo", "Locas de amor", "Tiempo de valientes", "Botines", "Criminal", "Sos mi vida", "¿Quién dice que es fácil?", "El hombre que volvió de la muerte", "Cuestión de sexo", "La señal", "Música en espera", "Al final del camino", "Revelaciones", "Un amor", "Maktub", "En fuera de juego", "En terapia", "La reconstrucción", "Wakolda", "Showroom", "Papeles en el viento", "Sin hijos", "Mecánica popular", "La noche que mi madre mató a mi padre", "Casi leyendas", "Mamá se fue de viaje", "Re loca", "Iniciales S.G.", "El robo del siglo", "La noche mágica", "El reino", "Hoy se arregla el mundo", "Ecos de un crimen", "La ira de Dios", "Más respeto que soy tu madre", "Doble discurso", "Puntos suspensivos", "La muerte de un comediante", "Risa y la cabina del viento", "La casa", "Lo dejamos acá"],
     "ricardo darin": ["He nacido en la ribera", "Así es la vida", "La nueva cigarra", "La rabona", "Los éxitos del amor", "La carpa del amor", "Juventud sin barreras", "La playa del amor", "La canción de Buenos Aires", "La discoteca del amor", "Abierto día y noche", "El desquite", "La Rosales", "Apenas reflejos", "Te amo", "Les longs manteaux (Expreso a la emboscada)", "Revancha de un amigo", "The Stranger", "¡Me sobra un marido!", "Estrellita mía", "Perdido por perdido", "Mi cuñado", "El faro", "El mismo amor, la misma lluvia", "Nueve reinas", "La fuga", "El hijo de la novia", "Samy y yo", "Kamchatka", "Luna de Avellaneda", "El aura", "La educación de las hadas", "XXY", "La señal", "Amorosa soledad", "El secreto de sus ojos", "El baile de la Victoria", "El destino del Lukong", "Carancho", "Un cuento chino", "Elefante blanco", "Una pistola en cada mano", "Tesis sobre un homicidio", "Séptimo", "Relatos salvajes", "Torrente 5: Operación Eurovegas", "Violet", "Truman", "Kóblic", "Nieve negra", "La cordillera", "Todos lo saben", "El amor menos pensado", "La odisea de los giles", "Argentina, 1985", "El eternauta", "Lo dejamos acá"],
     "anya taylor-joy": ["Viking Quest", "The Witch", "Atlantis", "Morgan", "Barry", "Split", "Marrowbone", "The Miniaturist", "Thoroughbreds", "Glass", "Playmobil: The Movie", "Peaky Blinders", "The Dark Crystal: Age of Resistance", "Emma.", "Radioactive", "The New Mutants", "The Queen's Gambit", "Cinderella: A Comic Relief Pantomime for Christmas", "Here Are the Young Men", "Last Night in Soho", "The Northman", "Amsterdam", "The Menu", "The Super Mario Bros. Movie", "Furiosa: A Mad Max Saga", "The Gorge", "The Super Mario Galaxy Movie", "Lucky", "Sacrifice"],
     "zendaya": ["Spider-Man: Homecoming", "Avengers: Endgame", "Spider-Man: Far From Home", "Spider-Man: No Way Home", "Spider-Man: Brand New Day", "The Odyssey"],
