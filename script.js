@@ -1330,10 +1330,10 @@ const listaMedia = [
     { titulo: "Gangs of New York", categoria: "martin-scorsese", subtipo: "2000", tipo: "Película", poster: "https://m.media-amazon.com/images/M/MV5BMTQ0MDA0MTUtYzkzMi00NDY3LThhZDEtNGM4MWUwYzMyZDk5XkEyXkFqcGc@.V1.jpg" },
     { titulo: "The Aviator", categoria: "martin-scorsese", subtipo: "2000", tipo: "Película", poster: "https://m.media-amazon.com/images/M/MV5BNTE4ZmE3NjYtMzdiOS00NDNjLWFlNmUtZGRiMGUxOTZjNDE5XkEyXkFqcGc@.V1_FMjpg_UX1000.jpg" },
     { titulo: "The Departed", categoria: "martin-scorsese", subtipo: "2000", tipo: "Película", fichaTecnicaId: "the-departed-2006", poster: "https://image.tmdb.org/t/p/original/f1JUHBq8JoXBz2NVNWeUpL2eVZs.jpg" },
-    { titulo: "Goodfellas", categoria: "martin-scorsese", subtipo: "1990", tipo: "Película", poster: "https://www.movieposters.com/cdn/shop/files/Goodfellas.mpw.116119.jpg?v=1762964954&width=1680" },
-    { titulo: "Cape Fear", categoria: "martin-scorsese", subtipo: "1990", tipo: "Película", poster: "https://cdn.posteritati.com/posters/000/000/042/020/cape-fear-md-web.jpg" },
+    { titulo: "Goodfellas", categoria: "martin-scorsese", subtipo: "1990", tipo: "Película", fichaTecnicaId: "goodfellas-1990", poster: "https://www.movieposters.com/cdn/shop/files/Goodfellas.mpw.116119.jpg?v=1762964954&width=1680" },
+    { titulo: "Cape Fear", categoria: "martin-scorsese", subtipo: "1990", tipo: "Película", fichaTecnicaId: "cape-fear-1991", poster: "https://cdn.posteritati.com/posters/000/000/042/020/cape-fear-md-web.jpg" },
     { titulo: "The Age of Innocence", categoria: "martin-scorsese", subtipo: "1990", tipo: "Película", poster: "https://m.media-amazon.com/images/M/MV5BMzFkYjQzZjUtY2NjNi00ZDFkLWI4M2MtN2RjODQ0NDJkMWM0XkEyXkFqcGc@._V1_.jpg" },
-    { titulo: "Casino", categoria: "martin-scorsese", subtipo: "1990", tipo: "Película", poster: "https://www.originalfilmart.com/cdn/shop/products/casino_1995_original_film_art_573a1143-a95c-4c47-b259-963f6828bc5e_5000x.jpg?v=1635459424" },
+    { titulo: "Casino", categoria: "martin-scorsese", subtipo: "1990", tipo: "Película", fichaTecnicaId: "casino-1995", poster: "https://www.originalfilmart.com/cdn/shop/products/casino_1995_original_film_art_573a1143-a95c-4c47-b259-963f6828bc5e_5000x.jpg?v=1635459424" },
     { titulo: "Kundun", categoria: "martin-scorsese", subtipo: "1990", tipo: "Película", poster: "https://m.media-amazon.com/images/M/MV5BZGFjNDFkMTMtYmM0ZS00NmQwLTkzNjUtZWYwYjA0ZWMxMDI1XkEyXkFqcGc@._V1_FMjpg_UX1000_.jpg" },
     { titulo: "Bringing Out the Dead", categoria: "martin-scorsese", subtipo: "1990", tipo: "Película", poster: "https://image.tmdb.org/t/p/original/7L8RzF8syU6cTjoxr6ibBh4O4N1.jpg" },
     { titulo: "Raging Bull", categoria: "martin-scorsese", subtipo: "1980", tipo: "Película", poster: "https://m.media-amazon.com/images/M/MV5BMjlkYmYyZWQtNTZkOS00ZjA0LWEwNWUtNzE2ZGNiYjg0MjA2XkEyXkFqcGc@._V1_.jpg" },
@@ -1381,7 +1381,7 @@ const listaMedia = [
     { titulo: "The Odyssey", categoria: "christopher-nolan", tipo: "Película", fichaTecnicaId: "the-odyssey-2026", poster: "https://img.asmedia.epimg.net/resizer/v2/AP6RDKAGQVE4DEON7ETUS4UVM4.jpg?auth=5abec700c478bffaa862bc1e153efeb77076781fbd4dc9df918ddb11a11979ea&width=375" },
     { titulo: "Reservoir Dogs", categoria: "tarantino", tipo: "Película", poster: "https://i.pinimg.com/736x/df/4c/29/df4c29b0e7d20fae7ec3c7613e8cebd1.jpg" },
     { titulo: "Pulp Fiction", categoria: "tarantino", tipo: "Película", poster: "https://static.posters.cz/image/1300/pulp-fiction-cover-i1288.jpg" },
-    { titulo: "Jackie Brown", categoria: "tarantino", tipo: "Película", poster: "https://i.pinimg.com/736x/35/29/64/35296495a0ba33742f49cde8510df37d.jpg" },
+    { titulo: "Jackie Brown", categoria: "tarantino", tipo: "Película", fichaTecnicaId: "jackie-brown-1997", poster: "https://i.pinimg.com/736x/35/29/64/35296495a0ba33742f49cde8510df37d.jpg" },
     { titulo: "Kill Bill Vol. 1", categoria: "tarantino", tipo: "Película", poster: "https://m.media-amazon.com/images/I/81Az82YYZaS.jpg" },
     { titulo: "Kill Bill Vol. 2", categoria: "tarantino", tipo: "Película", poster: "https://image.tmdb.org/t/p/original/2yhg0mZQMhDyvUQ4rG1IZ4oIA8L.jpg" },
     { titulo: "Death Proof", categoria: "tarantino", tipo: "Película", poster: "https://postercity.com.ar/wp-content/uploads/2017/07/Death-Proof.jpg" },
@@ -1502,13 +1502,13 @@ const listaMedia = [
     { titulo: "Body of Lies", categoria: "leonardo-dicaprio", subtipo: "2000", tipo: "Película", poster: "https://m.media-amazon.com/images/M/MV5BMTgzOTY3MTM0OV5BMl5BanBnXkFtZTcwNjc5MTI5MQ@@.V1.jpg" },
     { titulo: "Revolutionary Road", categoria: "leonardo-dicaprio", subtipo: "2000", tipo: "Película", poster: "https://image.tmdb.org/t/p/original/4GZzNO86SBP9PaOTfBfmD7iGNO5.jpg" },
     { titulo: "Critters 3", categoria: "leonardo-dicaprio", subtipo: "1990", tipo: "Película", poster: "https://m.media-amazon.com/images/M/MV5BMDQ2YTRiYjMtZjkwNC00ZjhiLTliZTAtOWFmYjI3ZTZhZmViXkEyXkFqcGc@.V1.jpg" },
-    { titulo: "This Boy's Life", categoria: "leonardo-dicaprio", subtipo: "1990", tipo: "Película", poster: "https://image.tmdb.org/t/p/original/pRMSZfen1Cv1eqwDbtxCBpBqxnU.jpg" },
+    { titulo: "This Boy's Life", categoria: "leonardo-dicaprio", subtipo: "1990", tipo: "Película", fichaTecnicaId: "this-boys-life-1993", poster: "https://image.tmdb.org/t/p/original/pRMSZfen1Cv1eqwDbtxCBpBqxnU.jpg" },
     { titulo: "What's Eating Gilbert Grape", categoria: "leonardo-dicaprio", subtipo: "1990", tipo: "Película", poster: "https://m.media-amazon.com/images/I/51ZOvRZn7wL.jpg" },
     { titulo: "The Quick and The Dead", categoria: "leonardo-dicaprio", subtipo: "1990", tipo: "Película", poster: "https://m.media-amazon.com/images/I/51vpvHNYoiL.AC_UF894,1000_QL80.jpg" },
     { titulo: "The Basketball Diaries", categoria: "leonardo-dicaprio", subtipo: "1990", tipo: "Película", poster: "https://i.ebayimg.com/images/g/0XkAAOSwyjBW4HAT/s-l1200.jpg" },
     { titulo: "Total Eclipse", categoria: "leonardo-dicaprio", subtipo: "1990", tipo: "Película", poster: "https://m.media-amazon.com/images/M/MV5BODIxZmZmOTAtODUwYi00YjJlLTllOTMtMGM1NzQ4ZTdjZGE2XkEyXkFqcGc@.V1.jpg" },
     { titulo: "Romeo + Juliet", categoria: "leonardo-dicaprio", subtipo: "1990", tipo: "Película", poster: "https://i.pinimg.com/736x/11/23/56/112356531615c69a2eba59486715cd61.jpg" },
-    { titulo: "Marvin's Room", categoria: "leonardo-dicaprio", subtipo: "1990", tipo: "Película", poster: "https://m.media-amazon.com/images/M/MV5BMTIzOTkzMzc3M15BMl5BanBnXkFtZTYwNjYyNDU5.V1.jpg" },
+    { titulo: "Marvin's Room", categoria: "leonardo-dicaprio", subtipo: "1990", tipo: "Película", fichaTecnicaId: "marvins-room-1996", poster: "https://m.media-amazon.com/images/M/MV5BMTIzOTkzMzc3M15BMl5BanBnXkFtZTYwNjYyNDU5.V1.jpg" },
     { titulo: "Titanic", categoria: "leonardo-dicaprio", subtipo: "1990", tipo: "Película", poster: "https://i.pinimg.com/474x/39/d1/01/39d101063c4e217323df91b0551175af.jpg" },
     { titulo: "The Man in The Iron Mask", categoria: "leonardo-dicaprio", subtipo: "1990", tipo: "Película", poster: "https://lospradosdelaverdadgencana.wordpress.com/wp-content/uploads/2015/06/iron-mask-1998.jpg" },
     { titulo: "Celebrity", categoria: "leonardo-dicaprio", subtipo: "1990", tipo: "Película", poster: "https://m.media-amazon.com/images/M/MV5BMTIyZjBlZWMtMWYyNS00Yjc1LWE1NjktMGZlNzdjZTdjYWQwXkEyXkFqcGc@.V1.jpg" },
@@ -2458,6 +2458,31 @@ const listaMedia = [
     { titulo: "What Just Happened", categoria: "robert-de-niro", subtipo: "2000", tipo: "Película", fichaTecnicaId: "what-just-happened-2008", poster: "https://image.tmdb.org/t/p/w500/o88aPDDMtdwQsPyXqSKhu98jjru.jpg" },
     { titulo: "Righteous Kill", categoria: "robert-de-niro", subtipo: "2000", tipo: "Película", fichaTecnicaId: "righteous-kill-2008", poster: "https://image.tmdb.org/t/p/w500/wKL5pzUfGOqOFjf0VN47nXlZOAL.jpg" },
     { titulo: "Everybody's Fine", categoria: "robert-de-niro", subtipo: "2000", tipo: "Película", fichaTecnicaId: "everybodys-fine-2009", poster: "https://image.tmdb.org/t/p/w500/qnC4ypkpviWgp4aHsXvWym38v56.jpg" },
+    { titulo: "Stanley & Iris", categoria: "robert-de-niro", subtipo: "1990", tipo: "Película", fichaTecnicaId: "stanley-and-iris-1990", poster: "https://image.tmdb.org/t/p/w500/6v7M1L2opcU0dTyf8B2E6FL2H6j.jpg" },
+    { titulo: "Goodfellas", categoria: "robert-de-niro", subtipo: "1990", tipo: "Película", fichaTecnicaId: "goodfellas-1990", poster: "https://image.tmdb.org/t/p/w500/tch5eikHtOcfgRlQP1cOPeFXoFi.jpg" },
+    { titulo: "Awakenings", categoria: "robert-de-niro", subtipo: "1990", tipo: "Película", fichaTecnicaId: "awakenings-1990", poster: "https://image.tmdb.org/t/p/w500/nn5bwfR8dMplpxssT0PakUHPAqN.jpg" },
+    { titulo: "Guilty by Suspicion", categoria: "robert-de-niro", subtipo: "1990", tipo: "Película", fichaTecnicaId: "guilty-by-suspicion-1991", poster: "https://image.tmdb.org/t/p/w500/fUpxydE70PNWr7Tu5WpefNnTv2i.jpg" },
+    { titulo: "Backdraft", categoria: "robert-de-niro", subtipo: "1990", tipo: "Película", fichaTecnicaId: "backdraft-1991", poster: "https://image.tmdb.org/t/p/w500/6josW4z3hEmdkCQ8fuhclUZ3ath.jpg" },
+    { titulo: "Cape Fear", categoria: "robert-de-niro", subtipo: "1990", tipo: "Película", fichaTecnicaId: "cape-fear-1991", poster: "https://image.tmdb.org/t/p/w500/ec3f4QI5zo1kJozgVhROxKtbiSE.jpg" },
+    { titulo: "Mistress", categoria: "robert-de-niro", subtipo: "1990", tipo: "Película", fichaTecnicaId: "mistress-1992", poster: "https://image.tmdb.org/t/p/w500/7vZGUuj1L9eHh9FUATnIGvLHwuv.jpg" },
+    { titulo: "Night and the City", categoria: "robert-de-niro", subtipo: "1990", tipo: "Película", fichaTecnicaId: "night-and-the-city-1992", poster: "https://image.tmdb.org/t/p/w500/tyImRcDzTdwIhRReKla6CFpXnPX.jpg" },
+    { titulo: "Mad Dog and Glory", categoria: "robert-de-niro", subtipo: "1990", tipo: "Película", fichaTecnicaId: "mad-dog-and-glory-1993", poster: "https://image.tmdb.org/t/p/w500/fwk5rU7ZbN71FmypHCRXi39OLkj.jpg" },
+    { titulo: "This Boy's Life", categoria: "robert-de-niro", subtipo: "1990", tipo: "Película", fichaTecnicaId: "this-boys-life-1993", poster: "https://image.tmdb.org/t/p/w500/hmSIhx180f0ADcpaQisVXYRB6Fr.jpg" },
+    { titulo: "A Bronx Tale", categoria: "robert-de-niro", subtipo: "1990", tipo: "Película", fichaTecnicaId: "a-bronx-tale-1993", poster: "https://image.tmdb.org/t/p/w500/17nf7LPFCYQQ6m952CThjrSK3Fi.jpg" },
+    { titulo: "Mary Shelley's Frankenstein", categoria: "robert-de-niro", subtipo: "1990", tipo: "Película", fichaTecnicaId: "mary-shelleys-frankenstein-1994", poster: "https://image.tmdb.org/t/p/w500/ioWbZr3ofme5zPHPpIH9eQwsdp7.jpg" },
+    { titulo: "One Hundred and One Nights", categoria: "robert-de-niro", subtipo: "1990", tipo: "Película", fichaTecnicaId: "one-hundred-and-one-nights-1995", poster: "https://image.tmdb.org/t/p/w500/itpSULgrRPTqxaFTF4TugtD3znf.jpg" },
+    { titulo: "Casino", categoria: "robert-de-niro", subtipo: "1990", tipo: "Película", fichaTecnicaId: "casino-1995", poster: "https://image.tmdb.org/t/p/w500/wcGkLChl1i9ZEuHLwSBXieNOVKf.jpg" },
+    { titulo: "Heat", categoria: "robert-de-niro", subtipo: "1990", tipo: "Película", fichaTecnicaId: "heat-1995", poster: "https://image.tmdb.org/t/p/w500/lbf2ueoiEfKIJr2qlT01zIEckbC.jpg" },
+    { titulo: "The Fan", categoria: "robert-de-niro", subtipo: "1990", tipo: "Película", fichaTecnicaId: "the-fan-1996", poster: "https://image.tmdb.org/t/p/w500/ap936gK6AmJqUYsjVlhyZMvZJkK.jpg" },
+    { titulo: "Sleepers", categoria: "robert-de-niro", subtipo: "1990", tipo: "Película", fichaTecnicaId: "sleepers-1996", poster: "https://image.tmdb.org/t/p/w500/lHLX6eXSMATCLNttRT7K8ZuRDvB.jpg" },
+    { titulo: "Marvin's Room", categoria: "robert-de-niro", subtipo: "1990", tipo: "Película", fichaTecnicaId: "marvins-room-1996", poster: "https://image.tmdb.org/t/p/w500/mousrrNQ0ypRjCvgYzgMrusTW8b.jpg" },
+    { titulo: "Cop Land", categoria: "robert-de-niro", subtipo: "1990", tipo: "Película", fichaTecnicaId: "cop-land-1997", poster: "https://image.tmdb.org/t/p/w500/qzR7m6kUhsbdid3xRK2jTXjyNmG.jpg" },
+    { titulo: "Jackie Brown", categoria: "robert-de-niro", subtipo: "1990", tipo: "Película", fichaTecnicaId: "jackie-brown-1997", poster: "https://image.tmdb.org/t/p/w500/rDc1hpTHuEYfAoe8c1ZCs1yABkc.jpg" },
+    { titulo: "Wag the Dog", categoria: "robert-de-niro", subtipo: "1990", tipo: "Película", fichaTecnicaId: "wag-the-dog-1997", poster: "https://image.tmdb.org/t/p/w500/v7vUIVRinV0PoDNiwBAxYQgrxAu.jpg" },
+    { titulo: "Great Expectations", categoria: "robert-de-niro", subtipo: "1990", tipo: "Película", fichaTecnicaId: "great-expectations-1998", poster: "https://image.tmdb.org/t/p/w500/rI9fqGlGEgUY52PJTbaKTUM7tDq.jpg" },
+    { titulo: "Ronin", categoria: "robert-de-niro", subtipo: "1990", tipo: "Película", fichaTecnicaId: "ronin-1998", poster: "https://image.tmdb.org/t/p/w500/AirrhRJjHwytOV0pdLu7YZ4DEyr.jpg" },
+    { titulo: "Analyze This", categoria: "robert-de-niro", subtipo: "1990", tipo: "Película", fichaTecnicaId: "analyze-this-1999", poster: "https://image.tmdb.org/t/p/w500/dEmymWoXVZnD5Busuo7LaoICz9S.jpg" },
+    { titulo: "Flawless", categoria: "robert-de-niro", subtipo: "1990", tipo: "Película", fichaTecnicaId: "flawless-1999", poster: "https://image.tmdb.org/t/p/w500/xBfV8PujfsetiKsFxQYNGOFieAg.jpg" },
     { titulo: "Wilde", categoria: "orlando-bloom", subtipo: "1990", tipo: "Película", fichaTecnicaId: "wilde-1997", poster: "https://image.tmdb.org/t/p/w500/66ieZHIIOkeQAjAi4ekFpcCLozA.jpg" },
     { titulo: "Black Hawk Down", categoria: "orlando-bloom", subtipo: "2000", tipo: "Película", fichaTecnicaId: "black-hawk-down-2001", poster: "https://image.tmdb.org/t/p/w500/7fU5dSqKRL4XHeEUz62rCKBfYok.jpg" },
     { titulo: "The Lord of the Rings: The Fellowship of the Ring", categoria: "orlando-bloom", subtipo: "2000", tipo: "Película", fichaTecnicaId: "lotr-fellowship-of-the-ring-2001", poster: "https://image.tmdb.org/t/p/w500/zBp7asKSnwi65rjIRWrWDltJ7cI.jpg" },
@@ -18171,6 +18196,18 @@ if (btnVolverFichaHawkeyeSerie) {
     }
 });
 
+["stanley-and-iris-1990", "goodfellas-1990", "awakenings-1990", "guilty-by-suspicion-1991", "backdraft-1991", "cape-fear-1991", "mistress-1992", "night-and-the-city-1992", "mad-dog-and-glory-1993", "this-boys-life-1993", "a-bronx-tale-1993", "mary-shelleys-frankenstein-1994", "one-hundred-and-one-nights-1995", "casino-1995", "heat-1995", "the-fan-1996", "sleepers-1996", "marvins-room-1996", "cop-land-1997", "jackie-brown-1997", "wag-the-dog-1997", "great-expectations-1998", "ronin-1998", "analyze-this-1999", "flawless-1999"].forEach(id => {
+    const btn = document.getElementById('btn-volver-ficha-' + id);
+    if (btn) {
+        btn.addEventListener('click', () => {
+            const seccionFicha = document.getElementById('seccion-ficha-' + id);
+            const idOrigen = seccionFicha ? seccionFicha.dataset.origen : '';
+            const seccionOrigen = idOrigen ? document.getElementById(idOrigen) : null;
+            cambiarSeccion(seccionOrigen || document.getElementById('seccion-robert-de-niro'));
+        });
+    }
+});
+
 ["wilde-1997", "lotr-fellowship-of-the-ring-2001", "lotr-two-towers-2002", "ned-kelly-2003", "lotr-return-of-the-king-2003", "the-calcium-kid-2004", "troy-2004", "haven-2004", "kingdom-of-heaven-2005", "elizabethtown-2005", "love-and-other-disasters-2006", "new-york-i-love-you-2009", "sympathy-for-delicious-2010", "main-street-2010", "the-good-doctor-2011", "the-three-musketeers-2011", "zulu-2013", "hobbit-desolation-of-smaug-2013", "hobbit-battle-of-five-armies-2014", "digging-for-fire-2015", "unlocked-2017", "smart-chase-2017", "tour-de-pharmacy-2017", "carnival-row-serie", "the-outpost-2020", "romans-2017", "needle-in-a-timestack-2021", "the-prince-2021-serie", "gran-turismo-2023", "red-right-hand-2024", "peppas-cinema-party-2024", "the-cut-2025", "deep-cover-2025", "bucking-fastard-2026"].forEach(id => {
     const btn = document.getElementById('btn-volver-ficha-' + id);
     if (btn) {
@@ -18253,6 +18290,31 @@ const FICHAS_TECNICAS_TITULOS = {
     "what-just-happened-2008": "What Just Happened",
     "righteous-kill-2008": "Righteous Kill",
     "everybodys-fine-2009": "Everybody's Fine",
+    "stanley-and-iris-1990": "Stanley & Iris",
+    "goodfellas-1990": "Goodfellas",
+    "awakenings-1990": "Awakenings",
+    "guilty-by-suspicion-1991": "Guilty by Suspicion",
+    "backdraft-1991": "Backdraft",
+    "cape-fear-1991": "Cape Fear",
+    "mistress-1992": "Mistress",
+    "night-and-the-city-1992": "Night and the City",
+    "mad-dog-and-glory-1993": "Mad Dog and Glory",
+    "this-boys-life-1993": "This Boy's Life",
+    "a-bronx-tale-1993": "A Bronx Tale",
+    "mary-shelleys-frankenstein-1994": "Mary Shelley's Frankenstein",
+    "one-hundred-and-one-nights-1995": "One Hundred and One Nights",
+    "casino-1995": "Casino",
+    "heat-1995": "Heat",
+    "the-fan-1996": "The Fan",
+    "sleepers-1996": "Sleepers",
+    "marvins-room-1996": "Marvin's Room",
+    "cop-land-1997": "Cop Land",
+    "jackie-brown-1997": "Jackie Brown",
+    "wag-the-dog-1997": "Wag the Dog",
+    "great-expectations-1998": "Great Expectations",
+    "ronin-1998": "Ronin",
+    "analyze-this-1999": "Analyze This",
+    "flawless-1999": "Flawless",
     "wilde-1997": "Wilde",
     "lotr-fellowship-of-the-ring-2001": "The Lord of the Rings: The Fellowship of the Ring",
     "lotr-two-towers-2002": "The Lord of the Rings: The Two Towers",
@@ -19497,6 +19559,261 @@ function inyectarReparto(seccionFichaId, elenco, director) {
 }
 
 const REPARTO_PELICULAS = {
+    "stanley-and-iris-1990": {
+        director: "Martin Ritt",
+        elenco: [
+            { actor: "Jane Fonda", personaje: "Iris" },
+            { actor: "Robert De Niro", personaje: "Stanley Cox" }
+        ]
+    },
+    "goodfellas-1990": {
+        director: "Martin Scorsese",
+        elenco: [
+            { actor: "Robert De Niro", personaje: "Jimmy Conway" },
+            { actor: "Ray Liotta", personaje: "Henry Hill" },
+            { actor: "Joe Pesci", personaje: "Tommy DeVito" },
+            { actor: "Lorraine Bracco", personaje: "Karen Hill" },
+            { actor: "Paul Sorvino", personaje: "Paul Cicero" }
+        ]
+    },
+    "awakenings-1990": {
+        director: "Penny Marshall",
+        elenco: [
+            { actor: "Robert De Niro", personaje: "Leonard Lowe" },
+            { actor: "Robin Williams", personaje: "Malcolm Sayer" },
+            { actor: "John Heard", personaje: "Dr. Kaufman" },
+            { actor: "Julie Kavner", personaje: "Eleanor Costello" },
+            { actor: "Penelope Ann Miller", personaje: "Paula" }
+        ]
+    },
+    "guilty-by-suspicion-1991": {
+        director: "Irwin Winkler",
+        elenco: [
+            { actor: "Robert De Niro", personaje: "David Merrill" },
+            { actor: "Annette Bening", personaje: "Ruth Merrill" },
+            { actor: "George Wendt", personaje: "Bunny Baxter" },
+            { actor: "Patricia Wettig", personaje: "Dorothy Nolan" },
+            { actor: "Sam Wanamaker", personaje: "Felix Graff" }
+        ]
+    },
+    "backdraft-1991": {
+        director: "Ron Howard",
+        elenco: [
+            { actor: "Kurt Russell", personaje: "Stephen McCaffrey" },
+            { actor: "William Baldwin", personaje: "Brian McCaffrey" },
+            { actor: "Robert De Niro", personaje: "Donald Rimgale" },
+            { actor: "Donald Sutherland", personaje: "Ronald Bartel" },
+            { actor: "Jennifer Jason Leigh", personaje: "Jennifer Vaitkus" }
+        ]
+    },
+    "cape-fear-1991": {
+        director: "Martin Scorsese",
+        elenco: [
+            { actor: "Robert De Niro", personaje: "Max Cady" },
+            { actor: "Nick Nolte", personaje: "Sam Bowden" },
+            { actor: "Jessica Lange", personaje: "Leigh Bowden" },
+            { actor: "Juliette Lewis", personaje: "Danielle Bowden" },
+            { actor: "Robert Mitchum", personaje: "Teniente Elgart" },
+            { actor: "Joe Don Baker", personaje: "Claude Kersek" }
+        ]
+    },
+    "mistress-1992": {
+        director: "Barry Primus",
+        elenco: [
+            { actor: "Robert Wuhl", personaje: "Marvin Landisman" },
+            { actor: "Martin Landau", personaje: "Jack Roth" },
+            { actor: "Robert De Niro", personaje: "Evan Wright" },
+            { actor: "Eli Wallach", personaje: "George Lieberhoff" },
+            { actor: "Laurie Metcalf", personaje: "Rachel" }
+        ]
+    },
+    "night-and-the-city-1992": {
+        director: "Irwin Winkler",
+        elenco: [
+            { actor: "Robert De Niro", personaje: "Harry Fabian" },
+            { actor: "Jessica Lange", personaje: "Helen" },
+            { actor: "Cliff Gorman", personaje: "Phil" },
+            { actor: "Alan King", personaje: "Boom Boom Grossman" },
+            { actor: "Jack Warden", personaje: "Al Grossman" }
+        ]
+    },
+    "mad-dog-and-glory-1993": {
+        director: "John McNaughton",
+        elenco: [
+            { actor: "Robert De Niro", personaje: "Wayne «Mad Dog» Dobie" },
+            { actor: "Uma Thurman", personaje: "Glory" },
+            { actor: "Bill Murray", personaje: "Frank Milo" },
+            { actor: "David Caruso", personaje: "Mike" },
+            { actor: "Mike Starr", personaje: "Harold" }
+        ]
+    },
+    "this-boys-life-1993": {
+        director: "Michael Caton-Jones",
+        elenco: [
+            { actor: "Leonardo DiCaprio", personaje: "Toby" },
+            { actor: "Robert De Niro", personaje: "Dwight" },
+            { actor: "Ellen Barkin", personaje: "Caroline" },
+            { actor: "Chris Cooper", personaje: "Roy" },
+            { actor: "Eliza Dushku", personaje: "Pearl" }
+        ]
+    },
+    "a-bronx-tale-1993": {
+        director: "Robert De Niro",
+        elenco: [
+            { actor: "Robert De Niro", personaje: "Lorenzo Anello" },
+            { actor: "Chazz Palminteri", personaje: "Sonny" },
+            { actor: "Lillo Brancato", personaje: "Calogero" },
+            { actor: "Francis Capra", personaje: "Calogero niño" },
+            { actor: "Kathrine Narducci", personaje: "Rosina" },
+            { actor: "Taral Hicks", personaje: "Jane" }
+        ]
+    },
+    "mary-shelleys-frankenstein-1994": {
+        director: "Kenneth Branagh",
+        elenco: [
+            { actor: "Robert De Niro", personaje: "La Criatura" },
+            { actor: "Kenneth Branagh", personaje: "Victor Frankenstein" },
+            { actor: "Helena Bonham Carter", personaje: "Elizabeth" },
+            { actor: "Tom Hulce", personaje: "Henry Clerval" },
+            { actor: "Aidan Quinn", personaje: "Capitán Walton" },
+            { actor: "Ian Holm", personaje: "Barón Frankenstein" }
+        ]
+    },
+    "one-hundred-and-one-nights-1995": {
+        director: "Agnès Varda",
+        elenco: [
+            { actor: "Michel Piccoli", personaje: "Simon Cinéma" },
+            { actor: "Marcello Mastroianni", personaje: "El amigo italiano" },
+            { actor: "Julie Gayet", personaje: "Camille" },
+            { actor: "Mathieu Demy", personaje: "Camille" },
+            { actor: "Robert De Niro", personaje: "Marido de la estrella" }
+        ]
+    },
+    "casino-1995": {
+        director: "Martin Scorsese",
+        elenco: [
+            { actor: "Robert De Niro", personaje: "Sam «Ace» Rothstein" },
+            { actor: "Sharon Stone", personaje: "Ginger" },
+            { actor: "Joe Pesci", personaje: "Nicky Santoro" },
+            { actor: "James Woods", personaje: "Lester Diamond" },
+            { actor: "Don Rickles", personaje: "Billy Sherbert" }
+        ]
+    },
+    "heat-1995": {
+        director: "Michael Mann",
+        elenco: [
+            { actor: "Al Pacino", personaje: "Vincent Hanna" },
+            { actor: "Robert De Niro", personaje: "Neil McCauley" },
+            { actor: "Val Kilmer", personaje: "Chris Shiherlis" },
+            { actor: "Jon Voight", personaje: "Nate" },
+            { actor: "Tom Sizemore", personaje: "Michael" },
+            { actor: "Diane Venora", personaje: "Justine" }
+        ]
+    },
+    "the-fan-1996": {
+        director: "Tony Scott",
+        elenco: [
+            { actor: "Robert De Niro", personaje: "Gil Renard" },
+            { actor: "Wesley Snipes", personaje: "Bobby Rayburn" },
+            { actor: "Ellen Barkin", personaje: "Jewel Stern" },
+            { actor: "John Leguizamo", personaje: "Manny" },
+            { actor: "Benicio del Toro", personaje: "Juan Primo" }
+        ]
+    },
+    "sleepers-1996": {
+        director: "Barry Levinson",
+        elenco: [
+            { actor: "Brad Pitt", personaje: "Michael" },
+            { actor: "Jason Patric", personaje: "Shakes" },
+            { actor: "Robert De Niro", personaje: "Padre Bobby" },
+            { actor: "Dustin Hoffman", personaje: "Danny Snyder" },
+            { actor: "Kevin Bacon", personaje: "Nokes" }
+        ]
+    },
+    "marvins-room-1996": {
+        director: "Jerry Zaks",
+        elenco: [
+            { actor: "Meryl Streep", personaje: "Lee" },
+            { actor: "Diane Keaton", personaje: "Bessie" },
+            { actor: "Leonardo DiCaprio", personaje: "Hank" },
+            { actor: "Robert De Niro", personaje: "Dr. Wally" },
+            { actor: "Hume Cronyn", personaje: "Marvin" },
+            { actor: "Gwen Verdon", personaje: "Ruth" }
+        ]
+    },
+    "cop-land-1997": {
+        director: "James Mangold",
+        elenco: [
+            { actor: "Sylvester Stallone", personaje: "Freddy Heflin" },
+            { actor: "Harvey Keitel", personaje: "Ray Donlan" },
+            { actor: "Ray Liotta", personaje: "Figgis" },
+            { actor: "Robert De Niro", personaje: "Moe Tilden" },
+            { actor: "Peter Berg", personaje: "Joey Randone" }
+        ]
+    },
+    "jackie-brown-1997": {
+        director: "Quentin Tarantino",
+        elenco: [
+            { actor: "Pam Grier", personaje: "Jackie Brown" },
+            { actor: "Samuel L. Jackson", personaje: "Ordell Robbie" },
+            { actor: "Robert Forster", personaje: "Max Cherry" },
+            { actor: "Robert De Niro", personaje: "Louis Gara" },
+            { actor: "Bridget Fonda", personaje: "Melanie" },
+            { actor: "Michael Keaton", personaje: "Ray Nicolette" }
+        ]
+    },
+    "wag-the-dog-1997": {
+        director: "Barry Levinson",
+        elenco: [
+            { actor: "Dustin Hoffman", personaje: "Stanley Motss" },
+            { actor: "Robert De Niro", personaje: "Conrad Brean" },
+            { actor: "Anne Heche", personaje: "Winifred Ames" },
+            { actor: "Woody Harrelson", personaje: "Schumann" },
+            { actor: "Denis Leary", personaje: "Fad King" }
+        ]
+    },
+    "great-expectations-1998": {
+        director: "Alfonso Cuarón",
+        elenco: [
+            { actor: "Ethan Hawke", personaje: "Finn" },
+            { actor: "Gwyneth Paltrow", personaje: "Estella" },
+            { actor: "Anne Bancroft", personaje: "Sra. Dinsmoor" },
+            { actor: "Robert De Niro", personaje: "Lustig" },
+            { actor: "Chris Cooper", personaje: "Joe" },
+            { actor: "Hank Azaria", personaje: "Walter" }
+        ]
+    },
+    "ronin-1998": {
+        director: "John Frankenheimer",
+        elenco: [
+            { actor: "Robert De Niro", personaje: "Sam" },
+            { actor: "Jean Reno", personaje: "Vincent" },
+            { actor: "Natascha McElhone", personaje: "Deirdre" },
+            { actor: "Stellan Skarsgård", personaje: "Gregor" },
+            { actor: "Sean Bean", personaje: "Spence" },
+            { actor: "Jonathan Pryce", personaje: "Seamus" }
+        ]
+    },
+    "analyze-this-1999": {
+        director: "Harold Ramis",
+        elenco: [
+            { actor: "Robert De Niro", personaje: "Paul Vitti" },
+            { actor: "Billy Crystal", personaje: "Ben Sobel" },
+            { actor: "Lisa Kudrow", personaje: "Laura" },
+            { actor: "Chazz Palminteri", personaje: "Primo Sidone" },
+            { actor: "Joe Viterelli", personaje: "Jelly" }
+        ]
+    },
+    "flawless-1999": {
+        director: "Joel Schumacher",
+        elenco: [
+            { actor: "Robert De Niro", personaje: "Walt Koontz" },
+            { actor: "Philip Seymour Hoffman", personaje: "Rusty" },
+            { actor: "Barry Miller", personaje: "Leonard" },
+            { actor: "Chris Bauer", personaje: "Jacko" },
+            { actor: "Wilson Jermaine Heredia", personaje: "Cha-Cha" }
+        ]
+    },
     "rocky-and-bullwinkle-2000": {
         director: "Des McAnuff",
         elenco: [
