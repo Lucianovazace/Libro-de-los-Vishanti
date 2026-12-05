@@ -1775,6 +1775,52 @@ const listaMedia = [
     { titulo: "Blue Moon", categoria: "margaret-qualley", subtipo: "2020", tipo: "Película", fichaTecnicaId: "blue-moon-2025", poster: "https://image.tmdb.org/t/p/original/AetJmEIrhww0xnfktYgNl6ztDrl.jpg" },
     { titulo: "How to Make a Killing", categoria: "margaret-qualley", subtipo: "2020", tipo: "Película", fichaTecnicaId: "how-to-make-a-killing-2026", poster: "https://image.tmdb.org/t/p/w500/vxMeKC7o5Gi8IHMi6lUgsdprTqv.jpg" },
     { titulo: "The Dog Stars", categoria: "margaret-qualley", subtipo: "2020", tipo: "Película", fichaTecnicaId: "the-dog-stars-2026", poster: "https://image.tmdb.org/t/p/original/A7i16oDi03qrKep5pBfuTWNUTb.jpg" },
+    { titulo: "Erskineville Kings", categoria: "hugh-jackman", subtipo: "1990", tipo: "Película", fichaTecnicaId: "erskineville-kings-1999", poster: "https://image.tmdb.org/t/p/w500/hiGVv0vmanLnH8dXGMZjjNSkacO.jpg" },
+    { titulo: "Paperback Hero", categoria: "hugh-jackman", subtipo: "1990", tipo: "Película", fichaTecnicaId: "paperback-hero-1999", poster: "https://image.tmdb.org/t/p/w500/ycPH8DZp6qZ5TJuf95pDGoYDFWo.jpg" },
+    { titulo: "Oklahoma!", categoria: "hugh-jackman", subtipo: "1990", tipo: "Película", fichaTecnicaId: "oklahoma-1999", poster: "https://image.tmdb.org/t/p/w500/Au8Zq32xPza2j2QJTRgUqtkux9r.jpg" },
+    { titulo: "Correlli", categoria: "hugh-jackman", subtipo: "1990", tipo: "Serie", fichaTecnicaId: "correlli-serie", poster: "https://image.tmdb.org/t/p/w500/kb6nIWOl3ihCL2QfFJCyIHVE1xK.jpg" },
+    { titulo: "The Man from Snowy River", categoria: "hugh-jackman", subtipo: "1990", tipo: "Serie", fichaTecnicaId: "the-man-from-snowy-river-serie", poster: "https://image.tmdb.org/t/p/w500/9ez7SBvFq5nIAmQ8BVwdohIGf1x.jpg" },
+    { titulo: "X-Men (2000)", categoria: "hugh-jackman", subtipo: "2000", tipo: "Película", fichaTecnicaId: "xmen-2000", poster: "https://i.pinimg.com/736x/f9/7c/3f/f97c3f94f67ca6fd6ae7ad0470d6d553.jpg" },
+    { titulo: "Someone Like You", categoria: "hugh-jackman", subtipo: "2000", tipo: "Película", fichaTecnicaId: "someone-like-you-2001", poster: "https://image.tmdb.org/t/p/w500/9cMkJSl2TI4xe8lKNFduinafKpe.jpg" },
+    { titulo: "Swordfish", categoria: "hugh-jackman", subtipo: "2000", tipo: "Película", fichaTecnicaId: "swordfish-2001", poster: "https://image.tmdb.org/t/p/w500/pDoI9pO6EPunPTDPXiubRDgZPnR.jpg" },
+    { titulo: "Kate & Leopold", categoria: "hugh-jackman", subtipo: "2000", tipo: "Película", fichaTecnicaId: "kate-and-leopold-2001", poster: "https://image.tmdb.org/t/p/w500/hIhWxuyHnIVutkrUvlEsoQAM3ks.jpg" },
+    { titulo: "X2: X-Men United", categoria: "hugh-jackman", subtipo: "2000", tipo: "Película", fichaTecnicaId: "x2-xmen-united", poster: "https://m.media-amazon.com/images/I/714SAYP7EQL.AC_UF894,1000_QL80.jpg" },
+    { titulo: "Van Helsing", categoria: "hugh-jackman", subtipo: "2000", tipo: "Película", fichaTecnicaId: "van-helsing-2004", poster: "https://image.tmdb.org/t/p/w500/qKhmEBZUyYPGLBvrM608X4jfz7D.jpg" },
+    { titulo: "X-Men: The Last Stand", categoria: "hugh-jackman", subtipo: "2000", tipo: "Película", fichaTecnicaId: "xmen-last-stand", poster: "https://image.tmdb.org/t/p/original/f6Mc9si1uwrxVfEpsZeU7d1HpVb.jpg" },
+    { titulo: "Scoop", categoria: "hugh-jackman", subtipo: "2000", tipo: "Película", fichaTecnicaId: "scoop-2006", poster: "https://image.tmdb.org/t/p/w500/1nF290EoEn2rs4W9VVercKa4S5o.jpg" },
+    { titulo: "The Prestige", categoria: "hugh-jackman", subtipo: "2000", tipo: "Película", fichaTecnicaId: "the-prestige-2006", poster: "https://www.originalfilmart.com/cdn/shop/products/prestige_2006_english_advance_original_film_art_5000x.jpg?v=1551795612" },
+    { titulo: "Flushed Away", categoria: "hugh-jackman", subtipo: "2000", tipo: "Película", fichaTecnicaId: "flushed-away-2006", poster: "https://image.tmdb.org/t/p/w500/ahVxu86XwxMp8RkartqY4B3mK9l.jpg" },
+    { titulo: "Happy Feet", categoria: "hugh-jackman", subtipo: "2000", tipo: "Película", fichaTecnicaId: "happy-feet-2006", poster: "https://image.tmdb.org/t/p/w500/1TMCRpfakqjtgP8qCMBzj3NIDRr.jpg" },
+    { titulo: "The Fountain", categoria: "hugh-jackman", subtipo: "2000", tipo: "Película", fichaTecnicaId: "the-fountain-2006", poster: "https://image.tmdb.org/t/p/w500/4XTf8GuCVLWolubANaKkpk62YPq.jpg" },
+    { titulo: "Deception", categoria: "hugh-jackman", subtipo: "2000", tipo: "Película", fichaTecnicaId: "deception-2008", poster: "https://image.tmdb.org/t/p/w500/lfkdTvfmaqlGiHymJl6EAdIaN1J.jpg" },
+    { titulo: "Australia", categoria: "hugh-jackman", subtipo: "2000", tipo: "Película", fichaTecnicaId: "australia-2008", poster: "https://image.tmdb.org/t/p/w500/tFQpccGMTWe24eWxK5U9rb7tK3M.jpg" },
+    { titulo: "X-Men Origins: Wolverine", categoria: "hugh-jackman", subtipo: "2000", tipo: "Película", fichaTecnicaId: "xmen-origins-wolverine", poster: "https://i.blogs.es/b07389/x_men_origins_wolverine/450_1000.jpg" },
+    { titulo: "Snow Flower and the Secret Fan", categoria: "hugh-jackman", subtipo: "2010", tipo: "Película", fichaTecnicaId: "snow-flower-and-the-secret-fan-2011", poster: "https://image.tmdb.org/t/p/w500/lhhlq19I9BjcfmGLZc7SzHQULo0.jpg" },
+    { titulo: "Real Steel", categoria: "hugh-jackman", subtipo: "2010", tipo: "Película", fichaTecnicaId: "real-steel-2011", poster: "https://image.tmdb.org/t/p/w500/lLFRbTZAvTf1JWGxEaRQEj4i42R.jpg" },
+    { titulo: "Butter", categoria: "hugh-jackman", subtipo: "2010", tipo: "Película", fichaTecnicaId: "butter-2012", poster: "https://image.tmdb.org/t/p/w500/h6CgaAKrVIutGL7f67Q9C6sClG3.jpg" },
+    { titulo: "Rise of the Guardians", categoria: "hugh-jackman", subtipo: "2010", tipo: "Película", fichaTecnicaId: "rise-of-the-guardians-2012", poster: "https://image.tmdb.org/t/p/w500/cZAzCLInDnY3SS9J0arpmzqeNfb.jpg" },
+    { titulo: "Les Misérables", categoria: "hugh-jackman", subtipo: "2010", tipo: "Película", fichaTecnicaId: "los-miserables-2012", poster: "https://image.tmdb.org/t/p/original/8lgrziT1rmQLQN3CKIVbwofK3y9.jpg" },
+    { titulo: "Movie 43", categoria: "hugh-jackman", subtipo: "2010", tipo: "Película", fichaTecnicaId: "movie-43-2013", poster: "https://image.tmdb.org/t/p/w500/uYa06GxHsCsELx9vOQ11vsT0Aa6.jpg" },
+    { titulo: "Prisoners", categoria: "hugh-jackman", subtipo: "2010", tipo: "Película", fichaTecnicaId: "prisoners", poster: "https://m.media-amazon.com/images/M/MV5BMTg0NTIzMjQ1NV5BMl5BanBnXkFtZTcwNDc3MzM5OQ@@._V1_.jpg" },
+    { titulo: "The Wolverine", categoria: "hugh-jackman", subtipo: "2010", tipo: "Película", fichaTecnicaId: "the-wolverine", poster: "https://image.tmdb.org/t/p/original/8lzmovtARDXnE7kTDOum02i6fXv.jpg" },
+    { titulo: "X-Men: Days of Future Past", categoria: "hugh-jackman", subtipo: "2010", tipo: "Película", fichaTecnicaId: "xmen-days-future-past", poster: "https://i0.wp.com/www.dorkaholics.com/wp-content/uploads/2014/04/9kcs.jpg?fit=692%2C1024&ssl=1" },
+    { titulo: "Chappie", categoria: "hugh-jackman", subtipo: "2010", tipo: "Película", fichaTecnicaId: "chappie-2015", poster: "https://image.tmdb.org/t/p/w500/tWx6PvEnO1xua5SBG0FpQDdm6J3.jpg" },
+    { titulo: "Pan", categoria: "hugh-jackman", subtipo: "2010", tipo: "Película", fichaTecnicaId: "pan-2015", poster: "https://image.tmdb.org/t/p/w500/w8i0mZR7MEL7c3bXSsuYg7VJsew.jpg" },
+    { titulo: "Eddie the Eagle", categoria: "hugh-jackman", subtipo: "2010", tipo: "Película", fichaTecnicaId: "eddie-the-eagle-2016", poster: "https://image.tmdb.org/t/p/w500/hN5rU1Tpr10Qmr9kX366gPKSQRI.jpg" },
+    { titulo: "Logan", categoria: "hugh-jackman", subtipo: "2010", tipo: "Película", fichaTecnicaId: "logan-1", poster: "https://www.originalfilmart.com/cdn/shop/products/Logan_2017_teaser_original_film_art_5000x.webp?v=1677273260" },
+    { titulo: "The Greatest Showman", categoria: "hugh-jackman", subtipo: "2010", tipo: "Película", fichaTecnicaId: "el-gran-showman-2017", poster: "https://image.tmdb.org/t/p/original/kXHTyYMrJwuFGEXg5RXtJOboIpD.jpg" },
+    { titulo: "The Front Runner", categoria: "hugh-jackman", subtipo: "2010", tipo: "Película", fichaTecnicaId: "the-front-runner-2018", poster: "https://image.tmdb.org/t/p/w500/9QKzd31H1bCjMAJ8HoaASWqbHfY.jpg" },
+    { titulo: "Missing Link", categoria: "hugh-jackman", subtipo: "2010", tipo: "Película", fichaTecnicaId: "missing-link-2019", poster: "https://image.tmdb.org/t/p/w500/ArcLUuIKWGp8JxpCMmsGwnq2ZhP.jpg" },
+    { titulo: "Bad Education", categoria: "hugh-jackman", subtipo: "2020", tipo: "Película", fichaTecnicaId: "bad-education-2020", poster: "https://image.tmdb.org/t/p/w500/pUFMvCwiQBNbEgzd8zcbsKLGjWm.jpg" },
+    { titulo: "Reminiscence", categoria: "hugh-jackman", subtipo: "2020", tipo: "Película", fichaTecnicaId: "reminiscence-2021", poster: "https://image.tmdb.org/t/p/w500/zsayQJMu0NkWtI3Nm3XAnA2sIs6.jpg" },
+    { titulo: "Human Resources", categoria: "hugh-jackman", subtipo: "2020", tipo: "Serie", fichaTecnicaId: "human-resources-serie", poster: "https://image.tmdb.org/t/p/w500/l4qa8Xv0kC8ZfAiXCyZcKe8AWNK.jpg" },
+    { titulo: "The Son", categoria: "hugh-jackman", subtipo: "2020", tipo: "Película", fichaTecnicaId: "the-son-2022", poster: "https://image.tmdb.org/t/p/w500/saUwWtBGJRZgeNCPk6lupvO7c8j.jpg" },
+    { titulo: "Koala Man", categoria: "hugh-jackman", subtipo: "2020", tipo: "Serie", fichaTecnicaId: "koala-man-serie", poster: "https://image.tmdb.org/t/p/w500/gFiC5ZQMLGDOulzJUaIcV1H3Oe0.jpg" },
+    { titulo: "Faraway Downs", categoria: "hugh-jackman", subtipo: "2020", tipo: "Serie", fichaTecnicaId: "faraway-downs-serie", poster: "https://image.tmdb.org/t/p/w500/pk26xg01tf6UiVUO04Az428Ihip.jpg" },
+    { titulo: "Deadpool & Wolverine", categoria: "hugh-jackman", subtipo: "2020", tipo: "Película", fichaTecnicaId: "deadpool-wolverine-2024", poster: "https://m.media-amazon.com/images/I/61AwaBKmGXL.jpg" },
+    { titulo: "Song Sung Blue", categoria: "hugh-jackman", subtipo: "2020", tipo: "Película", fichaTecnicaId: "song-sung-blue-2025", poster: "https://image.tmdb.org/t/p/w500/gSo3BSNekItv09kByM4VZzhT8pZ.jpg" },
+    { titulo: "The Sheep Detectives", categoria: "hugh-jackman", subtipo: "2020", tipo: "Película", fichaTecnicaId: "the-sheep-detectives-2026", poster: "https://image.tmdb.org/t/p/w500/rUekRIu5QWubMr8GGLCvfJ8tSVb.jpg" },
+    { titulo: "The Death of Robin Hood", categoria: "hugh-jackman", subtipo: "2020", tipo: "Película", fichaTecnicaId: "the-death-of-robin-hood-2026", poster: "https://image.tmdb.org/t/p/w500/uDxlvgooSHFRZMPll1dLl15WUXp.jpg" },
     { titulo: "Pennyworth", categoria: "emma-corrin", subtipo: "2010", tipo: "Serie", fichaTecnicaId: "pennyworth", poster: "https://image.tmdb.org/t/p/w500/sF14a0UUhdLmDMv5vQ3QudoM31w.jpg" },
     { titulo: "Misbehaviour", categoria: "emma-corrin", subtipo: "2020", tipo: "Película", fichaTecnicaId: "misbehaviour-2020", poster: "https://image.tmdb.org/t/p/w500/1whMBmSZgT6lQTuUooB9fAgOvR9.jpg" },
     { titulo: "The Crown", categoria: "emma-corrin", subtipo: "2020", tipo: "Serie", fichaTecnicaId: "the-crown-serie", poster: "https://image.tmdb.org/t/p/w500/7IbBxgYjpOp0i6BT1GRhrQ5EHBt.jpg" },
@@ -5621,6 +5667,16 @@ const colecciones = [
         peliculas: []
     },
     {
+        id: "hugh-jackman",
+        titulo: "Hugh Jackman",
+        categoria: "actores",
+        poster: "https://image.tmdb.org/t/p/original/kXHTyYMrJwuFGEXg5RXtJOboIpD.jpg",
+        esContenedor: true,
+        etiqueta: "Actor",
+        progresoCategoria: "hugh-jackman",
+        peliculas: []
+    },
+    {
         id: "emma-corrin",
         titulo: "Emma Corrin",
         categoria: "actores",
@@ -9345,6 +9401,7 @@ function abrirColeccion(colId) {
         'emma-stone': '.btn-filtro-stone[data-tipo="2020"]',
         'margaret-qualley': '.btn-filtro-qualley[data-tipo="2020"]',
         'emma-watson': '.btn-filtro-watson[data-tipo="2010"]',
+        'hugh-jackman': '.btn-filtro-jackman[data-tipo="2020"]',
         'emma-corrin': '.btn-filtro-corrin[data-tipo="2020"]',
         'harrison-ford': '.btn-filtro-harrisonford[data-tipo="2020"]',
         'ewan-mcgregor': '.btn-filtro-mcgregor[data-tipo="2020"]',
@@ -9617,6 +9674,7 @@ function renderizarContenido() {
         "emma-stone": "seccion-emma-stone",
         "margaret-qualley": "seccion-margaret-qualley",
         "emma-watson": "seccion-emma-watson",
+        "hugh-jackman": "seccion-hugh-jackman",
         "emma-corrin": "seccion-emma-corrin",
         "harrison-ford": "seccion-harrison-ford",
         "ewan-mcgregor": "seccion-ewan-mcgregor",
@@ -12300,6 +12358,13 @@ if(btnVolverFlorencePugh) {
 const btnVolverMargaretQualley = document.getElementById('btn-volver-margaret-qualley');
 if(btnVolverMargaretQualley) {
     btnVolverMargaretQualley.addEventListener('click', () => {
+        cambiarSeccion(document.getElementById('seccion-actores'));
+    });
+}
+
+const btnVolverHughJackman = document.getElementById('btn-volver-hugh-jackman');
+if(btnVolverHughJackman) {
+    btnVolverHughJackman.addEventListener('click', () => {
         cambiarSeccion(document.getElementById('seccion-actores'));
     });
 }
@@ -16784,6 +16849,18 @@ if (btnVolverFichaHawkeyeSerie) {
     }
 });
 
+["erskineville-kings-1999", "paperback-hero-1999", "oklahoma-1999", "correlli-serie", "the-man-from-snowy-river-serie", "someone-like-you-2001", "swordfish-2001", "kate-and-leopold-2001", "van-helsing-2004", "scoop-2006", "flushed-away-2006", "happy-feet-2006", "the-fountain-2006", "deception-2008", "australia-2008", "snow-flower-and-the-secret-fan-2011", "real-steel-2011", "butter-2012", "rise-of-the-guardians-2012", "chappie-2015", "pan-2015", "eddie-the-eagle-2016", "the-front-runner-2018", "missing-link-2019", "bad-education-2020", "reminiscence-2021", "the-son-2022", "human-resources-serie", "koala-man-serie", "faraway-downs-serie", "song-sung-blue-2025", "the-sheep-detectives-2026", "the-death-of-robin-hood-2026"].forEach(id => {
+    const btn = document.getElementById('btn-volver-ficha-' + id);
+    if (btn) {
+        btn.addEventListener('click', () => {
+            const seccionFicha = document.getElementById('seccion-ficha-' + id);
+            const idOrigen = seccionFicha ? seccionFicha.dataset.origen : '';
+            const seccionOrigen = idOrigen ? document.getElementById(idOrigen) : null;
+            cambiarSeccion(seccionOrigen || document.getElementById('seccion-hugh-jackman'));
+        });
+    }
+});
+
 const btnVolverFichaLegoJurassicWorld = document.getElementById('btn-volver-ficha-lego-jurassic-world');
 
 
@@ -16795,6 +16872,39 @@ const btnVolverFichaLegoJurassicWorld = document.getElementById('btn-volver-fich
 // nueva, mientras el juego ya esté agregado a alguna colección.
 // ==========================================
 const FICHAS_TECNICAS_TITULOS = {
+    "erskineville-kings-1999": "Erskineville Kings",
+    "paperback-hero-1999": "Paperback Hero",
+    "oklahoma-1999": "Oklahoma!",
+    "correlli-serie": "Correlli",
+    "the-man-from-snowy-river-serie": "The Man from Snowy River",
+    "someone-like-you-2001": "Someone Like You",
+    "swordfish-2001": "Swordfish",
+    "kate-and-leopold-2001": "Kate & Leopold",
+    "van-helsing-2004": "Van Helsing",
+    "scoop-2006": "Scoop",
+    "flushed-away-2006": "Flushed Away",
+    "happy-feet-2006": "Happy Feet",
+    "the-fountain-2006": "The Fountain",
+    "deception-2008": "Deception",
+    "australia-2008": "Australia",
+    "snow-flower-and-the-secret-fan-2011": "Snow Flower and the Secret Fan",
+    "real-steel-2011": "Real Steel",
+    "butter-2012": "Butter",
+    "rise-of-the-guardians-2012": "Rise of the Guardians",
+    "chappie-2015": "Chappie",
+    "pan-2015": "Pan",
+    "eddie-the-eagle-2016": "Eddie the Eagle",
+    "the-front-runner-2018": "The Front Runner",
+    "missing-link-2019": "Missing Link",
+    "bad-education-2020": "Bad Education",
+    "reminiscence-2021": "Reminiscence",
+    "the-son-2022": "The Son",
+    "human-resources-serie": "Human Resources",
+    "koala-man-serie": "Koala Man",
+    "faraway-downs-serie": "Faraway Downs",
+    "song-sung-blue-2025": "Song Sung Blue",
+    "the-sheep-detectives-2026": "The Sheep Detectives",
+    "the-death-of-robin-hood-2026": "The Death of Robin Hood",
     "misbehaviour-2020": "Misbehaviour",
     "the-crown-serie": "The Crown",
     "my-policeman-2022": "My Policeman",
@@ -17757,6 +17867,362 @@ function inyectarReparto(seccionFichaId, elenco, director) {
 }
 
 const REPARTO_PELICULAS = {
+    "erskineville-kings-1999": {
+        director: "Alan White",
+        elenco: [
+            { actor: "Marty Denniss", personaje: "Barky" },
+            { actor: "Hugh Jackman", personaje: "Wace" },
+            { actor: "Andrew Wholley", personaje: "Coppa" },
+            { actor: "Aaron Blabey", personaje: "Trunny" },
+            { actor: "Joel Edgerton", personaje: "Wayne" },
+            { actor: "Leah Vandenberg", personaje: "Lanny" }
+        ]
+    },
+    "paperback-hero-1999": {
+        director: "Antony J. Bowman",
+        elenco: [
+            { actor: "Claudia Karvan", personaje: "Ruby Vale" },
+            { actor: "Hugh Jackman", personaje: "Jack Willis" },
+            { actor: "Angie Milliken", personaje: "Ziggy Keane" },
+            { actor: "Andrew S. Gilbert", personaje: "Hamish" },
+            { actor: "Jeanie Drynan", personaje: "Suzie" }
+        ]
+    },
+    "oklahoma-1999": {
+        director: "Trevor Nunn, Chris Hunt",
+        elenco: [
+            { actor: "Hugh Jackman", personaje: "Curly McLain" },
+            { actor: "Josefina Gabrielle", personaje: "Laurey Williams" },
+            { actor: "Shuler Hensley", personaje: "Jud Fry" },
+            { actor: "Peter Polycarpou", personaje: "Ali Hakim" },
+            { actor: "Maureen Lipman", personaje: "tía Eller" },
+            { actor: "Jimmy Johnston", personaje: "Will Parker" },
+            { actor: "Vicki Simon", personaje: "Ado Annie Carnes" }
+        ]
+    },
+    "correlli-serie": {
+        director: "Denise Roberts, Carol Long (creadoras)",
+        elenco: [
+            { actor: "Deborra-Lee Furness", personaje: "Louisa Correlli" },
+            { actor: "Hugh Jackman", personaje: "Kevin Jones" },
+            { actor: "Sue Jones", personaje: "hermana Pat" },
+            { actor: "Richard Piper", personaje: "Sam Montelle" },
+            { actor: "Neil Melville", personaje: "director Jim Sanderson" }
+        ]
+    },
+    "the-man-from-snowy-river-serie": {
+        director: "",
+        elenco: [
+            { actor: "Andrew Clarke", personaje: "Matt McGregor" },
+            { actor: "Brett Climo", personaje: "Colin McGregor" },
+            { actor: "Guy Pearce", personaje: "Rob McGregor" },
+            { actor: "Wendy Hughes", personaje: "Kathleen O'Neil" },
+            { actor: "Hugh Jackman", personaje: "Duncan Jones" }
+        ]
+    },
+    "someone-like-you-2001": {
+        director: "Tony Goldwyn",
+        elenco: [
+            { actor: "Ashley Judd", personaje: "Jane Goodale" },
+            { actor: "Greg Kinnear", personaje: "Ray Brown" },
+            { actor: "Hugh Jackman", personaje: "Eddie Alden" },
+            { actor: "Marisa Tomei", personaje: "Liz" },
+            { actor: "Ellen Barkin", personaje: "Diane Roberts" }
+        ]
+    },
+    "swordfish-2001": {
+        director: "Dominic Sena",
+        elenco: [
+            { actor: "John Travolta", personaje: "Gabriel Shear" },
+            { actor: "Hugh Jackman", personaje: "Stanley Jobson" },
+            { actor: "Halle Berry", personaje: "Ginger" },
+            { actor: "Don Cheadle", personaje: "agente Roberts" },
+            { actor: "Vinnie Jones", personaje: "Marco" },
+            { actor: "Sam Shepard", personaje: "senador Reisman" }
+        ]
+    },
+    "kate-and-leopold-2001": {
+        director: "James Mangold",
+        elenco: [
+            { actor: "Meg Ryan", personaje: "Kate McKay" },
+            { actor: "Hugh Jackman", personaje: "Leopold" },
+            { actor: "Liev Schreiber", personaje: "Stuart Besser" },
+            { actor: "Breckin Meyer", personaje: "Charlie McKay" },
+            { actor: "Natasha Lyonne", personaje: "Darci" },
+            { actor: "Bradley Whitford", personaje: "J.J. Camden" }
+        ]
+    },
+    "van-helsing-2004": {
+        director: "Stephen Sommers",
+        elenco: [
+            { actor: "Hugh Jackman", personaje: "Gabriel Van Helsing" },
+            { actor: "Kate Beckinsale", personaje: "Anna Valerious" },
+            { actor: "Richard Roxburgh", personaje: "conde Drácula" },
+            { actor: "David Wenham", personaje: "Carl" },
+            { actor: "Shuler Hensley", personaje: "monstruo de Frankenstein" },
+            { actor: "Elena Anaya", personaje: "Aleera" }
+        ]
+    },
+    "scoop-2006": {
+        director: "Woody Allen",
+        elenco: [
+            { actor: "Scarlett Johansson", personaje: "Sondra Pransky" },
+            { actor: "Woody Allen", personaje: "Sid Waterman" },
+            { actor: "Hugh Jackman", personaje: "Peter Lyman" },
+            { actor: "Ian McShane", personaje: "Joe Strombel" },
+            { actor: "Charles Dance", personaje: "Sr. Malcolm" },
+            { actor: "Romola Garai", personaje: "Vivian" }
+        ]
+    },
+    "flushed-away-2006": {
+        director: "David Bowers, Sam Fell",
+        elenco: [
+            { actor: "Hugh Jackman", personaje: "Roddy (voz)" },
+            { actor: "Kate Winslet", personaje: "Rita (voz)" },
+            { actor: "Ian McKellen", personaje: "El Sapo (voz)" },
+            { actor: "Jean Reno", personaje: "La Rana (voz)" },
+            { actor: "Bill Nighy", personaje: "Whitey (voz)" },
+            { actor: "Andy Serkis", personaje: "Spike (voz)" }
+        ]
+    },
+    "happy-feet-2006": {
+        director: "George Miller",
+        elenco: [
+            { actor: "Elijah Wood", personaje: "Mumble (voz)" },
+            { actor: "Robin Williams", personaje: "Ramón / Lovelace (voz)" },
+            { actor: "Brittany Murphy", personaje: "Gloria (voz)" },
+            { actor: "Hugh Jackman", personaje: "Memphis (voz)" },
+            { actor: "Nicole Kidman", personaje: "Norma Jean (voz)" },
+            { actor: "Hugo Weaving", personaje: "Noah (voz)" }
+        ]
+    },
+    "the-fountain-2006": {
+        director: "Darren Aronofsky",
+        elenco: [
+            { actor: "Hugh Jackman", personaje: "Tomás / Tommy / Tom Creo" },
+            { actor: "Rachel Weisz", personaje: "Isabel / Izzi" },
+            { actor: "Ellen Burstyn", personaje: "Dra. Lillian Guzetti" },
+            { actor: "Mark Margolis", personaje: "padre Ávila" },
+            { actor: "Stephen McHattie", personaje: "Gran Inquisidor" },
+            { actor: "Cliff Curtis", personaje: "capitán Ariel" }
+        ]
+    },
+    "deception-2008": {
+        director: "Marcel Langenegger",
+        elenco: [
+            { actor: "Ewan McGregor", personaje: "Jonathan McQuarry" },
+            { actor: "Hugh Jackman", personaje: "Wyatt Bose" },
+            { actor: "Michelle Williams", personaje: "S" },
+            { actor: "Natasha Henstridge", personaje: "Simone Wilkinson" },
+            { actor: "Charlotte Rampling", personaje: "Belle de Wall Street" }
+        ]
+    },
+    "australia-2008": {
+        director: "Baz Luhrmann",
+        elenco: [
+            { actor: "Nicole Kidman", personaje: "Lady Sarah Ashley" },
+            { actor: "Hugh Jackman", personaje: "el Arriero" },
+            { actor: "David Wenham", personaje: "Neil Fletcher" },
+            { actor: "Bryan Brown", personaje: "King Carney" },
+            { actor: "David Gulpilil", personaje: "King George" },
+            { actor: "Jack Thompson", personaje: "Kipling Flynn" }
+        ]
+    },
+    "snow-flower-and-the-secret-fan-2011": {
+        director: "Wayne Wang",
+        elenco: [
+            { actor: "Li Bingbing", personaje: "Lily / Nina" },
+            { actor: "Gianna Jun", personaje: "Flor de Nieve / Sophia" },
+            { actor: "Hugh Jackman", personaje: "Arthur" },
+            { actor: "Vivian Wu", personaje: "tía de Sophia" },
+            { actor: "Russell Wong", personaje: "director del banco" }
+        ]
+    },
+    "real-steel-2011": {
+        director: "Shawn Levy",
+        elenco: [
+            { actor: "Hugh Jackman", personaje: "Charlie Kenton" },
+            { actor: "Dakota Goyo", personaje: "Max Kenton" },
+            { actor: "Evangeline Lilly", personaje: "Bailey Tallet" },
+            { actor: "Kevin Durand", personaje: "Ricky" },
+            { actor: "Anthony Mackie", personaje: "Finn" },
+            { actor: "Hope Davis", personaje: "tía Debra" }
+        ]
+    },
+    "butter-2012": {
+        director: "Jim Field Smith",
+        elenco: [
+            { actor: "Jennifer Garner", personaje: "Laura Pickler" },
+            { actor: "Yara Shahidi", personaje: "Destiny" },
+            { actor: "Hugh Jackman", personaje: "Boyd Bolton" },
+            { actor: "Ty Burrell", personaje: "Bob Pickler" },
+            { actor: "Olivia Wilde", personaje: "Brooke" },
+            { actor: "Alicia Silverstone", personaje: "Julie Emmet" }
+        ]
+    },
+    "rise-of-the-guardians-2012": {
+        director: "Peter Ramsey",
+        elenco: [
+            { actor: "Chris Pine", personaje: "Jack Frost (voz)" },
+            { actor: "Alec Baldwin", personaje: "Norte (voz)" },
+            { actor: "Jude Law", personaje: "Pitch (voz)" },
+            { actor: "Isla Fisher", personaje: "Hada de los Dientes (voz)" },
+            { actor: "Hugh Jackman", personaje: "Conejo de Pascua (voz)" },
+            { actor: "Dakota Goyo", personaje: "Jamie (voz)" }
+        ]
+    },
+    "chappie-2015": {
+        director: "Neill Blomkamp",
+        elenco: [
+            { actor: "Sharlto Copley", personaje: "Chappie (voz)" },
+            { actor: "Dev Patel", personaje: "Deon Wilson" },
+            { actor: "Hugh Jackman", personaje: "Vincent Moore" },
+            { actor: "Ninja", personaje: "Ninja" },
+            { actor: "Yo-Landi Visser", personaje: "Yo-Landi" },
+            { actor: "Sigourney Weaver", personaje: "Michelle Bradley" }
+        ]
+    },
+    "pan-2015": {
+        director: "Joe Wright",
+        elenco: [
+            { actor: "Levi Miller", personaje: "Peter" },
+            { actor: "Garrett Hedlund", personaje: "Garfio" },
+            { actor: "Hugh Jackman", personaje: "Barbanegra" },
+            { actor: "Rooney Mara", personaje: "Tigrilla" },
+            { actor: "Adeel Akhtar", personaje: "Smee" },
+            { actor: "Amanda Seyfried", personaje: "Mary" }
+        ]
+    },
+    "eddie-the-eagle-2016": {
+        director: "Dexter Fletcher",
+        elenco: [
+            { actor: "Taron Egerton", personaje: "Eddie Edwards" },
+            { actor: "Hugh Jackman", personaje: "Bronson Peary" },
+            { actor: "Christopher Walken", personaje: "Warren Sharp" },
+            { actor: "Iris Berben", personaje: "Petra" },
+            { actor: "Jo Hartley", personaje: "Janette" },
+            { actor: "Tom Costello", personaje: "Eddie de niño" }
+        ]
+    },
+    "the-front-runner-2018": {
+        director: "Jason Reitman",
+        elenco: [
+            { actor: "Hugh Jackman", personaje: "Gary Hart" },
+            { actor: "Vera Farmiga", personaje: "Lee Hart" },
+            { actor: "J.K. Simmons", personaje: "Bill Dixon" },
+            { actor: "Mark O'Brien", personaje: "Billy Shore" },
+            { actor: "Molly Ephraim", personaje: "Irene Kelly" },
+            { actor: "Alex Karpovsky", personaje: "Mike Stratton" }
+        ]
+    },
+    "missing-link-2019": {
+        director: "Chris Butler",
+        elenco: [
+            { actor: "Hugh Jackman", personaje: "Sir Lionel Frost (voz)" },
+            { actor: "Zach Galifianakis", personaje: "Susan Link (voz)" },
+            { actor: "Zoe Saldaña", personaje: "Adelina Fortnight (voz)" },
+            { actor: "Stephen Fry", personaje: "Lord Piggot-Dunceby (voz)" },
+            { actor: "Timothy Olyphant", personaje: "Willard Stenk (voz)" },
+            { actor: "Emma Thompson", personaje: "anciana yeti (voz)" }
+        ]
+    },
+    "bad-education-2020": {
+        director: "Cory Finley",
+        elenco: [
+            { actor: "Hugh Jackman", personaje: "Frank Tassone" },
+            { actor: "Allison Janney", personaje: "Pam Gluckin" },
+            { actor: "Geraldine Viswanathan", personaje: "Rachel Bhargava" },
+            { actor: "Alex Wolff", personaje: "Nick Fleischman" },
+            { actor: "Rafael Casal", personaje: "Kyle Contreras" },
+            { actor: "Ray Romano", personaje: "Bob Spicer" }
+        ]
+    },
+    "reminiscence-2021": {
+        director: "Lisa Joy",
+        elenco: [
+            { actor: "Hugh Jackman", personaje: "Nick Bannister" },
+            { actor: "Rebecca Ferguson", personaje: "Mae" },
+            { actor: "Thandiwe Newton", personaje: "Watts" },
+            { actor: "Cliff Curtis", personaje: "Cyrus Booth" },
+            { actor: "Marina de Tavira", personaje: "Tamara Sylvan" },
+            { actor: "Daniel Wu", personaje: "Saint Joe" }
+        ]
+    },
+    "the-son-2022": {
+        director: "Florian Zeller",
+        elenco: [
+            { actor: "Hugh Jackman", personaje: "Peter" },
+            { actor: "Zen McGrath", personaje: "Nicholas" },
+            { actor: "Vanessa Kirby", personaje: "Beth" },
+            { actor: "Laura Dern", personaje: "Kate" },
+            { actor: "Anthony Hopkins", personaje: "Anthony" }
+        ]
+    },
+    "human-resources-serie": {
+        director: "Nick Kroll, Andrew Goldberg, Mark Levin, Jennifer Flackett, Kelly Galuska (creadores)",
+        elenco: [
+            { actor: "Aidy Bryant", personaje: "Emmy (voz)" },
+            { actor: "Randall Park", personaje: "Pete (voz)" },
+            { actor: "Keke Palmer", personaje: "Rochelle (voz)" },
+            { actor: "Maya Rudolph", personaje: "Connie (voz)" },
+            { actor: "David Thewlis", personaje: "Lionel (voz)" },
+            { actor: "Hugh Jackman", personaje: "Dante (voz)" }
+        ]
+    },
+    "koala-man-serie": {
+        director: "Michael Cusack (creador)",
+        elenco: [
+            { actor: "Michael Cusack", personaje: "Kevin / Koala Man (voz)" },
+            { actor: "Sarah Snook", personaje: "Vicky (voz)" },
+            { actor: "Demi Lardner", personaje: "Alison (voz)" },
+            { actor: "Hugh Jackman", personaje: "Big Greg (voz)" }
+        ]
+    },
+    "faraway-downs-serie": {
+        director: "Baz Luhrmann",
+        elenco: [
+            { actor: "Nicole Kidman", personaje: "Lady Sarah Ashley" },
+            { actor: "Hugh Jackman", personaje: "el Arriero" },
+            { actor: "David Wenham", personaje: "Neil Fletcher" },
+            { actor: "Bryan Brown", personaje: "King Carney" },
+            { actor: "Jack Thompson", personaje: "Kipling Flynn" },
+            { actor: "David Gulpilil", personaje: "King George" },
+            { actor: "Brandon Walters", personaje: "Nullah" }
+        ]
+    },
+    "song-sung-blue-2025": {
+        director: "Craig Brewer",
+        elenco: [
+            { actor: "Hugh Jackman", personaje: "Mike Sardina" },
+            { actor: "Kate Hudson", personaje: "Claire Sardina" },
+            { actor: "Michael Imperioli", personaje: "Mark Shurilla" },
+            { actor: "Fisher Stevens", personaje: "Dr. Dave Watson" },
+            { actor: "Jim Belushi", personaje: "Tom D'Amato" },
+            { actor: "Ella Anderson", personaje: "Rachel" }
+        ]
+    },
+    "the-sheep-detectives-2026": {
+        director: "Kyle Balda",
+        elenco: [
+            { actor: "Hugh Jackman", personaje: "George Hardy" },
+            { actor: "Nicholas Braun", personaje: "oficial Tim Derry" },
+            { actor: "Nicholas Galitzine", personaje: "Elliot Matthews" },
+            { actor: "Molly Gordon", personaje: "Rebecca Hampstead" },
+            { actor: "Julia Louis-Dreyfus", personaje: "Lily (voz)" },
+            { actor: "Bryan Cranston", personaje: "Sebastian (voz)" },
+            { actor: "Chris O'Dowd", personaje: "Mopple (voz)" }
+        ]
+    },
+    "the-death-of-robin-hood-2026": {
+        director: "Michael Sarnoski",
+        elenco: [
+            { actor: "Hugh Jackman", personaje: "Robin Hood" },
+            { actor: "Jodie Comer", personaje: "hermana Brigid" },
+            { actor: "Bill Skarsgård", personaje: "Little John" },
+            { actor: "Murray Bartlett", personaje: "el Leproso" },
+            { actor: "Noah Jupe", personaje: "Arthur" }
+        ]
+    },
     "misbehaviour-2020": {
         director: "Philippa Lowthorpe",
         elenco: [
@@ -26371,6 +26837,16 @@ botonesFiltroQualley.forEach(boton => {
 });
 inicializarFiltroTipoActor('seccion-margaret-qualley', 'btn-filtro-qualley');
 
+const botonesFiltroJackman = document.querySelectorAll('.btn-filtro-jackman');
+botonesFiltroJackman.forEach(boton => {
+    boton.addEventListener('click', function() {
+        botonesFiltroJackman.forEach(b => b.classList.remove('activo'));
+        this.classList.add('activo');
+        aplicarFiltroTipoYDecadaActor('seccion-hugh-jackman', 'btn-filtro-jackman');
+    });
+});
+inicializarFiltroTipoActor('seccion-hugh-jackman', 'btn-filtro-jackman');
+
 const botonesFiltroCorrin = document.querySelectorAll('.btn-filtro-corrin');
 botonesFiltroCorrin.forEach(boton => {
     boton.addEventListener('click', function() {
@@ -28646,7 +29122,7 @@ const filmografiasGrilla = {
     "katarina ziervogel": ["Echo"],
     "darnell besaw": ["Echo"],
     "ryan reynolds": ["Deadpool y Wolverine", "Green Lantern"],
-    "hugh jackman": ["Deadpool y Wolverine", "The Prestige"],
+    "hugh jackman": ["Deadpool y Wolverine", "The Prestige", "Erskineville Kings", "Paperback Hero", "Oklahoma!", "Correlli", "The Man from Snowy River", "X-Men (2000)", "Someone Like You", "Swordfish", "Kate & Leopold", "X2: X-Men United", "Van Helsing", "X-Men: The Last Stand", "Scoop", "Flushed Away", "Happy Feet", "The Fountain", "Deception", "Australia", "X-Men Origins: Wolverine", "Snow Flower and the Secret Fan", "Real Steel", "Butter", "Rise of the Guardians", "Los miserables", "Movie 43", "Prisoners", "The Wolverine", "X-Men: Days of Future Past", "Chappie", "Pan", "Eddie the Eagle", "Logan", "El gran showman", "The Front Runner", "Missing Link", "Bad Education", "Reminiscence", "Human Resources", "The Son", "Koala Man", "Faraway Downs", "Song Sung Blue", "The Sheep Detectives", "The Death of Robin Hood"],
     "emma corrin": ["Deadpool y Wolverine"],
     "matthew macfadyen": ["Deadpool y Wolverine"],
     "morena baccarin": ["Deadpool y Wolverine"],
