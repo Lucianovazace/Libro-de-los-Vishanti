@@ -1280,20 +1280,20 @@ const listaMedia = [
     { titulo: "The Terminal", categoria: "steven-spielberg", subtipo: "2000", tipo: "Película", poster: "https://image.tmdb.org/t/p/original/pXNomqKcKXAQbuWxehb2N3XFKfn.jpg" },
     { titulo: "War of the Worlds", categoria: "steven-spielberg", subtipo: "2000", tipo: "Película", poster: "https://image.tmdb.org/t/p/original/6Biy7R9LfumYshur3YKhpj56MpB.jpg" },
     { titulo: "Munich", categoria: "steven-spielberg", subtipo: "2000", tipo: "Película", poster: "https://www.originalfilmart.com/cdn/shop/products/Munich_2005_original_film_art_5000x.jpg?v=1551790338" },
-    { titulo: "Indiana Jones y El Reino de La Calavera de Cristal", categoria: "steven-spielberg", subtipo: "2000", tipo: "Película", poster: "https://cdn.europosters.eu/image/1300/3284.jpg" },
+    { titulo: "Indiana Jones y El Reino de La Calavera de Cristal", categoria: "steven-spielberg", subtipo: "2000", tipo: "Película", fichaTecnicaId: "crystal-skull-2008", poster: "https://cdn.europosters.eu/image/1300/3284.jpg" },
     { titulo: "Hook", categoria: "steven-spielberg", subtipo: "1990", tipo: "Película", poster: "https://www.originalfilmart.com/cdn/shop/products/hook_1991_teaser_original_film_art_0f36e6d4-409b-40c9-9004-9caa4873cdb5_5000x.jpg?v=1580369826" },
     { titulo: "Jurassic Park", categoria: "steven-spielberg", subtipo: "1990", tipo: "Película", poster: "https://http2.mlstatic.com/D_NQ_NP_769339-MLA41747833858_052020-O.webp" },
     { titulo: "Schindler's List", categoria: "steven-spielberg", subtipo: "1990", tipo: "Película", poster: "https://image.tmdb.org/t/p/original/sF1U4EUQS8YHUYjNl3pMGNIQyr0.jpg" },
     { titulo: "The Lost World: Jurassic Park", categoria: "steven-spielberg", subtipo: "1990", tipo: "Película", poster: "https://image.tmdb.org/t/p/original/5zmAU31EaoIyKXKE9FJrijY2rSj.jpg" },
     { titulo: "Amistad", categoria: "steven-spielberg", subtipo: "1990", tipo: "Película", poster: "https://m.media-amazon.com/images/M/MV5BNTE4MzJiNmYtNjI5Ny00Y2M0LTg3MzMtMTE4ZDI2MjY5MzRmXkEyXkFqcGc@._V1_.jpg" },
     { titulo: "Saving Private Ryan", categoria: "steven-spielberg", subtipo: "1990", tipo: "Película", poster: "https://image.tmdb.org/t/p/original/uqx37cS8cpHg8U35f9U5IBlrCV3.jpg" },
-    { titulo: "Indiana Jones y Los Cazadores del Arca Perdida", categoria: "steven-spielberg", subtipo: "1980", tipo: "Película", poster: "https://www.vintagemovieposters.co.uk/wp-content/uploads/2020/05/IMG_5479-scaled.jpeg" },
+    { titulo: "Indiana Jones y Los Cazadores del Arca Perdida", categoria: "steven-spielberg", subtipo: "1980", tipo: "Película", fichaTecnicaId: "raiders-of-the-lost-ark-1981", poster: "https://www.vintagemovieposters.co.uk/wp-content/uploads/2020/05/IMG_5479-scaled.jpeg" },
     { titulo: "E.T. the Extra-Terrestrial", categoria: "steven-spielberg", subtipo: "1980", tipo: "Película", poster: "https://image.tmdb.org/t/p/original/uzMlN4rtkNewJ5UDNut8yhUxNxa.jpg" },
     { titulo: "Twilight Zone: The Movie", categoria: "steven-spielberg", subtipo: "1980", tipo: "Película", poster: "https://image.tmdb.org/t/p/original/g8tVnghPYgDniKlznJeAtkzqft5.jpg" },
-    { titulo: "Indiana Jones y El Templo de la Perdición", categoria: "steven-spielberg", subtipo: "1980", tipo: "Película", poster: "https://image.tmdb.org/t/p/original/gOZSOqw5p04SvLDMFQUJR8hz4PN.jpg" },
+    { titulo: "Indiana Jones y El Templo de la Perdición", categoria: "steven-spielberg", subtipo: "1980", tipo: "Película", fichaTecnicaId: "temple-of-doom-1984", poster: "https://image.tmdb.org/t/p/original/gOZSOqw5p04SvLDMFQUJR8hz4PN.jpg" },
     { titulo: "The Color Purple", categoria: "steven-spielberg", subtipo: "1980", tipo: "Película", poster: "https://m.media-amazon.com/images/I/71IhCAcVK-L._AC_UF894,1000_QL80_.jpg" },
     { titulo: "Empire of the Sun", categoria: "steven-spielberg", subtipo: "1980", tipo: "Película", fichaTecnicaId: "empire-of-the-sun-1987", poster: "https://www.originalfilmart.com/cdn/shop/products/empire_of_the_sun_1987_original_film_art_aab1ca68-019d-4182-baaf-b2cb25bc7ef0_5000x.jpg?v=1677881129" },
-    { titulo: "Indiana Jones y La Última Cruzada", categoria: "steven-spielberg", subtipo: "1980", tipo: "Película", poster: "https://www.vintagemovieposters.co.uk/wp-content/uploads/2021/06/IMG_2497-scaled.jpeg" },
+    { titulo: "Indiana Jones y La Última Cruzada", categoria: "steven-spielberg", subtipo: "1980", tipo: "Película", fichaTecnicaId: "indiana-jones-last-crusade-1989", poster: "https://www.vintagemovieposters.co.uk/wp-content/uploads/2021/06/IMG_2497-scaled.jpeg" },
     { titulo: "Always", categoria: "steven-spielberg", subtipo: "1980", tipo: "Película", poster: "https://m.media-amazon.com/images/M/MV5BMTgzNDE0MTYzNF5BMl5BanBnXkFtZTgwMjU4MzkwMzE@._V1_.jpg" },
     { titulo: "Killers of the Flower Moon", categoria: "martin-scorsese", subtipo: "2020", tipo: "Película", poster: "https://image.tmdb.org/t/p/original/vhkmvm2tm4HBec28JET6nBU7b7x.jpg" },
     { titulo: "Shutter Island", categoria: "martin-scorsese", subtipo: "2010", tipo: "Película", poster: "https://image.tmdb.org/t/p/original/nrmXQ0zcZUL8jFLrakWc90IR8z9.jpg" },
@@ -1437,7 +1437,7 @@ const listaMedia = [
     { titulo: "The Nice Guys", categoria: "ryan-gosling", subtipo: "2010", tipo: "Película", fichaTecnicaId: "the-nice-guys-2016", poster: "https://image.tmdb.org/t/p/original/clq4So9spa9cXk3MZy2iMdqkxP2.jpg" },
     { titulo: "La La Land", categoria: "ryan-gosling", subtipo: "2010", tipo: "Película", fichaTecnicaId: "la-la-land-2016", poster: "https://postercity.com.ar/wp-content/uploads/2021/04/La-La-Land-Poster_baja-1.jpg" },
     { titulo: "Song to Song", categoria: "ryan-gosling", subtipo: "2010", tipo: "Película", poster: "https://m.media-amazon.com/images/M/MV5BNzI1MTg0MzEyOF5BMl5BanBnXkFtZTgwNzk4Mjk0MTI@._V1_FMjpg_UX1000_.jpg" },
-    { titulo: "Blade Runner 2049", categoria: "ryan-gosling", subtipo: "2010", tipo: "Película", poster: "https://www.originalfilmart.com/cdn/shop/products/blade_runner_2049_2017_advance_original_film_art_efd5b98a-e898-4999-810d-1a0448114ff4_5000x.jpg?v=1640043899" },
+    { titulo: "Blade Runner 2049", categoria: "ryan-gosling", subtipo: "2010", tipo: "Película", fichaTecnicaId: "blade-runner-2049", poster: "https://www.originalfilmart.com/cdn/shop/products/blade_runner_2049_2017_advance_original_film_art_efd5b98a-e898-4999-810d-1a0448114ff4_5000x.jpg?v=1640043899" },
     { titulo: "First Man", categoria: "ryan-gosling", subtipo: "2010", tipo: "Película", poster: "https://m.media-amazon.com/images/I/71kRmoCnC8L._AC_UF894,1000_QL80_.jpg" },
     { titulo: "Barbie", categoria: "ryan-gosling", subtipo: "2020", tipo: "Película", poster: "https://image.tmdb.org/t/p/original/dekMkQf0kqAmztUca9lX5e5Pjbp.jpg" },
     { titulo: "The Fall Guy", categoria: "ryan-gosling", subtipo: "2020", tipo: "Película", poster: "https://image.tmdb.org/t/p/original/e7olqFmzcIX5c23kX4zSmLPJi8c.jpg" },
@@ -1795,6 +1795,68 @@ const listaMedia = [
     { titulo: "The Circle", categoria: "emma-watson", subtipo: "2010", tipo: "Película", fichaTecnicaId: "the-circle-2017", poster: "https://image.tmdb.org/t/p/w500/kMGlqDzXhFRE0pI8SmQnUoBP4mZ.jpg" },
     { titulo: "Beauty and the Beast", categoria: "emma-watson", subtipo: "2010", tipo: "Película", fichaTecnicaId: "beauty-and-the-beast-2017", poster: "https://image.tmdb.org/t/p/original/ipT5D2WunRYwFq4uqGjUCOHE2Jh.jpg" },
     { titulo: "Little Women", categoria: "emma-watson", subtipo: "2010", tipo: "Película", fichaTecnicaId: "little-women-2019", poster: "https://m.media-amazon.com/images/I/61TK-+geKPL.AC_UF894,1000_QL80.jpg" },
+    { titulo: "A Time for Killing", categoria: "harrison-ford", subtipo: "1960", tipo: "Película", fichaTecnicaId: "a-time-for-killing-1967", poster: "https://image.tmdb.org/t/p/w500/7xIfi6De5aavf1nuHEbcKZ61jkV.jpg" },
+    { titulo: "The Virginian", categoria: "harrison-ford", subtipo: "1960", tipo: "Serie", fichaTecnicaId: "the-virginian-serie", poster: "https://image.tmdb.org/t/p/w500/oAbCE44r6wtmAnfzZI2SxyeaBmW.jpg" },
+    { titulo: "Journey to Shiloh", categoria: "harrison-ford", subtipo: "1960", tipo: "Película", fichaTecnicaId: "journey-to-shiloh-1968", poster: "https://image.tmdb.org/t/p/w500/eiBcYW3ZcwbOSJk3FD2wMC6OQqJ.jpg" },
+    { titulo: "The F.B.I.", categoria: "harrison-ford", subtipo: "1960", tipo: "Serie", fichaTecnicaId: "the-fbi-serie", poster: "https://image.tmdb.org/t/p/w500/6XOflcKgzdQlonMBsNSnJsorXK2.jpg" },
+    { titulo: "Getting Straight", categoria: "harrison-ford", subtipo: "1970", tipo: "Película", fichaTecnicaId: "getting-straight-1970", poster: "https://image.tmdb.org/t/p/w500/qwyyq5lMFWTO1xS2qWI48Be5tdU.jpg" },
+    { titulo: "The Intruders", categoria: "harrison-ford", subtipo: "1970", tipo: "Película", fichaTecnicaId: "the-intruders-1970", poster: "https://image.tmdb.org/t/p/w500/kIHU8qe0ksNkD93E5vqRqVWaoYl.jpg" },
+    { titulo: "Gunsmoke", categoria: "harrison-ford", subtipo: "1970", tipo: "Serie", fichaTecnicaId: "gunsmoke-serie", poster: "https://image.tmdb.org/t/p/w500/kBXPRMiEXv4hqC3yueQxFTVn57L.jpg" },
+    { titulo: "American Graffiti", categoria: "harrison-ford", subtipo: "1970", tipo: "Película", fichaTecnicaId: "american-graffiti-1973", poster: "https://image.tmdb.org/t/p/w500/1tjLivPad2PX8FAzWko7FPIb8d2.jpg" },
+    { titulo: "The Conversation", categoria: "harrison-ford", subtipo: "1970", tipo: "Película", fichaTecnicaId: "the-conversation-1974", poster: "https://image.tmdb.org/t/p/w500/joWmHL4jJXJFqRmfpYQFHVTLWjz.jpg" },
+    { titulo: "Judgment: The Court Martial of Lieutenant William Calley", categoria: "harrison-ford", subtipo: "1970", tipo: "Película", fichaTecnicaId: "court-martial-of-william-calley-1975", poster: "https://image.tmdb.org/t/p/w500/yLdvewwyCu89NLzmSs0pwZC4UXy.jpg" },
+    { titulo: "Dynasty", categoria: "harrison-ford", subtipo: "1970", tipo: "Película", fichaTecnicaId: "dynasty-1976", poster: "https://image.tmdb.org/t/p/w500/7VewrYRtg87jXuKNApiReFMK3Aw.jpg" },
+    { titulo: "The Possessed", categoria: "harrison-ford", subtipo: "1970", tipo: "Película", fichaTecnicaId: "the-possessed-1977", poster: "https://image.tmdb.org/t/p/w500/pUDN2LHziKIASiVvQSgxxNMQIAM.jpg" },
+    { titulo: "Heroes", categoria: "harrison-ford", subtipo: "1970", tipo: "Película", fichaTecnicaId: "heroes-1977", poster: "https://image.tmdb.org/t/p/w500/ixScBPEizfgCM7BogZTpx3jgdVx.jpg" },
+    { titulo: "Star Wars: Episodio IV - Una Nueva Esperanza", categoria: "harrison-ford", subtipo: "1970", tipo: "Película", fichaTecnicaId: "sw-episodio-4", poster: "https://cinemaposters.com.ar/wp-content/uploads/2020/09/Star-Wars-Episodio-IV-Una-Nueva-Esperanza-Cinema-Posters.jpg" },
+    { titulo: "Force 10 from Navarone", categoria: "harrison-ford", subtipo: "1970", tipo: "Película", fichaTecnicaId: "force-10-from-navarone-1978", poster: "https://image.tmdb.org/t/p/w500/3bFRwivCZuXx7fHWt4SpYaiHkNL.jpg" },
+    { titulo: "The Star Wars Holiday Special", categoria: "harrison-ford", subtipo: "1970", tipo: "Película", fichaTecnicaId: "star-wars-holiday-special-1978", poster: "https://image.tmdb.org/t/p/w500/ucJSYbp7OuM4In3pUBsNZNOVwcP.jpg" },
+    { titulo: "Hanover Street", categoria: "harrison-ford", subtipo: "1970", tipo: "Película", fichaTecnicaId: "hanover-street-1979", poster: "https://image.tmdb.org/t/p/w500/v7omq2zlGrWXDfOkLJR0ADqPjac.jpg" },
+    { titulo: "Apocalypse Now", categoria: "harrison-ford", subtipo: "1970", tipo: "Película", fichaTecnicaId: "apocalypse-now-1979", poster: "https://image.tmdb.org/t/p/w500/gQB8Y5RCMkv2zwzFHbUJX3kAhvA.jpg" },
+    { titulo: "The Frisco Kid", categoria: "harrison-ford", subtipo: "1970", tipo: "Película", fichaTecnicaId: "the-frisco-kid-1979", poster: "https://image.tmdb.org/t/p/w500/6BtkIfymw5ajn6z3vS6tf2brwQK.jpg" },
+    { titulo: "Star Wars: Episodio V - El Imperio Contraataca", categoria: "harrison-ford", subtipo: "1980", tipo: "Película", fichaTecnicaId: "sw-episodio-5", poster: "https://cdn.europosters.eu/image/1300/251620.jpg" },
+    { titulo: "Raiders of the Lost Ark", categoria: "harrison-ford", subtipo: "1980", tipo: "Película", fichaTecnicaId: "raiders-of-the-lost-ark-1981", poster: "https://image.tmdb.org/t/p/w500/6vyOkDUnxzJsoJWlX6TwzfxekeJ.jpg" },
+    { titulo: "Blade Runner", categoria: "harrison-ford", subtipo: "1980", tipo: "Película", fichaTecnicaId: "blade-runner-1982", poster: "https://image.tmdb.org/t/p/w500/63N9uy8nd9j7Eog2axPQ8lbr3Wj.jpg" },
+    { titulo: "Star Wars: Episodio VI - El Retorno del Jedi", categoria: "harrison-ford", subtipo: "1980", tipo: "Película", fichaTecnicaId: "sw-episodio-6", poster: "https://static.wikia.nocookie.net/esstarwars/images/b/b2/ReturnOfTheJediPoster1983.jpg/revision/latest?cb=20200623214315" },
+    { titulo: "Indiana Jones and the Temple of Doom", categoria: "harrison-ford", subtipo: "1980", tipo: "Película", fichaTecnicaId: "temple-of-doom-1984", poster: "https://image.tmdb.org/t/p/w500/gpdVNUaa4LhRMLfJOPj1AZdhAZ3.jpg" },
+    { titulo: "Witness", categoria: "harrison-ford", subtipo: "1980", tipo: "Película", fichaTecnicaId: "witness-1985", poster: "https://image.tmdb.org/t/p/w500/kOymD1rChAMykmDVEzJpIh4OYS7.jpg" },
+    { titulo: "The Mosquito Coast", categoria: "harrison-ford", subtipo: "1980", tipo: "Película", fichaTecnicaId: "the-mosquito-coast-1986", poster: "https://image.tmdb.org/t/p/w500/kYYrZVZX9TJ2XVqVlfKQipe5MCU.jpg" },
+    { titulo: "Frantic", categoria: "harrison-ford", subtipo: "1980", tipo: "Película", fichaTecnicaId: "frantic-1988", poster: "https://image.tmdb.org/t/p/w500/nl7pKvq6ES7W28jy6O9TXxg9tc6.jpg" },
+    { titulo: "Working Girl", categoria: "harrison-ford", subtipo: "1980", tipo: "Película", fichaTecnicaId: "working-girl-1988", poster: "https://image.tmdb.org/t/p/w500/nmzW4NJJ5WOMFQijxu7rGro5T2m.jpg" },
+    { titulo: "Indiana Jones and the Last Crusade", categoria: "harrison-ford", subtipo: "1980", tipo: "Película", fichaTecnicaId: "indiana-jones-last-crusade-1989", poster: "https://image.tmdb.org/t/p/w500/sizg1AU8f8JDZX4QIgE4pjUMBvx.jpg" },
+    { titulo: "Presumed Innocent", categoria: "harrison-ford", subtipo: "1990", tipo: "Película", fichaTecnicaId: "presumed-innocent-1990", poster: "https://image.tmdb.org/t/p/w500/dJvqKXQu7UijgwX0FgAOpCCrEch.jpg" },
+    { titulo: "Regarding Henry", categoria: "harrison-ford", subtipo: "1990", tipo: "Película", fichaTecnicaId: "regarding-henry-1991", poster: "https://image.tmdb.org/t/p/w500/v0tMLF2P0RMEzLuh8BySM4wLeFp.jpg" },
+    { titulo: "Patriot Games", categoria: "harrison-ford", subtipo: "1990", tipo: "Película", fichaTecnicaId: "patriot-games-1992", poster: "https://image.tmdb.org/t/p/w500/9IT7gnszrRthduYxCLqaIkM55Un.jpg" },
+    { titulo: "The Fugitive", categoria: "harrison-ford", subtipo: "1990", tipo: "Película", fichaTecnicaId: "the-fugitive-1993", poster: "https://image.tmdb.org/t/p/w500/bMCduuBMo2nK0ix1EfmvIadTSYP.jpg" },
+    { titulo: "Clear and Present Danger", categoria: "harrison-ford", subtipo: "1990", tipo: "Película", fichaTecnicaId: "clear-and-present-danger-1994", poster: "https://image.tmdb.org/t/p/w500/roObvqkyzX6jSCgqlUQT6j65CuT.jpg" },
+    { titulo: "Sabrina", categoria: "harrison-ford", subtipo: "1990", tipo: "Película", fichaTecnicaId: "sabrina-1995", poster: "https://image.tmdb.org/t/p/w500/i8PbLJDPU7vCwwscWD625oHbJy.jpg" },
+    { titulo: "The Devil's Own", categoria: "harrison-ford", subtipo: "1990", tipo: "Película", fichaTecnicaId: "the-devils-own-1997", poster: "https://image.tmdb.org/t/p/w500/3KIPu7H3tST0j4tpqdKpQZUBCQz.jpg" },
+    { titulo: "Air Force One", categoria: "harrison-ford", subtipo: "1990", tipo: "Película", fichaTecnicaId: "air-force-one-1997", poster: "https://image.tmdb.org/t/p/w500/evO1iENjLpUnbwjnt5XK85jRYob.jpg" },
+    { titulo: "Six Days, Seven Nights", categoria: "harrison-ford", subtipo: "1990", tipo: "Película", fichaTecnicaId: "six-days-seven-nights-1998", poster: "https://image.tmdb.org/t/p/w500/fzWrrCzRa16v51TXAUuT6Wendw7.jpg" },
+    { titulo: "Random Hearts", categoria: "harrison-ford", subtipo: "1990", tipo: "Película", fichaTecnicaId: "random-hearts-1999", poster: "https://image.tmdb.org/t/p/w500/mUK2OyHTyxEngf0aRWLWJRVgGqD.jpg" },
+    { titulo: "What Lies Beneath", categoria: "harrison-ford", subtipo: "2000", tipo: "Película", fichaTecnicaId: "what-lies-beneath-2000", poster: "https://image.tmdb.org/t/p/w500/hJPYz6XkMPeUhIHWbP4ZUldKbM0.jpg" },
+    { titulo: "K-19: The Widowmaker", categoria: "harrison-ford", subtipo: "2000", tipo: "Película", fichaTecnicaId: "k19-the-widowmaker-2002", poster: "https://image.tmdb.org/t/p/w500/a1NAR7pQpghrdJNQ1it6WlzFvJG.jpg" },
+    { titulo: "Hollywood Homicide", categoria: "harrison-ford", subtipo: "2000", tipo: "Película", fichaTecnicaId: "hollywood-homicide-2003", poster: "https://image.tmdb.org/t/p/w500/uqiYqOUObIR0EKBGkV51UxFUN5N.jpg" },
+    { titulo: "Firewall", categoria: "harrison-ford", subtipo: "2000", tipo: "Película", fichaTecnicaId: "firewall-2006", poster: "https://image.tmdb.org/t/p/w500/3YSPvnSpj9veUZ3dFq82YOnI9fI.jpg" },
+    { titulo: "Indiana Jones and the Kingdom of the Crystal Skull", categoria: "harrison-ford", subtipo: "2000", tipo: "Película", fichaTecnicaId: "crystal-skull-2008", poster: "https://image.tmdb.org/t/p/w500/sDNKXIXPMMsto37pi23smOBWFMu.jpg" },
+    { titulo: "Crossing Over", categoria: "harrison-ford", subtipo: "2000", tipo: "Película", fichaTecnicaId: "crossing-over-2009", poster: "https://image.tmdb.org/t/p/w500/6A4WdvbWHJoIN4Y9Q5HXG8R1VYV.jpg" },
+    { titulo: "Extraordinary Measures", categoria: "harrison-ford", subtipo: "2010", tipo: "Película", fichaTecnicaId: "extraordinary-measures-2010", poster: "https://image.tmdb.org/t/p/w500/3KoxLZ2yeGSIHgQdE0PUU8Z6J7w.jpg" },
+    { titulo: "Morning Glory", categoria: "harrison-ford", subtipo: "2010", tipo: "Película", fichaTecnicaId: "morning-glory-2010", poster: "https://image.tmdb.org/t/p/w500/uulqDLJL1Yiu3D1cdk56Jqn8YU5.jpg" },
+    { titulo: "Cowboys & Aliens", categoria: "harrison-ford", subtipo: "2010", tipo: "Película", fichaTecnicaId: "cowboys-and-aliens-2011", poster: "https://image.tmdb.org/t/p/w500/5LITQao7qndFFDBMQPoTRU2pDsS.jpg" },
+    { titulo: "42", categoria: "harrison-ford", subtipo: "2010", tipo: "Película", fichaTecnicaId: "42-2013", poster: "https://image.tmdb.org/t/p/w500/npWmmadYcEWKmCHS3prucSVJHjH.jpg" },
+    { titulo: "Paranoia", categoria: "harrison-ford", subtipo: "2010", tipo: "Película", fichaTecnicaId: "paranoia-2013", poster: "https://image.tmdb.org/t/p/w500/isbiljuGztxLlcOvrSw5FkQDGEd.jpg" },
+    { titulo: "Ender's Game", categoria: "harrison-ford", subtipo: "2010", tipo: "Película", fichaTecnicaId: "enders-game-2013", poster: "https://image.tmdb.org/t/p/w500/xtDhTcKfx0RItj9Ywkmwx8cH95M.jpg" },
+    { titulo: "Anchorman 2: The Legend Continues", categoria: "harrison-ford", subtipo: "2010", tipo: "Película", fichaTecnicaId: "anchorman-2-2013", poster: "https://image.tmdb.org/t/p/w500/xXOoaZn4hRBxvs3W4TZ4RkcYC2E.jpg" },
+    { titulo: "The Expendables 3", categoria: "harrison-ford", subtipo: "2010", tipo: "Película", fichaTecnicaId: "the-expendables-3-2014", poster: "https://image.tmdb.org/t/p/w500/2FHRMRhp4q2S3Q6GgXm5TrmxqFU.jpg" },
+    { titulo: "The Age of Adaline", categoria: "harrison-ford", subtipo: "2010", tipo: "Película", fichaTecnicaId: "the-age-of-adaline-2015", poster: "https://image.tmdb.org/t/p/w500/3XFuCS6wBfpSnUQboLd1JtkJqe0.jpg" },
+    { titulo: "Star Wars: Episodio VII - El Despertar de la Fuerza", categoria: "harrison-ford", subtipo: "2010", tipo: "Película", fichaTecnicaId: "sw-episodio-7", poster: "https://lumiere-a.akamaihd.net/v1/images/image_34e17244.jpeg" },
+    { titulo: "Blade Runner 2049", categoria: "harrison-ford", subtipo: "2010", tipo: "Película", fichaTecnicaId: "blade-runner-2049", poster: "https://image.tmdb.org/t/p/original/gajva2L0rPYkEWjzgFlBXCAVBE5.jpg" },
+    { titulo: "The Secret Life of Pets 2", categoria: "harrison-ford", subtipo: "2010", tipo: "Película", fichaTecnicaId: "the-secret-life-of-pets-2-2019", poster: "https://image.tmdb.org/t/p/w500/nYcaCNkB4EgVyvrXxxbklefDrGL.jpg" },
+    { titulo: "The Call of the Wild", categoria: "harrison-ford", subtipo: "2020", tipo: "Película", fichaTecnicaId: "the-call-of-the-wild-2020", poster: "https://image.tmdb.org/t/p/w500/guuuC6YZrk2HTozNmoJ29PUfGxo.jpg" },
+    { titulo: "1923", categoria: "harrison-ford", subtipo: "2020", tipo: "Serie", fichaTecnicaId: "1923-serie", poster: "https://image.tmdb.org/t/p/w500/vNJWr0xh7W5IDzFTnVzWhw6KoJr.jpg" },
+    { titulo: "Shrinking", categoria: "harrison-ford", subtipo: "2020", tipo: "Serie", fichaTecnicaId: "shrinking-serie", poster: "https://image.tmdb.org/t/p/w500/waeJ87shaluH07UF3iFp4dWp7aY.jpg" },
+    { titulo: "Indiana Jones and the Dial of Destiny", categoria: "harrison-ford", subtipo: "2020", tipo: "Película", fichaTecnicaId: "indiana-jones-dial-of-destiny-2023", poster: "https://image.tmdb.org/t/p/w500/lsI9PwoKorWFYBaIG1QOCKtFlKH.jpg" },
+    { titulo: "Captain America: Brave New World", categoria: "harrison-ford", subtipo: "2020", tipo: "Película", fichaTecnicaId: "captain-america-brave-new-world", poster: "https://i.pinimg.com/736x/19/85/1d/19851d768bfcc73a6942ae30c69f03a8.jpg" },
     { titulo: "Velvet Goldmine", categoria: "ewan-mcgregor", subtipo: "1990", tipo: "Película", fichaTecnicaId: "velvet-goldmine-1998", poster: "https://image.tmdb.org/t/p/w500/4EJkObEJFvXCuoVqOP7XBXGqdQ1.jpg" },
     { titulo: "Star Wars: Episodio I - La Amenaza Fantasma", categoria: "ewan-mcgregor", subtipo: "1990", tipo: "Película", fichaTecnicaId: "sw-episodio-1", poster: "https://postercity.com.ar/wp-content/uploads/2017/08/Episode1.jpg" },
     { titulo: "Moulin Rouge!", categoria: "ewan-mcgregor", subtipo: "2000", tipo: "Película", fichaTecnicaId: "moulin-rouge-2001", poster: "https://image.tmdb.org/t/p/original/ugPzOWtGVHLeHkiJLlN19hLM9yK.jpg" },
@@ -5568,6 +5630,16 @@ const colecciones = [
         peliculas: []
     },
     {
+        id: "harrison-ford",
+        titulo: "Harrison Ford",
+        categoria: "actores",
+        poster: "https://image.tmdb.org/t/p/w500/6vyOkDUnxzJsoJWlX6TwzfxekeJ.jpg",
+        esContenedor: true,
+        etiqueta: "Actor",
+        progresoCategoria: "harrison-ford",
+        peliculas: []
+    },
+    {
         id: "jenna-ortega",
         titulo: "Jenna Ortega",
         categoria: "actores",
@@ -6125,11 +6197,11 @@ const colecciones = [
         poster: "https://i.pinimg.com/564x/48/53/c3/4853c31098c1fc686c415080b4b761a3.jpg",
         etiqueta: "Saga",
         peliculas: [
-            { titulo: "Indiana Jones y Los Cazadores del Arca Perdida", poster: "https://www.vintagemovieposters.co.uk/wp-content/uploads/2020/05/IMG_5479-scaled.jpeg" },
-            { titulo: "Indiana Jones y El Templo de la Perdición", poster: "https://image.tmdb.org/t/p/original/gOZSOqw5p04SvLDMFQUJR8hz4PN.jpg" },
-            { titulo: "Indiana Jones y La Última Cruzada", poster: "https://www.vintagemovieposters.co.uk/wp-content/uploads/2021/06/IMG_2497-scaled.jpeg" },
-            { titulo: "Indiana Jones y El Reino de La Calavera de Cristal", poster: "https://cdn.europosters.eu/image/1300/3284.jpg" },
-            { titulo: "Indiana Jones y El Dial del Destino", poster: "https://www.vintagemovieposters.co.uk/wp-content/uploads/2023/07/IMG_2766-scaled.jpeg" }
+            { titulo: "Indiana Jones y Los Cazadores del Arca Perdida", fichaTecnicaId: "raiders-of-the-lost-ark-1981", poster: "https://www.vintagemovieposters.co.uk/wp-content/uploads/2020/05/IMG_5479-scaled.jpeg" },
+            { titulo: "Indiana Jones y El Templo de la Perdición", fichaTecnicaId: "temple-of-doom-1984", poster: "https://image.tmdb.org/t/p/original/gOZSOqw5p04SvLDMFQUJR8hz4PN.jpg" },
+            { titulo: "Indiana Jones y La Última Cruzada", fichaTecnicaId: "indiana-jones-last-crusade-1989", poster: "https://www.vintagemovieposters.co.uk/wp-content/uploads/2021/06/IMG_2497-scaled.jpeg" },
+            { titulo: "Indiana Jones y El Reino de La Calavera de Cristal", fichaTecnicaId: "crystal-skull-2008", poster: "https://cdn.europosters.eu/image/1300/3284.jpg" },
+            { titulo: "Indiana Jones y El Dial del Destino", fichaTecnicaId: "indiana-jones-dial-of-destiny-2023", poster: "https://www.vintagemovieposters.co.uk/wp-content/uploads/2023/07/IMG_2766-scaled.jpeg" }
         ]
     },
     {
@@ -9252,6 +9324,7 @@ function abrirColeccion(colId) {
         'emma-stone': '.btn-filtro-stone[data-tipo="2020"]',
         'margaret-qualley': '.btn-filtro-qualley[data-tipo="2020"]',
         'emma-watson': '.btn-filtro-watson[data-tipo="2010"]',
+        'harrison-ford': '.btn-filtro-harrisonford[data-tipo="2020"]',
         'ewan-mcgregor': '.btn-filtro-mcgregor[data-tipo="2020"]',
         'jenna-ortega': '.btn-filtro-ortega[data-tipo="2020"]',
         'michael-fassbender': '.btn-filtro-fassbender[data-tipo="2020"]',
@@ -9522,6 +9595,7 @@ function renderizarContenido() {
         "emma-stone": "seccion-emma-stone",
         "margaret-qualley": "seccion-margaret-qualley",
         "emma-watson": "seccion-emma-watson",
+        "harrison-ford": "seccion-harrison-ford",
         "ewan-mcgregor": "seccion-ewan-mcgregor",
         "jenna-ortega": "seccion-jenna-ortega",
         "michael-fassbender": "seccion-michael-fassbender",
@@ -10885,6 +10959,11 @@ botonesFiltroBiblioteca.forEach(boton => {
 // idFicha -> títulos alternativos separados por "|". Para sumar uno nuevo, agregá una línea.
 // ==========================================
 const TITULOS_ES_BUSQUEDA = {
+    "raiders-of-the-lost-ark-1981": "Indiana Jones y Los Cazadores del Arca Perdida",
+    "temple-of-doom-1984": "Indiana Jones y El Templo de la Perdición",
+    "indiana-jones-last-crusade-1989": "Indiana Jones y La Última Cruzada",
+    "crystal-skull-2008": "Indiana Jones y El Reino de La Calavera de Cristal",
+    "indiana-jones-dial-of-destiny-2023": "Indiana Jones y El Dial del Destino",
     "hp-piedra-filosofal-2001": "Harry Potter y La Piedra Filosofal",
     "hp-camara-secreta-2002": "Harry Potter y La Cámara Secreta",
     "hp-prisionero-azkaban-2004": "Harry Potter y El Prisionero de Azkaban",
@@ -12201,6 +12280,13 @@ if(btnVolverMargaretQualley) {
 const btnVolverEmmaWatson = document.getElementById('btn-volver-emma-watson');
 if(btnVolverEmmaWatson) {
     btnVolverEmmaWatson.addEventListener('click', () => {
+        cambiarSeccion(document.getElementById('seccion-actores'));
+    });
+}
+
+const btnVolverHarrisonFord = document.getElementById('btn-volver-harrison-ford');
+if(btnVolverHarrisonFord) {
+    btnVolverHarrisonFord.addEventListener('click', () => {
         cambiarSeccion(document.getElementById('seccion-actores'));
     });
 }
@@ -16640,6 +16726,18 @@ if (btnVolverFichaHawkeyeSerie) {
     }
 });
 
+["a-time-for-killing-1967", "journey-to-shiloh-1968", "the-virginian-serie", "the-fbi-serie", "getting-straight-1970", "the-intruders-1970", "gunsmoke-serie", "american-graffiti-1973", "the-conversation-1974", "court-martial-of-william-calley-1975", "dynasty-1976", "the-possessed-1977", "heroes-1977", "force-10-from-navarone-1978", "star-wars-holiday-special-1978", "hanover-street-1979", "apocalypse-now-1979", "the-frisco-kid-1979", "raiders-of-the-lost-ark-1981", "blade-runner-1982", "temple-of-doom-1984", "witness-1985", "the-mosquito-coast-1986", "frantic-1988", "working-girl-1988", "indiana-jones-last-crusade-1989", "presumed-innocent-1990", "regarding-henry-1991", "patriot-games-1992", "the-fugitive-1993", "clear-and-present-danger-1994", "sabrina-1995", "the-devils-own-1997", "air-force-one-1997", "six-days-seven-nights-1998", "random-hearts-1999", "what-lies-beneath-2000", "k19-the-widowmaker-2002", "hollywood-homicide-2003", "firewall-2006", "crystal-skull-2008", "crossing-over-2009", "extraordinary-measures-2010", "morning-glory-2010", "cowboys-and-aliens-2011", "42-2013", "paranoia-2013", "enders-game-2013", "anchorman-2-2013", "the-expendables-3-2014", "the-age-of-adaline-2015", "the-secret-life-of-pets-2-2019", "the-call-of-the-wild-2020", "1923-serie", "shrinking-serie", "indiana-jones-dial-of-destiny-2023"].forEach(id => {
+    const btn = document.getElementById('btn-volver-ficha-' + id);
+    if (btn) {
+        btn.addEventListener('click', () => {
+            const seccionFicha = document.getElementById('seccion-ficha-' + id);
+            const idOrigen = seccionFicha ? seccionFicha.dataset.origen : '';
+            const seccionOrigen = idOrigen ? document.getElementById(idOrigen) : null;
+            cambiarSeccion(seccionOrigen || document.getElementById('seccion-harrison-ford'));
+        });
+    }
+});
+
 const btnVolverFichaLegoJurassicWorld = document.getElementById('btn-volver-ficha-lego-jurassic-world');
 
 
@@ -16651,6 +16749,62 @@ const btnVolverFichaLegoJurassicWorld = document.getElementById('btn-volver-fich
 // nueva, mientras el juego ya esté agregado a alguna colección.
 // ==========================================
 const FICHAS_TECNICAS_TITULOS = {
+    "a-time-for-killing-1967": "A Time for Killing",
+    "journey-to-shiloh-1968": "Journey to Shiloh",
+    "the-virginian-serie": "The Virginian",
+    "the-fbi-serie": "The F.B.I.",
+    "getting-straight-1970": "Getting Straight",
+    "the-intruders-1970": "The Intruders",
+    "gunsmoke-serie": "Gunsmoke",
+    "american-graffiti-1973": "American Graffiti",
+    "the-conversation-1974": "The Conversation",
+    "court-martial-of-william-calley-1975": "Judgment: The Court Martial of Lieutenant William Calley",
+    "dynasty-1976": "Dynasty",
+    "the-possessed-1977": "The Possessed",
+    "heroes-1977": "Heroes",
+    "force-10-from-navarone-1978": "Force 10 from Navarone",
+    "star-wars-holiday-special-1978": "The Star Wars Holiday Special",
+    "hanover-street-1979": "Hanover Street",
+    "apocalypse-now-1979": "Apocalypse Now",
+    "the-frisco-kid-1979": "The Frisco Kid",
+    "raiders-of-the-lost-ark-1981": "Raiders of the Lost Ark",
+    "blade-runner-1982": "Blade Runner",
+    "temple-of-doom-1984": "Indiana Jones and the Temple of Doom",
+    "witness-1985": "Witness",
+    "the-mosquito-coast-1986": "The Mosquito Coast",
+    "frantic-1988": "Frantic",
+    "working-girl-1988": "Working Girl",
+    "indiana-jones-last-crusade-1989": "Indiana Jones and the Last Crusade",
+    "presumed-innocent-1990": "Presumed Innocent",
+    "regarding-henry-1991": "Regarding Henry",
+    "patriot-games-1992": "Patriot Games",
+    "the-fugitive-1993": "The Fugitive",
+    "clear-and-present-danger-1994": "Clear and Present Danger",
+    "sabrina-1995": "Sabrina",
+    "the-devils-own-1997": "The Devil's Own",
+    "air-force-one-1997": "Air Force One",
+    "six-days-seven-nights-1998": "Six Days, Seven Nights",
+    "random-hearts-1999": "Random Hearts",
+    "what-lies-beneath-2000": "What Lies Beneath",
+    "k19-the-widowmaker-2002": "K-19: The Widowmaker",
+    "hollywood-homicide-2003": "Hollywood Homicide",
+    "firewall-2006": "Firewall",
+    "crystal-skull-2008": "Indiana Jones and the Kingdom of the Crystal Skull",
+    "crossing-over-2009": "Crossing Over",
+    "extraordinary-measures-2010": "Extraordinary Measures",
+    "morning-glory-2010": "Morning Glory",
+    "cowboys-and-aliens-2011": "Cowboys & Aliens",
+    "42-2013": "42",
+    "paranoia-2013": "Paranoia",
+    "enders-game-2013": "Ender's Game",
+    "anchorman-2-2013": "Anchorman 2: The Legend Continues",
+    "the-expendables-3-2014": "The Expendables 3",
+    "the-age-of-adaline-2015": "The Age of Adaline",
+    "the-secret-life-of-pets-2-2019": "The Secret Life of Pets 2",
+    "the-call-of-the-wild-2020": "The Call of the Wild",
+    "1923-serie": "1923",
+    "shrinking-serie": "Shrinking",
+    "indiana-jones-dial-of-destiny-2023": "Indiana Jones and the Dial of Destiny",
     "hp-piedra-filosofal-2001": "Harry Potter and the Sorcerer's Stone",
     "hp-camara-secreta-2002": "Harry Potter and the Chamber of Secrets",
     "hp-prisionero-azkaban-2004": "Harry Potter and the Prisoner of Azkaban",
@@ -17548,6 +17702,604 @@ function inyectarReparto(seccionFichaId, elenco, director) {
 }
 
 const REPARTO_PELICULAS = {
+    "a-time-for-killing-1967": {
+        director: "Phil Karlson, Roger Corman",
+        elenco: [
+            { actor: "Glenn Ford", personaje: "Tom Wolcott" },
+            { actor: "George Hamilton", personaje: "Capitán Dorrit Bentley" },
+            { actor: "Inger Stevens", personaje: "Emily Biddle" },
+            { actor: "Paul Petersen", personaje: "Blue Lake" },
+            { actor: "Harrison Ford", personaje: "Teniente Shaffer" }
+        ]
+    },
+    "journey-to-shiloh-1968": {
+        director: "William Hale",
+        elenco: [
+            { actor: "James Caan", personaje: "Buck Burnett" },
+            { actor: "Michael Sarrazin", personaje: "Miller Nalls" },
+            { actor: "Brenda Scott", personaje: "Gabrielle DuPrey" },
+            { actor: "Don Stroud", personaje: "Todo McLean" },
+            { actor: "Jan-Michael Vincent", personaje: "Little Bit Lucket" },
+            { actor: "Harrison Ford", personaje: "Willie Bill Bearden" }
+        ]
+    },
+    "the-virginian-serie": {
+        director: "",
+        elenco: [
+            { actor: "James Drury", personaje: "The Virginian" },
+            { actor: "Doug McClure", personaje: "Trampas" },
+            { actor: "Lee J. Cobb", personaje: "Juez Henry Garth" },
+            { actor: "Harrison Ford", personaje: "Young Rancher / Cullen Tindall (invitado)" }
+        ]
+    },
+    "the-fbi-serie": {
+        director: "",
+        elenco: [
+            { actor: "Efrem Zimbalist Jr.", personaje: "Lewis Erskine" },
+            { actor: "Philip Abbott", personaje: "Arthur Ward" },
+            { actor: "William Reynolds", personaje: "Tom Colby" },
+            { actor: "Harrison Ford", personaje: "Everett Giles / Glen Reverson (invitado)" }
+        ]
+    },
+    "getting-straight-1970": {
+        director: "Richard Rush",
+        elenco: [
+            { actor: "Elliott Gould", personaje: "Harry Bailey" },
+            { actor: "Candice Bergen", personaje: "Jan" },
+            { actor: "Robert F. Lyons", personaje: "Nick" },
+            { actor: "Jeff Corey", personaje: "Dr. Willhunt" },
+            { actor: "Max Julien", personaje: "Ellis" },
+            { actor: "Harrison Ford", personaje: "Jake" }
+        ]
+    },
+    "the-intruders-1970": {
+        director: "William A. Graham",
+        elenco: [
+            { actor: "Don Murray", personaje: "Sam Garrison" },
+            { actor: "Anne Francis", personaje: "Leora Garrison" },
+            { actor: "Edmond O'Brien", personaje: "Coronel William Bodeen" },
+            { actor: "John Saxon", personaje: "Billy Pye" },
+            { actor: "Gene Evans", personaje: "Cole Younger" },
+            { actor: "Harrison Ford", personaje: "Carl" }
+        ]
+    },
+    "gunsmoke-serie": {
+        director: "John Meston (creador)",
+        elenco: [
+            { actor: "James Arness", personaje: "Marshal Matt Dillon" },
+            { actor: "Amanda Blake", personaje: "Kitty" },
+            { actor: "Milburn Stone", personaje: "Doc" },
+            { actor: "Ken Curtis", personaje: "Festus" },
+            { actor: "Harrison Ford", personaje: "Hobey / Print (invitado)" }
+        ]
+    },
+    "american-graffiti-1973": {
+        director: "George Lucas",
+        elenco: [
+            { actor: "Richard Dreyfuss", personaje: "Curt Henderson" },
+            { actor: "Ron Howard", personaje: "Steve Bolander" },
+            { actor: "Paul Le Mat", personaje: "John Milner" },
+            { actor: "Charles Martin Smith", personaje: "Terry" },
+            { actor: "Cindy Williams", personaje: "Laurie" },
+            { actor: "Candy Clark", personaje: "Debbie" },
+            { actor: "Harrison Ford", personaje: "Bob Falfa" }
+        ]
+    },
+    "the-conversation-1974": {
+        director: "Francis Ford Coppola",
+        elenco: [
+            { actor: "Gene Hackman", personaje: "Harry Caul" },
+            { actor: "John Cazale", personaje: "Stan" },
+            { actor: "Allen Garfield", personaje: "Bernie Moran" },
+            { actor: "Frederic Forrest", personaje: "Mark" },
+            { actor: "Cindy Williams", personaje: "Ann" },
+            { actor: "Harrison Ford", personaje: "Martin Stett" }
+        ]
+    },
+    "court-martial-of-william-calley-1975": {
+        director: "Stanley Kramer, Lee Bernhardi",
+        elenco: [
+            { actor: "Tony Musante", personaje: "Teniente William Calley" },
+            { actor: "Richard Basehart", personaje: "George Latimer" },
+            { actor: "Bo Hopkins", personaje: "Fiscal" },
+            { actor: "Linda Haynes", personaje: "Novia de Calley" },
+            { actor: "Harrison Ford", personaje: "Frank Crowder" }
+        ]
+    },
+    "dynasty-1976": {
+        director: "Lee Philips",
+        elenco: [
+            { actor: "Sarah Miles", personaje: "Jennifer Blackwood" },
+            { actor: "Stacy Keach", personaje: "Matt Blackwood" },
+            { actor: "Harris Yulin", personaje: "John Blackwood" },
+            { actor: "Harrison Ford", personaje: "Mark Blackwood" },
+            { actor: "Amy Irving", personaje: "Amanda Blackwood" }
+        ]
+    },
+    "the-possessed-1977": {
+        director: "Jerry Thorpe",
+        elenco: [
+            { actor: "James Farentino", personaje: "Kevin Leahy" },
+            { actor: "Joan Hackett", personaje: "Louise Gelson" },
+            { actor: "Claudette Nevins", personaje: "Ellen Sumner" },
+            { actor: "Eugene Roche", personaje: "Sargento Taplinger" },
+            { actor: "Ann Dusenberry", personaje: "Weezie Sumner" },
+            { actor: "Harrison Ford", personaje: "Paul Winjam" }
+        ]
+    },
+    "heroes-1977": {
+        director: "Jeremy Kagan",
+        elenco: [
+            { actor: "Henry Winkler", personaje: "Jack Dunne" },
+            { actor: "Sally Field", personaje: "Carol Bell" },
+            { actor: "Harrison Ford", personaje: "Ken Boyd" },
+            { actor: "Val Avery", personaje: "Mel" }
+        ]
+    },
+    "force-10-from-navarone-1978": {
+        director: "Guy Hamilton",
+        elenco: [
+            { actor: "Robert Shaw", personaje: "Mallory" },
+            { actor: "Harrison Ford", personaje: "Teniente Coronel Barnsby" },
+            { actor: "Edward Fox", personaje: "Miller" },
+            { actor: "Barbara Bach", personaje: "Maritza" },
+            { actor: "Franco Nero", personaje: "Lescovar" },
+            { actor: "Carl Weathers", personaje: "Weaver" },
+            { actor: "Richard Kiel", personaje: "Drazak" }
+        ]
+    },
+    "star-wars-holiday-special-1978": {
+        director: "Steve Binder",
+        elenco: [
+            { actor: "Mark Hamill", personaje: "Luke Skywalker" },
+            { actor: "Harrison Ford", personaje: "Han Solo" },
+            { actor: "Carrie Fisher", personaje: "Princesa Leia" },
+            { actor: "Anthony Daniels", personaje: "C-3PO" },
+            { actor: "Peter Mayhew", personaje: "Chewbacca" },
+            { actor: "Bea Arthur", personaje: "Ackmena" }
+        ]
+    },
+    "hanover-street-1979": {
+        director: "Peter Hyams",
+        elenco: [
+            { actor: "Harrison Ford", personaje: "David Halloran" },
+            { actor: "Lesley-Anne Down", personaje: "Margaret Sellinger" },
+            { actor: "Christopher Plummer", personaje: "Paul Sellinger" },
+            { actor: "Alec McCowen", personaje: "Mayor Trumbo" }
+        ]
+    },
+    "apocalypse-now-1979": {
+        director: "Francis Ford Coppola",
+        elenco: [
+            { actor: "Martin Sheen", personaje: "Capitán Willard" },
+            { actor: "Marlon Brando", personaje: "Coronel Kurtz" },
+            { actor: "Robert Duvall", personaje: "Teniente Coronel Kilgore" },
+            { actor: "Frederic Forrest", personaje: "Chef" },
+            { actor: "Laurence Fishburne", personaje: "Clean" },
+            { actor: "Dennis Hopper", personaje: "Fotoperiodista" },
+            { actor: "Harrison Ford", personaje: "Coronel Lucas" }
+        ]
+    },
+    "the-frisco-kid-1979": {
+        director: "Robert Aldrich",
+        elenco: [
+            { actor: "Gene Wilder", personaje: "Avram" },
+            { actor: "Harrison Ford", personaje: "Tommy" },
+            { actor: "Ramon Bieri", personaje: "Mr. Jones" },
+            { actor: "Val Bisoglio", personaje: "Jefe Nube Gris" },
+            { actor: "Penny Peyser", personaje: "Rosalie" }
+        ]
+    },
+    "raiders-of-the-lost-ark-1981": {
+        director: "Steven Spielberg",
+        elenco: [
+            { actor: "Harrison Ford", personaje: "Indiana Jones" },
+            { actor: "Karen Allen", personaje: "Marion Ravenwood" },
+            { actor: "Paul Freeman", personaje: "René Belloq" },
+            { actor: "John Rhys-Davies", personaje: "Sallah" },
+            { actor: "Ronald Lacey", personaje: "Toht" },
+            { actor: "Denholm Elliott", personaje: "Marcus Brody" }
+        ]
+    },
+    "blade-runner-1982": {
+        director: "Ridley Scott",
+        elenco: [
+            { actor: "Harrison Ford", personaje: "Rick Deckard" },
+            { actor: "Rutger Hauer", personaje: "Roy Batty" },
+            { actor: "Sean Young", personaje: "Rachael" },
+            { actor: "Edward James Olmos", personaje: "Gaff" },
+            { actor: "Daryl Hannah", personaje: "Pris" },
+            { actor: "M. Emmet Walsh", personaje: "Bryant" }
+        ]
+    },
+    "temple-of-doom-1984": {
+        director: "Steven Spielberg",
+        elenco: [
+            { actor: "Harrison Ford", personaje: "Indiana Jones" },
+            { actor: "Kate Capshaw", personaje: "Willie Scott" },
+            { actor: "Ke Huy Quan", personaje: "Short Round" },
+            { actor: "Amrish Puri", personaje: "Mola Ram" },
+            { actor: "Roshan Seth", personaje: "Chattar Lal" }
+        ]
+    },
+    "witness-1985": {
+        director: "Peter Weir",
+        elenco: [
+            { actor: "Harrison Ford", personaje: "John Book" },
+            { actor: "Kelly McGillis", personaje: "Rachel" },
+            { actor: "Lukas Haas", personaje: "Samuel" },
+            { actor: "Josef Sommer", personaje: "Schaeffer" },
+            { actor: "Danny Glover", personaje: "McFee" },
+            { actor: "Alexander Godunov", personaje: "Daniel" }
+        ]
+    },
+    "the-mosquito-coast-1986": {
+        director: "Peter Weir",
+        elenco: [
+            { actor: "Harrison Ford", personaje: "Allie Fox" },
+            { actor: "Helen Mirren", personaje: "Madre" },
+            { actor: "River Phoenix", personaje: "Charlie Fox" },
+            { actor: "Jadrien Steele", personaje: "Jerry Fox" },
+            { actor: "Andre Gregory", personaje: "Reverendo Spellgood" }
+        ]
+    },
+    "frantic-1988": {
+        director: "Roman Polanski",
+        elenco: [
+            { actor: "Harrison Ford", personaje: "Richard Walker" },
+            { actor: "Emmanuelle Seigner", personaje: "Michelle" },
+            { actor: "Betty Buckley", personaje: "Sondra Walker" },
+            { actor: "John Mahoney", personaje: "Williams" },
+            { actor: "Dominique Pinon", personaje: "Borracho" }
+        ]
+    },
+    "working-girl-1988": {
+        director: "Mike Nichols",
+        elenco: [
+            { actor: "Melanie Griffith", personaje: "Tess McGill" },
+            { actor: "Harrison Ford", personaje: "Jack Trainer" },
+            { actor: "Sigourney Weaver", personaje: "Katharine Parker" },
+            { actor: "Alec Baldwin", personaje: "Mick" },
+            { actor: "Joan Cusack", personaje: "Cyn" }
+        ]
+    },
+    "indiana-jones-last-crusade-1989": {
+        director: "Steven Spielberg",
+        elenco: [
+            { actor: "Harrison Ford", personaje: "Indiana Jones" },
+            { actor: "Sean Connery", personaje: "Henry Jones" },
+            { actor: "Denholm Elliott", personaje: "Marcus Brody" },
+            { actor: "Alison Doody", personaje: "Elsa" },
+            { actor: "John Rhys-Davies", personaje: "Sallah" },
+            { actor: "Julian Glover", personaje: "Walter Donovan" },
+            { actor: "River Phoenix", personaje: "Indy joven" }
+        ]
+    },
+    "presumed-innocent-1990": {
+        director: "Alan J. Pakula",
+        elenco: [
+            { actor: "Harrison Ford", personaje: "Rusty Sabich" },
+            { actor: "Brian Dennehy", personaje: "Raymond Horgan" },
+            { actor: "Raúl Juliá", personaje: "Sandy Stern" },
+            { actor: "Bonnie Bedelia", personaje: "Barbara Sabich" },
+            { actor: "Greta Scacchi", personaje: "Carolyn Polhemus" },
+            { actor: "Paul Winfield", personaje: "Juez Lyttle" }
+        ]
+    },
+    "regarding-henry-1991": {
+        director: "Mike Nichols",
+        elenco: [
+            { actor: "Harrison Ford", personaje: "Henry Turner" },
+            { actor: "Annette Bening", personaje: "Sarah Turner" },
+            { actor: "Bill Nunn", personaje: "Bradley" },
+            { actor: "Kamian Allen", personaje: "Rachel Turner" },
+            { actor: "Donald Moffat", personaje: "Charlie" }
+        ]
+    },
+    "patriot-games-1992": {
+        director: "Phillip Noyce",
+        elenco: [
+            { actor: "Harrison Ford", personaje: "Jack Ryan" },
+            { actor: "Anne Archer", personaje: "Cathy Ryan" },
+            { actor: "Thora Birch", personaje: "Sally Ryan" },
+            { actor: "Sean Bean", personaje: "Sean Miller" },
+            { actor: "Patrick Bergin", personaje: "Kevin O'Donnell" },
+            { actor: "Samuel L. Jackson", personaje: "Robby Jackson" }
+        ]
+    },
+    "the-fugitive-1993": {
+        director: "Andrew Davis",
+        elenco: [
+            { actor: "Harrison Ford", personaje: "Richard Kimble" },
+            { actor: "Tommy Lee Jones", personaje: "Samuel Gerard" },
+            { actor: "Joe Pantoliano", personaje: "Cosmo Renfro" },
+            { actor: "Jeroen Krabbé", personaje: "Charles Nichols" },
+            { actor: "Sela Ward", personaje: "Helen Kimble" },
+            { actor: "Julianne Moore", personaje: "Dra. Anne Eastman" }
+        ]
+    },
+    "clear-and-present-danger-1994": {
+        director: "Phillip Noyce",
+        elenco: [
+            { actor: "Harrison Ford", personaje: "Jack Ryan" },
+            { actor: "Willem Dafoe", personaje: "John Clark" },
+            { actor: "Anne Archer", personaje: "Cathy Ryan" },
+            { actor: "Joaquim de Almeida", personaje: "Félix Cortez" },
+            { actor: "Henry Czerny", personaje: "Robert Ritter" },
+            { actor: "James Earl Jones", personaje: "James Greer" }
+        ]
+    },
+    "sabrina-1995": {
+        director: "Sydney Pollack",
+        elenco: [
+            { actor: "Harrison Ford", personaje: "Linus Larrabee" },
+            { actor: "Julia Ormond", personaje: "Sabrina Fairchild" },
+            { actor: "Greg Kinnear", personaje: "David Larrabee" },
+            { actor: "Nancy Marchand", personaje: "Maude Larrabee" },
+            { actor: "John Wood", personaje: "Fairchild" },
+            { actor: "Angie Dickinson", personaje: "Ingrid Tyson" }
+        ]
+    },
+    "the-devils-own-1997": {
+        director: "Alan J. Pakula",
+        elenco: [
+            { actor: "Harrison Ford", personaje: "Tom O'Meara" },
+            { actor: "Brad Pitt", personaje: "Rory Devaney" },
+            { actor: "Margaret Colin", personaje: "Sheila O'Meara" },
+            { actor: "Rubén Blades", personaje: "Edwin Diaz" },
+            { actor: "Treat Williams", personaje: "Billy Burke" }
+        ]
+    },
+    "air-force-one-1997": {
+        director: "Wolfgang Petersen",
+        elenco: [
+            { actor: "Harrison Ford", personaje: "James Marshall" },
+            { actor: "Gary Oldman", personaje: "Ivan Korshunov" },
+            { actor: "Glenn Close", personaje: "Kathryn Bennett" },
+            { actor: "Wendy Crewson", personaje: "Grace Marshall" },
+            { actor: "Liesel Matthews", personaje: "Alice Marshall" }
+        ]
+    },
+    "six-days-seven-nights-1998": {
+        director: "Ivan Reitman",
+        elenco: [
+            { actor: "Harrison Ford", personaje: "Quinn Harris" },
+            { actor: "Anne Heche", personaje: "Robin Monroe" },
+            { actor: "David Schwimmer", personaje: "Frank Martin" },
+            { actor: "Jacqueline Obradors", personaje: "Angelica" },
+            { actor: "Temuera Morrison", personaje: "Jager" },
+            { actor: "Allison Janney", personaje: "Marjorie" }
+        ]
+    },
+    "random-hearts-1999": {
+        director: "Sydney Pollack",
+        elenco: [
+            { actor: "Harrison Ford", personaje: "Dutch Van Den Broeck" },
+            { actor: "Kristin Scott Thomas", personaje: "Kay Chandler" },
+            { actor: "Charles S. Dutton", personaje: "Alcee" },
+            { actor: "Dennis Haysbert", personaje: "George Beaufort" },
+            { actor: "Sydney Pollack", personaje: "Carl Broman" }
+        ]
+    },
+    "what-lies-beneath-2000": {
+        director: "Robert Zemeckis",
+        elenco: [
+            { actor: "Michelle Pfeiffer", personaje: "Claire Spencer" },
+            { actor: "Harrison Ford", personaje: "Norman Spencer" },
+            { actor: "Diana Scarwid", personaje: "Jody" },
+            { actor: "Joe Morton", personaje: "Dr. Drayton" },
+            { actor: "Miranda Otto", personaje: "Mary Feur" },
+            { actor: "James Remar", personaje: "Warren Feur" }
+        ]
+    },
+    "k19-the-widowmaker-2002": {
+        director: "Kathryn Bigelow",
+        elenco: [
+            { actor: "Harrison Ford", personaje: "Alexei Vostrikov" },
+            { actor: "Liam Neeson", personaje: "Mikhail Polenin" },
+            { actor: "Peter Sarsgaard", personaje: "Vadim Radtchenko" },
+            { actor: "Joss Ackland", personaje: "Mariscal Zelentsov" }
+        ]
+    },
+    "hollywood-homicide-2003": {
+        director: "Ron Shelton",
+        elenco: [
+            { actor: "Harrison Ford", personaje: "Joe Gavilan" },
+            { actor: "Josh Hartnett", personaje: "K.C. Calden" },
+            { actor: "Lena Olin", personaje: "Ruby" },
+            { actor: "Bruce Greenwood", personaje: "Bennie Macko" },
+            { actor: "Isaiah Washington", personaje: "Antoine Sartain" },
+            { actor: "Keith David", personaje: "Leon" }
+        ]
+    },
+    "firewall-2006": {
+        director: "Richard Loncraine",
+        elenco: [
+            { actor: "Harrison Ford", personaje: "Jack Stanfield" },
+            { actor: "Paul Bettany", personaje: "Bill Cox" },
+            { actor: "Virginia Madsen", personaje: "Beth Stanfield" },
+            { actor: "Mary Lynn Rajskub", personaje: "Janet Stone" },
+            { actor: "Robert Patrick", personaje: "Gary Mitchell" }
+        ]
+    },
+    "crystal-skull-2008": {
+        director: "Steven Spielberg",
+        elenco: [
+            { actor: "Harrison Ford", personaje: "Indiana Jones" },
+            { actor: "Cate Blanchett", personaje: "Irina Spalko" },
+            { actor: "Shia LaBeouf", personaje: "Mutt Williams" },
+            { actor: "Karen Allen", personaje: "Marion Ravenwood" },
+            { actor: "Ray Winstone", personaje: "Mac" },
+            { actor: "John Hurt", personaje: "Harold Oxley" },
+            { actor: "Jim Broadbent", personaje: "Decano Stanforth" }
+        ]
+    },
+    "crossing-over-2009": {
+        director: "Wayne Kramer",
+        elenco: [
+            { actor: "Harrison Ford", personaje: "Max Brogan" },
+            { actor: "Ray Liotta", personaje: "Cole Frankel" },
+            { actor: "Ashley Judd", personaje: "Denise Frankel" },
+            { actor: "Alice Eve", personaje: "Claire Shepard" },
+            { actor: "Jim Sturgess", personaje: "Gavin Kossef" },
+            { actor: "Cliff Curtis", personaje: "Hamid Baraheri" },
+            { actor: "Alice Braga", personaje: "Mireya Sanchez" }
+        ]
+    },
+    "extraordinary-measures-2010": {
+        director: "Tom Vaughan",
+        elenco: [
+            { actor: "Brendan Fraser", personaje: "John Crowley" },
+            { actor: "Harrison Ford", personaje: "Dr. Robert Stonehill" },
+            { actor: "Keri Russell", personaje: "Aileen Crowley" },
+            { actor: "Courtney B. Vance", personaje: "Marcus Temple" },
+            { actor: "Jared Harris", personaje: "Dr. Kent Webber" }
+        ]
+    },
+    "morning-glory-2010": {
+        director: "Roger Michell",
+        elenco: [
+            { actor: "Rachel McAdams", personaje: "Becky Fuller" },
+            { actor: "Harrison Ford", personaje: "Mike Pomeroy" },
+            { actor: "Diane Keaton", personaje: "Colleen Peck" },
+            { actor: "Patrick Wilson", personaje: "Adam Bennett" },
+            { actor: "Jeff Goldblum", personaje: "Jerry Barnes" }
+        ]
+    },
+    "cowboys-and-aliens-2011": {
+        director: "Jon Favreau",
+        elenco: [
+            { actor: "Daniel Craig", personaje: "Jake Lonergan" },
+            { actor: "Harrison Ford", personaje: "Woodrow Dolarhyde" },
+            { actor: "Olivia Wilde", personaje: "Ella" },
+            { actor: "Sam Rockwell", personaje: "Doc" },
+            { actor: "Paul Dano", personaje: "Percy Dolarhyde" },
+            { actor: "Adam Beach", personaje: "Nat Colorado" }
+        ]
+    },
+    "42-2013": {
+        director: "Brian Helgeland",
+        elenco: [
+            { actor: "Chadwick Boseman", personaje: "Jackie Robinson" },
+            { actor: "Harrison Ford", personaje: "Branch Rickey" },
+            { actor: "Nicole Beharie", personaje: "Rachel Robinson" },
+            { actor: "Christopher Meloni", personaje: "Leo Durocher" },
+            { actor: "Lucas Black", personaje: "Pee Wee Reese" },
+            { actor: "André Holland", personaje: "Wendell Smith" }
+        ]
+    },
+    "paranoia-2013": {
+        director: "Robert Luketic",
+        elenco: [
+            { actor: "Liam Hemsworth", personaje: "Adam Cassidy" },
+            { actor: "Harrison Ford", personaje: "Jock Goddard" },
+            { actor: "Gary Oldman", personaje: "Nicholas Wyatt" },
+            { actor: "Amber Heard", personaje: "Emma Jennings" },
+            { actor: "Richard Dreyfuss", personaje: "Frank Cassidy" },
+            { actor: "Josh Holloway", personaje: "Agente Gamble" }
+        ]
+    },
+    "enders-game-2013": {
+        director: "Gavin Hood",
+        elenco: [
+            { actor: "Asa Butterfield", personaje: "Ender Wiggin" },
+            { actor: "Harrison Ford", personaje: "Coronel Graff" },
+            { actor: "Hailee Steinfeld", personaje: "Petra" },
+            { actor: "Viola Davis", personaje: "Mayor Anderson" },
+            { actor: "Ben Kingsley", personaje: "Mazer Rackham" },
+            { actor: "Abigail Breslin", personaje: "Valentine" }
+        ]
+    },
+    "anchorman-2-2013": {
+        director: "Adam McKay",
+        elenco: [
+            { actor: "Will Ferrell", personaje: "Ron Burgundy" },
+            { actor: "Steve Carell", personaje: "Brick Tamland" },
+            { actor: "Paul Rudd", personaje: "Brian Fantana" },
+            { actor: "David Koechner", personaje: "Champ Kind" },
+            { actor: "Christina Applegate", personaje: "Veronica Corningstone" },
+            { actor: "Harrison Ford", personaje: "Mack Tannen" }
+        ]
+    },
+    "the-expendables-3-2014": {
+        director: "Patrick Hughes",
+        elenco: [
+            { actor: "Sylvester Stallone", personaje: "Barney Ross" },
+            { actor: "Jason Statham", personaje: "Lee Christmas" },
+            { actor: "Harrison Ford", personaje: "Max Drummer" },
+            { actor: "Mel Gibson", personaje: "Stonebanks" },
+            { actor: "Arnold Schwarzenegger", personaje: "Trench" },
+            { actor: "Wesley Snipes", personaje: "Doc" },
+            { actor: "Antonio Banderas", personaje: "Galgo" }
+        ]
+    },
+    "the-age-of-adaline-2015": {
+        director: "Lee Toland Krieger",
+        elenco: [
+            { actor: "Blake Lively", personaje: "Adaline Bowman" },
+            { actor: "Michiel Huisman", personaje: "Ellis Jones" },
+            { actor: "Harrison Ford", personaje: "William Jones" },
+            { actor: "Ellen Burstyn", personaje: "Flemming" },
+            { actor: "Kathy Baker", personaje: "Kathy Jones" }
+        ]
+    },
+    "the-secret-life-of-pets-2-2019": {
+        director: "Chris Renaud",
+        elenco: [
+            { actor: "Patton Oswalt", personaje: "Max (voz)" },
+            { actor: "Eric Stonestreet", personaje: "Duke (voz)" },
+            { actor: "Kevin Hart", personaje: "Snowball (voz)" },
+            { actor: "Jenny Slate", personaje: "Gidget (voz)" },
+            { actor: "Tiffany Haddish", personaje: "Daisy (voz)" },
+            { actor: "Harrison Ford", personaje: "Rooster (voz)" }
+        ]
+    },
+    "the-call-of-the-wild-2020": {
+        director: "Chris Sanders",
+        elenco: [
+            { actor: "Harrison Ford", personaje: "John Thornton" },
+            { actor: "Omar Sy", personaje: "Perrault" },
+            { actor: "Dan Stevens", personaje: "Hal" },
+            { actor: "Karen Gillan", personaje: "Mercedes" },
+            { actor: "Bradley Whitford", personaje: "Juez Miller" },
+            { actor: "Cara Gee", personaje: "Françoise" }
+        ]
+    },
+    "1923-serie": {
+        director: "Taylor Sheridan (creador)",
+        elenco: [
+            { actor: "Harrison Ford", personaje: "Jacob Dutton" },
+            { actor: "Helen Mirren", personaje: "Cara Dutton" },
+            { actor: "Brandon Sklenar", personaje: "Spencer Dutton" },
+            { actor: "Julia Schlaepfer", personaje: "Alexandra" },
+            { actor: "Jerome Flynn", personaje: "Banner Creighton" },
+            { actor: "Darren Mann", personaje: "Jack Dutton" }
+        ]
+    },
+    "shrinking-serie": {
+        director: "Bill Lawrence, Jason Segel, Brett Goldstein (creadores)",
+        elenco: [
+            { actor: "Jason Segel", personaje: "Jimmy" },
+            { actor: "Harrison Ford", personaje: "Dr. Paul Rhoades" },
+            { actor: "Jessica Williams", personaje: "Gaby" },
+            { actor: "Luke Tennie", personaje: "Sean" },
+            { actor: "Michael Urie", personaje: "Brian" },
+            { actor: "Lukita Maxwell", personaje: "Alice" },
+            { actor: "Christa Miller", personaje: "Liz" }
+        ]
+    },
+    "indiana-jones-dial-of-destiny-2023": {
+        director: "James Mangold",
+        elenco: [
+            { actor: "Harrison Ford", personaje: "Indiana Jones" },
+            { actor: "Phoebe Waller-Bridge", personaje: "Helena" },
+            { actor: "Mads Mikkelsen", personaje: "Dr. Voller" },
+            { actor: "Boyd Holbrook", personaje: "Klaber" },
+            { actor: "Toby Jones", personaje: "Basil Shaw" },
+            { actor: "Antonio Banderas", personaje: "Renaldo" },
+            { actor: "Ethann Isidore", personaje: "Teddy" }
+        ]
+    },
     "hp-piedra-filosofal-2001": {
         director: "Chris Columbus",
         elenco: [
@@ -25461,6 +26213,16 @@ botonesFiltroWatson.forEach(boton => {
     });
 });
 inicializarFiltroTipoActor('seccion-emma-watson', 'btn-filtro-watson');
+
+const botonesFiltroHarrisonFord = document.querySelectorAll('.btn-filtro-harrisonford');
+botonesFiltroHarrisonFord.forEach(boton => {
+    boton.addEventListener('click', function() {
+        botonesFiltroHarrisonFord.forEach(b => b.classList.remove('activo'));
+        this.classList.add('activo');
+        aplicarFiltroTipoYDecadaActor('seccion-harrison-ford', 'btn-filtro-harrisonford');
+    });
+});
+inicializarFiltroTipoActor('seccion-harrison-ford', 'btn-filtro-harrisonford');
 
 const botonesFiltroMcgregor = document.querySelectorAll('.btn-filtro-mcgregor');
 botonesFiltroMcgregor.forEach(boton => {
