@@ -6652,7 +6652,7 @@ const colecciones = [
         id: "hugh-jackman",
         titulo: "Hugh Jackman",
         categoria: "actores",
-        poster: "https://image.tmdb.org/t/p/original/kXHTyYMrJwuFGEXg5RXtJOboIpD.jpg",
+        poster: "https://i.pinimg.com/736x/6b/62/86/6b6286e6370e52fd0c6273a91216f0fd.jpg",
         esContenedor: true,
         etiqueta: "Actor",
         progresoCategoria: "hugh-jackman",
@@ -6672,7 +6672,7 @@ const colecciones = [
         id: "audrey-hepburn",
         titulo: "Audrey Hepburn",
         categoria: "actores",
-        poster: "https://image.tmdb.org/t/p/w500/79xm4gXw4l7A5D0XukUOJRocFYQ.jpg",
+        poster: "https://i.pinimg.com/736x/94/72/d0/9472d04b5e796d076061d873a3c92c64.jpg",
         esContenedor: true,
         etiqueta: "Actriz",
         progresoCategoria: "audrey-hepburn",
@@ -6682,7 +6682,7 @@ const colecciones = [
         id: "ben-affleck",
         titulo: "Ben Affleck",
         categoria: "actores",
-        poster: "https://image.tmdb.org/t/p/w500/zNcWvTzEIC4u4EQANKyZ3xegVLx.jpg",
+        poster: "https://i.pinimg.com/736x/9e/c9/07/9ec907aa331fdb0eaa6c52bdbf43c90c.jpg",
         esContenedor: true,
         etiqueta: "Actor",
         progresoCategoria: "ben-affleck",
@@ -6692,7 +6692,7 @@ const colecciones = [
         id: "chris-evans",
         titulo: "Chris Evans",
         categoria: "actores",
-        poster: "https://m.media-amazon.com/images/I/81U9EbWexxL.jpg",
+        poster: "https://i.pinimg.com/736x/ab/b8/8f/abb88fe4cc8e13fe7d49f1c56be8eccd.jpg",
         esContenedor: true,
         etiqueta: "Actor",
         progresoCategoria: "chris-evans",
@@ -6702,7 +6702,7 @@ const colecciones = [
         id: "brendan-fraser",
         titulo: "Brendan Fraser",
         categoria: "actores",
-        poster: "https://image.tmdb.org/t/p/original/bPlmqR1cgK8bYIo8aAVw69KkzxX.jpg",
+        poster: "https://i.pinimg.com/474x/bb/94/a3/bb94a3f2df5f9d9d715d9b666baf0bd6.jpg",
         esContenedor: true,
         etiqueta: "Actor",
         progresoCategoria: "brendan-fraser",
@@ -6712,7 +6712,7 @@ const colecciones = [
         id: "chris-pratt",
         titulo: "Chris Pratt",
         categoria: "actores",
-        poster: "https://collider.com/wp-content/uploads/guardians-of-the-galaxy-teaser-poster.jpg",
+        poster: "https://i.pinimg.com/originals/65/47/86/654786dc466e630fc9f3e6b7a360b3a3.jpg",
         esContenedor: true,
         etiqueta: "Actor",
         progresoCategoria: "chris-pratt",
@@ -6722,7 +6722,7 @@ const colecciones = [
         id: "colin-farrell",
         titulo: "Colin Farrell",
         categoria: "actores",
-        poster: "https://m.media-amazon.com/images/I/81UqKIm2YhL.jpg",
+        poster: "https://i.pinimg.com/736x/63/f1/89/63f189c8ffc5b156e545050d869c81e5.jpg",
         esContenedor: true,
         etiqueta: "Actor",
         progresoCategoria: "colin-farrell",
@@ -6742,7 +6742,7 @@ const colecciones = [
         id: "chris-hemsworth",
         titulo: "Chris Hemsworth",
         categoria: "actores",
-        poster: "https://image.tmdb.org/t/p/w500/95BDrWmcfJDEa2WCfjmLgi67jhi.jpg",
+        poster: "https://i.pinimg.com/originals/86/88/fa/8688fa11341de93fe274c54c38096b4a.png",
         esContenedor: true,
         etiqueta: "Actor",
         progresoCategoria: "chris-hemsworth",
@@ -6752,7 +6752,7 @@ const colecciones = [
         id: "amy-adams",
         titulo: "Amy Adams",
         categoria: "actores",
-        poster: "https://image.tmdb.org/t/p/w500/rpGvFmgj5srU10njiAmPUmRGYfm.jpg",
+        poster: "https://i.pinimg.com/736x/75/fb/bb/75fbbb6671cf526a8ab10e5dfa527752.jpg",
         esContenedor: true,
         etiqueta: "Actor",
         progresoCategoria: "amy-adams",
@@ -6762,7 +6762,7 @@ const colecciones = [
         id: "anne-hathaway",
         titulo: "Anne Hathaway",
         categoria: "actores",
-        poster: "https://image.tmdb.org/t/p/w500/hgwdSjLjXsFJbCHIzaKRj2hMaIF.jpg",
+        poster: "https://i.pinimg.com/736x/c3/40/22/c34022a686abe168f31332b6d6e2a991.jpg",
         esContenedor: true,
         etiqueta: "Actor",
         progresoCategoria: "anne-hathaway",
@@ -6782,7 +6782,7 @@ const colecciones = [
         id: "diego-peretti",
         titulo: "Diego Peretti",
         categoria: "actores",
-        poster: "https://image.tmdb.org/t/p/w500/3rKUFeBDBOAr3fc3bx25g730tBw.jpg",
+        poster: "https://www.lanacion.com.ar/resizer/v2/en-la-casa-diego-peretti-interpreta-a-un-hombre-UDC5QMJE4VEXLKJHSR7JHTRTZM.JPG?auth=4f129f18244be1b0d8274225ef167e7f2ba996b733ef0c0e07626cb8840d577f&width=770&height=980&quality=70&smart=false&focal=2121,806",
         esContenedor: true,
         etiqueta: "Actor",
         progresoCategoria: "diego-peretti",
@@ -6802,7 +6802,7 @@ const colecciones = [
         id: "anya-taylor-joy",
         titulo: "Anya Taylor-Joy",
         categoria: "actores",
-        poster: "https://image.tmdb.org/t/p/w500/aGZDuewndZXq1Zt4jLLuGft9YrR.jpg",
+        poster: "https://i.pinimg.com/736x/04/97/54/049754f6f4804eb8c1442683529c6a22.jpg",
         esContenedor: true,
         etiqueta: "Actriz",
         progresoCategoria: "anya-taylor-joy",
@@ -6822,7 +6822,7 @@ const colecciones = [
         id: "emma-corrin",
         titulo: "Emma Corrin",
         categoria: "actores",
-        poster: "https://image.tmdb.org/t/p/w500/oaNDHwBatSfIvh07gsuAumWqDKS.jpg",
+        poster: "https://i.pinimg.com/736x/09/48/1b/09481b74f1bc5fe2e23e8103c76eb1f5.jpg",
         esContenedor: true,
         etiqueta: "Actor",
         progresoCategoria: "emma-corrin",
@@ -6852,7 +6852,7 @@ const colecciones = [
         id: "jessica-chastain",
         titulo: "Jessica Chastain",
         categoria: "actores",
-        poster: "https://image.tmdb.org/t/p/w500/coeTvXKAYZlrcIfsCfYV5Hw1npu.jpg",
+        poster: "https://i.pinimg.com/736x/10/9a/3e/109a3e405ea9945bb1fd36fafc040ac9.jpg",
         esContenedor: true,
         etiqueta: "Actriz",
         progresoCategoria: "jessica-chastain",
@@ -6872,7 +6872,7 @@ const colecciones = [
         id: "george-clooney",
         titulo: "George Clooney",
         categoria: "actores",
-        poster: "https://image.tmdb.org/t/p/w500/aeOCq6H3he7AGQdmr0we7q0o2zk.jpg",
+        poster: "https://i.pinimg.com/564x/93/00/30/93003000831330ef86e68b2808662e83.jpg",
         esContenedor: true,
         etiqueta: "Actor",
         progresoCategoria: "george-clooney",
@@ -6912,7 +6912,7 @@ const colecciones = [
         id: "emma-watson",
         titulo: "Emma Watson",
         categoria: "actores",
-        poster: "https://image.tmdb.org/t/p/w500/yVzICByuHhwD1hWUKYBu25xFPwN.jpg",
+        poster: "https://i.pinimg.com/736x/e3/ca/dd/e3cadd9b35a9c7931e2ea91544c8dadd.jpg",
         esContenedor: true,
         etiqueta: "Actriz",
         progresoCategoria: "emma-watson",
@@ -6932,7 +6932,7 @@ const colecciones = [
         id: "harrison-ford",
         titulo: "Harrison Ford",
         categoria: "actores",
-        poster: "https://image.tmdb.org/t/p/w500/6vyOkDUnxzJsoJWlX6TwzfxekeJ.jpg",
+        poster: "https://i.pinimg.com/564x/dc/f2/4b/dcf24b6ebe5b57a1fe0a165d4119219c.jpg",
         esContenedor: true,
         etiqueta: "Actor",
         progresoCategoria: "harrison-ford",
@@ -6972,7 +6972,7 @@ const colecciones = [
         id: "barry-keoghan",
         titulo: "Barry Keoghan",
         categoria: "actores",
-        poster: "https://wallpapercave.com/wp/wp10914036.jpg",
+        poster: "https://i.pinimg.com/474x/b6/fd/3c/b6fd3c9d67abd25b14a797a54d5443f8.jpg",
         esContenedor: true,
         etiqueta: "Actor",
         progresoCategoria: "barry-keoghan",
@@ -12843,12 +12843,64 @@ document.addEventListener('DOMContentLoaded', () => {
     Object.keys(ORDEN_LANZAMIENTO_CARTILLAS).forEach(id => ordenarCartillaPorLanzamiento(document.getElementById(id)));
 });
 
+// Series episódicas: si la ficha se abre desde la cartilla de un actor, se indica
+// en qué episodios aparece. Abierta desde otro lado, la ficha queda normal.
+// Solo series de episodios sueltos o antologías: en series con historia continua
+// no se anota nada, para no adelantar quién se va o muere.
+var APARICIONES_EPISODIOS = {
+    "the-simpsons-serie": { "seccion-anne-hathaway": [
+        "T20E17 «The Good, the Sad and the Drugly» (voz de Jenny)",
+        "T21E10 «Once Upon a Time in Springfield» (voz de la Princesa Penélope)",
+        "T24 «Moonshine River» (voz de Jenny)" ] },
+    "family-guy-serie": { "seccion-anne-hathaway": [
+        "T8 «Go, Stewie, Go» (voz de Mother Maggie)",
+        "T8 «April in Quahog» (como ella misma, voz)",
+        "T9 «It's a Trap!» (voz de una rubia)" ] },
+    "modern-love-serie": { "seccion-anne-hathaway": [
+        "T1E3 «Take Me as I Am, Whoever I Am» (Lexi)" ] },
+    "king-of-the-hill-serie": { "seccion-amy-adams": [
+        "«My Hair Lady» (2004)",
+        "«Cheer Factor» (2004)" ] },
+    "gunsmoke-serie": { "seccion-harrison-ford": [
+        "T18E11 «The Sodbusters» (Print)",
+        "T18E20 «Whelan's Men» (Hobey)" ] },
+    "the-virginian-serie": { "seccion-harrison-ford": [
+        "T5 «The Modoc Kid» (1967)",
+        "T6 «A Bad Place to Die» (1967)" ] },
+    "the-fbi-serie": { "seccion-harrison-ford": [
+        "T4E18 «Caesar's Wife» (Glen Reverson)",
+        "T5E11 «Scapegoat» (Everett Giles)" ] }
+};
+
+function mostrarAparicionesEpisodios(seccion) {
+    if (!seccion || !seccion.id.startsWith('seccion-ficha-')) return;
+    seccion.querySelectorAll('.ficha-apariciones').forEach(el => el.remove());
+    const porActor = APARICIONES_EPISODIOS[seccion.id.replace('seccion-ficha-', '')];
+    const episodios = porActor && porActor[seccion.dataset.origen];
+    const encabezado = seccion.querySelector('.ficha-tecnica-encabezado');
+    if (!episodios || !encabezado) return;
+    const nombre = document.querySelector('#' + seccion.dataset.origen + ' h2');
+    const bloque = document.createElement('div');
+    bloque.className = 'ficha-apariciones ficha-tecnica-nota-exclusiva';
+    const titulo = document.createElement('strong');
+    titulo.textContent = (nombre ? nombre.textContent.trim() : 'Este actor') + ' aparece en:';
+    const lista = document.createElement('ul');
+    episodios.forEach(texto => {
+        const item = document.createElement('li');
+        item.textContent = texto;
+        lista.appendChild(item);
+    });
+    bloque.append(titulo, lista);
+    encabezado.insertAdjacentElement('afterend', bloque);
+}
+
 function cambiarSeccion(seccionNueva) {
     actualizarOrigenAtajo(seccionNueva);
     ordenarCartillaPorLanzamiento(seccionNueva);
     todasLasSecciones.forEach(sec => sec.classList.add('oculto'));
     seccionNueva.classList.remove('oculto');
     seccionActivaActual = seccionNueva;
+    mostrarAparicionesEpisodios(seccionNueva);
     if(menuCategorias) menuCategorias.classList.add('oculto');
     if(menuDoomsday) menuDoomsday.classList.add('oculto');
 

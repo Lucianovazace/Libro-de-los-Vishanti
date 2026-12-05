@@ -2351,3 +2351,8 @@ h2 {
 .mi-linea-item.hito::before { background: #f1c40f; width: 14px; height: 14px; margin-top: -7px; left: -24px; box-shadow: 0 0 6px #f1c40f; }
 .mi-linea-hito { flex-basis: 100%; font-size: 11px; font-weight: bold; letter-spacing: .5px; text-transform: uppercase; color: #f1c40f; }
 .mi-linea-texto { flex: 1; min-width: 0; }
+
+.ficha-apariciones ul {
+    margin: 6px 0 0;
+    padding-left: 18px;
+}
