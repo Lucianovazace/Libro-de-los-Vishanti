@@ -38794,6 +38794,9 @@ function titulosRunCubiertosPorTomo(tituloTomo) {
         const re = new RegExp('(?<![\\w/:&-])' + esc + ' (Annual )?#(\\d+)(?:-(\\d+))?(?!\\d|,\\d)', 'g');
         let m;
         while ((m = re.exec(texto)) !== null) {
+            // "Batman: One Bad Day - Catwoman #1" no es también "Catwoman #1": gana el título compuesto más largo.
+            const fin = m.index + alias.length;
+            if ([...porAlias.keys()].some(o => o.length > alias.length && o.endsWith(alias) && /[:-]\s$/.test(o.slice(0, -alias.length)) && texto.slice(fin - o.length, fin) === o)) continue;
             const pref = m[1] ? 'Annual ' : '';
             const a = parseInt(m[2], 10), b = m[3] ? parseInt(m[3], 10) : a;
             if (b < a || b - a > 400) continue;
@@ -53974,7 +53977,7 @@ const RECOPILA_DC = {
     "DC Coleccion Novelas Graficas #42: Green Arrow: Carcaj - Parte 2": "Green Arrow Vol. 3 #6-10 y Flash Comics #86 y #92 (2001-02, con material de 1947-48)",
     "DC Coleccion Novelas Graficas #32: Catwoman: El Gran Golpe de Selina": "Catwoman: Selina's Big Score #1 y Detective Comics #759-762 (2001-02)",
     "DC Coleccion Novelas Graficas #37: Batgirl: Año Uno": "Batgirl: Year One #1-9 y Batman #139 (2003, con material de 1961)",
-    "DC Coleccion Novelas Graficas #40: Catwoman: El Rastro de Catwoman": "Catwoman Vol. 3 #1-4 y #6-9 y Batman #62 (2002, con material de 1950)",
+    "DC Coleccion Novelas Graficas #40: Catwoman: El Rastro de Catwoman": "Catwoman Vol. 3 #1-4, Catwoman Vol. 3 #6-9 y Batman #62 (2002, con material de 1950)",
     "DC Comics Presenta: Liga de La Justicia: Escalera al Cielo": "JLA: Heaven's Ladder #1 (2000)",
     "Liga de la Justicia (Clarín) #15: JLA: Escalera al Cielo": "JLA: Heaven's Ladder #1 y Secret Origins Vol. 3 #6 (2000-14)",
     "DC Coleccion Novelas Graficas #21: Wonder Woman: Paraiso Perdido": "Wonder Woman Vol. 2 #164-169 y The New Teen Titans #38 (2001, con material de 1984)",
@@ -54103,7 +54106,7 @@ const RECOPILA_DC = {
     "All-Star Western (nueva, protagonizada por Jonah Hex) (#1-6)": "All-Star Western Vol. 3 #1-6 (2011-12)",
     "Batman (#8-12, Annual #1)": "Batman Vol. 2 #8-12 y Batman Vol. 2 Annual #1 (2012)",
     "Nightwing (#0, 8-12)": "Nightwing Vol. 3 #0 y #8-12 (2012)",
-    "Catwoman (#8-12, #0)": "Catwoman Vol. 4 #8-12 y #0 (2012)",
+    "Catwoman (#8-12, #0)": "Catwoman Vol. 4 #8-12 y Catwoman Vol. 4 #0 (2012)",
     "Detective Comics (#8-12, #0, Annual #1)": "Detective Comics Vol. 2 #8-12, #0 y Detective Comics Vol. 2 Annual #1 (2012)",
     "Birds of Prey (#8-13)": "Birds of Prey Vol. 3 #8-13 (2012)",
     "Batgirl (#7-13, #0)": "Batgirl Vol. 4 #7-13 y #0 (2012)",
@@ -54139,7 +54142,7 @@ const RECOPILA_DC = {
     "Earth 2 (nueva, 2ª oleada) (#1-6)": "Earth 2 #1-6 (2012-13)",
     "Batman (#13-17)": "Batman Vol. 2 #13-17 (2012-13)",
     "Nightwing (#13-18)": "Nightwing Vol. 3 #13-18 (2012-13)",
-    "Catwoman (#0, 13-18)": "Catwoman Vol. 4 #0 y #13-18 (2012-13)",
+    "Catwoman (#0, 13-18)": "Catwoman Vol. 4 #0 y Catwoman Vol. 4 #13-18 (2012-13)",
     "Detective Comics (#13-18)": "Detective Comics Vol. 2 #13-18 (2012-13)",
     "Birds of Prey (#14-17, Annual #1)": "Birds of Prey Vol. 3 #14-17 y Batgirl Vol. 4 Annual #1 (2012-13)",
     "Batgirl (#14-19, Annual #1)": "Batgirl Vol. 4 #14-19 y Batgirl Vol. 4 Annual #1 (2012-13)",
@@ -54753,7 +54756,7 @@ const RECOPILA_DC = {
     "Batgirl: El Nuevo Universo DC (ECC) #3": "Batgirl Vol. 4 #10-13 (2012)",
     "Catwoman (ECC Nuevos 52) #1": "Catwoman Vol. 4 #1-6 (2011-12)",
     "Catwoman (ECC Nuevos 52) #2": "Catwoman Vol. 4 #7-12 (2012)",
-    "Catwoman (ECC Nuevos 52) #3": "Catwoman Vol. 4 #0 y #13-17 (2012-13) (más Young Romance)",
+    "Catwoman (ECC Nuevos 52) #3": "Catwoman Vol. 4 #0 y Catwoman Vol. 4 #13-17 (2012-13) (más Young Romance)",
     "Liga de la Justicia Oscura (ECC) #1": "Justice League Dark #1-4 (2011-12)",
     "Liga de la Justicia Oscura (ECC) #2": "Justice League Dark #5-7 y I, Vampire #7 (2012)",
     "Liga de la Justicia Oscura (ECC) #3": "Justice League Dark #8-10 y I, Vampire #8 (2012)",
