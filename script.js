@@ -2511,6 +2511,27 @@ const listaMedia = [
     { titulo: "Midnight Run", categoria: "robert-de-niro", subtipo: "1980", tipo: "Película", fichaTecnicaId: "midnight-run-1988", poster: "https://image.tmdb.org/t/p/w500/avLXoDhPPbKgdOU7wsoVlOzYfUP.jpg" },
     { titulo: "Jacknife", categoria: "robert-de-niro", subtipo: "1980", tipo: "Película", fichaTecnicaId: "jacknife-1989", poster: "https://image.tmdb.org/t/p/w500/i3tnWvBTV6d0YOldO3guhpLS8WT.jpg" },
     { titulo: "We're No Angels", categoria: "robert-de-niro", subtipo: "1980", tipo: "Película", fichaTecnicaId: "were-no-angels-1989", poster: "https://image.tmdb.org/t/p/w500/5XBVURkON7jyzxr0cONWeTbgAov.jpg" },
+    { titulo: "Fail Safe", categoria: "george-clooney", subtipo: "2000", tipo: "Película", fichaTecnicaId: "fail-safe-2000", poster: "https://image.tmdb.org/t/p/w500/alyG1UfWAZSbooH0xQJuVG6NobE.jpg" },
+    { titulo: "The Perfect Storm", categoria: "george-clooney", subtipo: "2000", tipo: "Película", fichaTecnicaId: "the-perfect-storm-2000", poster: "https://image.tmdb.org/t/p/w500/rROMEGchxFjm02GWGXh7fmuMAP7.jpg" },
+    { titulo: "O Brother, Where Art Thou?", categoria: "george-clooney", subtipo: "2000", tipo: "Película", fichaTecnicaId: "o-brother-where-art-thou-2000", poster: "https://image.tmdb.org/t/p/w500/s9foMAcLg8GEzzQzer04qOGdD1k.jpg" },
+    { titulo: "Spy Kids", categoria: "george-clooney", subtipo: "2000", tipo: "Película", fichaTecnicaId: "spy-kids-2001", poster: "https://image.tmdb.org/t/p/w500/j3rUkHIAAoKr6jU30q3Db4fcIF9.jpg" },
+    { titulo: "Ocean's Eleven", categoria: "george-clooney", subtipo: "2000", tipo: "Película", fichaTecnicaId: "oceans-eleven-2001", poster: "https://image.tmdb.org/t/p/w500/hQQCdZrsHtZyR6NbKH2YyCqd2fR.jpg" },
+    { titulo: "Solaris", categoria: "george-clooney", subtipo: "2000", tipo: "Película", fichaTecnicaId: "solaris-2002", poster: "https://image.tmdb.org/t/p/w500/jQbxORljHMsr5yotimeyv7WYU7l.jpg" },
+    { titulo: "Welcome to Collinwood", categoria: "george-clooney", subtipo: "2000", tipo: "Película", fichaTecnicaId: "welcome-to-collinwood-2002", poster: "https://image.tmdb.org/t/p/w500/7XyvoOopwWwDCWOcItOQiAwm30b.jpg" },
+    { titulo: "Confessions of a Dangerous Mind", categoria: "george-clooney", subtipo: "2000", tipo: "Película", fichaTecnicaId: "confessions-of-a-dangerous-mind-2002", poster: "https://image.tmdb.org/t/p/w500/tRakrxuvFPqb1oR16GSZwSDdMC0.jpg" },
+    { titulo: "Spy Kids 3-D: Game Over", categoria: "george-clooney", subtipo: "2000", tipo: "Película", fichaTecnicaId: "spy-kids-3d-2003", poster: "https://image.tmdb.org/t/p/w500/buA8dN4zLNr0dYBeKfHfMnEfdLE.jpg" },
+    { titulo: "Intolerable Cruelty", categoria: "george-clooney", subtipo: "2000", tipo: "Película", fichaTecnicaId: "intolerable-cruelty-2003", poster: "https://image.tmdb.org/t/p/w500/y1iAw35p6UexEUxowJtbCorTXft.jpg" },
+    { titulo: "Ocean's Twelve", categoria: "george-clooney", subtipo: "2000", tipo: "Película", fichaTecnicaId: "oceans-twelve-2004", poster: "https://image.tmdb.org/t/p/w500/cIs9MUtJK5UZyYRe5Tz7trUKJME.jpg" },
+    { titulo: "Good Night, and Good Luck.", categoria: "george-clooney", subtipo: "2000", tipo: "Película", fichaTecnicaId: "good-night-and-good-luck-2005", poster: "https://image.tmdb.org/t/p/w500/w4QSEno2xxHqMtSr3mPUhJpO3F2.jpg" },
+    { titulo: "Syriana", categoria: "george-clooney", subtipo: "2000", tipo: "Película", fichaTecnicaId: "syriana-2005", poster: "https://image.tmdb.org/t/p/w500/2Ze0aBysu7uGK10cDIwTyyJwaoR.jpg" },
+    { titulo: "The Good German", categoria: "george-clooney", subtipo: "2000", tipo: "Película", fichaTecnicaId: "the-good-german-2006", poster: "https://image.tmdb.org/t/p/w500/3LjHC2CWDkzoiPehf3GViujws0.jpg" },
+    { titulo: "Michael Clayton", categoria: "george-clooney", subtipo: "2000", tipo: "Película", fichaTecnicaId: "michael-clayton-2007", poster: "https://image.tmdb.org/t/p/w500/xrQ1uZMwangjfPMUSHxGpfnUYDe.jpg" },
+    { titulo: "Ocean's Thirteen", categoria: "george-clooney", subtipo: "2000", tipo: "Película", fichaTecnicaId: "oceans-thirteen-2007", poster: "https://image.tmdb.org/t/p/w500/pBsZs4zYUiUTemqbikTZ76iQRaU.jpg" },
+    { titulo: "Leatherheads", categoria: "george-clooney", subtipo: "2000", tipo: "Película", fichaTecnicaId: "leatherheads-2008", poster: "https://image.tmdb.org/t/p/w500/dl2yu8iuwG3dqbpjalm2odadRaH.jpg" },
+    { titulo: "Burn After Reading", categoria: "george-clooney", subtipo: "2000", tipo: "Película", fichaTecnicaId: "burn-after-reading-2008", poster: "https://image.tmdb.org/t/p/w500/eQfTetzb4DMoI4YnPEcNoUQD63U.jpg" },
+    { titulo: "Fantastic Mr. Fox", categoria: "george-clooney", subtipo: "2000", tipo: "Película", fichaTecnicaId: "fantastic-mr-fox-2009", poster: "https://image.tmdb.org/t/p/w500/pYbIT04CMXAbVEPj9mhFzcM73XS.jpg" },
+    { titulo: "The Men Who Stare at Goats", categoria: "george-clooney", subtipo: "2000", tipo: "Película", fichaTecnicaId: "men-who-stare-at-goats-2009", poster: "https://image.tmdb.org/t/p/w500/eCwGVYcDF2omgyqFPcyMrEGjMQk.jpg" },
+    { titulo: "Up in the Air", categoria: "george-clooney", subtipo: "2000", tipo: "Película", fichaTecnicaId: "up-in-the-air-2009", poster: "https://image.tmdb.org/t/p/w500/gjGTp0FWTmjUtJybSsas7P0JUvj.jpg" },
     { titulo: "The American", categoria: "george-clooney", subtipo: "2010", tipo: "Película", fichaTecnicaId: "the-american-2010", poster: "https://image.tmdb.org/t/p/w500/nhHMfYwXLj3PT8MZNjufNRkxmL9.jpg" },
     { titulo: "The Ides of March", categoria: "george-clooney", subtipo: "2010", tipo: "Película", fichaTecnicaId: "ides-of-march-2011", poster: "https://image.tmdb.org/t/p/w500/3mXoXzS5CBWekFhujZcBCJfzSgd.jpg" },
     { titulo: "The Descendants", categoria: "george-clooney", subtipo: "2010", tipo: "Película", fichaTecnicaId: "descendants-2011", poster: "https://image.tmdb.org/t/p/w500/8cDq5UlOPYeKm39okALCEOsZPxk.jpg" },
@@ -18378,6 +18399,18 @@ if (btnVolverFichaHawkeyeSerie) {
     }
 });
 
+["fail-safe-2000", "the-perfect-storm-2000", "o-brother-where-art-thou-2000", "spy-kids-2001", "solaris-2002", "welcome-to-collinwood-2002", "spy-kids-3d-2003", "intolerable-cruelty-2003", "good-night-and-good-luck-2005", "the-good-german-2006", "michael-clayton-2007", "leatherheads-2008", "burn-after-reading-2008", "fantastic-mr-fox-2009", "men-who-stare-at-goats-2009", "up-in-the-air-2009"].forEach(id => {
+    const btn = document.getElementById('btn-volver-ficha-' + id);
+    if (btn) {
+        btn.addEventListener('click', () => {
+            const seccionFicha = document.getElementById('seccion-ficha-' + id);
+            const idOrigen = seccionFicha ? seccionFicha.dataset.origen : '';
+            const seccionOrigen = idOrigen ? document.getElementById(idOrigen) : null;
+            cambiarSeccion(seccionOrigen || document.getElementById('seccion-george-clooney'));
+        });
+    }
+});
+
 const btnVolverFichaLegoJurassicWorld = document.getElementById('btn-volver-ficha-lego-jurassic-world');
 
 
@@ -18389,6 +18422,22 @@ const btnVolverFichaLegoJurassicWorld = document.getElementById('btn-volver-fich
 // nueva, mientras el juego ya esté agregado a alguna colección.
 // ==========================================
 const FICHAS_TECNICAS_TITULOS = {
+    "fail-safe-2000": "Fail Safe",
+    "the-perfect-storm-2000": "The Perfect Storm",
+    "o-brother-where-art-thou-2000": "O Brother, Where Art Thou?",
+    "spy-kids-2001": "Spy Kids",
+    "solaris-2002": "Solaris",
+    "welcome-to-collinwood-2002": "Welcome to Collinwood",
+    "spy-kids-3d-2003": "Spy Kids 3-D: Game Over",
+    "intolerable-cruelty-2003": "Intolerable Cruelty",
+    "good-night-and-good-luck-2005": "Good Night, and Good Luck.",
+    "the-good-german-2006": "The Good German",
+    "michael-clayton-2007": "Michael Clayton",
+    "leatherheads-2008": "Leatherheads",
+    "burn-after-reading-2008": "Burn After Reading",
+    "fantastic-mr-fox-2009": "Fantastic Mr. Fox",
+    "men-who-stare-at-goats-2009": "The Men Who Stare at Goats",
+    "up-in-the-air-2009": "Up in the Air",
     "midnight-sky-2020": "The Midnight Sky",
     "wolfs-2024": "Wolfs",
     "jay-kelly-2025": "Jay Kelly",
@@ -19779,6 +19828,179 @@ function inyectarReparto(seccionFichaId, elenco, director) {
 }
 
 const REPARTO_PELICULAS = {
+    "fail-safe-2000": {
+        director: "Stephen Frears",
+        elenco: [
+            { actor: "George Clooney", personaje: "Coronel Jack Grady" },
+            { actor: "Richard Dreyfuss", personaje: "Presidente" },
+            { actor: "Noah Wyle", personaje: "Buck" },
+            { actor: "Brian Dennehy", personaje: "General Bogan" },
+            { actor: "Sam Elliott", personaje: "Congresista Raskob" },
+            { actor: "James Cromwell", personaje: "Gordon Knapp" }
+        ]
+    },
+    "the-perfect-storm-2000": {
+        director: "Wolfgang Petersen",
+        elenco: [
+            { actor: "George Clooney", personaje: "Capitán Billy Tyne" },
+            { actor: "Mark Wahlberg", personaje: "Bobby Shatford" },
+            { actor: "Diane Lane", personaje: "Chris Cotter" },
+            { actor: "John C. Reilly", personaje: "Murph" },
+            { actor: "William Fichtner", personaje: "Sully" },
+            { actor: "Mary Elizabeth Mastrantonio", personaje: "Linda Greenlaw" }
+        ]
+    },
+    "o-brother-where-art-thou-2000": {
+        director: "Joel Coen",
+        elenco: [
+            { actor: "George Clooney", personaje: "Everett" },
+            { actor: "John Turturro", personaje: "Pete" },
+            { actor: "Tim Blake Nelson", personaje: "Delmar" },
+            { actor: "John Goodman", personaje: "Big Dan Teague" },
+            { actor: "Holly Hunter", personaje: "Penny" },
+            { actor: "Chris Thomas King", personaje: "Tommy Johnson" }
+        ]
+    },
+    "spy-kids-2001": {
+        director: "Robert Rodriguez",
+        elenco: [
+            { actor: "Alexa PenaVega", personaje: "Carmen Cortez" },
+            { actor: "Daryl Sabara", personaje: "Juni Cortez" },
+            { actor: "Antonio Banderas", personaje: "Gregorio Cortez" },
+            { actor: "Carla Gugino", personaje: "Ingrid Cortez" },
+            { actor: "Alan Cumming", personaje: "Fegan Floop" },
+            { actor: "George Clooney", personaje: "Devlin" }
+        ]
+    },
+    "solaris-2002": {
+        director: "Steven Soderbergh",
+        elenco: [
+            { actor: "George Clooney", personaje: "Chris Kelvin" },
+            { actor: "Natascha McElhone", personaje: "Rheya" },
+            { actor: "Viola Davis", personaje: "Gordon" },
+            { actor: "Jeremy Davies", personaje: "Snow" },
+            { actor: "Ulrich Tukur", personaje: "Gibarian" }
+        ]
+    },
+    "welcome-to-collinwood-2002": {
+        director: "Anthony Russo y Joe Russo",
+        elenco: [
+            { actor: "Sam Rockwell", personaje: "Pero" },
+            { actor: "William H. Macy", personaje: "Riley" },
+            { actor: "Isaiah Washington", personaje: "Leon" },
+            { actor: "Michael Jeter", personaje: "Toto" },
+            { actor: "Andy Davoli", personaje: "Basil" },
+            { actor: "George Clooney", personaje: "Jerzy" }
+        ]
+    },
+    "spy-kids-3d-2003": {
+        director: "Robert Rodriguez",
+        elenco: [
+            { actor: "Daryl Sabara", personaje: "Juni Cortez" },
+            { actor: "Alexa PenaVega", personaje: "Carmen Cortez" },
+            { actor: "Ricardo Montalban", personaje: "Abuelo" },
+            { actor: "Sylvester Stallone", personaje: "Toymaker" },
+            { actor: "Courtney Jines", personaje: "Demetra" },
+            { actor: "George Clooney", personaje: "Presidente Devlin" }
+        ]
+    },
+    "intolerable-cruelty-2003": {
+        director: "Joel Coen",
+        elenco: [
+            { actor: "George Clooney", personaje: "Miles Massey" },
+            { actor: "Catherine Zeta-Jones", personaje: "Marylin" },
+            { actor: "Geoffrey Rush", personaje: "Donovan Donaly" },
+            { actor: "Cedric the Entertainer", personaje: "Gus Petch" },
+            { actor: "Edward Herrmann", personaje: "Rex Rexroth" },
+            { actor: "Paul Adelstein", personaje: "Wrigley" }
+        ]
+    },
+    "good-night-and-good-luck-2005": {
+        director: "George Clooney",
+        elenco: [
+            { actor: "David Strathairn", personaje: "Edward R. Murrow" },
+            { actor: "George Clooney", personaje: "Fred Friendly" },
+            { actor: "Patricia Clarkson", personaje: "Shirley Wershba" },
+            { actor: "Robert Downey Jr.", personaje: "Joe Wershba" },
+            { actor: "Jeff Daniels", personaje: "Sig Mickelson" },
+            { actor: "Frank Langella", personaje: "William Paley" }
+        ]
+    },
+    "the-good-german-2006": {
+        director: "Steven Soderbergh",
+        elenco: [
+            { actor: "George Clooney", personaje: "Jake Geismer" },
+            { actor: "Cate Blanchett", personaje: "Lena Brandt" },
+            { actor: "Tobey Maguire", personaje: "Tully" },
+            { actor: "Beau Bridges", personaje: "Coronel Muller" },
+            { actor: "Tony Curran", personaje: "Danny" },
+            { actor: "Leland Orser", personaje: "Bernie Teitel" }
+        ]
+    },
+    "michael-clayton-2007": {
+        director: "Tony Gilroy",
+        elenco: [
+            { actor: "George Clooney", personaje: "Michael Clayton" },
+            { actor: "Tom Wilkinson", personaje: "Arthur Edens" },
+            { actor: "Tilda Swinton", personaje: "Karen Crowder" },
+            { actor: "Sydney Pollack", personaje: "Marty Bach" },
+            { actor: "Michael O'Keefe", personaje: "Barry Grissom" }
+        ]
+    },
+    "leatherheads-2008": {
+        director: "George Clooney",
+        elenco: [
+            { actor: "George Clooney", personaje: "Dodge Connelly" },
+            { actor: "Renée Zellweger", personaje: "Lexie Littleton" },
+            { actor: "John Krasinski", personaje: "Carter Rutherford" },
+            { actor: "Jonathan Pryce", personaje: "CC Frazier" },
+            { actor: "Stephen Root", personaje: "Suds" }
+        ]
+    },
+    "burn-after-reading-2008": {
+        director: "Joel Coen y Ethan Coen",
+        elenco: [
+            { actor: "George Clooney", personaje: "Harry Pfarrer" },
+            { actor: "Frances McDormand", personaje: "Linda Litzke" },
+            { actor: "Brad Pitt", personaje: "Chad Feldheimer" },
+            { actor: "John Malkovich", personaje: "Osborne Cox" },
+            { actor: "Tilda Swinton", personaje: "Katie Cox" },
+            { actor: "Richard Jenkins", personaje: "Ted" }
+        ]
+    },
+    "fantastic-mr-fox-2009": {
+        director: "Wes Anderson",
+        elenco: [
+            { actor: "George Clooney", personaje: "Mr. Fox (voz)" },
+            { actor: "Meryl Streep", personaje: "Mrs. Fox (voz)" },
+            { actor: "Jason Schwartzman", personaje: "Ash (voz)" },
+            { actor: "Eric Chase Anderson", personaje: "Kristofferson (voz)" },
+            { actor: "Wallace Wolodarsky", personaje: "Kylie (voz)" },
+            { actor: "Willem Dafoe", personaje: "Rata (voz)" }
+        ]
+    },
+    "men-who-stare-at-goats-2009": {
+        director: "Grant Heslov",
+        elenco: [
+            { actor: "George Clooney", personaje: "Lyn Cassady" },
+            { actor: "Ewan McGregor", personaje: "Bob Wilton" },
+            { actor: "Jeff Bridges", personaje: "Bill Django" },
+            { actor: "Kevin Spacey", personaje: "Larry Hooper" },
+            { actor: "Robert Patrick", personaje: "Todd Nixon" },
+            { actor: "Stephen Lang", personaje: "General Hopgood" }
+        ]
+    },
+    "up-in-the-air-2009": {
+        director: "Jason Reitman",
+        elenco: [
+            { actor: "George Clooney", personaje: "Ryan Bingham" },
+            { actor: "Vera Farmiga", personaje: "Alex Goran" },
+            { actor: "Anna Kendrick", personaje: "Natalie Keener" },
+            { actor: "Jason Bateman", personaje: "Craig Gregory" },
+            { actor: "Amy Morton", personaje: "Kara Bingham" },
+            { actor: "Sam Elliott", personaje: "Maynard Finch" }
+        ]
+    },
     "midnight-sky-2020": {
         director: "George Clooney",
         elenco: [
