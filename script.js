@@ -5941,6 +5941,7 @@ const listaMedia = [
     { titulo: "Spider-Man/Superman (Crossover Marvel DC)", categoria: "marvel-realidades-alternativas", editorial: "panini", subtipo: "spider-man", tipo: "Cómic", poster: "https://acdn-us.mitiendanube.com/stores/001/184/069/products/spider-man-superman-1-6a8ca5110dfadcf41a17926923419880-1024-1024.webp" },
 ];
 if (typeof FLASH_ENTRADAS !== "undefined") listaMedia.push(...FLASH_ENTRADAS);
+if (typeof GREEN_ARROW_ENTRADAS !== "undefined") listaMedia.push(...GREEN_ARROW_ENTRADAS);
 
 // ==========================================
 // COLECCIONES (fichas que se abren y muestran progreso)
@@ -9597,6 +9598,16 @@ const colecciones = [
         peliculas: []
     },
     {
+        id: "green-arrow-run-usa",
+        titulo: "Green Arrow - Run completo en USA",
+        categoria: "dc-camino-heroe",
+        poster: "https://placehold.co/300x450?text=Green+Arrow+Run+USA",
+        esContenedor: true,
+        etiqueta: "Cómic",
+        progresoCategoria: "green-arrow-run-usa",
+        peliculas: []
+    },
+    {
         id: "marvel-comics-hub",
         etiqueta: "Colección",
         titulo: "Marvel",
@@ -10674,7 +10685,8 @@ function abrirColeccion(colId) {
         'james-gunn': '.btn-filtro-gunn[data-tipo="2020"]',
         'zack-snyder': '.btn-filtro-snyder[data-tipo="2020"]',
         'green-lantern-hal-jordan': '.btn-filtro-gl-hal[data-tipo="origen"]',
-        'flash-run-usa': '.btn-filtro-flash-run[data-tipo="todos"]',
+        'flash-run-usa': '.btn-filtro-run[data-tipo="todos"]',
+        'green-arrow-run-usa': '.btn-filtro-run[data-tipo="todos"]',
         'nuevos-52-orden-lectura': '.btn-filtro-nuevos52[data-tipo="lanzamiento"]',
         'camino-heroe-principal': '.btn-filtro-camino-principal[data-tipo="batman"]',
         'camino-heroe-elseworlds': '.btn-filtro-camino-elseworlds[data-tipo="batman"]',
@@ -10973,6 +10985,7 @@ function renderizarContenido() {
         "zack-snyder": "seccion-zack-snyder",
         "green-lantern-hal-jordan": "seccion-green-lantern-hal-jordan",
         "flash-run-usa": "seccion-flash-run-usa",
+        "green-arrow-run-usa": "seccion-green-arrow-run-usa",
         "nuevos-52-orden-lectura": "seccion-nuevos-52-orden-lectura",
         "post-crisis-dc": "seccion-post-crisis-dc",
         "pre-crisis-dc": "seccion-pre-crisis-dc",
@@ -16329,6 +16342,7 @@ const SECCIONES_COMICS_CON_MENU_FILTROS = {
     "nuevos-52-orden-lectura": ["grilla-nuevos-52-orden-lectura"],
     "green-lantern-hal-jordan": ["grilla-green-lantern-hal-jordan"],
     "flash-run-usa": ["grilla-flash-run-usa"],
+    "green-arrow-run-usa": ["grilla-green-arrow-run-usa"],
     "marvel-edad-plata": ["grilla-marvel-edad-plata"],
     "marvel-edad-bronce": ["grilla-marvel-edad-bronce"],
     "marvel-edad-moderna-1": ["grilla-marvel-edad-moderna-1"],
@@ -38117,15 +38131,18 @@ botonesFiltroGlHal.forEach(boton => {
     });
 });
 
-// FILTROS "FLASH - RUN COMPLETO USA" (por volumen)
-const botonesFiltroFlashRun = document.querySelectorAll('.btn-filtro-flash-run');
-botonesFiltroFlashRun.forEach(boton => {
-    boton.addEventListener('click', function() {
-        botonesFiltroFlashRun.forEach(b => b.classList.remove('activo'));
-        this.classList.add('activo');
-        const tipoElegido = this.getAttribute('data-tipo');
-        document.querySelectorAll('#seccion-flash-run-usa .tarjeta-media').forEach(tarjeta => {
-            tarjeta.style.display = (tipoElegido === 'todos' || tarjeta.getAttribute('data-subtipo') === tipoElegido) ? 'flex' : 'none';
+// FILTROS DE LOS RUNS COMPLETOS (Flash, Green Arrow): por era de DC o por volumen (data-subtipo = "vol,era")
+['flash-run-usa', 'green-arrow-run-usa'].forEach(idRun => {
+    const botonesRun = document.querySelectorAll('#seccion-' + idRun + ' .btn-filtro-run');
+    botonesRun.forEach(boton => {
+        boton.addEventListener('click', function() {
+            botonesRun.forEach(b => b.classList.remove('activo'));
+            this.classList.add('activo');
+            const tipoElegido = this.getAttribute('data-tipo');
+            document.querySelectorAll('#seccion-' + idRun + ' .tarjeta-media').forEach(tarjeta => {
+                const tags = (tarjeta.getAttribute('data-subtipo') || '').split(',');
+                tarjeta.style.display = (tipoElegido === 'todos' || tags.includes(tipoElegido)) ? 'flex' : 'none';
+            });
         });
     });
 });
@@ -50725,12 +50742,14 @@ if(btnVolverNuevos52OrdenLectura) {
     });
 }
 
-const btnVolverFlashRun = document.getElementById('btn-volver-flash-run-usa');
-if(btnVolverFlashRun) {
-    btnVolverFlashRun.addEventListener('click', () => {
-        cambiarSeccion(document.getElementById('seccion-dc-camino-heroe'));
-    });
-}
+['flash-run-usa', 'green-arrow-run-usa'].forEach(idRun => {
+    const btnVolverRun = document.getElementById('btn-volver-' + idRun);
+    if(btnVolverRun) {
+        btnVolverRun.addEventListener('click', () => {
+            cambiarSeccion(document.getElementById('seccion-dc-camino-heroe'));
+        });
+    }
+});
 
 const btnVolverGreenLanternHalJordan = document.getElementById('btn-volver-green-lantern-hal-jordan');
 if(btnVolverGreenLanternHalJordan) {
@@ -54915,6 +54934,7 @@ const LT_ERAS = {
     'absolute-dc':               { u: 'DC',     n: 'Absolute DC',                      r: 7 },
     'green-lantern-hal-jordan':  { u: 'DC',     n: 'Línea aparte: Green Lantern (Hal Jordan)', r: 20 },
     'flash-run-usa':             { u: 'DC',     n: 'Línea aparte: Flash (run completo USA)', r: 22 },
+    'green-arrow-run-usa':       { u: 'DC',     n: 'Línea aparte: Green Arrow (run completo USA)', r: 23 },
     'elseworlds-otros-dc':       { u: 'DC',     n: 'Línea aparte: Elseworlds y otros', r: 21 },
     'marvel-edad-plata':         { u: 'Marvel', n: 'Edad de Plata (1961-1970)',        r: 1 },
     'marvel-edad-bronce':        { u: 'Marvel', n: 'Edad de Bronce (1970-1986)',       r: 2 },
