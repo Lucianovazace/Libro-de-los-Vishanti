@@ -2358,6 +2358,22 @@ const listaMedia = [
     { titulo: "Guardians of the Galaxy Vol. 3", categoria: "chris-pratt", subtipo: "2020", tipo: "Película", fichaTecnicaId: "guardians-of-the-galaxy-3", poster: "https://assets-prd.ignimgs.com/2022/12/01/guardians-of-the-galaxy-vol-3-1669932411159.jfif" },
     { titulo: "The Super Mario Bros. Movie", categoria: "chris-pratt", subtipo: "2020", tipo: "Película", fichaTecnicaId: "the-super-mario-bros-movie-2023", poster: "https://image.tmdb.org/t/p/w500/ivujxsfjTxkhaxVKq2ZSTcQl5DY.jpg" },
     { titulo: "The Super Mario Galaxy Movie", categoria: "chris-pratt", subtipo: "2020", tipo: "Película", fichaTecnicaId: "the-super-mario-galaxy-movie-2026", poster: "https://image.tmdb.org/t/p/w500/bIMyyqHs9087tvi5dU7RDgzQeWm.jpg" },
+    { titulo: "Fantastic Four", categoria: "chris-evans", subtipo: "2000", tipo: "Película", fichaTecnicaId: "fantastic-four-2005", poster: "https://m.media-amazon.com/images/I/71nlKnBmb4L.jpg" },
+    { titulo: "Fantastic Four: Rise of the Silver Surfer", categoria: "chris-evans", subtipo: "2000", tipo: "Película", fichaTecnicaId: "fantastic-four-silver-surfer-2007", poster: "https://imaginus.ca/cdn/shop/products/A1432F_4e5006fc-9bff-4cc9-8ded-ec5b3c1ff9e4_1604x.jpg?v=1654713321" },
+    { titulo: "Captain America: The First Avenger", categoria: "chris-evans", subtipo: "2010", tipo: "Película", fichaTecnicaId: "capitan-america-1", poster: "https://m.media-amazon.com/images/I/81U9EbWexxL.jpg" },
+    { titulo: "The Avengers", categoria: "chris-evans", subtipo: "2010", tipo: "Película", fichaTecnicaId: "avengers-1", poster: "https://filmartgallery.com/cdn/shop/products/The-Avengers-Vintage-Movie-Poster-Original_1024x1024.jpg?v=1771946695" },
+    { titulo: "Captain America: The Winter Soldier", categoria: "chris-evans", subtipo: "2010", tipo: "Película", fichaTecnicaId: "capitan-america-winter-soldier", poster: "https://www.hollywoodreporter.com/wp-content/uploads/2014/01/captain_america_the_winter_soldier.jpg" },
+    { titulo: "Avengers: Age of Ultron", categoria: "chris-evans", subtipo: "2010", tipo: "Película", fichaTecnicaId: "avengers-age-of-ultron", poster: "https://collider.com/wp-content/uploads/avengers-age-of-ultron-poster1.jpg" },
+    { titulo: "Captain America: Civil War", categoria: "chris-evans", subtipo: "2010", tipo: "Película", fichaTecnicaId: "capitan-america-civil-war", poster: "https://heroichollywood.com/wp-content/uploads/2015/11/img-26.jpg" },
+    { titulo: "Spider-Man: Homecoming", categoria: "chris-evans", subtipo: "2010", tipo: "Película", fichaTecnicaId: "spiderman-homecoming", poster: "https://m.media-amazon.com/images/I/A1mjWWH6mFL.jpg" },
+    { titulo: "Avengers: Infinity War", categoria: "chris-evans", subtipo: "2010", tipo: "Película", fichaTecnicaId: "avengers-infinity-war", poster: "https://www.blackfilm.com/read/wp-content/uploads/2017/11/Avengers-Infinity-War-Teaser-Poster.jpg" },
+    { titulo: "Avengers: Endgame", categoria: "chris-evans", subtipo: "2010", tipo: "Película", fichaTecnicaId: "avengers-endgame", poster: "https://cdn.marvel.com/content/2x/MLou2_Teaser_1-Sht_v6_Lg.jpg" },
+    { titulo: "Lightyear", categoria: "chris-evans", subtipo: "2020", tipo: "Película", poster: "https://lumiere-a.akamaihd.net/v1/images/p_243_ster_lightyear_9209f1b3.jpeg" },
+    { titulo: "The Gray Man", categoria: "chris-evans", subtipo: "2020", tipo: "Película", poster: "https://m.media-amazon.com/images/M/MV5BZmFhZTNlNzctZGQzZi00MTA3LThiNjMtYWQzNjUzMjNjZjA3XkEyXkFqcGc@.V1.jpg" },
+    { titulo: "Deadpool & Wolverine", categoria: "chris-evans", subtipo: "2020", tipo: "Película", fichaTecnicaId: "deadpool-wolverine-2024", poster: "https://m.media-amazon.com/images/I/61AwaBKmGXL.jpg" },
+    { titulo: "Honey Don’t!", categoria: "chris-evans", subtipo: "2020", tipo: "Película", fichaTecnicaId: "honey-dont-2025", poster: "https://image.tmdb.org/t/p/w500/fJm3kmd9NLZWypMas7g34oNFgbk.jpg" },
+    { titulo: "Materialists", categoria: "chris-evans", subtipo: "2020", tipo: "Película", poster: "https://images.justwatch.com/poster/329711270/s718/materialists.jpg" },
+    { titulo: "Sacrifice", categoria: "chris-evans", subtipo: "2020", tipo: "Película", fichaTecnicaId: "sacrifice-2026", poster: "https://image.tmdb.org/t/p/w500/aq09lGYP1rK0tzse4dJRvYK87od.jpg" },
     { titulo: "School Ties", categoria: "brendan-fraser", subtipo: "1990", tipo: "Película", fichaTecnicaId: "school-ties-1992", poster: "https://image.tmdb.org/t/p/w500/A0JFDj7boz192meixPkaFV07JTY.jpg" },
     { titulo: "Extraordinary Measures", categoria: "brendan-fraser", subtipo: "2010", tipo: "Película", fichaTecnicaId: "extraordinary-measures-2010", poster: "https://image.tmdb.org/t/p/w500/3KoxLZ2yeGSIHgQdE0PUU8Z6J7w.jpg" },
     { titulo: "The Whale", categoria: "brendan-fraser", subtipo: "2020", tipo: "Película", poster: "https://image.tmdb.org/t/p/original/bPlmqR1cgK8bYIo8aAVw69KkzxX.jpg" },
@@ -6227,6 +6243,16 @@ const colecciones = [
         peliculas: []
     },
     {
+        id: "chris-evans",
+        titulo: "Chris Evans",
+        categoria: "actores",
+        poster: "https://m.media-amazon.com/images/I/81U9EbWexxL.jpg",
+        esContenedor: true,
+        etiqueta: "Actor",
+        progresoCategoria: "chris-evans",
+        peliculas: []
+    },
+    {
         id: "brendan-fraser",
         titulo: "Brendan Fraser",
         categoria: "actores",
@@ -10072,6 +10098,7 @@ function abrirColeccion(colId) {
         'margaret-qualley': '.btn-filtro-qualley[data-tipo="2020"]',
         'emma-watson': '.btn-filtro-watson[data-tipo="2010"]',
         'chris-pratt': '.btn-filtro-chrispratt[data-tipo="2020"]',
+        'chris-evans': '.btn-filtro-chrisevans[data-tipo="2020"]',
         'brendan-fraser': '.btn-filtro-brendanfraser[data-tipo="2020"]',
         'hugh-jackman': '.btn-filtro-jackman[data-tipo="2020"]',
         'olivia-colman': '.btn-filtro-colman[data-tipo="2020"]',
@@ -10359,6 +10386,7 @@ function renderizarContenido() {
         "margaret-qualley": "seccion-margaret-qualley",
         "emma-watson": "seccion-emma-watson",
         "chris-pratt": "seccion-chris-pratt",
+        "chris-evans": "seccion-chris-evans",
         "brendan-fraser": "seccion-brendan-fraser",
         "hugh-jackman": "seccion-hugh-jackman",
         "olivia-colman": "seccion-olivia-colman",
@@ -13188,6 +13216,13 @@ if(btnVolverEmmaCorrin) {
 const btnVolverChrisPratt = document.getElementById('btn-volver-chris-pratt');
 if(btnVolverChrisPratt) {
     btnVolverChrisPratt.addEventListener('click', () => {
+        cambiarSeccion(document.getElementById('seccion-actores'));
+    });
+}
+
+const btnVolverChrisEvans = document.getElementById('btn-volver-chris-evans');
+if(btnVolverChrisEvans) {
+    btnVolverChrisEvans.addEventListener('click', () => {
         cambiarSeccion(document.getElementById('seccion-actores'));
     });
 }
@@ -32454,6 +32489,16 @@ botonesFiltroChrisPratt.forEach(boton => {
     });
 });
 inicializarFiltroTipoActor('seccion-chris-pratt', 'btn-filtro-chrispratt');
+
+const botonesFiltroChrisEvans = document.querySelectorAll('.btn-filtro-chrisevans');
+botonesFiltroChrisEvans.forEach(boton => {
+    boton.addEventListener('click', function() {
+        botonesFiltroChrisEvans.forEach(b => b.classList.remove('activo'));
+        this.classList.add('activo');
+        aplicarFiltroTipoYDecadaActor('seccion-chris-evans', 'btn-filtro-chrisevans');
+    });
+});
+inicializarFiltroTipoActor('seccion-chris-evans', 'btn-filtro-chrisevans');
 
 const botonesFiltroBrendanFraser = document.querySelectorAll('.btn-filtro-brendanfraser');
 botonesFiltroBrendanFraser.forEach(boton => {

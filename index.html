@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Libro de los Vishanti</title>
 <script>if(new Date().getMonth()===10)document.documentElement.classList.add('musicales-activo');</script>
-<link rel="stylesheet" href="style.css?v=20261205cpr">
+<link rel="stylesheet" href="style.css?v=20261205cev">
 <script src="https://www.gstatic.com/firebasejs/10.7.1/firebase-app-compat.js"></script>
 <script src="https://www.gstatic.com/firebasejs/10.7.1/firebase-auth-compat.js"></script>
 <script src="https://www.gstatic.com/firebasejs/10.7.1/firebase-firestore-compat.js"></script>
@@ -715,6 +715,23 @@
             <button class="btn-filtro-chrispratt activo" data-tipo="2020">Década de 2020</button>
             <button class="btn-filtro-chrispratt" data-tipo="2010">Década de 2010</button>
             <button class="btn-filtro-chrispratt" data-tipo="2000">Década de 2000</button>
+        </div>
+        <div class="grilla-biblioteca"></div>
+    </section>
+
+    <!-- COLECCIÓN: CHRIS EVANS (contenedor con filtros por década) -->
+    <section id="seccion-chris-evans" class="oculto">
+        <button class="btn-volver" id="btn-volver-chris-evans">← Volver a Actores</button>
+        <h2>Chris Evans</h2>
+        <div class="filtros-seccion">
+            <button class="btn-filtro-tipo-actor activo" data-tipo-medio="todo">Todo</button>
+            <button class="btn-filtro-tipo-actor" data-tipo-medio="pelis">Películas</button>
+            <button class="btn-filtro-tipo-actor" data-tipo-medio="series">Series</button>
+        </div>
+        <div class="filtros-seccion">
+            <button class="btn-filtro-chrisevans activo" data-tipo="2020">Década de 2020</button>
+            <button class="btn-filtro-chrisevans" data-tipo="2010">Década de 2010</button>
+            <button class="btn-filtro-chrisevans" data-tipo="2000">Década de 2000</button>
         </div>
         <div class="grilla-biblioteca"></div>
     </section>
@@ -37660,6 +37677,6 @@
 <div id="contenedor-notificaciones-logros"></div>
 
 <script src="futbol-data.js"></script>
-<script src="script.js?v=20261205cpr"></script>
+<script src="script.js?v=20261205cev"></script>
 </body>
 </html>
