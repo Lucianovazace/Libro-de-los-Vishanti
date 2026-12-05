@@ -1581,7 +1581,7 @@ const listaMedia = [
     { titulo: "Bring Them Down", categoria: "barry-keoghan", subtipo: "2020", tipo: "Película", poster: "https://m.media-amazon.com/images/M/MV5BNWVhMGNlODgtYzAyMS00OGJhLTkyOGItNDY3MjA4NjVjYzMzXkEyXkFqcGc@._V1_FMjpg_UX1000_.jpg" },
     { titulo: "Hurry Up Tomorrow", categoria: "barry-keoghan", subtipo: "2020", tipo: "Película", poster: "https://m.media-amazon.com/images/M/MV5BNDQ2MGIyNDQtYjVhOS00ZjI1LWFmYzctMWI2MGZhZGFhZWM4XkEyXkFqcGc@._V1_.jpg" },
     { titulo: "Crime 101", categoria: "barry-keoghan", subtipo: "2020", tipo: "Película", fichaTecnicaId: "crime-101-2026", poster: "https://m.media-amazon.com/images/M/MV5BZThlN2M4ZTUtYTU3Mi00MDE5LWFhYWUtNjkxMWEwNjUwNDVhXkEyXkFqcGc@._V1_.jpg" },
-    { titulo: "Peaky Blinders: The Immortal Man", categoria: "barry-keoghan", subtipo: "2020", tipo: "Película", poster: "https://m.media-amazon.com/images/M/MV5BNTdlNTNjNjctYTg2MC00NTFlLTliNTctODFiZjZmNWRkYTVlXkEyXkFqcGc@._V1_.jpg" },
+    { titulo: "Peaky Blinders: The Immortal Man", categoria: "barry-keoghan", subtipo: "2020", tipo: "Película", fichaTecnicaId: "peaky-blinders-immortal-man-2026", poster: "https://m.media-amazon.com/images/M/MV5BNTdlNTNjNjctYTg2MC00NTFlLTliNTctODFiZjZmNWRkYTVlXkEyXkFqcGc@._V1_.jpg" },
     { titulo: "Butterfly Jam", categoria: "barry-keoghan", subtipo: "2020", tipo: "Película", poster: "https://a.ltrbxd.com/resized/film-poster/8/2/6/5/6/1/826561-butterfly-jam-2026-0-600-0-900-crop.jpg?v=f75124f773" },
 
     // --- THE MATRIX SAGA (con filtros "Películas" y "Todo") ---
@@ -2568,6 +2568,35 @@ const listaMedia = [
     { titulo: "IF", categoria: "george-clooney", subtipo: "2020", tipo: "Película", fichaTecnicaId: "if-2024", poster: "https://image.tmdb.org/t/p/w500/ylkMYnZUo8LhKN3jGzdOz2JzGnh.jpg" },
     { titulo: "Wolfs", categoria: "george-clooney", subtipo: "2020", tipo: "Película", fichaTecnicaId: "wolfs-2024", poster: "https://image.tmdb.org/t/p/w500/vOX1Zng472PC2KnS0B9nRfM8aaZ.jpg" },
     { titulo: "Jay Kelly", categoria: "george-clooney", subtipo: "2020", tipo: "Película", fichaTecnicaId: "jay-kelly-2025", poster: "https://image.tmdb.org/t/p/w500/aeOCq6H3he7AGQdmr0we7q0o2zk.jpg" },
+    { titulo: "Nya tider", categoria: "rebecca-ferguson", subtipo: "1990", tipo: "Serie", fichaTecnicaId: "nya-tider-serie", poster: "https://image.tmdb.org/t/p/w500/3dodshdES4YlIr71mhMoMR4YUpg.jpg" },
+    { titulo: "Ocean Ave.", categoria: "rebecca-ferguson", subtipo: "2000", tipo: "Serie", fichaTecnicaId: "ocean-ave-serie", poster: "https://image.tmdb.org/t/p/w500/omD2bYcAhlkBNnSViBEEBcvO4On.jpg" },
+    { titulo: "Drowning Ghost", categoria: "rebecca-ferguson", subtipo: "2000", tipo: "Película", fichaTecnicaId: "drowning-ghost-2004", poster: "https://image.tmdb.org/t/p/w500/zkoh6mbwquEkqw8npcC1Ym7po10.jpg" },
+    { titulo: "A One-Way Trip to Antibes", categoria: "rebecca-ferguson", subtipo: "2010", tipo: "Película", fichaTecnicaId: "one-way-trip-to-antibes-2011", poster: "https://image.tmdb.org/t/p/w500/sLDVepEEsrR7UF7lYsvACJaYwJd.jpg" },
+    { titulo: "Us", categoria: "rebecca-ferguson", subtipo: "2010", tipo: "Película", fichaTecnicaId: "us-vi-2013", poster: "https://image.tmdb.org/t/p/w500/jUfcJW67cdRDRDQqKx1MN1qXscg.jpg" },
+    { titulo: "The White Queen", categoria: "rebecca-ferguson", subtipo: "2010", tipo: "Serie", fichaTecnicaId: "white-queen-serie", poster: "https://image.tmdb.org/t/p/w500/8dB8lh4OeQZz0A3gDu5aKwm25kU.jpg" },
+    { titulo: "Hercules", categoria: "rebecca-ferguson", subtipo: "2010", tipo: "Película", fichaTecnicaId: "hercules-2014", poster: "https://image.tmdb.org/t/p/w500/tkFyjEY12cse5OreUhhjQZDNf3P.jpg" },
+    { titulo: "The Red Tent", categoria: "rebecca-ferguson", subtipo: "2010", tipo: "Serie", fichaTecnicaId: "red-tent-serie", poster: "https://image.tmdb.org/t/p/w500/eZffDwKkM8hO0gbzOXrQ1eyKhkx.jpg" },
+    { titulo: "Mission: Impossible - Rogue Nation", categoria: "rebecca-ferguson", subtipo: "2010", tipo: "Película", fichaTecnicaId: "mission-impossible-rogue-nation-2015", poster: "https://image.tmdb.org/t/p/w500/jwqL7croP7JMVfz0l9o7V4yJsJO.jpg" },
+    { titulo: "Despite the Falling Snow", categoria: "rebecca-ferguson", subtipo: "2010", tipo: "Película", fichaTecnicaId: "despite-the-falling-snow-2016", poster: "https://image.tmdb.org/t/p/w500/9RrsACZL52d9J9XdDQdAu5DZqJd.jpg" },
+    { titulo: "Florence Foster Jenkins", categoria: "rebecca-ferguson", subtipo: "2010", tipo: "Película", fichaTecnicaId: "florence-foster-jenkins-2016", poster: "https://image.tmdb.org/t/p/w500/1HAdtUchzWEo0LMFHrgD2UBIBS3.jpg" },
+    { titulo: "The Girl on the Train", categoria: "rebecca-ferguson", subtipo: "2010", tipo: "Película", fichaTecnicaId: "girl-on-the-train-2016", poster: "https://image.tmdb.org/t/p/w500/oY7Cxc2lBqC11LA0sTzrUmsVzvh.jpg" },
+    { titulo: "Life", categoria: "rebecca-ferguson", subtipo: "2010", tipo: "Película", fichaTecnicaId: "life-2017", poster: "https://image.tmdb.org/t/p/w500/dPocfJzDv9yDb0ifcgMdG88SBnM.jpg" },
+    { titulo: "The Snowman", categoria: "rebecca-ferguson", subtipo: "2010", tipo: "Película", fichaTecnicaId: "the-snowman-2017", poster: "https://image.tmdb.org/t/p/original/mKsQ8KMOk0VBX26Ev0Lj6EmfGJu.jpg" },
+    { titulo: "The Greatest Showman", categoria: "rebecca-ferguson", subtipo: "2010", tipo: "Película", fichaTecnicaId: "el-gran-showman-2017", poster: "https://image.tmdb.org/t/p/original/kXHTyYMrJwuFGEXg5RXtJOboIpD.jpg" },
+    { titulo: "Mission: Impossible - Fallout", categoria: "rebecca-ferguson", subtipo: "2010", tipo: "Película", fichaTecnicaId: "mission-impossible-fallout-2018", poster: "https://image.tmdb.org/t/p/w500/2C9F6VmgDTfNCSKPCecadEngsr1.jpg" },
+    { titulo: "The Kid Who Would Be King", categoria: "rebecca-ferguson", subtipo: "2010", tipo: "Película", fichaTecnicaId: "kid-who-would-be-king-2019", poster: "https://image.tmdb.org/t/p/w500/aWENxGrJmXmHvifG6x2aYnpovXI.jpg" },
+    { titulo: "Men in Black: International", categoria: "rebecca-ferguson", subtipo: "2010", tipo: "Película", fichaTecnicaId: "men-in-black-international-2019", poster: "https://image.tmdb.org/t/p/w500/r9m2pOTn00gJrNrqJGHjLAOtzMN.jpg" },
+    { titulo: "Cold Night", categoria: "rebecca-ferguson", subtipo: "2010", tipo: "Película", fichaTecnicaId: "cold-night-2019", poster: "https://image.tmdb.org/t/p/w500/uHZnmtn8VCfzTdAR6jIdY32QZNh.jpg" },
+    { titulo: "Doctor Sleep", categoria: "rebecca-ferguson", subtipo: "2010", tipo: "Película", fichaTecnicaId: "doctor-sleep-2019", poster: "https://image.tmdb.org/t/p/original/eNuxK506u8gF3Mxq1aY0JRbxFoF.jpg" },
+    { titulo: "Reminiscence", categoria: "rebecca-ferguson", subtipo: "2020", tipo: "Película", fichaTecnicaId: "reminiscence-2021", poster: "https://image.tmdb.org/t/p/w500/zsayQJMu0NkWtI3Nm3XAnA2sIs6.jpg" },
+    { titulo: "Dune: Parte Uno", categoria: "rebecca-ferguson", subtipo: "2020", tipo: "Película", fichaTecnicaId: "dune-parte-uno", poster: "https://cdn.europosters.eu/image/1300/302577.jpg" },
+    { titulo: "Silo", categoria: "rebecca-ferguson", subtipo: "2020", tipo: "Serie", fichaTecnicaId: "silo-serie", poster: "https://image.tmdb.org/t/p/w500/r2QXomqKjkKHVtYGGtkf2l2Y7go.jpg" },
+    { titulo: "Mission: Impossible - Dead Reckoning Part One", categoria: "rebecca-ferguson", subtipo: "2020", tipo: "Película", fichaTecnicaId: "mission-impossible-dead-reckoning-2023", poster: "https://image.tmdb.org/t/p/w500/tyuBWhADudiwYY5po8YLrJmI46R.jpg" },
+    { titulo: "Dune: Parte Dos", categoria: "rebecca-ferguson", subtipo: "2020", tipo: "Película", fichaTecnicaId: "dune-parte-dos", poster: "https://deadline.com/wp-content/uploads/2023/05/FvIhyI9aUAUZz6l.jpeg?w=819" },
+    { titulo: "A House of Dynamite", categoria: "rebecca-ferguson", subtipo: "2020", tipo: "Película", fichaTecnicaId: "house-of-dynamite-2025", poster: "https://image.tmdb.org/t/p/w500/eB3Tl6xo9VNiN6YIi9XV44v6dab.jpg" },
+    { titulo: "Mercy", categoria: "rebecca-ferguson", subtipo: "2020", tipo: "Película", fichaTecnicaId: "mercy-2026", poster: "https://image.tmdb.org/t/p/w500/91gH7E7Jqc2QSuKbp8OWQxbyh1Q.jpg" },
+    { titulo: "Peaky Blinders: The Immortal Man", categoria: "rebecca-ferguson", subtipo: "2020", tipo: "Película", fichaTecnicaId: "peaky-blinders-immortal-man-2026", poster: "https://image.tmdb.org/t/p/w500/dVa9TYV5o4905OvwtiV0LSUW9Yd.jpg" },
+    { titulo: "The Magic Faraway Tree", categoria: "rebecca-ferguson", subtipo: "2020", tipo: "Película", fichaTecnicaId: "magic-faraway-tree-2026", poster: "https://image.tmdb.org/t/p/w500/6J6uCCvCUh5RQpKwrpMxUenHXkz.jpg" },
     { titulo: "Black and White", categoria: "michael-b-jordan", subtipo: "1990", tipo: "Película", fichaTecnicaId: "black-and-white-1999", poster: "https://image.tmdb.org/t/p/w500/nPSObecZfzS26JZZfVgZMZB8k9S.jpg" },
     { titulo: "Hardball", categoria: "michael-b-jordan", subtipo: "2000", tipo: "Película", fichaTecnicaId: "hardball-2001", poster: "https://image.tmdb.org/t/p/w500/vaQ76Vv361SdSePpp4AUh2ieSNt.jpg" },
     { titulo: "The Wire", categoria: "michael-b-jordan", subtipo: "2000", tipo: "Serie", fichaTecnicaId: "the-wire-serie", poster: "https://image.tmdb.org/t/p/w500/4lbclFySvugI51fwsyxBTOm4DqK.jpg" },
@@ -2874,7 +2903,7 @@ const listaMedia = [
     { titulo: "Under The Banner of Heaven", categoria: "andrew-garfield", subtipo: "2020", tipo: "Serie", poster: "https://m.media-amazon.com/images/M/MV5BMDM2ZTA1ZjItMDlhNS00ZTMyLWI5MDEtOTk0YWI5ZmZjZjBkXkEyXkFqcGc@._V1_.jpg" },
     { titulo: "We Live in Time", categoria: "andrew-garfield", subtipo: "2020", tipo: "Película", fichaTecnicaId: "we-live-in-time-2024", poster: "https://image.tmdb.org/t/p/original/vEmiJetB0C7VJjw60QNXO0oMMws.jpg" },
     { titulo: "After the Hunt", categoria: "andrew-garfield", subtipo: "2020", tipo: "Película", fichaTecnicaId: "after-the-hunt-2025", poster: "https://m.media-amazon.com/images/M/MV5BMzYyOTAwODEtZTY4My00MjVkLWJjYjUtMjE2N2UzYTE3MTY3XkEyXkFqcGc@._V1_.jpg" },
-    { titulo: "The Magic Faraway Tree", categoria: "andrew-garfield", subtipo: "2020", tipo: "Película", poster: "https://m.media-amazon.com/images/M/MV5BNGUzNzQzNWQtZTI2My00YmE2LTkyYzItNzFhMTM3OTVkYmNlXkEyXkFqcGc@._V1_.jpg" },
+    { titulo: "The Magic Faraway Tree", categoria: "andrew-garfield", subtipo: "2020", tipo: "Película", fichaTecnicaId: "magic-faraway-tree-2026", poster: "https://m.media-amazon.com/images/M/MV5BNGUzNzQzNWQtZTI2My00YmE2LTkyYzItNzFhMTM3OTVkYmNlXkEyXkFqcGc@._V1_.jpg" },
     { titulo: "The Uprising", categoria: "andrew-garfield", subtipo: "2020", tipo: "Película", poster: "https://m.media-amazon.com/images/M/MV5BODc1ZWRlMjQtMDc4NC00ODczLWIwNGMtZmFlZjA3YzIyZWVhXkEyXkFqcGc@._V1_FMjpg_UX1000_.jpg" },
 
     // --- MARVEL MULTIVERSO: UNIVERSAL ---
@@ -6716,6 +6745,16 @@ const colecciones = [
         peliculas: []
     },
     {
+        id: "rebecca-ferguson",
+        titulo: "Rebecca Ferguson",
+        categoria: "actores",
+        poster: "https://image.tmdb.org/t/p/w500/r2QXomqKjkKHVtYGGtkf2l2Y7go.jpg",
+        esContenedor: true,
+        etiqueta: "Actriz",
+        progresoCategoria: "rebecca-ferguson",
+        peliculas: []
+    },
+    {
         id: "george-clooney",
         titulo: "George Clooney",
         categoria: "actores",
@@ -10474,6 +10513,7 @@ function abrirColeccion(colId) {
         'emma-watson': '.btn-filtro-watson[data-tipo="2010"]',
         'chris-pratt': '.btn-filtro-chrispratt[data-tipo="2020"]',
         'chris-evans': '.btn-filtro-chrisevans[data-tipo="2020"]',
+        'rebecca-ferguson': '.btn-filtro-rferguson[data-tipo="2020"]',
         'george-clooney': '.btn-filtro-clooney[data-tipo="2020"]',
         'michael-b-jordan': '.btn-filtro-mbjordan[data-tipo="2020"]',
         'orlando-bloom': '.btn-filtro-orlandobloom[data-tipo="2020"]',
@@ -10768,6 +10808,7 @@ function renderizarContenido() {
         "emma-watson": "seccion-emma-watson",
         "chris-pratt": "seccion-chris-pratt",
         "chris-evans": "seccion-chris-evans",
+        "rebecca-ferguson": "seccion-rebecca-ferguson",
         "george-clooney": "seccion-george-clooney",
         "michael-b-jordan": "seccion-michael-b-jordan",
         "orlando-bloom": "seccion-orlando-bloom",
@@ -12151,6 +12192,22 @@ botonesFiltroBiblioteca.forEach(boton => {
 // idFicha -> títulos alternativos separados por "|". Para sumar uno nuevo, agregá una línea.
 // ==========================================
 const TITULOS_ES_BUSQUEDA = {
+    "drowning-ghost-2004": "Strandvaskaren",
+    "one-way-trip-to-antibes-2011": "En enkel till Antibes",
+    "us-vi-2013": "Vi",
+    "white-queen-serie": "La reina blanca",
+    "red-tent-serie": "La tienda roja",
+    "hercules-2014": "Hércules (2014)",
+    "mission-impossible-rogue-nation-2015": "Misión: Imposible - Nación secreta",
+    "florence-foster-jenkins-2016": "Florence",
+    "girl-on-the-train-2016": "La chica del tren",
+    "life-2017": "Life: Vida inteligente",
+    "mission-impossible-fallout-2018": "Misión: Imposible - Repercusión",
+    "kid-who-would-be-king-2019": "Nacido para ser rey",
+    "mission-impossible-dead-reckoning-2023": "Misión: Imposible - Sentencia mortal",
+    "house-of-dynamite-2025": "Una casa de dinamita",
+    "mercy-2026": "Sin piedad",
+    "peaky-blinders-immortal-man-2026": "Peaky Blinders: El hombre inmortal",
     "hardball-2001": "Juego de honor",
     "the-wire-serie": "Los vigilantes",
     "lie-to-me-serie": "Miénteme",
@@ -18445,6 +18502,23 @@ if (btnVolverFichaHawkeyeSerie) {
     }
 });
 
+const btnVolverRFerguson = document.getElementById('btn-volver-rebecca-ferguson');
+if (btnVolverRFerguson) {
+    btnVolverRFerguson.addEventListener('click', () => cambiarSeccion(document.getElementById('seccion-actores')));
+}
+
+["drowning-ghost-2004", "nya-tider-serie", "ocean-ave-serie", "one-way-trip-to-antibes-2011", "us-vi-2013", "white-queen-serie", "red-tent-serie", "hercules-2014", "mission-impossible-rogue-nation-2015", "despite-the-falling-snow-2016", "florence-foster-jenkins-2016", "girl-on-the-train-2016", "life-2017", "mission-impossible-fallout-2018", "kid-who-would-be-king-2019", "cold-night-2019", "mission-impossible-dead-reckoning-2023", "silo-serie", "house-of-dynamite-2025", "mercy-2026", "peaky-blinders-immortal-man-2026", "magic-faraway-tree-2026"].forEach(id => {
+    const btn = document.getElementById('btn-volver-ficha-' + id);
+    if (btn) {
+        btn.addEventListener('click', () => {
+            const seccionFicha = document.getElementById('seccion-ficha-' + id);
+            const idOrigen = seccionFicha ? seccionFicha.dataset.origen : '';
+            const seccionOrigen = idOrigen ? document.getElementById(idOrigen) : null;
+            cambiarSeccion(seccionOrigen || document.getElementById('seccion-rebecca-ferguson'));
+        });
+    }
+});
+
 const btnVolverFichaLegoJurassicWorld = document.getElementById('btn-volver-ficha-lego-jurassic-world');
 
 
@@ -18456,6 +18530,28 @@ const btnVolverFichaLegoJurassicWorld = document.getElementById('btn-volver-fich
 // nueva, mientras el juego ya esté agregado a alguna colección.
 // ==========================================
 const FICHAS_TECNICAS_TITULOS = {
+    "drowning-ghost-2004": "Drowning Ghost",
+    "nya-tider-serie": "Nya tider",
+    "ocean-ave-serie": "Ocean Ave.",
+    "one-way-trip-to-antibes-2011": "A One-Way Trip to Antibes",
+    "us-vi-2013": "Us",
+    "white-queen-serie": "The White Queen",
+    "red-tent-serie": "The Red Tent",
+    "hercules-2014": "Hercules",
+    "mission-impossible-rogue-nation-2015": "Mission: Impossible - Rogue Nation",
+    "despite-the-falling-snow-2016": "Despite the Falling Snow",
+    "florence-foster-jenkins-2016": "Florence Foster Jenkins",
+    "girl-on-the-train-2016": "The Girl on the Train",
+    "life-2017": "Life",
+    "mission-impossible-fallout-2018": "Mission: Impossible - Fallout",
+    "kid-who-would-be-king-2019": "The Kid Who Would Be King",
+    "cold-night-2019": "Cold Night",
+    "mission-impossible-dead-reckoning-2023": "Mission: Impossible - Dead Reckoning Part One",
+    "silo-serie": "Silo",
+    "house-of-dynamite-2025": "A House of Dynamite",
+    "mercy-2026": "Mercy",
+    "peaky-blinders-immortal-man-2026": "Peaky Blinders: The Immortal Man",
+    "magic-faraway-tree-2026": "The Magic Faraway Tree",
     "grizzly-ii-revenge-1983": "Grizzly II: Revenge",
     "er-1984-serie": "E/R",
     "the-facts-of-life-serie": "The Facts of Life",
@@ -19884,6 +19980,245 @@ function inyectarReparto(seccionFichaId, elenco, director) {
 }
 
 const REPARTO_PELICULAS = {
+    "drowning-ghost-2004": {
+        director: "Mikael Håfström",
+        elenco: [
+            { actor: "Rebecka Hemse", personaje: "Sara" },
+            { actor: "Jesper Salén", personaje: "Felix" },
+            { actor: "Jenny Ulving", personaje: "Therese" },
+            { actor: "Peter Eggers", personaje: "Leo" },
+            { actor: "Rebecca Ferguson", personaje: "Amanda" },
+            { actor: "Daniel Larsson", personaje: "Måns" }
+        ]
+    },
+    "nya-tider-serie": {
+        director: "Tomas Blom, Eva Callenbo, Janne Wallin",
+        elenco: [
+            { actor: "Sanna Ekman", personaje: "Linn Westin" },
+            { actor: "Rebecca Ferguson", personaje: "Anna Gripenhielm" },
+            { actor: "Matias Varela", personaje: "Mischa Santos" },
+            { actor: "Beatrice Järås", personaje: "Charlotte Gripenhielm" },
+            { actor: "Christian Wennberg", personaje: "Rico Santos" },
+            { actor: "Karin Hagås", personaje: "Emma Rydberg" }
+        ]
+    },
+    "ocean-ave-serie": {
+        director: "Joanna Coons (creadora)",
+        elenco: [
+            { actor: "Victoria Jackson", personaje: "Crystal Tate" },
+            { actor: "Timothy Adams", personaje: "Thom O'Keefe" },
+            { actor: "Jessica Sutta", personaje: "Jody Starr" },
+            { actor: "Rebecca Ferguson", personaje: "Chrissy Eriksson" },
+            { actor: "Megan Fox", personaje: "Ione Starr" }
+        ]
+    },
+    "one-way-trip-to-antibes-2011": {
+        director: "Richard Hobert",
+        elenco: [
+            { actor: "Sven-Bertil Taube", personaje: "George" },
+            { actor: "Rebecca Ferguson", personaje: "Maria" },
+            { actor: "Dan Ekborg", personaje: "Johan" },
+            { actor: "Malin Morgan", personaje: "Susanne" },
+            { actor: "Torkel Petersson", personaje: "Tony" },
+            { actor: "Martin Sundbom", personaje: "Jim" }
+        ]
+    },
+    "us-vi-2013": {
+        director: "Mani Maserrat-Agah",
+        elenco: [
+            { actor: "Gustaf Skarsgård", personaje: "Krister" },
+            { actor: "Anna Åström", personaje: "Ida" },
+            { actor: "Rebecca Ferguson", personaje: "Linda" },
+            { actor: "Sten Ljunggren", personaje: "Agente inmobiliario" }
+        ]
+    },
+    "white-queen-serie": {
+        director: "James Kent, Jamie Payne, Colin Teague",
+        elenco: [
+            { actor: "Rebecca Ferguson", personaje: "Elizabeth Woodville" },
+            { actor: "Max Irons", personaje: "Eduardo IV" },
+            { actor: "Amanda Hale", personaje: "Margaret Beaufort" },
+            { actor: "Janet McTeer", personaje: "Jacquetta de Luxemburgo" },
+            { actor: "James Frain", personaje: "Richard Neville" },
+            { actor: "Faye Marsay", personaje: "Anne Neville" }
+        ]
+    },
+    "red-tent-serie": {
+        director: "Roger Young",
+        elenco: [
+            { actor: "Minnie Driver", personaje: "Leah" },
+            { actor: "Rebecca Ferguson", personaje: "Dinah" },
+            { actor: "Morena Baccarin", personaje: "Rachel" },
+            { actor: "Iain Glen", personaje: "Jacob" },
+            { actor: "Debra Winger", personaje: "Rebecca" },
+            { actor: "Will Tudor", personaje: "Joseph" }
+        ]
+    },
+    "hercules-2014": {
+        director: "Brett Ratner",
+        elenco: [
+            { actor: "Dwayne Johnson", personaje: "Hercules" },
+            { actor: "Ian McShane", personaje: "Amphiarus" },
+            { actor: "John Hurt", personaje: "Cotys" },
+            { actor: "Rufus Sewell", personaje: "Autolycus" },
+            { actor: "Rebecca Ferguson", personaje: "Ergenia" },
+            { actor: "Aksel Hennie", personaje: "Tydeus" }
+        ]
+    },
+    "mission-impossible-rogue-nation-2015": {
+        director: "Christopher McQuarrie",
+        elenco: [
+            { actor: "Tom Cruise", personaje: "Ethan Hunt" },
+            { actor: "Jeremy Renner", personaje: "William Brandt" },
+            { actor: "Simon Pegg", personaje: "Benji Dunn" },
+            { actor: "Rebecca Ferguson", personaje: "Ilsa Faust" },
+            { actor: "Ving Rhames", personaje: "Luther Stickell" },
+            { actor: "Sean Harris", personaje: "Lane" }
+        ]
+    },
+    "despite-the-falling-snow-2016": {
+        director: "Shamim Sarif",
+        elenco: [
+            { actor: "Rebecca Ferguson", personaje: "Katya / Lauren" },
+            { actor: "Sam Reid", personaje: "Alexander joven" },
+            { actor: "Charles Dance", personaje: "Alexander mayor" },
+            { actor: "Antje Traue", personaje: "Marina" },
+            { actor: "Oliver Jackson-Cohen", personaje: "Misha joven" },
+            { actor: "Anthony Head", personaje: "Misha mayor" }
+        ]
+    },
+    "florence-foster-jenkins-2016": {
+        director: "Stephen Frears",
+        elenco: [
+            { actor: "Meryl Streep", personaje: "Florence Foster Jenkins" },
+            { actor: "Hugh Grant", personaje: "St. Clair Bayfield" },
+            { actor: "Simon Helberg", personaje: "Cosmé McMoon" },
+            { actor: "Rebecca Ferguson", personaje: "Kathleen" },
+            { actor: "Nina Arianda", personaje: "Agnes Stark" }
+        ]
+    },
+    "girl-on-the-train-2016": {
+        director: "Tate Taylor",
+        elenco: [
+            { actor: "Emily Blunt", personaje: "Rachel" },
+            { actor: "Rebecca Ferguson", personaje: "Anna" },
+            { actor: "Haley Bennett", personaje: "Megan" },
+            { actor: "Justin Theroux", personaje: "Tom" },
+            { actor: "Luke Evans", personaje: "Scott" },
+            { actor: "Allison Janney", personaje: "Detective Riley" }
+        ]
+    },
+    "life-2017": {
+        director: "Daniel Espinosa",
+        elenco: [
+            { actor: "Jake Gyllenhaal", personaje: "David Jordan" },
+            { actor: "Ryan Reynolds", personaje: "Rory Adams" },
+            { actor: "Rebecca Ferguson", personaje: "Miranda North" },
+            { actor: "Hiroyuki Sanada", personaje: "Sho Murakami" },
+            { actor: "Olga Dykhovichnaya", personaje: "Ekaterina Golovkina" },
+            { actor: "Ariyon Bakare", personaje: "Hugh Derry" }
+        ]
+    },
+    "mission-impossible-fallout-2018": {
+        director: "Christopher McQuarrie",
+        elenco: [
+            { actor: "Tom Cruise", personaje: "Ethan Hunt" },
+            { actor: "Henry Cavill", personaje: "August Walker" },
+            { actor: "Ving Rhames", personaje: "Luther Stickell" },
+            { actor: "Simon Pegg", personaje: "Benji Dunn" },
+            { actor: "Rebecca Ferguson", personaje: "Ilsa Faust" },
+            { actor: "Angela Bassett", personaje: "Erika Sloane" }
+        ]
+    },
+    "kid-who-would-be-king-2019": {
+        director: "Joe Cornish",
+        elenco: [
+            { actor: "Louis Ashbourne Serkis", personaje: "Alex" },
+            { actor: "Dean Chaumoo", personaje: "Bedders" },
+            { actor: "Tom Taylor", personaje: "Lance" },
+            { actor: "Rhianna Dorris", personaje: "Kaye" },
+            { actor: "Angus Imrie", personaje: "Merlín" },
+            { actor: "Patrick Stewart", personaje: "Merlín anciano" },
+            { actor: "Rebecca Ferguson", personaje: "Morgana" }
+        ]
+    },
+    "cold-night-2019": {
+        director: "Andre Costa",
+        elenco: [
+            { actor: "Rebecca Ferguson", personaje: "Jenny Sorensen" },
+            { actor: "Michael Kastrupsen", personaje: "Jens" },
+            { actor: "Camilla Gottlieb", personaje: "Anna" },
+            { actor: "Biljana Stojkoska", personaje: "Beautiful" },
+            { actor: "Thomas Bang", personaje: "Hamse Leth" }
+        ]
+    },
+    "mission-impossible-dead-reckoning-2023": {
+        director: "Christopher McQuarrie",
+        elenco: [
+            { actor: "Tom Cruise", personaje: "Ethan Hunt" },
+            { actor: "Hayley Atwell", personaje: "Grace" },
+            { actor: "Ving Rhames", personaje: "Luther Stickell" },
+            { actor: "Simon Pegg", personaje: "Benji Dunn" },
+            { actor: "Rebecca Ferguson", personaje: "Ilsa Faust" },
+            { actor: "Vanessa Kirby", personaje: "La Viuda Blanca" },
+            { actor: "Esai Morales", personaje: "Gabriel" }
+        ]
+    },
+    "silo-serie": {
+        director: "Graham Yost (creador)",
+        elenco: [
+            { actor: "Rebecca Ferguson", personaje: "Juliette Nichols" },
+            { actor: "Common", personaje: "Robert Sims" },
+            { actor: "Tim Robbins", personaje: "Bernard Holland" },
+            { actor: "Chinaza Uche", personaje: "Paul Billings" },
+            { actor: "Remmie Milner", personaje: "Shirley Campbell" },
+            { actor: "Shane McRae", personaje: "Knox" }
+        ]
+    },
+    "house-of-dynamite-2025": {
+        director: "Kathryn Bigelow",
+        elenco: [
+            { actor: "Idris Elba", personaje: "Presidente de EE.UU." },
+            { actor: "Rebecca Ferguson", personaje: "Capitana Olivia Walker" },
+            { actor: "Gabriel Basso", personaje: "Jake Baerington" },
+            { actor: "Jared Harris", personaje: "Reid Baker" },
+            { actor: "Tracy Letts", personaje: "General Brady" },
+            { actor: "Anthony Ramos", personaje: "Mayor Gonzalez" }
+        ]
+    },
+    "mercy-2026": {
+        director: "Timur Bekmambetov",
+        elenco: [
+            { actor: "Chris Pratt", personaje: "Chris Raven" },
+            { actor: "Rebecca Ferguson", personaje: "Jueza Maddox" },
+            { actor: "Kali Reis", personaje: "Jaq Diallo" },
+            { actor: "Kylie Rogers", personaje: "Britt Raven" },
+            { actor: "Chris Sullivan", personaje: "Rob Nelson" },
+            { actor: "Annabelle Wallis", personaje: "Nicole Raven" }
+        ]
+    },
+    "peaky-blinders-immortal-man-2026": {
+        director: "Tom Harper",
+        elenco: [
+            { actor: "Cillian Murphy", personaje: "Tommy Shelby" },
+            { actor: "Barry Keoghan", personaje: "Duke Shelby" },
+            { actor: "Rebecca Ferguson", personaje: "Kaulo / Zelda" },
+            { actor: "Tim Roth", personaje: "John Beckett" },
+            { actor: "Stephen Graham", personaje: "Hayden Stagg" },
+            { actor: "Sophie Rundle", personaje: "Ada Shelby" }
+        ]
+    },
+    "magic-faraway-tree-2026": {
+        director: "Ben Gregor",
+        elenco: [
+            { actor: "Andrew Garfield", personaje: "Tim Thompson" },
+            { actor: "Claire Foy", personaje: "Polly Thompson" },
+            { actor: "Billie Gadsdon", personaje: "Fran" },
+            { actor: "Nicola Coughlan", personaje: "Silky" },
+            { actor: "Nonso Anozie", personaje: "Moonface" },
+            { actor: "Rebecca Ferguson", personaje: "Dame Snap" }
+        ]
+    },
     "grizzly-ii-revenge-1983": {
         director: "André Szöts",
         elenco: [
@@ -36382,6 +36717,16 @@ botonesFiltroRobertDeNiro.forEach(boton => {
     });
 });
 inicializarFiltroTipoActor('seccion-robert-de-niro', 'btn-filtro-deniro');
+
+const botonesFiltroRFerguson = document.querySelectorAll('.btn-filtro-rferguson');
+botonesFiltroRFerguson.forEach(boton => {
+    boton.addEventListener('click', function() {
+        botonesFiltroRFerguson.forEach(b => b.classList.remove('activo'));
+        this.classList.add('activo');
+        aplicarFiltroTipoYDecadaActor('seccion-rebecca-ferguson', 'btn-filtro-rferguson');
+    });
+});
+inicializarFiltroTipoActor('seccion-rebecca-ferguson', 'btn-filtro-rferguson');
 
 const botonesFiltroClooney = document.querySelectorAll('.btn-filtro-clooney');
 botonesFiltroClooney.forEach(boton => {
