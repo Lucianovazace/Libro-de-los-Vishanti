@@ -1141,7 +1141,7 @@ const listaMedia = [
     { titulo: "F1", categoria: "oscar-2026", subtipo: "mejor-pelicula", tipo: "Película", poster: "https://m.media-amazon.com/images/M/MV5BNGI0MDI4NjEtOWU3ZS00ODQyLWFhYTgtNGYxM2ZkM2Q2YjE3XkEyXkFqcGc@._V1_.jpg" },
     { titulo: "Frankenstein", categoria: "oscar-2026", subtipo: "mejor-pelicula", tipo: "Película", poster: "https://m.media-amazon.com/images/M/MV5BYzYzNDYxMTQtMTU4OS00MTdlLThhMTQtZjI4NGJmMTZmNmRiXkEyXkFqcGc@._V1_.jpg" },
     { titulo: "Hamnet", categoria: "oscar-2026", subtipo: "mejor-pelicula", tipo: "Película", poster: "https://competitive.ultracine.com/wp-content/uploads/2025/05/UIP-HAMNET.jpg" },
-    { titulo: "Sinners", categoria: "oscar-2026", subtipo: "mejor-pelicula", tipo: "Película", poster: "https://m.media-amazon.com/images/M/MV5BNjIwZWY4ZDEtMmIxZS00NDA4LTg4ZGMtMzUwZTYyNzgxMzk5XkEyXkFqcGc@._V1_.jpg" },
+    { titulo: "Sinners", categoria: "oscar-2026", subtipo: "mejor-pelicula", tipo: "Película", fichaTecnicaId: "sinners-2025", poster: "https://m.media-amazon.com/images/M/MV5BNjIwZWY4ZDEtMmIxZS00NDA4LTg4ZGMtMzUwZTYyNzgxMzk5XkEyXkFqcGc@._V1_.jpg" },
     { titulo: "Marty Supreme", categoria: "oscar-2026", subtipo: "mejor-pelicula", tipo: "Película", poster: "https://s3.amazonaws.com/nightjarprod/content/uploads/sites/193/2026/02/09112829/lYWEXbQgRTR4ZQleSXAgRbxAjvq-scaled.jpg" },
     { titulo: "Sueños de Trenes", categoria: "oscar-2026", subtipo: "mejor-pelicula", tipo: "Película", poster: "https://m.media-amazon.com/images/M/MV5BZDkzNzkyNTktYzNhMi00YjhiLWI5YmUtZjliMTY0ZDc5NmMyXkEyXkFqcGc@._V1_.jpg" },
     { titulo: "Sentimental Value", categoria: "oscar-2026", subtipo: "mejor-pelicula", tipo: "Película", poster: "https://m.media-amazon.com/images/M/MV5BNTMwMTk0Y2QtY2VhNy00OGYwLThkMjMtZjkwMGI3MTJiMjAyXkEyXkFqcGc@._V1_.jpg" },
@@ -1151,10 +1151,10 @@ const listaMedia = [
     { titulo: "Hamnet", categoria: "oscar-2026", subtipo: "mejor-direccion", tipo: "Película", poster: "https://competitive.ultracine.com/wp-content/uploads/2025/05/UIP-HAMNET.jpg" },
     { titulo: "Marty Supreme", categoria: "oscar-2026", subtipo: "mejor-direccion", tipo: "Película", poster: "https://s3.amazonaws.com/nightjarprod/content/uploads/sites/193/2026/02/09112829/lYWEXbQgRTR4ZQleSXAgRbxAjvq-scaled.jpg" },
     { titulo: "Sentimental Value", categoria: "oscar-2026", subtipo: "mejor-direccion", tipo: "Película", poster: "https://m.media-amazon.com/images/M/MV5BNTMwMTk0Y2QtY2VhNy00OGYwLThkMjMtZjkwMGI3MTJiMjAyXkEyXkFqcGc@._V1_.jpg" },
-    { titulo: "Sinners", categoria: "oscar-2026", subtipo: "mejor-direccion", tipo: "Película", poster: "https://m.media-amazon.com/images/M/MV5BNjIwZWY4ZDEtMmIxZS00NDA4LTg4ZGMtMzUwZTYyNzgxMzk5XkEyXkFqcGc@._V1_.jpg" },
+    { titulo: "Sinners", categoria: "oscar-2026", subtipo: "mejor-direccion", tipo: "Película", fichaTecnicaId: "sinners-2025", poster: "https://m.media-amazon.com/images/M/MV5BNjIwZWY4ZDEtMmIxZS00NDA4LTg4ZGMtMzUwZTYyNzgxMzk5XkEyXkFqcGc@._V1_.jpg" },
 
     // --- OSCAR 2026: MEJOR ACTOR ---
-    { titulo: "Sinners", categoria: "oscar-2026", subtipo: "mejor-actor", tipo: "Película", poster: "https://m.media-amazon.com/images/M/MV5BNjIwZWY4ZDEtMmIxZS00NDA4LTg4ZGMtMzUwZTYyNzgxMzk5XkEyXkFqcGc@._V1_.jpg" },
+    { titulo: "Sinners", categoria: "oscar-2026", subtipo: "mejor-actor", tipo: "Película", fichaTecnicaId: "sinners-2025", poster: "https://m.media-amazon.com/images/M/MV5BNjIwZWY4ZDEtMmIxZS00NDA4LTg4ZGMtMzUwZTYyNzgxMzk5XkEyXkFqcGc@._V1_.jpg" },
     { titulo: "Marty Supreme", categoria: "oscar-2026", subtipo: "mejor-actor", tipo: "Película", poster: "https://s3.amazonaws.com/nightjarprod/content/uploads/sites/193/2026/02/09112829/lYWEXbQgRTR4ZQleSXAgRbxAjvq-scaled.jpg" },
     { titulo: "One Battle After Another", categoria: "oscar-2026", subtipo: "mejor-actor", tipo: "Película", poster: "https://pics.filmaffinity.com/One_Battle_After_Another-992235034-large.jpg" },
     { titulo: "El Agente Secreto", categoria: "oscar-2026", subtipo: "mejor-actor", tipo: "Película", poster: "https://acdn-us.mitiendanube.com/stores/004/687/740/products/pos-04419-d4041a352ba953990517622612447671-1024-1024.webp" },
@@ -2511,6 +2511,38 @@ const listaMedia = [
     { titulo: "Midnight Run", categoria: "robert-de-niro", subtipo: "1980", tipo: "Película", fichaTecnicaId: "midnight-run-1988", poster: "https://image.tmdb.org/t/p/w500/avLXoDhPPbKgdOU7wsoVlOzYfUP.jpg" },
     { titulo: "Jacknife", categoria: "robert-de-niro", subtipo: "1980", tipo: "Película", fichaTecnicaId: "jacknife-1989", poster: "https://image.tmdb.org/t/p/w500/i3tnWvBTV6d0YOldO3guhpLS8WT.jpg" },
     { titulo: "We're No Angels", categoria: "robert-de-niro", subtipo: "1980", tipo: "Película", fichaTecnicaId: "were-no-angels-1989", poster: "https://image.tmdb.org/t/p/w500/5XBVURkON7jyzxr0cONWeTbgAov.jpg" },
+    { titulo: "Black and White", categoria: "michael-b-jordan", subtipo: "1990", tipo: "Película", fichaTecnicaId: "black-and-white-1999", poster: "https://image.tmdb.org/t/p/w500/nPSObecZfzS26JZZfVgZMZB8k9S.jpg" },
+    { titulo: "Hardball", categoria: "michael-b-jordan", subtipo: "2000", tipo: "Película", fichaTecnicaId: "hardball-2001", poster: "https://image.tmdb.org/t/p/w500/vaQ76Vv361SdSePpp4AUh2ieSNt.jpg" },
+    { titulo: "The Wire", categoria: "michael-b-jordan", subtipo: "2000", tipo: "Serie", fichaTecnicaId: "the-wire-serie", poster: "https://image.tmdb.org/t/p/w500/4lbclFySvugI51fwsyxBTOm4DqK.jpg" },
+    { titulo: "All My Children", categoria: "michael-b-jordan", subtipo: "2000", tipo: "Serie", fichaTecnicaId: "all-my-children-serie", poster: "https://image.tmdb.org/t/p/w500/4zYDW6wunTm5gm8vo4dfhpvkT0w.jpg" },
+    { titulo: "Blackout", categoria: "michael-b-jordan", subtipo: "2000", tipo: "Película", fichaTecnicaId: "blackout-2007", poster: "https://image.tmdb.org/t/p/w500/3ZsV2fjYCNhnmGlJTlfIUwjRixI.jpg" },
+    { titulo: "Lie to Me", categoria: "michael-b-jordan", subtipo: "2000", tipo: "Serie", fichaTecnicaId: "lie-to-me-serie", poster: "https://image.tmdb.org/t/p/w500/un0yyoOjplB4ppCnDFooHXVN8on.jpg" },
+    { titulo: "Pastor Brown", categoria: "michael-b-jordan", subtipo: "2000", tipo: "Película", fichaTecnicaId: "pastor-brown-2009", poster: "https://image.tmdb.org/t/p/w500/fUCD6zby6u8QuwIBhoQoLVhMMvn.jpg" },
+    { titulo: "The Assistants", categoria: "michael-b-jordan", subtipo: "2000", tipo: "Serie", fichaTecnicaId: "the-assistants-serie", poster: "https://image.tmdb.org/t/p/w500/fOUlXWL45KX7wKS0IqpCx8MHBkH.jpg" },
+    { titulo: "Friday Night Lights", categoria: "michael-b-jordan", subtipo: "2000", tipo: "Serie", fichaTecnicaId: "friday-night-lights-serie", poster: "https://image.tmdb.org/t/p/w500/cIut2tJsfR29H13X7d7QHlBYI2u.jpg" },
+    { titulo: "Parenthood", categoria: "michael-b-jordan", subtipo: "2010", tipo: "Serie", fichaTecnicaId: "parenthood-serie", poster: "https://image.tmdb.org/t/p/w500/9KjKLJrrUI1sU9bNsQaQ5H8kTyY.jpg" },
+    { titulo: "Red Tails", categoria: "michael-b-jordan", subtipo: "2010", tipo: "Película", fichaTecnicaId: "red-tails-2012", poster: "https://image.tmdb.org/t/p/w500/jsMpmq39LyT2oohFneh0AzXGaM8.jpg" },
+    { titulo: "Chronicle", categoria: "michael-b-jordan", subtipo: "2010", tipo: "Película", fichaTecnicaId: "chronicle-2012", poster: "https://image.tmdb.org/t/p/w500/kdyrdFIt29FUmLIKvedAc2j4rpo.jpg" },
+    { titulo: "Hotel Noir", categoria: "michael-b-jordan", subtipo: "2010", tipo: "Película", fichaTecnicaId: "hotel-noir-2012", poster: "https://image.tmdb.org/t/p/w500/mM7lFpYA2IEpXluO3XB7UU5aZ7i.jpg" },
+    { titulo: "Justice League: The Flashpoint Paradox", categoria: "michael-b-jordan", subtipo: "2010", tipo: "Película", fichaTecnicaId: "flashpoint-paradox-2013", poster: "https://m.media-amazon.com/images/I/91KSyIrPxZL.AC_UF894,1000_QL80.jpg" },
+    { titulo: "Fruitvale Station", categoria: "michael-b-jordan", subtipo: "2010", tipo: "Película", fichaTecnicaId: "fruitvale-station-2013", poster: "https://image.tmdb.org/t/p/w500/oXSy3nEKFtfw5iRxdG8ouEFAnxs.jpg" },
+    { titulo: "That Awkward Moment", categoria: "michael-b-jordan", subtipo: "2010", tipo: "Película", fichaTecnicaId: "that-awkward-moment-2014", poster: "https://image.tmdb.org/t/p/w500/6uOm6ryZg4GhYRPQZ2ID2TkTdpY.jpg" },
+    { titulo: "Fantastic Four", categoria: "michael-b-jordan", subtipo: "2010", tipo: "Película", fichaTecnicaId: "fantastic-four-2015", poster: "https://www.originalfilmart.com/cdn/shop/products/fantastic4_2015_stylek_teaser_original_filM-art_5000x.jpg?v=1627545303" },
+    { titulo: "Creed", categoria: "michael-b-jordan", subtipo: "2010", tipo: "Película", fichaTecnicaId: "creed-1", poster: "https://image.tmdb.org/t/p/original/dY555h5FMZBCrdtvaBS4TcVQo3n.jpg" },
+    { titulo: "Black Panther", categoria: "michael-b-jordan", subtipo: "2010", tipo: "Película", fichaTecnicaId: "black-panther-1", poster: "https://www.blackfilm.com/read/wp-content/uploads/2017/06/Black-Panther-Teaser-Poster.jpg" },
+    { titulo: "Fahrenheit 451", categoria: "michael-b-jordan", subtipo: "2010", tipo: "Película", fichaTecnicaId: "fahrenheit-451-2018", poster: "https://image.tmdb.org/t/p/w500/urH9H50gKbUK8U6qTVd89SLQPjx.jpg" },
+    { titulo: "Kin", categoria: "michael-b-jordan", subtipo: "2010", tipo: "Película", fichaTecnicaId: "kin-2018", poster: "https://image.tmdb.org/t/p/original/lOnvphyxNoEH9Z5DOouF6DGR8pH.jpg" },
+    { titulo: "Creed II", categoria: "michael-b-jordan", subtipo: "2010", tipo: "Película", fichaTecnicaId: "creed-2", poster: "https://image.tmdb.org/t/p/original/gNZDpmEPwICj93R7pslR5b7oxSP.jpg" },
+    { titulo: "gen:LOCK", categoria: "michael-b-jordan", subtipo: "2010", tipo: "Serie", fichaTecnicaId: "gen-lock-serie", poster: "https://image.tmdb.org/t/p/w500/oc40M7RRfQ9hqb0PyqGmsZqycvI.jpg" },
+    { titulo: "Raising Dion", categoria: "michael-b-jordan", subtipo: "2010", tipo: "Serie", fichaTecnicaId: "raising-dion-serie", poster: "https://image.tmdb.org/t/p/w500/y7M6iDITn5Ubk1gSQGC3ywBcqx0.jpg" },
+    { titulo: "Just Mercy", categoria: "michael-b-jordan", subtipo: "2010", tipo: "Película", fichaTecnicaId: "just-mercy-2019", poster: "https://image.tmdb.org/t/p/w500/zQGzAoYF6lXDN3L9hxBecQRZIwB.jpg" },
+    { titulo: "Tom Clancy's Without Remorse", categoria: "michael-b-jordan", subtipo: "2020", tipo: "Película", fichaTecnicaId: "without-remorse-2021", poster: "https://image.tmdb.org/t/p/w500/6GCOpT8QcNzup09TAMmvvk22LTR.jpg" },
+    { titulo: "What If…?", categoria: "michael-b-jordan", subtipo: "2020", tipo: "Serie", fichaTecnicaId: "what-if-2021", poster: "https://image.tmdb.org/t/p/original/qUf7OUIPMXqT1z3dKlGCGXoDeVY.jpg" },
+    { titulo: "A Journal for Jordan", categoria: "michael-b-jordan", subtipo: "2020", tipo: "Película", fichaTecnicaId: "a-journal-for-jordan-2021", poster: "https://image.tmdb.org/t/p/w500/pw4fgW4hHn7ZEZMbWl57YPlXfXU.jpg" },
+    { titulo: "Black Panther: Wakanda Forever", categoria: "michael-b-jordan", subtipo: "2020", tipo: "Película", fichaTecnicaId: "black-panther-wakanda-forever", poster: "https://artofthemovies.co.uk/cdn/shop/products/IMG_0184-338579.jpg?v=1668148930&width=900" },
+    { titulo: "Creed III", categoria: "michael-b-jordan", subtipo: "2020", tipo: "Película", fichaTecnicaId: "creed-3", poster: "https://image.tmdb.org/t/p/original/aHU3n2H4ErlYN9ArHXY0AcjqJq5.jpg" },
+    { titulo: "Sinners", categoria: "michael-b-jordan", subtipo: "2020", tipo: "Película", fichaTecnicaId: "sinners-2025", poster: "https://image.tmdb.org/t/p/w500/fWPgbnt2LSqkQ6cdQc0SZN9CpLm.jpg" },
+    { titulo: "Swapped", categoria: "michael-b-jordan", subtipo: "2020", tipo: "Película", fichaTecnicaId: "swapped-2026", poster: "https://image.tmdb.org/t/p/w500/dYhtriL5rKdExDrtgrn9T6XGQoF.jpg" },
     { titulo: "Wilde", categoria: "orlando-bloom", subtipo: "1990", tipo: "Película", fichaTecnicaId: "wilde-1997", poster: "https://image.tmdb.org/t/p/w500/66ieZHIIOkeQAjAi4ekFpcCLozA.jpg" },
     { titulo: "Black Hawk Down", categoria: "orlando-bloom", subtipo: "2000", tipo: "Película", fichaTecnicaId: "black-hawk-down-2001", poster: "https://image.tmdb.org/t/p/w500/7fU5dSqKRL4XHeEUz62rCKBfYok.jpg" },
     { titulo: "The Lord of the Rings: The Fellowship of the Ring", categoria: "orlando-bloom", subtipo: "2000", tipo: "Película", fichaTecnicaId: "lotr-fellowship-of-the-ring-2001", poster: "https://image.tmdb.org/t/p/w500/zBp7asKSnwi65rjIRWrWDltJ7cI.jpg" },
@@ -6627,6 +6659,16 @@ const colecciones = [
         peliculas: []
     },
     {
+        id: "michael-b-jordan",
+        titulo: "Michael B. Jordan",
+        categoria: "actores",
+        poster: "https://image.tmdb.org/t/p/original/dY555h5FMZBCrdtvaBS4TcVQo3n.jpg",
+        esContenedor: true,
+        etiqueta: "Actor",
+        progresoCategoria: "michael-b-jordan",
+        peliculas: []
+    },
+    {
         id: "orlando-bloom",
         titulo: "Orlando Bloom",
         categoria: "actores",
@@ -10365,6 +10407,7 @@ function abrirColeccion(colId) {
         'emma-watson': '.btn-filtro-watson[data-tipo="2010"]',
         'chris-pratt': '.btn-filtro-chrispratt[data-tipo="2020"]',
         'chris-evans': '.btn-filtro-chrisevans[data-tipo="2020"]',
+        'michael-b-jordan': '.btn-filtro-mbjordan[data-tipo="2020"]',
         'orlando-bloom': '.btn-filtro-orlandobloom[data-tipo="2020"]',
         'robert-de-niro': '.btn-filtro-deniro[data-tipo="2020"]',
         'brendan-fraser': '.btn-filtro-brendanfraser[data-tipo="2020"]',
@@ -10657,6 +10700,7 @@ function renderizarContenido() {
         "emma-watson": "seccion-emma-watson",
         "chris-pratt": "seccion-chris-pratt",
         "chris-evans": "seccion-chris-evans",
+        "michael-b-jordan": "seccion-michael-b-jordan",
         "orlando-bloom": "seccion-orlando-bloom",
         "robert-de-niro": "seccion-robert-de-niro",
         "brendan-fraser": "seccion-brendan-fraser",
@@ -12038,6 +12082,16 @@ botonesFiltroBiblioteca.forEach(boton => {
 // idFicha -> títulos alternativos separados por "|". Para sumar uno nuevo, agregá una línea.
 // ==========================================
 const TITULOS_ES_BUSQUEDA = {
+    "hardball-2001": "Juego de honor",
+    "the-wire-serie": "Los vigilantes",
+    "lie-to-me-serie": "Miénteme",
+    "chronicle-2012": "Poder sin límites",
+    "that-awkward-moment-2014": "Las novias de mis amigos",
+    "raising-dion-serie": "Criando a Dion",
+    "just-mercy-2019": "Buscando justicia",
+    "without-remorse-2021": "Sin remordimientos",
+    "a-journal-for-jordan-2021": "Un diario para Jordan",
+    "sinners-2025": "Pecadores",
     "lotr-fellowship-of-the-ring-2001": "El Señor de los Anillos: La Comunidad del Anillo",
     "lotr-two-towers-2002": "El Señor de los Anillos: Las Dos Torres",
     "lotr-return-of-the-king-2003": "El Señor de los Anillos: El Retorno del Rey",
@@ -13520,6 +13574,13 @@ if(btnVolverChrisPratt) {
 const btnVolverRobertDeNiro = document.getElementById('btn-volver-robert-de-niro');
 if(btnVolverRobertDeNiro) {
     btnVolverRobertDeNiro.addEventListener('click', () => {
+        cambiarSeccion(document.getElementById('seccion-actores'));
+    });
+}
+
+const btnVolverMbJordan = document.getElementById('btn-volver-michael-b-jordan');
+if(btnVolverMbJordan) {
+    btnVolverMbJordan.addEventListener('click', () => {
         cambiarSeccion(document.getElementById('seccion-actores'));
     });
 }
@@ -18260,6 +18321,18 @@ if (btnVolverFichaHawkeyeSerie) {
     }
 });
 
+["black-and-white-1999", "hardball-2001", "blackout-2007", "pastor-brown-2009", "the-wire-serie", "all-my-children-serie", "friday-night-lights-serie", "lie-to-me-serie", "the-assistants-serie", "parenthood-serie", "red-tails-2012", "chronicle-2012", "hotel-noir-2012", "fruitvale-station-2013", "that-awkward-moment-2014", "fahrenheit-451-2018", "gen-lock-serie", "raising-dion-serie", "just-mercy-2019", "without-remorse-2021", "a-journal-for-jordan-2021", "sinners-2025", "swapped-2026"].forEach(id => {
+    const btn = document.getElementById('btn-volver-ficha-' + id);
+    if (btn) {
+        btn.addEventListener('click', () => {
+            const seccionFicha = document.getElementById('seccion-ficha-' + id);
+            const idOrigen = seccionFicha ? seccionFicha.dataset.origen : '';
+            const seccionOrigen = idOrigen ? document.getElementById(idOrigen) : null;
+            cambiarSeccion(seccionOrigen || document.getElementById('seccion-michael-b-jordan'));
+        });
+    }
+});
+
 const btnVolverFichaLegoJurassicWorld = document.getElementById('btn-volver-ficha-lego-jurassic-world');
 
 
@@ -18383,6 +18456,29 @@ const FICHAS_TECNICAS_TITULOS = {
     "midnight-run-1988": "Midnight Run",
     "jacknife-1989": "Jacknife",
     "were-no-angels-1989": "We're No Angels",
+    "black-and-white-1999": "Black and White",
+    "hardball-2001": "Hardball",
+    "blackout-2007": "Blackout",
+    "pastor-brown-2009": "Pastor Brown",
+    "the-wire-serie": "The Wire",
+    "all-my-children-serie": "All My Children",
+    "friday-night-lights-serie": "Friday Night Lights",
+    "lie-to-me-serie": "Lie to Me",
+    "the-assistants-serie": "The Assistants",
+    "parenthood-serie": "Parenthood",
+    "red-tails-2012": "Red Tails",
+    "chronicle-2012": "Chronicle",
+    "hotel-noir-2012": "Hotel Noir",
+    "fruitvale-station-2013": "Fruitvale Station",
+    "that-awkward-moment-2014": "That Awkward Moment",
+    "fahrenheit-451-2018": "Fahrenheit 451",
+    "gen-lock-serie": "gen:LOCK",
+    "raising-dion-serie": "Raising Dion",
+    "just-mercy-2019": "Just Mercy",
+    "without-remorse-2021": "Tom Clancy's Without Remorse",
+    "a-journal-for-jordan-2021": "A Journal for Jordan",
+    "sinners-2025": "Sinners",
+    "swapped-2026": "Swapped",
     "wilde-1997": "Wilde",
     "lotr-fellowship-of-the-ring-2001": "The Lord of the Rings: The Fellowship of the Ring",
     "lotr-two-towers-2002": "The Lord of the Rings: The Two Towers",
@@ -19627,6 +19723,259 @@ function inyectarReparto(seccionFichaId, elenco, director) {
 }
 
 const REPARTO_PELICULAS = {
+    "black-and-white-1999": {
+        director: "James Toback",
+        elenco: [
+            { actor: "Robert Downey Jr.", personaje: "Terry Donager" },
+            { actor: "Brooke Shields", personaje: "Sam Donager" },
+            { actor: "Gaby Hoffmann", personaje: "Raven" },
+            { actor: "Allan Houston", personaje: "Dean Carter" },
+            { actor: "Scott Caan", personaje: "Scotty" },
+            { actor: "Claudia Schiffer", personaje: "Greta" },
+            { actor: "Michael B. Jordan", personaje: "Adolescente #2" }
+        ]
+    },
+    "hardball-2001": {
+        director: "Brian Robbins",
+        elenco: [
+            { actor: "Keanu Reeves", personaje: "Conor O'Neill" },
+            { actor: "Diane Lane", personaje: "Elizabeth Wilkes" },
+            { actor: "John Hawkes", personaje: "Ticky Tobin" },
+            { actor: "Michael B. Jordan", personaje: "Jamal" },
+            { actor: "Bryan Hearne", personaje: "Andre Ray Peetes" },
+            { actor: "Julian Griffith", personaje: "Jefferson Albert Tibbs" }
+        ]
+    },
+    "blackout-2007": {
+        director: "Jerry LaMothe",
+        elenco: [
+            { actor: "Jeffrey Wright", personaje: "Nelson" },
+            { actor: "Zoe Saldaña", personaje: "Claudine" },
+            { actor: "Melvin Van Peebles", personaje: "George" },
+            { actor: "Michael B. Jordan", personaje: "C.J." },
+            { actor: "LaTanya Richardson Jackson", personaje: "Mrs. Thompson" },
+            { actor: "Saul Rubinek", personaje: "Sol" }
+        ]
+    },
+    "pastor-brown-2009": {
+        director: "Rockmond Dunbar",
+        elenco: [
+            { actor: "Salli Richardson-Whitfield", personaje: "Jesse Brown" },
+            { actor: "Nicole Ari Parker", personaje: "Tonya Copeland Brown" },
+            { actor: "Keith David", personaje: "Pastor Brown" },
+            { actor: "Michael B. Jordan", personaje: "Tariq Brown" },
+            { actor: "Ernie Hudson", personaje: "Deacon Harold Todd" },
+            { actor: "Tasha Smith", personaje: "Angelique Todd" }
+        ]
+    },
+    "the-wire-serie": {
+        director: "David Simon (creador)",
+        elenco: [
+            { actor: "Dominic West", personaje: "Jimmy McNulty" },
+            { actor: "Lance Reddick", personaje: "Cedric Daniels" },
+            { actor: "Sonja Sohn", personaje: "Kima Greggs" },
+            { actor: "Wendell Pierce", personaje: "Bunk Moreland" },
+            { actor: "Clarke Peters", personaje: "Lester Freamon" },
+            { actor: "Michael B. Jordan", personaje: "Wallace" }
+        ]
+    },
+    "all-my-children-serie": {
+        director: "Agnes Nixon (creadora)",
+        elenco: [
+            { actor: "Michael B. Jordan", personaje: "Reggie Porter Montgomery" },
+            { actor: "Michael E. Knight", personaje: "Tad Martin" },
+            { actor: "Cameron Mathison", personaje: "Ryan Lavery" },
+            { actor: "Alicia Minshew", personaje: "Kendall Hart" },
+            { actor: "David Canary", personaje: "Adam Chandler" }
+        ]
+    },
+    "friday-night-lights-serie": {
+        director: "Peter Berg (creador)",
+        elenco: [
+            { actor: "Kyle Chandler", personaje: "Eric Taylor" },
+            { actor: "Connie Britton", personaje: "Tami Taylor" },
+            { actor: "Aimee Teegarden", personaje: "Julie Taylor" },
+            { actor: "Taylor Kitsch", personaje: "Tim Riggins" },
+            { actor: "Jesse Plemons", personaje: "Landry Clarke" },
+            { actor: "Michael B. Jordan", personaje: "Vince Howard" }
+        ]
+    },
+    "lie-to-me-serie": {
+        director: "Samuel Baum (creador)",
+        elenco: [
+            { actor: "Tim Roth", personaje: "Cal Lightman" },
+            { actor: "Kelli Williams", personaje: "Gillian Foster" },
+            { actor: "Monica Raymund", personaje: "Ria Torres" },
+            { actor: "Brendan Hines", personaje: "Eli Loker" },
+            { actor: "Hayley McFarland", personaje: "Emily Lightman" },
+            { actor: "Michael B. Jordan", personaje: "Key" }
+        ]
+    },
+    "the-assistants-serie": {
+        director: "Will McRobb y Chris Viscardi (creadores)",
+        elenco: [
+            { actor: "Britt Irvin", personaje: "Gillian Hughes" },
+            { actor: "Meaghan Rath", personaje: "Rigby Hastings" },
+            { actor: "Brendan Penny", personaje: "Danny Newell" },
+            { actor: "Michael B. Jordan", personaje: "Nate Warren" },
+            { actor: "Zak Santiago", personaje: "Zach Del Toro" },
+            { actor: "Jocelyne Loewen", personaje: "Hope" }
+        ]
+    },
+    "parenthood-serie": {
+        director: "Jason Katims (creador)",
+        elenco: [
+            { actor: "Peter Krause", personaje: "Adam Braverman" },
+            { actor: "Lauren Graham", personaje: "Sarah Braverman" },
+            { actor: "Dax Shepard", personaje: "Crosby Braverman" },
+            { actor: "Erika Christensen", personaje: "Julia Braverman-Graham" },
+            { actor: "Mae Whitman", personaje: "Amber Holt" },
+            { actor: "Michael B. Jordan", personaje: "Alex" }
+        ]
+    },
+    "red-tails-2012": {
+        director: "Anthony Hemingway",
+        elenco: [
+            { actor: "Terrence Howard", personaje: "Coronel A.J. Bullard" },
+            { actor: "Cuba Gooding Jr.", personaje: "Mayor Emanuelle Stance" },
+            { actor: "Nate Parker", personaje: "Marty Julian" },
+            { actor: "David Oyelowo", personaje: "Joe «Lightning» Little" },
+            { actor: "Michael B. Jordan", personaje: "Maurice «Bumps» Wilson" },
+            { actor: "Ne-Yo", personaje: "Andrew «Smokey» Salem" }
+        ]
+    },
+    "chronicle-2012": {
+        director: "Josh Trank",
+        elenco: [
+            { actor: "Dane DeHaan", personaje: "Andrew Detmer" },
+            { actor: "Alex Russell", personaje: "Matt Garetty" },
+            { actor: "Michael B. Jordan", personaje: "Steve Montgomery" },
+            { actor: "Michael Kelly", personaje: "Richard Detmer" },
+            { actor: "Ashley Hinshaw", personaje: "Casey Letter" }
+        ]
+    },
+    "hotel-noir-2012": {
+        director: "Sebastian Gutierrez",
+        elenco: [
+            { actor: "Carla Gugino", personaje: "Hanna Click" },
+            { actor: "Danny DeVito", personaje: "Eugene Portland" },
+            { actor: "Malin Akerman", personaje: "Swedish Mary" },
+            { actor: "Rufus Sewell", personaje: "Felix" },
+            { actor: "Rosario Dawson", personaje: "Sevilla" },
+            { actor: "Michael B. Jordan", personaje: "Leon" }
+        ]
+    },
+    "fruitvale-station-2013": {
+        director: "Ryan Coogler",
+        elenco: [
+            { actor: "Michael B. Jordan", personaje: "Oscar Grant" },
+            { actor: "Melonie Díaz", personaje: "Sophina" },
+            { actor: "Octavia Spencer", personaje: "Wanda" },
+            { actor: "Kevin Durand", personaje: "Oficial Caruso" },
+            { actor: "Chad Michael Murray", personaje: "Oficial Ingram" },
+            { actor: "Ahna O'Reilly", personaje: "Katie" }
+        ]
+    },
+    "that-awkward-moment-2014": {
+        director: "Tom Gormican",
+        elenco: [
+            { actor: "Zac Efron", personaje: "Jason" },
+            { actor: "Miles Teller", personaje: "Daniel" },
+            { actor: "Michael B. Jordan", personaje: "Mikey" },
+            { actor: "Imogen Poots", personaje: "Ellie Andrews" },
+            { actor: "Mackenzie Davis", personaje: "Chelsea" },
+            { actor: "Jessica Lucas", personaje: "Vera Walker" }
+        ]
+    },
+    "fahrenheit-451-2018": {
+        director: "Ramin Bahrani",
+        elenco: [
+            { actor: "Michael B. Jordan", personaje: "Guy Montag" },
+            { actor: "Michael Shannon", personaje: "Capitán Beatty" },
+            { actor: "Sofia Boutella", personaje: "Clarisse McClellan" },
+            { actor: "Khandi Alexander", personaje: "Toni Morrison" },
+            { actor: "Lilly Singh", personaje: "Raven" },
+            { actor: "Martin Donovan", personaje: "Comisionado Nyari" }
+        ]
+    },
+    "gen-lock-serie": {
+        director: "Gray Haddock (creador)",
+        elenco: [
+            { actor: "Michael B. Jordan", personaje: "Julian Chase (voz)" },
+            { actor: "Dakota Fanning", personaje: "Miranda Worth (voz)" },
+            { actor: "Maisie Williams", personaje: "Cammie MacCloud (voz)" },
+            { actor: "Koichi Yamadera", personaje: "Kazu Iida (voz)" },
+            { actor: "Lindsay Jones", personaje: "Razzle (voz)" },
+            { actor: "Miles Luna", personaje: "Miguel «Migas» Garza (voz)" }
+        ]
+    },
+    "raising-dion-serie": {
+        director: "Carol Barbee (creadora)",
+        elenco: [
+            { actor: "Alisha Wainwright", personaje: "Nicole Warren" },
+            { actor: "Ja'Siah Young", personaje: "Dion Warren" },
+            { actor: "Jason Ritter", personaje: "Pat" },
+            { actor: "Sammi Haney", personaje: "Esperanza" },
+            { actor: "Michael B. Jordan", personaje: "Mark Warren" }
+        ]
+    },
+    "just-mercy-2019": {
+        director: "Destin Daniel Cretton",
+        elenco: [
+            { actor: "Michael B. Jordan", personaje: "Bryan Stevenson" },
+            { actor: "Jamie Foxx", personaje: "Walter McMillian" },
+            { actor: "Brie Larson", personaje: "Eva Ansley" },
+            { actor: "O'Shea Jackson Jr.", personaje: "Anthony Ray Hinton" },
+            { actor: "Rafe Spall", personaje: "Tommy Chapman" },
+            { actor: "Rob Morgan", personaje: "Herbert Richardson" },
+            { actor: "Tim Blake Nelson", personaje: "Ralph Myers" }
+        ]
+    },
+    "without-remorse-2021": {
+        director: "Stefano Sollima",
+        elenco: [
+            { actor: "Michael B. Jordan", personaje: "John Kelly" },
+            { actor: "Jamie Bell", personaje: "Robert Ritter" },
+            { actor: "Guy Pearce", personaje: "Thomas Clay" },
+            { actor: "Jodie Turner-Smith", personaje: "Karen Greer" },
+            { actor: "Lauren London", personaje: "Pam Kelly" },
+            { actor: "Brett Gelman", personaje: "Victor Rykov" }
+        ]
+    },
+    "a-journal-for-jordan-2021": {
+        director: "Denzel Washington",
+        elenco: [
+            { actor: "Michael B. Jordan", personaje: "Charles King" },
+            { actor: "Chanté Adams", personaje: "Dana Canedy" },
+            { actor: "Jalon Christian", personaje: "Jordan" },
+            { actor: "Robert Wisdom", personaje: "Sargento T.J. Canedy" },
+            { actor: "Tamara Tunie", personaje: "Penny Canedy" },
+            { actor: "Jasmine Batchelor", personaje: "Gwen Canedy" }
+        ]
+    },
+    "sinners-2025": {
+        director: "Ryan Coogler",
+        elenco: [
+            { actor: "Michael B. Jordan", personaje: "Smoke / Stack" },
+            { actor: "Hailee Steinfeld", personaje: "Mary" },
+            { actor: "Miles Caton", personaje: "Sammie Moore" },
+            { actor: "Jack O'Connell", personaje: "Remmick" },
+            { actor: "Wunmi Mosaku", personaje: "Annie" },
+            { actor: "Jayme Lawson", personaje: "Pearline" },
+            { actor: "Delroy Lindo", personaje: "Delta Slim" }
+        ]
+    },
+    "swapped-2026": {
+        director: "Nathan Greno",
+        elenco: [
+            { actor: "Michael B. Jordan", personaje: "Ollie (voz)" },
+            { actor: "Juno Temple", personaje: "Ivy (voz)" },
+            { actor: "Tracy Morgan", personaje: "Boogle / Firewolf (voz)" },
+            { actor: "Cedric the Entertainer", personaje: "Caloo (voz)" },
+            { actor: "Justina Machado", personaje: "Calli (voz)" },
+            { actor: "Nate Torrence", personaje: "Lodd (voz)" }
+        ]
+    },
     "greetings-1968": {
         director: "Brian De Palma",
         elenco: [
@@ -31077,7 +31426,8 @@ const REPARTO_PELICULAS = {
             { actor: "Benedict Cumberbatch", personaje: "Doctor Strange" },
             { actor: "Tessa Thompson", personaje: "Valquiria" },
             { actor: "Tom Hiddleston", personaje: "Loki" },
-            { actor: "Jon Favreau", personaje: "Happy Hogan" }
+            { actor: "Jon Favreau", personaje: "Happy Hogan" },
+            { actor: "Michael B. Jordan", personaje: "Erik Killmonger (voz)" }
         ]
     },
     "secret-invasion-2023": {
@@ -33277,7 +33627,8 @@ const REPARTO_PELICULAS = {
             { actor: "Zoë Kravitz", personaje: "Milly" },
             { actor: "James Franco", personaje: "Taylor Balik" },
             { actor: "Dennis Quaid", personaje: "Hal Solinski" },
-            { actor: "Carrie Coon", personaje: "Morgan Hunter" }
+            { actor: "Carrie Coon", personaje: "Morgan Hunter" },
+            { actor: "Michael B. Jordan", personaje: "Male Cleaner (cameo)" }
         ]
     },
     "animales-fantasticos-2": {
@@ -33723,7 +34074,8 @@ const REPARTO_PELICULAS = {
             { actor: "Dominique Thorne", personaje: "Riri Williams / Ironheart" },
             { actor: "Tenoch Huerta", personaje: "Namor" },
             { actor: "Michaela Coel", personaje: "Aneka" },
-            { actor: "Martin Freeman", personaje: "Everett Ross" }
+            { actor: "Martin Freeman", personaje: "Everett Ross" },
+            { actor: "Michael B. Jordan", personaje: "Erik Killmonger" }
         ]
     },
     "doctor-strange-multiverse-of-madness": {
@@ -35352,6 +35704,16 @@ botonesFiltroRobertDeNiro.forEach(boton => {
     });
 });
 inicializarFiltroTipoActor('seccion-robert-de-niro', 'btn-filtro-deniro');
+
+const botonesFiltroMbJordan = document.querySelectorAll('.btn-filtro-mbjordan');
+botonesFiltroMbJordan.forEach(boton => {
+    boton.addEventListener('click', function() {
+        botonesFiltroMbJordan.forEach(b => b.classList.remove('activo'));
+        this.classList.add('activo');
+        aplicarFiltroTipoYDecadaActor('seccion-michael-b-jordan', 'btn-filtro-mbjordan');
+    });
+});
+inicializarFiltroTipoActor('seccion-michael-b-jordan', 'btn-filtro-mbjordan');
 
 const botonesFiltroOrlandoBloom = document.querySelectorAll('.btn-filtro-orlandobloom');
 botonesFiltroOrlandoBloom.forEach(boton => {
