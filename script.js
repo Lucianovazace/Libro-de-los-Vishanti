@@ -534,7 +534,7 @@ const listaMedia = [
 
     // --- IT (colección "contenedor" con filtros) ---
     { titulo: "It", categoria: "it", subtipo: "muschietti", tipo: "Película", poster: "https://m.media-amazon.com/images/I/617t0rMU9vL.AC_UF894,1000_QL80.jpg" },
-    { titulo: "It Parte Dos", categoria: "it", subtipo: "muschietti", tipo: "Película", poster: "https://m.media-amazon.com/images/M/MV5BYzUxM2VhOGItZTY2My00OTA4LWI4NjUtMDA5YWJjM2M2NDJjXkEyXkFqcGc@.V1.jpg" },
+    { titulo: "It Parte Dos", categoria: "it", subtipo: "muschietti", tipo: "Película", fichaTecnicaId: "it-chapter-two-2019", poster: "https://m.media-amazon.com/images/M/MV5BYzUxM2VhOGItZTY2My00OTA4LWI4NjUtMDA5YWJjM2M2NDJjXkEyXkFqcGc@.V1.jpg" },
     { titulo: "It: Bienvenidos a Derry", categoria: "it", subtipo: "muschietti", tipo: "Serie", poster: "https://image.tmdb.org/t/p/original/nyy3BITeIjviv6PFIXtqvc8i6xi.jpg" },
     { titulo: "It (1990)", categoria: "it", subtipo: "clasico", tipo: "Miniserie", poster: "https://m.media-amazon.com/images/M/MV5BZDFhODExOTctNTFkZS00NjE1LWE2MWMtY2Q1ZThhMGY5NjJkXkEyXkFqcGc@.V1_FMjpg_UX1000.jpg" },
     { titulo: "It (Libro)", categoria: "it", subtipo: "libro", tipo: "Libro", poster: "portadas/libro-it.webp" },
@@ -1246,7 +1246,7 @@ const listaMedia = [
     { titulo: "Passengers", categoria: "jennifer-lawrence", subtipo: "2010", tipo: "Película", poster: "https://image.tmdb.org/t/p/w500/jK9S6HANSf2no64v1x1HxfcpmcA.jpg" },
     { titulo: "Mother!", categoria: "jennifer-lawrence", subtipo: "2010", tipo: "Película", poster: "https://image.tmdb.org/t/p/original/zO7WlUOpI1obOJQ7DtpGCKQVeBo.jpg" },
     { titulo: "Red Sparrow", categoria: "jennifer-lawrence", subtipo: "2010", tipo: "Película", poster: "https://image.tmdb.org/t/p/original/peIkUiWZJpNew57V8Zay2JYGeyW.jpg" },
-    { titulo: "Dark Phoenix", categoria: "jennifer-lawrence", subtipo: "2010", tipo: "Película", poster: "https://www.impawards.com/2019/posters/dark_phoenix.jpg" },
+    { titulo: "Dark Phoenix", categoria: "jennifer-lawrence", subtipo: "2010", tipo: "Película", fichaTecnicaId: "xmen-dark-phoenix", poster: "https://www.impawards.com/2019/posters/dark_phoenix.jpg" },
     { titulo: "Garden Party", categoria: "jennifer-lawrence", subtipo: "2000", tipo: "Película", poster: "https://image.tmdb.org/t/p/original/eqCub9nvrZqTtkOSeLhNRT5mzID.jpg" },
     { titulo: "The Poker House", categoria: "jennifer-lawrence", subtipo: "2000", tipo: "Película", poster: "https://image.tmdb.org/t/p/w500/yTaqEbszsqhunQIjIMkkfwNMiiv.jpg" },
     { titulo: "The Burning Plain", categoria: "jennifer-lawrence", subtipo: "2000", tipo: "Película", poster: "https://image.tmdb.org/t/p/w500/lZlChM3LmOLUCQCfnbaf2dQKe9J.jpg" },
@@ -1631,7 +1631,7 @@ const listaMedia = [
     { titulo: "Wolfs", categoria: "brad-pitt", subtipo: "2020", tipo: "Película", fichaTecnicaId: "wolfs-2024", poster: "https://m.media-amazon.com/images/M/MV5BNWI2MzdiM2ItMTg2Zi00MTYwLThlZmItM2FkNWI4NjE3ZjRhXkEyXkFqcGc@._V1_FMjpg_UX1000_.jpg" },
     { titulo: "F1", categoria: "brad-pitt", subtipo: "2020", tipo: "Película", poster: "https://m.media-amazon.com/images/M/MV5BNGI0MDI4NjEtOWU3ZS00ODQyLWFhYTgtNGYxM2ZkM2Q2YjE3XkEyXkFqcGc@._V1_.jpg" },
     { titulo: "Megamente", categoria: "brad-pitt", subtipo: "2010", tipo: "Película", poster: "https://m.media-amazon.com/images/I/61OtufrnSTL._AC_UF894,1000_QL80_.jpg" },
-    { titulo: "The Tree of Life", categoria: "brad-pitt", subtipo: "2010", tipo: "Película", poster: "https://image.tmdb.org/t/p/original/nQu2eMr9qhrds2LbPDK0SdjC1es.jpg" },
+    { titulo: "The Tree of Life", categoria: "brad-pitt", subtipo: "2010", tipo: "Película", fichaTecnicaId: "the-tree-of-life-2011", poster: "https://image.tmdb.org/t/p/original/nQu2eMr9qhrds2LbPDK0SdjC1es.jpg" },
     { titulo: "Moneyball", categoria: "brad-pitt", subtipo: "2010", tipo: "Película", poster: "https://m.media-amazon.com/images/I/61Ify4mS7IL._AC_UF894,1000_QL80_.jpg" },
     { titulo: "Matalos Suavemente", categoria: "brad-pitt", subtipo: "2010", tipo: "Película", poster: "https://cdng.europosters.eu/pod_public/750/325160.jpg" },
     { titulo: "Guerra Mundial Z", categoria: "brad-pitt", subtipo: "2010", tipo: "Película", poster: "https://image.tmdb.org/t/p/original/1SWBSYJsnyhdNRfLI1T6RsCxAQ4.jpg" },
@@ -2568,6 +2568,48 @@ const listaMedia = [
     { titulo: "IF", categoria: "george-clooney", subtipo: "2020", tipo: "Película", fichaTecnicaId: "if-2024", poster: "https://image.tmdb.org/t/p/w500/ylkMYnZUo8LhKN3jGzdOz2JzGnh.jpg" },
     { titulo: "Wolfs", categoria: "george-clooney", subtipo: "2020", tipo: "Película", fichaTecnicaId: "wolfs-2024", poster: "https://image.tmdb.org/t/p/w500/vOX1Zng472PC2KnS0B9nRfM8aaZ.jpg" },
     { titulo: "Jay Kelly", categoria: "george-clooney", subtipo: "2020", tipo: "Película", fichaTecnicaId: "jay-kelly-2025", poster: "https://image.tmdb.org/t/p/w500/aeOCq6H3he7AGQdmr0we7q0o2zk.jpg" },
+    { titulo: "Law & Order: Trial by Jury", categoria: "jessica-chastain", subtipo: "2000", tipo: "Serie", fichaTecnicaId: "law-order-trial-by-jury-serie", poster: "https://image.tmdb.org/t/p/w500/amLpv3qTPffaeuJyq0lEIyzECg4.jpg" },
+    { titulo: "Blackbeard", categoria: "jessica-chastain", subtipo: "2000", tipo: "Serie", fichaTecnicaId: "blackbeard-serie", poster: "https://image.tmdb.org/t/p/w500/pK5Lh2BW9Yx4NCg4hPFfzqCsyIO.jpg" },
+    { titulo: "Stolen", categoria: "jessica-chastain", subtipo: "2010", tipo: "Película", fichaTecnicaId: "stolen-2009", poster: "https://image.tmdb.org/t/p/w500/8DjMTNlipJjOVYewxKcWKvphp2i.jpg" },
+    { titulo: "Jolene", categoria: "jessica-chastain", subtipo: "2010", tipo: "Película", fichaTecnicaId: "jolene-2008", poster: "https://image.tmdb.org/t/p/w500/5udqbFUVTzevHpDkel4CElpNEBR.jpg" },
+    { titulo: "The Tree of Life", categoria: "jessica-chastain", subtipo: "2010", tipo: "Película", fichaTecnicaId: "the-tree-of-life-2011", poster: "https://image.tmdb.org/t/p/w500/fa0Sh1luxpkiUm5SZ3dCqve8WLe.jpg" },
+    { titulo: "The Help", categoria: "jessica-chastain", subtipo: "2010", tipo: "Película", fichaTecnicaId: "the-help-2011", poster: "https://image.tmdb.org/t/p/original/9vrCGo1tkaxkqwhBlnprvfGgdcE.jpg" },
+    { titulo: "The Debt", categoria: "jessica-chastain", subtipo: "2010", tipo: "Película", fichaTecnicaId: "the-debt-2011", poster: "https://image.tmdb.org/t/p/w500/uZtnxruzc4CP2gGqYlUzWpibcfU.jpg" },
+    { titulo: "Take Shelter", categoria: "jessica-chastain", subtipo: "2010", tipo: "Película", fichaTecnicaId: "take-shelter-2011", poster: "https://image.tmdb.org/t/p/w500/gwNM4SGTSSxAdcz5rej8MMzKhDX.jpg" },
+    { titulo: "Texas Killing Fields", categoria: "jessica-chastain", subtipo: "2010", tipo: "Película", fichaTecnicaId: "texas-killing-fields-2011", poster: "https://image.tmdb.org/t/p/w500/oWGCz9txia8hJsQDNe6Lj91qr7K.jpg" },
+    { titulo: "Coriolanus", categoria: "jessica-chastain", subtipo: "2010", tipo: "Película", fichaTecnicaId: "coriolanus-2012", poster: "https://image.tmdb.org/t/p/w500/yCUy5eDBWW7CpgPKQ75d3PcnTEt.jpg" },
+    { titulo: "Madagascar 3: Europe's Most Wanted", categoria: "jessica-chastain", subtipo: "2010", tipo: "Película", fichaTecnicaId: "madagascar-3-2012", poster: "https://image.tmdb.org/t/p/w500/4jBV8atP1BnZDvDhJBIP0y3MvCS.jpg" },
+    { titulo: "Lawless", categoria: "jessica-chastain", subtipo: "2010", tipo: "Película", fichaTecnicaId: "lawless-2012", poster: "https://image.tmdb.org/t/p/w500/x3ucWlm60rf07aJDoBPeVLtpwL0.jpg" },
+    { titulo: "Zero Dark Thirty", categoria: "jessica-chastain", subtipo: "2010", tipo: "Película", fichaTecnicaId: "zero-dark-thirty-2012", poster: "https://image.tmdb.org/t/p/w500/coeTvXKAYZlrcIfsCfYV5Hw1npu.jpg" },
+    { titulo: "Mama", categoria: "jessica-chastain", subtipo: "2010", tipo: "Película", fichaTecnicaId: "mama-2013", poster: "https://image.tmdb.org/t/p/w500/btfia2Z048VIodvcyj31cNjTqyC.jpg" },
+    { titulo: "Salomé", categoria: "jessica-chastain", subtipo: "2010", tipo: "Película", fichaTecnicaId: "salome-2013", poster: "https://image.tmdb.org/t/p/w500/funqENCFjduG3CGbiSYRl7VF3ud.jpg" },
+    { titulo: "The Disappearance of Eleanor Rigby: Them", categoria: "jessica-chastain", subtipo: "2010", tipo: "Película", fichaTecnicaId: "disappearance-of-eleanor-rigby-2014", poster: "https://image.tmdb.org/t/p/w500/rFBfW5RJbjgOYufLvu2DP4A71JW.jpg" },
+    { titulo: "Miss Julie", categoria: "jessica-chastain", subtipo: "2010", tipo: "Película", fichaTecnicaId: "miss-julie-2014", poster: "https://image.tmdb.org/t/p/w500/11X9DZGT3P7bJhWxfwFdCkWHILS.jpg" },
+    { titulo: "Interstellar", categoria: "jessica-chastain", subtipo: "2010", tipo: "Película", fichaTecnicaId: "interstellar-2014", poster: "https://m.media-amazon.com/images/I/91obuWzA3XL.jpg" },
+    { titulo: "The Color of Time", categoria: "jessica-chastain", subtipo: "2010", tipo: "Película", fichaTecnicaId: "the-color-of-time-2014", poster: "https://image.tmdb.org/t/p/w500/2NAUfTz26aRMplqPqXv55jxRi5q.jpg" },
+    { titulo: "A Most Violent Year", categoria: "jessica-chastain", subtipo: "2010", tipo: "Película", fichaTecnicaId: "a-most-violent-year-2014", poster: "https://image.tmdb.org/t/p/w500/zCiDRoN6qEWc1OMpslzrqriwgT2.jpg" },
+    { titulo: "The Martian", categoria: "jessica-chastain", subtipo: "2010", tipo: "Película", fichaTecnicaId: "the-martian-2015", poster: "https://image.tmdb.org/t/p/w500/f8LzZXK8xOlCymaXhT32PrvJy8X.jpg" },
+    { titulo: "Crimson Peak", categoria: "jessica-chastain", subtipo: "2010", tipo: "Película", fichaTecnicaId: "crimson-peak-2015", poster: "https://image.tmdb.org/t/p/w500/99ipjE5OYiQBoZWxODOFYmiAQmX.jpg" },
+    { titulo: "The Huntsman: Winter's War", categoria: "jessica-chastain", subtipo: "2010", tipo: "Película", fichaTecnicaId: "the-huntsman-winters-war-2016", poster: "https://image.tmdb.org/t/p/w500/diAmPQ8rQqep5Be159HAlOfhjBV.jpg" },
+    { titulo: "Miss Sloane", categoria: "jessica-chastain", subtipo: "2010", tipo: "Película", fichaTecnicaId: "miss-sloane-2016", poster: "https://image.tmdb.org/t/p/w500/ptfvQlqe2xJiMSewSj52qAVq5z0.jpg" },
+    { titulo: "The Zookeeper's Wife", categoria: "jessica-chastain", subtipo: "2010", tipo: "Película", fichaTecnicaId: "the-zookeepers-wife-2017", poster: "https://image.tmdb.org/t/p/w500/50KGpMiIvSkF4WHOgp0gM6r6sMU.jpg" },
+    { titulo: "Molly's Game", categoria: "jessica-chastain", subtipo: "2010", tipo: "Película", fichaTecnicaId: "mollys-game-2017", poster: "https://image.tmdb.org/t/p/w500/svIxAzqnO3ItMzRl3eHNXQ0Df4.jpg" },
+    { titulo: "Woman Walks Ahead", categoria: "jessica-chastain", subtipo: "2010", tipo: "Película", fichaTecnicaId: "woman-walks-ahead-2017", poster: "https://image.tmdb.org/t/p/w500/v8YAFA65e7lFvzn4hkOsIVNURMm.jpg" },
+    { titulo: "X-Men Dark Phoenix", categoria: "jessica-chastain", subtipo: "2010", tipo: "Película", fichaTecnicaId: "xmen-dark-phoenix", poster: "https://m.media-amazon.com/images/I/81SP4dCrQyL.jpg" },
+    { titulo: "It Chapter Two", categoria: "jessica-chastain", subtipo: "2010", tipo: "Película", fichaTecnicaId: "it-chapter-two-2019", poster: "https://image.tmdb.org/t/p/w500/wF6SNPcUrTKFA4fOFfukm7zQ3ob.jpg" },
+    { titulo: "Ava", categoria: "jessica-chastain", subtipo: "2020", tipo: "Película", fichaTecnicaId: "ava-2020", poster: "https://image.tmdb.org/t/p/w500/zhLOFPMtQ3oSGTs3X8mwK4c15JQ.jpg" },
+    { titulo: "Los Ojos de Tammy Faye", categoria: "jessica-chastain", subtipo: "2020", tipo: "Película", fichaTecnicaId: "eyes-of-tammy-faye", poster: "https://m.media-amazon.com/images/M/MV5BMzcyY2JkZDYtMDEwNS00YzRlLTgxZTAtMDc1YTJmNWIxZjRlXkEyXkFqcGc@._V1_FMjpg_UX1000_.jpg" },
+    { titulo: "Scenes from a Marriage", categoria: "jessica-chastain", subtipo: "2020", tipo: "Serie", fichaTecnicaId: "scenes-from-a-marriage-serie", poster: "https://image.tmdb.org/t/p/w500/kmQMvnx1fCL8kpL7Wf5zoTnvcro.jpg" },
+    { titulo: "The 355", categoria: "jessica-chastain", subtipo: "2020", tipo: "Película", fichaTecnicaId: "the-355-2022", poster: "https://image.tmdb.org/t/p/w500/wZ2cQ4moYnIrJVaave1KUqH33Gc.jpg" },
+    { titulo: "The Forgiven", categoria: "jessica-chastain", subtipo: "2020", tipo: "Película", fichaTecnicaId: "the-forgiven-2022", poster: "https://image.tmdb.org/t/p/w500/2brQI8G0IAbk1sqK2V9sRXHVkPj.jpg" },
+    { titulo: "Armageddon Time", categoria: "jessica-chastain", subtipo: "2020", tipo: "Película", fichaTecnicaId: "armageddon-time-2022", poster: "https://image.tmdb.org/t/p/w500/1ResCMsWd0w4o8SJEJIZrQxbRof.jpg" },
+    { titulo: "The Good Nurse", categoria: "jessica-chastain", subtipo: "2020", tipo: "Película", fichaTecnicaId: "the-good-nurse-2022", poster: "https://image.tmdb.org/t/p/w500/1ta5THIBF5S7SnlV3wufZMAfPxA.jpg" },
+    { titulo: "George & Tammy", categoria: "jessica-chastain", subtipo: "2020", tipo: "Serie", fichaTecnicaId: "george-and-tammy-serie", poster: "https://image.tmdb.org/t/p/w500/1dLB9A3IAJgTay87fnyYigUJCk3.jpg" },
+    { titulo: "Memory", categoria: "jessica-chastain", subtipo: "2020", tipo: "Película", fichaTecnicaId: "memory-2023", poster: "https://image.tmdb.org/t/p/w500/cZgTA5ZOKOIRGyYClJMu02VUNcE.jpg" },
+    { titulo: "Mothers' Instinct", categoria: "jessica-chastain", subtipo: "2020", tipo: "Película", fichaTecnicaId: "mothers-instinct-2024", poster: "https://image.tmdb.org/t/p/w500/5ihgJu6Z4m4uTUkHTU2hBU5lVLa.jpg" },
+    { titulo: "Dreams", categoria: "jessica-chastain", subtipo: "2020", tipo: "Película", fichaTecnicaId: "dreams-2025", poster: "https://image.tmdb.org/t/p/w500/xP2EodZfHUiSmblsd67yy3lqQ4F.jpg" },
+    { titulo: "Other Mommy", categoria: "jessica-chastain", subtipo: "2020", tipo: "Película", fichaTecnicaId: "other-mommy-2026", poster: "https://image.tmdb.org/t/p/w500/fGRNCssTRrhYZxNzykGGCoMsAVq.jpg" },
+    { titulo: "Heartland", categoria: "jessica-chastain", subtipo: "2020", tipo: "Película", fichaTecnicaId: "heartland-2026", poster: "https://image.tmdb.org/t/p/w500/azArOQaVxKa3367XJv2l4ewjsdB.jpg" },
     { titulo: "Nya tider", categoria: "rebecca-ferguson", subtipo: "1990", tipo: "Serie", fichaTecnicaId: "nya-tider-serie", poster: "https://image.tmdb.org/t/p/w500/3dodshdES4YlIr71mhMoMR4YUpg.jpg" },
     { titulo: "Ocean Ave.", categoria: "rebecca-ferguson", subtipo: "2000", tipo: "Serie", fichaTecnicaId: "ocean-ave-serie", poster: "https://image.tmdb.org/t/p/w500/omD2bYcAhlkBNnSViBEEBcvO4On.jpg" },
     { titulo: "Drowning Ghost", categoria: "rebecca-ferguson", subtipo: "2000", tipo: "Película", fichaTecnicaId: "drowning-ghost-2004", poster: "https://image.tmdb.org/t/p/w500/zkoh6mbwquEkqw8npcC1Ym7po10.jpg" },
@@ -6745,6 +6787,16 @@ const colecciones = [
         peliculas: []
     },
     {
+        id: "jessica-chastain",
+        titulo: "Jessica Chastain",
+        categoria: "actores",
+        poster: "https://image.tmdb.org/t/p/w500/coeTvXKAYZlrcIfsCfYV5Hw1npu.jpg",
+        esContenedor: true,
+        etiqueta: "Actriz",
+        progresoCategoria: "jessica-chastain",
+        peliculas: []
+    },
+    {
         id: "rebecca-ferguson",
         titulo: "Rebecca Ferguson",
         categoria: "actores",
@@ -10513,6 +10565,7 @@ function abrirColeccion(colId) {
         'emma-watson': '.btn-filtro-watson[data-tipo="2010"]',
         'chris-pratt': '.btn-filtro-chrispratt[data-tipo="2020"]',
         'chris-evans': '.btn-filtro-chrisevans[data-tipo="2020"]',
+        'jessica-chastain': '.btn-filtro-jchastain[data-tipo="2020"]',
         'rebecca-ferguson': '.btn-filtro-rferguson[data-tipo="2020"]',
         'george-clooney': '.btn-filtro-clooney[data-tipo="2020"]',
         'michael-b-jordan': '.btn-filtro-mbjordan[data-tipo="2020"]',
@@ -10808,6 +10861,7 @@ function renderizarContenido() {
         "emma-watson": "seccion-emma-watson",
         "chris-pratt": "seccion-chris-pratt",
         "chris-evans": "seccion-chris-evans",
+        "jessica-chastain": "seccion-jessica-chastain",
         "rebecca-ferguson": "seccion-rebecca-ferguson",
         "george-clooney": "seccion-george-clooney",
         "michael-b-jordan": "seccion-michael-b-jordan",
@@ -12192,6 +12246,38 @@ botonesFiltroBiblioteca.forEach(boton => {
 // idFicha -> títulos alternativos separados por "|". Para sumar uno nuevo, agregá una línea.
 // ==========================================
 const TITULOS_ES_BUSQUEDA = {
+    "stolen-2009": "Stolen Lives|Vidas robadas",
+    "the-debt-2011": "La deuda|Al filo de la mentira",
+    "take-shelter-2011": "Atormentado",
+    "coriolanus-2012": "Coriolano",
+    "the-tree-of-life-2011": "El árbol de la vida",
+    "texas-killing-fields-2011": "Tierra de sangre|Los campos de la muerte",
+    "madagascar-3-2012": "Madagascar 3: Los fugitivos|Madagascar 3: De marcha por Europa",
+    "lawless-2012": "Los ilegales|Sin ley",
+    "zero-dark-thirty-2012": "La noche más oscura",
+    "the-color-of-time-2014": "Tar|El color del tiempo",
+    "mama-2013": "Mamá",
+    "salome-2013": "Salome",
+    "disappearance-of-eleanor-rigby-2014": "La desaparición de Eleanor Rigby",
+    "miss-julie-2014": "La señorita Julia",
+    "a-most-violent-year-2014": "El año más violento",
+    "crimson-peak-2015": "La cumbre escarlata",
+    "miss-sloane-2016": "El caso Sloane",
+    "the-zookeepers-wife-2017": "La casa de la esperanza|Un refugio inesperado",
+    "mollys-game-2017": "Apuesta maestra",
+    "woman-walks-ahead-2017": "La mujer que susurraba al viento|Caminando adelante",
+    "it-chapter-two-2019": "It Parte Dos|It: Capítulo Dos|Eso: Capítulo 2",
+    "ava-2020": "Agente Ava",
+    "the-forgiven-2022": "Los perdonados",
+    "the-355-2022": "Agentes 355",
+    "the-good-nurse-2022": "El ángel de la muerte",
+    "memory-2023": "Memoria",
+    "dreams-2025": "Sueños",
+    "other-mommy-2026": "La otra mamá",
+    "law-order-trial-by-jury-serie": "La ley y el orden: Juicio con jurado",
+    "blackbeard-serie": "Barbanegra",
+    "scenes-from-a-marriage-serie": "Secretos de un matrimonio|Escenas de un matrimonio",
+    "george-and-tammy-serie": "George y Tammy",
     "drowning-ghost-2004": "Strandvaskaren",
     "one-way-trip-to-antibes-2011": "En enkel till Antibes",
     "us-vi-2013": "Vi",
@@ -18502,6 +18588,23 @@ if (btnVolverFichaHawkeyeSerie) {
     }
 });
 
+const btnVolverJChastain = document.getElementById('btn-volver-jessica-chastain');
+if (btnVolverJChastain) {
+    btnVolverJChastain.addEventListener('click', () => cambiarSeccion(document.getElementById('seccion-actores')));
+}
+
+["jolene-2008", "stolen-2009", "the-debt-2011", "take-shelter-2011", "coriolanus-2012", "the-tree-of-life-2011", "texas-killing-fields-2011", "madagascar-3-2012", "lawless-2012", "zero-dark-thirty-2012", "the-color-of-time-2014", "mama-2013", "salome-2013", "disappearance-of-eleanor-rigby-2014", "miss-julie-2014", "a-most-violent-year-2014", "crimson-peak-2015", "miss-sloane-2016", "the-zookeepers-wife-2017", "mollys-game-2017", "woman-walks-ahead-2017", "it-chapter-two-2019", "ava-2020", "the-forgiven-2022", "the-355-2022", "the-good-nurse-2022", "memory-2023", "dreams-2025", "heartland-2026", "other-mommy-2026", "law-order-trial-by-jury-serie", "blackbeard-serie", "scenes-from-a-marriage-serie", "george-and-tammy-serie"].forEach(id => {
+    const btn = document.getElementById('btn-volver-ficha-' + id);
+    if (btn) {
+        btn.addEventListener('click', () => {
+            const seccionFicha = document.getElementById('seccion-ficha-' + id);
+            const idOrigen = seccionFicha ? seccionFicha.dataset.origen : '';
+            const seccionOrigen = idOrigen ? document.getElementById(idOrigen) : null;
+            cambiarSeccion(seccionOrigen || document.getElementById('seccion-jessica-chastain'));
+        });
+    }
+});
+
 const btnVolverRFerguson = document.getElementById('btn-volver-rebecca-ferguson');
 if (btnVolverRFerguson) {
     btnVolverRFerguson.addEventListener('click', () => cambiarSeccion(document.getElementById('seccion-actores')));
@@ -18530,6 +18633,40 @@ const btnVolverFichaLegoJurassicWorld = document.getElementById('btn-volver-fich
 // nueva, mientras el juego ya esté agregado a alguna colección.
 // ==========================================
 const FICHAS_TECNICAS_TITULOS = {
+    "jolene-2008": "Jolene",
+    "stolen-2009": "Stolen",
+    "the-debt-2011": "The Debt",
+    "take-shelter-2011": "Take Shelter",
+    "coriolanus-2012": "Coriolanus",
+    "the-tree-of-life-2011": "The Tree of Life",
+    "texas-killing-fields-2011": "Texas Killing Fields",
+    "madagascar-3-2012": "Madagascar 3: Europe's Most Wanted",
+    "lawless-2012": "Lawless",
+    "zero-dark-thirty-2012": "Zero Dark Thirty",
+    "the-color-of-time-2014": "The Color of Time",
+    "mama-2013": "Mama",
+    "salome-2013": "Salomé",
+    "disappearance-of-eleanor-rigby-2014": "The Disappearance of Eleanor Rigby: Them",
+    "miss-julie-2014": "Miss Julie",
+    "a-most-violent-year-2014": "A Most Violent Year",
+    "crimson-peak-2015": "Crimson Peak",
+    "miss-sloane-2016": "Miss Sloane",
+    "the-zookeepers-wife-2017": "The Zookeeper's Wife",
+    "mollys-game-2017": "Molly's Game",
+    "woman-walks-ahead-2017": "Woman Walks Ahead",
+    "it-chapter-two-2019": "It Chapter Two",
+    "ava-2020": "Ava",
+    "the-forgiven-2022": "The Forgiven",
+    "the-355-2022": "The 355",
+    "the-good-nurse-2022": "The Good Nurse",
+    "memory-2023": "Memory",
+    "dreams-2025": "Dreams",
+    "heartland-2026": "Heartland",
+    "other-mommy-2026": "Other Mommy",
+    "law-order-trial-by-jury-serie": "Law & Order: Trial by Jury",
+    "blackbeard-serie": "Blackbeard",
+    "scenes-from-a-marriage-serie": "Scenes from a Marriage",
+    "george-and-tammy-serie": "George & Tammy",
     "drowning-ghost-2004": "Drowning Ghost",
     "nya-tider-serie": "Nya tider",
     "ocean-ave-serie": "Ocean Ave.",
@@ -19980,6 +20117,374 @@ function inyectarReparto(seccionFichaId, elenco, director) {
 }
 
 const REPARTO_PELICULAS = {
+    "jolene-2008": {
+        director: "Dan Ireland",
+        elenco: [
+            { actor: "Jessica Chastain", personaje: "Jolene" },
+            { actor: "Frances Fisher", personaje: "Cindy" },
+            { actor: "Rupert Friend", personaje: "Coco Leger" },
+            { actor: "Dermot Mulroney", personaje: "Tío Phil" },
+            { actor: "Denise Richards", personaje: "Marin" },
+            { actor: "Theresa Russell", personaje: "Tía Kay" }
+        ]
+    },
+    "stolen-2009": {
+        director: "Anders Anderson",
+        elenco: [
+            { actor: "Jon Hamm", personaje: "Tom Adkins Sr." },
+            { actor: "Josh Lucas", personaje: "Matthew Wakefield" },
+            { actor: "Rhona Mitra", personaje: "Barbara" },
+            { actor: "James Van Der Beek", personaje: "Diploma / Roggiani" },
+            { actor: "Jessica Chastain", personaje: "Sally Ann" },
+            { actor: "Joanna Cassidy", personaje: "Lea Adkins" }
+        ]
+    },
+    "the-debt-2011": {
+        director: "John Madden",
+        elenco: [
+            { actor: "Helen Mirren", personaje: "Rachel Singer" },
+            { actor: "Sam Worthington", personaje: "David Peretz joven" },
+            { actor: "Jessica Chastain", personaje: "Rachel Singer joven" },
+            { actor: "Tom Wilkinson", personaje: "Stefan Gold" },
+            { actor: "Marton Csokas", personaje: "Stefan Gold joven" },
+            { actor: "Ciarán Hinds", personaje: "David Peretz" },
+            { actor: "Jesper Christensen", personaje: "Dieter Vogel" }
+        ]
+    },
+    "take-shelter-2011": {
+        director: "Jeff Nichols",
+        elenco: [
+            { actor: "Michael Shannon", personaje: "Curtis LaForche" },
+            { actor: "Jessica Chastain", personaje: "Samantha LaForche" },
+            { actor: "Shea Whigham", personaje: "Dewart" },
+            { actor: "Tova Stewart", personaje: "Hannah LaForche" },
+            { actor: "Katy Mixon", personaje: "Nat" }
+        ]
+    },
+    "coriolanus-2012": {
+        director: "Ralph Fiennes",
+        elenco: [
+            { actor: "Ralph Fiennes", personaje: "Coriolano" },
+            { actor: "Gerard Butler", personaje: "Tulo Aufidio" },
+            { actor: "Vanessa Redgrave", personaje: "Volumnia" },
+            { actor: "Jessica Chastain", personaje: "Virgilia" },
+            { actor: "James Nesbitt", personaje: "Sicinio" }
+        ]
+    },
+    "the-tree-of-life-2011": {
+        director: "Terrence Malick",
+        elenco: [
+            { actor: "Brad Pitt", personaje: "Sr. O'Brien" },
+            { actor: "Jessica Chastain", personaje: "Sra. O'Brien" },
+            { actor: "Sean Penn", personaje: "Jack" },
+            { actor: "Hunter McCracken", personaje: "Jack joven" },
+            { actor: "Fiona Shaw", personaje: "Abuela" },
+            { actor: "Tye Sheridan", personaje: "Steve" }
+        ]
+    },
+    "texas-killing-fields-2011": {
+        director: "Ami Canaan Mann",
+        elenco: [
+            { actor: "Sam Worthington", personaje: "Mike Souder" },
+            { actor: "Jeffrey Dean Morgan", personaje: "Brian Heigh" },
+            { actor: "Jessica Chastain", personaje: "Pam Stall" },
+            { actor: "Chloë Grace Moretz", personaje: "Ann Sliger" },
+            { actor: "Jason Clarke", personaje: "Rule" },
+            { actor: "Annabeth Gish", personaje: "Gwen Heigh" }
+        ]
+    },
+    "madagascar-3-2012": {
+        director: "Eric Darnell, Tom McGrath, Conrad Vernon",
+        elenco: [
+            { actor: "Ben Stiller", personaje: "Alex (voz)" },
+            { actor: "Chris Rock", personaje: "Marty (voz)" },
+            { actor: "David Schwimmer", personaje: "Melman (voz)" },
+            { actor: "Jada Pinkett Smith", personaje: "Gloria (voz)" },
+            { actor: "Sacha Baron Cohen", personaje: "Julien (voz)" },
+            { actor: "Jessica Chastain", personaje: "Gia (voz)" }
+        ]
+    },
+    "lawless-2012": {
+        director: "John Hillcoat",
+        elenco: [
+            { actor: "Shia LaBeouf", personaje: "Jack Bondurant" },
+            { actor: "Tom Hardy", personaje: "Forrest Bondurant" },
+            { actor: "Jason Clarke", personaje: "Howard Bondurant" },
+            { actor: "Guy Pearce", personaje: "Charlie Rakes" },
+            { actor: "Jessica Chastain", personaje: "Maggie Beauford" },
+            { actor: "Gary Oldman", personaje: "Floyd Banner" },
+            { actor: "Mia Wasikowska", personaje: "Bertha Minnix" }
+        ]
+    },
+    "zero-dark-thirty-2012": {
+        director: "Kathryn Bigelow",
+        elenco: [
+            { actor: "Jessica Chastain", personaje: "Maya" },
+            { actor: "Jason Clarke", personaje: "Dan" },
+            { actor: "Joel Edgerton", personaje: "Patrick" },
+            { actor: "Jennifer Ehle", personaje: "Jessica" },
+            { actor: "Mark Strong", personaje: "George" },
+            { actor: "Kyle Chandler", personaje: "Joseph Bradley" }
+        ]
+    },
+    "the-color-of-time-2014": {
+        director: "Edna Luise Biesold, Sarah-Violet Bliss, Gabrielle Demeestere y otros nueve directores",
+        elenco: [
+            { actor: "James Franco", personaje: "C.K. Williams" },
+            { actor: "Mila Kunis", personaje: "Catherine" },
+            { actor: "Jessica Chastain", personaje: "Sra. Williams" },
+            { actor: "Zach Braff", personaje: "Albert" },
+            { actor: "Henry Hopper", personaje: "C.K. Williams joven" },
+            { actor: "Bruce Campbell", personaje: "Goody" }
+        ]
+    },
+    "mama-2013": {
+        director: "Andy Muschietti",
+        elenco: [
+            { actor: "Jessica Chastain", personaje: "Annabel" },
+            { actor: "Nikolaj Coster-Waldau", personaje: "Lucas" },
+            { actor: "Megan Charpentier", personaje: "Victoria" },
+            { actor: "Isabelle Nélisse", personaje: "Lilly" },
+            { actor: "Daniel Kash", personaje: "Dr. Dreyfuss" }
+        ]
+    },
+    "salome-2013": {
+        director: "Al Pacino",
+        elenco: [
+            { actor: "Jessica Chastain", personaje: "Salomé" },
+            { actor: "Al Pacino", personaje: "Rey Herodes" },
+            { actor: "Kevin Anderson", personaje: "Juan el Bautista" },
+            { actor: "Roxanne Hart", personaje: "Herodías" },
+            { actor: "Joe Roseto", personaje: "El joven sirio" }
+        ]
+    },
+    "disappearance-of-eleanor-rigby-2014": {
+        director: "Ned Benson",
+        elenco: [
+            { actor: "Jessica Chastain", personaje: "Eleanor Rigby" },
+            { actor: "James McAvoy", personaje: "Conor Ludlow" },
+            { actor: "Viola Davis", personaje: "Profesora Friedman" },
+            { actor: "Bill Hader", personaje: "Stuart" },
+            { actor: "Isabelle Huppert", personaje: "Mary Rigby" }
+        ]
+    },
+    "miss-julie-2014": {
+        director: "Liv Ullmann",
+        elenco: [
+            { actor: "Jessica Chastain", personaje: "Julie" },
+            { actor: "Colin Farrell", personaje: "John" },
+            { actor: "Samantha Morton", personaje: "Kathleen" },
+            { actor: "Nora McMenamy", personaje: "Julie niña" }
+        ]
+    },
+    "a-most-violent-year-2014": {
+        director: "J.C. Chandor",
+        elenco: [
+            { actor: "Oscar Isaac", personaje: "Abel Morales" },
+            { actor: "Jessica Chastain", personaje: "Anna Morales" },
+            { actor: "David Oyelowo", personaje: "Fiscal Lawrence" },
+            { actor: "Alessandro Nivola", personaje: "Peter Forente" },
+            { actor: "Elyes Gabel", personaje: "Julian" },
+            { actor: "Albert Brooks", personaje: "Andrew Walsh" }
+        ]
+    },
+    "crimson-peak-2015": {
+        director: "Guillermo del Toro",
+        elenco: [
+            { actor: "Mia Wasikowska", personaje: "Edith Cushing" },
+            { actor: "Jessica Chastain", personaje: "Lucille Sharpe" },
+            { actor: "Tom Hiddleston", personaje: "Thomas Sharpe" },
+            { actor: "Charlie Hunnam", personaje: "Dr. McMichael" },
+            { actor: "Jim Beaver", personaje: "Carter Cushing" },
+            { actor: "Burn Gorman", personaje: "Holly" }
+        ]
+    },
+    "miss-sloane-2016": {
+        director: "John Madden",
+        elenco: [
+            { actor: "Jessica Chastain", personaje: "Elizabeth Sloane" },
+            { actor: "Mark Strong", personaje: "Rodolfo Schmidt" },
+            { actor: "Gugu Mbatha-Raw", personaje: "Esme Manucharian" },
+            { actor: "Alison Pill", personaje: "Jane Molloy" },
+            { actor: "Michael Stuhlbarg", personaje: "Pat Connors" },
+            { actor: "Jake Lacy", personaje: "Forde" }
+        ]
+    },
+    "the-zookeepers-wife-2017": {
+        director: "Niki Caro",
+        elenco: [
+            { actor: "Jessica Chastain", personaje: "Antonina Żabińska" },
+            { actor: "Johan Heldenbergh", personaje: "Jan Żabiński" },
+            { actor: "Daniel Brühl", personaje: "Lutz Heck" },
+            { actor: "Michael McElhatton", personaje: "Jerzyk" },
+            { actor: "Efrat Dor", personaje: "Magda Gross" },
+            { actor: "Iddo Goldberg", personaje: "Maurycy Fraenkel" }
+        ]
+    },
+    "mollys-game-2017": {
+        director: "Aaron Sorkin",
+        elenco: [
+            { actor: "Jessica Chastain", personaje: "Molly Bloom" },
+            { actor: "Idris Elba", personaje: "Charlie Jaffey" },
+            { actor: "Kevin Costner", personaje: "Larry Bloom" },
+            { actor: "Michael Cera", personaje: "Jugador X" },
+            { actor: "Jeremy Strong", personaje: "Dean Keith" },
+            { actor: "Chris O'Dowd", personaje: "Douglas Downey" }
+        ]
+    },
+    "woman-walks-ahead-2017": {
+        director: "Susanna White",
+        elenco: [
+            { actor: "Jessica Chastain", personaje: "Catherine Weldon" },
+            { actor: "Michael Greyeyes", personaje: "Toro Sentado" },
+            { actor: "Sam Rockwell", personaje: "Silas Groves" },
+            { actor: "Ciarán Hinds", personaje: "James McLaughlin" },
+            { actor: "Chaske Spencer", personaje: "Chaska" },
+            { actor: "Bill Camp", personaje: "General Crook" }
+        ]
+    },
+    "it-chapter-two-2019": {
+        director: "Andy Muschietti",
+        elenco: [
+            { actor: "Jessica Chastain", personaje: "Beverly Marsh" },
+            { actor: "James McAvoy", personaje: "Bill Denbrough" },
+            { actor: "Bill Hader", personaje: "Richie Tozier" },
+            { actor: "Isaiah Mustafa", personaje: "Mike Hanlon" },
+            { actor: "Jay Ryan", personaje: "Ben Hanscom" },
+            { actor: "James Ransone", personaje: "Eddie Kaspbrak" }
+        ]
+    },
+    "ava-2020": {
+        director: "Tate Taylor",
+        elenco: [
+            { actor: "Jessica Chastain", personaje: "Ava" },
+            { actor: "John Malkovich", personaje: "Duke" },
+            { actor: "Colin Farrell", personaje: "Simon" },
+            { actor: "Common", personaje: "Michael" },
+            { actor: "Geena Davis", personaje: "Bobbi" },
+            { actor: "Jess Weixler", personaje: "Judy" }
+        ]
+    },
+    "the-forgiven-2022": {
+        director: "John Michael McDonagh",
+        elenco: [
+            { actor: "Ralph Fiennes", personaje: "David Henninger" },
+            { actor: "Jessica Chastain", personaje: "Jo Henninger" },
+            { actor: "Matt Smith", personaje: "Richard Galloway" },
+            { actor: "Caleb Landry Jones", personaje: "Dally Margolis" },
+            { actor: "Abbey Lee", personaje: "Cody" },
+            { actor: "Christopher Abbott", personaje: "Tom Day" }
+        ]
+    },
+    "the-355-2022": {
+        director: "Simon Kinberg",
+        elenco: [
+            { actor: "Jessica Chastain", personaje: "Mason 'Mace' Brown" },
+            { actor: "Penélope Cruz", personaje: "Graciela Rivera" },
+            { actor: "Diane Kruger", personaje: "Marie Schmidt" },
+            { actor: "Lupita Nyong'o", personaje: "Khadijah Adiyeme" },
+            { actor: "Fan Bingbing", personaje: "Lin Mi Sheng" },
+            { actor: "Sebastian Stan", personaje: "Nick Fowler" },
+            { actor: "Édgar Ramírez", personaje: "Luis Rojas" }
+        ]
+    },
+    "the-good-nurse-2022": {
+        director: "Tobias Lindholm",
+        elenco: [
+            { actor: "Jessica Chastain", personaje: "Amy Loughren" },
+            { actor: "Eddie Redmayne", personaje: "Charles Cullen" },
+            { actor: "Nnamdi Asomugha", personaje: "Danny Baldwin" },
+            { actor: "Noah Emmerich", personaje: "Tim Braun" },
+            { actor: "Kim Dickens", personaje: "Linda Garran" },
+            { actor: "Malik Yoba", personaje: "Sam Johnson" }
+        ]
+    },
+    "memory-2023": {
+        director: "Michel Franco",
+        elenco: [
+            { actor: "Jessica Chastain", personaje: "Sylvia" },
+            { actor: "Peter Sarsgaard", personaje: "Saul" },
+            { actor: "Merritt Wever", personaje: "Olivia" },
+            { actor: "Josh Charles", personaje: "Isaac" },
+            { actor: "Elsie Fisher", personaje: "Sara" },
+            { actor: "Jessica Harper", personaje: "Samantha" }
+        ]
+    },
+    "dreams-2025": {
+        director: "Michel Franco",
+        elenco: [
+            { actor: "Jessica Chastain", personaje: "Jennifer McCarthy" },
+            { actor: "Isaac Hernández", personaje: "Fernando Rodríguez" },
+            { actor: "Rupert Friend", personaje: "Jake McCarthy" },
+            { actor: "Marshall Bell", personaje: "Michael McCarthy" },
+            { actor: "Eligio Meléndez", personaje: "Padre de Fernando" },
+            { actor: "Mercedes Hernández", personaje: "Madre de Fernando" }
+        ]
+    },
+    "heartland-2026": {
+        director: "Shana Feste",
+        elenco: [
+            { actor: "Jessica Chastain", personaje: "Misty Jones" },
+            { actor: "Carter Faith", personaje: "Charlie Hart" },
+            { actor: "Ross Lynch", personaje: "Jace Jacobs" },
+            { actor: "John Hawkes", personaje: "Clark" },
+            { actor: "Garrett Hedlund", personaje: "Roy Combs" },
+            { actor: "Norbert Leo Butz", personaje: "Detective White" }
+        ]
+    },
+    "other-mommy-2026": {
+        director: "Rob Savage",
+        elenco: [
+            { actor: "Jessica Chastain", personaje: "Ursula / La otra mamá" },
+            { actor: "Jay Duplass", personaje: "Papá" },
+            { actor: "Arabella Olivia Clark", personaje: "Bela" },
+            { actor: "Karen Allen", personaje: "Abuela Ruth" },
+            { actor: "Arian Moayed", personaje: "Tío Frank" },
+            { actor: "Dichen Lachman", personaje: "Lois Anthony" }
+        ]
+    },
+    "law-order-trial-by-jury-serie": {
+        director: "Dick Wolf (creador)",
+        elenco: [
+            { actor: "Bebe Neuwirth", personaje: "Tracey Kibre" },
+            { actor: "Amy Carlson", personaje: "Kelly Gaffney" },
+            { actor: "Kirk Acevedo", personaje: "Hector Salazar" },
+            { actor: "Fred Thompson", personaje: "Arthur Branch" },
+            { actor: "Scott Cohen", personaje: "Chris Ravell" },
+            { actor: "Jessica Chastain", personaje: "Sigrun Borg" }
+        ]
+    },
+    "blackbeard-serie": {
+        director: "Kevin Connor",
+        elenco: [
+            { actor: "Angus Macfadyen", personaje: "Barbanegra" },
+            { actor: "Mark Umbers", personaje: "Teniente Maynard" },
+            { actor: "Richard Chamberlain", personaje: "Gobernador Eden" },
+            { actor: "Jessica Chastain", personaje: "Charlotte Ormand" },
+            { actor: "Stacy Keach", personaje: "Capitán Hornigold" },
+            { actor: "Rachel Ward", personaje: "Sally Dunbar" }
+        ]
+    },
+    "scenes-from-a-marriage-serie": {
+        director: "Hagai Levi (creador)",
+        elenco: [
+            { actor: "Jessica Chastain", personaje: "Mira Phillips" },
+            { actor: "Oscar Isaac", personaje: "Jonathan Levy" },
+            { actor: "Nicole Beharie", personaje: "Kate" },
+            { actor: "Corey Stoll", personaje: "Peter" },
+            { actor: "Sunita Mani", personaje: "Danielle" }
+        ]
+    },
+    "george-and-tammy-serie": {
+        director: "Abe Sylvia (creador)",
+        elenco: [
+            { actor: "Jessica Chastain", personaje: "Tammy Wynette" },
+            { actor: "Michael Shannon", personaje: "George Jones" },
+            { actor: "Steve Zahn", personaje: "George Richey" },
+            { actor: "Walton Goggins", personaje: "Peanutt Montgomery" },
+            { actor: "David Wilson Barnes", personaje: "Billy Sherrill" }
+        ]
+    },
     "drowning-ghost-2004": {
         director: "Mikael Håfström",
         elenco: [
@@ -24376,7 +24881,8 @@ const REPARTO_PELICULAS = {
             { actor: "Jeremy Strong", personaje: "Irving Graff" },
             { actor: "Jaylin Webb", personaje: "Johnny Davis" },
             { actor: "Anthony Hopkins", personaje: "Aaron Rabinowitz" },
-            { actor: "Ryan Sell", personaje: "Ted Graff" }
+            { actor: "Ryan Sell", personaje: "Ted Graff" },
+            { actor: "Jessica Chastain", personaje: "Maryanne Trump" }
         ]
     },
     "eileen-2023": {
@@ -36717,6 +37223,16 @@ botonesFiltroRobertDeNiro.forEach(boton => {
     });
 });
 inicializarFiltroTipoActor('seccion-robert-de-niro', 'btn-filtro-deniro');
+
+const botonesFiltroJChastain = document.querySelectorAll('.btn-filtro-jchastain');
+botonesFiltroJChastain.forEach(boton => {
+    boton.addEventListener('click', function() {
+        botonesFiltroJChastain.forEach(b => b.classList.remove('activo'));
+        this.classList.add('activo');
+        aplicarFiltroTipoYDecadaActor('seccion-jessica-chastain', 'btn-filtro-jchastain');
+    });
+});
+inicializarFiltroTipoActor('seccion-jessica-chastain', 'btn-filtro-jchastain');
 
 const botonesFiltroRFerguson = document.querySelectorAll('.btn-filtro-rferguson');
 botonesFiltroRFerguson.forEach(boton => {
