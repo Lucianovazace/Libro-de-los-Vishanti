@@ -64,8 +64,8 @@ const CATWOMAN_SERIES = [
     { vol: "cw-convergence", nombre: "Convergence: Catwoman", anios: "2015", era: "nuevos-52", rangos: [[1,2]], verificado: true, portadas: CATWOMAN_PORTADAS["cw-convergence"] },
     { vol: "cw-election", nombre: "Catwoman: Election Night", anios: "2016-2017", era: "renacimiento", numeros: [1], verificado: true, portadas: CATWOMAN_PORTADAS["cw-election"] },
     { vol: "cw-tweety", nombre: "Catwoman/Tweety & Sylvester Special", anios: "2018", era: "renacimiento", numeros: [1], verificado: true, portadas: CATWOMAN_PORTADAS["cw-tweety"] },
-    // #93 es el ultimo a la venta al 05/12/2026 (#94 sale el 16/12). Corte Dawn of DC en #51 a confirmar.
-    { vol: "cw-v5", nombre: "Catwoman Vol. 5", anios: "2018-actualidad", era: "renacimiento", rangos: [[1,28],[29,50,"infinite-frontier"],[51,93,"dawn-of-dc"]], extras: ["Annual #1",["2021 Annual #1","infinite-frontier"]], verificado: false, portadas: CATWOMAN_PORTADAS["cw-v5"] },
+    // #93 es el ultimo a la venta al 05/12/2026 (#94 sale el 16/12). Dawn of DC desde #52 (Wikipedia "Dawn of DC": el arco empieza en #51, el sello recien en #52).
+    { vol: "cw-v5", nombre: "Catwoman Vol. 5", anios: "2018-actualidad", era: "renacimiento", rangos: [[1,28],[29,51,"infinite-frontier"],[52,93,"dawn-of-dc"]], extras: ["Annual #1",["2021 Annual #1","infinite-frontier"]], verificado: true, portadas: CATWOMAN_PORTADAS["cw-v5"] },
     // novela grafica; la citan los tomos de DC Argentina
     { vol: "cw-under-moon", nombre: "Under the Moon: A Catwoman Tale", anios: "2019", era: "renacimiento", numeros: [1], verificado: true, portadas: CATWOMAN_PORTADAS["cw-under-moon"] },
     { vol: "cw-80", nombre: "Catwoman 80th Anniversary 100-Page Super Spectacular", anios: "2020", era: "renacimiento", numeros: [1], verificado: true, portadas: CATWOMAN_PORTADAS["cw-80"] },
