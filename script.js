@@ -38221,28 +38221,7 @@ inicializarFiltroTipoPersonaje('pre-crisis-dc');
 inicializarFiltroTipoPersonaje('post-crisis-dc');
 inicializarFiltroTipoPersonaje('elseworlds-otros-dc');
 inicializarFiltroTipoPersonaje('renacimiento-dc');
-
-// ==========================================
-// FILTROS "ABSOLUTE" (DC ARGENTINA) — por personaje
-// ==========================================
-const botonesFiltroAbsolute = document.querySelectorAll('.btn-filtro-absolute');
-botonesFiltroAbsolute.forEach(boton => {
-    boton.addEventListener('click', function() {
-        botonesFiltroAbsolute.forEach(b => b.classList.remove('activo'));
-        this.classList.add('activo');
-        const tipoElegido = this.getAttribute('data-tipo');
-        const tarjetas = document.querySelectorAll('#seccion-absolute-dc .tarjeta-media');
-
-        tarjetas.forEach(tarjeta => {
-            if (tipoElegido === 'todos') {
-                tarjeta.style.display = 'flex';
-                return;
-            }
-            const etiquetas = (tarjeta.getAttribute('data-subtipo') || '').split(',');
-            tarjeta.style.display = etiquetas.includes(tipoElegido) ? 'flex' : 'none';
-        });
-    });
-});
+inicializarFiltroTipoPersonaje('absolute-dc');
 
 // ==========================================
 // FILTROS "CAMINO DEL HÉROE — CONTINUIDAD PRINCIPAL" (DC Argentina)
@@ -54253,7 +54232,7 @@ const RECOPILA_DC = {
     "El Desafio de Los Superhijos": "Challenge of the Super Sons #1-7 (2021)",
     "Crisis en Tierras Infinitas": "Crisis on Infinite Earths #1-12 (1985-86)",
     "Superman / Batman: Los Mejores del Mundo": "Superman/Batman: World's Finest #1-3 (1990)",
-    "Hitman": "The Demon Vol. 3 Annual #2, Batman Chronicles #4 y Hitman #1-7 (1993-96)",
+    "Hitman": "The Demon Vol. 3 Annual #2, Batman Chronicles #4 y Hitman #1-7 (1993-96) (sin confirmar: la edición original A Rage in Arkham reúne Hitman #1-3)",
     "Superman/Batman: Enemigos Públicos": "Superman/Batman #1-7 (2003-04)",
     "Multiversity #1: Guardia Cósmica Vecinal": "The Multiversity #1 (2014)",
     "Multiversity #2: La Sociedad de Superhéroes": "The Multiversity: The Society of Super-Heroes #1 (2014)",

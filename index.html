@@ -44159,14 +44159,12 @@
     <section id="seccion-absolute-dc" class="oculto">
         <button class="btn-volver" id="btn-volver-absolute-dc">← Volver a DC Argentina</button>
         <h2>Absolute</h2>
-        <div class="filtros-seccion">
-            <button class="btn-filtro-absolute activo" data-tipo="todos">Todos</button>
-            <button class="btn-filtro-absolute" data-tipo="batman">Batman</button>
-            <button class="btn-filtro-absolute" data-tipo="superman">Superman</button>
-            <button class="btn-filtro-absolute" data-tipo="wonder-woman">Wonder Woman</button>
-            <button class="btn-filtro-absolute" data-tipo="flash-wally-west">Flash (Wally West)</button>
-            <button class="btn-filtro-absolute" data-tipo="green-lantern-hal-jordan">Green Lantern (Hal Jordan)</button>
-            <button class="btn-filtro-absolute" data-tipo="martian-manhunter">Martian Manhunter</button>
+        <div class="filtros-seccion" data-filtro-tipo-personaje="absolute-dc">
+            <button class="btn-filtro-tp-absolute-dc activo" data-grupo="todos">Todos</button>
+            <button class="btn-filtro-tp-absolute-dc" data-grupo="heroes" data-no-cerrar="1">🦸 Héroes</button>
+            <button class="btn-filtro-tp-absolute-dc" data-grupo="villanos" data-no-cerrar="1">🦹 Villanos</button>
+            <button class="btn-filtro-tp-absolute-dc" data-grupo="antiheroes" data-no-cerrar="1">⚔️ Antihéroes</button>
+            <div class="filtro-tp-lista" style="display:none; width:100%; flex-wrap:wrap; gap:10px; padding-top:10px; margin-top:4px; border-top:1px solid #2a2e38;"></div>
         </div>
         <div class="grilla-biblioteca" id="grilla-absolute-dc"></div>
     </section>
@@ -45295,6 +45293,6 @@
 <div id="contenedor-notificaciones-logros"></div>
 
 <script src="futbol-data.js"></script>
-<script src="script.js?v=2026125p"></script>
+<script src="script.js?v=2026125q"></script>
 </body>
 </html>
