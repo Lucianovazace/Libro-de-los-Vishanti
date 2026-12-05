@@ -2344,6 +2344,20 @@ const listaMedia = [
     { titulo: "Nosferatu", categoria: "emma-corrin", subtipo: "2020", tipo: "Película", fichaTecnicaId: "nosferatu-2024", poster: "https://image.tmdb.org/t/p/w500/d0B8xDdqBZlzlPEzES8lu5LlNQn.jpg" },
     { titulo: "100 Nights of Hero", categoria: "emma-corrin", subtipo: "2020", tipo: "Película", fichaTecnicaId: "100-nights-of-hero-2025", poster: "https://image.tmdb.org/t/p/w500/kpfQAvmsDVe6nv4f0sqIkaHTjLm.jpg" },
     { titulo: "Pride and Prejudice", categoria: "emma-corrin", subtipo: "2020", tipo: "Serie", fichaTecnicaId: "pride-and-prejudice-2026-serie", poster: "https://image.tmdb.org/t/p/w500/bXXPLMqdWikH5KfdgKcClTssgzQ.jpg" },
+    { titulo: "Bride Wars", categoria: "chris-pratt", subtipo: "2000", tipo: "Película", fichaTecnicaId: "bride-wars-2009", poster: "https://image.tmdb.org/t/p/w500/py9ZnLM38LvQe9XmbZnvv1hwon.jpg" },
+    { titulo: "Parks and Recreation", categoria: "chris-pratt", subtipo: "2000", tipo: "Serie", poster: "https://image.tmdb.org/t/p/original/6KrY1WOj8UaCtrEAIW9rLh0UtD6.jpg" },
+    { titulo: "Moneyball", categoria: "chris-pratt", subtipo: "2010", tipo: "Película", poster: "https://m.media-amazon.com/images/I/61Ify4mS7IL._AC_UF894,1000_QL80_.jpg" },
+    { titulo: "Her", categoria: "chris-pratt", subtipo: "2010", tipo: "Película", fichaTecnicaId: "her-2013", poster: "https://image.tmdb.org/t/p/w500/eCOtqtfvn7mxGl6nfmq4b1exJRc.jpg" },
+    { titulo: "Guardians of the Galaxy", categoria: "chris-pratt", subtipo: "2010", tipo: "Película", fichaTecnicaId: "guardians-of-the-galaxy-1", poster: "https://collider.com/wp-content/uploads/guardians-of-the-galaxy-teaser-poster.jpg" },
+    { titulo: "Passengers", categoria: "chris-pratt", subtipo: "2010", tipo: "Película", poster: "https://image.tmdb.org/t/p/w500/jK9S6HANSf2no64v1x1HxfcpmcA.jpg" },
+    { titulo: "Guardians of the Galaxy Vol. 2", categoria: "chris-pratt", subtipo: "2010", tipo: "Película", fichaTecnicaId: "guardians-of-the-galaxy-2", poster: "https://external-preview.redd.it/official-guardians-of-the-galaxy-vol-2-teaser-poster-v0-TjDcWtSjsp7PD12icRxi9UVVWL-38pmlw29-42nNvOI.jpg?auto=webp&s=da143bea206173e3cc2b0d5a4e8f2f84b24a994e" },
+    { titulo: "Avengers: Infinity War", categoria: "chris-pratt", subtipo: "2010", tipo: "Película", fichaTecnicaId: "avengers-infinity-war", poster: "https://www.blackfilm.com/read/wp-content/uploads/2017/11/Avengers-Infinity-War-Teaser-Poster.jpg" },
+    { titulo: "Avengers: Endgame", categoria: "chris-pratt", subtipo: "2010", tipo: "Película", fichaTecnicaId: "avengers-endgame", poster: "https://cdn.marvel.com/content/2x/MLou2_Teaser_1-Sht_v6_Lg.jpg" },
+    { titulo: "Onward", categoria: "chris-pratt", subtipo: "2020", tipo: "Película", fichaTecnicaId: "onward-2020", poster: "https://m.media-amazon.com/images/I/81ZnP4DB06L.AC_UF894,1000_QL80.jpg" },
+    { titulo: "Thor: Love and Thunder", categoria: "chris-pratt", subtipo: "2020", tipo: "Película", fichaTecnicaId: "thor-love-and-thunder", poster: "https://lumiere-a.akamaihd.net/v1/images/fb83262af061c44d518c601e3956c3b4_2764x4096_e4f0eee2.jpeg" },
+    { titulo: "Guardians of the Galaxy Vol. 3", categoria: "chris-pratt", subtipo: "2020", tipo: "Película", fichaTecnicaId: "guardians-of-the-galaxy-3", poster: "https://assets-prd.ignimgs.com/2022/12/01/guardians-of-the-galaxy-vol-3-1669932411159.jfif" },
+    { titulo: "The Super Mario Bros. Movie", categoria: "chris-pratt", subtipo: "2020", tipo: "Película", fichaTecnicaId: "the-super-mario-bros-movie-2023", poster: "https://image.tmdb.org/t/p/w500/ivujxsfjTxkhaxVKq2ZSTcQl5DY.jpg" },
+    { titulo: "The Super Mario Galaxy Movie", categoria: "chris-pratt", subtipo: "2020", tipo: "Película", fichaTecnicaId: "the-super-mario-galaxy-movie-2026", poster: "https://image.tmdb.org/t/p/w500/bIMyyqHs9087tvi5dU7RDgzQeWm.jpg" },
     { titulo: "School Ties", categoria: "brendan-fraser", subtipo: "1990", tipo: "Película", fichaTecnicaId: "school-ties-1992", poster: "https://image.tmdb.org/t/p/w500/A0JFDj7boz192meixPkaFV07JTY.jpg" },
     { titulo: "Extraordinary Measures", categoria: "brendan-fraser", subtipo: "2010", tipo: "Película", fichaTecnicaId: "extraordinary-measures-2010", poster: "https://image.tmdb.org/t/p/w500/3KoxLZ2yeGSIHgQdE0PUU8Z6J7w.jpg" },
     { titulo: "The Whale", categoria: "brendan-fraser", subtipo: "2020", tipo: "Película", poster: "https://image.tmdb.org/t/p/original/bPlmqR1cgK8bYIo8aAVw69KkzxX.jpg" },
@@ -6223,6 +6237,16 @@ const colecciones = [
         peliculas: []
     },
     {
+        id: "chris-pratt",
+        titulo: "Chris Pratt",
+        categoria: "actores",
+        poster: "https://collider.com/wp-content/uploads/guardians-of-the-galaxy-teaser-poster.jpg",
+        esContenedor: true,
+        etiqueta: "Actor",
+        progresoCategoria: "chris-pratt",
+        peliculas: []
+    },
+    {
         id: "colin-farrell",
         titulo: "Colin Farrell",
         categoria: "actores",
@@ -10047,6 +10071,7 @@ function abrirColeccion(colId) {
         'emma-stone': '.btn-filtro-stone[data-tipo="2020"]',
         'margaret-qualley': '.btn-filtro-qualley[data-tipo="2020"]',
         'emma-watson': '.btn-filtro-watson[data-tipo="2010"]',
+        'chris-pratt': '.btn-filtro-chrispratt[data-tipo="2020"]',
         'brendan-fraser': '.btn-filtro-brendanfraser[data-tipo="2020"]',
         'hugh-jackman': '.btn-filtro-jackman[data-tipo="2020"]',
         'olivia-colman': '.btn-filtro-colman[data-tipo="2020"]',
@@ -10333,6 +10358,7 @@ function renderizarContenido() {
         "emma-stone": "seccion-emma-stone",
         "margaret-qualley": "seccion-margaret-qualley",
         "emma-watson": "seccion-emma-watson",
+        "chris-pratt": "seccion-chris-pratt",
         "brendan-fraser": "seccion-brendan-fraser",
         "hugh-jackman": "seccion-hugh-jackman",
         "olivia-colman": "seccion-olivia-colman",
@@ -13155,6 +13181,13 @@ if(btnVolverZendaya) {
 const btnVolverEmmaCorrin = document.getElementById('btn-volver-emma-corrin');
 if(btnVolverEmmaCorrin) {
     btnVolverEmmaCorrin.addEventListener('click', () => {
+        cambiarSeccion(document.getElementById('seccion-actores'));
+    });
+}
+
+const btnVolverChrisPratt = document.getElementById('btn-volver-chris-pratt');
+if(btnVolverChrisPratt) {
+    btnVolverChrisPratt.addEventListener('click', () => {
         cambiarSeccion(document.getElementById('seccion-actores'));
     });
 }
@@ -32411,6 +32444,16 @@ botonesFiltroCorrin.forEach(boton => {
     });
 });
 inicializarFiltroTipoActor('seccion-emma-corrin', 'btn-filtro-corrin');
+
+const botonesFiltroChrisPratt = document.querySelectorAll('.btn-filtro-chrispratt');
+botonesFiltroChrisPratt.forEach(boton => {
+    boton.addEventListener('click', function() {
+        botonesFiltroChrisPratt.forEach(b => b.classList.remove('activo'));
+        this.classList.add('activo');
+        aplicarFiltroTipoYDecadaActor('seccion-chris-pratt', 'btn-filtro-chrispratt');
+    });
+});
+inicializarFiltroTipoActor('seccion-chris-pratt', 'btn-filtro-chrispratt');
 
 const botonesFiltroBrendanFraser = document.querySelectorAll('.btn-filtro-brendanfraser');
 botonesFiltroBrendanFraser.forEach(boton => {
