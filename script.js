@@ -1889,6 +1889,63 @@ const listaMedia = [
     { titulo: "Jimpa", categoria: "olivia-colman", subtipo: "2020", tipo: "Película", fichaTecnicaId: "jimpa-2025", poster: "https://image.tmdb.org/t/p/w500/giSERsYBGUcfj9ctB0h9d5ympo8.jpg" },
     { titulo: "Wicker", categoria: "olivia-colman", subtipo: "2020", tipo: "Película", fichaTecnicaId: "wicker-2026", poster: "https://image.tmdb.org/t/p/w500/1LLAI48AJwlWOd6IE6La0OXieBt.jpg" },
     { titulo: "Pride and Prejudice", categoria: "olivia-colman", subtipo: "2020", tipo: "Serie", fichaTecnicaId: "pride-and-prejudice-2026-serie", poster: "https://image.tmdb.org/t/p/w500/bXXPLMqdWikH5KfdgKcClTssgzQ.jpg" },
+    { titulo: "He nacido en la ribera", categoria: "ricardo-darin", subtipo: "1970", tipo: "Película", fichaTecnicaId: "he-nacido-en-la-ribera-1972", poster: "https://image.tmdb.org/t/p/w500/hTLYIRLk1SEzZDzvsayJjwuZDnR.jpg" },
+    { titulo: "Así es la vida", categoria: "ricardo-darin", subtipo: "1970", tipo: "Película", fichaTecnicaId: "asi-es-la-vida-1977", poster: "https://image.tmdb.org/t/p/w500/xtOk6K7O4DghBhxopVX9EnCIyMu.jpg" },
+    { titulo: "La nueva cigarra", categoria: "ricardo-darin", subtipo: "1970", tipo: "Película", fichaTecnicaId: "la-nueva-cigarra-1977", poster: "https://image.tmdb.org/t/p/w500/1gbvy9FPXSMryOUzeqEyBmoaZRL.jpg" },
+    { titulo: "La rabona", categoria: "ricardo-darin", subtipo: "1970", tipo: "Película", fichaTecnicaId: "la-rabona-1979", poster: "https://image.tmdb.org/t/p/w500/c6gO7xOOmwDgdh3rrVDsLT5d045.jpg" },
+    { titulo: "Los éxitos del amor", categoria: "ricardo-darin", subtipo: "1970", tipo: "Película", fichaTecnicaId: "los-exitos-del-amor-1979", poster: "https://image.tmdb.org/t/p/w500/5nTwq0CBSB5QJkE5ioiSh1mBUml.jpg" },
+    { titulo: "La carpa del amor", categoria: "ricardo-darin", subtipo: "1970", tipo: "Película", fichaTecnicaId: "la-carpa-del-amor-1979", poster: "https://image.tmdb.org/t/p/w500/3Tc1sva4X69FRu11utUKuRl9Kva.jpg" },
+    { titulo: "Juventud sin barreras", categoria: "ricardo-darin", subtipo: "1970", tipo: "Película", fichaTecnicaId: "juventud-sin-barreras-1979", poster: "https://image.tmdb.org/t/p/w500/EXoJ7OYmxmDg4KWiyGRKKgjS2P.jpg" },
+    { titulo: "La playa del amor", categoria: "ricardo-darin", subtipo: "1980", tipo: "Película", fichaTecnicaId: "la-playa-del-amor-1980", poster: "https://image.tmdb.org/t/p/w500/wbSH96VeIy3KA3uVjKwIJcfdwa9.jpg" },
+    { titulo: "La canción de Buenos Aires", categoria: "ricardo-darin", subtipo: "1980", tipo: "Película", fichaTecnicaId: "la-cancion-de-buenos-aires-1980", poster: "https://image.tmdb.org/t/p/w500/6SbNqEZPk7MA8Cxsctey4AOuq2E.jpg" },
+    { titulo: "La discoteca del amor", categoria: "ricardo-darin", subtipo: "1980", tipo: "Película", fichaTecnicaId: "la-discoteca-del-amor-1980", poster: "https://image.tmdb.org/t/p/w500/r6E7UkDyJDRhONOTxp2T3COAUwV.jpg" },
+    { titulo: "Abierto día y noche", categoria: "ricardo-darin", subtipo: "1980", tipo: "Película", fichaTecnicaId: "abierto-dia-y-noche-1981", poster: "https://image.tmdb.org/t/p/w500/s0Xqrpc4OQNIfoDZQKTcCHEvWy8.jpg" },
+    { titulo: "El desquite", categoria: "ricardo-darin", subtipo: "1980", tipo: "Película", fichaTecnicaId: "el-desquite-1983", poster: "https://image.tmdb.org/t/p/w500/aI3iE0hrDpYjAw14sI25iZkHpeG.jpg" },
+    { titulo: "La Rosales", categoria: "ricardo-darin", subtipo: "1980", tipo: "Película", fichaTecnicaId: "la-rosales-1984", poster: "https://image.tmdb.org/t/p/w500/bMlyQg8WQYV5oDL7a39VZFteaE3.jpg" },
+    { titulo: "Apenas reflejos", categoria: "ricardo-darin", subtipo: "1980", tipo: "Película", fichaTecnicaId: "apenas-reflejos-1986", poster: "https://image.tmdb.org/t/p/w500/yOIO02JSaHkyUBQhb34kNCGkP04.jpg" },
+    { titulo: "Te amo", categoria: "ricardo-darin", subtipo: "1980", tipo: "Película", fichaTecnicaId: "te-amo-1986", poster: "https://image.tmdb.org/t/p/w500/xl2UXBDJifOfBAxMCl55cRgpRss.jpg" },
+    { titulo: "Les longs manteaux (Expreso a la emboscada)", categoria: "ricardo-darin", subtipo: "1980", tipo: "Película", fichaTecnicaId: "expreso-a-la-emboscada-1986", poster: "https://image.tmdb.org/t/p/w500/6aJjYoSNnze09GLoCEYFMzKi39K.jpg" },
+    { titulo: "Revancha de un amigo", categoria: "ricardo-darin", subtipo: "1980", tipo: "Película", fichaTecnicaId: "revancha-de-un-amigo-1987", poster: "https://image.tmdb.org/t/p/w500/84JFkP2Kfk4Zhjt9a1wldy85a32.jpg" },
+    { titulo: "The Stranger", categoria: "ricardo-darin", subtipo: "1980", tipo: "Película", fichaTecnicaId: "the-stranger-1987", poster: "https://image.tmdb.org/t/p/w500/aj9st3XDxHUM8fVFsZq8GnyPSeQ.jpg" },
+    { titulo: "¡Me sobra un marido!", categoria: "ricardo-darin", subtipo: "1980", tipo: "Película", fichaTecnicaId: "me-sobra-un-marido-1987", poster: "https://image.tmdb.org/t/p/w500/8RJackQPb4cd4xSqh2SR1mrhQTp.jpg" },
+    { titulo: "Estrellita mía", categoria: "ricardo-darin", subtipo: "1980", tipo: "Serie", fichaTecnicaId: "estrellita-mia-serie", poster: "https://image.tmdb.org/t/p/w500/uoxUU29J1Gu5otsR6nLcBncoiak.jpg" },
+    { titulo: "Perdido por perdido", categoria: "ricardo-darin", subtipo: "1990", tipo: "Película", fichaTecnicaId: "perdido-por-perdido-1993", poster: "https://image.tmdb.org/t/p/w500/ftaBqIrbNasESPxf7xLkaI9Jjpg.jpg" },
+    { titulo: "Mi cuñado", categoria: "ricardo-darin", subtipo: "1990", tipo: "Serie", fichaTecnicaId: "mi-cunado-serie", poster: "https://image.tmdb.org/t/p/w500/qgw3RbNMvdsUxv8dEiNEFgEKcEF.jpg" },
+    { titulo: "El faro", categoria: "ricardo-darin", subtipo: "1990", tipo: "Película", fichaTecnicaId: "el-faro-del-sur-1998", poster: "https://image.tmdb.org/t/p/w500/mfE4HWHbGQHhldU3ibZ1akmLH15.jpg" },
+    { titulo: "El mismo amor, la misma lluvia", categoria: "ricardo-darin", subtipo: "1990", tipo: "Película", fichaTecnicaId: "el-mismo-amor-la-misma-lluvia-1999", poster: "https://image.tmdb.org/t/p/w500/qSeUv634CRFlHsmdXcUCQkcxqAt.jpg" },
+    { titulo: "Nueve reinas", categoria: "ricardo-darin", subtipo: "2000", tipo: "Película", fichaTecnicaId: "nueve-reinas-2000", poster: "https://image.tmdb.org/t/p/w500/v8l85vxFe9J1uEvK9qyIMBlYJNv.jpg" },
+    { titulo: "La fuga", categoria: "ricardo-darin", subtipo: "2000", tipo: "Película", fichaTecnicaId: "la-fuga-2001", poster: "https://image.tmdb.org/t/p/w500/jGquF8qdPrbrXvVJCtkayK048AP.jpg" },
+    { titulo: "El hijo de la novia", categoria: "ricardo-darin", subtipo: "2000", tipo: "Película", fichaTecnicaId: "el-hijo-de-la-novia-2001", poster: "https://image.tmdb.org/t/p/w500/416SY87mDiU95DsTi5W7ePHj6oG.jpg" },
+    { titulo: "Samy y yo", categoria: "ricardo-darin", subtipo: "2000", tipo: "Película", fichaTecnicaId: "samy-y-yo-2002", poster: "https://image.tmdb.org/t/p/w500/pDmPOuIH74LNxiVYZLhMjgas9eY.jpg" },
+    { titulo: "Kamchatka", categoria: "ricardo-darin", subtipo: "2000", tipo: "Película", fichaTecnicaId: "kamchatka-2002", poster: "https://image.tmdb.org/t/p/w500/raielLvbmZw1SUTOWHVNciXcDHU.jpg" },
+    { titulo: "Luna de Avellaneda", categoria: "ricardo-darin", subtipo: "2000", tipo: "Película", fichaTecnicaId: "luna-de-avellaneda-2004", poster: "https://image.tmdb.org/t/p/w500/pIqLJVnFA3RLDAARioqqxonMlYB.jpg" },
+    { titulo: "El aura", categoria: "ricardo-darin", subtipo: "2000", tipo: "Película", fichaTecnicaId: "el-aura-2005", poster: "https://image.tmdb.org/t/p/w500/1mHxd9DQLVTLJzWQObgsuewn2kx.jpg" },
+    { titulo: "La educación de las hadas", categoria: "ricardo-darin", subtipo: "2000", tipo: "Película", fichaTecnicaId: "la-educacion-de-las-hadas-2007", poster: "https://image.tmdb.org/t/p/w500/y0zJvi2yRcBjnKfLX5PYc888Yu6.jpg" },
+    { titulo: "XXY", categoria: "ricardo-darin", subtipo: "2000", tipo: "Película", fichaTecnicaId: "xxy-2007", poster: "https://image.tmdb.org/t/p/w500/wREgo3KR1wW6s0MxhsJO7AnKVOj.jpg" },
+    { titulo: "La señal", categoria: "ricardo-darin", subtipo: "2000", tipo: "Película", fichaTecnicaId: "la-senal-2007", poster: "https://image.tmdb.org/t/p/w500/x7JFpxMSJHaKf9KmzU1iFYcAjda.jpg" },
+    { titulo: "Amorosa soledad", categoria: "ricardo-darin", subtipo: "2000", tipo: "Película", fichaTecnicaId: "amorosa-soledad-2009", poster: "https://image.tmdb.org/t/p/w500/p5AFU1SRQ3bdtG7yaLrFuP7Ty73.jpg" },
+    { titulo: "El secreto de sus ojos", categoria: "ricardo-darin", subtipo: "2000", tipo: "Película", fichaTecnicaId: "el-secreto-de-sus-ojos-2009", poster: "https://image.tmdb.org/t/p/w500/4qGglMWuI4dHMHX8pMr1BbwaXkW.jpg" },
+    { titulo: "El baile de la Victoria", categoria: "ricardo-darin", subtipo: "2000", tipo: "Película", fichaTecnicaId: "el-baile-de-la-victoria-2009", poster: "https://image.tmdb.org/t/p/w500/cPE5R9dz4lL8JPAYFnyr3PHFLQO.jpg" },
+    { titulo: "El destino del Lukong", categoria: "ricardo-darin", subtipo: "2000", tipo: "Película", fichaTecnicaId: "el-destino-del-lukong-2009", poster: "https://image.tmdb.org/t/p/w500/vozHzEI1AcsKQfJRzJ8unWy62PN.jpg" },
+    { titulo: "Carancho", categoria: "ricardo-darin", subtipo: "2010", tipo: "Película", fichaTecnicaId: "carancho-2010", poster: "https://image.tmdb.org/t/p/w500/5raNl2q1SyBYQkhkg9mdXAQqgeq.jpg" },
+    { titulo: "Un cuento chino", categoria: "ricardo-darin", subtipo: "2010", tipo: "Película", fichaTecnicaId: "un-cuento-chino-2011", poster: "https://image.tmdb.org/t/p/w500/aol93ghyDZqgc1s9WnlQlUmwHp3.jpg" },
+    { titulo: "Elefante blanco", categoria: "ricardo-darin", subtipo: "2010", tipo: "Película", fichaTecnicaId: "elefante-blanco-2012", poster: "https://image.tmdb.org/t/p/w500/3A1oX9OrFIraTezW76OJc31S33y.jpg" },
+    { titulo: "Una pistola en cada mano", categoria: "ricardo-darin", subtipo: "2010", tipo: "Película", fichaTecnicaId: "una-pistola-en-cada-mano-2012", poster: "https://image.tmdb.org/t/p/w500/xJrjVHzuk7SzxD6KTHqdIpJDXbF.jpg" },
+    { titulo: "Tesis sobre un homicidio", categoria: "ricardo-darin", subtipo: "2010", tipo: "Película", fichaTecnicaId: "tesis-sobre-un-homicidio-2013", poster: "https://image.tmdb.org/t/p/w500/mUp6JUYOlGdMrUGyf2A6vqHp812.jpg" },
+    { titulo: "Séptimo", categoria: "ricardo-darin", subtipo: "2010", tipo: "Película", fichaTecnicaId: "septimo-2013", poster: "https://image.tmdb.org/t/p/w500/bYNNAEq8Lw9YjzCqqnvNuIGm9Fo.jpg" },
+    { titulo: "Relatos salvajes", categoria: "ricardo-darin", subtipo: "2010", tipo: "Película", fichaTecnicaId: "relatos-salvajes-2014", poster: "https://image.tmdb.org/t/p/w500/vimbRR5XdkMj7CqnzVN92Cla8jN.jpg" },
+    { titulo: "Torrente 5: Operación Eurovegas", categoria: "ricardo-darin", subtipo: "2010", tipo: "Película", fichaTecnicaId: "torrente-5-2014", poster: "https://image.tmdb.org/t/p/w500/xfdrLVB61b0ALAjxFwtbmlv1GT4.jpg" },
+    { titulo: "Violet", categoria: "ricardo-darin", subtipo: "2010", tipo: "Película", fichaTecnicaId: "violet-2014", poster: "https://image.tmdb.org/t/p/w500/k54xt56jVMMYvHInW0WxBQWy8Mb.jpg" },
+    { titulo: "Truman", categoria: "ricardo-darin", subtipo: "2010", tipo: "Película", fichaTecnicaId: "truman-2015", poster: "https://image.tmdb.org/t/p/w500/eXISQb5JHkHTtn9LUpflRNmRaQG.jpg" },
+    { titulo: "Kóblic", categoria: "ricardo-darin", subtipo: "2010", tipo: "Película", fichaTecnicaId: "koblic-2016", poster: "https://image.tmdb.org/t/p/w500/rJkaGsuvPb4LZciIudFeZgXmApu.jpg" },
+    { titulo: "Nieve negra", categoria: "ricardo-darin", subtipo: "2010", tipo: "Película", fichaTecnicaId: "nieve-negra-2017", poster: "https://image.tmdb.org/t/p/w500/5p3Ii8dssLecKAkHFRFnLKTx3Vz.jpg" },
+    { titulo: "La cordillera", categoria: "ricardo-darin", subtipo: "2010", tipo: "Película", fichaTecnicaId: "la-cordillera-2017", poster: "https://image.tmdb.org/t/p/w500/oI2dEbB8jvq5iRGVteTVMcyA11J.jpg" },
+    { titulo: "Todos lo saben", categoria: "ricardo-darin", subtipo: "2010", tipo: "Película", fichaTecnicaId: "todos-lo-saben-2018", poster: "https://image.tmdb.org/t/p/w500/xU7wchhbqfKwMR7y9EthYe7n0Gr.jpg" },
+    { titulo: "El amor menos pensado", categoria: "ricardo-darin", subtipo: "2010", tipo: "Película", fichaTecnicaId: "el-amor-menos-pensado-2018", poster: "https://image.tmdb.org/t/p/w500/lx7vdsV9lB6q3OhPliZlcgKNAcU.jpg" },
+    { titulo: "La odisea de los giles", categoria: "ricardo-darin", subtipo: "2010", tipo: "Película", fichaTecnicaId: "la-odisea-de-los-giles-2019", poster: "https://image.tmdb.org/t/p/w500/eAtpMUO7oKUi1lJIa7vWQCAVJIz.jpg" },
+    { titulo: "Argentina, 1985", categoria: "ricardo-darin", subtipo: "2020", tipo: "Película", fichaTecnicaId: "argentina-1985-2022", poster: "https://image.tmdb.org/t/p/w500/isLWtcB9TK3wLlTzEny2dPH6beh.jpg" },
+    { titulo: "El eternauta", categoria: "ricardo-darin", subtipo: "2020", tipo: "Serie", fichaTecnicaId: "el-eternauta-serie", poster: "https://image.tmdb.org/t/p/w500/9Krv5NvKa5a3Q3b1l2B3rP9Bj8E.jpg" },
+    { titulo: "Lo dejamos acá", categoria: "ricardo-darin", subtipo: "2020", tipo: "Película", fichaTecnicaId: "lo-dejamos-aca-2026", poster: "https://image.tmdb.org/t/p/w500/vaok2Dm7suKG2gEY2cKBXL4OMYf.jpg" },
     { titulo: "Viking Quest", categoria: "anya-taylor-joy", subtipo: "2010", tipo: "Película", fichaTecnicaId: "viking-quest-2014", poster: "https://image.tmdb.org/t/p/w500/grma5z8uPKan8IR4DdtXm1g2BWz.jpg" },
     { titulo: "The Witch", categoria: "anya-taylor-joy", subtipo: "2010", tipo: "Película", fichaTecnicaId: "the-witch-2015", poster: "https://image.tmdb.org/t/p/w500/zap5hpFCWSvdWSuPGAQyjUv2wAC.jpg" },
     { titulo: "Atlantis", categoria: "anya-taylor-joy", subtipo: "2010", tipo: "Serie", fichaTecnicaId: "atlantis-serie", poster: "https://image.tmdb.org/t/p/w500/i9sGd3vAvGGRjpQ60WZ8x5adV4d.jpg" },
@@ -5792,6 +5849,16 @@ const colecciones = [
         peliculas: []
     },
     {
+        id: "ricardo-darin",
+        titulo: "Ricardo Darín",
+        categoria: "actores",
+        poster: "https://image.tmdb.org/t/p/w500/v8l85vxFe9J1uEvK9qyIMBlYJNv.jpg",
+        esContenedor: true,
+        etiqueta: "Actor",
+        progresoCategoria: "ricardo-darin",
+        peliculas: []
+    },
+    {
         id: "anya-taylor-joy",
         titulo: "Anya Taylor-Joy",
         categoria: "actores",
@@ -9538,6 +9605,7 @@ function abrirColeccion(colId) {
         'emma-watson': '.btn-filtro-watson[data-tipo="2010"]',
         'hugh-jackman': '.btn-filtro-jackman[data-tipo="2020"]',
         'olivia-colman': '.btn-filtro-colman[data-tipo="2020"]',
+        'ricardo-darin': '.btn-filtro-darin[data-tipo="2020"]',
         'anya-taylor-joy': '.btn-filtro-anya[data-tipo="2020"]',
         'zendaya': '.btn-filtro-zendaya[data-tipo="2020"]',
         'emma-corrin': '.btn-filtro-corrin[data-tipo="2020"]',
@@ -9815,6 +9883,7 @@ function renderizarContenido() {
         "hugh-jackman": "seccion-hugh-jackman",
         "olivia-colman": "seccion-olivia-colman",
         "anya-taylor-joy": "seccion-anya-taylor-joy",
+        "ricardo-darin": "seccion-ricardo-darin",
         "zendaya": "seccion-zendaya",
         "emma-corrin": "seccion-emma-corrin",
         "harrison-ford": "seccion-harrison-ford",
@@ -11181,6 +11250,14 @@ botonesFiltroBiblioteca.forEach(boton => {
 // idFicha -> títulos alternativos separados por "|". Para sumar uno nuevo, agregá una línea.
 // ==========================================
 const TITULOS_ES_BUSQUEDA = {
+    "el-faro-del-sur-1998": "El faro del sur",
+    "nueve-reinas-2000": "Nine Queens",
+    "el-hijo-de-la-novia-2001": "Son of the Bride",
+    "el-secreto-de-sus-ojos-2009": "The Secret in Their Eyes",
+    "un-cuento-chino-2011": "Chinese Take-Away",
+    "relatos-salvajes-2014": "Wild Tales",
+    "todos-lo-saben-2018": "Everybody Knows",
+    "el-eternauta-serie": "The Eternaut",
     "the-super-mario-galaxy-movie-2026": "Super Mario Galaxy: La película",
     "furiosa-2024": "Furiosa: De la saga Mad Max",
     "the-super-mario-bros-movie-2023": "Super Mario Bros.: La película",
@@ -12532,6 +12609,13 @@ if(btnVolverHughJackman) {
 const btnVolverOliviaColman = document.getElementById('btn-volver-olivia-colman');
 if(btnVolverOliviaColman) {
     btnVolverOliviaColman.addEventListener('click', () => {
+        cambiarSeccion(document.getElementById('seccion-actores'));
+    });
+}
+
+const btnVolverDarin = document.getElementById('btn-volver-ricardo-darin');
+if(btnVolverDarin) {
+    btnVolverDarin.addEventListener('click', () => {
         cambiarSeccion(document.getElementById('seccion-actores'));
     });
 }
@@ -17066,6 +17150,18 @@ if (btnVolverFichaHawkeyeSerie) {
     }
 });
 
+["he-nacido-en-la-ribera-1972", "asi-es-la-vida-1977", "la-nueva-cigarra-1977", "la-rabona-1979", "los-exitos-del-amor-1979", "la-carpa-del-amor-1979", "juventud-sin-barreras-1979", "la-playa-del-amor-1980", "la-cancion-de-buenos-aires-1980", "la-discoteca-del-amor-1980", "abierto-dia-y-noche-1981", "el-desquite-1983", "la-rosales-1984", "apenas-reflejos-1986", "te-amo-1986", "expreso-a-la-emboscada-1986", "revancha-de-un-amigo-1987", "the-stranger-1987", "me-sobra-un-marido-1987", "estrellita-mia-serie", "perdido-por-perdido-1993", "mi-cunado-serie", "el-faro-del-sur-1998", "el-mismo-amor-la-misma-lluvia-1999", "nueve-reinas-2000", "la-fuga-2001", "el-hijo-de-la-novia-2001", "samy-y-yo-2002", "kamchatka-2002", "luna-de-avellaneda-2004", "el-aura-2005", "la-educacion-de-las-hadas-2007", "xxy-2007", "la-senal-2007", "amorosa-soledad-2009", "el-secreto-de-sus-ojos-2009", "el-baile-de-la-victoria-2009", "el-destino-del-lukong-2009", "carancho-2010", "un-cuento-chino-2011", "elefante-blanco-2012", "una-pistola-en-cada-mano-2012", "tesis-sobre-un-homicidio-2013", "septimo-2013", "relatos-salvajes-2014", "torrente-5-2014", "violet-2014", "truman-2015", "koblic-2016", "nieve-negra-2017", "la-cordillera-2017", "todos-lo-saben-2018", "el-amor-menos-pensado-2018", "la-odisea-de-los-giles-2019", "argentina-1985-2022", "el-eternauta-serie", "lo-dejamos-aca-2026"].forEach(id => {
+    const btn = document.getElementById('btn-volver-ficha-' + id);
+    if (btn) {
+        btn.addEventListener('click', () => {
+            const seccionFicha = document.getElementById('seccion-ficha-' + id);
+            const idOrigen = seccionFicha ? seccionFicha.dataset.origen : '';
+            const seccionOrigen = idOrigen ? document.getElementById(idOrigen) : null;
+            cambiarSeccion(seccionOrigen || document.getElementById('seccion-ricardo-darin'));
+        });
+    }
+});
+
 const btnVolverFichaLegoJurassicWorld = document.getElementById('btn-volver-ficha-lego-jurassic-world');
 
 
@@ -17077,6 +17173,63 @@ const btnVolverFichaLegoJurassicWorld = document.getElementById('btn-volver-fich
 // nueva, mientras el juego ya esté agregado a alguna colección.
 // ==========================================
 const FICHAS_TECNICAS_TITULOS = {
+    "he-nacido-en-la-ribera-1972": "He nacido en la ribera",
+    "asi-es-la-vida-1977": "Así es la vida",
+    "la-nueva-cigarra-1977": "La nueva cigarra",
+    "la-rabona-1979": "La rabona",
+    "los-exitos-del-amor-1979": "Los éxitos del amor",
+    "la-carpa-del-amor-1979": "La carpa del amor",
+    "juventud-sin-barreras-1979": "Juventud sin barreras",
+    "la-playa-del-amor-1980": "La playa del amor",
+    "la-cancion-de-buenos-aires-1980": "La canción de Buenos Aires",
+    "la-discoteca-del-amor-1980": "La discoteca del amor",
+    "abierto-dia-y-noche-1981": "Abierto día y noche",
+    "el-desquite-1983": "El desquite",
+    "la-rosales-1984": "La Rosales",
+    "apenas-reflejos-1986": "Apenas reflejos",
+    "te-amo-1986": "Te amo",
+    "expreso-a-la-emboscada-1986": "Les longs manteaux (Expreso a la emboscada)",
+    "revancha-de-un-amigo-1987": "Revancha de un amigo",
+    "the-stranger-1987": "The Stranger",
+    "me-sobra-un-marido-1987": "¡Me sobra un marido!",
+    "estrellita-mia-serie": "Estrellita mía",
+    "perdido-por-perdido-1993": "Perdido por perdido",
+    "mi-cunado-serie": "Mi cuñado",
+    "el-faro-del-sur-1998": "El faro",
+    "el-mismo-amor-la-misma-lluvia-1999": "El mismo amor, la misma lluvia",
+    "nueve-reinas-2000": "Nueve reinas",
+    "la-fuga-2001": "La fuga",
+    "el-hijo-de-la-novia-2001": "El hijo de la novia",
+    "samy-y-yo-2002": "Samy y yo",
+    "kamchatka-2002": "Kamchatka",
+    "luna-de-avellaneda-2004": "Luna de Avellaneda",
+    "el-aura-2005": "El aura",
+    "la-educacion-de-las-hadas-2007": "La educación de las hadas",
+    "xxy-2007": "XXY",
+    "la-senal-2007": "La señal",
+    "amorosa-soledad-2009": "Amorosa soledad",
+    "el-secreto-de-sus-ojos-2009": "El secreto de sus ojos",
+    "el-baile-de-la-victoria-2009": "El baile de la Victoria",
+    "el-destino-del-lukong-2009": "El destino del Lukong",
+    "carancho-2010": "Carancho",
+    "un-cuento-chino-2011": "Un cuento chino",
+    "elefante-blanco-2012": "Elefante blanco",
+    "una-pistola-en-cada-mano-2012": "Una pistola en cada mano",
+    "tesis-sobre-un-homicidio-2013": "Tesis sobre un homicidio",
+    "septimo-2013": "Séptimo",
+    "relatos-salvajes-2014": "Relatos salvajes",
+    "torrente-5-2014": "Torrente 5: Operación Eurovegas",
+    "violet-2014": "Violet",
+    "truman-2015": "Truman",
+    "koblic-2016": "Kóblic",
+    "nieve-negra-2017": "Nieve negra",
+    "la-cordillera-2017": "La cordillera",
+    "todos-lo-saben-2018": "Todos lo saben",
+    "el-amor-menos-pensado-2018": "El amor menos pensado",
+    "la-odisea-de-los-giles-2019": "La odisea de los giles",
+    "argentina-1985-2022": "Argentina, 1985",
+    "el-eternauta-serie": "El eternauta",
+    "lo-dejamos-aca-2026": "Lo dejamos acá",
     "lucky-2026-serie": "Lucky",
     "sacrifice-2026": "Sacrifice",
     "the-super-mario-galaxy-movie-2026": "The Super Mario Galaxy Movie",
@@ -18160,6 +18313,559 @@ function inyectarReparto(seccionFichaId, elenco, director) {
 }
 
 const REPARTO_PELICULAS = {
+    "he-nacido-en-la-ribera-1972": {
+        director: "Catrano Catrani",
+        elenco: [
+            { actor: "Susana Giménez", personaje: "Reparto" },
+            { actor: "Arturo Puig", personaje: "Reparto" },
+            { actor: "Ricardo Darín", personaje: "Miguel Notari (de niño)" },
+            { actor: "Enzo Viena", personaje: "Reparto" },
+            { actor: "Santiago Bal", personaje: "Reparto" }
+        ]
+    },
+    "asi-es-la-vida-1977": {
+        director: "Enrique Carreras",
+        elenco: [
+            { actor: "Luis Sandrini", personaje: "Ernesto Salazar" },
+            { actor: "Susana Campos", personaje: "Eloísa Castañares" },
+            { actor: "Ángel Magaña", personaje: "Alberto Castañares" },
+            { actor: "Darío Vittori", personaje: "Liberti" },
+            { actor: "Ricardo Darín", personaje: "Rogelio González" }
+        ]
+    },
+    "la-nueva-cigarra-1977": {
+        director: "Fernando Siro",
+        elenco: [
+            { actor: "Olga Zubarry", personaje: "Reparto" },
+            { actor: "Moria Casán", personaje: "Reparto" },
+            { actor: "Alberto Martín", personaje: "Reparto" },
+            { actor: "Claudio Levrino", personaje: "Reparto" },
+            { actor: "Ricardo Darín", personaje: "Reparto" }
+        ]
+    },
+    "la-rabona-1979": {
+        director: "Mario David",
+        elenco: [
+            { actor: "Alberto Closas", personaje: "Reparto" },
+            { actor: "Claudia Cárpena", personaje: "Reparto" },
+            { actor: "Perla Santalla", personaje: "Reparto" },
+            { actor: "Eva Franco", personaje: "Reparto" },
+            { actor: "Ricardo Darín", personaje: "Reparto" }
+        ]
+    },
+    "los-exitos-del-amor-1979": {
+        director: "Fernando Siro",
+        elenco: [
+            { actor: "Graciela Alfano", personaje: "Reparto" },
+            { actor: "Claudio Levrino", personaje: "Reparto" },
+            { actor: "Mario Sánchez", personaje: "Reparto" },
+            { actor: "Ricardo Darín", personaje: "Onofre" },
+            { actor: "Boy Olmi", personaje: "Reparto" }
+        ]
+    },
+    "la-carpa-del-amor-1979": {
+        director: "Julio Porter",
+        elenco: [
+            { actor: "Cacho Castaña", personaje: "Cacho" },
+            { actor: "Jorge Martínez", personaje: "Daniel" },
+            { actor: "Ricardo Darín", personaje: "Tino" },
+            { actor: "Mónica Gonzaga", personaje: "Lita" }
+        ]
+    },
+    "juventud-sin-barreras-1979": {
+        director: "Ricardo Montes",
+        elenco: [
+            { actor: "Liliana Poggio", personaje: "Reparto" },
+            { actor: "Elizabeth Killian", personaje: "Reparto" },
+            { actor: "Luis Dávila", personaje: "Reparto" },
+            { actor: "Susana Traverso", personaje: "Reparto" },
+            { actor: "Ricardo Darín", personaje: "Rubén" }
+        ]
+    },
+    "la-playa-del-amor-1980": {
+        director: "Adolfo Aristarain",
+        elenco: [
+            { actor: "Ricardo Darín", personaje: "Ricardo" },
+            { actor: "Cacho Castaña", personaje: "Cacho" },
+            { actor: "Carlos del Burgo", personaje: "Antonio" },
+            { actor: "Stella Maris Lanzani", personaje: "Rosita" },
+            { actor: "Mónica Gonzaga", personaje: "Andrea" }
+        ]
+    },
+    "la-cancion-de-buenos-aires-1980": {
+        director: "Fernando Siro",
+        elenco: [
+            { actor: "Ricardo Darín", personaje: "Juan González \"El poeta\"" },
+            { actor: "Guillermo Fernández", personaje: "Juan González \"Sinatra\"" },
+            { actor: "Pablo de Tejada", personaje: "Juan González" },
+            { actor: "Manuela Bravo", personaje: "Manuela" },
+            { actor: "Rita Terranova", personaje: "Cristina" }
+        ]
+    },
+    "la-discoteca-del-amor-1980": {
+        director: "Adolfo Aristarain",
+        elenco: [
+            { actor: "Cacho Castaña", personaje: "Lucas Echeverry" },
+            { actor: "Mónica Gonzaga", personaje: "Gloria" },
+            { actor: "Ricardo Darín", personaje: "Eddie Ulmer" },
+            { actor: "Stella Maris Lanzani", personaje: "Francisca Luppo" },
+            { actor: "Silvia Pérez", personaje: "Angela" }
+        ]
+    },
+    "abierto-dia-y-noche-1981": {
+        director: "Fernando Ayala",
+        elenco: [
+            { actor: "Nelly Beltrán", personaje: "Doña Olga" },
+            { actor: "Pablo Alarcón", personaje: "Anselmo Fernández" },
+            { actor: "Juan Carlos Calabró", personaje: "Taxista" },
+            { actor: "María Valenzuela", personaje: "Embarazada" },
+            { actor: "Ricardo Darín", personaje: "Hugo" }
+        ]
+    },
+    "el-desquite-1983": {
+        director: "Juan Carlos Desanzo",
+        elenco: [
+            { actor: "Rodolfo Ranni", personaje: "Juan Parini / Peralta" },
+            { actor: "Julio De Grazia", personaje: "Bermúdez" },
+            { actor: "Ricardo Darín", personaje: "Silvio" },
+            { actor: "Héctor Bidonde", personaje: "Heredia" },
+            { actor: "Silvia Montanari", personaje: "Teresa" }
+        ]
+    },
+    "la-rosales-1984": {
+        director: "David Lipszyc",
+        elenco: [
+            { actor: "Héctor Alterio", personaje: "Leopoldo Funes" },
+            { actor: "Alicia Bruzzo", personaje: "Renata" },
+            { actor: "Ricardo Darín", personaje: "Jorge Victorica" },
+            { actor: "Ulises Dumont", personaje: "Francisco Battaglia" },
+            { actor: "Oscar Martínez", personaje: "Enzo" }
+        ]
+    },
+    "apenas-reflejos-1986": {
+        director: "Diana Álvarez y Hugo Urquijo",
+        elenco: [
+            { actor: "Ricardo Darín", personaje: "Hijo de Alejandro" },
+            { actor: "Graciela Dufau", personaje: "Genoveva" },
+            { actor: "Rodolfo Ranni", personaje: "Alejandro" },
+            { actor: "Miguel Ligero", personaje: "Arturo" }
+        ]
+    },
+    "te-amo-1986": {
+        director: "Eduardo Calcagno",
+        elenco: [
+            { actor: "Ulises Dumont", personaje: "Roberto París" },
+            { actor: "Ricardo Darín", personaje: "Germán" },
+            { actor: "Víctor Laplace", personaje: "Padre de Valeria" },
+            { actor: "Betiana Blum", personaje: "Coca" },
+            { actor: "Valentina Fernández de Rosa", personaje: "Valeria" }
+        ]
+    },
+    "expreso-a-la-emboscada-1986": {
+        director: "Gilles Béhat",
+        elenco: [
+            { actor: "Bernard Giraudeau", personaje: "Murat" },
+            { actor: "Claudia Ohana", personaje: "Julia" },
+            { actor: "Federico Luppi", personaje: "García" },
+            { actor: "Oscar Martínez", personaje: "Figueras" },
+            { actor: "Ricardo Darín", personaje: "Teniente Lamas" }
+        ]
+    },
+    "revancha-de-un-amigo-1987": {
+        director: "Santiago Carlos Oves",
+        elenco: [
+            { actor: "Luisa Kuliok", personaje: "Reparto" },
+            { actor: "Ricardo Darín", personaje: "Ariel Llanarte" },
+            { actor: "Rodolfo Ranni", personaje: "Reparto" },
+            { actor: "Juan Leyrado", personaje: "Reparto" },
+            { actor: "Lorenzo Quinteros", personaje: "Reparto" }
+        ]
+    },
+    "the-stranger-1987": {
+        director: "Adolfo Aristarain",
+        elenco: [
+            { actor: "Bonnie Bedelia", personaje: "Alice Kildee" },
+            { actor: "Peter Riegert", personaje: "Dr. Harris Kite" },
+            { actor: "Barry Primus", personaje: "Sargento Drake" },
+            { actor: "Cecilia Roth", personaje: "Anita" },
+            { actor: "Ricardo Darín", personaje: "Clark Whistler" }
+        ]
+    },
+    "me-sobra-un-marido-1987": {
+        director: "Gerardo Sofovich",
+        elenco: [
+            { actor: "Susana Giménez", personaje: "Corina" },
+            { actor: "Juan Carlos Calabró", personaje: "Ulises" },
+            { actor: "Rodolfo Ranni", personaje: "Evaristo" },
+            { actor: "Rolo Puente", personaje: "Arturo" },
+            { actor: "Ricardo Darín", personaje: "Guille" }
+        ]
+    },
+    "estrellita-mia-serie": {
+        director: "Delia Fiallo, Marisol Crousillat y Diana Álvarez (creadoras)",
+        elenco: [
+            { actor: "Andrea del Boca", personaje: "Estrellita" },
+            { actor: "Ricardo Darín", personaje: "Juan José \"Juanjo\" Hidalgo" },
+            { actor: "Marisel Antonione", personaje: "Angelina" },
+            { actor: "Alicia Aller", personaje: "Graciela" }
+        ]
+    },
+    "perdido-por-perdido-1993": {
+        director: "Alberto Lecchi",
+        elenco: [
+            { actor: "Ricardo Darín", personaje: "Ernesto Vidal" },
+            { actor: "Enrique Pinti", personaje: "Gerardo Matesutti" },
+            { actor: "Carolina Papaleo", personaje: "Verónica" },
+            { actor: "Ana María Picchio", personaje: "Clara" },
+            { actor: "Fernando Siro", personaje: "Octavio Del Buono" }
+        ]
+    },
+    "mi-cunado-serie": {
+        director: "Sin dato",
+        elenco: [
+            { actor: "Luis Brandoni", personaje: "Roberto" },
+            { actor: "Ricardo Darín", personaje: "Federico \"Chiqui\" Fornari" }
+        ]
+    },
+    "el-faro-del-sur-1998": {
+        director: "Eduardo Mignogna",
+        elenco: [
+            { actor: "Ingrid Rubio", personaje: "Carmela \"Memé\"" },
+            { actor: "Ricardo Darín", personaje: "Andy" },
+            { actor: "Norma Aleandro", personaje: "Dolores" },
+            { actor: "Jimena Barón", personaje: "Aneta niña" },
+            { actor: "Florencia Bertotti", personaje: "Aneta" }
+        ]
+    },
+    "el-mismo-amor-la-misma-lluvia-1999": {
+        director: "Juan José Campanella",
+        elenco: [
+            { actor: "Ricardo Darín", personaje: "Jorge Pellegrini" },
+            { actor: "Soledad Villamil", personaje: "Laura" },
+            { actor: "Eduardo Blanco", personaje: "Roberto" },
+            { actor: "Ulises Dumont", personaje: "Márquez" }
+        ]
+    },
+    "nueve-reinas-2000": {
+        director: "Fabián Bielinsky",
+        elenco: [
+            { actor: "Ricardo Darín", personaje: "Marcos" },
+            { actor: "Gastón Pauls", personaje: "Juan" },
+            { actor: "Leticia Brédice", personaje: "Valeria" }
+        ]
+    },
+    "la-fuga-2001": {
+        director: "Eduardo Mignogna",
+        elenco: [
+            { actor: "Miguel Ángel Solá", personaje: "Laureano Irala" },
+            { actor: "Ricardo Darín", personaje: "Domingo Santaló \"El Pibe\"" },
+            { actor: "Gerardo Romano", personaje: "Julio Bordiola" },
+            { actor: "Inés Estévez", personaje: "Tabita" },
+            { actor: "Norma Aleandro", personaje: "La Varela" }
+        ]
+    },
+    "el-hijo-de-la-novia-2001": {
+        director: "Juan José Campanella",
+        elenco: [
+            { actor: "Ricardo Darín", personaje: "Rafael Belvedere" },
+            { actor: "Héctor Alterio", personaje: "Nino Belvedere" },
+            { actor: "Norma Aleandro", personaje: "Norma Belvedere" },
+            { actor: "Eduardo Blanco", personaje: "Juan Carlos" },
+            { actor: "Natalia Verbeke", personaje: "Naty" }
+        ]
+    },
+    "samy-y-yo-2002": {
+        director: "Eduardo Milewicz",
+        elenco: [
+            { actor: "Ricardo Darín", personaje: "Samy Goldstein" },
+            { actor: "Angie Cepeda", personaje: "Mary" },
+            { actor: "Cristina Banegas", personaje: "Laura" },
+            { actor: "Alejandra Flechner", personaje: "Esther" }
+        ]
+    },
+    "kamchatka-2002": {
+        director: "Marcelo Piñeyro",
+        elenco: [
+            { actor: "Ricardo Darín", personaje: "Papá" },
+            { actor: "Cecilia Roth", personaje: "Mamá" },
+            { actor: "Héctor Alterio", personaje: "Abuelo" },
+            { actor: "Fernanda Mistral", personaje: "Abuela" },
+            { actor: "Tomás Fonzi", personaje: "Lucas" }
+        ]
+    },
+    "luna-de-avellaneda-2004": {
+        director: "Juan José Campanella",
+        elenco: [
+            { actor: "Ricardo Darín", personaje: "Román Maldonado" },
+            { actor: "Mercedes Morán", personaje: "Graciela" },
+            { actor: "Eduardo Blanco", personaje: "Amadeo Grimberg" },
+            { actor: "Valeria Bertuccelli", personaje: "Cristina" },
+            { actor: "Silvia Kutika", personaje: "Verónica" }
+        ]
+    },
+    "el-aura-2005": {
+        director: "Fabián Bielinsky",
+        elenco: [
+            { actor: "Ricardo Darín", personaje: "Esteban Espinosa" },
+            { actor: "Dolores Fonzi", personaje: "Diana" },
+            { actor: "Pablo Cedrón", personaje: "Sosa" },
+            { actor: "Nahuel Pérez Biscayart", personaje: "Julio" },
+            { actor: "Alejandro Awada", personaje: "Sontag" }
+        ]
+    },
+    "la-educacion-de-las-hadas-2007": {
+        director: "José Luis Cuerda",
+        elenco: [
+            { actor: "Ricardo Darín", personaje: "Nicolás" },
+            { actor: "Irène Jacob", personaje: "Ingrid" },
+            { actor: "Víctor Valdivia", personaje: "Raúl" },
+            { actor: "Bebe Rebolledo", personaje: "Sezar" }
+        ]
+    },
+    "xxy-2007": {
+        director: "Lucía Puenzo",
+        elenco: [
+            { actor: "Inés Efrón", personaje: "Alex" },
+            { actor: "Martín Piroyansky", personaje: "Álvaro" },
+            { actor: "Ricardo Darín", personaje: "Kraken" },
+            { actor: "Valeria Bertuccelli", personaje: "Suli" },
+            { actor: "Germán Palacios", personaje: "Ramiro" }
+        ]
+    },
+    "la-senal-2007": {
+        director: "Ricardo Darín y Martín Hodara",
+        elenco: [
+            { actor: "Ricardo Darín", personaje: "Corvalán" },
+            { actor: "Diego Peretti", personaje: "Santana" },
+            { actor: "Andrea Pietra", personaje: "Perla" },
+            { actor: "Julieta Díaz", personaje: "Gloria" },
+            { actor: "Carlos Bardem", personaje: "Siracusa" }
+        ]
+    },
+    "amorosa-soledad-2009": {
+        director: "Victoria Galardi y Martín Carranza",
+        elenco: [
+            { actor: "Inés Efrón", personaje: "Soledad" },
+            { actor: "Nicolás Pauls", personaje: "Nico" },
+            { actor: "Fabián Vena", personaje: "Nico" },
+            { actor: "Mónica Gonzaga", personaje: "Madre de Soledad" },
+            { actor: "Ricardo Darín", personaje: "Padre de Soledad" }
+        ]
+    },
+    "el-secreto-de-sus-ojos-2009": {
+        director: "Juan José Campanella",
+        elenco: [
+            { actor: "Ricardo Darín", personaje: "Benjamín Espósito" },
+            { actor: "Soledad Villamil", personaje: "Irene Menéndez Hastings" },
+            { actor: "Guillermo Francella", personaje: "Pablo Sandoval" },
+            { actor: "Pablo Rago", personaje: "Ricardo Morales" },
+            { actor: "Javier Godino", personaje: "Isidoro Gómez" }
+        ]
+    },
+    "el-baile-de-la-victoria-2009": {
+        director: "Fernando Trueba",
+        elenco: [
+            { actor: "Ricardo Darín", personaje: "Nicolás Vergara Grey" },
+            { actor: "Abel Ayala", personaje: "Ángel Santiago" },
+            { actor: "Miranda Bodenhöfer", personaje: "Victoria Ponce" },
+            { actor: "Ariadna Gil", personaje: "Teresa Capriatti" },
+            { actor: "Julio Jung", personaje: "Alcaide Santoro" }
+        ]
+    },
+    "el-destino-del-lukong-2009": {
+        director: "Luca Abys",
+        elenco: [
+            { actor: "Gonzalo Roldán", personaje: "Juan" },
+            { actor: "Ricardo Darín", personaje: "Padre de Juan" },
+            { actor: "Carlos Belloso", personaje: "El Vasquito" },
+            { actor: "Luis Minari", personaje: "José" },
+            { actor: "Gino Renni", personaje: "Foderone" }
+        ]
+    },
+    "carancho-2010": {
+        director: "Pablo Trapero",
+        elenco: [
+            { actor: "Ricardo Darín", personaje: "Sosa" },
+            { actor: "Martina Gusmán", personaje: "Luján" },
+            { actor: "Carlos Weber", personaje: "Perro" },
+            { actor: "José Luis Arias", personaje: "Casal" }
+        ]
+    },
+    "un-cuento-chino-2011": {
+        director: "Sebastián Borensztein",
+        elenco: [
+            { actor: "Ricardo Darín", personaje: "Roberto" },
+            { actor: "Ignacio Huang", personaje: "Jun" },
+            { actor: "Muriel Santa Ana", personaje: "Mari" }
+        ]
+    },
+    "elefante-blanco-2012": {
+        director: "Pablo Trapero",
+        elenco: [
+            { actor: "Ricardo Darín", personaje: "Julián" },
+            { actor: "Jérémie Renier", personaje: "Nicolás" },
+            { actor: "Martina Gusmán", personaje: "Luciana" },
+            { actor: "Federico Barga", personaje: "Monito" }
+        ]
+    },
+    "una-pistola-en-cada-mano-2012": {
+        director: "Cesc Gay",
+        elenco: [
+            { actor: "Ricardo Darín", personaje: "G." },
+            { actor: "Luis Tosar", personaje: "L." },
+            { actor: "Javier Cámara", personaje: "S." },
+            { actor: "Eduardo Noriega", personaje: "P." },
+            { actor: "Leonor Watling", personaje: "María" }
+        ]
+    },
+    "tesis-sobre-un-homicidio-2013": {
+        director: "Hernán Goldfrid",
+        elenco: [
+            { actor: "Ricardo Darín", personaje: "Roberto Bermúdez" },
+            { actor: "Alberto Ammann", personaje: "Gonzalo Ruiz Cordera" },
+            { actor: "Calu Rivero", personaje: "Laura Di Natale" },
+            { actor: "Arturo Puig", personaje: "Alfredo Hernández" }
+        ]
+    },
+    "septimo-2013": {
+        director: "Patxi Amezcua",
+        elenco: [
+            { actor: "Ricardo Darín", personaje: "Sebastián" },
+            { actor: "Belén Rueda", personaje: "Delia" },
+            { actor: "Luis Ziembrowski", personaje: "Miguel" },
+            { actor: "Osvaldo Santoro", personaje: "Rosales" },
+            { actor: "Jorge D'Elía", personaje: "Goldstein" }
+        ]
+    },
+    "relatos-salvajes-2014": {
+        director: "Damián Szifron",
+        elenco: [
+            { actor: "Ricardo Darín", personaje: "Simón Fisher" },
+            { actor: "Leonardo Sbaraglia", personaje: "Diego" },
+            { actor: "Érica Rivas", personaje: "Romina" },
+            { actor: "Oscar Martínez", personaje: "Mauricio" },
+            { actor: "Rita Cortese", personaje: "Cocinera" },
+            { actor: "Julieta Zylberberg", personaje: "Moza" },
+            { actor: "Darío Grandinetti", personaje: "Salgado" }
+        ]
+    },
+    "torrente-5-2014": {
+        director: "Santiago Segura",
+        elenco: [
+            { actor: "Santiago Segura", personaje: "Torrente" },
+            { actor: "Julián López", personaje: "Cuco" },
+            { actor: "Jesulín de Ubrique", personaje: "Jesusín" },
+            { actor: "Fernando Esteso", personaje: "Ramiro Cuadrado" },
+            { actor: "Ricardo Darín", personaje: "Comandante Cudilleros" }
+        ]
+    },
+    "violet-2014": {
+        director: "Luiso Berdejo",
+        elenco: [
+            { actor: "Leticia Dolera", personaje: "Cinco" },
+            { actor: "Junio Valverde", personaje: "Álex" },
+            { actor: "Carlos Bardem", personaje: "Solomon" },
+            { actor: "Miriam Giovanelli", personaje: "Violet" },
+            { actor: "Ricardo Darín", personaje: "Relator (voz)" }
+        ]
+    },
+    "truman-2015": {
+        director: "Cesc Gay",
+        elenco: [
+            { actor: "Ricardo Darín", personaje: "Julián" },
+            { actor: "Javier Cámara", personaje: "Tomás" },
+            { actor: "Dolores Fonzi", personaje: "Paula" },
+            { actor: "Eduard Fernández", personaje: "Luis" }
+        ]
+    },
+    "koblic-2016": {
+        director: "Sebastián Borensztein",
+        elenco: [
+            { actor: "Ricardo Darín", personaje: "Tomás Kóblic" },
+            { actor: "Oscar Martínez", personaje: "Velarde" },
+            { actor: "Inma Cuesta", personaje: "Nancy" }
+        ]
+    },
+    "nieve-negra-2017": {
+        director: "Martín Hodara",
+        elenco: [
+            { actor: "Ricardo Darín", personaje: "Salvador" },
+            { actor: "Leonardo Sbaraglia", personaje: "Marcos" },
+            { actor: "Laia Costa", personaje: "Laura" },
+            { actor: "Dolores Fonzi", personaje: "Sabrina" },
+            { actor: "Federico Luppi", personaje: "Sepia" }
+        ]
+    },
+    "la-cordillera-2017": {
+        director: "Santiago Mitre",
+        elenco: [
+            { actor: "Ricardo Darín", personaje: "Hernán Blanco" },
+            { actor: "Érica Rivas", personaje: "Luisa Cordero" },
+            { actor: "Gerardo Romano", personaje: "Castex" },
+            { actor: "Dolores Fonzi", personaje: "Marina Blanco" },
+            { actor: "Elena Anaya", personaje: "Claudia Klein" }
+        ]
+    },
+    "todos-lo-saben-2018": {
+        director: "Asghar Farhadi",
+        elenco: [
+            { actor: "Penélope Cruz", personaje: "Laura" },
+            { actor: "Javier Bardem", personaje: "Paco" },
+            { actor: "Ricardo Darín", personaje: "Alejandro" },
+            { actor: "Eduard Fernández", personaje: "Fernando" },
+            { actor: "Bárbara Lennie", personaje: "Bea" }
+        ]
+    },
+    "el-amor-menos-pensado-2018": {
+        director: "Juan Vera",
+        elenco: [
+            { actor: "Ricardo Darín", personaje: "Marcos" },
+            { actor: "Mercedes Morán", personaje: "Ana" },
+            { actor: "Claudia Fontán", personaje: "Lili" },
+            { actor: "Andrea Pietra", personaje: "Celia" },
+            { actor: "Jean Pierre Noher", personaje: "Eloy" }
+        ]
+    },
+    "la-odisea-de-los-giles-2019": {
+        director: "Sebastián Borensztein",
+        elenco: [
+            { actor: "Ricardo Darín", personaje: "Fermín Perlassi" },
+            { actor: "Luis Brandoni", personaje: "Antonio Fontana" },
+            { actor: "Chino Darín", personaje: "Rodrigo Perlassi" },
+            { actor: "Verónica Llinás", personaje: "Lidia" },
+            { actor: "Daniel Aráoz", personaje: "Belaúnde" }
+        ]
+    },
+    "argentina-1985-2022": {
+        director: "Santiago Mitre",
+        elenco: [
+            { actor: "Ricardo Darín", personaje: "Julio César Strassera" },
+            { actor: "Peter Lanzani", personaje: "Luis Moreno Ocampo" },
+            { actor: "Alejandra Flechner", personaje: "Silvia" },
+            { actor: "Carlos Portaluppi", personaje: "Juez" },
+            { actor: "Laura Paredes", personaje: "Adriana Calvo de Laborde" }
+        ]
+    },
+    "el-eternauta-serie": {
+        director: "Bruno Stagnaro (creador)",
+        elenco: [
+            { actor: "Ricardo Darín", personaje: "Juan Salvo" },
+            { actor: "Carla Peterson", personaje: "Elena" },
+            { actor: "César Troncoso", personaje: "Alfredo Favalli" },
+            { actor: "Andrea Pietra", personaje: "Ana" },
+            { actor: "Ariel Staltari", personaje: "Omar" }
+        ]
+    },
+    "lo-dejamos-aca-2026": {
+        director: "Hernán Goldfrid",
+        elenco: [
+            { actor: "Ricardo Darín", personaje: "Ulises Verón" },
+            { actor: "Diego Peretti", personaje: "Martín Bouchard" },
+            { actor: "Inés Efrón", personaje: "Florencia" },
+            { actor: "Carlos Santamaría", personaje: "Eugenio Tirabosco" },
+            { actor: "Andrea Politti", personaje: "Conductora de TV" }
+        ]
+    },
     "lucky-2026-serie": {
         director: "Jonathan Tropper (creador)",
         elenco: [
@@ -28057,6 +28763,16 @@ botonesFiltroColman.forEach(boton => {
 });
 inicializarFiltroTipoActor('seccion-olivia-colman', 'btn-filtro-colman');
 
+const botonesFiltroDarin = document.querySelectorAll('.btn-filtro-darin');
+botonesFiltroDarin.forEach(boton => {
+    boton.addEventListener('click', function() {
+        botonesFiltroDarin.forEach(b => b.classList.remove('activo'));
+        this.classList.add('activo');
+        aplicarFiltroTipoYDecadaActor('seccion-ricardo-darin', 'btn-filtro-darin');
+    });
+});
+inicializarFiltroTipoActor('seccion-ricardo-darin', 'btn-filtro-darin');
+
 const botonesFiltroAnya = document.querySelectorAll('.btn-filtro-anya');
 botonesFiltroAnya.forEach(boton => {
     boton.addEventListener('click', function() {
@@ -30070,6 +30786,7 @@ const filmografiasGrilla = {
     "miley cyrus": ["Guardianes de La Galaxia Vol. 2"],
     "david hasselhoff": ["Guardianes de La Galaxia Vol. 2"],
     "michael keaton": ["Spider-Man: Homecoming", "Jackie Brown", "The Flash", "Batman 1989", "Batman Returns"],
+    "ricardo darin": ["He nacido en la ribera", "Así es la vida", "La nueva cigarra", "La rabona", "Los éxitos del amor", "La carpa del amor", "Juventud sin barreras", "La playa del amor", "La canción de Buenos Aires", "La discoteca del amor", "Abierto día y noche", "El desquite", "La Rosales", "Apenas reflejos", "Te amo", "Les longs manteaux (Expreso a la emboscada)", "Revancha de un amigo", "The Stranger", "¡Me sobra un marido!", "Estrellita mía", "Perdido por perdido", "Mi cuñado", "El faro", "El mismo amor, la misma lluvia", "Nueve reinas", "La fuga", "El hijo de la novia", "Samy y yo", "Kamchatka", "Luna de Avellaneda", "El aura", "La educación de las hadas", "XXY", "La señal", "Amorosa soledad", "El secreto de sus ojos", "El baile de la Victoria", "El destino del Lukong", "Carancho", "Un cuento chino", "Elefante blanco", "Una pistola en cada mano", "Tesis sobre un homicidio", "Séptimo", "Relatos salvajes", "Torrente 5: Operación Eurovegas", "Violet", "Truman", "Kóblic", "Nieve negra", "La cordillera", "Todos lo saben", "El amor menos pensado", "La odisea de los giles", "Argentina, 1985", "El eternauta", "Lo dejamos acá"],
     "anya taylor-joy": ["Viking Quest", "The Witch", "Atlantis", "Morgan", "Barry", "Split", "Marrowbone", "The Miniaturist", "Thoroughbreds", "Glass", "Playmobil: The Movie", "Peaky Blinders", "The Dark Crystal: Age of Resistance", "Emma.", "Radioactive", "The New Mutants", "The Queen's Gambit", "Cinderella: A Comic Relief Pantomime for Christmas", "Here Are the Young Men", "Last Night in Soho", "The Northman", "Amsterdam", "The Menu", "The Super Mario Bros. Movie", "Furiosa: A Mad Max Saga", "The Gorge", "The Super Mario Galaxy Movie", "Lucky", "Sacrifice"],
     "zendaya": ["Spider-Man: Homecoming", "Avengers: Endgame", "Spider-Man: Far From Home", "Spider-Man: No Way Home", "Spider-Man: Brand New Day", "The Odyssey"],
     "jacob batalon": ["Spider-Man: Homecoming", "Avengers: Endgame", "Spider-Man: Far From Home", "Spider-Man: No Way Home", "Spider-Man: Brand New Day"],
