@@ -1336,16 +1336,16 @@ const listaMedia = [
     { titulo: "Casino", categoria: "martin-scorsese", subtipo: "1990", tipo: "Película", fichaTecnicaId: "casino-1995", poster: "https://www.originalfilmart.com/cdn/shop/products/casino_1995_original_film_art_573a1143-a95c-4c47-b259-963f6828bc5e_5000x.jpg?v=1635459424" },
     { titulo: "Kundun", categoria: "martin-scorsese", subtipo: "1990", tipo: "Película", poster: "https://m.media-amazon.com/images/M/MV5BZGFjNDFkMTMtYmM0ZS00NmQwLTkzNjUtZWYwYjA0ZWMxMDI1XkEyXkFqcGc@._V1_FMjpg_UX1000_.jpg" },
     { titulo: "Bringing Out the Dead", categoria: "martin-scorsese", subtipo: "1990", tipo: "Película", poster: "https://image.tmdb.org/t/p/original/7L8RzF8syU6cTjoxr6ibBh4O4N1.jpg" },
-    { titulo: "Raging Bull", categoria: "martin-scorsese", subtipo: "1980", tipo: "Película", poster: "https://m.media-amazon.com/images/M/MV5BMjlkYmYyZWQtNTZkOS00ZjA0LWEwNWUtNzE2ZGNiYjg0MjA2XkEyXkFqcGc@._V1_.jpg" },
-    { titulo: "The King of Comedy", categoria: "martin-scorsese", subtipo: "1980", tipo: "Película", poster: "https://m.media-amazon.com/images/M/MV5BYTQxNGUwNmUtMDJhYy00ZjM1LWFjZjQtYmI5ZGY4YTZmZWQyXkEyXkFqcGc@._V1_.jpg" },
+    { titulo: "Raging Bull", categoria: "martin-scorsese", subtipo: "1980", tipo: "Película", fichaTecnicaId: "raging-bull-1980", poster: "https://m.media-amazon.com/images/M/MV5BMjlkYmYyZWQtNTZkOS00ZjA0LWEwNWUtNzE2ZGNiYjg0MjA2XkEyXkFqcGc@._V1_.jpg" },
+    { titulo: "The King of Comedy", categoria: "martin-scorsese", subtipo: "1980", tipo: "Película", fichaTecnicaId: "the-king-of-comedy-1983", poster: "https://m.media-amazon.com/images/M/MV5BYTQxNGUwNmUtMDJhYy00ZjM1LWFjZjQtYmI5ZGY4YTZmZWQyXkEyXkFqcGc@._V1_.jpg" },
     { titulo: "After Hours", categoria: "martin-scorsese", subtipo: "1980", tipo: "Película", poster: "https://m.media-amazon.com/images/M/MV5BMTUxMjEzMzI2MV5BMl5BanBnXkFtZTgwNTU3ODAxMDE@._V1_.jpg" },
     { titulo: "The Color of Money", categoria: "martin-scorsese", subtipo: "1980", tipo: "Película", poster: "https://m.media-amazon.com/images/M/MV5BZDIxNWQxZjQtZWEzNS00ZDNjLTkzZTUtZmQyYjk0MmE4MTYyXkEyXkFqcGc@._V1_.jpg" },
     { titulo: "The Last Temptation of Christ", categoria: "martin-scorsese", subtipo: "1980", tipo: "Película", poster: "https://m.media-amazon.com/images/M/MV5BMmUyYWIxNjItNDg1MC00NWVlLTg4MDAtNGY1OTQyNGIzMGNiXkEyXkFqcGc@._V1_.jpg" },
     { titulo: "Boxcar Bertha", categoria: "martin-scorsese", subtipo: "1970", tipo: "Película", poster: "https://m.media-amazon.com/images/M/MV5BOGQ3NmViYzEtOTIwMS00YmRlLWI0YWQtZTFmZjVlNWI0M2JlXkEyXkFqcGc@._V1_.jpg" },
-    { titulo: "Mean Streets", categoria: "martin-scorsese", subtipo: "1970", tipo: "Película", poster: "https://m.media-amazon.com/images/M/MV5BMWRlNDdiYWUtYjE1Zi00OWRhLWJiYTYtZWQ0NWFkYzc0NWMxXkEyXkFqcGc@._V1_FMjpg_UX1000_.jpg" },
+    { titulo: "Mean Streets", categoria: "martin-scorsese", subtipo: "1970", tipo: "Película", fichaTecnicaId: "mean-streets-1973", poster: "https://m.media-amazon.com/images/M/MV5BMWRlNDdiYWUtYjE1Zi00OWRhLWJiYTYtZWQ0NWFkYzc0NWMxXkEyXkFqcGc@._V1_FMjpg_UX1000_.jpg" },
     { titulo: "Alice Doesn't Live Here Anymore", categoria: "martin-scorsese", subtipo: "1970", tipo: "Película", poster: "https://m.media-amazon.com/images/M/MV5BZmE2MzdlNjItMzk5My00MDRmLWJmNjMtOTg1NTUxYTczNzNiXkEyXkFqcGc@._V1_.jpg" },
-    { titulo: "Taxi Driver", categoria: "martin-scorsese", subtipo: "1970", tipo: "Película", poster: "https://cdng.europosters.eu/pod_public/1300/266307.jpg" },
-    { titulo: "New York, New York", categoria: "martin-scorsese", subtipo: "1970", tipo: "Película", poster: "https://m.media-amazon.com/images/M/MV5BODk2NmU3ZDEtMzMxNy00ZmQwLWE3NzQtOTljMDM4OWRjYmIxXkEyXkFqcGc@._V1_FMjpg_UX1000_.jpg" },
+    { titulo: "Taxi Driver", categoria: "martin-scorsese", subtipo: "1970", tipo: "Película", fichaTecnicaId: "taxi-driver-1976", poster: "https://cdng.europosters.eu/pod_public/1300/266307.jpg" },
+    { titulo: "New York, New York", categoria: "martin-scorsese", subtipo: "1970", tipo: "Película", fichaTecnicaId: "new-york-new-york-1977", poster: "https://m.media-amazon.com/images/M/MV5BODk2NmU3ZDEtMzMxNy00ZmQwLWE3NzQtOTljMDM4OWRjYmIxXkEyXkFqcGc@._V1_FMjpg_UX1000_.jpg" },
     { titulo: "Who's That Knocking at My Door", categoria: "martin-scorsese", subtipo: "1960", tipo: "Película", poster: "https://m.media-amazon.com/images/M/MV5BMjEyNzIyMzMxMV5BMl5BanBnXkFtZTcwMjU1MjYxMQ@@._V1_.jpg" },
     { titulo: "The Suicide Squad", categoria: "james-gunn", subtipo: "2020", tipo: "Película", fichaTecnicaId: "the-suicide-squad-2021", poster: "https://postercity.com.ar/wp-content/uploads/2021/10/the-SUICIDE-SQUAD-60-X-90.jpg" },
     { titulo: "Guardianes de La Galaxia Vol. 3", categoria: "james-gunn", subtipo: "2020", tipo: "Película", poster: "https://assets-prd.ignimgs.com/2022/12/01/guardians-of-the-galaxy-vol-3-1669932411159.jfif" },
@@ -2483,6 +2483,34 @@ const listaMedia = [
     { titulo: "Ronin", categoria: "robert-de-niro", subtipo: "1990", tipo: "Película", fichaTecnicaId: "ronin-1998", poster: "https://image.tmdb.org/t/p/w500/AirrhRJjHwytOV0pdLu7YZ4DEyr.jpg" },
     { titulo: "Analyze This", categoria: "robert-de-niro", subtipo: "1990", tipo: "Película", fichaTecnicaId: "analyze-this-1999", poster: "https://image.tmdb.org/t/p/w500/dEmymWoXVZnD5Busuo7LaoICz9S.jpg" },
     { titulo: "Flawless", categoria: "robert-de-niro", subtipo: "1990", tipo: "Película", fichaTecnicaId: "flawless-1999", poster: "https://image.tmdb.org/t/p/w500/xBfV8PujfsetiKsFxQYNGOFieAg.jpg" },
+    { titulo: "Greetings", categoria: "robert-de-niro", subtipo: "1960", tipo: "Película", fichaTecnicaId: "greetings-1968", poster: "https://image.tmdb.org/t/p/w500/iU02yppRGPlrlH7it2Y8YnQiAT.jpg" },
+    { titulo: "The Wedding Party", categoria: "robert-de-niro", subtipo: "1960", tipo: "Película", fichaTecnicaId: "the-wedding-party-1969", poster: "https://image.tmdb.org/t/p/w500/se6slTSmbCgPLlQg5P1VrLVayQB.jpg" },
+    { titulo: "Sam's Song", categoria: "robert-de-niro", subtipo: "1960", tipo: "Película", fichaTecnicaId: "sams-song-1969", poster: "https://image.tmdb.org/t/p/w500/hP99mnZzQ0ySALTJYwmzq8bkIFR.jpg" },
+    { titulo: "Bloody Mama", categoria: "robert-de-niro", subtipo: "1970", tipo: "Película", fichaTecnicaId: "bloody-mama-1970", poster: "https://image.tmdb.org/t/p/w500/Ahi4qvwpe672cO3mdBc2RQCUoDy.jpg" },
+    { titulo: "Hi, Mom!", categoria: "robert-de-niro", subtipo: "1970", tipo: "Película", fichaTecnicaId: "hi-mom-1970", poster: "https://image.tmdb.org/t/p/w500/m0Qsqpz1O3GRNa2Ox5tWPR7Hmoe.jpg" },
+    { titulo: "Jennifer on My Mind", categoria: "robert-de-niro", subtipo: "1970", tipo: "Película", fichaTecnicaId: "jennifer-on-my-mind-1971", poster: "https://image.tmdb.org/t/p/w500/4Wv8tRFyJDSqozBk7yiMwCdf4dM.jpg" },
+    { titulo: "Born to Win", categoria: "robert-de-niro", subtipo: "1970", tipo: "Película", fichaTecnicaId: "born-to-win-1971", poster: "https://image.tmdb.org/t/p/w500/m2BcZBsNUwI9d5ZTM2qtyywKDPD.jpg" },
+    { titulo: "The Gang That Couldn't Shoot Straight", categoria: "robert-de-niro", subtipo: "1970", tipo: "Película", fichaTecnicaId: "the-gang-that-couldnt-shoot-straight-1971", poster: "https://image.tmdb.org/t/p/w500/AmecTGLXTRXDfFUFqlTuXn6p7GO.jpg" },
+    { titulo: "Bang the Drum Slowly", categoria: "robert-de-niro", subtipo: "1970", tipo: "Película", fichaTecnicaId: "bang-the-drum-slowly-1973", poster: "https://image.tmdb.org/t/p/w500/ib6Z7e35bbalQVfG8QHFx33pQ05.jpg" },
+    { titulo: "Mean Streets", categoria: "robert-de-niro", subtipo: "1970", tipo: "Película", fichaTecnicaId: "mean-streets-1973", poster: "https://image.tmdb.org/t/p/w500/vnME1qWkVffw2SjuRWaPvq9tYl1.jpg" },
+    { titulo: "The Godfather Part II", categoria: "robert-de-niro", subtipo: "1970", tipo: "Película", fichaTecnicaId: "the-godfather-part-ii-1974", poster: "https://image.tmdb.org/t/p/w500/bMadFzhjy9T7R8J48QGq1ngWNAK.jpg" },
+    { titulo: "Taxi Driver", categoria: "robert-de-niro", subtipo: "1970", tipo: "Película", fichaTecnicaId: "taxi-driver-1976", poster: "https://image.tmdb.org/t/p/w500/SK3Ik9ZZdI9TSPT9qBMlBczREO.jpg" },
+    { titulo: "1900", categoria: "robert-de-niro", subtipo: "1970", tipo: "Película", fichaTecnicaId: "1900-1977", poster: "https://image.tmdb.org/t/p/w500/3lPJiNyzjK8NbWjme0sN1sVtvkj.jpg" },
+    { titulo: "The Last Tycoon", categoria: "robert-de-niro", subtipo: "1970", tipo: "Película", fichaTecnicaId: "the-last-tycoon-1976", poster: "https://image.tmdb.org/t/p/w500/1ZqyduIgFQAPFwS9pOG7PgXUZNN.jpg" },
+    { titulo: "New York, New York", categoria: "robert-de-niro", subtipo: "1970", tipo: "Película", fichaTecnicaId: "new-york-new-york-1977", poster: "https://image.tmdb.org/t/p/w500/1nD40aUcPAxYdE1WxERrTjZuFGe.jpg" },
+    { titulo: "The Deer Hunter", categoria: "robert-de-niro", subtipo: "1970", tipo: "Película", fichaTecnicaId: "the-deer-hunter-1978", poster: "https://image.tmdb.org/t/p/w500/zdxFmSQFQudQTEMY5jcACxDaDVy.jpg" },
+    { titulo: "Raging Bull", categoria: "robert-de-niro", subtipo: "1980", tipo: "Película", fichaTecnicaId: "raging-bull-1980", poster: "https://image.tmdb.org/t/p/w500/snwFkbVGnRX9dcswxDPSBBEsN9r.jpg" },
+    { titulo: "True Confessions", categoria: "robert-de-niro", subtipo: "1980", tipo: "Película", fichaTecnicaId: "true-confessions-1981", poster: "https://image.tmdb.org/t/p/w500/ky4wh0pmQWTzatSNCTiZH7Uc6ZV.jpg" },
+    { titulo: "The King of Comedy", categoria: "robert-de-niro", subtipo: "1980", tipo: "Película", fichaTecnicaId: "the-king-of-comedy-1983", poster: "https://image.tmdb.org/t/p/w500/m24EbHxT9NGYEkOlu29YcLOgjgK.jpg" },
+    { titulo: "Once Upon a Time in America", categoria: "robert-de-niro", subtipo: "1980", tipo: "Película", fichaTecnicaId: "once-upon-a-time-in-america-1984", poster: "https://image.tmdb.org/t/p/w500/i0enkzsL5dPeneWnjl1fCWm6L7k.jpg" },
+    { titulo: "Falling in Love", categoria: "robert-de-niro", subtipo: "1980", tipo: "Película", fichaTecnicaId: "falling-in-love-1984", poster: "https://image.tmdb.org/t/p/w500/c8Ti4tOwAmY6RhUxV9JsXl2W4l7.jpg" },
+    { titulo: "Brazil", categoria: "robert-de-niro", subtipo: "1980", tipo: "Película", fichaTecnicaId: "brazil-1985", poster: "https://image.tmdb.org/t/p/w500/8Pf3pbzu9pyONdpmdMtMrASr0am.jpg" },
+    { titulo: "The Mission", categoria: "robert-de-niro", subtipo: "1980", tipo: "Película", fichaTecnicaId: "the-mission-1986", poster: "https://image.tmdb.org/t/p/w500/5p63Lw35ivwcOfzax6AvjcoFzFh.jpg" },
+    { titulo: "Angel Heart", categoria: "robert-de-niro", subtipo: "1980", tipo: "Película", fichaTecnicaId: "angel-heart-1987", poster: "https://image.tmdb.org/t/p/w500/jcwEca1qjyOjw0u7OmVhcJd5g7t.jpg" },
+    { titulo: "The Untouchables", categoria: "robert-de-niro", subtipo: "1980", tipo: "Película", fichaTecnicaId: "the-untouchables-1987", poster: "https://image.tmdb.org/t/p/w500/iK4twY48a1nVCez0qXE5w4JFvXw.jpg" },
+    { titulo: "Midnight Run", categoria: "robert-de-niro", subtipo: "1980", tipo: "Película", fichaTecnicaId: "midnight-run-1988", poster: "https://image.tmdb.org/t/p/w500/avLXoDhPPbKgdOU7wsoVlOzYfUP.jpg" },
+    { titulo: "Jacknife", categoria: "robert-de-niro", subtipo: "1980", tipo: "Película", fichaTecnicaId: "jacknife-1989", poster: "https://image.tmdb.org/t/p/w500/i3tnWvBTV6d0YOldO3guhpLS8WT.jpg" },
+    { titulo: "We're No Angels", categoria: "robert-de-niro", subtipo: "1980", tipo: "Película", fichaTecnicaId: "were-no-angels-1989", poster: "https://image.tmdb.org/t/p/w500/5XBVURkON7jyzxr0cONWeTbgAov.jpg" },
     { titulo: "Wilde", categoria: "orlando-bloom", subtipo: "1990", tipo: "Película", fichaTecnicaId: "wilde-1997", poster: "https://image.tmdb.org/t/p/w500/66ieZHIIOkeQAjAi4ekFpcCLozA.jpg" },
     { titulo: "Black Hawk Down", categoria: "orlando-bloom", subtipo: "2000", tipo: "Película", fichaTecnicaId: "black-hawk-down-2001", poster: "https://image.tmdb.org/t/p/w500/7fU5dSqKRL4XHeEUz62rCKBfYok.jpg" },
     { titulo: "The Lord of the Rings: The Fellowship of the Ring", categoria: "orlando-bloom", subtipo: "2000", tipo: "Película", fichaTecnicaId: "lotr-fellowship-of-the-ring-2001", poster: "https://image.tmdb.org/t/p/w500/zBp7asKSnwi65rjIRWrWDltJ7cI.jpg" },
@@ -18208,6 +18236,18 @@ if (btnVolverFichaHawkeyeSerie) {
     }
 });
 
+["greetings-1968", "the-wedding-party-1969", "sams-song-1969", "bloody-mama-1970", "hi-mom-1970", "jennifer-on-my-mind-1971", "born-to-win-1971", "the-gang-that-couldnt-shoot-straight-1971", "bang-the-drum-slowly-1973", "mean-streets-1973", "the-godfather-part-ii-1974", "taxi-driver-1976", "1900-1977", "the-last-tycoon-1976", "new-york-new-york-1977", "the-deer-hunter-1978", "raging-bull-1980", "true-confessions-1981", "the-king-of-comedy-1983", "once-upon-a-time-in-america-1984", "falling-in-love-1984", "brazil-1985", "the-mission-1986", "angel-heart-1987", "the-untouchables-1987", "midnight-run-1988", "jacknife-1989", "were-no-angels-1989"].forEach(id => {
+    const btn = document.getElementById('btn-volver-ficha-' + id);
+    if (btn) {
+        btn.addEventListener('click', () => {
+            const seccionFicha = document.getElementById('seccion-ficha-' + id);
+            const idOrigen = seccionFicha ? seccionFicha.dataset.origen : '';
+            const seccionOrigen = idOrigen ? document.getElementById(idOrigen) : null;
+            cambiarSeccion(seccionOrigen || document.getElementById('seccion-robert-de-niro'));
+        });
+    }
+});
+
 ["wilde-1997", "lotr-fellowship-of-the-ring-2001", "lotr-two-towers-2002", "ned-kelly-2003", "lotr-return-of-the-king-2003", "the-calcium-kid-2004", "troy-2004", "haven-2004", "kingdom-of-heaven-2005", "elizabethtown-2005", "love-and-other-disasters-2006", "new-york-i-love-you-2009", "sympathy-for-delicious-2010", "main-street-2010", "the-good-doctor-2011", "the-three-musketeers-2011", "zulu-2013", "hobbit-desolation-of-smaug-2013", "hobbit-battle-of-five-armies-2014", "digging-for-fire-2015", "unlocked-2017", "smart-chase-2017", "tour-de-pharmacy-2017", "carnival-row-serie", "the-outpost-2020", "romans-2017", "needle-in-a-timestack-2021", "the-prince-2021-serie", "gran-turismo-2023", "red-right-hand-2024", "peppas-cinema-party-2024", "the-cut-2025", "deep-cover-2025", "bucking-fastard-2026"].forEach(id => {
     const btn = document.getElementById('btn-volver-ficha-' + id);
     if (btn) {
@@ -18315,6 +18355,34 @@ const FICHAS_TECNICAS_TITULOS = {
     "ronin-1998": "Ronin",
     "analyze-this-1999": "Analyze This",
     "flawless-1999": "Flawless",
+    "greetings-1968": "Greetings",
+    "the-wedding-party-1969": "The Wedding Party",
+    "sams-song-1969": "Sam's Song",
+    "bloody-mama-1970": "Bloody Mama",
+    "hi-mom-1970": "Hi, Mom!",
+    "jennifer-on-my-mind-1971": "Jennifer on My Mind",
+    "born-to-win-1971": "Born to Win",
+    "the-gang-that-couldnt-shoot-straight-1971": "The Gang That Couldn't Shoot Straight",
+    "bang-the-drum-slowly-1973": "Bang the Drum Slowly",
+    "mean-streets-1973": "Mean Streets",
+    "the-godfather-part-ii-1974": "The Godfather Part II",
+    "taxi-driver-1976": "Taxi Driver",
+    "1900-1977": "1900",
+    "the-last-tycoon-1976": "The Last Tycoon",
+    "new-york-new-york-1977": "New York, New York",
+    "the-deer-hunter-1978": "The Deer Hunter",
+    "raging-bull-1980": "Raging Bull",
+    "true-confessions-1981": "True Confessions",
+    "the-king-of-comedy-1983": "The King of Comedy",
+    "once-upon-a-time-in-america-1984": "Once Upon a Time in America",
+    "falling-in-love-1984": "Falling in Love",
+    "brazil-1985": "Brazil",
+    "the-mission-1986": "The Mission",
+    "angel-heart-1987": "Angel Heart",
+    "the-untouchables-1987": "The Untouchables",
+    "midnight-run-1988": "Midnight Run",
+    "jacknife-1989": "Jacknife",
+    "were-no-angels-1989": "We're No Angels",
     "wilde-1997": "Wilde",
     "lotr-fellowship-of-the-ring-2001": "The Lord of the Rings: The Fellowship of the Ring",
     "lotr-two-towers-2002": "The Lord of the Rings: The Two Towers",
@@ -19559,6 +19627,286 @@ function inyectarReparto(seccionFichaId, elenco, director) {
 }
 
 const REPARTO_PELICULAS = {
+    "greetings-1968": {
+        director: "Brian De Palma",
+        elenco: [
+            { actor: "Jonathan Warden", personaje: "Paul Shaw" },
+            { actor: "Robert De Niro", personaje: "Jon Rubin" },
+            { actor: "Gerrit Graham", personaje: "Lloyd Clay" },
+            { actor: "Megan McCormick", personaje: "Marina" }
+        ]
+    },
+    "the-wedding-party-1969": {
+        director: "Brian De Palma, Wilford Leach, Cynthia Munroe",
+        elenco: [
+            { actor: "Charles Pfluger", personaje: "Charlie" },
+            { actor: "Jill Clayburgh", personaje: "Josephine" },
+            { actor: "William Finley", personaje: "Alistair" },
+            { actor: "Robert De Niro", personaje: "Cecil" },
+            { actor: "Valda Setterfield", personaje: "Sra. Fish" }
+        ]
+    },
+    "sams-song-1969": {
+        director: "Jordan Leondopoulos",
+        elenco: [
+            { actor: "Robert De Niro", personaje: "Sam Nicoletti" },
+            { actor: "Jarred Mickey", personaje: "Andrew Moore" },
+            { actor: "Jennifer Warren", personaje: "Erica Moore" },
+            { actor: "Terrayne Crawford", personaje: "Carole Moore" }
+        ]
+    },
+    "bloody-mama-1970": {
+        director: "Roger Corman",
+        elenco: [
+            { actor: "Shelley Winters", personaje: "Kate «Ma» Barker" },
+            { actor: "Pat Hingle", personaje: "Sam Pendlebury" },
+            { actor: "Don Stroud", personaje: "Herman Barker" },
+            { actor: "Bruce Dern", personaje: "Kevin Dirkman" },
+            { actor: "Robert De Niro", personaje: "Lloyd Barker" }
+        ]
+    },
+    "hi-mom-1970": {
+        director: "Brian De Palma",
+        elenco: [
+            { actor: "Robert De Niro", personaje: "Jon Rubin" },
+            { actor: "Jennifer Salt", personaje: "Judy Bishop" },
+            { actor: "Allen Garfield", personaje: "Joe Banner" },
+            { actor: "Charles Durning", personaje: "Encargado" },
+            { actor: "Lara Parker", personaje: "Jeannie" }
+        ]
+    },
+    "jennifer-on-my-mind-1971": {
+        director: "Noel Black",
+        elenco: [
+            { actor: "Michael Brandon", personaje: "Marcus" },
+            { actor: "Tippy Walker", personaje: "Jennifer" },
+            { actor: "Steve Vinovich", personaje: "Sigmund" },
+            { actor: "Lou Gilbert", personaje: "Max Rottner" },
+            { actor: "Robert De Niro", personaje: "Mardigian" }
+        ]
+    },
+    "born-to-win-1971": {
+        director: "Ivan Passer",
+        elenco: [
+            { actor: "George Segal", personaje: "J" },
+            { actor: "Karen Black", personaje: "Parm" },
+            { actor: "Paula Prentiss", personaje: "Veronica" },
+            { actor: "Héctor Elizondo", personaje: "Vivian" },
+            { actor: "Robert De Niro", personaje: "Danny" }
+        ]
+    },
+    "the-gang-that-couldnt-shoot-straight-1971": {
+        director: "James Goldstone",
+        elenco: [
+            { actor: "Jerry Orbach", personaje: "Kid Sally" },
+            { actor: "Leigh Taylor-Young", personaje: "Angela" },
+            { actor: "Jo Van Fleet", personaje: "Big Momma" },
+            { actor: "Lionel Stander", personaje: "Baccala" },
+            { actor: "Robert De Niro", personaje: "Mario" }
+        ]
+    },
+    "bang-the-drum-slowly-1973": {
+        director: "John D. Hancock",
+        elenco: [
+            { actor: "Michael Moriarty", personaje: "Henry Wiggen" },
+            { actor: "Robert De Niro", personaje: "Bruce Pearson" },
+            { actor: "Vincent Gardenia", personaje: "Dutch Schnell" },
+            { actor: "Phil Foster", personaje: "Joe" },
+            { actor: "Ann Wedgeworth", personaje: "Katie" }
+        ]
+    },
+    "mean-streets-1973": {
+        director: "Martin Scorsese",
+        elenco: [
+            { actor: "Harvey Keitel", personaje: "Charlie" },
+            { actor: "Robert De Niro", personaje: "Johnny Boy" },
+            { actor: "David Proval", personaje: "Tony" },
+            { actor: "Amy Robinson", personaje: "Teresa" },
+            { actor: "Richard Romanus", personaje: "Michael" }
+        ]
+    },
+    "the-godfather-part-ii-1974": {
+        director: "Francis Ford Coppola",
+        elenco: [
+            { actor: "Al Pacino", personaje: "Michael Corleone" },
+            { actor: "Robert De Niro", personaje: "Joven Vito Corleone" },
+            { actor: "Robert Duvall", personaje: "Tom Hagen" },
+            { actor: "Diane Keaton", personaje: "Kay" },
+            { actor: "John Cazale", personaje: "Fredo" },
+            { actor: "Talia Shire", personaje: "Connie" }
+        ]
+    },
+    "taxi-driver-1976": {
+        director: "Martin Scorsese",
+        elenco: [
+            { actor: "Robert De Niro", personaje: "Travis Bickle" },
+            { actor: "Jodie Foster", personaje: "Iris" },
+            { actor: "Cybill Shepherd", personaje: "Betsy" },
+            { actor: "Harvey Keitel", personaje: "Sport" },
+            { actor: "Peter Boyle", personaje: "Wizard" }
+        ]
+    },
+    "1900-1977": {
+        director: "Bernardo Bertolucci",
+        elenco: [
+            { actor: "Robert De Niro", personaje: "Alfredo Berlinghieri" },
+            { actor: "Gérard Depardieu", personaje: "Olmo Dalcò" },
+            { actor: "Dominique Sanda", personaje: "Ada" },
+            { actor: "Stefania Sandrelli", personaje: "Anita" },
+            { actor: "Donald Sutherland", personaje: "Attila" },
+            { actor: "Burt Lancaster", personaje: "Abuelo Alfredo" }
+        ]
+    },
+    "the-last-tycoon-1976": {
+        director: "Elia Kazan",
+        elenco: [
+            { actor: "Robert De Niro", personaje: "Monroe Stahr" },
+            { actor: "Tony Curtis", personaje: "Rodriguez" },
+            { actor: "Robert Mitchum", personaje: "Pat Brady" },
+            { actor: "Jeanne Moreau", personaje: "Didi" },
+            { actor: "Jack Nicholson", personaje: "Brimmer" }
+        ]
+    },
+    "new-york-new-york-1977": {
+        director: "Martin Scorsese",
+        elenco: [
+            { actor: "Liza Minnelli", personaje: "Francine Evans" },
+            { actor: "Robert De Niro", personaje: "Jimmy Doyle" },
+            { actor: "Lionel Stander", personaje: "Tony Harwell" },
+            { actor: "Barry Primus", personaje: "Paul Wilson" },
+            { actor: "Mary Kay Place", personaje: "Bernice" }
+        ]
+    },
+    "the-deer-hunter-1978": {
+        director: "Michael Cimino",
+        elenco: [
+            { actor: "Robert De Niro", personaje: "Michael" },
+            { actor: "Christopher Walken", personaje: "Nick" },
+            { actor: "John Savage", personaje: "Steven" },
+            { actor: "John Cazale", personaje: "Stan" },
+            { actor: "Meryl Streep", personaje: "Linda" },
+            { actor: "George Dzundza", personaje: "John" }
+        ]
+    },
+    "raging-bull-1980": {
+        director: "Martin Scorsese",
+        elenco: [
+            { actor: "Robert De Niro", personaje: "Jake LaMotta" },
+            { actor: "Cathy Moriarty", personaje: "Vickie" },
+            { actor: "Joe Pesci", personaje: "Joey" },
+            { actor: "Frank Vincent", personaje: "Salvy" },
+            { actor: "Nicholas Colasanto", personaje: "Tommy Como" }
+        ]
+    },
+    "true-confessions-1981": {
+        director: "Ulu Grosbard",
+        elenco: [
+            { actor: "Robert De Niro", personaje: "Des Spellacy" },
+            { actor: "Robert Duvall", personaje: "Tom Spellacy" },
+            { actor: "Charles Durning", personaje: "Jack Amsterdam" },
+            { actor: "Ed Flanders", personaje: "Dan Campion" },
+            { actor: "Cyril Cusack", personaje: "Cardenal Danaher" }
+        ]
+    },
+    "the-king-of-comedy-1983": {
+        director: "Martin Scorsese",
+        elenco: [
+            { actor: "Robert De Niro", personaje: "Rupert Pupkin" },
+            { actor: "Jerry Lewis", personaje: "Jerry Langford" },
+            { actor: "Diahnne Abbott", personaje: "Rita" },
+            { actor: "Sandra Bernhard", personaje: "Masha" },
+            { actor: "Shelley Hack", personaje: "Cathy" }
+        ]
+    },
+    "once-upon-a-time-in-america-1984": {
+        director: "Sergio Leone",
+        elenco: [
+            { actor: "Robert De Niro", personaje: "Noodles" },
+            { actor: "James Woods", personaje: "Max" },
+            { actor: "Elizabeth McGovern", personaje: "Deborah" },
+            { actor: "Joe Pesci", personaje: "Frankie" },
+            { actor: "Burt Young", personaje: "Joe" },
+            { actor: "Tuesday Weld", personaje: "Carol" }
+        ]
+    },
+    "falling-in-love-1984": {
+        director: "Ulu Grosbard",
+        elenco: [
+            { actor: "Robert De Niro", personaje: "Frank Raftis" },
+            { actor: "Meryl Streep", personaje: "Molly Gilmore" },
+            { actor: "Harvey Keitel", personaje: "Ed Lasky" },
+            { actor: "Jane Kaczmarek", personaje: "Ann" },
+            { actor: "David Clennon", personaje: "Brian" }
+        ]
+    },
+    "brazil-1985": {
+        director: "Terry Gilliam",
+        elenco: [
+            { actor: "Jonathan Pryce", personaje: "Sam Lowry" },
+            { actor: "Robert De Niro", personaje: "Harry Tuttle" },
+            { actor: "Katherine Helmond", personaje: "Ida Lowry" },
+            { actor: "Ian Holm", personaje: "Kurtzmann" },
+            { actor: "Michael Palin", personaje: "Jack Lint" }
+        ]
+    },
+    "the-mission-1986": {
+        director: "Roland Joffé",
+        elenco: [
+            { actor: "Robert De Niro", personaje: "Rodrigo Mendoza" },
+            { actor: "Jeremy Irons", personaje: "Padre Gabriel" },
+            { actor: "Ray McAnally", personaje: "Altamirano" },
+            { actor: "Aidan Quinn", personaje: "Felipe" },
+            { actor: "Liam Neeson", personaje: "Fielding" }
+        ]
+    },
+    "angel-heart-1987": {
+        director: "Alan Parker",
+        elenco: [
+            { actor: "Mickey Rourke", personaje: "Harry Angel" },
+            { actor: "Robert De Niro", personaje: "Louis Cyphre" },
+            { actor: "Lisa Bonet", personaje: "Epiphany" },
+            { actor: "Charlotte Rampling", personaje: "Margaret" }
+        ]
+    },
+    "the-untouchables-1987": {
+        director: "Brian De Palma",
+        elenco: [
+            { actor: "Kevin Costner", personaje: "Eliot Ness" },
+            { actor: "Sean Connery", personaje: "Jim Malone" },
+            { actor: "Robert De Niro", personaje: "Al Capone" },
+            { actor: "Charles Martin Smith", personaje: "Oscar Wallace" },
+            { actor: "Andy García", personaje: "George Stone" }
+        ]
+    },
+    "midnight-run-1988": {
+        director: "Martin Brest",
+        elenco: [
+            { actor: "Robert De Niro", personaje: "Jack Walsh" },
+            { actor: "Charles Grodin", personaje: "Jonathan Mardukas" },
+            { actor: "Yaphet Kotto", personaje: "Alonzo Mosely" },
+            { actor: "John Ashton", personaje: "Marvin" },
+            { actor: "Dennis Farina", personaje: "Jimmy Serrano" }
+        ]
+    },
+    "jacknife-1989": {
+        director: "David Jones",
+        elenco: [
+            { actor: "Robert De Niro", personaje: "Joseph «Jacknife» Megessey" },
+            { actor: "Ed Harris", personaje: "David" },
+            { actor: "Kathy Baker", personaje: "Martha" },
+            { actor: "Charles S. Dutton", personaje: "Jake" }
+        ]
+    },
+    "were-no-angels-1989": {
+        director: "Neil Jordan",
+        elenco: [
+            { actor: "Robert De Niro", personaje: "Ned" },
+            { actor: "Sean Penn", personaje: "Jim" },
+            { actor: "Demi Moore", personaje: "Molly" },
+            { actor: "Hoyt Axton", personaje: "Padre Levesque" },
+            { actor: "Bruno Kirby", personaje: "Ayudante" }
+        ]
+    },
     "stanley-and-iris-1990": {
         director: "Martin Ritt",
         elenco: [
