@@ -1227,7 +1227,7 @@ const listaMedia = [
     { titulo: "The Courier", categoria: "benedict-cumberbatch", subtipo: "2020", tipo: "Película", poster: "https://image.tmdb.org/t/p/original/zFIjKtZrzhmc7HecdFXXjsLR2Ig.jpg" },
     { titulo: "The Mauritanian", categoria: "benedict-cumberbatch", subtipo: "2020", tipo: "Película", poster: "https://m.media-amazon.com/images/M/MV5BZjkwODkwNTEtZGZlZC00Y2FkLThmMTQtYTI1NGI1OGUwNWUxXkEyXkFqcGc@.V1_FMjpg_UX1000.jpg" },
     { titulo: "The Power of the Dog", categoria: "benedict-cumberbatch", subtipo: "2020", tipo: "Película", poster: "https://m.media-amazon.com/images/M/MV5BNzgyMzA2NDEtZWUxNy00MDNmLTllMDYtNzZmNTU5ZWVmMzhlXkEyXkFqcGc@.V1_FMjpg_UX1000.jpg" },
-    { titulo: "The Electrical Life of Louis Wain", categoria: "benedict-cumberbatch", subtipo: "2020", tipo: "Película", poster: "https://m.media-amazon.com/images/M/MV5BNDk2NmJiN2ItMGI3Yi00OGE5LThiMWEtYzU3MjE0ZmU1M2M2XkEyXkFqcGc@.V1.jpg" },
+    { titulo: "The Electrical Life of Louis Wain", categoria: "benedict-cumberbatch", subtipo: "2020", tipo: "Película", fichaTecnicaId: "the-electrical-life-of-louis-wain-2021", poster: "https://m.media-amazon.com/images/M/MV5BNDk2NmJiN2ItMGI3Yi00OGE5LThiMWEtYzU3MjE0ZmU1M2M2XkEyXkFqcGc@.V1.jpg" },
     { titulo: "Spider-Man: No Way Home", categoria: "benedict-cumberbatch", subtipo: "2020", tipo: "Película", fichaTecnicaId: "spider-man-no-way-home", poster: "https://www.cinemascomics.com/wp-content/uploads/2022/01/poster-Spider-man-no-way-home.jpg" },
     { titulo: "Doctor Strange in the Multiverse of Madness", categoria: "benedict-cumberbatch", subtipo: "2020", tipo: "Película", fichaTecnicaId: "doctor-strange-multiverse-of-madness", poster: "https://www.impawards.com/2022/posters/doctor_strange_in_the_multiverse_of_madness.jpg" },
     { titulo: "The Book of Clarence", categoria: "benedict-cumberbatch", subtipo: "2020", tipo: "Película", poster: "https://www.sonypictures.ca/sites/canada/files/2024-02/DP_8866065_BOOKOFCLARENCE%2CTHE_2000x3000LSR_HEKeyArt_1333x2000_thumbnail-min.jpg" },
@@ -1821,6 +1821,74 @@ const listaMedia = [
     { titulo: "Song Sung Blue", categoria: "hugh-jackman", subtipo: "2020", tipo: "Película", fichaTecnicaId: "song-sung-blue-2025", poster: "https://image.tmdb.org/t/p/w500/gSo3BSNekItv09kByM4VZzhT8pZ.jpg" },
     { titulo: "The Sheep Detectives", categoria: "hugh-jackman", subtipo: "2020", tipo: "Película", fichaTecnicaId: "the-sheep-detectives-2026", poster: "https://image.tmdb.org/t/p/w500/rUekRIu5QWubMr8GGLCvfJ8tSVb.jpg" },
     { titulo: "The Death of Robin Hood", categoria: "hugh-jackman", subtipo: "2020", tipo: "Película", fichaTecnicaId: "the-death-of-robin-hood-2026", poster: "https://image.tmdb.org/t/p/w500/uDxlvgooSHFRZMPll1dLl15WUXp.jpg" },
+    { titulo: "Bruiser", categoria: "olivia-colman", subtipo: "2000", tipo: "Serie", fichaTecnicaId: "bruiser-serie", poster: "https://image.tmdb.org/t/p/w500/jAwRIetuGHGsy2eluOkogovxKX0.jpg" },
+    { titulo: "The Mitchell and Webb Situation", categoria: "olivia-colman", subtipo: "2000", tipo: "Serie", fichaTecnicaId: "the-mitchell-and-webb-situation-serie", poster: "https://image.tmdb.org/t/p/w500/fmcVVNw6duQhegHb4tv0BSh6Ndp.jpg" },
+    { titulo: "Look Around You", categoria: "olivia-colman", subtipo: "2000", tipo: "Serie", fichaTecnicaId: "look-around-you-serie", poster: "https://image.tmdb.org/t/p/w500/vQ8AYbYF8VmVaDZMu924SjbTgPe.jpg" },
+    { titulo: "Peep Show", categoria: "olivia-colman", subtipo: "2000", tipo: "Serie", fichaTecnicaId: "peep-show-serie", poster: "https://image.tmdb.org/t/p/w500/5YGRrqBWMS59fldDMbJMg4a5xMo.jpg" },
+    { titulo: "Green Wing", categoria: "olivia-colman", subtipo: "2000", tipo: "Serie", fichaTecnicaId: "green-wing-serie", poster: "https://image.tmdb.org/t/p/w500/tOBwRZBuOkqeKVkswSXQr1LxnCZ.jpg" },
+    { titulo: "That Mitchell and Webb Look", categoria: "olivia-colman", subtipo: "2000", tipo: "Serie", fichaTecnicaId: "that-mitchell-and-webb-look-serie", poster: "https://image.tmdb.org/t/p/w500/7TqlyrCZ5Pk2oQyj2QKI5slcsyQ.jpg" },
+    { titulo: "Confetti", categoria: "olivia-colman", subtipo: "2000", tipo: "Película", fichaTecnicaId: "confetti-2006", poster: "https://image.tmdb.org/t/p/w500/cGDnpFYjSfiCwSVogP8vl7i6rX1.jpg" },
+    { titulo: "The Time of Your Life", categoria: "olivia-colman", subtipo: "2000", tipo: "Serie", fichaTecnicaId: "the-time-of-your-life-2007-serie", poster: "https://image.tmdb.org/t/p/w500/uCQFtICCVYK8RIsbVDsVvG9guzM.jpg" },
+    { titulo: "Grow Your Own", categoria: "olivia-colman", subtipo: "2000", tipo: "Película", fichaTecnicaId: "grow-your-own-2007", poster: "https://image.tmdb.org/t/p/w500/mgByXxbPvj6B5lWxRYBp9HzSn3P.jpg" },
+    { titulo: "Hot Fuzz", categoria: "olivia-colman", subtipo: "2000", tipo: "Película", fichaTecnicaId: "hot-fuzz-2007", poster: "https://image.tmdb.org/t/p/w500/zPib4ukTSdXvHP9pxGkFCe34f3y.jpg" },
+    { titulo: "Consuming Passion", categoria: "olivia-colman", subtipo: "2000", tipo: "Película", fichaTecnicaId: "consuming-passion-2008", poster: "https://image.tmdb.org/t/p/w500/fpYE0tg7dVT3PmvKM57bsjyw80f.jpg" },
+    { titulo: "Beautiful People", categoria: "olivia-colman", subtipo: "2000", tipo: "Serie", fichaTecnicaId: "beautiful-people-2008-serie", poster: "https://image.tmdb.org/t/p/w500/yk4ShFhY0ZDhPfIhRvFivmc5Sw6.jpg" },
+    { titulo: "Hancock & Joan", categoria: "olivia-colman", subtipo: "2000", tipo: "Película", fichaTecnicaId: "hancock-and-joan-2008", poster: "https://image.tmdb.org/t/p/w500/zyK7xbbNJsx2TxXWqEXTNRcWe2I.jpg" },
+    { titulo: "I Could Never Be Your Woman", categoria: "olivia-colman", subtipo: "2000", tipo: "Película", fichaTecnicaId: "i-could-never-be-your-woman-2007", poster: "https://image.tmdb.org/t/p/w500/kL5krXuuIqIxoMRJ96KWMZbhvPU.jpg" },
+    { titulo: "Le Donk & Scor-zay-zee", categoria: "olivia-colman", subtipo: "2000", tipo: "Película", fichaTecnicaId: "le-donk-and-scor-zay-zee-2009", poster: "https://image.tmdb.org/t/p/w500/fUrQEbGcxGMR2aMdA2PNGJKzRFM.jpg" },
+    { titulo: "Rev.", categoria: "olivia-colman", subtipo: "2010", tipo: "Serie", fichaTecnicaId: "rev-serie", poster: "https://image.tmdb.org/t/p/w500/rapm6NKOuFPhP7O5CgsCA9rt7MB.jpg" },
+    { titulo: "Tyrannosaur", categoria: "olivia-colman", subtipo: "2010", tipo: "Película", fichaTecnicaId: "tyrannosaur-2011", poster: "https://image.tmdb.org/t/p/w500/p6PJGuO6K94YylUcAsTTn7Q4cQn.jpg" },
+    { titulo: "Exile", categoria: "olivia-colman", subtipo: "2010", tipo: "Serie", fichaTecnicaId: "exile-2011-serie", poster: "https://image.tmdb.org/t/p/w500/c8wwPUIFw9853z9ioHb53hZyIUH.jpg" },
+    { titulo: "Twenty Twelve", categoria: "olivia-colman", subtipo: "2010", tipo: "Serie", fichaTecnicaId: "twenty-twelve-serie", poster: "https://image.tmdb.org/t/p/w500/5O9uEXosgtvNmZyOYYh0DCdiHGY.jpg" },
+    { titulo: "Hyde Park on Hudson", categoria: "olivia-colman", subtipo: "2010", tipo: "Película", fichaTecnicaId: "hyde-park-on-hudson-2012", poster: "https://image.tmdb.org/t/p/w500/lRz9B99TQZf97fljjX0etWXDfyk.jpg" },
+    { titulo: "The Iron Lady", categoria: "olivia-colman", subtipo: "2010", tipo: "Película", fichaTecnicaId: "the-iron-lady-2011", poster: "https://image.tmdb.org/t/p/w500/iVzpTZK0TV9Iep1n323e6ok36xs.jpg" },
+    { titulo: "The Thirteenth Tale", categoria: "olivia-colman", subtipo: "2010", tipo: "Película", fichaTecnicaId: "the-thirteenth-tale-2013", poster: "https://image.tmdb.org/t/p/w500/o3lWdFzIPFaNkwCDszhmmJ4d8LE.jpg" },
+    { titulo: "Run", categoria: "olivia-colman", subtipo: "2010", tipo: "Serie", fichaTecnicaId: "run-2013-serie", poster: "https://image.tmdb.org/t/p/w500/gjXcUJsLfHzpLahLbGuulwMIheD.jpg" },
+    { titulo: "The Suspicions of Mr Whicher: The Murder in Angel Lane", categoria: "olivia-colman", subtipo: "2010", tipo: "Película", fichaTecnicaId: "the-murder-in-angel-lane-2013", poster: "https://image.tmdb.org/t/p/w500/4zms3t418eHGyFeGtFDe2i9ziQk.jpg" },
+    { titulo: "Broadchurch", categoria: "olivia-colman", subtipo: "2010", tipo: "Serie", fichaTecnicaId: "broadchurch-serie", poster: "https://image.tmdb.org/t/p/w500/f5gQRyTZ3v4asugU2F5HXE2FIDg.jpg" },
+    { titulo: "I Give It a Year", categoria: "olivia-colman", subtipo: "2010", tipo: "Película", fichaTecnicaId: "i-give-it-a-year-2013", poster: "https://image.tmdb.org/t/p/w500/hCSqxrM5Sw6AhDIRfxQ4BenPd9y.jpg" },
+    { titulo: "Thomas & Friends: Tale of the Brave", categoria: "olivia-colman", subtipo: "2010", tipo: "Película", fichaTecnicaId: "thomas-tale-of-the-brave-2014", poster: "https://image.tmdb.org/t/p/w500/xhW1VJxiukRE1N8RVBCZMKBeo2.jpg" },
+    { titulo: "Pudsey the Dog: The Movie", categoria: "olivia-colman", subtipo: "2010", tipo: "Película", fichaTecnicaId: "pudsey-the-dog-the-movie-2014", poster: "https://image.tmdb.org/t/p/w500/xb7XP9GzZEZM3MlsUUh8aLNRdBg.jpg" },
+    { titulo: "Mr. Sloane", categoria: "olivia-colman", subtipo: "2010", tipo: "Serie", fichaTecnicaId: "mr-sloane-serie", poster: "https://image.tmdb.org/t/p/w500/qL7dx4TiIsbrT8AQIk4eTSc6t8f.jpg" },
+    { titulo: "Locke", categoria: "olivia-colman", subtipo: "2010", tipo: "Película", fichaTecnicaId: "locke-2013", poster: "https://image.tmdb.org/t/p/w500/tTREq5tTyYwmSLDRMhybJ82zXcX.jpg" },
+    { titulo: "Cuban Fury", categoria: "olivia-colman", subtipo: "2010", tipo: "Película", fichaTecnicaId: "cuban-fury-2014", poster: "https://image.tmdb.org/t/p/w500/xuRAyIUJmgXwI1ba06AxYBAQMTc.jpg" },
+    { titulo: "The 7.39", categoria: "olivia-colman", subtipo: "2010", tipo: "Serie", fichaTecnicaId: "the-7-39-serie", poster: "https://image.tmdb.org/t/p/w500/gUwU7MnvzVCXLE9COfHTSasQFYW.jpg" },
+    { titulo: "London Road", categoria: "olivia-colman", subtipo: "2010", tipo: "Película", fichaTecnicaId: "london-road-2015", poster: "https://image.tmdb.org/t/p/w500/8t4KNPc7SOecTWHf6IkKhQWYxgt.jpg" },
+    { titulo: "Thomas & Friends: Sodor's Legend of the Lost Treasure", categoria: "olivia-colman", subtipo: "2010", tipo: "Película", fichaTecnicaId: "thomas-sodors-legend-2015", poster: "https://image.tmdb.org/t/p/w500/3vx2PGFoSiltUfUrtHEeBBvYaof.jpg" },
+    { titulo: "Fleabag", categoria: "olivia-colman", subtipo: "2010", tipo: "Serie", fichaTecnicaId: "fleabag-serie", poster: "https://image.tmdb.org/t/p/w500/sKmgdmEh3FWCzYK61DNWOtsSJ0t.jpg" },
+    { titulo: "Flowers", categoria: "olivia-colman", subtipo: "2010", tipo: "Serie", fichaTecnicaId: "flowers-serie", poster: "https://image.tmdb.org/t/p/w500/7w6t1Rj49awAOfdepo1nkCw3xGC.jpg" },
+    { titulo: "The Night Manager", categoria: "olivia-colman", subtipo: "2010", tipo: "Serie", fichaTecnicaId: "the-night-manager-serie", poster: "https://image.tmdb.org/t/p/w500/f99GnEDXsfF3sicqZzSqjzQutAB.jpg" },
+    { titulo: "The Lobster", categoria: "olivia-colman", subtipo: "2010", tipo: "Película", fichaTecnicaId: "the-lobster-2015", poster: "https://image.tmdb.org/t/p/w500/7Y9ILV1unpW9mLpGcqyGQU72LUy.jpg" },
+    { titulo: "Murder on the Orient Express", categoria: "olivia-colman", subtipo: "2010", tipo: "Película", fichaTecnicaId: "murder-on-the-orient-express-2017", poster: "https://image.tmdb.org/t/p/w500/iBlfxlw8qwtUS0R8YjIU7JtM6LM.jpg" },
+    { titulo: "Les Misérables", categoria: "olivia-colman", subtipo: "2010", tipo: "Serie", fichaTecnicaId: "les-miserables-2018-serie", poster: "https://image.tmdb.org/t/p/w500/vD5gUfFYEuYXwfOVJQjLIQTGs0s.jpg" },
+    { titulo: "Watership Down", categoria: "olivia-colman", subtipo: "2010", tipo: "Serie", fichaTecnicaId: "watership-down-2018-serie", poster: "https://image.tmdb.org/t/p/w500/apgCU29h7W6H88jM9yknuGWrNAw.jpg" },
+    { titulo: "The Favourite", categoria: "olivia-colman", subtipo: "2010", tipo: "Película", fichaTecnicaId: "the-favourite-2018", poster: "https://image.tmdb.org/t/p/w500/cwBq0onfmeilU5xgqNNjJAMPfpw.jpg" },
+    { titulo: "Them That Follow", categoria: "olivia-colman", subtipo: "2010", tipo: "Película", fichaTecnicaId: "them-that-follow-2019", poster: "https://image.tmdb.org/t/p/w500/y5pXzgds0pPOJevmunFkPFMaaGU.jpg" },
+    { titulo: "The Crown", categoria: "olivia-colman", subtipo: "2010", tipo: "Serie", fichaTecnicaId: "the-crown-serie", poster: "https://image.tmdb.org/t/p/w500/7IbBxgYjpOp0i6BT1GRhrQ5EHBt.jpg" },
+    { titulo: "Cinderella: A Comic Relief Pantomime for Christmas", categoria: "olivia-colman", subtipo: "2020", tipo: "Película", fichaTecnicaId: "cinderella-comic-relief-pantomime-2020", poster: "https://image.tmdb.org/t/p/w500/qel5WzjMbLKQKdKEzf9TtZYgtn2.jpg" },
+    { titulo: "Landscapers", categoria: "olivia-colman", subtipo: "2020", tipo: "Serie", fichaTecnicaId: "landscapers-serie", poster: "https://image.tmdb.org/t/p/w500/gdtEDSv1j6HXRHheQfUYCiJk7G5.jpg" },
+    { titulo: "Mothering Sunday", categoria: "olivia-colman", subtipo: "2020", tipo: "Película", fichaTecnicaId: "mothering-sunday-2021", poster: "https://image.tmdb.org/t/p/w500/g0PDdBBlKPpgzpzQamGDhnB7XLY.jpg" },
+    { titulo: "The Electrical Life of Louis Wain", categoria: "olivia-colman", subtipo: "2020", tipo: "Película", fichaTecnicaId: "the-electrical-life-of-louis-wain-2021", poster: "https://image.tmdb.org/t/p/w500/4RU7270VWAqTpaR4af4d40OmuJr.jpg" },
+    { titulo: "Ron's Gone Wrong", categoria: "olivia-colman", subtipo: "2020", tipo: "Película", fichaTecnicaId: "rons-gone-wrong-2021", poster: "https://image.tmdb.org/t/p/w500/plzgQAXIEHm4Y92ktxU6fedUc0x.jpg" },
+    { titulo: "The Mitchells vs. the Machines", categoria: "olivia-colman", subtipo: "2020", tipo: "Película", fichaTecnicaId: "the-mitchells-vs-the-machines-2021", poster: "https://image.tmdb.org/t/p/w500/kUaNyJ7kjTO9EYDF24e6JFhBVEV.jpg" },
+    { titulo: "The Father", categoria: "olivia-colman", subtipo: "2020", tipo: "Película", fichaTecnicaId: "the-father-2020", poster: "https://image.tmdb.org/t/p/w500/rXXgQUwdwTmOapIeoMojzU5cPng.jpg" },
+    { titulo: "The Lost Daughter", categoria: "olivia-colman", subtipo: "2020", tipo: "Película", fichaTecnicaId: "lost-daughter", poster: "https://m.media-amazon.com/images/M/MV5BOGQ2OTNiNzMtMjA5Ny00Zjg4LWE1NTMtZDJlMWEyMDhhYmU4XkEyXkFqcGc@._V1_.jpg" },
+    { titulo: "Empire of Light", categoria: "olivia-colman", subtipo: "2020", tipo: "Película", fichaTecnicaId: "empire-of-light-2022", poster: "https://image.tmdb.org/t/p/w500/8Ji1h0nZB1fmimAalfi97fnKfXg.jpg" },
+    { titulo: "Puss in Boots: The Last Wish", categoria: "olivia-colman", subtipo: "2020", tipo: "Película", fichaTecnicaId: "puss-in-boots-the-last-wish-2022", poster: "https://image.tmdb.org/t/p/w500/p7NM6yGnognK5FjYW6zLYVbqMCT.jpg" },
+    { titulo: "Scrooge: A Christmas Carol", categoria: "olivia-colman", subtipo: "2020", tipo: "Película", fichaTecnicaId: "scrooge-a-christmas-carol-2022", poster: "https://image.tmdb.org/t/p/w500/nOrnzHn9SCF6JTXfX02eSPyAAXL.jpg" },
+    { titulo: "Joyride", categoria: "olivia-colman", subtipo: "2020", tipo: "Película", fichaTecnicaId: "joyride-2022", poster: "https://image.tmdb.org/t/p/w500/yelFKSh86NtUJXGXU49T8YHKTAJ.jpg" },
+    { titulo: "Heartstopper", categoria: "olivia-colman", subtipo: "2020", tipo: "Serie", fichaTecnicaId: "heartstopper-serie", poster: "https://image.tmdb.org/t/p/w500/dQc0QbDiHjGmWxTfKtBgYtS4bj5.jpg" },
+    { titulo: "The Bear", categoria: "olivia-colman", subtipo: "2020", tipo: "Serie", fichaTecnicaId: "the-bear-serie", poster: "https://image.tmdb.org/t/p/w500/eal6vNtJS08WfHdv72OOpcjYsni.jpg" },
+    { titulo: "Great Expectations", categoria: "olivia-colman", subtipo: "2020", tipo: "Serie", fichaTecnicaId: "great-expectations-2023-serie", poster: "https://image.tmdb.org/t/p/w500/izd70v2VS8SxGvnKxDpb65Q5Bx8.jpg" },
+    { titulo: "Wonka", categoria: "olivia-colman", subtipo: "2020", tipo: "Película", fichaTecnicaId: "wonka-2023", poster: "https://purodiseno.lat/wp-content/uploads/2023/10/WONKA-POSTER-02.jpg" },
+    { titulo: "Secret Invasion", categoria: "olivia-colman", subtipo: "2020", tipo: "Serie", fichaTecnicaId: "secret-invasion-2023", poster: "https://image.tmdb.org/t/p/original/lRiWVbWHbtdufSboBKSpnUXTmkc.jpg" },
+    { titulo: "Wicked Little Letters", categoria: "olivia-colman", subtipo: "2020", tipo: "Película", fichaTecnicaId: "wicked-little-letters-2023", poster: "https://image.tmdb.org/t/p/w500/taNYwErLI7qgbGyhU8oRKlCpfMM.jpg" },
+    { titulo: "The Roses", categoria: "olivia-colman", subtipo: "2020", tipo: "Película", fichaTecnicaId: "the-roses-2025", poster: "https://image.tmdb.org/t/p/w500/98n5HnCJ5LnXKIMNP9SBfVNyxCE.jpg" },
+    { titulo: "Paddington in Peru", categoria: "olivia-colman", subtipo: "2020", tipo: "Película", fichaTecnicaId: "paddington-in-peru-2024", poster: "https://image.tmdb.org/t/p/w500/svDm8BuB9p0QZNvcirTmJj1XGtA.jpg" },
+    { titulo: "The Fox", categoria: "olivia-colman", subtipo: "2020", tipo: "Película", fichaTecnicaId: "the-fox-2026", poster: "https://image.tmdb.org/t/p/w500/u8YoIujguTIRojUl4Wuzw02RhqY.jpg" },
+    { titulo: "Jimpa", categoria: "olivia-colman", subtipo: "2020", tipo: "Película", fichaTecnicaId: "jimpa-2025", poster: "https://image.tmdb.org/t/p/w500/giSERsYBGUcfj9ctB0h9d5ympo8.jpg" },
+    { titulo: "Wicker", categoria: "olivia-colman", subtipo: "2020", tipo: "Película", fichaTecnicaId: "wicker-2026", poster: "https://image.tmdb.org/t/p/w500/1LLAI48AJwlWOd6IE6La0OXieBt.jpg" },
+    { titulo: "Pride and Prejudice", categoria: "olivia-colman", subtipo: "2020", tipo: "Serie", fichaTecnicaId: "pride-and-prejudice-2026-serie", poster: "https://image.tmdb.org/t/p/w500/bXXPLMqdWikH5KfdgKcClTssgzQ.jpg" },
     { titulo: "Pennyworth", categoria: "emma-corrin", subtipo: "2010", tipo: "Serie", fichaTecnicaId: "pennyworth", poster: "https://image.tmdb.org/t/p/w500/sF14a0UUhdLmDMv5vQ3QudoM31w.jpg" },
     { titulo: "Misbehaviour", categoria: "emma-corrin", subtipo: "2020", tipo: "Película", fichaTecnicaId: "misbehaviour-2020", poster: "https://image.tmdb.org/t/p/w500/1whMBmSZgT6lQTuUooB9fAgOvR9.jpg" },
     { titulo: "The Crown", categoria: "emma-corrin", subtipo: "2020", tipo: "Serie", fichaTecnicaId: "the-crown-serie", poster: "https://image.tmdb.org/t/p/w500/7IbBxgYjpOp0i6BT1GRhrQ5EHBt.jpg" },
@@ -5677,6 +5745,16 @@ const colecciones = [
         peliculas: []
     },
     {
+        id: "olivia-colman",
+        titulo: "Olivia Colman",
+        categoria: "actores",
+        poster: "https://image.tmdb.org/t/p/w500/rXXgQUwdwTmOapIeoMojzU5cPng.jpg",
+        esContenedor: true,
+        etiqueta: "Actriz",
+        progresoCategoria: "olivia-colman",
+        peliculas: []
+    },
+    {
         id: "emma-corrin",
         titulo: "Emma Corrin",
         categoria: "actores",
@@ -9402,6 +9480,7 @@ function abrirColeccion(colId) {
         'margaret-qualley': '.btn-filtro-qualley[data-tipo="2020"]',
         'emma-watson': '.btn-filtro-watson[data-tipo="2010"]',
         'hugh-jackman': '.btn-filtro-jackman[data-tipo="2020"]',
+        'olivia-colman': '.btn-filtro-colman[data-tipo="2020"]',
         'emma-corrin': '.btn-filtro-corrin[data-tipo="2020"]',
         'harrison-ford': '.btn-filtro-harrisonford[data-tipo="2020"]',
         'ewan-mcgregor': '.btn-filtro-mcgregor[data-tipo="2020"]',
@@ -9675,6 +9754,7 @@ function renderizarContenido() {
         "margaret-qualley": "seccion-margaret-qualley",
         "emma-watson": "seccion-emma-watson",
         "hugh-jackman": "seccion-hugh-jackman",
+        "olivia-colman": "seccion-olivia-colman",
         "emma-corrin": "seccion-emma-corrin",
         "harrison-ford": "seccion-harrison-ford",
         "ewan-mcgregor": "seccion-ewan-mcgregor",
@@ -11040,6 +11120,10 @@ botonesFiltroBiblioteca.forEach(boton => {
 // idFicha -> títulos alternativos separados por "|". Para sumar uno nuevo, agregá una línea.
 // ==========================================
 const TITULOS_ES_BUSQUEDA = {
+    "the-father-2020": "El padre",
+    "the-iron-lady-2011": "La dama de hierro",
+    "murder-on-the-orient-express-2017": "Asesinato en el Expreso de Oriente",
+    "puss-in-boots-the-last-wish-2022": "El Gato con Botas: El último deseo",
     "my-policeman-2022": "Mi policía",
     "lady-chatterleys-lover-2022": "El amante de Lady Chatterley",
     "a-murder-at-the-end-of-the-world-serie": "Asesinato en el fin del mundo",
@@ -12365,6 +12449,13 @@ if(btnVolverMargaretQualley) {
 const btnVolverHughJackman = document.getElementById('btn-volver-hugh-jackman');
 if(btnVolverHughJackman) {
     btnVolverHughJackman.addEventListener('click', () => {
+        cambiarSeccion(document.getElementById('seccion-actores'));
+    });
+}
+
+const btnVolverOliviaColman = document.getElementById('btn-volver-olivia-colman');
+if(btnVolverOliviaColman) {
+    btnVolverOliviaColman.addEventListener('click', () => {
         cambiarSeccion(document.getElementById('seccion-actores'));
     });
 }
@@ -16861,6 +16952,18 @@ if (btnVolverFichaHawkeyeSerie) {
     }
 });
 
+["the-fox-2026", "jimpa-2025", "wicker-2026", "the-roses-2025", "paddington-in-peru-2024", "wicked-little-letters-2023", "the-bear-serie", "great-expectations-2023-serie", "empire-of-light-2022", "puss-in-boots-the-last-wish-2022", "scrooge-a-christmas-carol-2022", "joyride-2022", "heartstopper-serie", "landscapers-serie", "mothering-sunday-2021", "the-electrical-life-of-louis-wain-2021", "rons-gone-wrong-2021", "the-mitchells-vs-the-machines-2021", "cinderella-comic-relief-pantomime-2020", "the-father-2020", "them-that-follow-2019", "les-miserables-2018-serie", "watership-down-2018-serie", "murder-on-the-orient-express-2017", "fleabag-serie", "flowers-serie", "the-night-manager-serie", "the-lobster-2015", "london-road-2015", "thomas-sodors-legend-2015", "thomas-tale-of-the-brave-2014", "pudsey-the-dog-the-movie-2014", "mr-sloane-serie", "locke-2013", "cuban-fury-2014", "the-7-39-serie", "the-thirteenth-tale-2013", "run-2013-serie", "the-murder-in-angel-lane-2013", "broadchurch-serie", "i-give-it-a-year-2013", "hyde-park-on-hudson-2012", "the-iron-lady-2011", "tyrannosaur-2011", "exile-2011-serie", "twenty-twelve-serie", "rev-serie", "le-donk-and-scor-zay-zee-2009", "consuming-passion-2008", "beautiful-people-2008-serie", "hancock-and-joan-2008", "the-time-of-your-life-2007-serie", "grow-your-own-2007", "i-could-never-be-your-woman-2007", "hot-fuzz-2007", "that-mitchell-and-webb-look-serie", "confetti-2006", "look-around-you-serie", "green-wing-serie", "peep-show-serie", "the-mitchell-and-webb-situation-serie", "bruiser-serie"].forEach(id => {
+    const btn = document.getElementById('btn-volver-ficha-' + id);
+    if (btn) {
+        btn.addEventListener('click', () => {
+            const seccionFicha = document.getElementById('seccion-ficha-' + id);
+            const idOrigen = seccionFicha ? seccionFicha.dataset.origen : '';
+            const seccionOrigen = idOrigen ? document.getElementById(idOrigen) : null;
+            cambiarSeccion(seccionOrigen || document.getElementById('seccion-olivia-colman'));
+        });
+    }
+});
+
 const btnVolverFichaLegoJurassicWorld = document.getElementById('btn-volver-ficha-lego-jurassic-world');
 
 
@@ -16872,6 +16975,68 @@ const btnVolverFichaLegoJurassicWorld = document.getElementById('btn-volver-fich
 // nueva, mientras el juego ya esté agregado a alguna colección.
 // ==========================================
 const FICHAS_TECNICAS_TITULOS = {
+    "the-fox-2026": "The Fox",
+    "jimpa-2025": "Jimpa",
+    "wicker-2026": "Wicker",
+    "the-roses-2025": "The Roses",
+    "paddington-in-peru-2024": "Paddington in Peru",
+    "wicked-little-letters-2023": "Wicked Little Letters",
+    "the-bear-serie": "The Bear",
+    "great-expectations-2023-serie": "Great Expectations",
+    "empire-of-light-2022": "Empire of Light",
+    "puss-in-boots-the-last-wish-2022": "Puss in Boots: The Last Wish",
+    "scrooge-a-christmas-carol-2022": "Scrooge: A Christmas Carol",
+    "joyride-2022": "Joyride",
+    "heartstopper-serie": "Heartstopper",
+    "landscapers-serie": "Landscapers",
+    "mothering-sunday-2021": "Mothering Sunday",
+    "the-electrical-life-of-louis-wain-2021": "The Electrical Life of Louis Wain",
+    "rons-gone-wrong-2021": "Ron's Gone Wrong",
+    "the-mitchells-vs-the-machines-2021": "The Mitchells vs. the Machines",
+    "cinderella-comic-relief-pantomime-2020": "Cinderella: A Comic Relief Pantomime for Christmas",
+    "the-father-2020": "The Father",
+    "them-that-follow-2019": "Them That Follow",
+    "les-miserables-2018-serie": "Les Misérables",
+    "watership-down-2018-serie": "Watership Down",
+    "murder-on-the-orient-express-2017": "Murder on the Orient Express",
+    "fleabag-serie": "Fleabag",
+    "flowers-serie": "Flowers",
+    "the-night-manager-serie": "The Night Manager",
+    "the-lobster-2015": "The Lobster",
+    "london-road-2015": "London Road",
+    "thomas-sodors-legend-2015": "Thomas & Friends: Sodor's Legend of the Lost Treasure",
+    "thomas-tale-of-the-brave-2014": "Thomas & Friends: Tale of the Brave",
+    "pudsey-the-dog-the-movie-2014": "Pudsey the Dog: The Movie",
+    "mr-sloane-serie": "Mr. Sloane",
+    "locke-2013": "Locke",
+    "cuban-fury-2014": "Cuban Fury",
+    "the-7-39-serie": "The 7.39",
+    "the-thirteenth-tale-2013": "The Thirteenth Tale",
+    "run-2013-serie": "Run",
+    "the-murder-in-angel-lane-2013": "The Suspicions of Mr Whicher: The Murder in Angel Lane",
+    "broadchurch-serie": "Broadchurch",
+    "i-give-it-a-year-2013": "I Give It a Year",
+    "hyde-park-on-hudson-2012": "Hyde Park on Hudson",
+    "the-iron-lady-2011": "The Iron Lady",
+    "tyrannosaur-2011": "Tyrannosaur",
+    "exile-2011-serie": "Exile",
+    "twenty-twelve-serie": "Twenty Twelve",
+    "rev-serie": "Rev.",
+    "le-donk-and-scor-zay-zee-2009": "Le Donk & Scor-zay-zee",
+    "consuming-passion-2008": "Consuming Passion",
+    "beautiful-people-2008-serie": "Beautiful People",
+    "hancock-and-joan-2008": "Hancock & Joan",
+    "the-time-of-your-life-2007-serie": "The Time of Your Life",
+    "grow-your-own-2007": "Grow Your Own",
+    "i-could-never-be-your-woman-2007": "I Could Never Be Your Woman",
+    "hot-fuzz-2007": "Hot Fuzz",
+    "that-mitchell-and-webb-look-serie": "That Mitchell and Webb Look",
+    "confetti-2006": "Confetti",
+    "look-around-you-serie": "Look Around You",
+    "green-wing-serie": "Green Wing",
+    "peep-show-serie": "Peep Show",
+    "the-mitchell-and-webb-situation-serie": "The Mitchell and Webb Situation",
+    "bruiser-serie": "Bruiser",
     "erskineville-kings-1999": "Erskineville Kings",
     "paperback-hero-1999": "Paperback Hero",
     "oklahoma-1999": "Oklahoma!",
@@ -17867,6 +18032,622 @@ function inyectarReparto(seccionFichaId, elenco, director) {
 }
 
 const REPARTO_PELICULAS = {
+    "the-fox-2026": {
+        director: "Dario Russo",
+        elenco: [
+            { actor: "Jai Courtney", personaje: "Nick" },
+            { actor: "Emily Browning", personaje: "Kori" },
+            { actor: "Olivia Colman", personaje: "Zorro (voz)" },
+            { actor: "Claudia Doumit", personaje: "Diana" },
+            { actor: "Damon Herriman", personaje: "Derek" },
+            { actor: "Sam Neill", personaje: "La urraca (voz)" }
+        ]
+    },
+    "jimpa-2025": {
+        director: "Sophie Hyde",
+        elenco: [
+            { actor: "Olivia Colman", personaje: "Hannah" },
+            { actor: "Aud Mason-Hyde", personaje: "Frances" },
+            { actor: "John Lithgow", personaje: "Jimpa" },
+            { actor: "Daniel Henshall", personaje: "Harry" },
+            { actor: "Kate Box", personaje: "Emily" }
+        ]
+    },
+    "wicker-2026": {
+        director: "Alex Huston Fischer, Eleanor Wilson",
+        elenco: [
+            { actor: "Olivia Colman", personaje: "La pescadora" },
+            { actor: "Alexander Skarsgård", personaje: "El marido de mimbre" },
+            { actor: "Peter Dinklage", personaje: "El cestero" },
+            { actor: "Elizabeth Debicki", personaje: "La mujer del sastre" },
+            { actor: "Nabhaan Rizwan", personaje: "El sastre" },
+            { actor: "Richard E. Grant", personaje: "El doctor" }
+        ]
+    },
+    "the-roses-2025": {
+        director: "Jay Roach",
+        elenco: [
+            { actor: "Olivia Colman", personaje: "Ivy Rose" },
+            { actor: "Benedict Cumberbatch", personaje: "Theo Rose" },
+            { actor: "Andy Samberg", personaje: "Barry" },
+            { actor: "Kate McKinnon", personaje: "Amy" },
+            { actor: "Ncuti Gatwa", personaje: "Jeffrey" },
+            { actor: "Sunita Mani", personaje: "Jane" }
+        ]
+    },
+    "paddington-in-peru-2024": {
+        director: "Dougal Wilson",
+        elenco: [
+            { actor: "Ben Whishaw", personaje: "Paddington (voz)" },
+            { actor: "Hugh Bonneville", personaje: "Henry Brown" },
+            { actor: "Emily Mortimer", personaje: "Mary Brown" },
+            { actor: "Antonio Banderas", personaje: "Hunter Cabot" },
+            { actor: "Olivia Colman", personaje: "Reverenda Madre" },
+            { actor: "Julie Walters", personaje: "Sra. Bird" }
+        ]
+    },
+    "wicked-little-letters-2023": {
+        director: "Thea Sharrock",
+        elenco: [
+            { actor: "Olivia Colman", personaje: "Edith Swan" },
+            { actor: "Jessie Buckley", personaje: "Rose Gooding" },
+            { actor: "Anjana Vasan", personaje: "Gladys Moss" },
+            { actor: "Timothy Spall", personaje: "Edward Swan" },
+            { actor: "Gemma Jones", personaje: "Victoria Swan" }
+        ]
+    },
+    "the-bear-serie": {
+        director: "Christopher Storer (creador)",
+        elenco: [
+            { actor: "Jeremy Allen White", personaje: "Carmy Berzatto" },
+            { actor: "Ayo Edebiri", personaje: "Sydney Adamu" },
+            { actor: "Ebon Moss-Bachrach", personaje: "Richie" },
+            { actor: "Lionel Boyce", personaje: "Marcus" },
+            { actor: "Abby Elliott", personaje: "Natalie" },
+            { actor: "Olivia Colman", personaje: "Chef Terry" }
+        ]
+    },
+    "great-expectations-2023-serie": {
+        director: "Steven Knight (creador)",
+        elenco: [
+            { actor: "Olivia Colman", personaje: "Miss Havisham" },
+            { actor: "Fionn Whitehead", personaje: "Pip" },
+            { actor: "Ashley Thomas", personaje: "Jaggers" },
+            { actor: "Johnny Harris", personaje: "Magwitch" },
+            { actor: "Shalom Brune-Franklin", personaje: "Estella" }
+        ]
+    },
+    "empire-of-light-2022": {
+        director: "Sam Mendes",
+        elenco: [
+            { actor: "Olivia Colman", personaje: "Hilary" },
+            { actor: "Micheal Ward", personaje: "Stephen" },
+            { actor: "Toby Jones", personaje: "Norman" },
+            { actor: "Colin Firth", personaje: "Donald Ellis" },
+            { actor: "Tom Brooke", personaje: "Neil" }
+        ]
+    },
+    "puss-in-boots-the-last-wish-2022": {
+        director: "Joel Crawford",
+        elenco: [
+            { actor: "Antonio Banderas", personaje: "Gato con Botas (voz)" },
+            { actor: "Salma Hayek Pinault", personaje: "Kitty (voz)" },
+            { actor: "Harvey Guillén", personaje: "Perrito (voz)" },
+            { actor: "Florence Pugh", personaje: "Ricitos de Oro (voz)" },
+            { actor: "Olivia Colman", personaje: "Mamá Osa (voz)" }
+        ]
+    },
+    "scrooge-a-christmas-carol-2022": {
+        director: "Stephen Donnelly",
+        elenco: [
+            { actor: "Luke Evans", personaje: "Scrooge (voz)" },
+            { actor: "Olivia Colman", personaje: "Fantasma de las Navidades Pasadas (voz)" },
+            { actor: "Jessie Buckley", personaje: "Isabel Fezziwig (voz)" },
+            { actor: "Johnny Flynn", personaje: "Bob Cratchit (voz)" },
+            { actor: "Jonathan Pryce", personaje: "Jacob Marley (voz)" }
+        ]
+    },
+    "joyride-2022": {
+        director: "Emer Reynolds",
+        elenco: [
+            { actor: "Olivia Colman", personaje: "Joy" },
+            { actor: "Charlie Reid", personaje: "Mully" },
+            { actor: "Lochlann Ó Mearáin", personaje: "James" },
+            { actor: "Olwen Fouéré", personaje: "Sideline Sue" }
+        ]
+    },
+    "heartstopper-serie": {
+        director: "Alice Oseman (creadora)",
+        elenco: [
+            { actor: "Joe Locke", personaje: "Charlie Spring" },
+            { actor: "Kit Connor", personaje: "Nick Nelson" },
+            { actor: "William Gao", personaje: "Tao Xu" },
+            { actor: "Yasmin Finney", personaje: "Elle Argent" },
+            { actor: "Olivia Colman", personaje: "Sarah Nelson" }
+        ]
+    },
+    "landscapers-serie": {
+        director: "Ed Sinclair (creador)",
+        elenco: [
+            { actor: "Olivia Colman", personaje: "Susan Edwards" },
+            { actor: "David Thewlis", personaje: "Christopher Edwards" },
+            { actor: "Kate O'Flynn", personaje: "DC Emma Lancing" },
+            { actor: "Samuel Anderson", personaje: "DC Paul Wilkie" }
+        ]
+    },
+    "mothering-sunday-2021": {
+        director: "Eva Husson",
+        elenco: [
+            { actor: "Odessa Young", personaje: "Jane Fairchild" },
+            { actor: "Josh O'Connor", personaje: "Paul Sheringham" },
+            { actor: "Olivia Colman", personaje: "Sra. Niven" },
+            { actor: "Colin Firth", personaje: "Sr. Niven" },
+            { actor: "Glenda Jackson", personaje: "Jane mayor" }
+        ]
+    },
+    "the-electrical-life-of-louis-wain-2021": {
+        director: "Will Sharpe",
+        elenco: [
+            { actor: "Benedict Cumberbatch", personaje: "Louis Wain" },
+            { actor: "Claire Foy", personaje: "Emily" },
+            { actor: "Andrea Riseborough", personaje: "Caroline Wain" },
+            { actor: "Toby Jones", personaje: "Sir William Ingram" },
+            { actor: "Olivia Colman", personaje: "Narradora (voz)" }
+        ]
+    },
+    "rons-gone-wrong-2021": {
+        director: "Sarah Smith, Jean-Philippe Vine",
+        elenco: [
+            { actor: "Jack Dylan Grazer", personaje: "Barney (voz)" },
+            { actor: "Zach Galifianakis", personaje: "Ron (voz)" },
+            { actor: "Ed Helms", personaje: "Graham (voz)" },
+            { actor: "Olivia Colman", personaje: "Donka (voz)" },
+            { actor: "Rob Delaney", personaje: "Andrew (voz)" }
+        ]
+    },
+    "the-mitchells-vs-the-machines-2021": {
+        director: "Mike Rianda",
+        elenco: [
+            { actor: "Abbi Jacobson", personaje: "Katie (voz)" },
+            { actor: "Danny McBride", personaje: "Rick (voz)" },
+            { actor: "Maya Rudolph", personaje: "Linda (voz)" },
+            { actor: "Eric André", personaje: "Mark (voz)" },
+            { actor: "Olivia Colman", personaje: "PAL (voz)" }
+        ]
+    },
+    "cinderella-comic-relief-pantomime-2020": {
+        director: "Matt Lipsey",
+        elenco: [
+            { actor: "Olivia Colman", personaje: "Hada Madrina" },
+            { actor: "Anya Taylor-Joy", personaje: "Cenicienta" },
+            { actor: "Helena Bonham Carter", personaje: "Lady Devilla" },
+            { actor: "Tom Hollander", personaje: "Barón Hardup" },
+            { actor: "Regé-Jean Page", personaje: "Príncipe Encantador" },
+            { actor: "Guz Khan", personaje: "Buttons" }
+        ]
+    },
+    "the-father-2020": {
+        director: "Florian Zeller",
+        elenco: [
+            { actor: "Anthony Hopkins", personaje: "Anthony" },
+            { actor: "Olivia Colman", personaje: "Anne" },
+            { actor: "Mark Gatiss", personaje: "El hombre" },
+            { actor: "Olivia Williams", personaje: "La mujer" },
+            { actor: "Imogen Poots", personaje: "Laura" },
+            { actor: "Rufus Sewell", personaje: "Paul" }
+        ]
+    },
+    "them-that-follow-2019": {
+        director: "Britt Poulton, Dan Madison Savage",
+        elenco: [
+            { actor: "Alice Englert", personaje: "Mara" },
+            { actor: "Walton Goggins", personaje: "Lemuel" },
+            { actor: "Thomas Mann", personaje: "Augie" },
+            { actor: "Olivia Colman", personaje: "Hope Slaughter" },
+            { actor: "Kaitlyn Dever", personaje: "Dilly" },
+            { actor: "Jim Gaffigan", personaje: "Zeke" }
+        ]
+    },
+    "les-miserables-2018-serie": {
+        director: "",
+        elenco: [
+            { actor: "Dominic West", personaje: "Jean Valjean" },
+            { actor: "David Oyelowo", personaje: "Javert" },
+            { actor: "Adeel Akhtar", personaje: "Thénardier" },
+            { actor: "Olivia Colman", personaje: "Madame Thénardier" },
+            { actor: "David Bradley", personaje: "Gillenormand" }
+        ]
+    },
+    "watership-down-2018-serie": {
+        director: "",
+        elenco: [
+            { actor: "James McAvoy", personaje: "Hazel (voz)" },
+            { actor: "Nicholas Hoult", personaje: "Fiver (voz)" },
+            { actor: "John Boyega", personaje: "Bigwig (voz)" },
+            { actor: "Rosamund Pike", personaje: "Conejo Negro (voz)" },
+            { actor: "Olivia Colman", personaje: "Strawberry (voz)" }
+        ]
+    },
+    "murder-on-the-orient-express-2017": {
+        director: "Kenneth Branagh",
+        elenco: [
+            { actor: "Kenneth Branagh", personaje: "Hércules Poirot" },
+            { actor: "Michelle Pfeiffer", personaje: "Caroline Hubbard" },
+            { actor: "Johnny Depp", personaje: "Ratchett" },
+            { actor: "Judi Dench", personaje: "Princesa Dragomiroff" },
+            { actor: "Willem Dafoe", personaje: "Gerhard Hardman" },
+            { actor: "Olivia Colman", personaje: "Hildegarde Schmidt" }
+        ]
+    },
+    "fleabag-serie": {
+        director: "Phoebe Waller-Bridge (creadora)",
+        elenco: [
+            { actor: "Phoebe Waller-Bridge", personaje: "Fleabag" },
+            { actor: "Sian Clifford", personaje: "Claire" },
+            { actor: "Olivia Colman", personaje: "Madrina" },
+            { actor: "Bill Paterson", personaje: "Papá" },
+            { actor: "Brett Gelman", personaje: "Martin" },
+            { actor: "Andrew Scott", personaje: "El cura" }
+        ]
+    },
+    "flowers-serie": {
+        director: "Will Sharpe (creador)",
+        elenco: [
+            { actor: "Olivia Colman", personaje: "Deborah Flowers" },
+            { actor: "Julian Barratt", personaje: "Maurice Flowers" },
+            { actor: "Sophia Di Martino", personaje: "Amy" },
+            { actor: "Daniel Rigby", personaje: "Donald" },
+            { actor: "Will Sharpe", personaje: "Shun" }
+        ]
+    },
+    "the-night-manager-serie": {
+        director: "David Farr (creador)",
+        elenco: [
+            { actor: "Tom Hiddleston", personaje: "Jonathan Pine" },
+            { actor: "Hugh Laurie", personaje: "Richard Roper" },
+            { actor: "Olivia Colman", personaje: "Angela Burr" },
+            { actor: "Tom Hollander", personaje: "Corkoran" },
+            { actor: "Noah Jupe", personaje: "Daniel Roper" }
+        ]
+    },
+    "the-lobster-2015": {
+        director: "Yorgos Lanthimos",
+        elenco: [
+            { actor: "Colin Farrell", personaje: "David" },
+            { actor: "Rachel Weisz", personaje: "La mujer miope" },
+            { actor: "Olivia Colman", personaje: "Gerente del hotel" },
+            { actor: "Léa Seydoux", personaje: "Líder de los solitarios" },
+            { actor: "John C. Reilly", personaje: "El hombre que cecea" }
+        ]
+    },
+    "london-road-2015": {
+        director: "Rufus Norris",
+        elenco: [
+            { actor: "Olivia Colman", personaje: "Julie" },
+            { actor: "Clare Burt", personaje: "Sue" },
+            { actor: "Rosalie Craig", personaje: "Kelly McCormack" },
+            { actor: "Anita Dobson", personaje: "June" },
+            { actor: "Kate Fleetwood", personaje: "Vicky" }
+        ]
+    },
+    "thomas-sodors-legend-2015": {
+        director: "David Stoten",
+        elenco: [
+            { actor: "Mark Moraghan", personaje: "Narrador (voz)" },
+            { actor: "John Hasler", personaje: "Thomas (voz)" },
+            { actor: "Keith Wickham", personaje: "Varios (voz)" },
+            { actor: "Olivia Colman", personaje: "Marion (voz)" }
+        ]
+    },
+    "thomas-tale-of-the-brave-2014": {
+        director: "Rob Silvestri",
+        elenco: [
+            { actor: "Mark Moraghan", personaje: "Narrador (voz)" },
+            { actor: "Ben Small", personaje: "Thomas (voz)" },
+            { actor: "Keith Wickham", personaje: "Varios (voz)" },
+            { actor: "Clive Mantle", personaje: "Gator (voz)" },
+            { actor: "Olivia Colman", personaje: "Marion (voz)" }
+        ]
+    },
+    "pudsey-the-dog-the-movie-2014": {
+        director: "Nick Moore",
+        elenco: [
+            { actor: "David Walliams", personaje: "Pudsey (voz)" },
+            { actor: "Jessica Hynes", personaje: "Gail" },
+            { actor: "John Sessions", personaje: "Thorne" },
+            { actor: "Izzy Meikle-Small", personaje: "Molly" },
+            { actor: "Olivia Colman", personaje: "Nelly, la yegua (voz)" }
+        ]
+    },
+    "mr-sloane-serie": {
+        director: "Robert B. Weide (creador)",
+        elenco: [
+            { actor: "Nick Frost", personaje: "Jeremy Sloane" },
+            { actor: "Olivia Colman", personaje: "Janet Sloane" },
+            { actor: "Peter Serafinowicz", personaje: "Ross" },
+            { actor: "Ophelia Lovibond", personaje: "Robin" }
+        ]
+    },
+    "locke-2013": {
+        director: "Steven Knight",
+        elenco: [
+            { actor: "Tom Hardy", personaje: "Ivan Locke" },
+            { actor: "Ruth Wilson", personaje: "Katrina (voz)" },
+            { actor: "Andrew Scott", personaje: "Donal (voz)" },
+            { actor: "Olivia Colman", personaje: "Bethan (voz)" },
+            { actor: "Tom Holland", personaje: "Eddie (voz)" }
+        ]
+    },
+    "cuban-fury-2014": {
+        director: "James Griffiths",
+        elenco: [
+            { actor: "Nick Frost", personaje: "Bruce" },
+            { actor: "Chris O'Dowd", personaje: "Drew" },
+            { actor: "Olivia Colman", personaje: "Sam" },
+            { actor: "Rashida Jones", personaje: "Julia" },
+            { actor: "Ian McShane", personaje: "Ron Parfitt" }
+        ]
+    },
+    "the-7-39-serie": {
+        director: "David Nicholls (creador)",
+        elenco: [
+            { actor: "Sheridan Smith", personaje: "Sally Thorn" },
+            { actor: "David Morrissey", personaje: "Carl Matthews" },
+            { actor: "Olivia Colman", personaje: "Maggie Matthews" },
+            { actor: "Sean Maguire", personaje: "Ryan Cole" }
+        ]
+    },
+    "the-thirteenth-tale-2013": {
+        director: "James Kent",
+        elenco: [
+            { actor: "Vanessa Redgrave", personaje: "Vida Winter" },
+            { actor: "Olivia Colman", personaje: "Margaret Lea" },
+            { actor: "Robert Pugh", personaje: "John" },
+            { actor: "Alexandra Roach", personaje: "Hester" },
+            { actor: "Sophie Turner", personaje: "Adeline joven" }
+        ]
+    },
+    "run-2013-serie": {
+        director: "Marlon Smith, Daniel Fajemisin-Duncan (creadores)",
+        elenco: [
+            { actor: "Olivia Colman", personaje: "Carol" },
+            { actor: "Lennie James", personaje: "Richard" },
+            { actor: "Katie Leung", personaje: "Ying" },
+            { actor: "Katharina Schüttler", personaje: "Kasia" }
+        ]
+    },
+    "the-murder-in-angel-lane-2013": {
+        director: "Christopher Menaul",
+        elenco: [
+            { actor: "Paddy Considine", personaje: "Whicher" },
+            { actor: "Olivia Colman", personaje: "Susan Spencer" },
+            { actor: "William Beck", personaje: "Inspector Williamson" },
+            { actor: "Tim Pigott-Smith", personaje: "Comisionado Mayne" }
+        ]
+    },
+    "broadchurch-serie": {
+        director: "Chris Chibnall (creador)",
+        elenco: [
+            { actor: "David Tennant", personaje: "Alec Hardy" },
+            { actor: "Olivia Colman", personaje: "Ellie Miller" },
+            { actor: "Jodie Whittaker", personaje: "Beth Latimer" },
+            { actor: "Andrew Buchan", personaje: "Mark Latimer" },
+            { actor: "Arthur Darvill", personaje: "Paul Coates" }
+        ]
+    },
+    "i-give-it-a-year-2013": {
+        director: "Dan Mazer",
+        elenco: [
+            { actor: "Rose Byrne", personaje: "Nat" },
+            { actor: "Rafe Spall", personaje: "Josh" },
+            { actor: "Anna Faris", personaje: "Chloe" },
+            { actor: "Simon Baker", personaje: "Guy" },
+            { actor: "Olivia Colman", personaje: "Linda" },
+            { actor: "Stephen Merchant", personaje: "Danny" }
+        ]
+    },
+    "hyde-park-on-hudson-2012": {
+        director: "Roger Michell",
+        elenco: [
+            { actor: "Bill Murray", personaje: "Franklin D. Roosevelt" },
+            { actor: "Laura Linney", personaje: "Daisy" },
+            { actor: "Samuel West", personaje: "Rey Jorge VI" },
+            { actor: "Olivia Colman", personaje: "Reina Isabel" },
+            { actor: "Olivia Williams", personaje: "Eleanor Roosevelt" }
+        ]
+    },
+    "the-iron-lady-2011": {
+        director: "Phyllida Lloyd",
+        elenco: [
+            { actor: "Meryl Streep", personaje: "Margaret Thatcher" },
+            { actor: "Jim Broadbent", personaje: "Denis Thatcher" },
+            { actor: "Olivia Colman", personaje: "Carol Thatcher" },
+            { actor: "Roger Allam", personaje: "Gordon Reece" }
+        ]
+    },
+    "tyrannosaur-2011": {
+        director: "Paddy Considine",
+        elenco: [
+            { actor: "Peter Mullan", personaje: "Joseph" },
+            { actor: "Olivia Colman", personaje: "Hannah" },
+            { actor: "Eddie Marsan", personaje: "James" },
+            { actor: "Ned Dennehy", personaje: "Tommy" }
+        ]
+    },
+    "exile-2011-serie": {
+        director: "Paul Abbott, Daniel Brocklehurst (creadores)",
+        elenco: [
+            { actor: "John Simm", personaje: "Tom Ronstadt" },
+            { actor: "Jim Broadbent", personaje: "Sam Ronstadt" },
+            { actor: "Olivia Colman", personaje: "Nancy Ronstadt" },
+            { actor: "Claire Goose", personaje: "Mandy" }
+        ]
+    },
+    "twenty-twelve-serie": {
+        director: "John Morton (creador)",
+        elenco: [
+            { actor: "Hugh Bonneville", personaje: "Ian Fletcher" },
+            { actor: "Olivia Colman", personaje: "Sally Owen" },
+            { actor: "Jessica Hynes", personaje: "Siobhan Sharpe" },
+            { actor: "Amelia Bullmore", personaje: "Kay Hope" }
+        ]
+    },
+    "rev-serie": {
+        director: "Tom Hollander (creador)",
+        elenco: [
+            { actor: "Tom Hollander", personaje: "Adam" },
+            { actor: "Olivia Colman", personaje: "Alex" },
+            { actor: "Steve Evets", personaje: "Colin" },
+            { actor: "Miles Jupp", personaje: "Nigel" },
+            { actor: "Simon McBurney", personaje: "Robert" }
+        ]
+    },
+    "le-donk-and-scor-zay-zee-2009": {
+        director: "Shane Meadows",
+        elenco: [
+            { actor: "Paddy Considine", personaje: "Le Donk" },
+            { actor: "Dean Palinczuk", personaje: "Scor-zay-zee" },
+            { actor: "Olivia Colman", personaje: "Olivia" },
+            { actor: "Shane Meadows", personaje: "Él mismo" }
+        ]
+    },
+    "consuming-passion-2008": {
+        director: "Dan Zeff",
+        elenco: [
+            { actor: "Jodie Whittaker", personaje: "Mary Boon" },
+            { actor: "Olivia Colman", personaje: "Janet / Violetta Kiss" },
+            { actor: "Emilia Fox", personaje: "Kirstie" },
+            { actor: "Daniel Mays", personaje: "Charles Boon" }
+        ]
+    },
+    "beautiful-people-2008-serie": {
+        director: "Jonathan Harvey (creador)",
+        elenco: [
+            { actor: "Luke Ward-Wilkinson", personaje: "Simon Doonan" },
+            { actor: "Layton Williams", personaje: "Kylie" },
+            { actor: "Olivia Colman", personaje: "Debbie Doonan" },
+            { actor: "Aidan McArdle", personaje: "Andy Doonan" },
+            { actor: "Samuel Barnett", personaje: "Simon adulto" }
+        ]
+    },
+    "hancock-and-joan-2008": {
+        director: "Richard Laxton",
+        elenco: [
+            { actor: "Ken Stott", personaje: "Tony Hancock" },
+            { actor: "Maxine Peake", personaje: "Joan Le Mesurier" },
+            { actor: "Alex Jennings", personaje: "John Le Mesurier" },
+            { actor: "Olivia Colman", personaje: "Marion" }
+        ]
+    },
+    "the-time-of-your-life-2007-serie": {
+        director: "",
+        elenco: [
+            { actor: "Genevieve O'Reilly", personaje: "Kate" },
+            { actor: "Geraldine James", personaje: "Eileen" },
+            { actor: "Robert Pugh", personaje: "Toby" },
+            { actor: "Joe Duttine", personaje: "Joe" },
+            { actor: "Olivia Colman", personaje: "Amanda" }
+        ]
+    },
+    "grow-your-own-2007": {
+        director: "Richard Laxton",
+        elenco: [
+            { actor: "Benedict Wong", personaje: "Kung Sang" },
+            { actor: "Eddie Marsan", personaje: "Little John" },
+            { actor: "Omid Djalili", personaje: "Ali" },
+            { actor: "Philip Jackson", personaje: "Big John" },
+            { actor: "Olivia Colman", personaje: "Alice" }
+        ]
+    },
+    "i-could-never-be-your-woman-2007": {
+        director: "Amy Heckerling",
+        elenco: [
+            { actor: "Michelle Pfeiffer", personaje: "Rosie" },
+            { actor: "Paul Rudd", personaje: "Adam" },
+            { actor: "Saoirse Ronan", personaje: "Izzie" },
+            { actor: "Sarah Alexander", personaje: "Jeannie" },
+            { actor: "Jon Lovitz", personaje: "Nathan" },
+            { actor: "Olivia Colman", personaje: "Peluquera" }
+        ]
+    },
+    "hot-fuzz-2007": {
+        director: "Edgar Wright",
+        elenco: [
+            { actor: "Simon Pegg", personaje: "Nicholas Angel" },
+            { actor: "Nick Frost", personaje: "Danny Butterman" },
+            { actor: "Jim Broadbent", personaje: "Frank Butterman" },
+            { actor: "Paddy Considine", personaje: "Andy Wainwright" },
+            { actor: "Olivia Colman", personaje: "Doris Thatcher" }
+        ]
+    },
+    "that-mitchell-and-webb-look-serie": {
+        director: "David Mitchell, Robert Webb (creadores)",
+        elenco: [
+            { actor: "David Mitchell", personaje: "Varios" },
+            { actor: "Robert Webb", personaje: "Varios" },
+            { actor: "Olivia Colman", personaje: "Varios" },
+            { actor: "Paterson Joseph", personaje: "Varios" },
+            { actor: "James Bachman", personaje: "Varios" }
+        ]
+    },
+    "confetti-2006": {
+        director: "Debbie Isitt",
+        elenco: [
+            { actor: "Martin Freeman", personaje: "Matt" },
+            { actor: "Jessica Hynes", personaje: "Sam" },
+            { actor: "Stephen Mangan", personaje: "Josef" },
+            { actor: "Robert Webb", personaje: "Michael" },
+            { actor: "Olivia Colman", personaje: "Joanna" }
+        ]
+    },
+    "look-around-you-serie": {
+        director: "Peter Serafinowicz, Robert Popper (creadores)",
+        elenco: [
+            { actor: "Peter Serafinowicz", personaje: "Peter Packard" },
+            { actor: "Robert Popper", personaje: "Jack Morgan" },
+            { actor: "Nigel Lambert", personaje: "Narrador" },
+            { actor: "Josie D'Arby", personaje: "Pealy" },
+            { actor: "Olivia Colman", personaje: "Pam Bachelor" }
+        ]
+    },
+    "green-wing-serie": {
+        director: "Victoria Pile (creadora)",
+        elenco: [
+            { actor: "Tamsin Greig", personaje: "Caroline Todd" },
+            { actor: "Michelle Gomez", personaje: "Sue White" },
+            { actor: "Mark Heap", personaje: "Alan Statham" },
+            { actor: "Pippa Haywood", personaje: "Joanna Clore" },
+            { actor: "Olivia Colman", personaje: "Harriet" }
+        ]
+    },
+    "peep-show-serie": {
+        director: "Sam Bain, Jesse Armstrong, Andrew O'Connor (creadores)",
+        elenco: [
+            { actor: "David Mitchell", personaje: "Mark Corrigan" },
+            { actor: "Robert Webb", personaje: "Jeremy Usborne" },
+            { actor: "Olivia Colman", personaje: "Sophie Chapman" },
+            { actor: "Matt King", personaje: "Super Hans" },
+            { actor: "Paterson Joseph", personaje: "Alan Johnson" }
+        ]
+    },
+    "the-mitchell-and-webb-situation-serie": {
+        director: "David Mitchell, Robert Webb (creadores)",
+        elenco: [
+            { actor: "David Mitchell", personaje: "Varios" },
+            { actor: "Robert Webb", personaje: "Varios" },
+            { actor: "Olivia Colman", personaje: "Varios" }
+        ]
+    },
+    "bruiser-serie": {
+        director: "David Mitchell, Robert Webb (creadores)",
+        elenco: [
+            { actor: "David Mitchell", personaje: "Varios" },
+            { actor: "Robert Webb", personaje: "Varios" },
+            { actor: "Martin Freeman", personaje: "Varios" },
+            { actor: "Olivia Colman", personaje: "Varios" },
+            { actor: "Matthew Holness", personaje: "Varios" }
+        ]
+    },
     "erskineville-kings-1999": {
         director: "Alan White",
         elenco: [
@@ -20587,7 +21368,8 @@ const REPARTO_PELICULAS = {
             { actor: "Hugh Grant", personaje: "Oompa Loompa" },
             { actor: "Calah Lane", personaje: "Noodle" },
             { actor: "Keegan-Michael Key", personaje: "Jefe de Policía" },
-            { actor: "Paterson Joseph", personaje: "Slugworth" }
+            { actor: "Paterson Joseph", personaje: "Slugworth" },
+            { actor: "Olivia Colman", personaje: "Sra. Scrubbit" }
         ]
     },
     "cats-2019": {
@@ -26846,6 +27628,16 @@ botonesFiltroJackman.forEach(boton => {
     });
 });
 inicializarFiltroTipoActor('seccion-hugh-jackman', 'btn-filtro-jackman');
+
+const botonesFiltroColman = document.querySelectorAll('.btn-filtro-colman');
+botonesFiltroColman.forEach(boton => {
+    boton.addEventListener('click', function() {
+        botonesFiltroColman.forEach(b => b.classList.remove('activo'));
+        this.classList.add('activo');
+        aplicarFiltroTipoYDecadaActor('seccion-olivia-colman', 'btn-filtro-colman');
+    });
+});
+inicializarFiltroTipoActor('seccion-olivia-colman', 'btn-filtro-colman');
 
 const botonesFiltroCorrin = document.querySelectorAll('.btn-filtro-corrin');
 botonesFiltroCorrin.forEach(boton => {
