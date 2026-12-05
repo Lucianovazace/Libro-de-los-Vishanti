@@ -2344,6 +2344,10 @@ const listaMedia = [
     { titulo: "Nosferatu", categoria: "emma-corrin", subtipo: "2020", tipo: "Película", fichaTecnicaId: "nosferatu-2024", poster: "https://image.tmdb.org/t/p/w500/d0B8xDdqBZlzlPEzES8lu5LlNQn.jpg" },
     { titulo: "100 Nights of Hero", categoria: "emma-corrin", subtipo: "2020", tipo: "Película", fichaTecnicaId: "100-nights-of-hero-2025", poster: "https://image.tmdb.org/t/p/w500/kpfQAvmsDVe6nv4f0sqIkaHTjLm.jpg" },
     { titulo: "Pride and Prejudice", categoria: "emma-corrin", subtipo: "2020", tipo: "Serie", fichaTecnicaId: "pride-and-prejudice-2026-serie", poster: "https://image.tmdb.org/t/p/w500/bXXPLMqdWikH5KfdgKcClTssgzQ.jpg" },
+    { titulo: "School Ties", categoria: "brendan-fraser", subtipo: "1990", tipo: "Película", fichaTecnicaId: "school-ties-1992", poster: "https://image.tmdb.org/t/p/w500/A0JFDj7boz192meixPkaFV07JTY.jpg" },
+    { titulo: "Extraordinary Measures", categoria: "brendan-fraser", subtipo: "2010", tipo: "Película", fichaTecnicaId: "extraordinary-measures-2010", poster: "https://image.tmdb.org/t/p/w500/3KoxLZ2yeGSIHgQdE0PUU8Z6J7w.jpg" },
+    { titulo: "The Whale", categoria: "brendan-fraser", subtipo: "2020", tipo: "Película", poster: "https://image.tmdb.org/t/p/original/bPlmqR1cgK8bYIo8aAVw69KkzxX.jpg" },
+    { titulo: "Killers of the Flower Moon", categoria: "brendan-fraser", subtipo: "2020", tipo: "Película", poster: "https://image.tmdb.org/t/p/original/vhkmvm2tm4HBec28JET6nBU7b7x.jpg" },
     { titulo: "Harry Potter and the Sorcerer's Stone", categoria: "emma-watson", subtipo: "2000", tipo: "Película", fichaTecnicaId: "hp-piedra-filosofal-2001", poster: "https://image.tmdb.org/t/p/w500/kZModq4nvmXhSmXdMJWSmbqWXhH.jpg" },
     { titulo: "Harry Potter and the Chamber of Secrets", categoria: "emma-watson", subtipo: "2000", tipo: "Película", fichaTecnicaId: "hp-camara-secreta-2002", poster: "https://image.tmdb.org/t/p/w500/hYQH148afEHMYZpNdvBu7w4goU6.jpg" },
     { titulo: "Harry Potter and the Prisoner of Azkaban", categoria: "emma-watson", subtipo: "2000", tipo: "Película", fichaTecnicaId: "hp-prisionero-azkaban-2004", poster: "https://image.tmdb.org/t/p/w500/1Gn7IvMu4koGY2vEEPP1jPqe6gd.jpg" },
@@ -6209,6 +6213,16 @@ const colecciones = [
         peliculas: []
     },
     {
+        id: "brendan-fraser",
+        titulo: "Brendan Fraser",
+        categoria: "actores",
+        poster: "https://image.tmdb.org/t/p/original/bPlmqR1cgK8bYIo8aAVw69KkzxX.jpg",
+        esContenedor: true,
+        etiqueta: "Actor",
+        progresoCategoria: "brendan-fraser",
+        peliculas: []
+    },
+    {
         id: "colin-farrell",
         titulo: "Colin Farrell",
         categoria: "actores",
@@ -10033,6 +10047,7 @@ function abrirColeccion(colId) {
         'emma-stone': '.btn-filtro-stone[data-tipo="2020"]',
         'margaret-qualley': '.btn-filtro-qualley[data-tipo="2020"]',
         'emma-watson': '.btn-filtro-watson[data-tipo="2010"]',
+        'brendan-fraser': '.btn-filtro-brendanfraser[data-tipo="2020"]',
         'hugh-jackman': '.btn-filtro-jackman[data-tipo="2020"]',
         'olivia-colman': '.btn-filtro-colman[data-tipo="2020"]',
         'ben-affleck': '.btn-filtro-affleck[data-tipo="2020"]',
@@ -10318,6 +10333,7 @@ function renderizarContenido() {
         "emma-stone": "seccion-emma-stone",
         "margaret-qualley": "seccion-margaret-qualley",
         "emma-watson": "seccion-emma-watson",
+        "brendan-fraser": "seccion-brendan-fraser",
         "hugh-jackman": "seccion-hugh-jackman",
         "olivia-colman": "seccion-olivia-colman",
         "anya-taylor-joy": "seccion-anya-taylor-joy",
@@ -13139,6 +13155,13 @@ if(btnVolverZendaya) {
 const btnVolverEmmaCorrin = document.getElementById('btn-volver-emma-corrin');
 if(btnVolverEmmaCorrin) {
     btnVolverEmmaCorrin.addEventListener('click', () => {
+        cambiarSeccion(document.getElementById('seccion-actores'));
+    });
+}
+
+const btnVolverBrendanFraser = document.getElementById('btn-volver-brendan-fraser');
+if(btnVolverBrendanFraser) {
+    btnVolverBrendanFraser.addEventListener('click', () => {
         cambiarSeccion(document.getElementById('seccion-actores'));
     });
 }
@@ -32388,6 +32411,16 @@ botonesFiltroCorrin.forEach(boton => {
     });
 });
 inicializarFiltroTipoActor('seccion-emma-corrin', 'btn-filtro-corrin');
+
+const botonesFiltroBrendanFraser = document.querySelectorAll('.btn-filtro-brendanfraser');
+botonesFiltroBrendanFraser.forEach(boton => {
+    boton.addEventListener('click', function() {
+        botonesFiltroBrendanFraser.forEach(b => b.classList.remove('activo'));
+        this.classList.add('activo');
+        aplicarFiltroTipoYDecadaActor('seccion-brendan-fraser', 'btn-filtro-brendanfraser');
+    });
+});
+inicializarFiltroTipoActor('seccion-brendan-fraser', 'btn-filtro-brendanfraser');
 
 const botonesFiltroWatson = document.querySelectorAll('.btn-filtro-watson');
 botonesFiltroWatson.forEach(boton => {
