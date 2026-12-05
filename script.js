@@ -4837,6 +4837,7 @@ const listaMedia = [
     { titulo: "Spider-Man: Historia de vida", categoria: "marvel-realidades-alternativas", editorial: "ovni", subtipo: "spider-man", tipo: "Cómic", poster: "https://i1.whakoom.com/large/24/20/14e17387928445739fa359142f9e0ecd.jpg" },
     { titulo: "Spider-Man Noir: Ocaso en Babilonia", categoria: "marvel-realidades-alternativas", editorial: "panini", subtipo: "spider-man", tipo: "Cómic", poster: "https://i1.whakoom.com/large/36/2e/434254849c2645aea0e438e647988406.jpg" },
     { titulo: "Fortnite x Marvel: Conflicto Cero", categoria: "marvel-realidades-alternativas", editorial: "panini", tipo: "Cómic", poster: "https://i1.whakoom.com/large/11/3d/f0740c798f384bd4b836ead1c5b3381b.jpg" },
+    { titulo: "Spider-Man/Superman (Crossover Marvel DC)", categoria: "marvel-realidades-alternativas", editorial: "panini", subtipo: "spider-man", tipo: "Cómic", poster: "https://acdn-us.mitiendanube.com/stores/001/184/069/products/spider-man-superman-1-6a8ca5110dfadcf41a17926923419880-1024-1024.webp" },
 ];
 
 // ==========================================
