@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Libro de los Vishanti</title>
 <script>if(new Date().getMonth()===10)document.documentElement.classList.add('musicales-activo');</script>
-<link rel="stylesheet" href="style.css?v=20261205ch">
+<link rel="stylesheet" href="style.css?v=20261205cf">
 <script src="https://www.gstatic.com/firebasejs/10.7.1/firebase-app-compat.js"></script>
 <script src="https://www.gstatic.com/firebasejs/10.7.1/firebase-auth-compat.js"></script>
 <script src="https://www.gstatic.com/firebasejs/10.7.1/firebase-firestore-compat.js"></script>
@@ -506,6 +506,23 @@
             <button class="btn-filtro-affleck" data-tipo="2000">Década de 2000</button>
             <button class="btn-filtro-affleck" data-tipo="1990">Década de 1990</button>
             <button class="btn-filtro-affleck" data-tipo="1980">Década de 1980</button>
+        </div>
+        <div class="grilla-biblioteca"></div>
+    </section>
+
+    <!-- COLECCIÓN: COLIN FARRELL (contenedor con filtros por década) -->
+    <section id="seccion-colin-farrell" class="oculto">
+        <button class="btn-volver" id="btn-volver-colin-farrell">← Volver a Actores</button>
+        <h2>Colin Farrell</h2>
+        <div class="filtros-seccion">
+            <button class="btn-filtro-tipo-actor activo" data-tipo-medio="todo">Todo</button>
+            <button class="btn-filtro-tipo-actor" data-tipo-medio="pelis">Películas</button>
+            <button class="btn-filtro-tipo-actor" data-tipo-medio="series">Series</button>
+        </div>
+        <div class="filtros-seccion">
+            <button class="btn-filtro-colinfarrell activo" data-tipo="2020">Década de 2020</button>
+            <button class="btn-filtro-colinfarrell" data-tipo="2010">Década de 2010</button>
+            <button class="btn-filtro-colinfarrell" data-tipo="2000">Década de 2000</button>
         </div>
         <div class="grilla-biblioteca"></div>
     </section>
@@ -26113,6 +26130,98 @@
         <p class="ficha-tecnica-sinopsis">5 de junio de 2026 (EE.UU., streaming)</p>
     </section>
 
+    <section id="seccion-ficha-sugar-serie" class="oculto">
+        <button class="btn-volver" id="btn-volver-ficha-sugar-serie">← Volver</button>
+
+        <div class="ficha-tecnica-encabezado">
+            <img loading="lazy" src="https://image.tmdb.org/t/p/w500/dNrk52Rt13MxwahLneTZJezM6qD.jpg" alt="Sugar" class="ficha-tecnica-poster">
+        </div>
+
+        <h3 class="subtitulo-ficha-tecnica subtitulo-ficha-tecnica-centrado">Sinopsis</h3>
+        <p class="ficha-tecnica-sinopsis">John Sugar, un detective privado de Los Ángeles amante del cine clásico, recibe el encargo de encontrar a la nieta desaparecida de un poderoso productor de Hollywood. La búsqueda lo lleva a revolver los secretos de la familia.</p>
+
+        <h3 class="subtitulo-ficha-tecnica">Puntuaciones</h3>
+        <div class="ficha-tecnica-puntuaciones">
+            <div class="puntuacion-card">
+                <span class="puntuacion-fuente">Rotten Tomatoes</span>
+                <span class="puntuacion-valor">89%</span>
+            </div>
+        </div>
+        <p class="ficha-tecnica-nota">Falta tu puntuación personal — mandámela cuando quieras.</p>
+
+        <h3 class="subtitulo-ficha-tecnica">Fecha de Lanzamiento</h3>
+        <p class="ficha-tecnica-sinopsis">4 de abril de 2024 (streaming, Apple TV+)</p>
+    </section>
+
+    <section id="seccion-ficha-after-yang-2022" class="oculto">
+        <button class="btn-volver" id="btn-volver-ficha-after-yang-2022">← Volver</button>
+
+        <div class="ficha-tecnica-encabezado">
+            <img loading="lazy" src="https://image.tmdb.org/t/p/w500/3dVGTNLLPAx99XZvnFiucPX9cl4.jpg" alt="After Yang" class="ficha-tecnica-poster">
+        </div>
+
+        <h3 class="subtitulo-ficha-tecnica subtitulo-ficha-tecnica-centrado">Sinopsis</h3>
+        <p class="ficha-tecnica-sinopsis">En un futuro cercano, Yang, el androide que acompaña a la pequeña hija de una familia, deja de funcionar. Jake, el padre, busca la forma de repararlo y en el camino vuelve a mirar su propia vida y a los suyos.</p>
+
+        <h3 class="subtitulo-ficha-tecnica">Puntuaciones</h3>
+        <div class="ficha-tecnica-puntuaciones">
+            <div class="puntuacion-card">
+                <span class="puntuacion-fuente">Rotten Tomatoes</span>
+                <span class="puntuacion-valor">89%</span>
+            </div>
+        </div>
+        <p class="ficha-tecnica-nota">Falta tu puntuación personal — mandámela cuando quieras.</p>
+
+        <h3 class="subtitulo-ficha-tecnica">Fecha de Lanzamiento</h3>
+        <p class="ficha-tecnica-sinopsis">4 de marzo de 2022 (EE.UU., cines limitados y TV)</p>
+    </section>
+
+    <section id="seccion-ficha-winters-tale-2014" class="oculto">
+        <button class="btn-volver" id="btn-volver-ficha-winters-tale-2014">← Volver</button>
+
+        <div class="ficha-tecnica-encabezado">
+            <img loading="lazy" src="https://image.tmdb.org/t/p/w500/dwDAUpidqVEql6w1o51VIPlMtbG.jpg" alt="Winter's Tale" class="ficha-tecnica-poster">
+        </div>
+
+        <h3 class="subtitulo-ficha-tecnica subtitulo-ficha-tecnica-centrado">Sinopsis</h3>
+        <p class="ficha-tecnica-sinopsis">En la Nueva York de comienzos del siglo XX, el ladrón Peter Lake entra a robar en una mansión y se enamora de Beverly Penn, una joven heredera gravemente enferma. Mientras un antiguo jefe criminal lo persigue, intenta encontrar la manera de ayudarla.</p>
+
+        <h3 class="subtitulo-ficha-tecnica">Puntuaciones</h3>
+        <div class="ficha-tecnica-puntuaciones">
+            <div class="puntuacion-card">
+                <span class="puntuacion-fuente">Rotten Tomatoes</span>
+                <span class="puntuacion-valor">12%</span>
+            </div>
+        </div>
+        <p class="ficha-tecnica-nota">Falta tu puntuación personal — mandámela cuando quieras.</p>
+
+        <h3 class="subtitulo-ficha-tecnica">Fecha de Lanzamiento</h3>
+        <p class="ficha-tecnica-sinopsis">13 de febrero de 2014 (EE.UU.)</p>
+    </section>
+
+    <section id="seccion-ficha-the-beguiled-2017" class="oculto">
+        <button class="btn-volver" id="btn-volver-ficha-the-beguiled-2017">← Volver</button>
+
+        <div class="ficha-tecnica-encabezado">
+            <img loading="lazy" src="https://image.tmdb.org/t/p/w500/x4R9jyiZhJzevASus5n6WyHQTdR.jpg" alt="The Beguiled" class="ficha-tecnica-poster">
+        </div>
+
+        <h3 class="subtitulo-ficha-tecnica subtitulo-ficha-tecnica-centrado">Sinopsis</h3>
+        <p class="ficha-tecnica-sinopsis">Durante la Guerra Civil estadounidense, un internado de señoritas del Sur recoge a un soldado enemigo herido. Su presencia altera la rutina de la casa y despierta tensiones entre las mujeres que lo cuidan.</p>
+
+        <h3 class="subtitulo-ficha-tecnica">Puntuaciones</h3>
+        <div class="ficha-tecnica-puntuaciones">
+            <div class="puntuacion-card">
+                <span class="puntuacion-fuente">Rotten Tomatoes</span>
+                <span class="puntuacion-valor">79%</span>
+            </div>
+        </div>
+        <p class="ficha-tecnica-nota">Falta tu puntuación personal — mandámela cuando quieras.</p>
+
+        <h3 class="subtitulo-ficha-tecnica">Fecha de Lanzamiento</h3>
+        <p class="ficha-tecnica-sinopsis">23 de junio de 2017 (EE.UU.)</p>
+    </section>
+
     <section id="seccion-ficha-guinevere-jones-serie" class="oculto">
         <button class="btn-volver" id="btn-volver-ficha-guinevere-jones-serie">← Volver</button>
 
@@ -37500,6 +37609,6 @@
 <div id="contenedor-notificaciones-logros"></div>
 
 <script src="futbol-data.js"></script>
-<script src="script.js?v=20261205ch"></script>
+<script src="script.js?v=20261205cf"></script>
 </body>
 </html>

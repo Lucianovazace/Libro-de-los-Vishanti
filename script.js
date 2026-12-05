@@ -2062,6 +2062,18 @@ const listaMedia = [
     { titulo: "Furiosa: A Mad Max Saga", categoria: "chris-hemsworth", subtipo: "2020", tipo: "Película", fichaTecnicaId: "furiosa-2024", poster: "https://image.tmdb.org/t/p/w500/9jtWQFpSQbqYQODa09J9mtrLSZU.jpg" },
     { titulo: "Transformers One", categoria: "chris-hemsworth", subtipo: "2020", tipo: "Película", fichaTecnicaId: "transformers-one-2024", poster: "https://image.tmdb.org/t/p/w500/bBY65ft2yCquqcm9Icx5IG3R3Jy.jpg" },
     { titulo: "Crime 101", categoria: "chris-hemsworth", subtipo: "2020", tipo: "Película", fichaTecnicaId: "crime-101-2026", poster: "https://image.tmdb.org/t/p/w500/8L1IKxEfrFHmo2Zg0qjL9yAMnbP.jpg" },
+    { titulo: "Daredevil", categoria: "colin-farrell", subtipo: "2000", tipo: "Película", fichaTecnicaId: "daredevil-2003", poster: "https://image.tmdb.org/t/p/original/hCZbLrjHnrvWoZXqvD9JpTZYtWd.jpg" },
+    { titulo: "Minority Report", categoria: "colin-farrell", subtipo: "2000", tipo: "Película", poster: "https://image.tmdb.org/t/p/original/qtgFcnwh9dAFLocsDk2ySDVS8UF.jpg" },
+    { titulo: "The New World", categoria: "colin-farrell", subtipo: "2000", tipo: "Película", fichaTecnicaId: "the-new-world-2005", poster: "https://image.tmdb.org/t/p/original/79d2Qvt9rk4Xvih6FlslrDaEDSB.jpg" },
+    { titulo: "Winter's Tale", categoria: "colin-farrell", subtipo: "2010", tipo: "Película", fichaTecnicaId: "winters-tale-2014", poster: "https://image.tmdb.org/t/p/w500/dwDAUpidqVEql6w1o51VIPlMtbG.jpg" },
+    { titulo: "The Lobster", categoria: "colin-farrell", subtipo: "2010", tipo: "Película", fichaTecnicaId: "the-lobster-2015", poster: "https://image.tmdb.org/t/p/w500/7Y9ILV1unpW9mLpGcqyGQU72LUy.jpg" },
+    { titulo: "The Beguiled", categoria: "colin-farrell", subtipo: "2010", tipo: "Película", fichaTecnicaId: "the-beguiled-2017", poster: "https://image.tmdb.org/t/p/w500/x4R9jyiZhJzevASus5n6WyHQTdR.jpg" },
+    { titulo: "The Batman", categoria: "colin-farrell", subtipo: "2020", tipo: "Película", fichaTecnicaId: "the-batman-2022", poster: "https://m.media-amazon.com/images/I/71kUTilIdiL.jpg" },
+    { titulo: "After Yang", categoria: "colin-farrell", subtipo: "2020", tipo: "Película", fichaTecnicaId: "after-yang-2022", poster: "https://image.tmdb.org/t/p/w500/3dVGTNLLPAx99XZvnFiucPX9cl4.jpg" },
+    { titulo: "The Banshees of Inisherin", categoria: "colin-farrell", subtipo: "2020", tipo: "Película", poster: "https://m.media-amazon.com/images/M/MV5BOTkzMWI4OTEtMTk0MS00MTUxLWI4NTYtYmRiNWM4Zjc1MGRhXkEyXkFqcGc@._V1_FMjpg_UX1000_.jpg" },
+    { titulo: "Sugar", categoria: "colin-farrell", subtipo: "2020", tipo: "Serie", fichaTecnicaId: "sugar-serie", poster: "https://image.tmdb.org/t/p/w500/dNrk52Rt13MxwahLneTZJezM6qD.jpg" },
+    { titulo: "The Penguin", categoria: "colin-farrell", subtipo: "2020", tipo: "Serie", fichaTecnicaId: "the-penguin-2024", poster: "https://m.media-amazon.com/images/I/81UqKIm2YhL.jpg" },
+    { titulo: "A Big Bold Beautiful Journey", categoria: "colin-farrell", subtipo: "2020", tipo: "Película", poster: "https://m.media-amazon.com/images/M/MV5BMzMwZWJiYjEtM2RkMi00ZDhjLTk4ZmMtZDQ2NDY2YTJkOTE5XkEyXkFqcGc@.V1_FMjpg_UX1000.jpg" },
     { titulo: "Drop Dead Gorgeous", categoria: "amy-adams", subtipo: "1990", tipo: "Película", fichaTecnicaId: "drop-dead-gorgeous-1999", poster: "https://image.tmdb.org/t/p/w500/vbzrmgFQbOlTSSUQjE4JaObHy7R.jpg" },
     { titulo: "Psycho Beach Party", categoria: "amy-adams", subtipo: "2000", tipo: "Película", fichaTecnicaId: "psycho-beach-party-2000", poster: "https://image.tmdb.org/t/p/w500/kBqUuopIxvxZTkDa63BJTppFMCY.jpg" },
     { titulo: "Cruel Intentions 2", categoria: "amy-adams", subtipo: "2000", tipo: "Película", fichaTecnicaId: "cruel-intentions-2-2001", poster: "https://image.tmdb.org/t/p/w500/u6qRlGYOOcVJDJtdiUtDfI2rtdA.jpg" },
@@ -6190,6 +6202,16 @@ const colecciones = [
         peliculas: []
     },
     {
+        id: "colin-farrell",
+        titulo: "Colin Farrell",
+        categoria: "actores",
+        poster: "https://m.media-amazon.com/images/I/81UqKIm2YhL.jpg",
+        esContenedor: true,
+        etiqueta: "Actor",
+        progresoCategoria: "colin-farrell",
+        peliculas: []
+    },
+    {
         id: "chris-hemsworth",
         titulo: "Chris Hemsworth",
         categoria: "actores",
@@ -9999,6 +10021,7 @@ function abrirColeccion(colId) {
         'ben-affleck': '.btn-filtro-affleck[data-tipo="2020"]',
         'anne-hathaway': '.btn-filtro-hathaway[data-tipo="2020"]',
         'amy-adams': '.btn-filtro-amyadams[data-tipo="2020"]',
+        'colin-farrell': '.btn-filtro-colinfarrell[data-tipo="2020"]',
         'chris-hemsworth': '.btn-filtro-chrishemsworth[data-tipo="2020"]',
         'matt-damon': '.btn-filtro-damon[data-tipo="2020"]',
         'diego-peretti': '.btn-filtro-peretti[data-tipo="2020"]',
@@ -10283,6 +10306,7 @@ function renderizarContenido() {
         "ben-affleck": "seccion-ben-affleck",
         "anne-hathaway": "seccion-anne-hathaway",
         "amy-adams": "seccion-amy-adams",
+        "colin-farrell": "seccion-colin-farrell",
         "chris-hemsworth": "seccion-chris-hemsworth",
         "matt-damon": "seccion-matt-damon",
         "diego-peretti": "seccion-diego-peretti",
@@ -13019,6 +13043,13 @@ if(btnVolverOliviaColman) {
 const btnVolverBenAffleck = document.getElementById('btn-volver-ben-affleck');
 if(btnVolverBenAffleck) {
     btnVolverBenAffleck.addEventListener('click', () => {
+        cambiarSeccion(document.getElementById('seccion-actores'));
+    });
+}
+
+const btnVolverColinFarrell = document.getElementById('btn-volver-colin-farrell');
+if(btnVolverColinFarrell) {
+    btnVolverColinFarrell.addEventListener('click', () => {
         cambiarSeccion(document.getElementById('seccion-actores'));
     });
 }
@@ -17607,6 +17638,18 @@ if (btnVolverFichaHawkeyeSerie) {
     }
 });
 
+["sugar-serie", "after-yang-2022", "winters-tale-2014", "the-beguiled-2017"].forEach(id => {
+    const btn = document.getElementById('btn-volver-ficha-' + id);
+    if (btn) {
+        btn.addEventListener('click', () => {
+            const seccionFicha = document.getElementById('seccion-ficha-' + id);
+            const idOrigen = seccionFicha ? seccionFicha.dataset.origen : '';
+            const seccionOrigen = idOrigen ? document.getElementById(idOrigen) : null;
+            cambiarSeccion(seccionOrigen || document.getElementById('seccion-colin-farrell'));
+        });
+    }
+});
+
 ["guinevere-jones-serie", "home-and-away-serie", "star-trek-2009", "a-perfect-getaway-2009", "cash-2010", "the-cabin-in-the-woods-2012", "snow-white-and-the-huntsman-2012", "red-dawn-2012", "rush-2013", "blackhat-2015", "vacation-2015", "the-huntsman-winters-war-2016", "ghostbusters-2016", "12-strong-2018", "bad-times-at-the-el-royale-2018", "men-in-black-international-2019", "extraction-2020", "spiderhead-2022", "extraction-2-2023", "transformers-one-2024", "crime-101-2026"].forEach(id => {
     const btn = document.getElementById('btn-volver-ficha-' + id);
     if (btn) {
@@ -17690,6 +17733,10 @@ const btnVolverFichaLegoJurassicWorld = document.getElementById('btn-volver-fich
 // nueva, mientras el juego ya esté agregado a alguna colección.
 // ==========================================
 const FICHAS_TECNICAS_TITULOS = {
+    "sugar-serie": "Sugar",
+    "after-yang-2022": "After Yang",
+    "winters-tale-2014": "Winter's Tale",
+    "the-beguiled-2017": "The Beguiled",
     "he-nacido-en-la-ribera-1972": "He nacido en la ribera",
     "asi-es-la-vida-1977": "Así es la vida",
     "la-nueva-cigarra-1977": "La nueva cigarra",
@@ -18830,6 +18877,50 @@ function inyectarReparto(seccionFichaId, elenco, director) {
 }
 
 const REPARTO_PELICULAS = {
+    "sugar-serie": {
+        director: "Mark Protosevich (creador)",
+        elenco: [
+            { actor: "Colin Farrell", personaje: "John Sugar" },
+            { actor: "Kirby Howell-Baptiste", personaje: "Ruby" },
+            { actor: "James Cromwell", personaje: "Jonathan Siegel" },
+            { actor: "Jin Ha", personaje: "Danny Moon" },
+            { actor: "Amy Ryan", personaje: "Melanie Matthews" },
+            { actor: "Tony Dalton", personaje: "Ray Vega" }
+        ]
+    },
+    "after-yang-2022": {
+        director: "Kogonada",
+        elenco: [
+            { actor: "Colin Farrell", personaje: "Jake" },
+            { actor: "Jodie Turner-Smith", personaje: "Kyra" },
+            { actor: "Justin H. Min", personaje: "Yang" },
+            { actor: "Malea Emma Tjandrawidjaja", personaje: "Mika" },
+            { actor: "Haley Lu Richardson", personaje: "Ada" },
+            { actor: "Sarita Choudhury", personaje: "Cleo" }
+        ]
+    },
+    "winters-tale-2014": {
+        director: "Akiva Goldsman",
+        elenco: [
+            { actor: "Colin Farrell", personaje: "Peter Lake" },
+            { actor: "Jessica Brown Findlay", personaje: "Beverly Penn" },
+            { actor: "Russell Crowe", personaje: "Pearly Soames" },
+            { actor: "William Hurt", personaje: "Isaac Penn" },
+            { actor: "Jennifer Connelly", personaje: "Virginia Gamely" },
+            { actor: "Will Smith", personaje: "Juez" }
+        ]
+    },
+    "the-beguiled-2017": {
+        director: "Sofia Coppola",
+        elenco: [
+            { actor: "Colin Farrell", personaje: "Cabo McBurney" },
+            { actor: "Nicole Kidman", personaje: "Miss Martha" },
+            { actor: "Kirsten Dunst", personaje: "Edwina" },
+            { actor: "Elle Fanning", personaje: "Alicia" },
+            { actor: "Oona Laurence", personaje: "Amy" },
+            { actor: "Angourie Rice", personaje: "Jane" }
+        ]
+    },
     "guinevere-jones-serie": {
         director: "Elizabeth Stewart",
         elenco: [
@@ -32162,6 +32253,16 @@ botonesFiltroAffleck.forEach(boton => {
 });
 inicializarFiltroTipoActor('seccion-ben-affleck', 'btn-filtro-affleck');
 
+const botonesFiltroColinFarrell = document.querySelectorAll('.btn-filtro-colinfarrell');
+botonesFiltroColinFarrell.forEach(boton => {
+    boton.addEventListener('click', function() {
+        botonesFiltroColinFarrell.forEach(b => b.classList.remove('activo'));
+        this.classList.add('activo');
+        aplicarFiltroTipoYDecadaActor('seccion-colin-farrell', 'btn-filtro-colinfarrell');
+    });
+});
+inicializarFiltroTipoActor('seccion-colin-farrell', 'btn-filtro-colinfarrell');
+
 const botonesFiltroChrisHemsworth = document.querySelectorAll('.btn-filtro-chrishemsworth');
 botonesFiltroChrisHemsworth.forEach(boton => {
     boton.addEventListener('click', function() {
@@ -35778,7 +35879,7 @@ const filmografiasGrilla = {
     "salome jens": ["Green Lantern"],
     "zoe kravitz": ["The Batman", "Kimi", "Caught Stealing", "High Fidelity", "The Studio", "Twelve", "It's Kind of a Funny Story", "Beware the Gonzo", "Yelling to the Sky", "X-Men: First Class", "Californication", "After Earth", "Divergente", "Insurgente", "The Road Within", "Good Kill", "Dope", "Mad Max: Fury Road", "Leal", "Vincent N Roxxy", "Adam Green's Aladdin", "Animales Fantásticos y Dónde Encontrarlos", "The Lego Batman Movie", "Gemini", "Rough Night", "Big Little Lies", "Kin", "Animales Fantásticos: Los Crímenes de Grindelwald", "Spider-Man: Into the Spider-Verse"],
     "paul dano": ["The Batman"],
-    "colin farrell": ["The Batman", "The Penguin"],
+    "colin farrell": ["The Batman", "The Penguin", "Daredevil", "Minority Report", "The New World", "Winter's Tale", "The Lobster", "The Beguiled", "After Yang", "The Banshees of Inisherin", "Sugar", "A Big Bold Beautiful Journey"],
     "jayme lawson": ["The Batman"],
     "gil perez-abraham": ["The Batman"],
     "peter mcdonald": ["The Batman"],
