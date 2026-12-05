@@ -1232,7 +1232,7 @@ const listaMedia = [
     { titulo: "The Beaver", categoria: "jennifer-lawrence", subtipo: "2010", tipo: "Película", poster: "https://image.tmdb.org/t/p/original/nlaWgS7iIb6MG3t0FitV1xdPqIV.jpg" },
     { titulo: "X-Men: First Class", categoria: "jennifer-lawrence", subtipo: "2010", tipo: "Película", fichaTecnicaId: "xmen-first-class", poster: "https://collider.com/wp-content/uploads/x-men-first-class-teaser-poster.jpg" },
     { titulo: "Los Juegos del Hambre", categoria: "jennifer-lawrence", subtipo: "2010", tipo: "Película", poster: "https://cdng.europosters.eu/pod_public/750/266325.jpg" },
-    { titulo: "Silver Linings Playbook", categoria: "jennifer-lawrence", subtipo: "2010", tipo: "Película", poster: "https://image.tmdb.org/t/p/w500/fhHB1uvfFKKFbj6bTKE8xdtsjKi.jpg" },
+    { titulo: "Silver Linings Playbook", categoria: "jennifer-lawrence", subtipo: "2010", tipo: "Película", fichaTecnicaId: "silver-linings-playbook-2012", poster: "https://image.tmdb.org/t/p/w500/fhHB1uvfFKKFbj6bTKE8xdtsjKi.jpg" },
     { titulo: "House at the End of the Street", categoria: "jennifer-lawrence", subtipo: "2010", tipo: "Película", poster: "https://image.tmdb.org/t/p/w500/bgHeZ5g7YyxKcwWw1tgyAMy0czy.jpg" },
     { titulo: "The Devil You Know", categoria: "jennifer-lawrence", subtipo: "2010", tipo: "Película", poster: "https://image.tmdb.org/t/p/w500/5Mg2mCW1oW5wlcSYva74bEjNyZl.jpg" },
     { titulo: "Los Juegos del Hambre: En Llamas", categoria: "jennifer-lawrence", subtipo: "2010", tipo: "Película", poster: "https://m.media-amazon.com/images/M/MV5BMTAyMjQ3OTAxMzNeQTJeQWpwZ15BbWU4MDU0NzA1MzAx._V1_.jpg" },
@@ -1241,7 +1241,7 @@ const listaMedia = [
     { titulo: "Serena", categoria: "jennifer-lawrence", subtipo: "2010", tipo: "Película", poster: "https://image.tmdb.org/t/p/original/l09skhb3QDPuJPDNOzru0f1Evww.jpg" },
     { titulo: "Los Juegos del Hambre: Sinsajo Parte Uno", categoria: "jennifer-lawrence", subtipo: "2010", tipo: "Película", poster: "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRgpNZKzB0XfI-nJGEcY-QAfnX7vnMo1UYj0rkHcs21wF2MyQkelGnaZNQ&s=10" },
     { titulo: "Los Juegos del Hambre: Sinsajo Parte Dos", categoria: "jennifer-lawrence", subtipo: "2010", tipo: "Película", poster: "https://m.media-amazon.com/images/M/MV5BNjQzNDI2NTU1Ml5BMl5BanBnXkFtZTgwNTAyMDQ5NjE@._V1_.jpg" },
-    { titulo: "Joy", categoria: "jennifer-lawrence", subtipo: "2010", tipo: "Película", poster: "https://image.tmdb.org/t/p/original/nZAs0HbW82TI1i4Xid83M941Pki.jpg" },
+    { titulo: "Joy", categoria: "jennifer-lawrence", subtipo: "2010", tipo: "Película", fichaTecnicaId: "joy-2015", poster: "https://image.tmdb.org/t/p/original/nZAs0HbW82TI1i4Xid83M941Pki.jpg" },
     { titulo: "X-Men: Apocalypse", categoria: "jennifer-lawrence", subtipo: "2010", tipo: "Película", fichaTecnicaId: "xmen-apocalypse", poster: "https://www.scifinow.co.uk/wp-content/uploads/2015/12/xmen_apocalypse_ver2.jpg" },
     { titulo: "Passengers", categoria: "jennifer-lawrence", subtipo: "2010", tipo: "Película", poster: "https://image.tmdb.org/t/p/w500/jK9S6HANSf2no64v1x1HxfcpmcA.jpg" },
     { titulo: "Mother!", categoria: "jennifer-lawrence", subtipo: "2010", tipo: "Película", poster: "https://image.tmdb.org/t/p/original/zO7WlUOpI1obOJQ7DtpGCKQVeBo.jpg" },
@@ -1326,7 +1326,7 @@ const listaMedia = [
     { titulo: "Hugo", categoria: "martin-scorsese", subtipo: "2010", tipo: "Película", poster: "https://m.media-amazon.com/images/M/MV5BMjAzNzk5MzgyNF5BMl5BanBnXkFtZTcwOTE4NDU5Ng@@._V1_.jpg" },
     { titulo: "The Wolf of Wall Street", categoria: "martin-scorsese", subtipo: "2010", tipo: "Película", poster: "https://m.media-amazon.com/images/M/MV5BMjIxMjgxNTk0MF5BMl5BanBnXkFtZTgwNjIyOTg2MDE@.V1.jpg" },
     { titulo: "Silence", categoria: "martin-scorsese", subtipo: "2010", tipo: "Película", poster: "https://image.tmdb.org/t/p/original/dIlmZqUGtuAHgsYgXpECrHGtER4.jpg" },
-    { titulo: "The Irishman", categoria: "martin-scorsese", subtipo: "2010", tipo: "Película", poster: "https://cdng.europosters.eu/pod_public/750/322410.jpg" },
+    { titulo: "The Irishman", categoria: "martin-scorsese", subtipo: "2010", tipo: "Película", fichaTecnicaId: "the-irishman-2019", poster: "https://cdng.europosters.eu/pod_public/750/322410.jpg" },
     { titulo: "Gangs of New York", categoria: "martin-scorsese", subtipo: "2000", tipo: "Película", poster: "https://m.media-amazon.com/images/M/MV5BMTQ0MDA0MTUtYzkzMi00NDY3LThhZDEtNGM4MWUwYzMyZDk5XkEyXkFqcGc@.V1.jpg" },
     { titulo: "The Aviator", categoria: "martin-scorsese", subtipo: "2000", tipo: "Película", poster: "https://m.media-amazon.com/images/M/MV5BNTE4ZmE3NjYtMzdiOS00NDNjLWFlNmUtZGRiMGUxOTZjNDE5XkEyXkFqcGc@.V1_FMjpg_UX1000.jpg" },
     { titulo: "The Departed", categoria: "martin-scorsese", subtipo: "2000", tipo: "Película", fichaTecnicaId: "the-departed-2006", poster: "https://image.tmdb.org/t/p/original/f1JUHBq8JoXBz2NVNWeUpL2eVZs.jpg" },
@@ -2413,6 +2413,32 @@ const listaMedia = [
     { titulo: "Tin Soldier", categoria: "robert-de-niro", subtipo: "2020", tipo: "Película", fichaTecnicaId: "tin-soldier-2025", poster: "https://image.tmdb.org/t/p/w500/qLkCGx2ksewuPIVJeMxqvaNBwJf.jpg" },
     { titulo: "The Whisper Man", categoria: "robert-de-niro", subtipo: "2020", tipo: "Película", fichaTecnicaId: "the-whisper-man-2026", poster: "https://image.tmdb.org/t/p/w500/k8kf57cQCmErNVmrQI9k3UterIk.jpg" },
     { titulo: "Focker In-Law", categoria: "robert-de-niro", subtipo: "2020", tipo: "Película", fichaTecnicaId: "focker-in-law-2026", poster: "https://image.tmdb.org/t/p/w500/vBxGn6U9U7FuO8Zs6Zpc3GRDelZ.jpg" },
+    { titulo: "Machete", categoria: "robert-de-niro", subtipo: "2010", tipo: "Película", fichaTecnicaId: "machete-2010", poster: "https://image.tmdb.org/t/p/w500/uSDXdbaoDXqUSDoOneJnhIbLmgK.jpg" },
+    { titulo: "Stone", categoria: "robert-de-niro", subtipo: "2010", tipo: "Película", fichaTecnicaId: "stone-2010", poster: "https://image.tmdb.org/t/p/w500/3cSySvLRy1ywYzuQ2I51wIgnzDl.jpg" },
+    { titulo: "Little Fockers", categoria: "robert-de-niro", subtipo: "2010", tipo: "Película", fichaTecnicaId: "little-fockers-2010", poster: "https://image.tmdb.org/t/p/w500/5TcVnFsGLMWpGcW7xKR18Shokv0.jpg" },
+    { titulo: "The Ages of Love", categoria: "robert-de-niro", subtipo: "2010", tipo: "Película", fichaTecnicaId: "the-ages-of-love-2011", poster: "https://image.tmdb.org/t/p/w500/9xckurqcoNkTYtjh5f3HvOZFMMP.jpg" },
+    { titulo: "Limitless", categoria: "robert-de-niro", subtipo: "2010", tipo: "Película", fichaTecnicaId: "limitless-2011", poster: "https://image.tmdb.org/t/p/w500/r8anWUCVK7MZEolcfPrM9eFkRO4.jpg" },
+    { titulo: "Killer Elite", categoria: "robert-de-niro", subtipo: "2010", tipo: "Película", fichaTecnicaId: "killer-elite-2011", poster: "https://image.tmdb.org/t/p/w500/bqMcyUDECIawBuva1tfSp68kLFW.jpg" },
+    { titulo: "New Year's Eve", categoria: "robert-de-niro", subtipo: "2010", tipo: "Película", fichaTecnicaId: "new-years-eve-2011", poster: "https://image.tmdb.org/t/p/w500/hCG1rQYq3vVFh9GdxKxYgjDraCJ.jpg" },
+    { titulo: "Red Lights", categoria: "robert-de-niro", subtipo: "2010", tipo: "Película", fichaTecnicaId: "red-lights-2012", poster: "https://image.tmdb.org/t/p/w500/sukxYMaUTNizM7bcEJ4YeH80e8h.jpg" },
+    { titulo: "Being Flynn", categoria: "robert-de-niro", subtipo: "2010", tipo: "Película", fichaTecnicaId: "being-flynn-2012", poster: "https://image.tmdb.org/t/p/w500/yL2TNBBVwto5bzmeUn3sDON8XNl.jpg" },
+    { titulo: "Freelancers", categoria: "robert-de-niro", subtipo: "2010", tipo: "Película", fichaTecnicaId: "freelancers-2012", poster: "https://image.tmdb.org/t/p/w500/qCvA4Cw7lsYGR5fatVcoPEIYolU.jpg" },
+    { titulo: "Silver Linings Playbook", categoria: "robert-de-niro", subtipo: "2010", tipo: "Película", fichaTecnicaId: "silver-linings-playbook-2012", poster: "https://image.tmdb.org/t/p/w500/u2riUn3z4gUh7rOJAgpJdoypDVz.jpg" },
+    { titulo: "The Big Wedding", categoria: "robert-de-niro", subtipo: "2010", tipo: "Película", fichaTecnicaId: "the-big-wedding-2013", poster: "https://image.tmdb.org/t/p/w500/mzJcGftPp7YAskOtLWXVGlxebiC.jpg" },
+    { titulo: "Killing Season", categoria: "robert-de-niro", subtipo: "2010", tipo: "Película", fichaTecnicaId: "killing-season-2013", poster: "https://image.tmdb.org/t/p/w500/o55HXx21PqRcOgAaOWFz4tGMrZh.jpg" },
+    { titulo: "The Family", categoria: "robert-de-niro", subtipo: "2010", tipo: "Película", fichaTecnicaId: "the-family-2013", poster: "https://image.tmdb.org/t/p/w500/v6dK9ZOxWjen2K0IwztInirNOa1.jpg" },
+    { titulo: "Last Vegas", categoria: "robert-de-niro", subtipo: "2010", tipo: "Película", fichaTecnicaId: "last-vegas-2013", poster: "https://image.tmdb.org/t/p/w500/rKIR1nt0XYkHOVXkg7W0q1h0qMD.jpg" },
+    { titulo: "Grudge Match", categoria: "robert-de-niro", subtipo: "2010", tipo: "Película", fichaTecnicaId: "grudge-match-2013", poster: "https://image.tmdb.org/t/p/w500/jTq9jYTKKo6EhQPso4xTMpPYYXW.jpg" },
+    { titulo: "The Bag Man", categoria: "robert-de-niro", subtipo: "2010", tipo: "Película", fichaTecnicaId: "the-bag-man-2014", poster: "https://image.tmdb.org/t/p/w500/x7SXq66UAH46a7ispaSOYHnf03D.jpg" },
+    { titulo: "The Intern", categoria: "robert-de-niro", subtipo: "2010", tipo: "Película", fichaTecnicaId: "the-intern-2015", poster: "https://image.tmdb.org/t/p/w500/slAaLd8ar2JW8RFrfyIjEQR49OT.jpg" },
+    { titulo: "Heist", categoria: "robert-de-niro", subtipo: "2010", tipo: "Película", fichaTecnicaId: "heist-2015", poster: "https://image.tmdb.org/t/p/w500/cfw6hXgNpSwdHJ8J1LmLaA8KNBS.jpg" },
+    { titulo: "Joy", categoria: "robert-de-niro", subtipo: "2010", tipo: "Película", fichaTecnicaId: "joy-2015", poster: "https://image.tmdb.org/t/p/w500/wsu5BTzT8Iyg9L7eFsDYw2QMlwV.jpg" },
+    { titulo: "Dirty Grandpa", categoria: "robert-de-niro", subtipo: "2010", tipo: "Película", fichaTecnicaId: "dirty-grandpa-2016", poster: "https://image.tmdb.org/t/p/w500/crDvqklzaYWig7SKUJcrKRnK1yO.jpg" },
+    { titulo: "Hands of Stone", categoria: "robert-de-niro", subtipo: "2010", tipo: "Película", fichaTecnicaId: "hands-of-stone-2016", poster: "https://image.tmdb.org/t/p/w500/mpcMnKmEa0cQvmizhhELbBIRL1E.jpg" },
+    { titulo: "The Comedian", categoria: "robert-de-niro", subtipo: "2010", tipo: "Película", fichaTecnicaId: "the-comedian-2016", poster: "https://image.tmdb.org/t/p/w500/jR7PZd7K0dFT6oL9qhbSsiJXDsR.jpg" },
+    { titulo: "The Wizard of Lies", categoria: "robert-de-niro", subtipo: "2010", tipo: "Película", fichaTecnicaId: "the-wizard-of-lies-2017", poster: "https://image.tmdb.org/t/p/w500/u0D2wqn84jlSOPKjdGpks9nMama.jpg" },
+    { titulo: "Joker", categoria: "robert-de-niro", subtipo: "2010", tipo: "Película", fichaTecnicaId: "joker-2019", poster: "https://i.ebayimg.com/images/g/rI0AAOSw89NiRZ6k/s-l1200.jpg" },
+    { titulo: "The Irishman", categoria: "robert-de-niro", subtipo: "2010", tipo: "Película", fichaTecnicaId: "the-irishman-2019", poster: "https://image.tmdb.org/t/p/w500/5nCjsUqjIAY4sqBxmTtYvSaiqXV.jpg" },
     { titulo: "Wilde", categoria: "orlando-bloom", subtipo: "1990", tipo: "Película", fichaTecnicaId: "wilde-1997", poster: "https://image.tmdb.org/t/p/w500/66ieZHIIOkeQAjAi4ekFpcCLozA.jpg" },
     { titulo: "Black Hawk Down", categoria: "orlando-bloom", subtipo: "2000", tipo: "Película", fichaTecnicaId: "black-hawk-down-2001", poster: "https://image.tmdb.org/t/p/w500/7fU5dSqKRL4XHeEUz62rCKBfYok.jpg" },
     { titulo: "The Lord of the Rings: The Fellowship of the Ring", categoria: "orlando-bloom", subtipo: "2000", tipo: "Película", fichaTecnicaId: "lotr-fellowship-of-the-ring-2001", poster: "https://image.tmdb.org/t/p/w500/zBp7asKSnwi65rjIRWrWDltJ7cI.jpg" },
@@ -18102,6 +18128,18 @@ if (btnVolverFichaHawkeyeSerie) {
     }
 });
 
+["machete-2010", "stone-2010", "little-fockers-2010", "the-ages-of-love-2011", "limitless-2011", "killer-elite-2011", "new-years-eve-2011", "red-lights-2012", "being-flynn-2012", "freelancers-2012", "silver-linings-playbook-2012", "the-big-wedding-2013", "killing-season-2013", "the-family-2013", "last-vegas-2013", "grudge-match-2013", "the-bag-man-2014", "heist-2015", "joy-2015", "dirty-grandpa-2016", "hands-of-stone-2016", "the-comedian-2016", "the-wizard-of-lies-2017", "the-irishman-2019"].forEach(id => {
+    const btn = document.getElementById('btn-volver-ficha-' + id);
+    if (btn) {
+        btn.addEventListener('click', () => {
+            const seccionFicha = document.getElementById('seccion-ficha-' + id);
+            const idOrigen = seccionFicha ? seccionFicha.dataset.origen : '';
+            const seccionOrigen = idOrigen ? document.getElementById(idOrigen) : null;
+            cambiarSeccion(seccionOrigen || document.getElementById('seccion-robert-de-niro'));
+        });
+    }
+});
+
 ["wilde-1997", "lotr-fellowship-of-the-ring-2001", "lotr-two-towers-2002", "ned-kelly-2003", "lotr-return-of-the-king-2003", "the-calcium-kid-2004", "troy-2004", "haven-2004", "kingdom-of-heaven-2005", "elizabethtown-2005", "love-and-other-disasters-2006", "new-york-i-love-you-2009", "sympathy-for-delicious-2010", "main-street-2010", "the-good-doctor-2011", "the-three-musketeers-2011", "zulu-2013", "hobbit-desolation-of-smaug-2013", "hobbit-battle-of-five-armies-2014", "digging-for-fire-2015", "unlocked-2017", "smart-chase-2017", "tour-de-pharmacy-2017", "carnival-row-serie", "the-outpost-2020", "romans-2017", "needle-in-a-timestack-2021", "the-prince-2021-serie", "gran-turismo-2023", "red-right-hand-2024", "peppas-cinema-party-2024", "the-cut-2025", "deep-cover-2025", "bucking-fastard-2026"].forEach(id => {
     const btn = document.getElementById('btn-volver-ficha-' + id);
     if (btn) {
@@ -18142,6 +18180,30 @@ const FICHAS_TECNICAS_TITULOS = {
     "tin-soldier-2025": "Tin Soldier",
     "the-whisper-man-2026": "The Whisper Man",
     "focker-in-law-2026": "Focker In-Law",
+    "machete-2010": "Machete",
+    "stone-2010": "Stone",
+    "little-fockers-2010": "Little Fockers",
+    "the-ages-of-love-2011": "The Ages of Love",
+    "limitless-2011": "Limitless",
+    "killer-elite-2011": "Killer Elite",
+    "new-years-eve-2011": "New Year's Eve",
+    "red-lights-2012": "Red Lights",
+    "being-flynn-2012": "Being Flynn",
+    "freelancers-2012": "Freelancers",
+    "silver-linings-playbook-2012": "Silver Linings Playbook",
+    "the-big-wedding-2013": "The Big Wedding",
+    "killing-season-2013": "Killing Season",
+    "the-family-2013": "The Family",
+    "last-vegas-2013": "Last Vegas",
+    "grudge-match-2013": "Grudge Match",
+    "the-bag-man-2014": "The Bag Man",
+    "heist-2015": "Heist",
+    "joy-2015": "Joy",
+    "dirty-grandpa-2016": "Dirty Grandpa",
+    "hands-of-stone-2016": "Hands of Stone",
+    "the-comedian-2016": "The Comedian",
+    "the-wizard-of-lies-2017": "The Wizard of Lies",
+    "the-irishman-2019": "The Irishman",
     "wilde-1997": "Wilde",
     "lotr-fellowship-of-the-ring-2001": "The Lord of the Rings: The Fellowship of the Ring",
     "lotr-two-towers-2002": "The Lord of the Rings: The Two Towers",
@@ -19386,6 +19448,256 @@ function inyectarReparto(seccionFichaId, elenco, director) {
 }
 
 const REPARTO_PELICULAS = {
+    "machete-2010": {
+        director: "Robert Rodriguez, Ethan Maniquis",
+        elenco: [
+            { actor: "Danny Trejo", personaje: "Machete" },
+            { actor: "Michelle Rodriguez", personaje: "Luz" },
+            { actor: "Jessica Alba", personaje: "Sartana Rivera" },
+            { actor: "Robert De Niro", personaje: "Senador John McLaughlin" },
+            { actor: "Steven Seagal", personaje: "Torrez" },
+            { actor: "Cheech Marin", personaje: "Padre Cortez" }
+        ]
+    },
+    "stone-2010": {
+        director: "John Curran",
+        elenco: [
+            { actor: "Robert De Niro", personaje: "Jack Mabry" },
+            { actor: "Edward Norton", personaje: "Gerald «Stone» Creeson" },
+            { actor: "Milla Jovovich", personaje: "Lucetta" },
+            { actor: "Frances Conroy", personaje: "Madylyn" },
+            { actor: "Enver Gjokaj", personaje: "Joven Jack" }
+        ]
+    },
+    "little-fockers-2010": {
+        director: "Paul Weitz",
+        elenco: [
+            { actor: "Ben Stiller", personaje: "Greg Focker" },
+            { actor: "Robert De Niro", personaje: "Jack Byrnes" },
+            { actor: "Teri Polo", personaje: "Pam Byrnes-Focker" },
+            { actor: "Owen Wilson", personaje: "Kevin Rawley" },
+            { actor: "Dustin Hoffman", personaje: "Bernie Focker" },
+            { actor: "Barbra Streisand", personaje: "Roz Focker" }
+        ]
+    },
+    "the-ages-of-love-2011": {
+        director: "Giovanni Veronesi",
+        elenco: [
+            { actor: "Carlo Verdone", personaje: "Fabio" },
+            { actor: "Robert De Niro", personaje: "Adrian" },
+            { actor: "Monica Bellucci", personaje: "Viola" },
+            { actor: "Riccardo Scamarcio", personaje: "Roberto" },
+            { actor: "Laura Chiatti", personaje: "Micol" },
+            { actor: "Michele Placido", personaje: "Augusto" }
+        ]
+    },
+    "limitless-2011": {
+        director: "Neil Burger",
+        elenco: [
+            { actor: "Bradley Cooper", personaje: "Eddie Morra" },
+            { actor: "Robert De Niro", personaje: "Carl Van Loon" },
+            { actor: "Abbie Cornish", personaje: "Lindy" },
+            { actor: "Andrew Howard", personaje: "Gennady" },
+            { actor: "Anna Friel", personaje: "Melissa" }
+        ]
+    },
+    "killer-elite-2011": {
+        director: "Gary McKendry",
+        elenco: [
+            { actor: "Jason Statham", personaje: "Danny Bryce" },
+            { actor: "Clive Owen", personaje: "Spike" },
+            { actor: "Robert De Niro", personaje: "Hunter" },
+            { actor: "Dominic Purcell", personaje: "Davies" },
+            { actor: "Aden Young", personaje: "Meier" },
+            { actor: "Yvonne Strahovski", personaje: "Anne" }
+        ]
+    },
+    "new-years-eve-2011": {
+        director: "Garry Marshall",
+        elenco: [
+            { actor: "Hilary Swank", personaje: "Claire Morgan" },
+            { actor: "Michelle Pfeiffer", personaje: "Ingrid" },
+            { actor: "Zac Efron", personaje: "Paul" },
+            { actor: "Robert De Niro", personaje: "Stan Harris" },
+            { actor: "Halle Berry", personaje: "Aimee" },
+            { actor: "Jessica Biel", personaje: "Tess Byrne" }
+        ]
+    },
+    "red-lights-2012": {
+        director: "Rodrigo Cortés",
+        elenco: [
+            { actor: "Cillian Murphy", personaje: "Tom Buckley" },
+            { actor: "Sigourney Weaver", personaje: "Margaret Matheson" },
+            { actor: "Robert De Niro", personaje: "Simon Silver" },
+            { actor: "Elizabeth Olsen", personaje: "Sally Owen" },
+            { actor: "Toby Jones", personaje: "Paul Shackleton" }
+        ]
+    },
+    "being-flynn-2012": {
+        director: "Paul Weitz",
+        elenco: [
+            { actor: "Robert De Niro", personaje: "Jonathan Flynn" },
+            { actor: "Paul Dano", personaje: "Nick Flynn" },
+            { actor: "Julianne Moore", personaje: "Jody Flynn" },
+            { actor: "Olivia Thirlby", personaje: "Denise" },
+            { actor: "Eddie Rouse", personaje: "Carlos" }
+        ]
+    },
+    "freelancers-2012": {
+        director: "Jessy Terrero",
+        elenco: [
+            { actor: "50 Cent", personaje: "Malo" },
+            { actor: "Forest Whitaker", personaje: "Dennis Larue" },
+            { actor: "Robert De Niro", personaje: "Joe Sarcone" },
+            { actor: "Ryan O'Nan", personaje: "Lucas" },
+            { actor: "Beau Garrett", personaje: "Joey" }
+        ]
+    },
+    "silver-linings-playbook-2012": {
+        director: "David O. Russell",
+        elenco: [
+            { actor: "Bradley Cooper", personaje: "Pat Solitano Jr." },
+            { actor: "Jennifer Lawrence", personaje: "Tiffany Maxwell" },
+            { actor: "Robert De Niro", personaje: "Pat Solitano Sr." },
+            { actor: "Jacki Weaver", personaje: "Dolores Solitano" },
+            { actor: "Anupam Kher", personaje: "Dr. Patel" },
+            { actor: "Chris Tucker", personaje: "Danny" }
+        ]
+    },
+    "the-big-wedding-2013": {
+        director: "Justin Zackham",
+        elenco: [
+            { actor: "Robert De Niro", personaje: "Don Griffin" },
+            { actor: "Diane Keaton", personaje: "Ellie Griffin" },
+            { actor: "Ben Barnes", personaje: "Alejandro" },
+            { actor: "Amanda Seyfried", personaje: "Missy" },
+            { actor: "Susan Sarandon", personaje: "Bebe" },
+            { actor: "Katherine Heigl", personaje: "Lyla" }
+        ]
+    },
+    "killing-season-2013": {
+        director: "Mark Steven Johnson",
+        elenco: [
+            { actor: "Robert De Niro", personaje: "Benjamin Ford" },
+            { actor: "John Travolta", personaje: "Emil Kovac" },
+            { actor: "Milo Ventimiglia", personaje: "Chris Ford" },
+            { actor: "Elizabeth Olin", personaje: "Sarah Ford" }
+        ]
+    },
+    "the-family-2013": {
+        director: "Luc Besson",
+        elenco: [
+            { actor: "Robert De Niro", personaje: "Giovanni Manzoni / Fred Blake" },
+            { actor: "Michelle Pfeiffer", personaje: "Maggie Blake" },
+            { actor: "Tommy Lee Jones", personaje: "Robert Stansfield" },
+            { actor: "Dianna Agron", personaje: "Belle Blake" },
+            { actor: "John D'Leo", personaje: "Warren Blake" }
+        ]
+    },
+    "last-vegas-2013": {
+        director: "Jon Turteltaub",
+        elenco: [
+            { actor: "Robert De Niro", personaje: "Paddy" },
+            { actor: "Michael Douglas", personaje: "Billy" },
+            { actor: "Morgan Freeman", personaje: "Archie" },
+            { actor: "Kevin Kline", personaje: "Sam" },
+            { actor: "Mary Steenburgen", personaje: "Diana" }
+        ]
+    },
+    "grudge-match-2013": {
+        director: "Peter Segal",
+        elenco: [
+            { actor: "Robert De Niro", personaje: "Billy «The Kid» McDonnen" },
+            { actor: "Sylvester Stallone", personaje: "Henry «Razor» Sharp" },
+            { actor: "Alan Arkin", personaje: "Louis Conlon" },
+            { actor: "Jon Bernthal", personaje: "B.J." },
+            { actor: "Kevin Hart", personaje: "Dante Slate Jr." }
+        ]
+    },
+    "the-bag-man-2014": {
+        director: "David Grovic",
+        elenco: [
+            { actor: "John Cusack", personaje: "Jack" },
+            { actor: "Rebecca Da Costa", personaje: "Rivka" },
+            { actor: "Robert De Niro", personaje: "Dragna" },
+            { actor: "Crispin Glover", personaje: "Ned" },
+            { actor: "Dominic Purcell", personaje: "Larson" }
+        ]
+    },
+    "heist-2015": {
+        director: "Scott Mann",
+        elenco: [
+            { actor: "Jeffrey Dean Morgan", personaje: "Luke Vaughn" },
+            { actor: "Robert De Niro", personaje: "Francis «El Papa» Silva" },
+            { actor: "Kate Bosworth", personaje: "Sydney" },
+            { actor: "Dave Bautista", personaje: "Cox" },
+            { actor: "Gina Carano", personaje: "Kris" }
+        ]
+    },
+    "joy-2015": {
+        director: "David O. Russell",
+        elenco: [
+            { actor: "Jennifer Lawrence", personaje: "Joy" },
+            { actor: "Robert De Niro", personaje: "Rudy" },
+            { actor: "Bradley Cooper", personaje: "Neil Walker" },
+            { actor: "Edgar Ramírez", personaje: "Tony" },
+            { actor: "Diane Ladd", personaje: "Mimi" },
+            { actor: "Virginia Madsen", personaje: "Terry" }
+        ]
+    },
+    "dirty-grandpa-2016": {
+        director: "Dan Mazer",
+        elenco: [
+            { actor: "Robert De Niro", personaje: "Dick Kelly" },
+            { actor: "Zac Efron", personaje: "Jason Kelly" },
+            { actor: "Aubrey Plaza", personaje: "Lenore" },
+            { actor: "Zoey Deutch", personaje: "Shadia" },
+            { actor: "Julianne Hough", personaje: "Meredith" },
+            { actor: "Dermot Mulroney", personaje: "David Kelly" }
+        ]
+    },
+    "hands-of-stone-2016": {
+        director: "Jonathan Jakubowicz",
+        elenco: [
+            { actor: "Edgar Ramírez", personaje: "Roberto Durán" },
+            { actor: "Robert De Niro", personaje: "Ray Arcel" },
+            { actor: "Usher", personaje: "Sugar Ray Leonard" },
+            { actor: "Rubén Blades", personaje: "Carlos Eleta" },
+            { actor: "Ana de Armas", personaje: "Felicidad" }
+        ]
+    },
+    "the-comedian-2016": {
+        director: "Taylor Hackford",
+        elenco: [
+            { actor: "Robert De Niro", personaje: "Jackie Burke" },
+            { actor: "Leslie Mann", personaje: "Harmony" },
+            { actor: "Danny DeVito", personaje: "Jimmy" },
+            { actor: "Edie Falco", personaje: "Miller" },
+            { actor: "Harvey Keitel", personaje: "Mac" },
+            { actor: "Charles Grodin", personaje: "Dick D'Angelo" }
+        ]
+    },
+    "the-wizard-of-lies-2017": {
+        director: "Barry Levinson",
+        elenco: [
+            { actor: "Robert De Niro", personaje: "Bernie Madoff" },
+            { actor: "Michelle Pfeiffer", personaje: "Ruth Madoff" },
+            { actor: "Hank Azaria", personaje: "Frank DiPascali" },
+            { actor: "Alessandro Nivola", personaje: "Mark Madoff" },
+            { actor: "Lily Rabe", personaje: "Catherine Hooper" }
+        ]
+    },
+    "the-irishman-2019": {
+        director: "Martin Scorsese",
+        elenco: [
+            { actor: "Robert De Niro", personaje: "Frank Sheeran" },
+            { actor: "Al Pacino", personaje: "Jimmy Hoffa" },
+            { actor: "Joe Pesci", personaje: "Russell Bufalino" },
+            { actor: "Harvey Keitel", personaje: "Angelo Bruno" },
+            { actor: "Ray Romano", personaje: "Bill Bufalino" },
+            { actor: "Bobby Cannavale", personaje: "Skinny Razor" }
+        ]
+    },
     "the-war-with-grandpa-2020": {
         director: "Tim Hill",
         elenco: [
