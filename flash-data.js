@@ -35,3 +35,16 @@ const FLASH_SERIES = [
     { vol: "flash-v6", nombre: "The Flash Vol. 6 (Dawn of DC)", anios: "2023-actualidad", era: "dawn-of-dc", rangos: [[1, 31]], extras: ["Bad Moon Rising Special #1", "2024 Annual #1"], verificado: false },
 ];
 const FLASH_ENTRADAS = construirEntradasRun(FLASH_SERIES, "flash-run-usa");
+
+// Botones por volumen para los runs nuevos (la fila de eras está en el HTML; los volúmenes salen de la lista de series).
+function poblarBotonesVolumenRun(idRun, series) {
+    const caja = document.querySelector('#seccion-' + idRun + ' .filtros-seccion');
+    if (!caja) return;
+    series.forEach(s => {
+        const b = document.createElement('button');
+        b.className = 'btn-filtro-run';
+        b.setAttribute('data-tipo', s.vol);
+        b.textContent = s.nombre + (s.anios ? ' (' + s.anios + ')' : '');
+        caja.appendChild(b);
+    });
+}

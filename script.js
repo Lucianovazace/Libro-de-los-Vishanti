@@ -5942,6 +5942,18 @@ const listaMedia = [
 ];
 if (typeof FLASH_ENTRADAS !== "undefined") listaMedia.push(...FLASH_ENTRADAS);
 if (typeof GREEN_ARROW_ENTRADAS !== "undefined") listaMedia.push(...GREEN_ARROW_ENTRADAS);
+if (typeof BATMAN_ENTRADAS !== "undefined") listaMedia.push(...BATMAN_ENTRADAS);
+if (typeof SUPERMAN_ENTRADAS !== "undefined") listaMedia.push(...SUPERMAN_ENTRADAS);
+if (typeof WONDER_WOMAN_ENTRADAS !== "undefined") listaMedia.push(...WONDER_WOMAN_ENTRADAS);
+if (typeof NIGHTWING_ENTRADAS !== "undefined") listaMedia.push(...NIGHTWING_ENTRADAS);
+if (typeof RED_HOOD_ENTRADAS !== "undefined") listaMedia.push(...RED_HOOD_ENTRADAS);
+if (typeof JUSTICE_LEAGUE_ENTRADAS !== "undefined") listaMedia.push(...JUSTICE_LEAGUE_ENTRADAS);
+if (typeof SUPERGIRL_ENTRADAS !== "undefined") listaMedia.push(...SUPERGIRL_ENTRADAS);
+if (typeof AQUAMAN_ENTRADAS !== "undefined") listaMedia.push(...AQUAMAN_ENTRADAS);
+if (typeof TEEN_TITANS_ENTRADAS !== "undefined") listaMedia.push(...TEEN_TITANS_ENTRADAS);
+if (typeof BATGIRL_ENTRADAS !== "undefined") listaMedia.push(...BATGIRL_ENTRADAS);
+if (typeof MARTIAN_MANHUNTER_ENTRADAS !== "undefined") listaMedia.push(...MARTIAN_MANHUNTER_ENTRADAS);
+if (typeof SHAZAM_ENTRADAS !== "undefined") listaMedia.push(...SHAZAM_ENTRADAS);
 
 // ==========================================
 // COLECCIONES (fichas que se abren y muestran progreso)
@@ -6256,6 +6268,7 @@ function titulosFijosDe(colId) {
     return f ? f.titulos : null;
 }
 
+const RUNS_USA_IDS = ['flash-run-usa', 'green-arrow-run-usa', 'batman-run-usa', 'superman-run-usa', 'wonder-woman-run-usa', 'nightwing-run-usa', 'red-hood-run-usa', 'justice-league-run-usa', 'supergirl-run-usa', 'aquaman-run-usa', 'teen-titans-run-usa', 'batgirl-run-usa', 'martian-manhunter-run-usa', 'shazam-run-usa'];
 const colecciones = [
     {
         id: "the-last-of-us-serie",
@@ -9608,6 +9621,126 @@ const colecciones = [
         peliculas: []
     },
     {
+        id: "batman-run-usa",
+        titulo: "Batman - Run completo en USA",
+        categoria: "dc-camino-heroe",
+        poster: "https://placehold.co/300x450?text=Batman+Run+USA",
+        esContenedor: true,
+        etiqueta: "Cómic",
+        progresoCategoria: "batman-run-usa",
+        peliculas: []
+    },
+    {
+        id: "superman-run-usa",
+        titulo: "Superman - Run completo en USA",
+        categoria: "dc-camino-heroe",
+        poster: "https://placehold.co/300x450?text=Superman+Run+USA",
+        esContenedor: true,
+        etiqueta: "Cómic",
+        progresoCategoria: "superman-run-usa",
+        peliculas: []
+    },
+    {
+        id: "wonder-woman-run-usa",
+        titulo: "Wonder Woman - Run completo en USA",
+        categoria: "dc-camino-heroe",
+        poster: "https://placehold.co/300x450?text=Wonder+Woman+Run+USA",
+        esContenedor: true,
+        etiqueta: "Cómic",
+        progresoCategoria: "wonder-woman-run-usa",
+        peliculas: []
+    },
+    {
+        id: "nightwing-run-usa",
+        titulo: "Nightwing - Run completo en USA",
+        categoria: "dc-camino-heroe",
+        poster: "https://placehold.co/300x450?text=Nightwing+Run+USA",
+        esContenedor: true,
+        etiqueta: "Cómic",
+        progresoCategoria: "nightwing-run-usa",
+        peliculas: []
+    },
+    {
+        id: "red-hood-run-usa",
+        titulo: "Red Hood (Jason Todd) - Run completo en USA",
+        categoria: "dc-camino-heroe",
+        poster: "https://placehold.co/300x450?text=Red+Hood+Jason+Todd+Run+USA",
+        esContenedor: true,
+        etiqueta: "Cómic",
+        progresoCategoria: "red-hood-run-usa",
+        peliculas: []
+    },
+    {
+        id: "justice-league-run-usa",
+        titulo: "Justice League - Run completo en USA",
+        categoria: "dc-camino-heroe",
+        poster: "https://placehold.co/300x450?text=Justice+League+Run+USA",
+        esContenedor: true,
+        etiqueta: "Cómic",
+        progresoCategoria: "justice-league-run-usa",
+        peliculas: []
+    },
+    {
+        id: "supergirl-run-usa",
+        titulo: "Supergirl - Run completo en USA",
+        categoria: "dc-camino-heroe",
+        poster: "https://placehold.co/300x450?text=Supergirl+Run+USA",
+        esContenedor: true,
+        etiqueta: "Cómic",
+        progresoCategoria: "supergirl-run-usa",
+        peliculas: []
+    },
+    {
+        id: "aquaman-run-usa",
+        titulo: "Aquaman - Run completo en USA",
+        categoria: "dc-camino-heroe",
+        poster: "https://placehold.co/300x450?text=Aquaman+Run+USA",
+        esContenedor: true,
+        etiqueta: "Cómic",
+        progresoCategoria: "aquaman-run-usa",
+        peliculas: []
+    },
+    {
+        id: "teen-titans-run-usa",
+        titulo: "Teen Titans - Run completo en USA",
+        categoria: "dc-camino-heroe",
+        poster: "https://placehold.co/300x450?text=Teen+Titans+Run+USA",
+        esContenedor: true,
+        etiqueta: "Cómic",
+        progresoCategoria: "teen-titans-run-usa",
+        peliculas: []
+    },
+    {
+        id: "batgirl-run-usa",
+        titulo: "Batgirl - Run completo en USA",
+        categoria: "dc-camino-heroe",
+        poster: "https://placehold.co/300x450?text=Batgirl+Run+USA",
+        esContenedor: true,
+        etiqueta: "Cómic",
+        progresoCategoria: "batgirl-run-usa",
+        peliculas: []
+    },
+    {
+        id: "martian-manhunter-run-usa",
+        titulo: "Martian Manhunter - Run completo en USA",
+        categoria: "dc-camino-heroe",
+        poster: "https://placehold.co/300x450?text=Martian+Manhunter+Run+USA",
+        esContenedor: true,
+        etiqueta: "Cómic",
+        progresoCategoria: "martian-manhunter-run-usa",
+        peliculas: []
+    },
+    {
+        id: "shazam-run-usa",
+        titulo: "Shazam (Captain Marvel) - Run completo en USA",
+        categoria: "dc-camino-heroe",
+        poster: "https://placehold.co/300x450?text=Shazam+Captain+Marvel+Run+USA",
+        esContenedor: true,
+        etiqueta: "Cómic",
+        progresoCategoria: "shazam-run-usa",
+        peliculas: []
+    },
+    {
         id: "marvel-comics-hub",
         etiqueta: "Colección",
         titulo: "Marvel",
@@ -9917,6 +10050,14 @@ const colecciones = [
         peliculas: []
     }
 ];
+// Los runs completos aparecen en El Camino del Héroe solo cuando tienen números cargados.
+['flash','green-arrow','batman','superman','wonder-woman','nightwing','red-hood','justice-league','supergirl','aquaman','teen-titans','batgirl','martian-manhunter','shazam'].forEach(r => {
+    const id = r + '-run-usa';
+    if (!listaMedia.some(m => m.categoria === id)) {
+        const i = colecciones.findIndex(c => c.id === id);
+        if (i >= 0) colecciones.splice(i, 1);
+    }
+});
 
 // ==========================================
 // LOGROS (condiciones evaluadas contra un Set de títulos vistos)
@@ -10687,6 +10828,30 @@ function abrirColeccion(colId) {
         'green-lantern-hal-jordan': '.btn-filtro-gl-hal[data-tipo="origen"]',
         'flash-run-usa': '.btn-filtro-run[data-tipo="todos"]',
         'green-arrow-run-usa': '.btn-filtro-run[data-tipo="todos"]',
+    'batman-run-usa':            { u: 'DC',     n: 'Línea aparte: Batman (run completo USA)', r: 24 },
+    'superman-run-usa':          { u: 'DC',     n: 'Línea aparte: Superman (run completo USA)', r: 25 },
+    'wonder-woman-run-usa':      { u: 'DC',     n: 'Línea aparte: Wonder Woman (run completo USA)', r: 26 },
+    'nightwing-run-usa':         { u: 'DC',     n: 'Línea aparte: Nightwing (run completo USA)', r: 27 },
+    'red-hood-run-usa':          { u: 'DC',     n: 'Línea aparte: Red Hood (Jason Todd) (run completo USA)', r: 28 },
+    'justice-league-run-usa':    { u: 'DC',     n: 'Línea aparte: Justice League (run completo USA)', r: 29 },
+    'supergirl-run-usa':         { u: 'DC',     n: 'Línea aparte: Supergirl (run completo USA)', r: 30 },
+    'aquaman-run-usa':           { u: 'DC',     n: 'Línea aparte: Aquaman (run completo USA)', r: 31 },
+    'teen-titans-run-usa':       { u: 'DC',     n: 'Línea aparte: Teen Titans (run completo USA)', r: 32 },
+    'batgirl-run-usa':           { u: 'DC',     n: 'Línea aparte: Batgirl (run completo USA)', r: 33 },
+    'martian-manhunter-run-usa': { u: 'DC',     n: 'Línea aparte: Martian Manhunter (run completo USA)', r: 34 },
+    'shazam-run-usa':            { u: 'DC',     n: 'Línea aparte: Shazam (Captain Marvel) (run completo USA)', r: 35 },
+        'batman-run-usa': '.btn-filtro-run[data-tipo="todos"]',
+        'superman-run-usa': '.btn-filtro-run[data-tipo="todos"]',
+        'wonder-woman-run-usa': '.btn-filtro-run[data-tipo="todos"]',
+        'nightwing-run-usa': '.btn-filtro-run[data-tipo="todos"]',
+        'red-hood-run-usa': '.btn-filtro-run[data-tipo="todos"]',
+        'justice-league-run-usa': '.btn-filtro-run[data-tipo="todos"]',
+        'supergirl-run-usa': '.btn-filtro-run[data-tipo="todos"]',
+        'aquaman-run-usa': '.btn-filtro-run[data-tipo="todos"]',
+        'teen-titans-run-usa': '.btn-filtro-run[data-tipo="todos"]',
+        'batgirl-run-usa': '.btn-filtro-run[data-tipo="todos"]',
+        'martian-manhunter-run-usa': '.btn-filtro-run[data-tipo="todos"]',
+        'shazam-run-usa': '.btn-filtro-run[data-tipo="todos"]',
         'nuevos-52-orden-lectura': '.btn-filtro-nuevos52[data-tipo="lanzamiento"]',
         'camino-heroe-principal': '.btn-filtro-camino-principal[data-tipo="batman"]',
         'camino-heroe-elseworlds': '.btn-filtro-camino-elseworlds[data-tipo="batman"]',
@@ -10986,6 +11151,18 @@ function renderizarContenido() {
         "green-lantern-hal-jordan": "seccion-green-lantern-hal-jordan",
         "flash-run-usa": "seccion-flash-run-usa",
         "green-arrow-run-usa": "seccion-green-arrow-run-usa",
+        "batman-run-usa": "seccion-batman-run-usa",
+        "superman-run-usa": "seccion-superman-run-usa",
+        "wonder-woman-run-usa": "seccion-wonder-woman-run-usa",
+        "nightwing-run-usa": "seccion-nightwing-run-usa",
+        "red-hood-run-usa": "seccion-red-hood-run-usa",
+        "justice-league-run-usa": "seccion-justice-league-run-usa",
+        "supergirl-run-usa": "seccion-supergirl-run-usa",
+        "aquaman-run-usa": "seccion-aquaman-run-usa",
+        "teen-titans-run-usa": "seccion-teen-titans-run-usa",
+        "batgirl-run-usa": "seccion-batgirl-run-usa",
+        "martian-manhunter-run-usa": "seccion-martian-manhunter-run-usa",
+        "shazam-run-usa": "seccion-shazam-run-usa",
         "nuevos-52-orden-lectura": "seccion-nuevos-52-orden-lectura",
         "post-crisis-dc": "seccion-post-crisis-dc",
         "pre-crisis-dc": "seccion-pre-crisis-dc",
@@ -16343,6 +16520,18 @@ const SECCIONES_COMICS_CON_MENU_FILTROS = {
     "green-lantern-hal-jordan": ["grilla-green-lantern-hal-jordan"],
     "flash-run-usa": ["grilla-flash-run-usa"],
     "green-arrow-run-usa": ["grilla-green-arrow-run-usa"],
+    "batman-run-usa": ["grilla-batman-run-usa"],
+    "superman-run-usa": ["grilla-superman-run-usa"],
+    "wonder-woman-run-usa": ["grilla-wonder-woman-run-usa"],
+    "nightwing-run-usa": ["grilla-nightwing-run-usa"],
+    "red-hood-run-usa": ["grilla-red-hood-run-usa"],
+    "justice-league-run-usa": ["grilla-justice-league-run-usa"],
+    "supergirl-run-usa": ["grilla-supergirl-run-usa"],
+    "aquaman-run-usa": ["grilla-aquaman-run-usa"],
+    "teen-titans-run-usa": ["grilla-teen-titans-run-usa"],
+    "batgirl-run-usa": ["grilla-batgirl-run-usa"],
+    "martian-manhunter-run-usa": ["grilla-martian-manhunter-run-usa"],
+    "shazam-run-usa": ["grilla-shazam-run-usa"],
     "marvel-edad-plata": ["grilla-marvel-edad-plata"],
     "marvel-edad-bronce": ["grilla-marvel-edad-bronce"],
     "marvel-edad-moderna-1": ["grilla-marvel-edad-moderna-1"],
@@ -38132,7 +38321,7 @@ botonesFiltroGlHal.forEach(boton => {
 });
 
 // FILTROS DE LOS RUNS COMPLETOS (Flash, Green Arrow): por era de DC o por volumen (data-subtipo = "vol,era")
-['flash-run-usa', 'green-arrow-run-usa'].forEach(idRun => {
+RUNS_USA_IDS.forEach(idRun => {
     const botonesRun = document.querySelectorAll('#seccion-' + idRun + ' .btn-filtro-run');
     botonesRun.forEach(boton => {
         boton.addEventListener('click', function() {
@@ -50742,7 +50931,7 @@ if(btnVolverNuevos52OrdenLectura) {
     });
 }
 
-['flash-run-usa', 'green-arrow-run-usa'].forEach(idRun => {
+RUNS_USA_IDS.forEach(idRun => {
     const btnVolverRun = document.getElementById('btn-volver-' + idRun);
     if(btnVolverRun) {
         btnVolverRun.addEventListener('click', () => {
