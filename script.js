@@ -2029,6 +2029,12 @@ const listaMedia = [
     { titulo: "Drive-Away Dolls", categoria: "matt-damon", subtipo: "2020", tipo: "Película", fichaTecnicaId: "drive-away-dolls-2024", poster: "https://image.tmdb.org/t/p/original/mUcmJZliAwfZBhPH8IxcWudZU7f.jpg" },
     { titulo: "The Rip", categoria: "matt-damon", subtipo: "2020", tipo: "Película", fichaTecnicaId: "the-rip-2026", poster: "https://image.tmdb.org/t/p/w500/p4bW2sJKAwcHuLpfoZK7Zo63osA.jpg" },
     { titulo: "The Odyssey", categoria: "matt-damon", subtipo: "2020", tipo: "Película", fichaTecnicaId: "the-odyssey-2026", poster: "https://img.asmedia.epimg.net/resizer/v2/AP6RDKAGQVE4DEON7ETUS4UVM4.jpg?auth=5abec700c478bffaa862bc1e153efeb77076781fbd4dc9df918ddb11a11979ea&width=375" },
+    { titulo: "Harry Potter and the Goblet of Fire", categoria: "robert-pattinson", subtipo: "2000", tipo: "Película", fichaTecnicaId: "hp-caliz-de-fuego-2005", poster: "https://image.tmdb.org/t/p/w500/66hYnHiYsZDykIeCzHxLlTTmx1k.jpg" },
+    { titulo: "The Lost City of Z", categoria: "robert-pattinson", subtipo: "2010", tipo: "Película", fichaTecnicaId: "the-lost-city-of-z-2016", poster: "https://image.tmdb.org/t/p/original/7sACk0B3txjHGFkR7e0pBXhwDyu.jpg" },
+    { titulo: "The Devil All the Time", categoria: "robert-pattinson", subtipo: "2020", tipo: "Película", fichaTecnicaId: "the-devil-all-the-time-2020", poster: "https://i.pinimg.com/736x/3f/2b/1b/3f2b1ba88daef2d2226517b3e49688fa.jpg" },
+    { titulo: "Tenet", categoria: "robert-pattinson", subtipo: "2020", tipo: "Película", fichaTecnicaId: "tenet-2020", poster: "https://www.originalfilmart.com/cdn/shop/files/tenet_2020_advance_original_film_art_37f46c8f-cdc8-468e-b8b5-2492200deb1c_5000x.webp?v=1756494471" },
+    { titulo: "The Batman", categoria: "robert-pattinson", subtipo: "2020", tipo: "Película", fichaTecnicaId: "the-batman-2022", poster: "https://m.media-amazon.com/images/I/71kUTilIdiL.jpg" },
+    { titulo: "The Odyssey", categoria: "robert-pattinson", subtipo: "2020", tipo: "Película", fichaTecnicaId: "the-odyssey-2026", poster: "https://img.asmedia.epimg.net/resizer/v2/AP6RDKAGQVE4DEON7ETUS4UVM4.jpg?auth=5abec700c478bffaa862bc1e153efeb77076781fbd4dc9df918ddb11a11979ea&width=375" },
     { titulo: "Guinevere Jones", categoria: "chris-hemsworth", subtipo: "2000", tipo: "Serie", fichaTecnicaId: "guinevere-jones-serie", poster: "https://image.tmdb.org/t/p/w500/3LTeNWf76DVJArpKREij5F9Tv05.jpg" },
     { titulo: "Home and Away", categoria: "chris-hemsworth", subtipo: "2000", tipo: "Serie", fichaTecnicaId: "home-and-away-serie", poster: "https://image.tmdb.org/t/p/w500/vn0eKMiG69bhQtxb7qLRo8SSqu5.jpg" },
     { titulo: "Star Trek", categoria: "chris-hemsworth", subtipo: "2000", tipo: "Película", fichaTecnicaId: "star-trek-2009", poster: "https://image.tmdb.org/t/p/w500/ml3Wkid46t2pJCZh6f7dwg873TQ.jpg" },
@@ -6213,6 +6219,16 @@ const colecciones = [
         peliculas: []
     },
     {
+        id: "robert-pattinson",
+        titulo: "Robert Pattinson",
+        categoria: "actores",
+        poster: "https://m.media-amazon.com/images/I/71kUTilIdiL.jpg",
+        esContenedor: true,
+        etiqueta: "Actor",
+        progresoCategoria: "robert-pattinson",
+        peliculas: []
+    },
+    {
         id: "chris-hemsworth",
         titulo: "Chris Hemsworth",
         categoria: "actores",
@@ -10023,6 +10039,7 @@ function abrirColeccion(colId) {
         'anne-hathaway': '.btn-filtro-hathaway[data-tipo="2020"]',
         'amy-adams': '.btn-filtro-amyadams[data-tipo="2020"]',
         'colin-farrell': '.btn-filtro-colinfarrell[data-tipo="2020"]',
+        'robert-pattinson': '.btn-filtro-pattinson[data-tipo="2020"]',
         'chris-hemsworth': '.btn-filtro-chrishemsworth[data-tipo="2020"]',
         'matt-damon': '.btn-filtro-damon[data-tipo="2020"]',
         'diego-peretti': '.btn-filtro-peretti[data-tipo="2020"]',
@@ -10308,6 +10325,7 @@ function renderizarContenido() {
         "anne-hathaway": "seccion-anne-hathaway",
         "amy-adams": "seccion-amy-adams",
         "colin-farrell": "seccion-colin-farrell",
+        "robert-pattinson": "seccion-robert-pattinson",
         "chris-hemsworth": "seccion-chris-hemsworth",
         "matt-damon": "seccion-matt-damon",
         "diego-peretti": "seccion-diego-peretti",
@@ -13051,6 +13069,13 @@ if(btnVolverBenAffleck) {
 const btnVolverColinFarrell = document.getElementById('btn-volver-colin-farrell');
 if(btnVolverColinFarrell) {
     btnVolverColinFarrell.addEventListener('click', () => {
+        cambiarSeccion(document.getElementById('seccion-actores'));
+    });
+}
+
+const btnVolverPattinson = document.getElementById('btn-volver-robert-pattinson');
+if(btnVolverPattinson) {
+    btnVolverPattinson.addEventListener('click', () => {
         cambiarSeccion(document.getElementById('seccion-actores'));
     });
 }
@@ -32333,6 +32358,16 @@ botonesFiltroAnya.forEach(boton => {
     });
 });
 inicializarFiltroTipoActor('seccion-anya-taylor-joy', 'btn-filtro-anya');
+
+const botonesFiltroPattinson = document.querySelectorAll('.btn-filtro-pattinson');
+botonesFiltroPattinson.forEach(boton => {
+    boton.addEventListener('click', function() {
+        botonesFiltroPattinson.forEach(b => b.classList.remove('activo'));
+        this.classList.add('activo');
+        aplicarFiltroTipoYDecadaActor('seccion-robert-pattinson', 'btn-filtro-pattinson');
+    });
+});
+inicializarFiltroTipoActor('seccion-robert-pattinson', 'btn-filtro-pattinson');
 
 const botonesFiltroZendaya = document.querySelectorAll('.btn-filtro-zendaya');
 botonesFiltroZendaya.forEach(boton => {
