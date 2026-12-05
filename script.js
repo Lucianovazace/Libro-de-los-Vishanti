@@ -39149,6 +39149,8 @@ const RECOPILA_DC = {
     "Superman: Las Primeras 100 Historietas #9": "Action Comics #33-35, Superman #9 y World's Best Comics #1 (1941)",
     "Superman: Las Primeras 100 Historietas #10": "Action Comics #36-38, Superman #10 y World's Finest Comics #2 (1941)",
     "Superman: Las Primeras 100 Historietas #11": "Action Comics #39-40, Superman #11-12 y World's Finest Comics #3 (1941)",
+    "Superman: Las Primeras 100 Historietas #12": "Action Comics #41-42 y Superman #12-13 (1941)",
+    "Detective Comics: 80 Años": "Detective Comics #1027, The Joker 80th Anniversary 100-Page Super Spectacular #1, Catwoman 80th Anniversary 100-Page Super Spectacular #1 y Robin 80th Anniversary 100-Page Super Spectacular #1 (2020)",
     "Superman: Las Primeras 100 Historietas #13": "Action Comics #43-44, Superman #13-14 y World's Finest Comics #4 (1941-42)",
     "Superman: Las Primeras 100 Historietas #14": "Action Comics #45-47 y Superman #14-15 (1942)",
     "Esenciales DC #21: Batman: Historias del Demonio": "Batman #232, #235, #240, #242-244, DC Special Series #15, Detective Comics #411, #485 y #489-490 (1971-80)",
