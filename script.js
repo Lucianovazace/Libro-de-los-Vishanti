@@ -2439,6 +2439,25 @@ const listaMedia = [
     { titulo: "The Wizard of Lies", categoria: "robert-de-niro", subtipo: "2010", tipo: "Película", fichaTecnicaId: "the-wizard-of-lies-2017", poster: "https://image.tmdb.org/t/p/w500/u0D2wqn84jlSOPKjdGpks9nMama.jpg" },
     { titulo: "Joker", categoria: "robert-de-niro", subtipo: "2010", tipo: "Película", fichaTecnicaId: "joker-2019", poster: "https://i.ebayimg.com/images/g/rI0AAOSw89NiRZ6k/s-l1200.jpg" },
     { titulo: "The Irishman", categoria: "robert-de-niro", subtipo: "2010", tipo: "Película", fichaTecnicaId: "the-irishman-2019", poster: "https://image.tmdb.org/t/p/w500/5nCjsUqjIAY4sqBxmTtYvSaiqXV.jpg" },
+    { titulo: "The Adventures of Rocky & Bullwinkle", categoria: "robert-de-niro", subtipo: "2000", tipo: "Película", fichaTecnicaId: "rocky-and-bullwinkle-2000", poster: "https://image.tmdb.org/t/p/w500/9VIU9RZ5yIVYQzXOFKX6nrHK0pl.jpg" },
+    { titulo: "Men of Honor", categoria: "robert-de-niro", subtipo: "2000", tipo: "Película", fichaTecnicaId: "men-of-honor-2000", poster: "https://image.tmdb.org/t/p/w500/t8FhoTxijiPEJ7jDQuGisfTV1Hp.jpg" },
+    { titulo: "Meet the Parents", categoria: "robert-de-niro", subtipo: "2000", tipo: "Película", fichaTecnicaId: "meet-the-parents-2000", poster: "https://image.tmdb.org/t/p/w500/gTDNSpzSuZuwoXiEGpCigzKyO5I.jpg" },
+    { titulo: "15 Minutes", categoria: "robert-de-niro", subtipo: "2000", tipo: "Película", fichaTecnicaId: "15-minutes-2001", poster: "https://image.tmdb.org/t/p/w500/kV3CCQxRxxXkZtJ4YALzf0YGwsw.jpg" },
+    { titulo: "The Score", categoria: "robert-de-niro", subtipo: "2000", tipo: "Película", fichaTecnicaId: "the-score-2001", poster: "https://image.tmdb.org/t/p/w500/btJX5Tt4WHn0AwQhYwghVumybK5.jpg" },
+    { titulo: "Showtime", categoria: "robert-de-niro", subtipo: "2000", tipo: "Película", fichaTecnicaId: "showtime-2002", poster: "https://image.tmdb.org/t/p/w500/8sIooUxXZo2blCVuAYbL2wkdUfD.jpg" },
+    { titulo: "City by the Sea", categoria: "robert-de-niro", subtipo: "2000", tipo: "Película", fichaTecnicaId: "city-by-the-sea-2002", poster: "https://image.tmdb.org/t/p/w500/ecrxbzFjtpiKlNeJFXSN12z8d4x.jpg" },
+    { titulo: "Analyze That", categoria: "robert-de-niro", subtipo: "2000", tipo: "Película", fichaTecnicaId: "analyze-that-2002", poster: "https://image.tmdb.org/t/p/w500/gLa5CX0d1hC5FIt5Y9gIqmMvPof.jpg" },
+    { titulo: "Godsend", categoria: "robert-de-niro", subtipo: "2000", tipo: "Película", fichaTecnicaId: "godsend-2004", poster: "https://image.tmdb.org/t/p/w500/oQHkKJ9tKvu1NCQE5e11wtlQv4K.jpg" },
+    { titulo: "Shark Tale", categoria: "robert-de-niro", subtipo: "2000", tipo: "Película", fichaTecnicaId: "shark-tale-2004", poster: "https://image.tmdb.org/t/p/w500/2ATk05zu94NiOkphav3um1eenJT.jpg" },
+    { titulo: "Meet the Fockers", categoria: "robert-de-niro", subtipo: "2000", tipo: "Película", fichaTecnicaId: "meet-the-fockers-2004", poster: "https://image.tmdb.org/t/p/w500/oASogSzort7dANiwyBAM7aIY7FW.jpg" },
+    { titulo: "The Bridge of San Luis Rey", categoria: "robert-de-niro", subtipo: "2000", tipo: "Película", fichaTecnicaId: "the-bridge-of-san-luis-rey-2004", poster: "https://image.tmdb.org/t/p/w500/jp26f92Z28eFVmwZ90Q09bnrBEB.jpg" },
+    { titulo: "Hide and Seek", categoria: "robert-de-niro", subtipo: "2000", tipo: "Película", fichaTecnicaId: "hide-and-seek-2005", poster: "https://image.tmdb.org/t/p/w500/3cuX9PH9dax3b7ljs92NMtu2Ay8.jpg" },
+    { titulo: "Arthur and the Invisibles", categoria: "robert-de-niro", subtipo: "2000", tipo: "Película", fichaTecnicaId: "arthur-and-the-invisibles-2006", poster: "https://image.tmdb.org/t/p/w500/gH27K0S7BiZCsNMxzOQTacG9IZp.jpg" },
+    { titulo: "The Good Shepherd", categoria: "robert-de-niro", subtipo: "2000", tipo: "Película", fichaTecnicaId: "the-good-shepherd-2006", poster: "https://image.tmdb.org/t/p/w500/i8sOSDbjNcg4MknJdHwsFW3gtfz.jpg" },
+    { titulo: "Stardust", categoria: "robert-de-niro", subtipo: "2000", tipo: "Película", fichaTecnicaId: "stardust-2007", poster: "https://image.tmdb.org/t/p/w500/wFyRlJByz1If6K89gMACzbKHGM2.jpg" },
+    { titulo: "What Just Happened", categoria: "robert-de-niro", subtipo: "2000", tipo: "Película", fichaTecnicaId: "what-just-happened-2008", poster: "https://image.tmdb.org/t/p/w500/o88aPDDMtdwQsPyXqSKhu98jjru.jpg" },
+    { titulo: "Righteous Kill", categoria: "robert-de-niro", subtipo: "2000", tipo: "Película", fichaTecnicaId: "righteous-kill-2008", poster: "https://image.tmdb.org/t/p/w500/wKL5pzUfGOqOFjf0VN47nXlZOAL.jpg" },
+    { titulo: "Everybody's Fine", categoria: "robert-de-niro", subtipo: "2000", tipo: "Película", fichaTecnicaId: "everybodys-fine-2009", poster: "https://image.tmdb.org/t/p/w500/qnC4ypkpviWgp4aHsXvWym38v56.jpg" },
     { titulo: "Wilde", categoria: "orlando-bloom", subtipo: "1990", tipo: "Película", fichaTecnicaId: "wilde-1997", poster: "https://image.tmdb.org/t/p/w500/66ieZHIIOkeQAjAi4ekFpcCLozA.jpg" },
     { titulo: "Black Hawk Down", categoria: "orlando-bloom", subtipo: "2000", tipo: "Película", fichaTecnicaId: "black-hawk-down-2001", poster: "https://image.tmdb.org/t/p/w500/7fU5dSqKRL4XHeEUz62rCKBfYok.jpg" },
     { titulo: "The Lord of the Rings: The Fellowship of the Ring", categoria: "orlando-bloom", subtipo: "2000", tipo: "Película", fichaTecnicaId: "lotr-fellowship-of-the-ring-2001", poster: "https://image.tmdb.org/t/p/w500/zBp7asKSnwi65rjIRWrWDltJ7cI.jpg" },
@@ -18140,6 +18159,18 @@ if (btnVolverFichaHawkeyeSerie) {
     }
 });
 
+["rocky-and-bullwinkle-2000", "men-of-honor-2000", "meet-the-parents-2000", "15-minutes-2001", "the-score-2001", "showtime-2002", "city-by-the-sea-2002", "analyze-that-2002", "godsend-2004", "shark-tale-2004", "meet-the-fockers-2004", "the-bridge-of-san-luis-rey-2004", "hide-and-seek-2005", "arthur-and-the-invisibles-2006", "stardust-2007", "what-just-happened-2008", "righteous-kill-2008", "everybodys-fine-2009"].forEach(id => {
+    const btn = document.getElementById('btn-volver-ficha-' + id);
+    if (btn) {
+        btn.addEventListener('click', () => {
+            const seccionFicha = document.getElementById('seccion-ficha-' + id);
+            const idOrigen = seccionFicha ? seccionFicha.dataset.origen : '';
+            const seccionOrigen = idOrigen ? document.getElementById(idOrigen) : null;
+            cambiarSeccion(seccionOrigen || document.getElementById('seccion-robert-de-niro'));
+        });
+    }
+});
+
 ["wilde-1997", "lotr-fellowship-of-the-ring-2001", "lotr-two-towers-2002", "ned-kelly-2003", "lotr-return-of-the-king-2003", "the-calcium-kid-2004", "troy-2004", "haven-2004", "kingdom-of-heaven-2005", "elizabethtown-2005", "love-and-other-disasters-2006", "new-york-i-love-you-2009", "sympathy-for-delicious-2010", "main-street-2010", "the-good-doctor-2011", "the-three-musketeers-2011", "zulu-2013", "hobbit-desolation-of-smaug-2013", "hobbit-battle-of-five-armies-2014", "digging-for-fire-2015", "unlocked-2017", "smart-chase-2017", "tour-de-pharmacy-2017", "carnival-row-serie", "the-outpost-2020", "romans-2017", "needle-in-a-timestack-2021", "the-prince-2021-serie", "gran-turismo-2023", "red-right-hand-2024", "peppas-cinema-party-2024", "the-cut-2025", "deep-cover-2025", "bucking-fastard-2026"].forEach(id => {
     const btn = document.getElementById('btn-volver-ficha-' + id);
     if (btn) {
@@ -18204,6 +18235,24 @@ const FICHAS_TECNICAS_TITULOS = {
     "the-comedian-2016": "The Comedian",
     "the-wizard-of-lies-2017": "The Wizard of Lies",
     "the-irishman-2019": "The Irishman",
+    "rocky-and-bullwinkle-2000": "The Adventures of Rocky & Bullwinkle",
+    "men-of-honor-2000": "Men of Honor",
+    "meet-the-parents-2000": "Meet the Parents",
+    "15-minutes-2001": "15 Minutes",
+    "the-score-2001": "The Score",
+    "showtime-2002": "Showtime",
+    "city-by-the-sea-2002": "City by the Sea",
+    "analyze-that-2002": "Analyze That",
+    "godsend-2004": "Godsend",
+    "shark-tale-2004": "Shark Tale",
+    "meet-the-fockers-2004": "Meet the Fockers",
+    "the-bridge-of-san-luis-rey-2004": "The Bridge of San Luis Rey",
+    "hide-and-seek-2005": "Hide and Seek",
+    "arthur-and-the-invisibles-2006": "Arthur and the Invisibles",
+    "stardust-2007": "Stardust",
+    "what-just-happened-2008": "What Just Happened",
+    "righteous-kill-2008": "Righteous Kill",
+    "everybodys-fine-2009": "Everybody's Fine",
     "wilde-1997": "Wilde",
     "lotr-fellowship-of-the-ring-2001": "The Lord of the Rings: The Fellowship of the Ring",
     "lotr-two-towers-2002": "The Lord of the Rings: The Two Towers",
@@ -19448,6 +19497,193 @@ function inyectarReparto(seccionFichaId, elenco, director) {
 }
 
 const REPARTO_PELICULAS = {
+    "rocky-and-bullwinkle-2000": {
+        director: "Des McAnuff",
+        elenco: [
+            { actor: "Rene Russo", personaje: "Natasha" },
+            { actor: "Jason Alexander", personaje: "Boris" },
+            { actor: "Robert De Niro", personaje: "Líder Intrépido" },
+            { actor: "Piper Perabo", personaje: "Karen Sympathy" },
+            { actor: "June Foray", personaje: "Rocky (voz)" },
+            { actor: "Keith Scott", personaje: "Bullwinkle (voz)" }
+        ]
+    },
+    "men-of-honor-2000": {
+        director: "George Tillman Jr.",
+        elenco: [
+            { actor: "Robert De Niro", personaje: "Billy Sunday" },
+            { actor: "Cuba Gooding Jr.", personaje: "Carl Brashear" },
+            { actor: "Charlize Theron", personaje: "Gwen Sunday" },
+            { actor: "Aunjanue Ellis-Taylor", personaje: "Jo" },
+            { actor: "Hal Holbrook", personaje: "Mr. Pappy" },
+            { actor: "Michael Rapaport", personaje: "Snowhill" }
+        ]
+    },
+    "meet-the-parents-2000": {
+        director: "Jay Roach",
+        elenco: [
+            { actor: "Ben Stiller", personaje: "Greg Focker" },
+            { actor: "Robert De Niro", personaje: "Jack Byrnes" },
+            { actor: "Teri Polo", personaje: "Pam Byrnes" },
+            { actor: "Blythe Danner", personaje: "Dina Byrnes" },
+            { actor: "Owen Wilson", personaje: "Kevin" }
+        ]
+    },
+    "15-minutes-2001": {
+        director: "John Herzfeld",
+        elenco: [
+            { actor: "Robert De Niro", personaje: "Eddie Flemming" },
+            { actor: "Edward Burns", personaje: "Jordy Warsaw" },
+            { actor: "Kelsey Grammer", personaje: "Robert Hawkins" },
+            { actor: "Avery Brooks", personaje: "Leon Jackson" },
+            { actor: "Melina Kanakaredes", personaje: "Nicolette" },
+            { actor: "Karel Roden", personaje: "Emil" }
+        ]
+    },
+    "the-score-2001": {
+        director: "Frank Oz",
+        elenco: [
+            { actor: "Robert De Niro", personaje: "Nick Wells" },
+            { actor: "Edward Norton", personaje: "Jack Teller" },
+            { actor: "Marlon Brando", personaje: "Max" },
+            { actor: "Angela Bassett", personaje: "Diane" },
+            { actor: "Gary Farmer", personaje: "Burt" }
+        ]
+    },
+    "showtime-2002": {
+        director: "Tom Dey",
+        elenco: [
+            { actor: "Robert De Niro", personaje: "Mitch Preston" },
+            { actor: "Eddie Murphy", personaje: "Trey Sellars" },
+            { actor: "Rene Russo", personaje: "Chase Renzi" },
+            { actor: "William Shatner", personaje: "Él mismo" },
+            { actor: "Nestor Serrano", personaje: "Ray" }
+        ]
+    },
+    "city-by-the-sea-2002": {
+        director: "Michael Caton-Jones",
+        elenco: [
+            { actor: "Robert De Niro", personaje: "Vincent LaMarca" },
+            { actor: "Frances McDormand", personaje: "Michelle" },
+            { actor: "James Franco", personaje: "Joey" },
+            { actor: "Eliza Dushku", personaje: "Gina" },
+            { actor: "William Forsythe", personaje: "Spyder" }
+        ]
+    },
+    "analyze-that-2002": {
+        director: "Harold Ramis",
+        elenco: [
+            { actor: "Robert De Niro", personaje: "Paul Vitti" },
+            { actor: "Billy Crystal", personaje: "Ben Sobel" },
+            { actor: "Lisa Kudrow", personaje: "Laura Sobel" },
+            { actor: "Joe Viterelli", personaje: "Jelly" },
+            { actor: "Cathy Moriarty", personaje: "Patti LoPresti" }
+        ]
+    },
+    "godsend-2004": {
+        director: "Nick Hamm",
+        elenco: [
+            { actor: "Greg Kinnear", personaje: "Paul Duncan" },
+            { actor: "Rebecca Romijn", personaje: "Jessie Duncan" },
+            { actor: "Robert De Niro", personaje: "Richard Wells" },
+            { actor: "Cameron Bright", personaje: "Adam Duncan" },
+            { actor: "Zoie Palmer", personaje: "Susan" }
+        ]
+    },
+    "shark-tale-2004": {
+        director: "Vicky Jenson, Bibo Bergeron, Rob Letterman",
+        elenco: [
+            { actor: "Will Smith", personaje: "Oscar (voz)" },
+            { actor: "Robert De Niro", personaje: "Don Lino (voz)" },
+            { actor: "Renée Zellweger", personaje: "Angie (voz)" },
+            { actor: "Jack Black", personaje: "Lenny (voz)" },
+            { actor: "Angelina Jolie", personaje: "Lola (voz)" }
+        ]
+    },
+    "meet-the-fockers-2004": {
+        director: "Jay Roach",
+        elenco: [
+            { actor: "Ben Stiller", personaje: "Greg Focker" },
+            { actor: "Robert De Niro", personaje: "Jack Byrnes" },
+            { actor: "Dustin Hoffman", personaje: "Bernie Focker" },
+            { actor: "Barbra Streisand", personaje: "Roz Focker" },
+            { actor: "Teri Polo", personaje: "Pam Byrnes" },
+            { actor: "Blythe Danner", personaje: "Dina Byrnes" }
+        ]
+    },
+    "the-bridge-of-san-luis-rey-2004": {
+        director: "Mary McGuckian",
+        elenco: [
+            { actor: "Gabriel Byrne", personaje: "Hermano Juniper" },
+            { actor: "F. Murray Abraham", personaje: "Virrey del Perú" },
+            { actor: "Kathy Bates", personaje: "La Marquesa" },
+            { actor: "Robert De Niro", personaje: "Arzobispo" },
+            { actor: "Harvey Keitel", personaje: "Tío Pío" },
+            { actor: "Pilar López de Ayala", personaje: "La Perricholi" }
+        ]
+    },
+    "hide-and-seek-2005": {
+        director: "John Polson",
+        elenco: [
+            { actor: "Robert De Niro", personaje: "David Callaway" },
+            { actor: "Dakota Fanning", personaje: "Emily Callaway" },
+            { actor: "Famke Janssen", personaje: "Katherine" },
+            { actor: "Elisabeth Shue", personaje: "Elizabeth" },
+            { actor: "Amy Irving", personaje: "Alison Callaway" }
+        ]
+    },
+    "arthur-and-the-invisibles-2006": {
+        director: "Luc Besson",
+        elenco: [
+            { actor: "Freddie Highmore", personaje: "Arthur" },
+            { actor: "Mia Farrow", personaje: "Daisy" },
+            { actor: "Madonna", personaje: "Princesa Selenia (voz)" },
+            { actor: "Robert De Niro", personaje: "Rey Sifrat (voz)" },
+            { actor: "Adam LeFevre", personaje: "Davido" }
+        ]
+    },
+    "stardust-2007": {
+        director: "Matthew Vaughn",
+        elenco: [
+            { actor: "Charlie Cox", personaje: "Tristan" },
+            { actor: "Claire Danes", personaje: "Yvaine" },
+            { actor: "Michelle Pfeiffer", personaje: "Lamia" },
+            { actor: "Mark Strong", personaje: "Septimus" },
+            { actor: "Robert De Niro", personaje: "Capitán Shakespeare" }
+        ]
+    },
+    "what-just-happened-2008": {
+        director: "Barry Levinson",
+        elenco: [
+            { actor: "Robert De Niro", personaje: "Ben" },
+            { actor: "Sean Penn", personaje: "Él mismo" },
+            { actor: "Bruce Willis", personaje: "Él mismo" },
+            { actor: "Robin Wright", personaje: "Kelly" },
+            { actor: "Stanley Tucci", personaje: "Scott Solomon" },
+            { actor: "John Turturro", personaje: "Dick Bell" }
+        ]
+    },
+    "righteous-kill-2008": {
+        director: "Jon Avnet",
+        elenco: [
+            { actor: "Robert De Niro", personaje: "Turk" },
+            { actor: "Al Pacino", personaje: "Rooster" },
+            { actor: "50 Cent", personaje: "Spider" },
+            { actor: "Carla Gugino", personaje: "Karen Corelli" },
+            { actor: "John Leguizamo", personaje: "Perez" },
+            { actor: "Donnie Wahlberg", personaje: "Riley" }
+        ]
+    },
+    "everybodys-fine-2009": {
+        director: "Kirk Jones",
+        elenco: [
+            { actor: "Robert De Niro", personaje: "Frank Goode" },
+            { actor: "Drew Barrymore", personaje: "Rosie" },
+            { actor: "Kate Beckinsale", personaje: "Amy" },
+            { actor: "Sam Rockwell", personaje: "Robert" },
+            { actor: "Melissa Leo", personaje: "Colleen" }
+        ]
+    },
     "machete-2010": {
         director: "Robert Rodriguez, Ethan Maniquis",
         elenco: [
