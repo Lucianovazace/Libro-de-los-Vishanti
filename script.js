@@ -885,7 +885,7 @@ const listaMedia = [
     { titulo: "The Running Man", categoria: "glen-powell", subtipo: "2020", tipo: "Película", poster: "https://image.tmdb.org/t/p/original/bnGKTYXVkQp0TKWRfAvTTY1y2XC.jpg" },
     { titulo: "Chad Powers", categoria: "glen-powell", subtipo: "2020", tipo: "Serie", poster: "https://image.tmdb.org/t/p/original/ovfOq7OirvflUvKTHKUmkFwPqCU.jpg" },
     { titulo: "How to Make a Killing", categoria: "glen-powell", subtipo: "2020", tipo: "Película", poster: "https://image.tmdb.org/t/p/w220_and_h330_face/kw7x5mSmHhoeeqwXLwXTBsofD1N.jpg" },
-    { titulo: "Super Mario Galaxy", categoria: "glen-powell", subtipo: "2020", tipo: "Película", poster: "https://image.tmdb.org/t/p/w500/4Js0gYWxuvTN6b8iAaSF1cSQzBs.jpg" },
+    { titulo: "Super Mario Galaxy", categoria: "glen-powell", subtipo: "2020", tipo: "Película", fichaTecnicaId: "the-super-mario-galaxy-movie-2026", poster: "https://image.tmdb.org/t/p/w500/4Js0gYWxuvTN6b8iAaSF1cSQzBs.jpg" },
 
     // --- ISABELA MERCED ---
     { titulo: "Spirit Untamed", categoria: "isabela-merced", subtipo: "2020", tipo: "Película", fichaTecnicaId: "spirit-untamed", poster: "https://image.tmdb.org/t/p/original/q4WaFHk9Vp1poc88X1szwFRtYc5.jpg" },
@@ -1889,6 +1889,35 @@ const listaMedia = [
     { titulo: "Jimpa", categoria: "olivia-colman", subtipo: "2020", tipo: "Película", fichaTecnicaId: "jimpa-2025", poster: "https://image.tmdb.org/t/p/w500/giSERsYBGUcfj9ctB0h9d5ympo8.jpg" },
     { titulo: "Wicker", categoria: "olivia-colman", subtipo: "2020", tipo: "Película", fichaTecnicaId: "wicker-2026", poster: "https://image.tmdb.org/t/p/w500/1LLAI48AJwlWOd6IE6La0OXieBt.jpg" },
     { titulo: "Pride and Prejudice", categoria: "olivia-colman", subtipo: "2020", tipo: "Serie", fichaTecnicaId: "pride-and-prejudice-2026-serie", poster: "https://image.tmdb.org/t/p/w500/bXXPLMqdWikH5KfdgKcClTssgzQ.jpg" },
+    { titulo: "Viking Quest", categoria: "anya-taylor-joy", subtipo: "2010", tipo: "Película", fichaTecnicaId: "viking-quest-2014", poster: "https://image.tmdb.org/t/p/w500/grma5z8uPKan8IR4DdtXm1g2BWz.jpg" },
+    { titulo: "The Witch", categoria: "anya-taylor-joy", subtipo: "2010", tipo: "Película", fichaTecnicaId: "the-witch-2015", poster: "https://image.tmdb.org/t/p/w500/zap5hpFCWSvdWSuPGAQyjUv2wAC.jpg" },
+    { titulo: "Atlantis", categoria: "anya-taylor-joy", subtipo: "2010", tipo: "Serie", fichaTecnicaId: "atlantis-serie", poster: "https://image.tmdb.org/t/p/w500/i9sGd3vAvGGRjpQ60WZ8x5adV4d.jpg" },
+    { titulo: "Morgan", categoria: "anya-taylor-joy", subtipo: "2010", tipo: "Película", fichaTecnicaId: "morgan-2016", poster: "https://image.tmdb.org/t/p/w500/9Icdrm32iwYXiXwuhgVr5LnSP3E.jpg" },
+    { titulo: "Barry", categoria: "anya-taylor-joy", subtipo: "2010", tipo: "Película", fichaTecnicaId: "barry-2016", poster: "https://image.tmdb.org/t/p/w500/rGpWxSspU2KFItp5AgMPtRSvxv.jpg" },
+    { titulo: "Split", categoria: "anya-taylor-joy", subtipo: "2010", tipo: "Película", fichaTecnicaId: "split-2016", poster: "https://image.tmdb.org/t/p/w500/ow2BSQGKJtZpH2zZY1rmX8eXKAi.jpg" },
+    { titulo: "Marrowbone", categoria: "anya-taylor-joy", subtipo: "2010", tipo: "Película", fichaTecnicaId: "marrowbone-2017", poster: "https://image.tmdb.org/t/p/w500/iX77zMSqUv2Qt7ToEnN2mmEudEf.jpg" },
+    { titulo: "The Miniaturist", categoria: "anya-taylor-joy", subtipo: "2010", tipo: "Serie", fichaTecnicaId: "the-miniaturist-serie", poster: "https://image.tmdb.org/t/p/w500/bO57OA7pR4dXBQLTshuDEpkPyHF.jpg" },
+    { titulo: "Thoroughbreds", categoria: "anya-taylor-joy", subtipo: "2010", tipo: "Película", fichaTecnicaId: "thoroughbreds-2018", poster: "https://image.tmdb.org/t/p/w500/4rDq8JKasevFuntfBqSGi8kaHPJ.jpg" },
+    { titulo: "Glass", categoria: "anya-taylor-joy", subtipo: "2010", tipo: "Película", fichaTecnicaId: "glass-2019", poster: "https://image.tmdb.org/t/p/w500/9CpYHHtykjQZowRE2TZyYJMhZ9l.jpg" },
+    { titulo: "Playmobil: The Movie", categoria: "anya-taylor-joy", subtipo: "2010", tipo: "Película", fichaTecnicaId: "playmobil-the-movie-2019", poster: "https://image.tmdb.org/t/p/w500/izOwa3HiYUfhv1Li0erHT2X9x75.jpg" },
+    { titulo: "Peaky Blinders", categoria: "anya-taylor-joy", subtipo: "2010", tipo: "Serie", fichaTecnicaId: "peaky-blinders-serie", poster: "https://image.tmdb.org/t/p/w500/bGZn5RVzMMXju4ev7xbl1aLdXqq.jpg" },
+    { titulo: "The Dark Crystal: Age of Resistance", categoria: "anya-taylor-joy", subtipo: "2010", tipo: "Serie", fichaTecnicaId: "the-dark-crystal-age-of-resistance-serie", poster: "https://image.tmdb.org/t/p/w500/mbyMg8conoYqbda0pb57bmlatx1.jpg" },
+    { titulo: "Emma.", categoria: "anya-taylor-joy", subtipo: "2020", tipo: "Película", fichaTecnicaId: "emma-2020", poster: "https://image.tmdb.org/t/p/w500/uHpHzbHLSsVmAuuGuQSpyVDZmDc.jpg" },
+    { titulo: "Radioactive", categoria: "anya-taylor-joy", subtipo: "2020", tipo: "Película", fichaTecnicaId: "radioactive-2020", poster: "https://image.tmdb.org/t/p/w500/akHIQu8W3rOgT28r25ggXaKcQIr.jpg" },
+    { titulo: "The New Mutants", categoria: "anya-taylor-joy", subtipo: "2020", tipo: "Película", fichaTecnicaId: "the-new-mutants", poster: "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ5OVOtNIm-bqGtCUI1SICMA58EJGV7_5_y7oDu9Zf27WcV6YdCE64CVQSf&s=10" },
+    { titulo: "The Queen's Gambit", categoria: "anya-taylor-joy", subtipo: "2020", tipo: "Serie", fichaTecnicaId: "the-queens-gambit-serie", poster: "https://image.tmdb.org/t/p/w500/aGZDuewndZXq1Zt4jLLuGft9YrR.jpg" },
+    { titulo: "Cinderella: A Comic Relief Pantomime for Christmas", categoria: "anya-taylor-joy", subtipo: "2020", tipo: "Película", fichaTecnicaId: "cinderella-comic-relief-pantomime-2020", poster: "https://image.tmdb.org/t/p/w500/qel5WzjMbLKQKdKEzf9TtZYgtn2.jpg" },
+    { titulo: "Here Are the Young Men", categoria: "anya-taylor-joy", subtipo: "2020", tipo: "Película", fichaTecnicaId: "here-are-the-young-men-2021", poster: "https://image.tmdb.org/t/p/w500/7fUrq1mtyk0I0kFWy7KqaKfHqD8.jpg" },
+    { titulo: "Last Night in Soho", categoria: "anya-taylor-joy", subtipo: "2020", tipo: "Película", fichaTecnicaId: "last-night-in-soho-2021", poster: "https://image.tmdb.org/t/p/w500/5iGVofFc0mCr8aJYsVICm42ThIu.jpg" },
+    { titulo: "The Northman", categoria: "anya-taylor-joy", subtipo: "2020", tipo: "Película", fichaTecnicaId: "the-northman-2022", poster: "https://image.tmdb.org/t/p/w500/zhLKlUaF1SEpO58ppHIAyENkwgw.jpg" },
+    { titulo: "Amsterdam", categoria: "anya-taylor-joy", subtipo: "2020", tipo: "Película", fichaTecnicaId: "amsterdam-2022", poster: "https://m.media-amazon.com/images/M/MV5BNzgxNTQzYTEtMDI3Yi00OGQ1LWFkNGMtZDEyM2JlYmE0YzUyXkEyXkFqcGc@.V1.jpg" },
+    { titulo: "The Menu", categoria: "anya-taylor-joy", subtipo: "2020", tipo: "Película", fichaTecnicaId: "the-menu-2022", poster: "https://image.tmdb.org/t/p/w500/iffhVf89fORWryPNc0SUimqcRDm.jpg" },
+    { titulo: "The Super Mario Bros. Movie", categoria: "anya-taylor-joy", subtipo: "2020", tipo: "Película", fichaTecnicaId: "the-super-mario-bros-movie-2023", poster: "https://image.tmdb.org/t/p/w500/ivujxsfjTxkhaxVKq2ZSTcQl5DY.jpg" },
+    { titulo: "Furiosa: A Mad Max Saga", categoria: "anya-taylor-joy", subtipo: "2020", tipo: "Película", fichaTecnicaId: "furiosa-2024", poster: "https://image.tmdb.org/t/p/w500/9jtWQFpSQbqYQODa09J9mtrLSZU.jpg" },
+    { titulo: "The Gorge", categoria: "anya-taylor-joy", subtipo: "2020", tipo: "Película", fichaTecnicaId: "the-gorge-2025", poster: "https://image.tmdb.org/t/p/w500/xj63YtNo9NlnspYpLR29A9fuxBb.jpg" },
+    { titulo: "The Super Mario Galaxy Movie", categoria: "anya-taylor-joy", subtipo: "2020", tipo: "Película", fichaTecnicaId: "the-super-mario-galaxy-movie-2026", poster: "https://image.tmdb.org/t/p/w500/bIMyyqHs9087tvi5dU7RDgzQeWm.jpg" },
+    { titulo: "Lucky", categoria: "anya-taylor-joy", subtipo: "2020", tipo: "Serie", fichaTecnicaId: "lucky-2026-serie", poster: "https://image.tmdb.org/t/p/w500/xsrkiXg8EuNNtbPtbmvCxg95gK7.jpg" },
+    { titulo: "Sacrifice", categoria: "anya-taylor-joy", subtipo: "2020", tipo: "Película", fichaTecnicaId: "sacrifice-2026", poster: "https://image.tmdb.org/t/p/w500/aq09lGYP1rK0tzse4dJRvYK87od.jpg" },
     { titulo: "Spider-Man: Homecoming", categoria: "zendaya", subtipo: "2010", tipo: "Película", fichaTecnicaId: "spiderman-homecoming", poster: "https://m.media-amazon.com/images/I/A1mjWWH6mFL.jpg" },
     { titulo: "The Greatest Showman", categoria: "zendaya", subtipo: "2010", tipo: "Película", fichaTecnicaId: "el-gran-showman-2017", poster: "https://image.tmdb.org/t/p/original/kXHTyYMrJwuFGEXg5RXtJOboIpD.jpg" },
     { titulo: "Spider-Man: Far From Home", categoria: "zendaya", subtipo: "2010", tipo: "Película", fichaTecnicaId: "spiderman-far-from-home", poster: "https://cdn.marvel.com/content/2x/ffh_poster_onesheet.webp" },
@@ -5763,6 +5792,16 @@ const colecciones = [
         peliculas: []
     },
     {
+        id: "anya-taylor-joy",
+        titulo: "Anya Taylor-Joy",
+        categoria: "actores",
+        poster: "https://image.tmdb.org/t/p/w500/aGZDuewndZXq1Zt4jLLuGft9YrR.jpg",
+        esContenedor: true,
+        etiqueta: "Actriz",
+        progresoCategoria: "anya-taylor-joy",
+        peliculas: []
+    },
+    {
         id: "zendaya",
         titulo: "Zendaya",
         categoria: "actores",
@@ -9499,6 +9538,7 @@ function abrirColeccion(colId) {
         'emma-watson': '.btn-filtro-watson[data-tipo="2010"]',
         'hugh-jackman': '.btn-filtro-jackman[data-tipo="2020"]',
         'olivia-colman': '.btn-filtro-colman[data-tipo="2020"]',
+        'anya-taylor-joy': '.btn-filtro-anya[data-tipo="2020"]',
         'zendaya': '.btn-filtro-zendaya[data-tipo="2020"]',
         'emma-corrin': '.btn-filtro-corrin[data-tipo="2020"]',
         'harrison-ford': '.btn-filtro-harrisonford[data-tipo="2020"]',
@@ -9774,6 +9814,7 @@ function renderizarContenido() {
         "emma-watson": "seccion-emma-watson",
         "hugh-jackman": "seccion-hugh-jackman",
         "olivia-colman": "seccion-olivia-colman",
+        "anya-taylor-joy": "seccion-anya-taylor-joy",
         "zendaya": "seccion-zendaya",
         "emma-corrin": "seccion-emma-corrin",
         "harrison-ford": "seccion-harrison-ford",
@@ -11140,6 +11181,21 @@ botonesFiltroBiblioteca.forEach(boton => {
 // idFicha -> títulos alternativos separados por "|". Para sumar uno nuevo, agregá una línea.
 // ==========================================
 const TITULOS_ES_BUSQUEDA = {
+    "the-super-mario-galaxy-movie-2026": "Super Mario Galaxy: La película",
+    "furiosa-2024": "Furiosa: De la saga Mad Max",
+    "the-super-mario-bros-movie-2023": "Super Mario Bros.: La película",
+    "the-menu-2022": "El menú",
+    "the-northman-2022": "El hombre del norte",
+    "last-night-in-soho-2021": "El misterio de Soho",
+    "the-queens-gambit-serie": "Gambito de dama",
+    "radioactive-2020": "Madame Curie",
+    "the-dark-crystal-age-of-resistance-serie": "Cristal Oscuro: La era de la resistencia",
+    "playmobil-the-movie-2019": "Playmobil: La película",
+    "thoroughbreds-2018": "Purasangre",
+    "marrowbone-2017": "El secreto de Marrowbone",
+    "the-miniaturist-serie": "La casa de las miniaturas",
+    "split-2016": "Fragmentado",
+    "the-witch-2015": "La bruja",
     "the-father-2020": "El padre",
     "the-iron-lady-2011": "La dama de hierro",
     "murder-on-the-orient-express-2017": "Asesinato en el Expreso de Oriente",
@@ -12476,6 +12532,13 @@ if(btnVolverHughJackman) {
 const btnVolverOliviaColman = document.getElementById('btn-volver-olivia-colman');
 if(btnVolverOliviaColman) {
     btnVolverOliviaColman.addEventListener('click', () => {
+        cambiarSeccion(document.getElementById('seccion-actores'));
+    });
+}
+
+const btnVolverAnya = document.getElementById('btn-volver-anya-taylor-joy');
+if(btnVolverAnya) {
+    btnVolverAnya.addEventListener('click', () => {
         cambiarSeccion(document.getElementById('seccion-actores'));
     });
 }
@@ -16991,6 +17054,18 @@ if (btnVolverFichaHawkeyeSerie) {
     }
 });
 
+["lucky-2026-serie", "sacrifice-2026", "the-super-mario-galaxy-movie-2026", "the-gorge-2025", "furiosa-2024", "the-super-mario-bros-movie-2023", "the-menu-2022", "the-northman-2022", "last-night-in-soho-2021", "the-queens-gambit-serie", "radioactive-2020", "here-are-the-young-men-2021", "emma-2020", "the-dark-crystal-age-of-resistance-serie", "peaky-blinders-serie", "playmobil-the-movie-2019", "glass-2019", "thoroughbreds-2018", "marrowbone-2017", "the-miniaturist-serie", "split-2016", "barry-2016", "morgan-2016", "the-witch-2015", "atlantis-serie", "viking-quest-2014"].forEach(id => {
+    const btn = document.getElementById('btn-volver-ficha-' + id);
+    if (btn) {
+        btn.addEventListener('click', () => {
+            const seccionFicha = document.getElementById('seccion-ficha-' + id);
+            const idOrigen = seccionFicha ? seccionFicha.dataset.origen : '';
+            const seccionOrigen = idOrigen ? document.getElementById(idOrigen) : null;
+            cambiarSeccion(seccionOrigen || document.getElementById('seccion-anya-taylor-joy'));
+        });
+    }
+});
+
 const btnVolverFichaLegoJurassicWorld = document.getElementById('btn-volver-ficha-lego-jurassic-world');
 
 
@@ -17002,6 +17077,32 @@ const btnVolverFichaLegoJurassicWorld = document.getElementById('btn-volver-fich
 // nueva, mientras el juego ya esté agregado a alguna colección.
 // ==========================================
 const FICHAS_TECNICAS_TITULOS = {
+    "lucky-2026-serie": "Lucky",
+    "sacrifice-2026": "Sacrifice",
+    "the-super-mario-galaxy-movie-2026": "The Super Mario Galaxy Movie",
+    "the-gorge-2025": "The Gorge",
+    "furiosa-2024": "Furiosa: A Mad Max Saga",
+    "the-super-mario-bros-movie-2023": "The Super Mario Bros. Movie",
+    "the-menu-2022": "The Menu",
+    "the-northman-2022": "The Northman",
+    "last-night-in-soho-2021": "Last Night in Soho",
+    "the-queens-gambit-serie": "The Queen's Gambit",
+    "radioactive-2020": "Radioactive",
+    "here-are-the-young-men-2021": "Here Are the Young Men",
+    "emma-2020": "Emma.",
+    "the-dark-crystal-age-of-resistance-serie": "The Dark Crystal: Age of Resistance",
+    "peaky-blinders-serie": "Peaky Blinders",
+    "playmobil-the-movie-2019": "Playmobil: The Movie",
+    "glass-2019": "Glass",
+    "thoroughbreds-2018": "Thoroughbreds",
+    "marrowbone-2017": "Marrowbone",
+    "the-miniaturist-serie": "The Miniaturist",
+    "split-2016": "Split",
+    "barry-2016": "Barry",
+    "morgan-2016": "Morgan",
+    "the-witch-2015": "The Witch",
+    "atlantis-serie": "Atlantis",
+    "viking-quest-2014": "Viking Quest",
     "the-fox-2026": "The Fox",
     "jimpa-2025": "Jimpa",
     "wicker-2026": "Wicker",
@@ -18059,6 +18160,296 @@ function inyectarReparto(seccionFichaId, elenco, director) {
 }
 
 const REPARTO_PELICULAS = {
+    "lucky-2026-serie": {
+        director: "Jonathan Tropper (creador)",
+        elenco: [
+            { actor: "Anya Taylor-Joy", personaje: "Luciana \"Lucky\" Armstrong" },
+            { actor: "Annette Bening", personaje: "Priscilla Masterson" },
+            { actor: "Clifton Collins Jr.", personaje: "Harris Dutch" },
+            { actor: "Aunjanue Ellis-Taylor", personaje: "Agente Billie Rand" },
+            { actor: "Timothy Olyphant", personaje: "John Armstrong" }
+        ]
+    },
+    "sacrifice-2026": {
+        director: "Romain Gavras",
+        elenco: [
+            { actor: "Chris Evans", personaje: "Mike Tyler" },
+            { actor: "Anya Taylor-Joy", personaje: "Joan" },
+            { actor: "Vincent Cassel", personaje: "Ben Bracken" },
+            { actor: "Salma Hayek Pinault", personaje: "Gloria Bracken" },
+            { actor: "John Malkovich", personaje: "Gunnar" },
+            { actor: "Charli xcx", personaje: "Madre Naturaleza" },
+            { actor: "Sam Richardson", personaje: "Oliver" }
+        ]
+    },
+    "the-super-mario-galaxy-movie-2026": {
+        director: "Aaron Horvath y Michael Jelenic",
+        elenco: [
+            { actor: "Chris Pratt", personaje: "Mario (voz)" },
+            { actor: "Charlie Day", personaje: "Luigi (voz)" },
+            { actor: "Anya Taylor-Joy", personaje: "Princesa Peach (voz)" },
+            { actor: "Jack Black", personaje: "Bowser (voz)" },
+            { actor: "Keegan-Michael Key", personaje: "Toad (voz)" },
+            { actor: "Benny Safdie", personaje: "Bowser Jr. (voz)" },
+            { actor: "Donald Glover", personaje: "Yoshi (voz)" }
+        ]
+    },
+    "the-gorge-2025": {
+        director: "Scott Derrickson",
+        elenco: [
+            { actor: "Miles Teller", personaje: "Levi" },
+            { actor: "Anya Taylor-Joy", personaje: "Drasa" },
+            { actor: "Sigourney Weaver", personaje: "Bartholomew" },
+            { actor: "Ṣọpẹ́ Dìrísù", personaje: "J.D." },
+            { actor: "William Houston", personaje: "Erikas" },
+            { actor: "Kobna Holdbrook-Smith", personaje: "Comandante" }
+        ]
+    },
+    "furiosa-2024": {
+        director: "George Miller",
+        elenco: [
+            { actor: "Anya Taylor-Joy", personaje: "Furiosa" },
+            { actor: "Chris Hemsworth", personaje: "Dementus" },
+            { actor: "Tom Burke", personaje: "Praetorian Jack" },
+            { actor: "Alyla Browne", personaje: "Furiosa niña" },
+            { actor: "Lachy Hulme", personaje: "Immortan Joe / Rizzdale Pell" }
+        ]
+    },
+    "the-super-mario-bros-movie-2023": {
+        director: "Aaron Horvath y Michael Jelenic",
+        elenco: [
+            { actor: "Chris Pratt", personaje: "Mario (voz)" },
+            { actor: "Anya Taylor-Joy", personaje: "Princesa Peach (voz)" },
+            { actor: "Charlie Day", personaje: "Luigi (voz)" },
+            { actor: "Jack Black", personaje: "Bowser (voz)" },
+            { actor: "Keegan-Michael Key", personaje: "Toad (voz)" },
+            { actor: "Seth Rogen", personaje: "Donkey Kong (voz)" },
+            { actor: "Fred Armisen", personaje: "Cranky Kong (voz)" }
+        ]
+    },
+    "the-menu-2022": {
+        director: "Mark Mylod",
+        elenco: [
+            { actor: "Anya Taylor-Joy", personaje: "Margot" },
+            { actor: "Ralph Fiennes", personaje: "Chef Slowik" },
+            { actor: "Nicholas Hoult", personaje: "Tyler" },
+            { actor: "Janet McTeer", personaje: "Lillian" },
+            { actor: "Paul Adelstein", personaje: "Ted" },
+            { actor: "Rob Yang", personaje: "Bryce" },
+            { actor: "Aimee Carrero", personaje: "Felicity" }
+        ]
+    },
+    "the-northman-2022": {
+        director: "Robert Eggers",
+        elenco: [
+            { actor: "Alexander Skarsgård", personaje: "Amleth" },
+            { actor: "Nicole Kidman", personaje: "Reina Gudrún" },
+            { actor: "Claes Bang", personaje: "Fjölnir" },
+            { actor: "Ethan Hawke", personaje: "Rey Aurvandil" },
+            { actor: "Anya Taylor-Joy", personaje: "Olga" },
+            { actor: "Gustav Lindh", personaje: "Thórir" }
+        ]
+    },
+    "last-night-in-soho-2021": {
+        director: "Edgar Wright",
+        elenco: [
+            { actor: "Thomasin McKenzie", personaje: "Eloise Turner" },
+            { actor: "Anya Taylor-Joy", personaje: "Sandie" },
+            { actor: "Matt Smith", personaje: "Jack" },
+            { actor: "Rita Tushingham", personaje: "Peggy Turner" },
+            { actor: "Michael Ajao", personaje: "John" },
+            { actor: "Synnøve Karlsen", personaje: "Jocasta" }
+        ]
+    },
+    "the-queens-gambit-serie": {
+        director: "Scott Frank y Allan Scott (creadores)",
+        elenco: [
+            { actor: "Anya Taylor-Joy", personaje: "Beth Harmon" },
+            { actor: "Chloe Pirrie", personaje: "Alice Harmon" },
+            { actor: "Marcin Dorociński", personaje: "Vasily Borgov" },
+            { actor: "Matthew Dennis Lewis", personaje: "Matt" },
+            { actor: "Russell Dennis Lewis", personaje: "Mike" }
+        ]
+    },
+    "radioactive-2020": {
+        director: "Marjane Satrapi",
+        elenco: [
+            { actor: "Rosamund Pike", personaje: "Marie Curie" },
+            { actor: "Sam Riley", personaje: "Pierre Curie" },
+            { actor: "Aneurin Barnard", personaje: "Paul Langevin" },
+            { actor: "Simon Russell Beale", personaje: "Profesor Lippmann" },
+            { actor: "Anya Taylor-Joy", personaje: "Irène a los 18" }
+        ]
+    },
+    "here-are-the-young-men-2021": {
+        director: "Eoin Macken",
+        elenco: [
+            { actor: "Dean-Charles Chapman", personaje: "Matthew Connolly" },
+            { actor: "Anya Taylor-Joy", personaje: "Jen" },
+            { actor: "Finn Cole", personaje: "Joseph Kearney" },
+            { actor: "Ferdia Walsh-Peelo", personaje: "Rez" },
+            { actor: "Conleth Hill", personaje: "Mark Kearney" },
+            { actor: "Lola Petticrew", personaje: "Julie" }
+        ]
+    },
+    "emma-2020": {
+        director: "Autumn de Wilde",
+        elenco: [
+            { actor: "Anya Taylor-Joy", personaje: "Emma Woodhouse" },
+            { actor: "Johnny Flynn", personaje: "George Knightley" },
+            { actor: "Josh O'Connor", personaje: "Sr. Elton" },
+            { actor: "Callum Turner", personaje: "Frank Churchill" },
+            { actor: "Mia Goth", personaje: "Harriet Smith" },
+            { actor: "Miranda Hart", personaje: "Srta. Bates" },
+            { actor: "Bill Nighy", personaje: "Sr. Woodhouse" }
+        ]
+    },
+    "the-dark-crystal-age-of-resistance-serie": {
+        director: "Jeffrey Addiss y Will Matthews (creadores)",
+        elenco: [
+            { actor: "Taron Egerton", personaje: "Rian (voz)" },
+            { actor: "Anya Taylor-Joy", personaje: "Brea (voz)" },
+            { actor: "Nathalie Emmanuel", personaje: "Deet (voz)" },
+            { actor: "Donna Kimball", personaje: "Aughra (voz)" },
+            { actor: "Jason Isaacs", personaje: "skekSo, el Emperador (voz)" }
+        ]
+    },
+    "peaky-blinders-serie": {
+        director: "Steven Knight (creador)",
+        elenco: [
+            { actor: "Cillian Murphy", personaje: "Thomas Shelby" },
+            { actor: "Paul Anderson", personaje: "Arthur Shelby" },
+            { actor: "Sophie Rundle", personaje: "Ada Shelby" },
+            { actor: "Helen McCrory", personaje: "Polly Gray" },
+            { actor: "Finn Cole", personaje: "Michael Gray" },
+            { actor: "Anya Taylor-Joy", personaje: "Gina Gray" }
+        ]
+    },
+    "playmobil-the-movie-2019": {
+        director: "Lino DiSalvo",
+        elenco: [
+            { actor: "Anya Taylor-Joy", personaje: "Marla" },
+            { actor: "Jim Gaffigan", personaje: "Del (voz)" },
+            { actor: "Gabriel Bateman", personaje: "Charlie" },
+            { actor: "Adam Lambert", personaje: "Emperador Maximus (voz)" },
+            { actor: "Kenan Thompson", personaje: "Bloodbones (voz)" },
+            { actor: "Meghan Trainor", personaje: "Hada Madrina (voz)" },
+            { actor: "Daniel Radcliffe", personaje: "Rex Dasher (voz)" }
+        ]
+    },
+    "glass-2019": {
+        director: "M. Night Shyamalan",
+        elenco: [
+            { actor: "James McAvoy", personaje: "Kevin Wendell Crumb" },
+            { actor: "Bruce Willis", personaje: "David Dunn" },
+            { actor: "Samuel L. Jackson", personaje: "Elijah Price / Mr. Glass" },
+            { actor: "Sarah Paulson", personaje: "Dra. Ellie Staple" },
+            { actor: "Anya Taylor-Joy", personaje: "Casey Cooke" },
+            { actor: "Spencer Treat Clark", personaje: "Joseph Dunn" },
+            { actor: "Charlayne Woodard", personaje: "Sra. Price" }
+        ]
+    },
+    "thoroughbreds-2018": {
+        director: "Cory Finley",
+        elenco: [
+            { actor: "Olivia Cooke", personaje: "Amanda" },
+            { actor: "Anya Taylor-Joy", personaje: "Lily" },
+            { actor: "Anton Yelchin", personaje: "Tim" },
+            { actor: "Paul Sparks", personaje: "Mark" },
+            { actor: "Francie Swift", personaje: "Cynthia" },
+            { actor: "Kaili Vernoff", personaje: "Karen" }
+        ]
+    },
+    "marrowbone-2017": {
+        director: "Sergio G. Sánchez",
+        elenco: [
+            { actor: "George MacKay", personaje: "Jack Marrowbone" },
+            { actor: "Anya Taylor-Joy", personaje: "Allie" },
+            { actor: "Charlie Heaton", personaje: "Billy Marrowbone" },
+            { actor: "Mia Goth", personaje: "Jane Marrowbone" },
+            { actor: "Matthew Stagg", personaje: "Sam Marrowbone" },
+            { actor: "Kyle Soller", personaje: "Tom Porter" }
+        ]
+    },
+    "the-miniaturist-serie": {
+        director: "John Brownlow (creador)",
+        elenco: [
+            { actor: "Anya Taylor-Joy", personaje: "Petronella \"Nella\" Brandt" },
+            { actor: "Romola Garai", personaje: "Marin Brandt" },
+            { actor: "Alex Hassell", personaje: "Johannes Brandt" },
+            { actor: "Hayley Squires", personaje: "Cornelia" },
+            { actor: "Paapa Essiedu", personaje: "Otto" },
+            { actor: "Emily Berrington", personaje: "La miniaturista" }
+        ]
+    },
+    "split-2016": {
+        director: "M. Night Shyamalan",
+        elenco: [
+            { actor: "James McAvoy", personaje: "Kevin Wendell Crumb" },
+            { actor: "Anya Taylor-Joy", personaje: "Casey Cooke" },
+            { actor: "Haley Lu Richardson", personaje: "Claire Benoit" },
+            { actor: "Jessica Sula", personaje: "Marcia" },
+            { actor: "Betty Buckley", personaje: "Dra. Karen Fletcher" }
+        ]
+    },
+    "barry-2016": {
+        director: "Vikram Gandhi",
+        elenco: [
+            { actor: "Devon Terrell", personaje: "Barack Obama" },
+            { actor: "Anya Taylor-Joy", personaje: "Charlotte Baughman" },
+            { actor: "Jason Mitchell", personaje: "PJ" },
+            { actor: "Ellar Coltrane", personaje: "Will" },
+            { actor: "Jenna Elfman", personaje: "Kathy Baughman" },
+            { actor: "Linus Roache", personaje: "Bill Baughman" },
+            { actor: "Avi Nash", personaje: "Saleem" }
+        ]
+    },
+    "morgan-2016": {
+        director: "Luke Scott",
+        elenco: [
+            { actor: "Kate Mara", personaje: "Lee Weathers" },
+            { actor: "Anya Taylor-Joy", personaje: "Morgan" },
+            { actor: "Toby Jones", personaje: "Dr. Simon Ziegler" },
+            { actor: "Rose Leslie", personaje: "Dra. Amy Menser" },
+            { actor: "Boyd Holbrook", personaje: "Skip Vronsky" },
+            { actor: "Michelle Yeoh", personaje: "Dra. Lui Cheng" },
+            { actor: "Jennifer Jason Leigh", personaje: "Dra. Kathy Grieff" }
+        ]
+    },
+    "the-witch-2015": {
+        director: "Robert Eggers",
+        elenco: [
+            { actor: "Anya Taylor-Joy", personaje: "Thomasin" },
+            { actor: "Ralph Ineson", personaje: "William" },
+            { actor: "Kate Dickie", personaje: "Katherine" },
+            { actor: "Harvey Scrimshaw", personaje: "Caleb" },
+            { actor: "Ellie Grainger", personaje: "Mercy" },
+            { actor: "Lucas Dawson", personaje: "Jonas" },
+            { actor: "Julian Richings", personaje: "Gobernador" }
+        ]
+    },
+    "atlantis-serie": {
+        director: "Howard Overman (creador)",
+        elenco: [
+            { actor: "Mark Addy", personaje: "Hércules" },
+            { actor: "Jack Donnelly", personaje: "Jasón" },
+            { actor: "Robert Emms", personaje: "Pitágoras" },
+            { actor: "Aiysha Hart", personaje: "Ariadna" },
+            { actor: "Sarah Parish", personaje: "Pasífae" },
+            { actor: "Juliet Stevenson", personaje: "El Oráculo" },
+            { actor: "Anya Taylor-Joy", personaje: "Casandra" }
+        ]
+    },
+    "viking-quest-2014": {
+        director: "Todor Chapkanov",
+        elenco: [
+            { actor: "Ben Cross", personaje: "Rey Orn" },
+            { actor: "Jenny Boyd", personaje: "Tasya" },
+            { actor: "Harry Lister Smith", personaje: "Erick" },
+            { actor: "Oliver Walker", personaje: "Wolven" },
+            { actor: "Anya Taylor-Joy", personaje: "Mani" }
+        ]
+    },
     "the-fox-2026": {
         director: "Dario Russo",
         elenco: [
@@ -27666,6 +28057,16 @@ botonesFiltroColman.forEach(boton => {
 });
 inicializarFiltroTipoActor('seccion-olivia-colman', 'btn-filtro-colman');
 
+const botonesFiltroAnya = document.querySelectorAll('.btn-filtro-anya');
+botonesFiltroAnya.forEach(boton => {
+    boton.addEventListener('click', function() {
+        botonesFiltroAnya.forEach(b => b.classList.remove('activo'));
+        this.classList.add('activo');
+        aplicarFiltroTipoYDecadaActor('seccion-anya-taylor-joy', 'btn-filtro-anya');
+    });
+});
+inicializarFiltroTipoActor('seccion-anya-taylor-joy', 'btn-filtro-anya');
+
 const botonesFiltroZendaya = document.querySelectorAll('.btn-filtro-zendaya');
 botonesFiltroZendaya.forEach(boton => {
     boton.addEventListener('click', function() {
@@ -29669,6 +30070,7 @@ const filmografiasGrilla = {
     "miley cyrus": ["Guardianes de La Galaxia Vol. 2"],
     "david hasselhoff": ["Guardianes de La Galaxia Vol. 2"],
     "michael keaton": ["Spider-Man: Homecoming", "Jackie Brown", "The Flash", "Batman 1989", "Batman Returns"],
+    "anya taylor-joy": ["Viking Quest", "The Witch", "Atlantis", "Morgan", "Barry", "Split", "Marrowbone", "The Miniaturist", "Thoroughbreds", "Glass", "Playmobil: The Movie", "Peaky Blinders", "The Dark Crystal: Age of Resistance", "Emma.", "Radioactive", "The New Mutants", "The Queen's Gambit", "Cinderella: A Comic Relief Pantomime for Christmas", "Here Are the Young Men", "Last Night in Soho", "The Northman", "Amsterdam", "The Menu", "The Super Mario Bros. Movie", "Furiosa: A Mad Max Saga", "The Gorge", "The Super Mario Galaxy Movie", "Lucky", "Sacrifice"],
     "zendaya": ["Spider-Man: Homecoming", "Avengers: Endgame", "Spider-Man: Far From Home", "Spider-Man: No Way Home", "Spider-Man: Brand New Day", "The Odyssey"],
     "jacob batalon": ["Spider-Man: Homecoming", "Avengers: Endgame", "Spider-Man: Far From Home", "Spider-Man: No Way Home", "Spider-Man: Brand New Day"],
     "laura harrier": ["Spider-Man: Homecoming"],
