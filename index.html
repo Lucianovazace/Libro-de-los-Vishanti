@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Libro de los Vishanti</title>
 <script>if(new Date().getMonth()===10)document.documentElement.classList.add('musicales-activo');</script>
-<link rel="stylesheet" href="style.css?v=20261205kk">
+<link rel="stylesheet" href="style.css?v=20261205obl">
 <script src="https://www.gstatic.com/firebasejs/10.7.1/firebase-app-compat.js"></script>
 <script src="https://www.gstatic.com/firebasejs/10.7.1/firebase-auth-compat.js"></script>
 <script src="https://www.gstatic.com/firebasejs/10.7.1/firebase-firestore-compat.js"></script>
@@ -767,6 +767,24 @@
             <button class="btn-filtro-ahepburn" data-tipo="1970">Década de 1970</button>
             <button class="btn-filtro-ahepburn" data-tipo="1960">Década de 1960</button>
             <button class="btn-filtro-ahepburn" data-tipo="1950">Década de 1950</button>
+        </div>
+        <div class="grilla-biblioteca"></div>
+    </section>
+
+    <!-- COLECCIÓN: ORLANDO BLOOM (contenedor con filtros por década) -->
+    <section id="seccion-orlando-bloom" class="oculto">
+        <button class="btn-volver" id="btn-volver-orlando-bloom">← Volver a Actores</button>
+        <h2>Orlando Bloom</h2>
+        <div class="filtros-seccion">
+            <button class="btn-filtro-tipo-actor activo" data-tipo-medio="todo">Todo</button>
+            <button class="btn-filtro-tipo-actor" data-tipo-medio="pelis">Películas</button>
+            <button class="btn-filtro-tipo-actor" data-tipo-medio="series">Series</button>
+        </div>
+        <div class="filtros-seccion">
+            <button class="btn-filtro-orlandobloom activo" data-tipo="2020">Década de 2020</button>
+            <button class="btn-filtro-orlandobloom" data-tipo="2010">Década de 2010</button>
+            <button class="btn-filtro-orlandobloom" data-tipo="2000">Década de 2000</button>
+            <button class="btn-filtro-orlandobloom" data-tipo="1990">Década de 1990</button>
         </div>
         <div class="grilla-biblioteca"></div>
     </section>
@@ -22608,6 +22626,746 @@
         <p class="ficha-tecnica-sinopsis">20 de abril de 2001 (Reino Unido)</p>
     </section>
 
+    <section id="seccion-ficha-wilde-1997" class="oculto">
+        <button class="btn-volver" id="btn-volver-ficha-wilde-1997">← Volver</button>
+
+        <div class="ficha-tecnica-encabezado">
+            <img loading="lazy" src="https://image.tmdb.org/t/p/w500/66ieZHIIOkeQAjAi4ekFpcCLozA.jpg" alt="Wilde" class="ficha-tecnica-poster">
+        </div>
+
+        <h3 class="subtitulo-ficha-tecnica subtitulo-ficha-tecnica-centrado">Sinopsis</h3>
+        <p class="ficha-tecnica-sinopsis">En el Londres victoriano, el escritor Oscar Wilde disfruta del éxito literario y de la vida familiar. Su relación con el joven Lord Alfred Douglas lo enfrenta a las normas de la sociedad de su época.</p>
+
+        <h3 class="subtitulo-ficha-tecnica">Puntuaciones</h3>
+        <div class="ficha-tecnica-puntuaciones">
+            <div class="puntuacion-card">
+                <span class="puntuacion-fuente">Rotten Tomatoes</span>
+                <span class="puntuacion-valor">74%</span>
+            </div>
+        </div>
+        <p class="ficha-tecnica-nota">Falta tu puntuación personal — mandámela cuando quieras.</p>
+
+        <h3 class="subtitulo-ficha-tecnica">Fecha de Lanzamiento</h3>
+        <p class="ficha-tecnica-sinopsis">17 de octubre de 1997 (Reino Unido)</p>
+    </section>
+
+    <section id="seccion-ficha-lotr-fellowship-of-the-ring-2001" class="oculto">
+        <button class="btn-volver" id="btn-volver-ficha-lotr-fellowship-of-the-ring-2001">← Volver</button>
+
+        <div class="ficha-tecnica-encabezado">
+            <img loading="lazy" src="https://image.tmdb.org/t/p/w500/zBp7asKSnwi65rjIRWrWDltJ7cI.jpg" alt="The Lord of the Rings: The Fellowship of the Ring" class="ficha-tecnica-poster">
+        </div>
+
+        <h3 class="subtitulo-ficha-tecnica subtitulo-ficha-tecnica-centrado">Sinopsis</h3>
+        <p class="ficha-tecnica-sinopsis">En la Tierra Media, el joven hobbit Frodo hereda un anillo de un poder terrible. Para ponerlo a salvo debe dejar la Comarca y emprender un viaje junto a un grupo de compañeros de distintos pueblos.</p>
+
+        <h3 class="subtitulo-ficha-tecnica">Puntuaciones</h3>
+        <div class="ficha-tecnica-puntuaciones">
+            <div class="puntuacion-card">
+                <span class="puntuacion-fuente">Rotten Tomatoes</span>
+                <span class="puntuacion-valor">91%</span>
+            </div>
+        </div>
+        <p class="ficha-tecnica-nota">Falta tu puntuación personal — mandámela cuando quieras.</p>
+
+        <h3 class="subtitulo-ficha-tecnica">Fecha de Lanzamiento</h3>
+        <p class="ficha-tecnica-sinopsis">19 de diciembre de 2001 (EE.UU.)</p>
+    </section>
+
+    <section id="seccion-ficha-lotr-two-towers-2002" class="oculto">
+        <button class="btn-volver" id="btn-volver-ficha-lotr-two-towers-2002">← Volver</button>
+
+        <div class="ficha-tecnica-encabezado">
+            <img loading="lazy" src="https://image.tmdb.org/t/p/w500/ik2nMLo5jDLnziGPcKXRSioZ9WB.jpg" alt="The Lord of the Rings: The Two Towers" class="ficha-tecnica-poster">
+        </div>
+
+        <h3 class="subtitulo-ficha-tecnica subtitulo-ficha-tecnica-centrado">Sinopsis</h3>
+        <p class="ficha-tecnica-sinopsis">La Comunidad se ha separado y sus integrantes siguen caminos distintos. Mientras Frodo y Sam avanzan hacia Mordor, Aragorn, Legolas y Gimli se adentran en las tierras de Rohan, amenazadas por la guerra.</p>
+
+        <h3 class="subtitulo-ficha-tecnica">Puntuaciones</h3>
+        <div class="ficha-tecnica-puntuaciones">
+            <div class="puntuacion-card">
+                <span class="puntuacion-fuente">Rotten Tomatoes</span>
+                <span class="puntuacion-valor">95%</span>
+            </div>
+        </div>
+        <p class="ficha-tecnica-nota">Falta tu puntuación personal — mandámela cuando quieras.</p>
+
+        <h3 class="subtitulo-ficha-tecnica">Fecha de Lanzamiento</h3>
+        <p class="ficha-tecnica-sinopsis">18 de diciembre de 2002 (EE.UU.)</p>
+    </section>
+
+    <section id="seccion-ficha-ned-kelly-2003" class="oculto">
+        <button class="btn-volver" id="btn-volver-ficha-ned-kelly-2003">← Volver</button>
+
+        <div class="ficha-tecnica-encabezado">
+            <img loading="lazy" src="https://image.tmdb.org/t/p/w500/nYtzqKwrui5otf9VW02w9z5f1la.jpg" alt="Ned Kelly" class="ficha-tecnica-poster">
+        </div>
+
+        <h3 class="subtitulo-ficha-tecnica subtitulo-ficha-tecnica-centrado">Sinopsis</h3>
+        <p class="ficha-tecnica-sinopsis">En la Australia del siglo XIX, el acoso policial contra su familia empuja a Ned Kelly fuera de la ley. Junto a su hermano y sus amigos forma una banda que desafía a las autoridades.</p>
+
+        <h3 class="subtitulo-ficha-tecnica">Puntuaciones</h3>
+        <p class="ficha-tecnica-nota">Falta tu puntuación personal — mandámela cuando quieras.</p>
+
+        <h3 class="subtitulo-ficha-tecnica">Fecha de Lanzamiento</h3>
+        <p class="ficha-tecnica-sinopsis">27 de marzo de 2003 (Australia)</p>
+    </section>
+
+    <section id="seccion-ficha-lotr-return-of-the-king-2003" class="oculto">
+        <button class="btn-volver" id="btn-volver-ficha-lotr-return-of-the-king-2003">← Volver</button>
+
+        <div class="ficha-tecnica-encabezado">
+            <img loading="lazy" src="https://image.tmdb.org/t/p/w500/jNN8kQvGVFFdRXb6rZPUD6naqpI.jpg" alt="The Lord of the Rings: The Return of the King" class="ficha-tecnica-poster">
+        </div>
+
+        <h3 class="subtitulo-ficha-tecnica subtitulo-ficha-tecnica-centrado">Sinopsis</h3>
+        <p class="ficha-tecnica-sinopsis">La guerra por la Tierra Media llega a su momento decisivo. Mientras los pueblos libres se preparan para resistir, Frodo y Sam continúan su viaje hacia el Monte del Destino.</p>
+
+        <h3 class="subtitulo-ficha-tecnica">Puntuaciones</h3>
+        <div class="ficha-tecnica-puntuaciones">
+            <div class="puntuacion-card">
+                <span class="puntuacion-fuente">Rotten Tomatoes</span>
+                <span class="puntuacion-valor">94%</span>
+            </div>
+        </div>
+        <p class="ficha-tecnica-nota">Falta tu puntuación personal — mandámela cuando quieras.</p>
+
+        <h3 class="subtitulo-ficha-tecnica">Fecha de Lanzamiento</h3>
+        <p class="ficha-tecnica-sinopsis">17 de diciembre de 2003 (EE.UU.)</p>
+    </section>
+
+    <section id="seccion-ficha-the-calcium-kid-2004" class="oculto">
+        <button class="btn-volver" id="btn-volver-ficha-the-calcium-kid-2004">← Volver</button>
+
+        <div class="ficha-tecnica-encabezado">
+            <img loading="lazy" src="https://image.tmdb.org/t/p/w500/z9I0jUwSDIJ0QRgqUVWKCqfVmFe.jpg" alt="The Calcium Kid" class="ficha-tecnica-poster">
+        </div>
+
+        <h3 class="subtitulo-ficha-tecnica subtitulo-ficha-tecnica-centrado">Sinopsis</h3>
+        <p class="ficha-tecnica-sinopsis">Jimmy es un lechero londinense aficionado al boxeo. Una oportunidad inesperada lo pone frente a la posibilidad de pelear contra un campeón, con las cámaras de un documental siguiéndolo.</p>
+
+        <h3 class="subtitulo-ficha-tecnica">Puntuaciones</h3>
+        <p class="ficha-tecnica-nota">Falta tu puntuación personal — mandámela cuando quieras.</p>
+
+        <h3 class="subtitulo-ficha-tecnica">Fecha de Lanzamiento</h3>
+        <p class="ficha-tecnica-sinopsis">30 de abril de 2004 (Reino Unido)</p>
+    </section>
+
+    <section id="seccion-ficha-troy-2004" class="oculto">
+        <button class="btn-volver" id="btn-volver-ficha-troy-2004">← Volver</button>
+
+        <div class="ficha-tecnica-encabezado">
+            <img loading="lazy" src="https://image.tmdb.org/t/p/w500/a07wLy4ONfpsjnBqMwhlWTJTcm.jpg" alt="Troy" class="ficha-tecnica-poster">
+        </div>
+
+        <h3 class="subtitulo-ficha-tecnica subtitulo-ficha-tecnica-centrado">Sinopsis</h3>
+        <p class="ficha-tecnica-sinopsis">El amor entre Paris, príncipe de Troya, y Helena, reina de Esparta, desata un conflicto entre dos mundos. Los ejércitos griegos cruzan el mar, con el guerrero Aquiles entre sus filas.</p>
+
+        <h3 class="subtitulo-ficha-tecnica">Puntuaciones</h3>
+        <div class="ficha-tecnica-puntuaciones">
+            <div class="puntuacion-card">
+                <span class="puntuacion-fuente">Rotten Tomatoes</span>
+                <span class="puntuacion-valor">52%</span>
+            </div>
+        </div>
+        <p class="ficha-tecnica-nota">Falta tu puntuación personal — mandámela cuando quieras.</p>
+
+        <h3 class="subtitulo-ficha-tecnica">Fecha de Lanzamiento</h3>
+        <p class="ficha-tecnica-sinopsis">14 de mayo de 2004 (EE.UU.)</p>
+    </section>
+
+    <section id="seccion-ficha-haven-2004" class="oculto">
+        <button class="btn-volver" id="btn-volver-ficha-haven-2004">← Volver</button>
+
+        <div class="ficha-tecnica-encabezado">
+            <img loading="lazy" src="https://image.tmdb.org/t/p/w500/cV6rQ2wPN5I58d34DHyFAmO36BF.jpg" alt="Haven" class="ficha-tecnica-poster">
+        </div>
+
+        <h3 class="subtitulo-ficha-tecnica subtitulo-ficha-tecnica-centrado">Sinopsis</h3>
+        <p class="ficha-tecnica-sinopsis">Un empresario que escapa de la justicia llega a las Islas Caimán con su hija. Allí su historia se cruza con la de Shy, un joven pescador enamorado de una chica de familia acomodada.</p>
+
+        <h3 class="subtitulo-ficha-tecnica">Puntuaciones</h3>
+        <div class="ficha-tecnica-puntuaciones">
+            <div class="puntuacion-card">
+                <span class="puntuacion-fuente">Rotten Tomatoes</span>
+                <span class="puntuacion-valor">15%</span>
+            </div>
+        </div>
+        <p class="ficha-tecnica-nota">Falta tu puntuación personal — mandámela cuando quieras.</p>
+
+        <h3 class="subtitulo-ficha-tecnica">Fecha de Lanzamiento</h3>
+        <p class="ficha-tecnica-sinopsis">15 de septiembre de 2006 (EE.UU.)</p>
+    </section>
+
+    <section id="seccion-ficha-kingdom-of-heaven-2005" class="oculto">
+        <button class="btn-volver" id="btn-volver-ficha-kingdom-of-heaven-2005">← Volver</button>
+
+        <div class="ficha-tecnica-encabezado">
+            <img loading="lazy" src="https://image.tmdb.org/t/p/w500/KfyAcsP9QfNhRpGAX7KhTD9FfV.jpg" alt="Kingdom of Heaven" class="ficha-tecnica-poster">
+        </div>
+
+        <h3 class="subtitulo-ficha-tecnica subtitulo-ficha-tecnica-centrado">Sinopsis</h3>
+        <p class="ficha-tecnica-sinopsis">En la época de las Cruzadas, el herrero francés Balian parte hacia Jerusalén en busca de un nuevo sentido para su vida. En una ciudad de paz frágil deberá decidir qué clase de caballero quiere ser.</p>
+
+        <h3 class="subtitulo-ficha-tecnica">Puntuaciones</h3>
+        <div class="ficha-tecnica-puntuaciones">
+            <div class="puntuacion-card">
+                <span class="puntuacion-fuente">Rotten Tomatoes</span>
+                <span class="puntuacion-valor">39%</span>
+            </div>
+        </div>
+        <p class="ficha-tecnica-nota">Falta tu puntuación personal — mandámela cuando quieras.</p>
+
+        <h3 class="subtitulo-ficha-tecnica">Fecha de Lanzamiento</h3>
+        <p class="ficha-tecnica-sinopsis">6 de mayo de 2005 (EE.UU.)</p>
+    </section>
+
+    <section id="seccion-ficha-elizabethtown-2005" class="oculto">
+        <button class="btn-volver" id="btn-volver-ficha-elizabethtown-2005">← Volver</button>
+
+        <div class="ficha-tecnica-encabezado">
+            <img loading="lazy" src="https://image.tmdb.org/t/p/w500/mOdlzAQxhMgiaazRzif1YtJzg9s.jpg" alt="Elizabethtown" class="ficha-tecnica-poster">
+        </div>
+
+        <h3 class="subtitulo-ficha-tecnica subtitulo-ficha-tecnica-centrado">Sinopsis</h3>
+        <p class="ficha-tecnica-sinopsis">Tras un enorme fracaso profesional, Drew debe viajar a Kentucky por un asunto familiar. En el vuelo conoce a Claire, una azafata que lo ayuda a mirar las cosas de otra manera.</p>
+
+        <h3 class="subtitulo-ficha-tecnica">Puntuaciones</h3>
+        <div class="ficha-tecnica-puntuaciones">
+            <div class="puntuacion-card">
+                <span class="puntuacion-fuente">Rotten Tomatoes</span>
+                <span class="puntuacion-valor">27%</span>
+            </div>
+        </div>
+        <p class="ficha-tecnica-nota">Falta tu puntuación personal — mandámela cuando quieras.</p>
+
+        <h3 class="subtitulo-ficha-tecnica">Fecha de Lanzamiento</h3>
+        <p class="ficha-tecnica-sinopsis">14 de octubre de 2005 (EE.UU.)</p>
+    </section>
+
+    <section id="seccion-ficha-love-and-other-disasters-2006" class="oculto">
+        <button class="btn-volver" id="btn-volver-ficha-love-and-other-disasters-2006">← Volver</button>
+
+        <div class="ficha-tecnica-encabezado">
+            <img loading="lazy" src="https://image.tmdb.org/t/p/w500/mRT1GursKAVFMye8UR3IcFWy5ai.jpg" alt="Love and Other Disasters" class="ficha-tecnica-poster">
+        </div>
+
+        <h3 class="subtitulo-ficha-tecnica subtitulo-ficha-tecnica-centrado">Sinopsis</h3>
+        <p class="ficha-tecnica-sinopsis">Emily, asistente en una revista de moda en Londres, se dedica a organizar la vida sentimental de sus amigos. Mientras hace de celestina, descuida la suya.</p>
+
+        <h3 class="subtitulo-ficha-tecnica">Puntuaciones</h3>
+        <p class="ficha-tecnica-nota">Falta tu puntuación personal — mandámela cuando quieras.</p>
+
+        <h3 class="subtitulo-ficha-tecnica">Fecha de Lanzamiento</h3>
+        <p class="ficha-tecnica-sinopsis">9 de septiembre de 2006 (Festival de Toronto)</p>
+    </section>
+
+    <section id="seccion-ficha-new-york-i-love-you-2009" class="oculto">
+        <button class="btn-volver" id="btn-volver-ficha-new-york-i-love-you-2009">← Volver</button>
+
+        <div class="ficha-tecnica-encabezado">
+            <img loading="lazy" src="https://image.tmdb.org/t/p/w500/sdj5LFsXDeAuPSh5o06570EQskS.jpg" alt="New York, I Love You" class="ficha-tecnica-poster">
+        </div>
+
+        <h3 class="subtitulo-ficha-tecnica subtitulo-ficha-tecnica-centrado">Sinopsis</h3>
+        <p class="ficha-tecnica-sinopsis">Una serie de historias breves de amor y encuentros fortuitos en distintos rincones de Nueva York. Cada segmento, a cargo de un director diferente, retrata una cara de la ciudad.</p>
+
+        <h3 class="subtitulo-ficha-tecnica">Puntuaciones</h3>
+        <div class="ficha-tecnica-puntuaciones">
+            <div class="puntuacion-card">
+                <span class="puntuacion-fuente">Rotten Tomatoes</span>
+                <span class="puntuacion-valor">37%</span>
+            </div>
+        </div>
+        <p class="ficha-tecnica-nota">Falta tu puntuación personal — mandámela cuando quieras.</p>
+
+        <h3 class="subtitulo-ficha-tecnica">Fecha de Lanzamiento</h3>
+        <p class="ficha-tecnica-sinopsis">16 de octubre de 2009 (EE.UU.)</p>
+    </section>
+
+    <section id="seccion-ficha-sympathy-for-delicious-2010" class="oculto">
+        <button class="btn-volver" id="btn-volver-ficha-sympathy-for-delicious-2010">← Volver</button>
+
+        <div class="ficha-tecnica-encabezado">
+            <img loading="lazy" src="https://image.tmdb.org/t/p/w500/3T3wYVn0529MdAbHAAnrFrgtadx.jpg" alt="Sympathy for Delicious" class="ficha-tecnica-poster">
+        </div>
+
+        <h3 class="subtitulo-ficha-tecnica subtitulo-ficha-tecnica-centrado">Sinopsis</h3>
+        <p class="ficha-tecnica-sinopsis">Un DJ que quedó paralítico y vive en la calle en Los Ángeles busca una cura en la fe. Cuando descubre un don inesperado, la música y la ambición entran en juego.</p>
+
+        <h3 class="subtitulo-ficha-tecnica">Puntuaciones</h3>
+        <div class="ficha-tecnica-puntuaciones">
+            <div class="puntuacion-card">
+                <span class="puntuacion-fuente">Rotten Tomatoes</span>
+                <span class="puntuacion-valor">31%</span>
+            </div>
+        </div>
+        <p class="ficha-tecnica-nota">Falta tu puntuación personal — mandámela cuando quieras.</p>
+
+        <h3 class="subtitulo-ficha-tecnica">Fecha de Lanzamiento</h3>
+        <p class="ficha-tecnica-sinopsis">23 de enero de 2010 (Festival de Sundance)</p>
+    </section>
+
+    <section id="seccion-ficha-main-street-2010" class="oculto">
+        <button class="btn-volver" id="btn-volver-ficha-main-street-2010">← Volver</button>
+
+        <div class="ficha-tecnica-encabezado">
+            <img loading="lazy" src="https://image.tmdb.org/t/p/w500/hhWAkIjDWP1UKl3oBuuNXyd39R3.jpg" alt="Main Street" class="ficha-tecnica-poster">
+        </div>
+
+        <h3 class="subtitulo-ficha-tecnica subtitulo-ficha-tecnica-centrado">Sinopsis</h3>
+        <p class="ficha-tecnica-sinopsis">En una ciudad de Carolina del Norte golpeada por la crisis, la llegada de un forastero con un negocio poco común altera la rutina. Varios vecinos se preguntan qué futuro quieren para el lugar y para sí mismos.</p>
+
+        <h3 class="subtitulo-ficha-tecnica">Puntuaciones</h3>
+        <div class="ficha-tecnica-puntuaciones">
+            <div class="puntuacion-card">
+                <span class="puntuacion-fuente">Rotten Tomatoes</span>
+                <span class="puntuacion-valor">13%</span>
+            </div>
+        </div>
+        <p class="ficha-tecnica-nota">Falta tu puntuación personal — mandámela cuando quieras.</p>
+
+        <h3 class="subtitulo-ficha-tecnica">Fecha de Lanzamiento</h3>
+        <p class="ficha-tecnica-sinopsis">9 de septiembre de 2011 (EE.UU.)</p>
+    </section>
+
+    <section id="seccion-ficha-the-good-doctor-2011" class="oculto">
+        <button class="btn-volver" id="btn-volver-ficha-the-good-doctor-2011">← Volver</button>
+
+        <div class="ficha-tecnica-encabezado">
+            <img loading="lazy" src="https://image.tmdb.org/t/p/w500/chHECAPZTPydk8NHVCo9irCcH24.jpg" alt="The Good Doctor" class="ficha-tecnica-poster">
+        </div>
+
+        <h3 class="subtitulo-ficha-tecnica subtitulo-ficha-tecnica-centrado">Sinopsis</h3>
+        <p class="ficha-tecnica-sinopsis">Martin Blake es un joven médico ansioso por ganarse el respeto de sus colegas durante su residencia. La atención de una paciente adolescente despierta en él una peligrosa necesidad de reconocimiento.</p>
+
+        <h3 class="subtitulo-ficha-tecnica">Puntuaciones</h3>
+        <div class="ficha-tecnica-puntuaciones">
+            <div class="puntuacion-card">
+                <span class="puntuacion-fuente">Rotten Tomatoes</span>
+                <span class="puntuacion-valor">65%</span>
+            </div>
+        </div>
+        <p class="ficha-tecnica-nota">Falta tu puntuación personal — mandámela cuando quieras.</p>
+
+        <h3 class="subtitulo-ficha-tecnica">Fecha de Lanzamiento</h3>
+        <p class="ficha-tecnica-sinopsis">31 de agosto de 2012 (EE.UU.)</p>
+    </section>
+
+    <section id="seccion-ficha-the-three-musketeers-2011" class="oculto">
+        <button class="btn-volver" id="btn-volver-ficha-the-three-musketeers-2011">← Volver</button>
+
+        <div class="ficha-tecnica-encabezado">
+            <img loading="lazy" src="https://image.tmdb.org/t/p/w500/6kutYn99WlnAWF4FznkMu7ssV1l.jpg" alt="The Three Musketeers" class="ficha-tecnica-poster">
+        </div>
+
+        <h3 class="subtitulo-ficha-tecnica subtitulo-ficha-tecnica-centrado">Sinopsis</h3>
+        <p class="ficha-tecnica-sinopsis">El joven D'Artagnan llega a París con el sueño de ser mosquetero. Junto a Athos, Porthos y Aramis se ve envuelto en una intriga que amenaza a la corona de Francia.</p>
+
+        <h3 class="subtitulo-ficha-tecnica">Puntuaciones</h3>
+        <div class="ficha-tecnica-puntuaciones">
+            <div class="puntuacion-card">
+                <span class="puntuacion-fuente">Rotten Tomatoes</span>
+                <span class="puntuacion-valor">26%</span>
+            </div>
+        </div>
+        <p class="ficha-tecnica-nota">Falta tu puntuación personal — mandámela cuando quieras.</p>
+
+        <h3 class="subtitulo-ficha-tecnica">Fecha de Lanzamiento</h3>
+        <p class="ficha-tecnica-sinopsis">1 de septiembre de 2011 (Alemania)</p>
+    </section>
+
+    <section id="seccion-ficha-zulu-2013" class="oculto">
+        <button class="btn-volver" id="btn-volver-ficha-zulu-2013">← Volver</button>
+
+        <div class="ficha-tecnica-encabezado">
+            <img loading="lazy" src="https://image.tmdb.org/t/p/w500/ApJ6Xeul6Lh1qDRYAX1fB4GKle5.jpg" alt="Zulu" class="ficha-tecnica-poster">
+        </div>
+
+        <h3 class="subtitulo-ficha-tecnica subtitulo-ficha-tecnica-centrado">Sinopsis</h3>
+        <p class="ficha-tecnica-sinopsis">En Ciudad del Cabo, dos policías de carácter muy distinto investigan el asesinato de una joven. El caso los lleva a una trama marcada por una nueva droga y las heridas del pasado sudafricano.</p>
+
+        <h3 class="subtitulo-ficha-tecnica">Puntuaciones</h3>
+        <p class="ficha-tecnica-nota">Falta tu puntuación personal — mandámela cuando quieras.</p>
+
+        <h3 class="subtitulo-ficha-tecnica">Fecha de Lanzamiento</h3>
+        <p class="ficha-tecnica-sinopsis">6 de noviembre de 2013 (Francia)</p>
+    </section>
+
+    <section id="seccion-ficha-hobbit-desolation-of-smaug-2013" class="oculto">
+        <button class="btn-volver" id="btn-volver-ficha-hobbit-desolation-of-smaug-2013">← Volver</button>
+
+        <div class="ficha-tecnica-encabezado">
+            <img loading="lazy" src="https://image.tmdb.org/t/p/w500/qOKPhHqh7Eymsovk2bKyca59iC6.jpg" alt="The Hobbit: The Desolation of Smaug" class="ficha-tecnica-poster">
+        </div>
+
+        <h3 class="subtitulo-ficha-tecnica subtitulo-ficha-tecnica-centrado">Sinopsis</h3>
+        <p class="ficha-tecnica-sinopsis">Bilbo, Gandalf y la compañía de enanos de Thorin continúan su viaje hacia la Montaña Solitaria. En el camino atraviesan territorios hostiles, entre ellos el reino de los elfos del bosque.</p>
+
+        <h3 class="subtitulo-ficha-tecnica">Puntuaciones</h3>
+        <div class="ficha-tecnica-puntuaciones">
+            <div class="puntuacion-card">
+                <span class="puntuacion-fuente">Rotten Tomatoes</span>
+                <span class="puntuacion-valor">74%</span>
+            </div>
+        </div>
+        <p class="ficha-tecnica-nota">Falta tu puntuación personal — mandámela cuando quieras.</p>
+
+        <h3 class="subtitulo-ficha-tecnica">Fecha de Lanzamiento</h3>
+        <p class="ficha-tecnica-sinopsis">13 de diciembre de 2013 (EE.UU.)</p>
+    </section>
+
+    <section id="seccion-ficha-hobbit-battle-of-five-armies-2014" class="oculto">
+        <button class="btn-volver" id="btn-volver-ficha-hobbit-battle-of-five-armies-2014">← Volver</button>
+
+        <div class="ficha-tecnica-encabezado">
+            <img loading="lazy" src="https://image.tmdb.org/t/p/w500/mF19Wx8GqYu0k7Td8HTt3MALnvX.jpg" alt="The Hobbit: The Battle of the Five Armies" class="ficha-tecnica-poster">
+        </div>
+
+        <h3 class="subtitulo-ficha-tecnica subtitulo-ficha-tecnica-centrado">Sinopsis</h3>
+        <p class="ficha-tecnica-sinopsis">La búsqueda de los enanos tiene consecuencias para toda la región. Distintos pueblos ponen la mirada en la Montaña Solitaria, y Bilbo queda en medio de las tensiones.</p>
+
+        <h3 class="subtitulo-ficha-tecnica">Puntuaciones</h3>
+        <div class="ficha-tecnica-puntuaciones">
+            <div class="puntuacion-card">
+                <span class="puntuacion-fuente">Rotten Tomatoes</span>
+                <span class="puntuacion-valor">59%</span>
+            </div>
+        </div>
+        <p class="ficha-tecnica-nota">Falta tu puntuación personal — mandámela cuando quieras.</p>
+
+        <h3 class="subtitulo-ficha-tecnica">Fecha de Lanzamiento</h3>
+        <p class="ficha-tecnica-sinopsis">17 de diciembre de 2014 (EE.UU.)</p>
+    </section>
+
+    <section id="seccion-ficha-digging-for-fire-2015" class="oculto">
+        <button class="btn-volver" id="btn-volver-ficha-digging-for-fire-2015">← Volver</button>
+
+        <div class="ficha-tecnica-encabezado">
+            <img loading="lazy" src="https://image.tmdb.org/t/p/w500/rJjT0uoqWl2ETSshtNg3Wv2MkMT.jpg" alt="Digging for Fire" class="ficha-tecnica-poster">
+        </div>
+
+        <h3 class="subtitulo-ficha-tecnica subtitulo-ficha-tecnica-centrado">Sinopsis</h3>
+        <p class="ficha-tecnica-sinopsis">Tim y Lee, un matrimonio con un hijo pequeño, pasan unos días cuidando una casa ajena. Un hallazgo en el jardín despierta la curiosidad de él y los lleva a pasar un fin de semana por separado.</p>
+
+        <h3 class="subtitulo-ficha-tecnica">Puntuaciones</h3>
+        <div class="ficha-tecnica-puntuaciones">
+            <div class="puntuacion-card">
+                <span class="puntuacion-fuente">Rotten Tomatoes</span>
+                <span class="puntuacion-valor">63%</span>
+            </div>
+        </div>
+        <p class="ficha-tecnica-nota">Falta tu puntuación personal — mandámela cuando quieras.</p>
+
+        <h3 class="subtitulo-ficha-tecnica">Fecha de Lanzamiento</h3>
+        <p class="ficha-tecnica-sinopsis">21 de agosto de 2015 (EE.UU.)</p>
+    </section>
+
+    <section id="seccion-ficha-unlocked-2017" class="oculto">
+        <button class="btn-volver" id="btn-volver-ficha-unlocked-2017">← Volver</button>
+
+        <div class="ficha-tecnica-encabezado">
+            <img loading="lazy" src="https://image.tmdb.org/t/p/w500/nyoat5uSa7zQSLoUllqA47ap3TU.jpg" alt="Unlocked" class="ficha-tecnica-poster">
+        </div>
+
+        <h3 class="subtitulo-ficha-tecnica subtitulo-ficha-tecnica-centrado">Sinopsis</h3>
+        <p class="ficha-tecnica-sinopsis">Alice, una interrogadora de la CIA instalada en Londres, es convocada para obtener información sobre un posible atentado. Pronto sospecha que no puede confiar en quienes la rodean.</p>
+
+        <h3 class="subtitulo-ficha-tecnica">Puntuaciones</h3>
+        <div class="ficha-tecnica-puntuaciones">
+            <div class="puntuacion-card">
+                <span class="puntuacion-fuente">Rotten Tomatoes</span>
+                <span class="puntuacion-valor">26%</span>
+            </div>
+        </div>
+        <p class="ficha-tecnica-nota">Falta tu puntuación personal — mandámela cuando quieras.</p>
+
+        <h3 class="subtitulo-ficha-tecnica">Fecha de Lanzamiento</h3>
+        <p class="ficha-tecnica-sinopsis">5 de mayo de 2017 (Reino Unido)</p>
+    </section>
+
+    <section id="seccion-ficha-smart-chase-2017" class="oculto">
+        <button class="btn-volver" id="btn-volver-ficha-smart-chase-2017">← Volver</button>
+
+        <div class="ficha-tecnica-encabezado">
+            <img loading="lazy" src="https://image.tmdb.org/t/p/w500/rw5qHjaMTwER15MfwUG13WXQ0Cy.jpg" alt="S.M.A.R.T. Chase" class="ficha-tecnica-poster">
+        </div>
+
+        <h3 class="subtitulo-ficha-tecnica subtitulo-ficha-tecnica-centrado">Sinopsis</h3>
+        <p class="ficha-tecnica-sinopsis">Danny Stratton, un agente de seguridad privada en Shanghái con la carrera en baja, recibe el encargo de escoltar una valiosa antigüedad. Una emboscada complica la misión.</p>
+
+        <h3 class="subtitulo-ficha-tecnica">Puntuaciones</h3>
+        <p class="ficha-tecnica-nota">Falta tu puntuación personal — mandámela cuando quieras.</p>
+
+        <h3 class="subtitulo-ficha-tecnica">Fecha de Lanzamiento</h3>
+        <p class="ficha-tecnica-sinopsis">30 de septiembre de 2017 (China)</p>
+    </section>
+
+    <section id="seccion-ficha-tour-de-pharmacy-2017" class="oculto">
+        <button class="btn-volver" id="btn-volver-ficha-tour-de-pharmacy-2017">← Volver</button>
+
+        <div class="ficha-tecnica-encabezado">
+            <img loading="lazy" src="https://image.tmdb.org/t/p/w500/7XaSVJ3CggWweqRUrkvuCiers5Z.jpg" alt="Tour de Pharmacy" class="ficha-tecnica-poster">
+        </div>
+
+        <h3 class="subtitulo-ficha-tecnica subtitulo-ficha-tecnica-centrado">Sinopsis</h3>
+        <p class="ficha-tecnica-sinopsis">Un falso documental repasa una edición del Tour de Francia plagada de dopaje y escándalos. Solo un puñado de ciclistas muy particulares sigue en competencia.</p>
+
+        <h3 class="subtitulo-ficha-tecnica">Puntuaciones</h3>
+        <div class="ficha-tecnica-puntuaciones">
+            <div class="puntuacion-card">
+                <span class="puntuacion-fuente">Rotten Tomatoes</span>
+                <span class="puntuacion-valor">90%</span>
+            </div>
+        </div>
+        <p class="ficha-tecnica-nota">Falta tu puntuación personal — mandámela cuando quieras.</p>
+
+        <h3 class="subtitulo-ficha-tecnica">Fecha de Lanzamiento</h3>
+        <p class="ficha-tecnica-sinopsis">8 de julio de 2017 (EE.UU., HBO)</p>
+    </section>
+
+    <section id="seccion-ficha-carnival-row-serie" class="oculto">
+        <button class="btn-volver" id="btn-volver-ficha-carnival-row-serie">← Volver</button>
+
+        <div class="ficha-tecnica-encabezado">
+            <img loading="lazy" src="https://image.tmdb.org/t/p/w500/3UupR0nS9R6Di9letdz4ftX95GF.jpg" alt="Carnival Row" class="ficha-tecnica-poster">
+        </div>
+
+        <h3 class="subtitulo-ficha-tecnica subtitulo-ficha-tecnica-centrado">Sinopsis</h3>
+        <p class="ficha-tecnica-sinopsis">En una ciudad de aire victoriano, criaturas míticas refugiadas conviven en tensión con los humanos. El inspector Philo investiga una serie de crímenes mientras reaparece alguien de su pasado.</p>
+
+        <h3 class="subtitulo-ficha-tecnica">Puntuaciones</h3>
+        <div class="ficha-tecnica-puntuaciones">
+            <div class="puntuacion-card">
+                <span class="puntuacion-fuente">Rotten Tomatoes</span>
+                <span class="puntuacion-valor">48%</span>
+            </div>
+        </div>
+        <p class="ficha-tecnica-nota">Falta tu puntuación personal — mandámela cuando quieras.</p>
+
+        <h3 class="subtitulo-ficha-tecnica">Fecha de Lanzamiento</h3>
+        <p class="ficha-tecnica-sinopsis">30 de agosto de 2019 (EE.UU., Prime Video)</p>
+    </section>
+
+    <section id="seccion-ficha-the-outpost-2020" class="oculto">
+        <button class="btn-volver" id="btn-volver-ficha-the-outpost-2020">← Volver</button>
+
+        <div class="ficha-tecnica-encabezado">
+            <img loading="lazy" src="https://image.tmdb.org/t/p/w500/kOxyO6JFUQSHX594Yejh220XdNy.jpg" alt="The Outpost" class="ficha-tecnica-poster">
+        </div>
+
+        <h3 class="subtitulo-ficha-tecnica subtitulo-ficha-tecnica-centrado">Sinopsis</h3>
+        <p class="ficha-tecnica-sinopsis">Un pequeño grupo de soldados estadounidenses está destinado a un puesto avanzado en Afganistán, en el fondo de un valle rodeado de montañas. La amenaza de un ataque es constante. Basada en hechos reales.</p>
+
+        <h3 class="subtitulo-ficha-tecnica">Puntuaciones</h3>
+        <div class="ficha-tecnica-puntuaciones">
+            <div class="puntuacion-card">
+                <span class="puntuacion-fuente">Rotten Tomatoes</span>
+                <span class="puntuacion-valor">91%</span>
+            </div>
+        </div>
+        <p class="ficha-tecnica-nota">Falta tu puntuación personal — mandámela cuando quieras.</p>
+
+        <h3 class="subtitulo-ficha-tecnica">Fecha de Lanzamiento</h3>
+        <p class="ficha-tecnica-sinopsis">3 de julio de 2020 (EE.UU.)</p>
+    </section>
+
+    <section id="seccion-ficha-romans-2017" class="oculto">
+        <button class="btn-volver" id="btn-volver-ficha-romans-2017">← Volver</button>
+
+        <div class="ficha-tecnica-encabezado">
+            <img loading="lazy" src="https://image.tmdb.org/t/p/w500/2szgJBnimolpdPBUjVadBrKJnlK.jpg" alt="Romans" class="ficha-tecnica-poster">
+        </div>
+
+        <h3 class="subtitulo-ficha-tecnica subtitulo-ficha-tecnica-centrado">Sinopsis</h3>
+        <p class="ficha-tecnica-sinopsis">Malky es un obrero de demoliciones que arrastra un trauma de la infancia. El regreso de una figura de aquella época remueve su rabia y pone en riesgo su vida actual.</p>
+
+        <h3 class="subtitulo-ficha-tecnica">Puntuaciones</h3>
+        <div class="ficha-tecnica-puntuaciones">
+            <div class="puntuacion-card">
+                <span class="puntuacion-fuente">Rotten Tomatoes</span>
+                <span class="puntuacion-valor">75%</span>
+            </div>
+        </div>
+        <p class="ficha-tecnica-nota">Falta tu puntuación personal — mandámela cuando quieras.</p>
+
+        <h3 class="subtitulo-ficha-tecnica">Fecha de Lanzamiento</h3>
+        <p class="ficha-tecnica-sinopsis">24 de julio de 2020 (EE.UU.)</p>
+    </section>
+
+    <section id="seccion-ficha-needle-in-a-timestack-2021" class="oculto">
+        <button class="btn-volver" id="btn-volver-ficha-needle-in-a-timestack-2021">← Volver</button>
+
+        <div class="ficha-tecnica-encabezado">
+            <img loading="lazy" src="https://image.tmdb.org/t/p/w500/rjGYOszxlaUAe6EC5yZ4Q8l3aVL.jpg" alt="Needle in a Timestack" class="ficha-tecnica-poster">
+        </div>
+
+        <h3 class="subtitulo-ficha-tecnica subtitulo-ficha-tecnica-centrado">Sinopsis</h3>
+        <p class="ficha-tecnica-sinopsis">En un futuro donde los viajes en el tiempo permiten alterar el pasado, Nick teme que alguien intente borrar su matrimonio con Janine. Decidido a protegerlo, empieza a dudar de su propia realidad.</p>
+
+        <h3 class="subtitulo-ficha-tecnica">Puntuaciones</h3>
+        <div class="ficha-tecnica-puntuaciones">
+            <div class="puntuacion-card">
+                <span class="puntuacion-fuente">Rotten Tomatoes</span>
+                <span class="puntuacion-valor">38%</span>
+            </div>
+        </div>
+        <p class="ficha-tecnica-nota">Falta tu puntuación personal — mandámela cuando quieras.</p>
+
+        <h3 class="subtitulo-ficha-tecnica">Fecha de Lanzamiento</h3>
+        <p class="ficha-tecnica-sinopsis">15 de octubre de 2021 (EE.UU.)</p>
+    </section>
+
+    <section id="seccion-ficha-the-prince-2021-serie" class="oculto">
+        <button class="btn-volver" id="btn-volver-ficha-the-prince-2021-serie">← Volver</button>
+
+        <div class="ficha-tecnica-encabezado">
+            <img loading="lazy" src="https://image.tmdb.org/t/p/w500/7J69DSxg3tvDmO7RJuebPEP9YJk.jpg" alt="The Prince" class="ficha-tecnica-poster">
+        </div>
+
+        <h3 class="subtitulo-ficha-tecnica subtitulo-ficha-tecnica-centrado">Sinopsis</h3>
+        <p class="ficha-tecnica-sinopsis">Comedia animada que satiriza a la familia real británica desde la mirada de un exagerado príncipe George. La vida en el palacio se convierte en una sucesión de caprichos y enredos.</p>
+
+        <h3 class="subtitulo-ficha-tecnica">Puntuaciones</h3>
+        <p class="ficha-tecnica-nota">Falta tu puntuación personal — mandámela cuando quieras.</p>
+
+        <h3 class="subtitulo-ficha-tecnica">Fecha de Lanzamiento</h3>
+        <p class="ficha-tecnica-sinopsis">2021 (EE.UU., HBO Max)</p>
+    </section>
+
+    <section id="seccion-ficha-gran-turismo-2023" class="oculto">
+        <button class="btn-volver" id="btn-volver-ficha-gran-turismo-2023">← Volver</button>
+
+        <div class="ficha-tecnica-encabezado">
+            <img loading="lazy" src="https://image.tmdb.org/t/p/w500/51tqzRtKMMZEYUpSYkrUE7v9ehm.jpg" alt="Gran Turismo" class="ficha-tecnica-poster">
+        </div>
+
+        <h3 class="subtitulo-ficha-tecnica subtitulo-ficha-tecnica-centrado">Sinopsis</h3>
+        <p class="ficha-tecnica-sinopsis">Jann, un joven fanático del videojuego Gran Turismo, recibe la oportunidad de probarse como piloto real. Para lograrlo tendrá que demostrar que lo suyo va más allá de la pantalla. Basada en una historia real.</p>
+
+        <h3 class="subtitulo-ficha-tecnica">Puntuaciones</h3>
+        <div class="ficha-tecnica-puntuaciones">
+            <div class="puntuacion-card">
+                <span class="puntuacion-fuente">Rotten Tomatoes</span>
+                <span class="puntuacion-valor">65%</span>
+            </div>
+        </div>
+        <p class="ficha-tecnica-nota">Falta tu puntuación personal — mandámela cuando quieras.</p>
+
+        <h3 class="subtitulo-ficha-tecnica">Fecha de Lanzamiento</h3>
+        <p class="ficha-tecnica-sinopsis">25 de agosto de 2023 (EE.UU.)</p>
+    </section>
+
+    <section id="seccion-ficha-red-right-hand-2024" class="oculto">
+        <button class="btn-volver" id="btn-volver-ficha-red-right-hand-2024">← Volver</button>
+
+        <div class="ficha-tecnica-encabezado">
+            <img loading="lazy" src="https://image.tmdb.org/t/p/w500/unOvZaIKRiBmF59D5pFDc9UlciX.jpg" alt="Red Right Hand" class="ficha-tecnica-poster">
+        </div>
+
+        <h3 class="subtitulo-ficha-tecnica subtitulo-ficha-tecnica-centrado">Sinopsis</h3>
+        <p class="ficha-tecnica-sinopsis">Cash intenta llevar una vida tranquila en un pueblo de los Apalaches junto a su familia. Cuando una temida jefa criminal los presiona, debe volver a un mundo que había dejado atrás.</p>
+
+        <h3 class="subtitulo-ficha-tecnica">Puntuaciones</h3>
+        <div class="ficha-tecnica-puntuaciones">
+            <div class="puntuacion-card">
+                <span class="puntuacion-fuente">Rotten Tomatoes</span>
+                <span class="puntuacion-valor">57%</span>
+            </div>
+        </div>
+        <p class="ficha-tecnica-nota">Falta tu puntuación personal — mandámela cuando quieras.</p>
+
+        <h3 class="subtitulo-ficha-tecnica">Fecha de Lanzamiento</h3>
+        <p class="ficha-tecnica-sinopsis">23 de febrero de 2024 (EE.UU.)</p>
+    </section>
+
+    <section id="seccion-ficha-peppas-cinema-party-2024" class="oculto">
+        <button class="btn-volver" id="btn-volver-ficha-peppas-cinema-party-2024">← Volver</button>
+
+        <div class="ficha-tecnica-encabezado">
+            <img loading="lazy" src="https://image.tmdb.org/t/p/w500/2w4833Afp9QVvTAXbFwU9tVwDYA.jpg" alt="Peppa&#x27;s Cinema Party" class="ficha-tecnica-poster">
+        </div>
+
+        <h3 class="subtitulo-ficha-tecnica subtitulo-ficha-tecnica-centrado">Sinopsis</h3>
+        <p class="ficha-tecnica-sinopsis">Peppa y su familia protagonizan una función especial para cines con nuevas aventuras. Entre episodio y episodio hay canciones y juegos para que los más chicos participen.</p>
+
+        <h3 class="subtitulo-ficha-tecnica">Puntuaciones</h3>
+        <p class="ficha-tecnica-nota">Falta tu puntuación personal — mandámela cuando quieras.</p>
+
+        <h3 class="subtitulo-ficha-tecnica">Fecha de Lanzamiento</h3>
+        <p class="ficha-tecnica-sinopsis">9 de febrero de 2024 (Reino Unido)</p>
+    </section>
+
+    <section id="seccion-ficha-the-cut-2025" class="oculto">
+        <button class="btn-volver" id="btn-volver-ficha-the-cut-2025">← Volver</button>
+
+        <div class="ficha-tecnica-encabezado">
+            <img loading="lazy" src="https://image.tmdb.org/t/p/w500/hweGdlnkLYexvLuJVDpdYS83Crm.jpg" alt="The Cut" class="ficha-tecnica-poster">
+        </div>
+
+        <h3 class="subtitulo-ficha-tecnica subtitulo-ficha-tecnica-centrado">Sinopsis</h3>
+        <p class="ficha-tecnica-sinopsis">Un boxeador retirado recibe una última oportunidad de pelear por un título. Para dar el peso en muy poco tiempo se somete a un proceso extremo que lo lleva al límite.</p>
+
+        <h3 class="subtitulo-ficha-tecnica">Puntuaciones</h3>
+        <div class="ficha-tecnica-puntuaciones">
+            <div class="puntuacion-card">
+                <span class="puntuacion-fuente">Rotten Tomatoes</span>
+                <span class="puntuacion-valor">67%</span>
+            </div>
+        </div>
+        <p class="ficha-tecnica-nota">Falta tu puntuación personal — mandámela cuando quieras.</p>
+
+        <h3 class="subtitulo-ficha-tecnica">Fecha de Lanzamiento</h3>
+        <p class="ficha-tecnica-sinopsis">5 de septiembre de 2025 (EE.UU.)</p>
+    </section>
+
+    <section id="seccion-ficha-deep-cover-2025" class="oculto">
+        <button class="btn-volver" id="btn-volver-ficha-deep-cover-2025">← Volver</button>
+
+        <div class="ficha-tecnica-encabezado">
+            <img loading="lazy" src="https://image.tmdb.org/t/p/w500/1vXTHTbSQJs9r2hp4Uk08XzKwPp.jpg" alt="Deep Cover" class="ficha-tecnica-poster">
+        </div>
+
+        <h3 class="subtitulo-ficha-tecnica subtitulo-ficha-tecnica-centrado">Sinopsis</h3>
+        <p class="ficha-tecnica-sinopsis">Kat, profesora de improvisación en Londres, recibe de la policía una propuesta insólita: infiltrarse en el submundo criminal. Suma a dos de sus alumnos y los tres tienen que improvisar para no ser descubiertos.</p>
+
+        <h3 class="subtitulo-ficha-tecnica">Puntuaciones</h3>
+        <div class="ficha-tecnica-puntuaciones">
+            <div class="puntuacion-card">
+                <span class="puntuacion-fuente">Rotten Tomatoes</span>
+                <span class="puntuacion-valor">90%</span>
+            </div>
+        </div>
+        <p class="ficha-tecnica-nota">Falta tu puntuación personal — mandámela cuando quieras.</p>
+
+        <h3 class="subtitulo-ficha-tecnica">Fecha de Lanzamiento</h3>
+        <p class="ficha-tecnica-sinopsis">12 de junio de 2025 (Reino Unido, Prime Video)</p>
+    </section>
+
+    <section id="seccion-ficha-bucking-fastard-2026" class="oculto">
+        <button class="btn-volver" id="btn-volver-ficha-bucking-fastard-2026">← Volver</button>
+
+        <div class="ficha-tecnica-encabezado">
+            <img loading="lazy" src="https://image.tmdb.org/t/p/w500/6NVZPz2tkFkIYYX1Ji26vesxhR5.jpg" alt="Bucking Fastard" class="ficha-tecnica-poster">
+        </div>
+
+        <h3 class="subtitulo-ficha-tecnica subtitulo-ficha-tecnica-centrado">Sinopsis</h3>
+        <p class="ficha-tecnica-sinopsis">Las hermanas gemelas Jean y Joan viven en una sintonía absoluta, casi como una sola persona. Su forma de querer y de actuar las enfrenta con las normas de quienes las rodean.</p>
+
+        <h3 class="subtitulo-ficha-tecnica">Puntuaciones</h3>
+        <div class="ficha-tecnica-puntuaciones">
+            <div class="puntuacion-card">
+                <span class="puntuacion-fuente">Rotten Tomatoes</span>
+                <span class="puntuacion-valor">69%</span>
+            </div>
+        </div>
+        <p class="ficha-tecnica-nota">Falta tu puntuación personal — mandámela cuando quieras.</p>
+
+        <h3 class="subtitulo-ficha-tecnica">Fecha de Lanzamiento</h3>
+        <p class="ficha-tecnica-sinopsis">3 de septiembre de 2026 (Festival de Venecia)</p>
+    </section>
+
     <section id="seccion-ficha-doctor-zhivago-2002-serie" class="oculto">
         <button class="btn-volver" id="btn-volver-ficha-doctor-zhivago-2002-serie">← Volver</button>
 
@@ -39250,6 +40008,6 @@
 <div id="contenedor-notificaciones-logros"></div>
 
 <script src="futbol-data.js"></script>
-<script src="script.js?v=20261205kk"></script>
+<script src="script.js?v=20261205obl"></script>
 </body>
 </html>

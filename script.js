@@ -1270,9 +1270,9 @@ const listaMedia = [
     { titulo: "12 Years a Slave", categoria: "benedict-cumberbatch", subtipo: "2010", tipo: "Película", poster: "https://www.impawards.com/2013/posters/twelve_years_a_slave.jpg" },
     { titulo: "The Fifth Estate", categoria: "benedict-cumberbatch", subtipo: "2010", tipo: "Película", poster: "https://m.media-amazon.com/images/I/71v3XMCnYqL.AC_UF894,1000_QL80.jpg" },
     { titulo: "August: Osage County", categoria: "benedict-cumberbatch", subtipo: "2010", tipo: "Película", fichaTecnicaId: "august-osage-county-2013", poster: "https://cdn.posteritati.com/posters/000/000/030/057/august-osage-county-md-web.jpg" },
-    { titulo: "The Hobbit: The Desolation of Smaug", categoria: "benedict-cumberbatch", subtipo: "2010", tipo: "Película", poster: "https://image.tmdb.org/t/p/original/xQYiXsheRCDBA39DOrmaw1aSpbk.jpg" },
+    { titulo: "The Hobbit: The Desolation of Smaug", categoria: "benedict-cumberbatch", subtipo: "2010", tipo: "Película", fichaTecnicaId: "hobbit-desolation-of-smaug-2013", poster: "https://image.tmdb.org/t/p/original/xQYiXsheRCDBA39DOrmaw1aSpbk.jpg" },
     { titulo: "The Imitation Game", categoria: "benedict-cumberbatch", subtipo: "2010", tipo: "Película", fichaTecnicaId: "the-imitation-game-2014", poster: "https://m.media-amazon.com/images/M/MV5BNjI3NjY1Mjg3MV5BMl5BanBnXkFtZTgwMzk5MDQ3MjE@.V1_FMjpg_UX1000.jpg" },
-    { titulo: "The Hobbit: The Battle of the Five Armies", categoria: "benedict-cumberbatch", subtipo: "2010", tipo: "Película", poster: "https://image.tmdb.org/t/p/original/u1F3Q9fhPmptPKsqMOFJbgiWfRq.jpg" },
+    { titulo: "The Hobbit: The Battle of the Five Armies", categoria: "benedict-cumberbatch", subtipo: "2010", tipo: "Película", fichaTecnicaId: "hobbit-battle-of-five-armies-2014", poster: "https://image.tmdb.org/t/p/original/u1F3Q9fhPmptPKsqMOFJbgiWfRq.jpg" },
     { titulo: "Black Mass", categoria: "benedict-cumberbatch", subtipo: "2010", tipo: "Película", poster: "https://image.tmdb.org/t/p/original/nSbpuyd2UySuW7kaoXzYUfes1Bl.jpg" },
     { titulo: "Zoolander 2", categoria: "benedict-cumberbatch", subtipo: "2010", tipo: "Película", poster: "https://image.tmdb.org/t/p/original/n8AJzALlTPBwe9Tkv3tdxbiAr9i.jpg" },
     { titulo: "Doctor Strange", categoria: "benedict-cumberbatch", subtipo: "2010", tipo: "Película", fichaTecnicaId: "doctor-strange-1", poster: "https://uruloki.org/felipeblog/images2016/20160412-doctorstrange.jpg" },
@@ -1649,7 +1649,7 @@ const listaMedia = [
     { titulo: "The Mexican", categoria: "brad-pitt", subtipo: "2000", tipo: "Película", poster: "https://image.tmdb.org/t/p/original/5GqF6rVjUW6CVTuj7w1A2JE49AF.jpg" },
     { titulo: "Juego de Espías", categoria: "brad-pitt", subtipo: "2000", tipo: "Película", poster: "https://image.tmdb.org/t/p/original/6y8M1rxjKofQCRKKe6xeV91K2Fc.jpg" },
     { titulo: "Ocean's Eleven", categoria: "brad-pitt", subtipo: "2000", tipo: "Película", fichaTecnicaId: "oceans-eleven-2001", poster: "https://image.tmdb.org/t/p/original/f4fnyMu4VkQ8gOgYOKF1xzugDXJ.jpg" },
-    { titulo: "Troya", categoria: "brad-pitt", subtipo: "2000", tipo: "Película", poster: "https://image.tmdb.org/t/p/original/a07wLy4ONfpsjnBqMwhlWTJTcm.jpg" },
+    { titulo: "Troya", categoria: "brad-pitt", subtipo: "2000", tipo: "Película", fichaTecnicaId: "troy-2004", poster: "https://image.tmdb.org/t/p/original/a07wLy4ONfpsjnBqMwhlWTJTcm.jpg" },
     { titulo: "Ocean's Twelve", categoria: "brad-pitt", subtipo: "2000", tipo: "Película", fichaTecnicaId: "oceans-twelve-2004", poster: "https://image.tmdb.org/t/p/original/Ad55M8newGWemFWCsMAkxO3fDwl.jpg" },
     { titulo: "Sr. y Sra. Smith", categoria: "brad-pitt", subtipo: "2000", tipo: "Película", poster: "https://image.tmdb.org/t/p/original/kjD700RtyhveN3ZbOnSvUSne0Qj.jpg" },
     { titulo: "Babel", categoria: "brad-pitt", subtipo: "2000", tipo: "Película", poster: "https://image.tmdb.org/t/p/original/os6R4WX50SoOclBt0U9XjdyReaR.jpg" },
@@ -2400,6 +2400,45 @@ const listaMedia = [
     { titulo: "Honey Don’t!", categoria: "chris-evans", subtipo: "2020", tipo: "Película", fichaTecnicaId: "honey-dont-2025", poster: "https://image.tmdb.org/t/p/w500/fJm3kmd9NLZWypMas7g34oNFgbk.jpg" },
     { titulo: "Materialists", categoria: "chris-evans", subtipo: "2020", tipo: "Película", poster: "https://images.justwatch.com/poster/329711270/s718/materialists.jpg" },
     { titulo: "Sacrifice", categoria: "chris-evans", subtipo: "2020", tipo: "Película", fichaTecnicaId: "sacrifice-2026", poster: "https://image.tmdb.org/t/p/w500/aq09lGYP1rK0tzse4dJRvYK87od.jpg" },
+    { titulo: "Wilde", categoria: "orlando-bloom", subtipo: "1990", tipo: "Película", fichaTecnicaId: "wilde-1997", poster: "https://image.tmdb.org/t/p/w500/66ieZHIIOkeQAjAi4ekFpcCLozA.jpg" },
+    { titulo: "Black Hawk Down", categoria: "orlando-bloom", subtipo: "2000", tipo: "Película", fichaTecnicaId: "black-hawk-down-2001", poster: "https://image.tmdb.org/t/p/w500/7fU5dSqKRL4XHeEUz62rCKBfYok.jpg" },
+    { titulo: "The Lord of the Rings: The Fellowship of the Ring", categoria: "orlando-bloom", subtipo: "2000", tipo: "Película", fichaTecnicaId: "lotr-fellowship-of-the-ring-2001", poster: "https://image.tmdb.org/t/p/w500/zBp7asKSnwi65rjIRWrWDltJ7cI.jpg" },
+    { titulo: "The Lord of the Rings: The Two Towers", categoria: "orlando-bloom", subtipo: "2000", tipo: "Película", fichaTecnicaId: "lotr-two-towers-2002", poster: "https://image.tmdb.org/t/p/w500/ik2nMLo5jDLnziGPcKXRSioZ9WB.jpg" },
+    { titulo: "Ned Kelly", categoria: "orlando-bloom", subtipo: "2000", tipo: "Película", fichaTecnicaId: "ned-kelly-2003", poster: "https://image.tmdb.org/t/p/w500/nYtzqKwrui5otf9VW02w9z5f1la.jpg" },
+    { titulo: "Pirates of the Caribbean: The Curse of the Black Pearl", categoria: "orlando-bloom", subtipo: "2000", tipo: "Película", fichaTecnicaId: "potc-black-pearl-2003", poster: "https://image.tmdb.org/t/p/w500/z8onk7LV9Mmw6zKz4hT6pzzvmvl.jpg" },
+    { titulo: "The Lord of the Rings: The Return of the King", categoria: "orlando-bloom", subtipo: "2000", tipo: "Película", fichaTecnicaId: "lotr-return-of-the-king-2003", poster: "https://image.tmdb.org/t/p/w500/jNN8kQvGVFFdRXb6rZPUD6naqpI.jpg" },
+    { titulo: "The Calcium Kid", categoria: "orlando-bloom", subtipo: "2000", tipo: "Película", fichaTecnicaId: "the-calcium-kid-2004", poster: "https://image.tmdb.org/t/p/w500/z9I0jUwSDIJ0QRgqUVWKCqfVmFe.jpg" },
+    { titulo: "Troy", categoria: "orlando-bloom", subtipo: "2000", tipo: "Película", fichaTecnicaId: "troy-2004", poster: "https://image.tmdb.org/t/p/w500/a07wLy4ONfpsjnBqMwhlWTJTcm.jpg" },
+    { titulo: "Haven", categoria: "orlando-bloom", subtipo: "2000", tipo: "Película", fichaTecnicaId: "haven-2004", poster: "https://image.tmdb.org/t/p/w500/cV6rQ2wPN5I58d34DHyFAmO36BF.jpg" },
+    { titulo: "Kingdom of Heaven", categoria: "orlando-bloom", subtipo: "2000", tipo: "Película", fichaTecnicaId: "kingdom-of-heaven-2005", poster: "https://image.tmdb.org/t/p/w500/KfyAcsP9QfNhRpGAX7KhTD9FfV.jpg" },
+    { titulo: "Elizabethtown", categoria: "orlando-bloom", subtipo: "2000", tipo: "Película", fichaTecnicaId: "elizabethtown-2005", poster: "https://image.tmdb.org/t/p/w500/mOdlzAQxhMgiaazRzif1YtJzg9s.jpg" },
+    { titulo: "Love and Other Disasters", categoria: "orlando-bloom", subtipo: "2000", tipo: "Película", fichaTecnicaId: "love-and-other-disasters-2006", poster: "https://image.tmdb.org/t/p/w500/mRT1GursKAVFMye8UR3IcFWy5ai.jpg" },
+    { titulo: "Pirates of the Caribbean: Dead Man's Chest", categoria: "orlando-bloom", subtipo: "2000", tipo: "Película", fichaTecnicaId: "potc-dead-mans-chest-2006", poster: "https://image.tmdb.org/t/p/w500/8nEvGuu28vJ1mYTc3LnMA37MApC.jpg" },
+    { titulo: "Pirates of the Caribbean: At World's End", categoria: "orlando-bloom", subtipo: "2000", tipo: "Película", fichaTecnicaId: "potc-at-worlds-end-2007", poster: "https://image.tmdb.org/t/p/w500/2YMnBRh8F6fDGCCEIPk9Hb0cEyB.jpg" },
+    { titulo: "New York, I Love You", categoria: "orlando-bloom", subtipo: "2000", tipo: "Película", fichaTecnicaId: "new-york-i-love-you-2009", poster: "https://image.tmdb.org/t/p/w500/sdj5LFsXDeAuPSh5o06570EQskS.jpg" },
+    { titulo: "Sympathy for Delicious", categoria: "orlando-bloom", subtipo: "2010", tipo: "Película", fichaTecnicaId: "sympathy-for-delicious-2010", poster: "https://image.tmdb.org/t/p/w500/3T3wYVn0529MdAbHAAnrFrgtadx.jpg" },
+    { titulo: "Main Street", categoria: "orlando-bloom", subtipo: "2010", tipo: "Película", fichaTecnicaId: "main-street-2010", poster: "https://image.tmdb.org/t/p/w500/hhWAkIjDWP1UKl3oBuuNXyd39R3.jpg" },
+    { titulo: "The Good Doctor", categoria: "orlando-bloom", subtipo: "2010", tipo: "Película", fichaTecnicaId: "the-good-doctor-2011", poster: "https://image.tmdb.org/t/p/w500/chHECAPZTPydk8NHVCo9irCcH24.jpg" },
+    { titulo: "The Three Musketeers", categoria: "orlando-bloom", subtipo: "2010", tipo: "Película", fichaTecnicaId: "the-three-musketeers-2011", poster: "https://image.tmdb.org/t/p/w500/6kutYn99WlnAWF4FznkMu7ssV1l.jpg" },
+    { titulo: "Zulu", categoria: "orlando-bloom", subtipo: "2010", tipo: "Película", fichaTecnicaId: "zulu-2013", poster: "https://image.tmdb.org/t/p/w500/ApJ6Xeul6Lh1qDRYAX1fB4GKle5.jpg" },
+    { titulo: "The Hobbit: The Desolation of Smaug", categoria: "orlando-bloom", subtipo: "2010", tipo: "Película", fichaTecnicaId: "hobbit-desolation-of-smaug-2013", poster: "https://image.tmdb.org/t/p/w500/qOKPhHqh7Eymsovk2bKyca59iC6.jpg" },
+    { titulo: "The Hobbit: The Battle of the Five Armies", categoria: "orlando-bloom", subtipo: "2010", tipo: "Película", fichaTecnicaId: "hobbit-battle-of-five-armies-2014", poster: "https://image.tmdb.org/t/p/w500/mF19Wx8GqYu0k7Td8HTt3MALnvX.jpg" },
+    { titulo: "Digging for Fire", categoria: "orlando-bloom", subtipo: "2010", tipo: "Película", fichaTecnicaId: "digging-for-fire-2015", poster: "https://image.tmdb.org/t/p/w500/rJjT0uoqWl2ETSshtNg3Wv2MkMT.jpg" },
+    { titulo: "Unlocked", categoria: "orlando-bloom", subtipo: "2010", tipo: "Película", fichaTecnicaId: "unlocked-2017", poster: "https://image.tmdb.org/t/p/w500/nyoat5uSa7zQSLoUllqA47ap3TU.jpg" },
+    { titulo: "Pirates of the Caribbean: Dead Men Tell No Tales", categoria: "orlando-bloom", subtipo: "2010", tipo: "Película", fichaTecnicaId: "potc-dead-men-tell-no-tales-2017", poster: "https://image.tmdb.org/t/p/w500/qwoGfcg6YUS55nUweKGujHE54Wy.jpg" },
+    { titulo: "S.M.A.R.T. Chase", categoria: "orlando-bloom", subtipo: "2010", tipo: "Película", fichaTecnicaId: "smart-chase-2017", poster: "https://image.tmdb.org/t/p/w500/rw5qHjaMTwER15MfwUG13WXQ0Cy.jpg" },
+    { titulo: "Tour de Pharmacy", categoria: "orlando-bloom", subtipo: "2010", tipo: "Película", fichaTecnicaId: "tour-de-pharmacy-2017", poster: "https://image.tmdb.org/t/p/w500/7XaSVJ3CggWweqRUrkvuCiers5Z.jpg" },
+    { titulo: "Carnival Row", categoria: "orlando-bloom", subtipo: "2010", tipo: "Serie", fichaTecnicaId: "carnival-row-serie", poster: "https://image.tmdb.org/t/p/w500/3UupR0nS9R6Di9letdz4ftX95GF.jpg" },
+    { titulo: "The Outpost", categoria: "orlando-bloom", subtipo: "2020", tipo: "Película", fichaTecnicaId: "the-outpost-2020", poster: "https://image.tmdb.org/t/p/w500/kOxyO6JFUQSHX594Yejh220XdNy.jpg" },
+    { titulo: "Romans", categoria: "orlando-bloom", subtipo: "2020", tipo: "Película", fichaTecnicaId: "romans-2017", poster: "https://image.tmdb.org/t/p/w500/2szgJBnimolpdPBUjVadBrKJnlK.jpg" },
+    { titulo: "Needle in a Timestack", categoria: "orlando-bloom", subtipo: "2020", tipo: "Película", fichaTecnicaId: "needle-in-a-timestack-2021", poster: "https://image.tmdb.org/t/p/w500/rjGYOszxlaUAe6EC5yZ4Q8l3aVL.jpg" },
+    { titulo: "The Prince", categoria: "orlando-bloom", subtipo: "2020", tipo: "Serie", fichaTecnicaId: "the-prince-2021-serie", poster: "https://image.tmdb.org/t/p/w500/7J69DSxg3tvDmO7RJuebPEP9YJk.jpg" },
+    { titulo: "Gran Turismo", categoria: "orlando-bloom", subtipo: "2020", tipo: "Película", fichaTecnicaId: "gran-turismo-2023", poster: "https://image.tmdb.org/t/p/w500/51tqzRtKMMZEYUpSYkrUE7v9ehm.jpg" },
+    { titulo: "Red Right Hand", categoria: "orlando-bloom", subtipo: "2020", tipo: "Película", fichaTecnicaId: "red-right-hand-2024", poster: "https://image.tmdb.org/t/p/w500/unOvZaIKRiBmF59D5pFDc9UlciX.jpg" },
+    { titulo: "Peppa's Cinema Party", categoria: "orlando-bloom", subtipo: "2020", tipo: "Película", fichaTecnicaId: "peppas-cinema-party-2024", poster: "https://image.tmdb.org/t/p/w500/2w4833Afp9QVvTAXbFwU9tVwDYA.jpg" },
+    { titulo: "The Cut", categoria: "orlando-bloom", subtipo: "2020", tipo: "Película", fichaTecnicaId: "the-cut-2025", poster: "https://image.tmdb.org/t/p/w500/hweGdlnkLYexvLuJVDpdYS83Crm.jpg" },
+    { titulo: "Deep Cover", categoria: "orlando-bloom", subtipo: "2020", tipo: "Película", fichaTecnicaId: "deep-cover-2025", poster: "https://image.tmdb.org/t/p/w500/1vXTHTbSQJs9r2hp4Uk08XzKwPp.jpg" },
+    { titulo: "Bucking Fastard", categoria: "orlando-bloom", subtipo: "2020", tipo: "Película", fichaTecnicaId: "bucking-fastard-2026", poster: "https://image.tmdb.org/t/p/w500/6NVZPz2tkFkIYYX1Ji26vesxhR5.jpg" },
     { titulo: "School Ties", categoria: "brendan-fraser", subtipo: "1990", tipo: "Película", fichaTecnicaId: "school-ties-1992", poster: "https://image.tmdb.org/t/p/w500/A0JFDj7boz192meixPkaFV07JTY.jpg" },
     { titulo: "Extraordinary Measures", categoria: "brendan-fraser", subtipo: "2010", tipo: "Película", fichaTecnicaId: "extraordinary-measures-2010", poster: "https://image.tmdb.org/t/p/w500/3KoxLZ2yeGSIHgQdE0PUU8Z6J7w.jpg" },
     { titulo: "The Whale", categoria: "brendan-fraser", subtipo: "2020", tipo: "Película", poster: "https://image.tmdb.org/t/p/original/bPlmqR1cgK8bYIo8aAVw69KkzxX.jpg" },
@@ -6467,6 +6506,16 @@ const colecciones = [
         peliculas: []
     },
     {
+        id: "orlando-bloom",
+        titulo: "Orlando Bloom",
+        categoria: "actores",
+        poster: "https://image.tmdb.org/t/p/w500/z8onk7LV9Mmw6zKz4hT6pzzvmvl.jpg",
+        esContenedor: true,
+        etiqueta: "Actor",
+        progresoCategoria: "orlando-bloom",
+        peliculas: []
+    },
+    {
         id: "keira-knightley",
         titulo: "Keira Knightley",
         categoria: "actores",
@@ -10195,6 +10244,7 @@ function abrirColeccion(colId) {
         'emma-watson': '.btn-filtro-watson[data-tipo="2010"]',
         'chris-pratt': '.btn-filtro-chrispratt[data-tipo="2020"]',
         'chris-evans': '.btn-filtro-chrisevans[data-tipo="2020"]',
+        'orlando-bloom': '.btn-filtro-orlandobloom[data-tipo="2020"]',
         'brendan-fraser': '.btn-filtro-brendanfraser[data-tipo="2020"]',
         'hugh-jackman': '.btn-filtro-jackman[data-tipo="2020"]',
         'olivia-colman': '.btn-filtro-colman[data-tipo="2020"]',
@@ -10485,6 +10535,7 @@ function renderizarContenido() {
         "emma-watson": "seccion-emma-watson",
         "chris-pratt": "seccion-chris-pratt",
         "chris-evans": "seccion-chris-evans",
+        "orlando-bloom": "seccion-orlando-bloom",
         "brendan-fraser": "seccion-brendan-fraser",
         "hugh-jackman": "seccion-hugh-jackman",
         "olivia-colman": "seccion-olivia-colman",
@@ -11864,6 +11915,16 @@ botonesFiltroBiblioteca.forEach(boton => {
 // idFicha -> títulos alternativos separados por "|". Para sumar uno nuevo, agregá una línea.
 // ==========================================
 const TITULOS_ES_BUSQUEDA = {
+    "lotr-fellowship-of-the-ring-2001": "El Señor de los Anillos: La Comunidad del Anillo",
+    "lotr-two-towers-2002": "El Señor de los Anillos: Las Dos Torres",
+    "lotr-return-of-the-king-2003": "El Señor de los Anillos: El Retorno del Rey",
+    "troy-2004": "Troya",
+    "kingdom-of-heaven-2005": "Cruzada",
+    "elizabethtown-2005": "Todo sucede en Elizabethtown",
+    "new-york-i-love-you-2009": "Nueva York, te amo",
+    "the-three-musketeers-2011": "Los tres mosqueteros",
+    "hobbit-desolation-of-smaug-2013": "El Hobbit: La desolación de Smaug",
+    "hobbit-battle-of-five-armies-2014": "El Hobbit: La batalla de los cinco ejércitos",
     "laughter-in-paradise-1951": "Risa en el paraíso",
     "lavender-hill-mob-1951": "Oro en barras",
     "young-wives-tale-1951": "Historia de unas jóvenes esposas",
@@ -13329,6 +13390,13 @@ if(btnVolverEmmaCorrin) {
 const btnVolverChrisPratt = document.getElementById('btn-volver-chris-pratt');
 if(btnVolverChrisPratt) {
     btnVolverChrisPratt.addEventListener('click', () => {
+        cambiarSeccion(document.getElementById('seccion-actores'));
+    });
+}
+
+const btnVolverOrlandoBloom = document.getElementById('btn-volver-orlando-bloom');
+if(btnVolverOrlandoBloom) {
+    btnVolverOrlandoBloom.addEventListener('click', () => {
         cambiarSeccion(document.getElementById('seccion-actores'));
     });
 }
@@ -17990,6 +18058,18 @@ if (btnVolverFichaHawkeyeSerie) {
     }
 });
 
+["wilde-1997", "lotr-fellowship-of-the-ring-2001", "lotr-two-towers-2002", "ned-kelly-2003", "lotr-return-of-the-king-2003", "the-calcium-kid-2004", "troy-2004", "haven-2004", "kingdom-of-heaven-2005", "elizabethtown-2005", "love-and-other-disasters-2006", "new-york-i-love-you-2009", "sympathy-for-delicious-2010", "main-street-2010", "the-good-doctor-2011", "the-three-musketeers-2011", "zulu-2013", "hobbit-desolation-of-smaug-2013", "hobbit-battle-of-five-armies-2014", "digging-for-fire-2015", "unlocked-2017", "smart-chase-2017", "tour-de-pharmacy-2017", "carnival-row-serie", "the-outpost-2020", "romans-2017", "needle-in-a-timestack-2021", "the-prince-2021-serie", "gran-turismo-2023", "red-right-hand-2024", "peppas-cinema-party-2024", "the-cut-2025", "deep-cover-2025", "bucking-fastard-2026"].forEach(id => {
+    const btn = document.getElementById('btn-volver-ficha-' + id);
+    if (btn) {
+        btn.addEventListener('click', () => {
+            const seccionFicha = document.getElementById('seccion-ficha-' + id);
+            const idOrigen = seccionFicha ? seccionFicha.dataset.origen : '';
+            const seccionOrigen = idOrigen ? document.getElementById(idOrigen) : null;
+            cambiarSeccion(seccionOrigen || document.getElementById('seccion-orlando-bloom'));
+        });
+    }
+});
+
 const btnVolverFichaLegoJurassicWorld = document.getElementById('btn-volver-ficha-lego-jurassic-world');
 
 
@@ -18006,6 +18086,40 @@ const FICHAS_TECNICAS_TITULOS = {
     "the-treasure-seekers-1996": "The Treasure Seekers",
     "coming-home-1998-serie": "Coming Home",
     "oliver-twist-1999-serie": "Oliver Twist",
+    "wilde-1997": "Wilde",
+    "lotr-fellowship-of-the-ring-2001": "The Lord of the Rings: The Fellowship of the Ring",
+    "lotr-two-towers-2002": "The Lord of the Rings: The Two Towers",
+    "ned-kelly-2003": "Ned Kelly",
+    "lotr-return-of-the-king-2003": "The Lord of the Rings: The Return of the King",
+    "the-calcium-kid-2004": "The Calcium Kid",
+    "troy-2004": "Troy",
+    "haven-2004": "Haven",
+    "kingdom-of-heaven-2005": "Kingdom of Heaven",
+    "elizabethtown-2005": "Elizabethtown",
+    "love-and-other-disasters-2006": "Love and Other Disasters",
+    "new-york-i-love-you-2009": "New York, I Love You",
+    "sympathy-for-delicious-2010": "Sympathy for Delicious",
+    "main-street-2010": "Main Street",
+    "the-good-doctor-2011": "The Good Doctor",
+    "the-three-musketeers-2011": "The Three Musketeers",
+    "zulu-2013": "Zulu",
+    "hobbit-desolation-of-smaug-2013": "The Hobbit: The Desolation of Smaug",
+    "hobbit-battle-of-five-armies-2014": "The Hobbit: The Battle of the Five Armies",
+    "digging-for-fire-2015": "Digging for Fire",
+    "unlocked-2017": "Unlocked",
+    "smart-chase-2017": "S.M.A.R.T. Chase",
+    "tour-de-pharmacy-2017": "Tour de Pharmacy",
+    "carnival-row-serie": "Carnival Row",
+    "the-outpost-2020": "The Outpost",
+    "romans-2017": "Romans",
+    "needle-in-a-timestack-2021": "Needle in a Timestack",
+    "the-prince-2021-serie": "The Prince",
+    "gran-turismo-2023": "Gran Turismo",
+    "red-right-hand-2024": "Red Right Hand",
+    "peppas-cinema-party-2024": "Peppa's Cinema Party",
+    "the-cut-2025": "The Cut",
+    "deep-cover-2025": "Deep Cover",
+    "bucking-fastard-2026": "Bucking Fastard",
     "princess-of-thieves-2001": "Princess of Thieves",
     "the-hole-2001": "The Hole",
     "doctor-zhivago-2002-serie": "Doctor Zhivago",
@@ -19216,6 +19330,367 @@ function inyectarReparto(seccionFichaId, elenco, director) {
 }
 
 const REPARTO_PELICULAS = {
+    "wilde-1997": {
+        director: "Brian Gilbert",
+        elenco: [
+            { actor: "Stephen Fry", personaje: "Oscar Wilde" },
+            { actor: "Jude Law", personaje: "Lord Alfred «Bosie» Douglas" },
+            { actor: "Vanessa Redgrave", personaje: "Lady Speranza Wilde" },
+            { actor: "Jennifer Ehle", personaje: "Constance Wilde" },
+            { actor: "Michael Sheen", personaje: "Robbie Ross" },
+            { actor: "Orlando Bloom", personaje: "Joven de la calle" }
+        ]
+    },
+    "lotr-fellowship-of-the-ring-2001": {
+        director: "Peter Jackson",
+        elenco: [
+            { actor: "Elijah Wood", personaje: "Frodo" },
+            { actor: "Ian McKellen", personaje: "Gandalf" },
+            { actor: "Viggo Mortensen", personaje: "Aragorn" },
+            { actor: "Sean Astin", personaje: "Sam" },
+            { actor: "Liv Tyler", personaje: "Arwen" },
+            { actor: "Christopher Lee", personaje: "Saruman" },
+            { actor: "Orlando Bloom", personaje: "Legolas" }
+        ]
+    },
+    "lotr-two-towers-2002": {
+        director: "Peter Jackson",
+        elenco: [
+            { actor: "Elijah Wood", personaje: "Frodo" },
+            { actor: "Ian McKellen", personaje: "Gandalf" },
+            { actor: "Viggo Mortensen", personaje: "Aragorn" },
+            { actor: "Sean Astin", personaje: "Sam" },
+            { actor: "Andy Serkis", personaje: "Gollum" },
+            { actor: "John Rhys-Davies", personaje: "Gimli" },
+            { actor: "Orlando Bloom", personaje: "Legolas" }
+        ]
+    },
+    "ned-kelly-2003": {
+        director: "Gregor Jordan",
+        elenco: [
+            { actor: "Heath Ledger", personaje: "Ned Kelly" },
+            { actor: "Orlando Bloom", personaje: "Joseph Byrne" },
+            { actor: "Geoffrey Rush", personaje: "Francis Hare" },
+            { actor: "Naomi Watts", personaje: "Julia Cook" },
+            { actor: "Joel Edgerton", personaje: "Aaron Sherritt" }
+        ]
+    },
+    "lotr-return-of-the-king-2003": {
+        director: "Peter Jackson",
+        elenco: [
+            { actor: "Elijah Wood", personaje: "Frodo" },
+            { actor: "Ian McKellen", personaje: "Gandalf" },
+            { actor: "Viggo Mortensen", personaje: "Aragorn" },
+            { actor: "Sean Astin", personaje: "Sam" },
+            { actor: "Andy Serkis", personaje: "Gollum" },
+            { actor: "Billy Boyd", personaje: "Pippin" },
+            { actor: "Orlando Bloom", personaje: "Legolas" }
+        ]
+    },
+    "the-calcium-kid-2004": {
+        director: "Alex De Rakoff",
+        elenco: [
+            { actor: "Orlando Bloom", personaje: "Jimmy Connelly" },
+            { actor: "Omid Djalili", personaje: "Herbie Bush" },
+            { actor: "Michael Lerner", personaje: "Artie Cohen" },
+            { actor: "Michael Peña", personaje: "Jose Mendez" },
+            { actor: "Rafe Spall", personaje: "Stan Parlour" }
+        ]
+    },
+    "troy-2004": {
+        director: "Wolfgang Petersen",
+        elenco: [
+            { actor: "Brad Pitt", personaje: "Aquiles" },
+            { actor: "Orlando Bloom", personaje: "Paris" },
+            { actor: "Eric Bana", personaje: "Héctor" },
+            { actor: "Brian Cox", personaje: "Agamenón" },
+            { actor: "Sean Bean", personaje: "Odiseo" },
+            { actor: "Diane Kruger", personaje: "Helena" }
+        ]
+    },
+    "haven-2004": {
+        director: "Frank E. Flowers",
+        elenco: [
+            { actor: "Orlando Bloom", personaje: "Shy" },
+            { actor: "Anthony Mackie", personaje: "Hammer" },
+            { actor: "Bill Paxton", personaje: "Carl Ridley" },
+            { actor: "Zoe Saldaña", personaje: "Andrea" },
+            { actor: "Agnes Bruckner", personaje: "Pippa Ridley" }
+        ]
+    },
+    "kingdom-of-heaven-2005": {
+        director: "Ridley Scott",
+        elenco: [
+            { actor: "Orlando Bloom", personaje: "Balian de Ibelin" },
+            { actor: "Eva Green", personaje: "Sibylla" },
+            { actor: "Jeremy Irons", personaje: "Tiberias" },
+            { actor: "David Thewlis", personaje: "Hospitalario" },
+            { actor: "Ghassan Massoud", personaje: "Saladino" },
+            { actor: "Liam Neeson", personaje: "Godfrey de Ibelin" }
+        ]
+    },
+    "elizabethtown-2005": {
+        director: "Cameron Crowe",
+        elenco: [
+            { actor: "Orlando Bloom", personaje: "Drew Baylor" },
+            { actor: "Kirsten Dunst", personaje: "Claire Colburn" },
+            { actor: "Susan Sarandon", personaje: "Hollie Baylor" },
+            { actor: "Alec Baldwin", personaje: "Phil DeVoss" },
+            { actor: "Judy Greer", personaje: "Heather Baylor" }
+        ]
+    },
+    "love-and-other-disasters-2006": {
+        director: "Alek Keshishian",
+        elenco: [
+            { actor: "Brittany Murphy", personaje: "Emily Jackson" },
+            { actor: "Matthew Rhys", personaje: "Peter Simon" },
+            { actor: "Santiago Cabrera", personaje: "Paolo Sarmiento" },
+            { actor: "Catherine Tate", personaje: "Tallulah Wentworth" },
+            { actor: "Orlando Bloom", personaje: "Paolo de Hollywood" }
+        ]
+    },
+    "new-york-i-love-you-2009": {
+        director: "Varios directores (Fatih Akin, Mira Nair, Natalie Portman, Shunji Iwai y otros)",
+        elenco: [
+            { actor: "Natalie Portman", personaje: "Rifka" },
+            { actor: "Hayden Christensen", personaje: "Ben" },
+            { actor: "Bradley Cooper", personaje: "Gus" },
+            { actor: "Ethan Hawke", personaje: "Escritor" },
+            { actor: "Shia LaBeouf", personaje: "Jacob" },
+            { actor: "Orlando Bloom", personaje: "David" }
+        ]
+    },
+    "sympathy-for-delicious-2010": {
+        director: "Mark Ruffalo",
+        elenco: [
+            { actor: "Christopher Thornton", personaje: "Dean «Delicious» O'Dwyer" },
+            { actor: "Mark Ruffalo", personaje: "Padre Joe" },
+            { actor: "Juliette Lewis", personaje: "Ariel Lee" },
+            { actor: "Orlando Bloom", personaje: "The Stain" },
+            { actor: "Laura Linney", personaje: "Nina Hogue" }
+        ]
+    },
+    "main-street-2010": {
+        director: "John Doyle",
+        elenco: [
+            { actor: "Colin Firth", personaje: "Gus Leroy" },
+            { actor: "Ellen Burstyn", personaje: "Georgiana Carr" },
+            { actor: "Patricia Clarkson", personaje: "Willa Jenkins" },
+            { actor: "Orlando Bloom", personaje: "Harris Parker" },
+            { actor: "Amber Tamblyn", personaje: "Mary Saunders" }
+        ]
+    },
+    "the-good-doctor-2011": {
+        director: "Lance Daly",
+        elenco: [
+            { actor: "Orlando Bloom", personaje: "Dr. Martin Blake" },
+            { actor: "Riley Keough", personaje: "Diane Nixon" },
+            { actor: "Taraji P. Henson", personaje: "Enfermera Theresa" },
+            { actor: "Rob Morrow", personaje: "Dr. Waylans" },
+            { actor: "Michael Peña", personaje: "Jimmy" },
+            { actor: "J.K. Simmons", personaje: "Detective Krauss" }
+        ]
+    },
+    "the-three-musketeers-2011": {
+        director: "Paul W. S. Anderson",
+        elenco: [
+            { actor: "Logan Lerman", personaje: "D'Artagnan" },
+            { actor: "Milla Jovovich", personaje: "Milady de Winter" },
+            { actor: "Matthew Macfadyen", personaje: "Athos" },
+            { actor: "Ray Stevenson", personaje: "Porthos" },
+            { actor: "Luke Evans", personaje: "Aramis" },
+            { actor: "Orlando Bloom", personaje: "Duque de Buckingham" }
+        ]
+    },
+    "zulu-2013": {
+        director: "Jérôme Salle",
+        elenco: [
+            { actor: "Orlando Bloom", personaje: "Brian Epkeen" },
+            { actor: "Forest Whitaker", personaje: "Ali Sokhela" },
+            { actor: "Conrad Kemp", personaje: "Dan Fletcher" },
+            { actor: "Inge Beckmann", personaje: "Ruby" },
+            { actor: "Tinarie Van Wyk-Loots", personaje: "Claire Fletcher" }
+        ]
+    },
+    "hobbit-desolation-of-smaug-2013": {
+        director: "Peter Jackson",
+        elenco: [
+            { actor: "Ian McKellen", personaje: "Gandalf" },
+            { actor: "Martin Freeman", personaje: "Bilbo Bolsón" },
+            { actor: "Richard Armitage", personaje: "Thorin" },
+            { actor: "Benedict Cumberbatch", personaje: "Smaug" },
+            { actor: "Evangeline Lilly", personaje: "Tauriel" },
+            { actor: "Lee Pace", personaje: "Thranduil" },
+            { actor: "Orlando Bloom", personaje: "Legolas" }
+        ]
+    },
+    "hobbit-battle-of-five-armies-2014": {
+        director: "Peter Jackson",
+        elenco: [
+            { actor: "Ian McKellen", personaje: "Gandalf" },
+            { actor: "Martin Freeman", personaje: "Bilbo Bolsón" },
+            { actor: "Richard Armitage", personaje: "Thorin" },
+            { actor: "Evangeline Lilly", personaje: "Tauriel" },
+            { actor: "Luke Evans", personaje: "Bardo" },
+            { actor: "Lee Pace", personaje: "Thranduil" },
+            { actor: "Orlando Bloom", personaje: "Legolas" }
+        ]
+    },
+    "digging-for-fire-2015": {
+        director: "Joe Swanberg",
+        elenco: [
+            { actor: "Jake Johnson", personaje: "Tim" },
+            { actor: "Rosemarie DeWitt", personaje: "Lee" },
+            { actor: "Jude Swanberg", personaje: "Jude" },
+            { actor: "Jenny Slate", personaje: "Invitada" },
+            { actor: "Timothy Simons", personaje: "Invitado" },
+            { actor: "Orlando Bloom", personaje: "Ben" }
+        ]
+    },
+    "unlocked-2017": {
+        director: "Michael Apted",
+        elenco: [
+            { actor: "Noomi Rapace", personaje: "Alice Racine" },
+            { actor: "Orlando Bloom", personaje: "Jack Alcott" },
+            { actor: "Michael Douglas", personaje: "Eric Lasch" },
+            { actor: "John Malkovich", personaje: "Bob Hunter" },
+            { actor: "Toni Collette", personaje: "Emily Knowles" }
+        ]
+    },
+    "smart-chase-2017": {
+        director: "Charles Martin",
+        elenco: [
+            { actor: "Orlando Bloom", personaje: "Danny Stratton" },
+            { actor: "Leo Wu", personaje: "Ding Dong Tang" },
+            { actor: "Simon Yam", personaje: "Mach Ren" },
+            { actor: "Hannah Quinlivan", personaje: "J. Jae An" },
+            { actor: "Lynn Hung", personaje: "Ling Mo" }
+        ]
+    },
+    "tour-de-pharmacy-2017": {
+        director: "Jake Szymanski",
+        elenco: [
+            { actor: "Andy Samberg", personaje: "Marty Hass" },
+            { actor: "Orlando Bloom", personaje: "JuJu Pepe" },
+            { actor: "John Cena", personaje: "Gustav Ditters" },
+            { actor: "Jeff Goldblum", personaje: "Marty Hass (en el presente)" },
+            { actor: "Mike Tyson", personaje: "Él mismo" }
+        ]
+    },
+    "carnival-row-serie": {
+        director: "René Echevarria, Travis Beacham (creadores)",
+        elenco: [
+            { actor: "Orlando Bloom", personaje: "Rycroft «Philo» Philostrate" },
+            { actor: "Cara Delevingne", personaje: "Vignette Stonemoss" },
+            { actor: "Simon McBurney", personaje: "Runyan Millworthy" },
+            { actor: "Tamzin Merchant", personaje: "Imogen Spurnrose" },
+            { actor: "David Gyasi", personaje: "Agreus Astrayon" }
+        ]
+    },
+    "the-outpost-2020": {
+        director: "Rod Lurie",
+        elenco: [
+            { actor: "Scott Eastwood", personaje: "Clint Romesha" },
+            { actor: "Caleb Landry Jones", personaje: "Ty Carter" },
+            { actor: "Orlando Bloom", personaje: "Capitán Benjamin Keating" },
+            { actor: "Taylor John Smith", personaje: "Andrew Bundermann" },
+            { actor: "Milo Gibson", personaje: "Capitán Robert Yllescas" }
+        ]
+    },
+    "romans-2017": {
+        director: "Ludwig Shammasian, Paul Shammasian",
+        elenco: [
+            { actor: "Orlando Bloom", personaje: "Malky" },
+            { actor: "Janet Montgomery", personaje: "Emma" },
+            { actor: "Charlie Creed-Miles", personaje: "Paul" },
+            { actor: "Anne Reid", personaje: "Reparto" },
+            { actor: "Alex Ferns", personaje: "Reparto" }
+        ]
+    },
+    "needle-in-a-timestack-2021": {
+        director: "John Ridley",
+        elenco: [
+            { actor: "Leslie Odom Jr.", personaje: "Nick Mikkelsen" },
+            { actor: "Cynthia Erivo", personaje: "Janine Mikkelsen" },
+            { actor: "Freida Pinto", personaje: "Alex Leslie" },
+            { actor: "Orlando Bloom", personaje: "Tommy Hambleton" },
+            { actor: "Jadyn Wong", personaje: "Zoe Mikkelsen" }
+        ]
+    },
+    "the-prince-2021-serie": {
+        director: "Gary Janetti (creador)",
+        elenco: [
+            { actor: "Gary Janetti", personaje: "Príncipe George (voz)" },
+            { actor: "Orlando Bloom", personaje: "Príncipe Harry (voz)" },
+            { actor: "Condola Rashad", personaje: "Meghan Markle (voz)" },
+            { actor: "Lucy Punch", personaje: "Kate Middleton (voz)" },
+            { actor: "Tom Hollander", personaje: "Príncipe Felipe / Príncipe Carlos (voz)" },
+            { actor: "Frances de la Tour", personaje: "Reina Isabel (voz)" }
+        ]
+    },
+    "gran-turismo-2023": {
+        director: "Neill Blomkamp",
+        elenco: [
+            { actor: "Archie Madekwe", personaje: "Jann Mardenborough" },
+            { actor: "David Harbour", personaje: "Jack Salter" },
+            { actor: "Orlando Bloom", personaje: "Danny Moore" },
+            { actor: "Djimon Hounsou", personaje: "Steve Mardenborough" },
+            { actor: "Darren Barnet", personaje: "Matty Davis" },
+            { actor: "Geri Halliwell-Horner", personaje: "Lesley Mardenborough" }
+        ]
+    },
+    "red-right-hand-2024": {
+        director: "Eshom Nelms, Ian Nelms",
+        elenco: [
+            { actor: "Orlando Bloom", personaje: "Cash" },
+            { actor: "Andie MacDowell", personaje: "Big Cat" },
+            { actor: "Scott Haze", personaje: "Finney" },
+            { actor: "Chapel Oaks", personaje: "Savannah" },
+            { actor: "Garret Dillahunt", personaje: "Wilder" }
+        ]
+    },
+    "peppas-cinema-party-2024": {
+        director: "Gretchen Mallorie, Andrea Tran",
+        elenco: [
+            { actor: "Amelie Bea Smith", personaje: "Peppa Pig (voz)" },
+            { actor: "John Sparkes", personaje: "Narrador (voz)" },
+            { actor: "Richard Ridings", personaje: "Papá Pig (voz)" },
+            { actor: "Morwenna Banks", personaje: "Mamá Pig (voz)" },
+            { actor: "Orlando Bloom", personaje: "Mr. Raccoon (voz)" }
+        ]
+    },
+    "the-cut-2025": {
+        director: "Sean Ellis",
+        elenco: [
+            { actor: "Orlando Bloom", personaje: "El Boxeador" },
+            { actor: "Caitríona Balfe", personaje: "Caitlin Harney" },
+            { actor: "John Turturro", personaje: "Boz" },
+            { actor: "Gary Beadle", personaje: "Donny" },
+            { actor: "Clare Dunne", personaje: "Madre" }
+        ]
+    },
+    "deep-cover-2025": {
+        director: "Tom Kingsley",
+        elenco: [
+            { actor: "Bryce Dallas Howard", personaje: "Kat" },
+            { actor: "Orlando Bloom", personaje: "Marlon" },
+            { actor: "Nick Mohammed", personaje: "Hugh" },
+            { actor: "Paddy Considine", personaje: "Fly" },
+            { actor: "Sonoya Mizuno", personaje: "Shosh" },
+            { actor: "Ian McShane", personaje: "Metcalfe" },
+            { actor: "Sean Bean", personaje: "Billings" }
+        ]
+    },
+    "bucking-fastard-2026": {
+        director: "Werner Herzog",
+        elenco: [
+            { actor: "Kate Mara", personaje: "Jean Holbrooke" },
+            { actor: "Rooney Mara", personaje: "Joan Holbrooke" },
+            { actor: "Orlando Bloom", personaje: "Gareth Mulroney" },
+            { actor: "Domhnall Gleeson", personaje: "Timothy" },
+            { actor: "Hugh O'Conor", personaje: "Abogado" }
+        ]
+    },
     "innocent-lies-1995": {
         director: "Patrick Dewolf",
         elenco: [
@@ -19578,7 +20053,8 @@ const REPARTO_PELICULAS = {
             { actor: "Javier Bardem", personaje: "Salazar" },
             { actor: "Geoffrey Rush", personaje: "Barbossa" },
             { actor: "Brenton Thwaites", personaje: "Henry Turner" },
-            { actor: "Kaya Scodelario", personaje: "Carina Smyth" }
+            { actor: "Kaya Scodelario", personaje: "Carina Smyth" },
+            { actor: "Orlando Bloom", personaje: "Will Turner" }
         ]
     },
     "colette-2018": {
@@ -33462,6 +33938,16 @@ botonesFiltroChrisPratt.forEach(boton => {
     });
 });
 inicializarFiltroTipoActor('seccion-chris-pratt', 'btn-filtro-chrispratt');
+
+const botonesFiltroOrlandoBloom = document.querySelectorAll('.btn-filtro-orlandobloom');
+botonesFiltroOrlandoBloom.forEach(boton => {
+    boton.addEventListener('click', function() {
+        botonesFiltroOrlandoBloom.forEach(b => b.classList.remove('activo'));
+        this.classList.add('activo');
+        aplicarFiltroTipoYDecadaActor('seccion-orlando-bloom', 'btn-filtro-orlandobloom');
+    });
+});
+inicializarFiltroTipoActor('seccion-orlando-bloom', 'btn-filtro-orlandobloom');
 
 const botonesFiltroChrisEvans = document.querySelectorAll('.btn-filtro-chrisevans');
 botonesFiltroChrisEvans.forEach(boton => {
