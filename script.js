@@ -1554,7 +1554,7 @@ const listaMedia = [
     { titulo: "Bird", categoria: "barry-keoghan", subtipo: "2020", tipo: "Película", poster: "https://m.media-amazon.com/images/M/MV5BMGYzZDI4OTktZWJkZC00NjdiLTlkMjYtMzA1ZTVjMDU2M2FhXkEyXkFqcGc@._V1_.jpg" },
     { titulo: "Bring Them Down", categoria: "barry-keoghan", subtipo: "2020", tipo: "Película", poster: "https://m.media-amazon.com/images/M/MV5BNWVhMGNlODgtYzAyMS00OGJhLTkyOGItNDY3MjA4NjVjYzMzXkEyXkFqcGc@._V1_FMjpg_UX1000_.jpg" },
     { titulo: "Hurry Up Tomorrow", categoria: "barry-keoghan", subtipo: "2020", tipo: "Película", poster: "https://m.media-amazon.com/images/M/MV5BNDQ2MGIyNDQtYjVhOS00ZjI1LWFmYzctMWI2MGZhZGFhZWM4XkEyXkFqcGc@._V1_.jpg" },
-    { titulo: "Crime 101", categoria: "barry-keoghan", subtipo: "2020", tipo: "Película", poster: "https://m.media-amazon.com/images/M/MV5BZThlN2M4ZTUtYTU3Mi00MDE5LWFhYWUtNjkxMWEwNjUwNDVhXkEyXkFqcGc@._V1_.jpg" },
+    { titulo: "Crime 101", categoria: "barry-keoghan", subtipo: "2020", tipo: "Película", fichaTecnicaId: "crime-101-2026", poster: "https://m.media-amazon.com/images/M/MV5BZThlN2M4ZTUtYTU3Mi00MDE5LWFhYWUtNjkxMWEwNjUwNDVhXkEyXkFqcGc@._V1_.jpg" },
     { titulo: "Peaky Blinders: The Immortal Man", categoria: "barry-keoghan", subtipo: "2020", tipo: "Película", poster: "https://m.media-amazon.com/images/M/MV5BNTdlNTNjNjctYTg2MC00NTFlLTliNTctODFiZjZmNWRkYTVlXkEyXkFqcGc@._V1_.jpg" },
     { titulo: "Butterfly Jam", categoria: "barry-keoghan", subtipo: "2020", tipo: "Película", poster: "https://a.ltrbxd.com/resized/film-poster/8/2/6/5/6/1/826561-butterfly-jam-2026-0-600-0-900-crop.jpg?v=f75124f773" },
 
@@ -2029,6 +2029,39 @@ const listaMedia = [
     { titulo: "Drive-Away Dolls", categoria: "matt-damon", subtipo: "2020", tipo: "Película", fichaTecnicaId: "drive-away-dolls-2024", poster: "https://image.tmdb.org/t/p/original/mUcmJZliAwfZBhPH8IxcWudZU7f.jpg" },
     { titulo: "The Rip", categoria: "matt-damon", subtipo: "2020", tipo: "Película", fichaTecnicaId: "the-rip-2026", poster: "https://image.tmdb.org/t/p/w500/p4bW2sJKAwcHuLpfoZK7Zo63osA.jpg" },
     { titulo: "The Odyssey", categoria: "matt-damon", subtipo: "2020", tipo: "Película", fichaTecnicaId: "the-odyssey-2026", poster: "https://img.asmedia.epimg.net/resizer/v2/AP6RDKAGQVE4DEON7ETUS4UVM4.jpg?auth=5abec700c478bffaa862bc1e153efeb77076781fbd4dc9df918ddb11a11979ea&width=375" },
+    { titulo: "Guinevere Jones", categoria: "chris-hemsworth", subtipo: "2000", tipo: "Serie", fichaTecnicaId: "guinevere-jones-serie", poster: "https://image.tmdb.org/t/p/w500/3LTeNWf76DVJArpKREij5F9Tv05.jpg" },
+    { titulo: "Home and Away", categoria: "chris-hemsworth", subtipo: "2000", tipo: "Serie", fichaTecnicaId: "home-and-away-serie", poster: "https://image.tmdb.org/t/p/w500/vn0eKMiG69bhQtxb7qLRo8SSqu5.jpg" },
+    { titulo: "Star Trek", categoria: "chris-hemsworth", subtipo: "2000", tipo: "Película", fichaTecnicaId: "star-trek-2009", poster: "https://image.tmdb.org/t/p/w500/ml3Wkid46t2pJCZh6f7dwg873TQ.jpg" },
+    { titulo: "A Perfect Getaway", categoria: "chris-hemsworth", subtipo: "2000", tipo: "Película", fichaTecnicaId: "a-perfect-getaway-2009", poster: "https://image.tmdb.org/t/p/w500/XfykOW9SVV9DS82dHLr7zwUUZG.jpg" },
+    { titulo: "Ca$h", categoria: "chris-hemsworth", subtipo: "2010", tipo: "Película", fichaTecnicaId: "cash-2010", poster: "https://image.tmdb.org/t/p/w500/e5B7nG6xREL6lNnS34ZoAvXbB9l.jpg" },
+    { titulo: "Thor", categoria: "chris-hemsworth", subtipo: "2010", tipo: "Película", fichaTecnicaId: "thor-1", poster: "https://m.media-amazon.com/images/I/61MQ3JIiXmL.jpg" },
+    { titulo: "The Cabin in the Woods", categoria: "chris-hemsworth", subtipo: "2010", tipo: "Película", fichaTecnicaId: "the-cabin-in-the-woods-2012", poster: "https://image.tmdb.org/t/p/w500/zZZe5wn0udlhMtdlDjN4NB72R6e.jpg" },
+    { titulo: "The Avengers", categoria: "chris-hemsworth", subtipo: "2010", tipo: "Película", fichaTecnicaId: "avengers-1", poster: "https://filmartgallery.com/cdn/shop/products/The-Avengers-Vintage-Movie-Poster-Original_1024x1024.jpg?v=1771946695" },
+    { titulo: "Snow White and the Huntsman", categoria: "chris-hemsworth", subtipo: "2010", tipo: "Película", fichaTecnicaId: "snow-white-and-the-huntsman-2012", poster: "https://image.tmdb.org/t/p/w500/22onZRlNqWcjFI2NkAs1UaetC4s.jpg" },
+    { titulo: "Red Dawn", categoria: "chris-hemsworth", subtipo: "2010", tipo: "Película", fichaTecnicaId: "red-dawn-2012", poster: "https://image.tmdb.org/t/p/w500/pwOcFK1hFZ5NJybBGfvzU6UHCPg.jpg" },
+    { titulo: "Rush", categoria: "chris-hemsworth", subtipo: "2010", tipo: "Película", fichaTecnicaId: "rush-2013", poster: "https://image.tmdb.org/t/p/w500/95BDrWmcfJDEa2WCfjmLgi67jhi.jpg" },
+    { titulo: "Thor: The Dark World", categoria: "chris-hemsworth", subtipo: "2010", tipo: "Película", fichaTecnicaId: "thor-dark-world", poster: "https://shoptrends.com/pub/media/catalog/product/p/o/pod5973-1.jpg" },
+    { titulo: "Blackhat", categoria: "chris-hemsworth", subtipo: "2010", tipo: "Película", fichaTecnicaId: "blackhat-2015", poster: "https://image.tmdb.org/t/p/w500/cP1vJSQ6svbJMU4q7oaGePD7ASH.jpg" },
+    { titulo: "Avengers: Age of Ultron", categoria: "chris-hemsworth", subtipo: "2010", tipo: "Película", fichaTecnicaId: "avengers-age-of-ultron", poster: "https://collider.com/wp-content/uploads/avengers-age-of-ultron-poster1.jpg" },
+    { titulo: "Vacation", categoria: "chris-hemsworth", subtipo: "2010", tipo: "Película", fichaTecnicaId: "vacation-2015", poster: "https://image.tmdb.org/t/p/w500/fYDALvoCt3DBlSWN6pSAnGQ9ld7.jpg" },
+    { titulo: "In the Heart of the Sea", categoria: "chris-hemsworth", subtipo: "2010", tipo: "Película", fichaTecnicaId: "in-the-heart-of-the-sea-2015", poster: "https://image.tmdb.org/t/p/original/zY8OF4hbGxNg2GoVFhQHt5GR87r.jpg" },
+    { titulo: "The Huntsman: Winter's War", categoria: "chris-hemsworth", subtipo: "2010", tipo: "Película", fichaTecnicaId: "the-huntsman-winters-war-2016", poster: "https://image.tmdb.org/t/p/w500/diAmPQ8rQqep5Be159HAlOfhjBV.jpg" },
+    { titulo: "Ghostbusters", categoria: "chris-hemsworth", subtipo: "2010", tipo: "Película", fichaTecnicaId: "ghostbusters-2016", poster: "https://image.tmdb.org/t/p/w500/6Drs9NYUIdTngmSK5AlecnvVBLr.jpg" },
+    { titulo: "Doctor Strange", categoria: "chris-hemsworth", subtipo: "2010", tipo: "Película", fichaTecnicaId: "doctor-strange-1", poster: "https://uruloki.org/felipeblog/images2016/20160412-doctorstrange.jpg" },
+    { titulo: "Thor: Ragnarok", categoria: "chris-hemsworth", subtipo: "2010", tipo: "Película", fichaTecnicaId: "thor-ragnarok", poster: "https://tecolotito.elsiglodetorreon.com.mx/cdn-cgi/image/format=webp,width=1546,quality=75/i/2017/04/929651.jpeg" },
+    { titulo: "12 Strong", categoria: "chris-hemsworth", subtipo: "2010", tipo: "Película", fichaTecnicaId: "12-strong-2018", poster: "https://image.tmdb.org/t/p/w500/37Qwani2g0jVPU7N4OkkTZ7aERz.jpg" },
+    { titulo: "Avengers: Infinity War", categoria: "chris-hemsworth", subtipo: "2010", tipo: "Película", fichaTecnicaId: "avengers-infinity-war", poster: "https://www.blackfilm.com/read/wp-content/uploads/2017/11/Avengers-Infinity-War-Teaser-Poster.jpg" },
+    { titulo: "Bad Times at the El Royale", categoria: "chris-hemsworth", subtipo: "2010", tipo: "Película", fichaTecnicaId: "bad-times-at-the-el-royale-2018", poster: "https://image.tmdb.org/t/p/w500/eBXFMpewhnmWLLQqg1EJWJwSw7a.jpg" },
+    { titulo: "Avengers: Endgame", categoria: "chris-hemsworth", subtipo: "2010", tipo: "Película", fichaTecnicaId: "avengers-endgame", poster: "https://cdn.marvel.com/content/2x/MLou2_Teaser_1-Sht_v6_Lg.jpg" },
+    { titulo: "Men in Black: International", categoria: "chris-hemsworth", subtipo: "2010", tipo: "Película", fichaTecnicaId: "men-in-black-international-2019", poster: "https://image.tmdb.org/t/p/w500/r9m2pOTn00gJrNrqJGHjLAOtzMN.jpg" },
+    { titulo: "Extraction", categoria: "chris-hemsworth", subtipo: "2020", tipo: "Película", fichaTecnicaId: "extraction-2020", poster: "https://image.tmdb.org/t/p/w500/nygOUcBKPHFTbxsYRFZVePqgPK6.jpg" },
+    { titulo: "What If…?", categoria: "chris-hemsworth", subtipo: "2020", tipo: "Serie", fichaTecnicaId: "what-if-2021", poster: "https://image.tmdb.org/t/p/original/qUf7OUIPMXqT1z3dKlGCGXoDeVY.jpg" },
+    { titulo: "Spiderhead", categoria: "chris-hemsworth", subtipo: "2020", tipo: "Película", fichaTecnicaId: "spiderhead-2022", poster: "https://image.tmdb.org/t/p/w500/7COPO5B9AOKIB4sEkvNu0wfve3c.jpg" },
+    { titulo: "Thor: Love and Thunder", categoria: "chris-hemsworth", subtipo: "2020", tipo: "Película", fichaTecnicaId: "thor-love-and-thunder", poster: "https://lumiere-a.akamaihd.net/v1/images/fb83262af061c44d518c601e3956c3b4_2764x4096_e4f0eee2.jpeg" },
+    { titulo: "Extraction 2", categoria: "chris-hemsworth", subtipo: "2020", tipo: "Película", fichaTecnicaId: "extraction-2-2023", poster: "https://image.tmdb.org/t/p/w500/7gKI9hpEMcZUQpNgKrkDzJpbnNS.jpg" },
+    { titulo: "Furiosa: A Mad Max Saga", categoria: "chris-hemsworth", subtipo: "2020", tipo: "Película", fichaTecnicaId: "furiosa-2024", poster: "https://image.tmdb.org/t/p/w500/9jtWQFpSQbqYQODa09J9mtrLSZU.jpg" },
+    { titulo: "Transformers One", categoria: "chris-hemsworth", subtipo: "2020", tipo: "Película", fichaTecnicaId: "transformers-one-2024", poster: "https://image.tmdb.org/t/p/w500/bBY65ft2yCquqcm9Icx5IG3R3Jy.jpg" },
+    { titulo: "Crime 101", categoria: "chris-hemsworth", subtipo: "2020", tipo: "Película", fichaTecnicaId: "crime-101-2026", poster: "https://image.tmdb.org/t/p/w500/8L1IKxEfrFHmo2Zg0qjL9yAMnbP.jpg" },
     { titulo: "Drop Dead Gorgeous", categoria: "amy-adams", subtipo: "1990", tipo: "Película", fichaTecnicaId: "drop-dead-gorgeous-1999", poster: "https://image.tmdb.org/t/p/w500/vbzrmgFQbOlTSSUQjE4JaObHy7R.jpg" },
     { titulo: "Psycho Beach Party", categoria: "amy-adams", subtipo: "2000", tipo: "Película", fichaTecnicaId: "psycho-beach-party-2000", poster: "https://image.tmdb.org/t/p/w500/kBqUuopIxvxZTkDa63BJTppFMCY.jpg" },
     { titulo: "Cruel Intentions 2", categoria: "amy-adams", subtipo: "2000", tipo: "Película", fichaTecnicaId: "cruel-intentions-2-2001", poster: "https://image.tmdb.org/t/p/w500/u6qRlGYOOcVJDJtdiUtDfI2rtdA.jpg" },
@@ -6157,6 +6190,16 @@ const colecciones = [
         peliculas: []
     },
     {
+        id: "chris-hemsworth",
+        titulo: "Chris Hemsworth",
+        categoria: "actores",
+        poster: "https://image.tmdb.org/t/p/w500/95BDrWmcfJDEa2WCfjmLgi67jhi.jpg",
+        esContenedor: true,
+        etiqueta: "Actor",
+        progresoCategoria: "chris-hemsworth",
+        peliculas: []
+    },
+    {
         id: "amy-adams",
         titulo: "Amy Adams",
         categoria: "actores",
@@ -9956,6 +9999,7 @@ function abrirColeccion(colId) {
         'ben-affleck': '.btn-filtro-affleck[data-tipo="2020"]',
         'anne-hathaway': '.btn-filtro-hathaway[data-tipo="2020"]',
         'amy-adams': '.btn-filtro-amyadams[data-tipo="2020"]',
+        'chris-hemsworth': '.btn-filtro-chrishemsworth[data-tipo="2020"]',
         'matt-damon': '.btn-filtro-damon[data-tipo="2020"]',
         'diego-peretti': '.btn-filtro-peretti[data-tipo="2020"]',
         'ricardo-darin': '.btn-filtro-darin[data-tipo="2020"]',
@@ -10239,6 +10283,7 @@ function renderizarContenido() {
         "ben-affleck": "seccion-ben-affleck",
         "anne-hathaway": "seccion-anne-hathaway",
         "amy-adams": "seccion-amy-adams",
+        "chris-hemsworth": "seccion-chris-hemsworth",
         "matt-damon": "seccion-matt-damon",
         "diego-peretti": "seccion-diego-peretti",
         "ricardo-darin": "seccion-ricardo-darin",
@@ -12974,6 +13019,13 @@ if(btnVolverOliviaColman) {
 const btnVolverBenAffleck = document.getElementById('btn-volver-ben-affleck');
 if(btnVolverBenAffleck) {
     btnVolverBenAffleck.addEventListener('click', () => {
+        cambiarSeccion(document.getElementById('seccion-actores'));
+    });
+}
+
+const btnVolverChrisHemsworth = document.getElementById('btn-volver-chris-hemsworth');
+if(btnVolverChrisHemsworth) {
+    btnVolverChrisHemsworth.addEventListener('click', () => {
         cambiarSeccion(document.getElementById('seccion-actores'));
     });
 }
@@ -17555,6 +17607,18 @@ if (btnVolverFichaHawkeyeSerie) {
     }
 });
 
+["guinevere-jones-serie", "home-and-away-serie", "star-trek-2009", "a-perfect-getaway-2009", "cash-2010", "the-cabin-in-the-woods-2012", "snow-white-and-the-huntsman-2012", "red-dawn-2012", "rush-2013", "blackhat-2015", "vacation-2015", "the-huntsman-winters-war-2016", "ghostbusters-2016", "12-strong-2018", "bad-times-at-the-el-royale-2018", "men-in-black-international-2019", "extraction-2020", "spiderhead-2022", "extraction-2-2023", "transformers-one-2024", "crime-101-2026"].forEach(id => {
+    const btn = document.getElementById('btn-volver-ficha-' + id);
+    if (btn) {
+        btn.addEventListener('click', () => {
+            const seccionFicha = document.getElementById('seccion-ficha-' + id);
+            const idOrigen = seccionFicha ? seccionFicha.dataset.origen : '';
+            const seccionOrigen = idOrigen ? document.getElementById(idOrigen) : null;
+            cambiarSeccion(seccionOrigen || document.getElementById('seccion-chris-hemsworth'));
+        });
+    }
+});
+
 ["drop-dead-gorgeous-1999", "psycho-beach-party-2000", "cruel-intentions-2-2001", "the-slaughter-rule-2003", "pumpkin-2002", "serving-sara-2002", "catch-me-if-you-can-2002", "king-of-the-hill-serie", "dr-vegas-serie", "the-last-run-2004", "the-office-serie", "the-wedding-date-2005", "standing-still-2005", "junebug-2005", "talladega-nights-2006", "tenacious-d-2006", "the-ex-2007", "underdog-2007", "enchanted-2007", "charlie-wilsons-war-2007", "sunshine-cleaning-2009", "miss-pettigrew-lives-for-a-day-2008", "doubt-2008", "night-at-the-museum-2-2009", "julie-and-julia-2009", "moonlight-serenade-2009", "leap-year-2010", "the-muppets-2011", "on-the-road-2012", "the-master-2012", "trouble-with-the-curve-2012", "her-2013", "lullaby-2014", "big-eyes-2014", "nocturnal-animals-2016", "sharp-objects-serie", "hillbilly-elegy-2020", "the-woman-in-the-window-2021", "dear-evan-hansen-2021", "disenchanted-2022", "nightbitch-2024", "klara-and-the-sun-2026", "charlottes-web-serie", "cape-fear-serie"].forEach(id => {
     const btn = document.getElementById('btn-volver-ficha-' + id);
     if (btn) {
@@ -18766,6 +18830,234 @@ function inyectarReparto(seccionFichaId, elenco, director) {
 }
 
 const REPARTO_PELICULAS = {
+    "guinevere-jones-serie": {
+        director: "Elizabeth Stewart",
+        elenco: [
+            { actor: "Tamara Hope", personaje: "Gwen Jones" },
+            { actor: "Greta Larkins", personaje: "Tasha Myers" },
+            { actor: "Damien Bodie", personaje: "Josh Meyers" },
+            { actor: "Yani Gellman", personaje: "Michael Medina" },
+            { actor: "Alex Andreas", personaje: "Sir Lancelot" },
+            { actor: "Chris Hemsworth", personaje: "Rey Arturo" }
+        ]
+    },
+    "home-and-away-serie": {
+        director: "Alan Bateman",
+        elenco: [
+            { actor: "Ray Meagher", personaje: "Alf Stewart" },
+            { actor: "Lynne McGranger", personaje: "Irene Roberts" },
+            { actor: "Ada Nicodemou", personaje: "Leah Patterson" },
+            { actor: "Chris Hemsworth", personaje: "Kim Hyde" }
+        ]
+    },
+    "star-trek-2009": {
+        director: "J.J. Abrams",
+        elenco: [
+            { actor: "Chris Pine", personaje: "James T. Kirk" },
+            { actor: "Zachary Quinto", personaje: "Spock" },
+            { actor: "Leonard Nimoy", personaje: "Embajador Spock" },
+            { actor: "Eric Bana", personaje: "Nero" },
+            { actor: "Zoe Saldaña", personaje: "Uhura" },
+            { actor: "Karl Urban", personaje: "Leonard McCoy" },
+            { actor: "Chris Hemsworth", personaje: "George Kirk" }
+        ]
+    },
+    "a-perfect-getaway-2009": {
+        director: "David Twohy",
+        elenco: [
+            { actor: "Milla Jovovich", personaje: "Cydney" },
+            { actor: "Steve Zahn", personaje: "Cliff" },
+            { actor: "Timothy Olyphant", personaje: "Nick" },
+            { actor: "Kiele Sanchez", personaje: "Gina" },
+            { actor: "Chris Hemsworth", personaje: "Kale" },
+            { actor: "Marley Shelton", personaje: "Cleo" }
+        ]
+    },
+    "cash-2010": {
+        director: "Stephen Milburn Anderson",
+        elenco: [
+            { actor: "Sean Bean", personaje: "Pyke Kubic" },
+            { actor: "Chris Hemsworth", personaje: "Sam Phelan" },
+            { actor: "Victoria Profeta", personaje: "Leslie Phelan" },
+            { actor: "Mike Starr", personaje: "Melvin Goldberg" }
+        ]
+    },
+    "the-cabin-in-the-woods-2012": {
+        director: "Drew Goddard",
+        elenco: [
+            { actor: "Kristen Connolly", personaje: "Dana Polk" },
+            { actor: "Chris Hemsworth", personaje: "Curt Vaughan" },
+            { actor: "Anna Hutchison", personaje: "Jules Louden" },
+            { actor: "Fran Kranz", personaje: "Marty Mikalski" },
+            { actor: "Jesse Williams", personaje: "Holden McCrea" },
+            { actor: "Richard Jenkins", personaje: "Sitterson" },
+            { actor: "Bradley Whitford", personaje: "Hadley" }
+        ]
+    },
+    "snow-white-and-the-huntsman-2012": {
+        director: "Rupert Sanders",
+        elenco: [
+            { actor: "Kristen Stewart", personaje: "Blancanieves" },
+            { actor: "Chris Hemsworth", personaje: "El Cazador" },
+            { actor: "Charlize Theron", personaje: "Reina Ravenna" },
+            { actor: "Sam Claflin", personaje: "William" },
+            { actor: "Ian McShane", personaje: "Beith" },
+            { actor: "Nick Frost", personaje: "Nion" }
+        ]
+    },
+    "red-dawn-2012": {
+        director: "Dan Bradley",
+        elenco: [
+            { actor: "Chris Hemsworth", personaje: "Jed Eckert" },
+            { actor: "Josh Peck", personaje: "Matt Eckert" },
+            { actor: "Josh Hutcherson", personaje: "Robert Kitner" },
+            { actor: "Adrianne Palicki", personaje: "Toni Walsh" },
+            { actor: "Isabel Lucas", personaje: "Erica Martin" },
+            { actor: "Jeffrey Dean Morgan", personaje: "Andy Tanner" }
+        ]
+    },
+    "rush-2013": {
+        director: "Ron Howard",
+        elenco: [
+            { actor: "Chris Hemsworth", personaje: "James Hunt" },
+            { actor: "Daniel Brühl", personaje: "Niki Lauda" },
+            { actor: "Olivia Wilde", personaje: "Suzy Miller" },
+            { actor: "Alexandra Maria Lara", personaje: "Marlene Lauda" },
+            { actor: "Pierfrancesco Favino", personaje: "Clay Regazzoni" }
+        ]
+    },
+    "blackhat-2015": {
+        director: "Michael Mann",
+        elenco: [
+            { actor: "Chris Hemsworth", personaje: "Nicholas Hathaway" },
+            { actor: "Tang Wei", personaje: "Chen Lien" },
+            { actor: "Wang Leehom", personaje: "Chen Dawai" },
+            { actor: "Viola Davis", personaje: "Carol Barrett" },
+            { actor: "Holt McCallany", personaje: "Mark Jessup" }
+        ]
+    },
+    "vacation-2015": {
+        director: "John Francis Daley, Jonathan Goldstein",
+        elenco: [
+            { actor: "Ed Helms", personaje: "Rusty Griswold" },
+            { actor: "Christina Applegate", personaje: "Debbie Griswold" },
+            { actor: "Skyler Gisondo", personaje: "James Griswold" },
+            { actor: "Leslie Mann", personaje: "Audrey Griswold" },
+            { actor: "Chris Hemsworth", personaje: "Stone Crandall" },
+            { actor: "Chevy Chase", personaje: "Clark Griswold" }
+        ]
+    },
+    "the-huntsman-winters-war-2016": {
+        director: "Cedric Nicolas-Troyan",
+        elenco: [
+            { actor: "Chris Hemsworth", personaje: "Eric, el Cazador" },
+            { actor: "Charlize Theron", personaje: "Reina Ravenna" },
+            { actor: "Emily Blunt", personaje: "Freya" },
+            { actor: "Jessica Chastain", personaje: "Sara" },
+            { actor: "Nick Frost", personaje: "Nion" },
+            { actor: "Rob Brydon", personaje: "Gryff" }
+        ]
+    },
+    "ghostbusters-2016": {
+        director: "Paul Feig",
+        elenco: [
+            { actor: "Melissa McCarthy", personaje: "Abby Yates" },
+            { actor: "Kristen Wiig", personaje: "Erin Gilbert" },
+            { actor: "Kate McKinnon", personaje: "Jillian Holtzmann" },
+            { actor: "Leslie Jones", personaje: "Patty Tolan" },
+            { actor: "Chris Hemsworth", personaje: "Kevin" },
+            { actor: "Neil Casey", personaje: "Rowan North" }
+        ]
+    },
+    "12-strong-2018": {
+        director: "Nicolai Fuglsig",
+        elenco: [
+            { actor: "Chris Hemsworth", personaje: "Mitch Nelson" },
+            { actor: "Michael Shannon", personaje: "Hal Spencer" },
+            { actor: "Michael Peña", personaje: "Sam Diller" },
+            { actor: "Navid Negahban", personaje: "General Dostum" },
+            { actor: "Trevante Rhodes", personaje: "Ben Milo" }
+        ]
+    },
+    "bad-times-at-the-el-royale-2018": {
+        director: "Drew Goddard",
+        elenco: [
+            { actor: "Jeff Bridges", personaje: "Padre Daniel Flynn" },
+            { actor: "Cynthia Erivo", personaje: "Darlene Sweet" },
+            { actor: "Dakota Johnson", personaje: "Emily Summerspring" },
+            { actor: "Jon Hamm", personaje: "Laramie Seymour Sullivan" },
+            { actor: "Lewis Pullman", personaje: "Miles Miller" },
+            { actor: "Cailee Spaeny", personaje: "Rose Summerspring" },
+            { actor: "Chris Hemsworth", personaje: "Billy Lee" }
+        ]
+    },
+    "men-in-black-international-2019": {
+        director: "F. Gary Gray",
+        elenco: [
+            { actor: "Chris Hemsworth", personaje: "Agente H" },
+            { actor: "Tessa Thompson", personaje: "Agente M" },
+            { actor: "Liam Neeson", personaje: "High T" },
+            { actor: "Emma Thompson", personaje: "Agente O" },
+            { actor: "Rafe Spall", personaje: "Agente C" },
+            { actor: "Kumail Nanjiani", personaje: "Pawny (voz)" },
+            { actor: "Rebecca Ferguson", personaje: "Riza" }
+        ]
+    },
+    "extraction-2020": {
+        director: "Sam Hargrave",
+        elenco: [
+            { actor: "Chris Hemsworth", personaje: "Tyler Rake" },
+            { actor: "Rudhraksh Jaiswal", personaje: "Ovi Mahajan" },
+            { actor: "Randeep Hooda", personaje: "Saju" },
+            { actor: "Golshifteh Farahani", personaje: "Nik Khan" },
+            { actor: "David Harbour", personaje: "Gaspar" },
+            { actor: "Pankaj Tripathi", personaje: "Ovi Mahajan Sr." }
+        ]
+    },
+    "spiderhead-2022": {
+        director: "Joseph Kosinski",
+        elenco: [
+            { actor: "Chris Hemsworth", personaje: "Steve Abnesti" },
+            { actor: "Miles Teller", personaje: "Jeff" },
+            { actor: "Jurnee Smollett", personaje: "Lizzy" },
+            { actor: "Mark Paguio", personaje: "Mark Verlaine" },
+            { actor: "Tess Haubrich", personaje: "Heather" }
+        ]
+    },
+    "extraction-2-2023": {
+        director: "Sam Hargrave",
+        elenco: [
+            { actor: "Chris Hemsworth", personaje: "Tyler Rake" },
+            { actor: "Golshifteh Farahani", personaje: "Nik Khan" },
+            { actor: "Adam Bessa", personaje: "Yaz Khan" },
+            { actor: "Idris Elba", personaje: "Alcott" },
+            { actor: "Tornike Gogrichiani", personaje: "Zurab Radiani" },
+            { actor: "Tinatin Dalakishvili", personaje: "Ketevan" }
+        ]
+    },
+    "transformers-one-2024": {
+        director: "Josh Cooley",
+        elenco: [
+            { actor: "Chris Hemsworth", personaje: "Orion Pax / Optimus Prime (voz)" },
+            { actor: "Brian Tyree Henry", personaje: "D-16 / Megatron (voz)" },
+            { actor: "Scarlett Johansson", personaje: "Elita-1 (voz)" },
+            { actor: "Keegan-Michael Key", personaje: "B-127 (voz)" },
+            { actor: "Jon Hamm", personaje: "Sentinel Prime (voz)" },
+            { actor: "Laurence Fishburne", personaje: "Alpha Trion (voz)" }
+        ]
+    },
+    "crime-101-2026": {
+        director: "Bart Layton",
+        elenco: [
+            { actor: "Chris Hemsworth", personaje: "Mike Davis" },
+            { actor: "Mark Ruffalo", personaje: "Lou" },
+            { actor: "Halle Berry", personaje: "Sharon" },
+            { actor: "Barry Keoghan", personaje: "Ormon" },
+            { actor: "Monica Barbaro", personaje: "Maya" },
+            { actor: "Nick Nolte", personaje: "Money" },
+            { actor: "Corey Hawkins", personaje: "Tillman" }
+        ]
+    },
     "drop-dead-gorgeous-1999": {
         director: "Michael Patrick Jann",
         elenco: [
@@ -31869,6 +32161,16 @@ botonesFiltroAffleck.forEach(boton => {
     });
 });
 inicializarFiltroTipoActor('seccion-ben-affleck', 'btn-filtro-affleck');
+
+const botonesFiltroChrisHemsworth = document.querySelectorAll('.btn-filtro-chrishemsworth');
+botonesFiltroChrisHemsworth.forEach(boton => {
+    boton.addEventListener('click', function() {
+        botonesFiltroChrisHemsworth.forEach(b => b.classList.remove('activo'));
+        this.classList.add('activo');
+        aplicarFiltroTipoYDecadaActor('seccion-chris-hemsworth', 'btn-filtro-chrishemsworth');
+    });
+});
+inicializarFiltroTipoActor('seccion-chris-hemsworth', 'btn-filtro-chrishemsworth');
 
 const botonesFiltroAmyAdams = document.querySelectorAll('.btn-filtro-amyadams');
 botonesFiltroAmyAdams.forEach(boton => {
