@@ -10056,6 +10056,11 @@ const colecciones = [
     if (!listaMedia.some(m => m.categoria === id)) {
         const i = colecciones.findIndex(c => c.id === id);
         if (i >= 0) colecciones.splice(i, 1);
+    } else {
+        // La portada de la colección es la del primer número del run.
+        const primero = listaMedia.find(m => m.categoria === id && m.poster && !m.poster.includes('placehold.co'));
+        const col = colecciones.find(c => c.id === id);
+        if (primero && col) col.poster = primero.poster;
     }
 });
 
@@ -11035,6 +11040,7 @@ function actualizarTodasLasColecciones() {
 // FUNCIÓN PARA INYECTAR LAS TARJETAS DINÁMICAMENTE
 // ==========================================
 function renderizarContenido() {
+    sincronizarTengoRunsDesdeTomos();
     const seccionesMap = {
         "marvel-edad-plata": "seccion-marvel-edad-plata",
         "marvel-edad-bronce": "seccion-marvel-edad-bronce",
@@ -12157,7 +12163,7 @@ function sincronizarTengo() {
             }
             guardarTengoEnStorage();
             const ahoraTengo = titulosTengoGuardados.has(titulo);
-            if (ahoraTengo) propagarTengoAVistos(titulo);
+            if (ahoraTengo) { propagarTengoAVistos(titulo); propagarTengoARuns(titulo, true); }
             document.querySelectorAll(`.btn-tengo[data-titulo-tengo="${CSS.escape(titulo)}"]`).forEach(btn => {
                 btn.classList.toggle('activo', ahoraTengo);
                 btn.textContent = ahoraTengo ? '📗 Lo tengo' : '📘 No lo tengo';
@@ -38676,6 +38682,67 @@ function guardarTengoEnStorage() {
     } catch (e) { /* localStorage no disponible */ }
 }
 
+
+// ==========================================
+// TOMOS -> RUNS USA: si tenés un tomo cuyo "Contiene" (RECOPILA_DC) cubre números de un run
+// (ej. Flash Vol. 1: Velocidad Salvaje = The Flash Vol. 2 #1-14 + Annual #1), esos números
+// del run se marcan como "Lo tengo". Solo agrega; desmarcar el tomo no desmarca los números.
+// ==========================================
+function seriesDeRunsUsa() {
+    const lista = [];
+    ['FLASH', 'GREEN_ARROW', 'BATMAN', 'SUPERMAN', 'WONDER_WOMAN', 'NIGHTWING', 'RED_HOOD', 'JUSTICE_LEAGUE', 'SUPERGIRL', 'AQUAMAN', 'TEEN_TITANS', 'BATGIRL', 'MARTIAN_MANHUNTER', 'SHAZAM'].forEach(n => {
+        try { const s = eval(n + '_SERIES'); if (Array.isArray(s)) lista.push(...s); } catch (e) { /* run no cargado */ }
+    });
+    return lista;
+}
+let _cacheRunsTengo = null;
+function titulosRunCubiertosPorTomo(tituloTomo) {
+    if (typeof RECOPILA_DC === 'undefined') return [];
+    const texto = RECOPILA_DC[tituloTomo];
+    if (!texto) return [];
+    if (!_cacheRunsTengo) {
+        _cacheRunsTengo = {
+            existentes: new Set(listaMedia.filter(m => RUNS_USA_IDS.includes(m.categoria)).map(m => m.titulo)),
+            series: seriesDeRunsUsa().map(s => ({ nombre: s.nombre, base: s.nombre.replace(/\s*\(.*\)\s*$/, '') }))
+        };
+    }
+    const { existentes, series } = _cacheRunsTengo;
+    const out = new Set();
+    series.forEach(s => {
+        const esc = s.base.replace(/[.*+?^${}()|[\]\\]/g, '\\$&');
+        const re = new RegExp('(?<![\\w])' + esc + ' (Annual )?#(\\d+)(?:-(\\d+))?(?!\\d|,\\d)', 'g');
+        let m;
+        while ((m = re.exec(texto)) !== null) {
+            const pref = m[1] ? 'Annual ' : '';
+            const a = parseInt(m[2], 10), b = m[3] ? parseInt(m[3], 10) : a;
+            if (b < a || b - a > 400) continue;
+            for (let n = a; n <= b; n++) {
+                const t = s.nombre + ' ' + pref + '#' + n;
+                if (existentes.has(t)) out.add(t);
+            }
+        }
+    });
+    return [...out];
+}
+function propagarTengoARuns(tituloTomo, actualizarDom) {
+    const nuevos = titulosRunCubiertosPorTomo(tituloTomo).filter(t => !titulosTengoGuardados.has(t));
+    if (!nuevos.length) return;
+    nuevos.forEach(t => titulosTengoGuardados.add(t));
+    guardarTengoEnStorage();
+    if (!actualizarDom) return;
+    nuevos.forEach(t => {
+        document.querySelectorAll(`.btn-tengo[data-titulo-tengo="${CSS.escape(t)}"]`).forEach(btn => {
+            btn.classList.add('activo');
+            btn.textContent = '📗 Lo tengo';
+            const tarjeta = btn.closest('.tarjeta-media');
+            if (tarjeta) tarjeta.dataset.tengo = 'si';
+        });
+    });
+}
+function sincronizarTengoRunsDesdeTomos() {
+    try { [...titulosTengoGuardados].forEach(t => propagarTengoARuns(t, false)); } catch (e) { /* sin RECOPILA_DC todavía */ }
+}
+
 function alternarTengo(boton) {
     const titulo = boton.dataset.tituloTengo;
     if (!titulo) return;
@@ -38688,7 +38755,7 @@ function alternarTengo(boton) {
     // Actualizar TODAS las tarjetas con este título (puede aparecer en
     // más de una sección/colección a la vez).
     const ahoraTengo = titulosTengoGuardados.has(titulo);
-    if (ahoraTengo) propagarTengoAVistos(titulo);
+    if (ahoraTengo) { propagarTengoAVistos(titulo); propagarTengoARuns(titulo, true); }
     document.querySelectorAll(`.btn-tengo[data-titulo-tengo="${CSS.escape(titulo)}"]`).forEach(btn => {
         btn.classList.toggle('activo', ahoraTengo);
         btn.textContent = ahoraTengo ? '📗 Lo tengo' : '📘 No lo tengo';
