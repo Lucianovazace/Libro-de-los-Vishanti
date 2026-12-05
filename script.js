@@ -1411,7 +1411,7 @@ const listaMedia = [
     { titulo: "Mirror Mirror", categoria: "julia-roberts", subtipo: "2010", tipo: "Película", poster: "https://m.media-amazon.com/images/M/MV5BMjA5Mzk2MDUyM15BMl5BanBnXkFtZTcwODYzOTAyNw@@._V1_.jpg" },
     { titulo: "August: Osage County", categoria: "julia-roberts", subtipo: "2010", tipo: "Película", fichaTecnicaId: "august-osage-county-2013", poster: "https://m.media-amazon.com/images/M/MV5BNzQ5ODE4NTcxNV5BMl5BanBnXkFtZTgwNjkyNDQ0MDE@._V1_FMjpg_UX1000_.jpg" },
     { titulo: "Secret in Their Eyes", categoria: "julia-roberts", subtipo: "2010", tipo: "Película", poster: "https://m.media-amazon.com/images/M/MV5BMTgwNTI3OTczOV5BMl5BanBnXkFtZTcwMTM3MTUyMw@@._V1_.jpg" },
-    { titulo: "Money Monster", categoria: "julia-roberts", subtipo: "2010", tipo: "Película", poster: "https://m.media-amazon.com/images/I/81M0AuwYLuL._AC_UF894,1000_QL80_.jpg" },
+    { titulo: "Money Monster", categoria: "julia-roberts", subtipo: "2010", tipo: "Película", fichaTecnicaId: "money-monster-2016", poster: "https://m.media-amazon.com/images/I/81M0AuwYLuL._AC_UF894,1000_QL80_.jpg" },
     { titulo: "Mother's Day", categoria: "julia-roberts", subtipo: "2010", tipo: "Película", poster: "https://m.media-amazon.com/images/I/51NhwjiN0gL.jpg" },
     { titulo: "Smurfs: The Lost Village", categoria: "julia-roberts", subtipo: "2010", tipo: "Película", poster: "https://image.tmdb.org/t/p/original/diYAZ6CKUuRAqLYMB2AyVutEFm0.jpg" },
     { titulo: "Wonder", categoria: "julia-roberts", subtipo: "2010", tipo: "Película", poster: "https://m.media-amazon.com/images/I/41NMIpSrSSL._AC_UF894,1000_QL80_.jpg" },
@@ -1455,7 +1455,7 @@ const listaMedia = [
     { titulo: "All Good Things", categoria: "ryan-gosling", subtipo: "2010", tipo: "Película", poster: "https://m.media-amazon.com/images/M/MV5BMTcwMjIyMTc2Nl5BMl5BanBnXkFtZTcwOTQyMzc5Mw@@._V1_.jpg" },
     { titulo: "Crazy, Stupid, Love", categoria: "ryan-gosling", subtipo: "2010", tipo: "Película", fichaTecnicaId: "crazy-stupid-love-2011", poster: "https://m.media-amazon.com/images/I/61I-Y1LHbjL._AC_UF894,1000_QL80_.jpg" },
     { titulo: "Drive", categoria: "ryan-gosling", subtipo: "2010", tipo: "Película", poster: "https://www.originalfilmart.com/cdn/shop/products/drive_2011_original_film_art_5000x.jpg?v=1562543564" },
-    { titulo: "The Ides of March", categoria: "ryan-gosling", subtipo: "2010", tipo: "Película", poster: "https://m.media-amazon.com/images/M/MV5BNTU4MjkzNTY0OF5BMl5BanBnXkFtZTcwNDI5ODIxNg@@._V1_.jpg" },
+    { titulo: "The Ides of March", categoria: "ryan-gosling", subtipo: "2010", tipo: "Película", fichaTecnicaId: "ides-of-march-2011", poster: "https://m.media-amazon.com/images/M/MV5BNTU4MjkzNTY0OF5BMl5BanBnXkFtZTcwNDI5ODIxNg@@._V1_.jpg" },
     { titulo: "The Place Beyond the Pines", categoria: "ryan-gosling", subtipo: "2010", tipo: "Película", poster: "https://m.media-amazon.com/images/I/518hww-QjyL._AC_UF894,1000_QL80_.jpg" },
     { titulo: "Gangster Squad", categoria: "ryan-gosling", subtipo: "2010", tipo: "Película", fichaTecnicaId: "gangster-squad-2013", poster: "https://cdng.europosters.eu/pod_public/1300/324918.jpg" },
     { titulo: "Only God Forgives", categoria: "ryan-gosling", subtipo: "2010", tipo: "Película", poster: "https://m.media-amazon.com/images/M/MV5BMzE5NzcxMTk5NF5BMl5BanBnXkFtZTcwNjE2MDg2OQ@@._V1_.jpg" },
@@ -1628,7 +1628,7 @@ const listaMedia = [
     { titulo: "Bullet Train", categoria: "brad-pitt", subtipo: "2020", tipo: "Película", poster: "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQVVLHRnA4ZPXNF5W9x3WgmhJvYQ6hxEJF4tT6EzsyPHofiYNKQYS7X423L&s=10" },
     { titulo: "Babylon", categoria: "brad-pitt", subtipo: "2020", tipo: "Película", poster: "https://m.media-amazon.com/images/I/61hxWeyTYcL.AC_UF894,1000_QL80.jpg" },
     { titulo: "If", categoria: "brad-pitt", subtipo: "2020", tipo: "Película", poster: "https://image.tmdb.org/t/p/original/7fEVmXbk4vb2dUs8KnMbYxoUb7b.jpg" },
-    { titulo: "Wolfs", categoria: "brad-pitt", subtipo: "2020", tipo: "Película", poster: "https://m.media-amazon.com/images/M/MV5BNWI2MzdiM2ItMTg2Zi00MTYwLThlZmItM2FkNWI4NjE3ZjRhXkEyXkFqcGc@._V1_FMjpg_UX1000_.jpg" },
+    { titulo: "Wolfs", categoria: "brad-pitt", subtipo: "2020", tipo: "Película", fichaTecnicaId: "wolfs-2024", poster: "https://m.media-amazon.com/images/M/MV5BNWI2MzdiM2ItMTg2Zi00MTYwLThlZmItM2FkNWI4NjE3ZjRhXkEyXkFqcGc@._V1_FMjpg_UX1000_.jpg" },
     { titulo: "F1", categoria: "brad-pitt", subtipo: "2020", tipo: "Película", poster: "https://m.media-amazon.com/images/M/MV5BNGI0MDI4NjEtOWU3ZS00ODQyLWFhYTgtNGYxM2ZkM2Q2YjE3XkEyXkFqcGc@._V1_.jpg" },
     { titulo: "Megamente", categoria: "brad-pitt", subtipo: "2010", tipo: "Película", poster: "https://m.media-amazon.com/images/I/61OtufrnSTL._AC_UF894,1000_QL80_.jpg" },
     { titulo: "The Tree of Life", categoria: "brad-pitt", subtipo: "2010", tipo: "Película", poster: "https://image.tmdb.org/t/p/original/nQu2eMr9qhrds2LbPDK0SdjC1es.jpg" },
@@ -2511,6 +2511,20 @@ const listaMedia = [
     { titulo: "Midnight Run", categoria: "robert-de-niro", subtipo: "1980", tipo: "Película", fichaTecnicaId: "midnight-run-1988", poster: "https://image.tmdb.org/t/p/w500/avLXoDhPPbKgdOU7wsoVlOzYfUP.jpg" },
     { titulo: "Jacknife", categoria: "robert-de-niro", subtipo: "1980", tipo: "Película", fichaTecnicaId: "jacknife-1989", poster: "https://image.tmdb.org/t/p/w500/i3tnWvBTV6d0YOldO3guhpLS8WT.jpg" },
     { titulo: "We're No Angels", categoria: "robert-de-niro", subtipo: "1980", tipo: "Película", fichaTecnicaId: "were-no-angels-1989", poster: "https://image.tmdb.org/t/p/w500/5XBVURkON7jyzxr0cONWeTbgAov.jpg" },
+    { titulo: "The American", categoria: "george-clooney", subtipo: "2010", tipo: "Película", fichaTecnicaId: "the-american-2010", poster: "https://image.tmdb.org/t/p/w500/nhHMfYwXLj3PT8MZNjufNRkxmL9.jpg" },
+    { titulo: "The Ides of March", categoria: "george-clooney", subtipo: "2010", tipo: "Película", fichaTecnicaId: "ides-of-march-2011", poster: "https://image.tmdb.org/t/p/w500/3mXoXzS5CBWekFhujZcBCJfzSgd.jpg" },
+    { titulo: "The Descendants", categoria: "george-clooney", subtipo: "2010", tipo: "Película", fichaTecnicaId: "descendants-2011", poster: "https://image.tmdb.org/t/p/w500/8cDq5UlOPYeKm39okALCEOsZPxk.jpg" },
+    { titulo: "Gravity", categoria: "george-clooney", subtipo: "2010", tipo: "Película", fichaTecnicaId: "gravity-2013", poster: "https://image.tmdb.org/t/p/w500/9Qnu0MXMp8h4gVFwr9kYYa9Msff.jpg" },
+    { titulo: "The Monuments Men", categoria: "george-clooney", subtipo: "2010", tipo: "Película", fichaTecnicaId: "the-monuments-men-2014", poster: "https://image.tmdb.org/t/p/w500/nvY3ryeDoHCCjsLvubFZDokAB2b.jpg" },
+    { titulo: "Tomorrowland", categoria: "george-clooney", subtipo: "2010", tipo: "Película", fichaTecnicaId: "tomorrowland-2015", poster: "https://image.tmdb.org/t/p/w500/kziYpr5Nfw60P0My8aj1sgCEqed.jpg" },
+    { titulo: "Hail, Caesar!", categoria: "george-clooney", subtipo: "2010", tipo: "Película", fichaTecnicaId: "hail-caesar-2016", poster: "https://image.tmdb.org/t/p/w500/SzrMAhvBmlg7erc8z0I8bWipIr.jpg" },
+    { titulo: "Money Monster", categoria: "george-clooney", subtipo: "2010", tipo: "Película", fichaTecnicaId: "money-monster-2016", poster: "https://image.tmdb.org/t/p/w500/jh7b8CvAmdfrLKjyIwgu7xKUyeO.jpg" },
+    { titulo: "Catch-22", categoria: "george-clooney", subtipo: "2010", tipo: "Serie", fichaTecnicaId: "catch-22-serie", poster: "https://image.tmdb.org/t/p/w500/rVa9t359Q6DFCe85ud59RaH8RXK.jpg" },
+    { titulo: "The Midnight Sky", categoria: "george-clooney", subtipo: "2020", tipo: "Película", fichaTecnicaId: "midnight-sky-2020", poster: "https://image.tmdb.org/t/p/w500/51JxCk77ZCqLzbLkrDl9Qho6KUh.jpg" },
+    { titulo: "Ticket to Paradise", categoria: "george-clooney", subtipo: "2020", tipo: "Película", fichaTecnicaId: "ticket-to-paradise-2022", poster: "https://image.tmdb.org/t/p/original/bowsGPWVbpX40SluymYDW8N4C2Y.jpg" },
+    { titulo: "IF", categoria: "george-clooney", subtipo: "2020", tipo: "Película", fichaTecnicaId: "if-2024", poster: "https://image.tmdb.org/t/p/w500/ylkMYnZUo8LhKN3jGzdOz2JzGnh.jpg" },
+    { titulo: "Wolfs", categoria: "george-clooney", subtipo: "2020", tipo: "Película", fichaTecnicaId: "wolfs-2024", poster: "https://image.tmdb.org/t/p/w500/vOX1Zng472PC2KnS0B9nRfM8aaZ.jpg" },
+    { titulo: "Jay Kelly", categoria: "george-clooney", subtipo: "2020", tipo: "Película", fichaTecnicaId: "jay-kelly-2025", poster: "https://image.tmdb.org/t/p/w500/aeOCq6H3he7AGQdmr0we7q0o2zk.jpg" },
     { titulo: "Black and White", categoria: "michael-b-jordan", subtipo: "1990", tipo: "Película", fichaTecnicaId: "black-and-white-1999", poster: "https://image.tmdb.org/t/p/w500/nPSObecZfzS26JZZfVgZMZB8k9S.jpg" },
     { titulo: "Hardball", categoria: "michael-b-jordan", subtipo: "2000", tipo: "Película", fichaTecnicaId: "hardball-2001", poster: "https://image.tmdb.org/t/p/w500/vaQ76Vv361SdSePpp4AUh2ieSNt.jpg" },
     { titulo: "The Wire", categoria: "michael-b-jordan", subtipo: "2000", tipo: "Serie", fichaTecnicaId: "the-wire-serie", poster: "https://image.tmdb.org/t/p/w500/4lbclFySvugI51fwsyxBTOm4DqK.jpg" },
@@ -6659,6 +6673,16 @@ const colecciones = [
         peliculas: []
     },
     {
+        id: "george-clooney",
+        titulo: "George Clooney",
+        categoria: "actores",
+        poster: "https://image.tmdb.org/t/p/w500/aeOCq6H3he7AGQdmr0we7q0o2zk.jpg",
+        esContenedor: true,
+        etiqueta: "Actor",
+        progresoCategoria: "george-clooney",
+        peliculas: []
+    },
+    {
         id: "michael-b-jordan",
         titulo: "Michael B. Jordan",
         categoria: "actores",
@@ -10407,6 +10431,7 @@ function abrirColeccion(colId) {
         'emma-watson': '.btn-filtro-watson[data-tipo="2010"]',
         'chris-pratt': '.btn-filtro-chrispratt[data-tipo="2020"]',
         'chris-evans': '.btn-filtro-chrisevans[data-tipo="2020"]',
+        'george-clooney': '.btn-filtro-clooney[data-tipo="2020"]',
         'michael-b-jordan': '.btn-filtro-mbjordan[data-tipo="2020"]',
         'orlando-bloom': '.btn-filtro-orlandobloom[data-tipo="2020"]',
         'robert-de-niro': '.btn-filtro-deniro[data-tipo="2020"]',
@@ -10700,6 +10725,7 @@ function renderizarContenido() {
         "emma-watson": "seccion-emma-watson",
         "chris-pratt": "seccion-chris-pratt",
         "chris-evans": "seccion-chris-evans",
+        "george-clooney": "seccion-george-clooney",
         "michael-b-jordan": "seccion-michael-b-jordan",
         "orlando-bloom": "seccion-orlando-bloom",
         "robert-de-niro": "seccion-robert-de-niro",
@@ -13574,6 +13600,13 @@ if(btnVolverChrisPratt) {
 const btnVolverRobertDeNiro = document.getElementById('btn-volver-robert-de-niro');
 if(btnVolverRobertDeNiro) {
     btnVolverRobertDeNiro.addEventListener('click', () => {
+        cambiarSeccion(document.getElementById('seccion-actores'));
+    });
+}
+
+const btnVolverClooney = document.getElementById('btn-volver-george-clooney');
+if(btnVolverClooney) {
+    btnVolverClooney.addEventListener('click', () => {
         cambiarSeccion(document.getElementById('seccion-actores'));
     });
 }
@@ -18333,6 +18366,18 @@ if (btnVolverFichaHawkeyeSerie) {
     }
 });
 
+["midnight-sky-2020", "wolfs-2024", "jay-kelly-2025", "the-american-2010", "ides-of-march-2011", "descendants-2011", "gravity-2013", "tomorrowland-2015", "hail-caesar-2016", "money-monster-2016", "catch-22-serie"].forEach(id => {
+    const btn = document.getElementById('btn-volver-ficha-' + id);
+    if (btn) {
+        btn.addEventListener('click', () => {
+            const seccionFicha = document.getElementById('seccion-ficha-' + id);
+            const idOrigen = seccionFicha ? seccionFicha.dataset.origen : '';
+            const seccionOrigen = idOrigen ? document.getElementById(idOrigen) : null;
+            cambiarSeccion(seccionOrigen || document.getElementById('seccion-george-clooney'));
+        });
+    }
+});
+
 const btnVolverFichaLegoJurassicWorld = document.getElementById('btn-volver-ficha-lego-jurassic-world');
 
 
@@ -18344,6 +18389,17 @@ const btnVolverFichaLegoJurassicWorld = document.getElementById('btn-volver-fich
 // nueva, mientras el juego ya esté agregado a alguna colección.
 // ==========================================
 const FICHAS_TECNICAS_TITULOS = {
+    "midnight-sky-2020": "The Midnight Sky",
+    "wolfs-2024": "Wolfs",
+    "jay-kelly-2025": "Jay Kelly",
+    "the-american-2010": "The American",
+    "ides-of-march-2011": "The Ides of March",
+    "descendants-2011": "The Descendants",
+    "gravity-2013": "Gravity",
+    "tomorrowland-2015": "Tomorrowland",
+    "hail-caesar-2016": "Hail, Caesar!",
+    "money-monster-2016": "Money Monster",
+    "catch-22-serie": "Catch-22",
     "innocent-lies-1995": "Innocent Lies",
     "a-village-affair-1995": "A Village Affair",
     "the-treasure-seekers-1996": "The Treasure Seekers",
@@ -19723,6 +19779,122 @@ function inyectarReparto(seccionFichaId, elenco, director) {
 }
 
 const REPARTO_PELICULAS = {
+    "midnight-sky-2020": {
+        director: "George Clooney",
+        elenco: [
+            { actor: "George Clooney", personaje: "Augustine Lofthouse" },
+            { actor: "Felicity Jones", personaje: "Sully" },
+            { actor: "David Oyelowo", personaje: "Adewole" },
+            { actor: "Caoilinn Springall", personaje: "Iris" },
+            { actor: "Kyle Chandler", personaje: "Mitchell" },
+            { actor: "Demián Bichir", personaje: "Sanchez" }
+        ]
+    },
+    "wolfs-2024": {
+        director: "Jon Watts",
+        elenco: [
+            { actor: "George Clooney", personaje: "El hombre de Margaret" },
+            { actor: "Brad Pitt", personaje: "El hombre de Pam" },
+            { actor: "Austin Abrams", personaje: "Kid" },
+            { actor: "Amy Ryan", personaje: "Margaret" },
+            { actor: "Poorna Jagannathan", personaje: "June" },
+            { actor: "Zlatko Burić", personaje: "Dimitri" }
+        ]
+    },
+    "jay-kelly-2025": {
+        director: "Noah Baumbach",
+        elenco: [
+            { actor: "George Clooney", personaje: "Jay Kelly" },
+            { actor: "Adam Sandler", personaje: "Ron Sukenick" },
+            { actor: "Laura Dern", personaje: "Liz" },
+            { actor: "Stacy Keach", personaje: "Padre de Jay" },
+            { actor: "Billy Crudup", personaje: "Timothy" },
+            { actor: "Jim Broadbent", personaje: "Peter Schneider" }
+        ]
+    },
+    "the-american-2010": {
+        director: "Anton Corbijn",
+        elenco: [
+            { actor: "George Clooney", personaje: "Jack / Edward" },
+            { actor: "Violante Placido", personaje: "Clara" },
+            { actor: "Thekla Reuten", personaje: "Mathilde" },
+            { actor: "Paolo Bonacelli", personaje: "Padre Benedetto" },
+            { actor: "Johan Leysen", personaje: "Pavel" },
+            { actor: "Irina Björklund", personaje: "Ingrid" }
+        ]
+    },
+    "ides-of-march-2011": {
+        director: "George Clooney",
+        elenco: [
+            { actor: "Ryan Gosling", personaje: "Stephen Meyers" },
+            { actor: "George Clooney", personaje: "Gobernador Mike Morris" },
+            { actor: "Philip Seymour Hoffman", personaje: "Paul Zara" },
+            { actor: "Paul Giamatti", personaje: "Tom Duffy" },
+            { actor: "Evan Rachel Wood", personaje: "Molly Stearns" },
+            { actor: "Marisa Tomei", personaje: "Ida Horowicz" }
+        ]
+    },
+    "descendants-2011": {
+        director: "Alexander Payne",
+        elenco: [
+            { actor: "George Clooney", personaje: "Matt King" },
+            { actor: "Shailene Woodley", personaje: "Alexandra King" },
+            { actor: "Amara Miller", personaje: "Scottie King" },
+            { actor: "Nick Krause", personaje: "Sid" },
+            { actor: "Patricia Hastie", personaje: "Elizabeth King" }
+        ]
+    },
+    "gravity-2013": {
+        director: "Alfonso Cuarón",
+        elenco: [
+            { actor: "Sandra Bullock", personaje: "Ryan Stone" },
+            { actor: "George Clooney", personaje: "Matt Kowalski" },
+            { actor: "Ed Harris", personaje: "Control de misión (voz)" }
+        ]
+    },
+    "tomorrowland-2015": {
+        director: "Brad Bird",
+        elenco: [
+            { actor: "George Clooney", personaje: "Frank Walker" },
+            { actor: "Britt Robertson", personaje: "Casey Newton" },
+            { actor: "Raffey Cassidy", personaje: "Athena" },
+            { actor: "Hugh Laurie", personaje: "David Nix" },
+            { actor: "Tim McGraw", personaje: "Eddie Newton" }
+        ]
+    },
+    "hail-caesar-2016": {
+        director: "Joel Coen y Ethan Coen",
+        elenco: [
+            { actor: "Josh Brolin", personaje: "Eddie Mannix" },
+            { actor: "George Clooney", personaje: "Baird Whitlock" },
+            { actor: "Alden Ehrenreich", personaje: "Hobie Doyle" },
+            { actor: "Ralph Fiennes", personaje: "Laurence Laurentz" },
+            { actor: "Scarlett Johansson", personaje: "DeeAnna Moran" },
+            { actor: "Tilda Swinton", personaje: "Thora y Thessaly Thacker" }
+        ]
+    },
+    "money-monster-2016": {
+        director: "Jodie Foster",
+        elenco: [
+            { actor: "George Clooney", personaje: "Lee Gates" },
+            { actor: "Julia Roberts", personaje: "Patty Fenn" },
+            { actor: "Jack O'Connell", personaje: "Kyle Budwell" },
+            { actor: "Dominic West", personaje: "Walt Camby" },
+            { actor: "Caitríona Balfe", personaje: "Diane Lester" },
+            { actor: "Giancarlo Esposito", personaje: "Capitán Powell" }
+        ]
+    },
+    "catch-22-serie": {
+        director: "Grant Heslov, George Clooney y Ellen Kuras",
+        elenco: [
+            { actor: "Christopher Abbott", personaje: "John Yossarian" },
+            { actor: "Kyle Chandler", personaje: "Coronel Cathcart" },
+            { actor: "George Clooney", personaje: "Scheisskopf" },
+            { actor: "Daniel David Stewart", personaje: "Milo Minderbinder" },
+            { actor: "Tessa Ferrer", personaje: "Sue Ann Duckett" },
+            { actor: "Lewis Pullman", personaje: "Mayor Major" }
+        ]
+    },
     "black-and-white-1999": {
         director: "James Toback",
         elenco: [
@@ -35704,6 +35876,16 @@ botonesFiltroRobertDeNiro.forEach(boton => {
     });
 });
 inicializarFiltroTipoActor('seccion-robert-de-niro', 'btn-filtro-deniro');
+
+const botonesFiltroClooney = document.querySelectorAll('.btn-filtro-clooney');
+botonesFiltroClooney.forEach(boton => {
+    boton.addEventListener('click', function() {
+        botonesFiltroClooney.forEach(b => b.classList.remove('activo'));
+        this.classList.add('activo');
+        aplicarFiltroTipoYDecadaActor('seccion-george-clooney', 'btn-filtro-clooney');
+    });
+});
+inicializarFiltroTipoActor('seccion-george-clooney', 'btn-filtro-clooney');
 
 const botonesFiltroMbJordan = document.querySelectorAll('.btn-filtro-mbjordan');
 botonesFiltroMbJordan.forEach(boton => {

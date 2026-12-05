@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Libro de los Vishanti</title>
 <script>if(new Date().getMonth()===10)document.documentElement.classList.add('musicales-activo');</script>
-<link rel="stylesheet" href="style.css?v=20261205mbj">
+<link rel="stylesheet" href="style.css?v=20261205gca">
 <script src="https://www.gstatic.com/firebasejs/10.7.1/firebase-app-compat.js"></script>
 <script src="https://www.gstatic.com/firebasejs/10.7.1/firebase-auth-compat.js"></script>
 <script src="https://www.gstatic.com/firebasejs/10.7.1/firebase-firestore-compat.js"></script>
@@ -789,6 +789,22 @@
             <button class="btn-filtro-deniro" data-tipo="1970">Década de 1970</button>
             <button class="btn-filtro-deniro" data-tipo="1960">Década de 1960</button>
             <!--decadas-deniro-->
+        </div>
+        <div class="grilla-biblioteca"></div>
+    </section>
+
+    <!-- COLECCIÓN: GEORGE CLOONEY (contenedor con filtros por década) -->
+    <section id="seccion-george-clooney" class="oculto">
+        <button class="btn-volver" id="btn-volver-george-clooney">← Volver a Actores</button>
+        <h2>George Clooney</h2>
+        <div class="filtros-seccion">
+            <button class="btn-filtro-tipo-actor activo" data-tipo-medio="todo">Todo</button>
+            <button class="btn-filtro-tipo-actor" data-tipo-medio="pelis">Películas</button>
+            <button class="btn-filtro-tipo-actor" data-tipo-medio="series">Series</button>
+        </div>
+        <div class="filtros-seccion">
+            <button class="btn-filtro-clooney activo" data-tipo="2020">Década de 2020</button>
+            <button class="btn-filtro-clooney" data-tipo="2010">Década de 2010</button>
         </div>
         <div class="grilla-biblioteca"></div>
     </section>
@@ -24611,6 +24627,182 @@
         <p class="ficha-tecnica-sinopsis">15 de diciembre de 1989 (EE.UU.)</p>
     </section>
 
+    <section id="seccion-ficha-midnight-sky-2020" class="oculto">
+        <button class="btn-volver" id="btn-volver-ficha-midnight-sky-2020">← Volver</button>
+
+        <div class="ficha-tecnica-encabezado">
+            <img loading="lazy" src="https://image.tmdb.org/t/p/w500/51JxCk77ZCqLzbLkrDl9Qho6KUh.jpg" alt="The Midnight Sky" class="ficha-tecnica-poster">
+        </div>
+
+        <h3 class="subtitulo-ficha-tecnica subtitulo-ficha-tecnica-centrado">Sinopsis</h3>
+        <p class="ficha-tecnica-sinopsis">Tras una catástrofe global, un científico enfermo se queda solo en una estación del Ártico. Desde allí intenta comunicarse con una nave que vuelve a la Tierra sin saber lo que pasó.</p>
+
+        <p class="ficha-tecnica-nota">Falta tu puntuación personal — mandámela cuando quieras.</p>
+
+        <h3 class="subtitulo-ficha-tecnica">Fecha de Lanzamiento</h3>
+        <p class="ficha-tecnica-sinopsis">11 de diciembre de 2020 (EE.UU.)</p>
+    </section>
+
+    <section id="seccion-ficha-wolfs-2024" class="oculto">
+        <button class="btn-volver" id="btn-volver-ficha-wolfs-2024">← Volver</button>
+
+        <div class="ficha-tecnica-encabezado">
+            <img loading="lazy" src="https://image.tmdb.org/t/p/w500/vOX1Zng472PC2KnS0B9nRfM8aaZ.jpg" alt="Wolfs" class="ficha-tecnica-poster">
+        </div>
+
+        <h3 class="subtitulo-ficha-tecnica subtitulo-ficha-tecnica-centrado">Sinopsis</h3>
+        <p class="ficha-tecnica-sinopsis">Dos especialistas en hacer desaparecer problemas, acostumbrados a trabajar solos, son convocados para el mismo encargo. Obligados a colaborar, la noche se les complica mucho más de lo previsto.</p>
+
+        <p class="ficha-tecnica-nota">Falta tu puntuación personal — mandámela cuando quieras.</p>
+
+        <h3 class="subtitulo-ficha-tecnica">Fecha de Lanzamiento</h3>
+        <p class="ficha-tecnica-sinopsis">20 de septiembre de 2024 (EE.UU.; estreno en Venecia el 1)</p>
+    </section>
+
+    <section id="seccion-ficha-jay-kelly-2025" class="oculto">
+        <button class="btn-volver" id="btn-volver-ficha-jay-kelly-2025">← Volver</button>
+
+        <div class="ficha-tecnica-encabezado">
+            <img loading="lazy" src="https://image.tmdb.org/t/p/w500/aeOCq6H3he7AGQdmr0we7q0o2zk.jpg" alt="Jay Kelly" class="ficha-tecnica-poster">
+        </div>
+
+        <h3 class="subtitulo-ficha-tecnica subtitulo-ficha-tecnica-centrado">Sinopsis</h3>
+        <p class="ficha-tecnica-sinopsis">Una estrella de cine emprende un viaje por Europa acompañado de su fiel representante. En el camino empieza a repasar sus decisiones, su carrera y la relación con quienes lo rodean.</p>
+
+        <p class="ficha-tecnica-nota">Falta tu puntuación personal — mandámela cuando quieras.</p>
+
+        <h3 class="subtitulo-ficha-tecnica">Fecha de Lanzamiento</h3>
+        <p class="ficha-tecnica-sinopsis">14 de noviembre de 2025 (EE.UU.; estreno en Venecia el 28 de agosto)</p>
+    </section>
+
+    <section id="seccion-ficha-the-american-2010" class="oculto">
+        <button class="btn-volver" id="btn-volver-ficha-the-american-2010">← Volver</button>
+
+        <div class="ficha-tecnica-encabezado">
+            <img loading="lazy" src="https://image.tmdb.org/t/p/w500/nhHMfYwXLj3PT8MZNjufNRkxmL9.jpg" alt="The American" class="ficha-tecnica-poster">
+        </div>
+
+        <h3 class="subtitulo-ficha-tecnica subtitulo-ficha-tecnica-centrado">Sinopsis</h3>
+        <p class="ficha-tecnica-sinopsis">Un fabricante de armas y asesino a sueldo se refugia en un pequeño pueblo de montaña en Italia mientras prepara un último encargo. La calma del lugar lo tienta a bajar la guardia.</p>
+
+        <p class="ficha-tecnica-nota">Falta tu puntuación personal — mandámela cuando quieras.</p>
+
+        <h3 class="subtitulo-ficha-tecnica">Fecha de Lanzamiento</h3>
+        <p class="ficha-tecnica-sinopsis">1 de septiembre de 2010 (EE.UU.)</p>
+    </section>
+
+    <section id="seccion-ficha-ides-of-march-2011" class="oculto">
+        <button class="btn-volver" id="btn-volver-ficha-ides-of-march-2011">← Volver</button>
+
+        <div class="ficha-tecnica-encabezado">
+            <img loading="lazy" src="https://image.tmdb.org/t/p/w500/3mXoXzS5CBWekFhujZcBCJfzSgd.jpg" alt="The Ides of March" class="ficha-tecnica-poster">
+        </div>
+
+        <h3 class="subtitulo-ficha-tecnica subtitulo-ficha-tecnica-centrado">Sinopsis</h3>
+        <p class="ficha-tecnica-sinopsis">Un joven y talentoso jefe de prensa trabaja en la campaña de un gobernador que compite en las primarias presidenciales. Pronto descubre hasta dónde llegan las maniobras de la política.</p>
+
+        <p class="ficha-tecnica-nota">Falta tu puntuación personal — mandámela cuando quieras.</p>
+
+        <h3 class="subtitulo-ficha-tecnica">Fecha de Lanzamiento</h3>
+        <p class="ficha-tecnica-sinopsis">7 de octubre de 2011 (EE.UU.; estreno en Venecia el 31 de agosto)</p>
+    </section>
+
+    <section id="seccion-ficha-descendants-2011" class="oculto">
+        <button class="btn-volver" id="btn-volver-ficha-descendants-2011">← Volver</button>
+
+        <div class="ficha-tecnica-encabezado">
+            <img loading="lazy" src="https://image.tmdb.org/t/p/w500/8cDq5UlOPYeKm39okALCEOsZPxk.jpg" alt="The Descendants" class="ficha-tecnica-poster">
+        </div>
+
+        <h3 class="subtitulo-ficha-tecnica subtitulo-ficha-tecnica-centrado">Sinopsis</h3>
+        <p class="ficha-tecnica-sinopsis">Un abogado de Hawái debe hacerse cargo de sus dos hijas después de que su esposa sufre un grave accidente. Al mismo tiempo, tiene que decidir sobre unas valiosas tierras familiares.</p>
+
+        <p class="ficha-tecnica-nota">Falta tu puntuación personal — mandámela cuando quieras.</p>
+
+        <h3 class="subtitulo-ficha-tecnica">Fecha de Lanzamiento</h3>
+        <p class="ficha-tecnica-sinopsis">18 de noviembre de 2011 (EE.UU.; estreno en Toronto el 10 de septiembre)</p>
+    </section>
+
+    <section id="seccion-ficha-gravity-2013" class="oculto">
+        <button class="btn-volver" id="btn-volver-ficha-gravity-2013">← Volver</button>
+
+        <div class="ficha-tecnica-encabezado">
+            <img loading="lazy" src="https://image.tmdb.org/t/p/w500/9Qnu0MXMp8h4gVFwr9kYYa9Msff.jpg" alt="Gravity" class="ficha-tecnica-poster">
+        </div>
+
+        <h3 class="subtitulo-ficha-tecnica subtitulo-ficha-tecnica-centrado">Sinopsis</h3>
+        <p class="ficha-tecnica-sinopsis">Una ingeniera en su primera misión espacial y un astronauta veterano quedan a la deriva cuando un accidente destruye su transbordador. Sin contacto con la Tierra, deben buscar la manera de volver.</p>
+
+        <p class="ficha-tecnica-nota">Falta tu puntuación personal — mandámela cuando quieras.</p>
+
+        <h3 class="subtitulo-ficha-tecnica">Fecha de Lanzamiento</h3>
+        <p class="ficha-tecnica-sinopsis">4 de octubre de 2013 (EE.UU.; estreno en Venecia el 28 de agosto)</p>
+    </section>
+
+    <section id="seccion-ficha-tomorrowland-2015" class="oculto">
+        <button class="btn-volver" id="btn-volver-ficha-tomorrowland-2015">← Volver</button>
+
+        <div class="ficha-tecnica-encabezado">
+            <img loading="lazy" src="https://image.tmdb.org/t/p/w500/kziYpr5Nfw60P0My8aj1sgCEqed.jpg" alt="Tomorrowland" class="ficha-tecnica-poster">
+        </div>
+
+        <h3 class="subtitulo-ficha-tecnica subtitulo-ficha-tecnica-centrado">Sinopsis</h3>
+        <p class="ficha-tecnica-sinopsis">Una adolescente curiosa encuentra un pin que le muestra un lugar extraordinario. Para llegar hasta él busca la ayuda de un inventor desencantado que conoce sus secretos.</p>
+
+        <p class="ficha-tecnica-nota">Falta tu puntuación personal — mandámela cuando quieras.</p>
+
+        <h3 class="subtitulo-ficha-tecnica">Fecha de Lanzamiento</h3>
+        <p class="ficha-tecnica-sinopsis">22 de mayo de 2015 (EE.UU.)</p>
+    </section>
+
+    <section id="seccion-ficha-hail-caesar-2016" class="oculto">
+        <button class="btn-volver" id="btn-volver-ficha-hail-caesar-2016">← Volver</button>
+
+        <div class="ficha-tecnica-encabezado">
+            <img loading="lazy" src="https://image.tmdb.org/t/p/w500/SzrMAhvBmlg7erc8z0I8bWipIr.jpg" alt="Hail, Caesar!" class="ficha-tecnica-poster">
+        </div>
+
+        <h3 class="subtitulo-ficha-tecnica subtitulo-ficha-tecnica-centrado">Sinopsis</h3>
+        <p class="ficha-tecnica-sinopsis">En el Hollywood de los años cincuenta, el encargado de resolver los problemas de un gran estudio enfrenta una jornada caótica: la estrella de su superproducción ha desaparecido en pleno rodaje.</p>
+
+        <p class="ficha-tecnica-nota">Falta tu puntuación personal — mandámela cuando quieras.</p>
+
+        <h3 class="subtitulo-ficha-tecnica">Fecha de Lanzamiento</h3>
+        <p class="ficha-tecnica-sinopsis">5 de febrero de 2016 (EE.UU.)</p>
+    </section>
+
+    <section id="seccion-ficha-money-monster-2016" class="oculto">
+        <button class="btn-volver" id="btn-volver-ficha-money-monster-2016">← Volver</button>
+
+        <div class="ficha-tecnica-encabezado">
+            <img loading="lazy" src="https://image.tmdb.org/t/p/w500/jh7b8CvAmdfrLKjyIwgu7xKUyeO.jpg" alt="Money Monster" class="ficha-tecnica-poster">
+        </div>
+
+        <h3 class="subtitulo-ficha-tecnica subtitulo-ficha-tecnica-centrado">Sinopsis</h3>
+        <p class="ficha-tecnica-sinopsis">El conductor de un programa televisivo de finanzas es tomado como rehén en pleno vivo por un hombre que perdió todo siguiendo uno de sus consejos. Su productora intenta manejar la crisis desde el control.</p>
+
+        <p class="ficha-tecnica-nota">Falta tu puntuación personal — mandámela cuando quieras.</p>
+
+        <h3 class="subtitulo-ficha-tecnica">Fecha de Lanzamiento</h3>
+        <p class="ficha-tecnica-sinopsis">13 de mayo de 2016 (EE.UU.; estreno en Cannes el 12)</p>
+    </section>
+
+    <section id="seccion-ficha-catch-22-serie" class="oculto">
+        <button class="btn-volver" id="btn-volver-ficha-catch-22-serie">← Volver</button>
+
+        <div class="ficha-tecnica-encabezado">
+            <img loading="lazy" src="https://image.tmdb.org/t/p/w500/rVa9t359Q6DFCe85ud59RaH8RXK.jpg" alt="Catch-22" class="ficha-tecnica-poster">
+        </div>
+
+        <h3 class="subtitulo-ficha-tecnica subtitulo-ficha-tecnica-centrado">Sinopsis</h3>
+        <p class="ficha-tecnica-sinopsis">Durante la Segunda Guerra Mundial, un joven bombardero estadounidense solo quiere sobrevivir, mientras sus superiores aumentan una y otra vez las misiones obligatorias. Miniserie basada en la novela de Joseph Heller.</p>
+
+        <p class="ficha-tecnica-nota">Falta tu puntuación personal — mandámela cuando quieras.</p>
+
+        <h3 class="subtitulo-ficha-tecnica">Fecha de Lanzamiento</h3>
+        <p class="ficha-tecnica-sinopsis">17 de mayo de 2019 (EE.UU., Hulu)</p>
+    </section>
+
     <section id="seccion-ficha-black-and-white-1999" class="oculto">
         <button class="btn-volver" id="btn-volver-ficha-black-and-white-1999">← Volver</button>
 
@@ -42480,6 +42672,6 @@
 <div id="contenedor-notificaciones-logros"></div>
 
 <script src="futbol-data.js"></script>
-<script src="script.js?v=20261205mbj"></script>
+<script src="script.js?v=20261205gca"></script>
 </body>
 </html>
