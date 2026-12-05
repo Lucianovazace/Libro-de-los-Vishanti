@@ -38121,86 +38121,34 @@ botonesFiltroNuevos52.forEach(boton => {
 });
 
 // ==========================================
-// FILTROS "POST-CRISIS / EDAD MODERNA" — por personaje
-// ==========================================
-const botonesFiltroPostCrisis = document.querySelectorAll('.btn-filtro-post-crisis');
-botonesFiltroPostCrisis.forEach(boton => {
-    boton.addEventListener('click', function() {
-        botonesFiltroPostCrisis.forEach(b => b.classList.remove('activo'));
-        this.classList.add('activo');
-        const tipoElegido = this.getAttribute('data-tipo');
-        const tarjetas = document.querySelectorAll('#seccion-post-crisis-dc .tarjeta-media');
-
-        tarjetas.forEach(tarjeta => {
-            if (tipoElegido === 'todos') {
-                tarjeta.style.display = 'flex';
-                return;
-            }
-            const etiquetas = (tarjeta.getAttribute('data-subtipo') || '').split(',');
-            tarjeta.style.display = etiquetas.includes(tipoElegido) ? 'flex' : 'none';
-        });
-    });
-});
-
-// ==========================================
-// FILTROS "CROSSOVERS Y ELSEWORLDS" (DC ARGENTINA) — por personaje
-// ==========================================
-const botonesFiltroElseworldsOtros = document.querySelectorAll('.btn-filtro-elseworlds-otros');
-botonesFiltroElseworldsOtros.forEach(boton => {
-    boton.addEventListener('click', function() {
-        botonesFiltroElseworldsOtros.forEach(b => b.classList.remove('activo'));
-        this.classList.add('activo');
-        const tipoElegido = this.getAttribute('data-tipo');
-        const tarjetas = document.querySelectorAll('#seccion-elseworlds-otros-dc .tarjeta-media');
-
-        tarjetas.forEach(tarjeta => {
-            if (tipoElegido === 'todos') {
-                tarjeta.style.display = 'flex';
-                return;
-            }
-            const etiquetas = (tarjeta.getAttribute('data-subtipo') || '').split(',');
-            tarjeta.style.display = etiquetas.includes(tipoElegido) ? 'flex' : 'none';
-        });
-    });
-});
-
-// ==========================================
-// FILTROS "PRE-CRISIS" (DC ARGENTINA) — por personaje
-// ==========================================
-const botonesFiltroPreCrisis = document.querySelectorAll('.btn-filtro-pre-crisis');
-botonesFiltroPreCrisis.forEach(boton => {
-    boton.addEventListener('click', function() {
-        botonesFiltroPreCrisis.forEach(b => b.classList.remove('activo'));
-        this.classList.add('activo');
-        const tipoElegido = this.getAttribute('data-tipo');
-        const tarjetas = document.querySelectorAll('#seccion-pre-crisis-dc .tarjeta-media');
-
-        tarjetas.forEach(tarjeta => {
-            if (tipoElegido === 'todos') {
-                tarjeta.style.display = 'flex';
-                return;
-            }
-            const etiquetas = (tarjeta.getAttribute('data-subtipo') || '').split(',');
-            tarjeta.style.display = etiquetas.includes(tipoElegido) ? 'flex' : 'none';
-        });
-    });
-});
-
-// ==========================================
 // FILTRO "HÉROE / VILLANO / ANTIHÉROE" + lista de personajes
-// (Dawn of DC e Infinite Frontier). Usa las etiquetas data-subtipo.
+// (Dawn of DC, Infinite Frontier, Pre/Post-Crisis, Renacimiento y Elseworlds). Usa las etiquetas data-subtipo.
 // ==========================================
 const GRUPOS_TIPO_PERSONAJE = {
     heroes: { titulo: "Héroes", personajes: [
-        ["batman", "Batman"], ["superman", "Superman"], ["wonder-woman", "Wonder Woman"], ["dick-grayson", "Dick Grayson"],
-        ["robin", "Robin"], ["titans", "Titanes"], ["liga", "Liga de la Justicia"], ["superhijos", "Superhijos"],
-        ["flash-barry-allen", "Flash (Barry Allen)"], ["flash-wally-west", "Flash (Wally West)"], ["green-arrow", "Green Arrow"], ["supergirl", "Supergirl"] ] },
+        ["batman", "Batman"], ["superman", "Superman"], ["wonder-woman", "Wonder Woman"], ["liga", "Liga de la Justicia"],
+        ["flash-barry-allen", "Flash (Barry Allen)"], ["flash-wally-west", "Flash (Wally West)"], ["flash-bart-allen", "Flash (Bart Allen)"], ["flash", "Flash"],
+        ["green-lantern-hal-jordan", "Green Lantern (Hal Jordan)"], ["green-lantern-guy-gardner", "Green Lantern (Guy Gardner)"], ["green-lantern-kyle-rayner", "Green Lantern (Kyle Rayner)"],
+        ["green-lantern-simon-baz", "Green Lantern (Simon Baz)"], ["green-lantern-jessica-cruz", "Green Lantern (Jessica Cruz)"],
+        ["aquaman", "Aquaman"], ["martian-manhunter", "Martian Manhunter"], ["cyborg", "Cyborg"], ["green-arrow", "Green Arrow"],
+        ["supergirl", "Supergirl"], ["superboy", "Superboy"], ["dick-grayson", "Dick Grayson"], ["robin", "Robin"], ["tim-drake", "Tim Drake"],
+        ["batgirl", "Batgirl"], ["batwoman", "Batwoman"], ["black-canary", "Canario Negro"], ["canario-negro", "Canario Negro"],
+        ["titans", "Titanes"], ["titanes", "Titanes"], ["outsiders", "Outsiders"], ["superhijos", "Superhijos"], ["young-justice", "Young Justice"],
+        ["jsa", "JSA"], ["all-star-squadron", "All-Star Squadron"], ["legion-superheroes", "Legión de Superhéroes"], ["legion-de-superheroes", "Legión de Superhéroes"],
+        ["doom-patrol", "Doom Patrol"], ["animal-man", "Animal Man"], ["booster-gold", "Booster Gold"], ["hawkman", "Hawkman"], ["shazam", "Shazam"],
+        ["starman", "Starman"], ["zatanna", "Zatanna"], ["question", "Question"], ["the-question", "Question"], ["mister-miracle", "Mister Miracle"],
+        ["plastic-man", "Plastic Man"], ["dr-manhattan", "Dr. Manhattan"] ] },
     villanos: { titulo: "Villanos", personajes: [
-        ["joker", "Joker"], ["ras-al-ghul", "Ra's al Ghul"], ["two-face", "Dos Caras"], ["amanda-waller", "Amanda Waller"],
-        ["bane", "Bane"], ["scarecrow", "Espantapájaros"], ["mr-freeze", "Mr. Freeze"], ["blockbuster", "Blockbuster"],
-        ["brainiac", "Brainiac"], ["lex-luthor", "Lex Luthor"], ["darkseid", "Darkseid"], ["doomsday", "Doomsday"] ] },
+        ["joker", "Joker"], ["ras-al-ghul", "Ra's al Ghul"], ["two-face", "Dos Caras"], ["riddler", "Riddler"], ["penguin", "Pingüino"],
+        ["bane", "Bane"], ["scarecrow", "Espantapájaros"], ["killer-croc", "Killer Croc"], ["clayface", "Clayface"], ["mr-freeze", "Mr. Freeze"],
+        ["mr-zsasz", "Mr. Zsasz"], ["hush", "Hush"], ["hugo-strange", "Hugo Strange"], ["anarky", "Anarky"], ["man-bat", "Man-Bat"],
+        ["lex-luthor", "Lex Luthor"], ["darkseid", "Darkseid"], ["doomsday", "Doomsday"], ["brainiac", "Brainiac"], ["cyborg-superman", "Cyborg Superman"],
+        ["sinestro", "Sinestro"], ["eobard-thawne", "Eobard Thawne"], ["prometheus", "Prometheus"], ["maxwell-lord", "Maxwell Lord"],
+        ["amanda-waller", "Amanda Waller"], ["ultra-humanite", "Ultra-Humanite"], ["black-manta", "Black Manta"], ["rogol-zaar", "Rogol Zaar"], ["blockbuster", "Blockbuster"] ] },
     antiheroes: { titulo: "Antihéroes", personajes: [
-        ["deathstroke", "Deathstroke"], ["human-target", "Human Target"] ] }
+        ["harley-quinn", "Harley Quinn"], ["catwoman", "Catwoman"], ["jason-todd", "Jason Todd"], ["deathstroke", "Deathstroke"],
+        ["escuadron-suicida", "Escuadrón Suicida"], ["lobo", "Lobo"], ["azrael", "Azrael"], ["vigilante", "Vigilante"],
+        ["rorschach", "Rorschach"], ["human-target", "Human Target"] ] }
 };
 
 function inicializarFiltroTipoPersonaje(seccionId) {
@@ -38269,28 +38217,10 @@ function inicializarFiltroTipoPersonaje(seccionId) {
 }
 inicializarFiltroTipoPersonaje('dawn-of-dc');
 inicializarFiltroTipoPersonaje('infinite-frontier-dc');
-
-// ==========================================
-// FILTROS "RENACIMIENTO" (DC ARGENTINA) — por personaje
-// ==========================================
-const botonesFiltroRenacimiento = document.querySelectorAll('.btn-filtro-renacimiento');
-botonesFiltroRenacimiento.forEach(boton => {
-    boton.addEventListener('click', function() {
-        botonesFiltroRenacimiento.forEach(b => b.classList.remove('activo'));
-        this.classList.add('activo');
-        const tipoElegido = this.getAttribute('data-tipo');
-        const tarjetas = document.querySelectorAll('#seccion-renacimiento-dc .tarjeta-media');
-
-        tarjetas.forEach(tarjeta => {
-            if (tipoElegido === 'todos') {
-                tarjeta.style.display = 'flex';
-                return;
-            }
-            const etiquetas = (tarjeta.getAttribute('data-subtipo') || '').split(',');
-            tarjeta.style.display = etiquetas.includes(tipoElegido) ? 'flex' : 'none';
-        });
-    });
-});
+inicializarFiltroTipoPersonaje('pre-crisis-dc');
+inicializarFiltroTipoPersonaje('post-crisis-dc');
+inicializarFiltroTipoPersonaje('elseworlds-otros-dc');
+inicializarFiltroTipoPersonaje('renacimiento-dc');
 
 // ==========================================
 // FILTROS "ABSOLUTE" (DC ARGENTINA) — por personaje
