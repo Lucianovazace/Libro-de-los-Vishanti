@@ -3,6 +3,9 @@
 // Serie: { vol, nombre, anios, era, rangos:[[desde,hasta,eraOpcional]], numeros:[n], extras:[texto], verificado }
 // era: pre-crisis | post-crisis | nuevos-52 | renacimiento | infinite-frontier | dawn-of-dc
 // nombre + numero forman el título (clave del progreso del usuario: NO CAMBIAR una vez publicado).
+// SINCRONIZACIÓN CON TOMOS DE DC ARGENTINA: script.js cruza el "Contiene" de los tomos (RECOPILA_DC) con estas series. Para que funcione:
+//   anios con formato "1987-2009" (años de 4 dígitos, se usan para desambiguar volúmenes), y opcional alias:["Nombre"] con
+//   los nombres con que el Contiene cita la serie (por defecto: nombre sin "The" ni "Vol. N"; ej. "Batman", "Detective Comics").
 // verificado:false => anuales/especiales o cortes de era a confirmar contra GCD/Whakoom.
 // Flash: rangos según Wikipedia "The Flash (comic book)" y listas de publicaciones de DC, cotejados con Whakoom (dic. 2026).
 // extras admite "texto" o ["texto", "era"]. portadas: { "#105": ruta o URL }; sin portada propia se usa la del primer número del volumen.

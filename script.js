@@ -38756,32 +38756,66 @@ function seriesDeRunsUsa() {
     return lista;
 }
 let _cacheRunsTengo = null;
+function _aliasesDeSerie(s) {
+    const base = s.nombre.replace(/\s*\(.*\)\s*$/, '');
+    const set = new Set([base, base.replace(/\s+Vol\.\s*\d+\s*$/, ''), base.replace(/^The\s+/, ''), base.replace(/^The\s+/, '').replace(/\s+Vol\.\s*\d+\s*$/, '')]);
+    (s.alias || []).forEach(x => set.add(x));
+    return [...set].filter(x => x);
+}
+function _rangoAniosDeSerie(s) {
+    const m = String(s.anios || '').match(/(\d{4})(?:\D+(\d{4}|actualidad))?/);
+    if (!m) return null;
+    const y0 = parseInt(m[1], 10);
+    const y1 = m[2] ? (m[2] === 'actualidad' ? 2100 : parseInt(m[2], 10)) : y0;
+    return [y0, y1];
+}
+// Devuelve los títulos de los runs USA que cubre el "Contiene" de un tomo (RECOPILA_DC).
+// Acepta "The Flash Vol. 2 #1-14" (con volumen) y "Batman #608-619 (2002-03)" (sin volumen: desambigua por año).
 function titulosRunCubiertosPorTomo(tituloTomo) {
     if (typeof RECOPILA_DC === 'undefined') return [];
     const texto = RECOPILA_DC[tituloTomo];
     if (!texto) return [];
     if (!_cacheRunsTengo) {
-        _cacheRunsTengo = {
-            existentes: new Set(listaMedia.filter(m => RUNS_USA_IDS.includes(m.categoria)).map(m => m.titulo)),
-            series: seriesDeRunsUsa().flatMap(s => [{ nombre: s.nombre, base: s.nombre.replace(/\s*\(.*\)\s*$/, ''), antes: '(?<![\\w])' }]
-                // alias ("Batman", "Detective Comics"): solo al inicio de un ítem, para no tomar "Absolute Batman" o "Superman/Batman".
-                .concat((s.alias || []).map(al => ({ nombre: s.nombre, base: al, antes: '(?<=^|[,;+] |[\\d)] y )' }))))
-        };
+        const existentes = new Set(listaMedia.filter(m => RUNS_USA_IDS.includes(m.categoria)).map(m => m.titulo));
+        const porAlias = new Map();
+        seriesDeRunsUsa().forEach(s => {
+            const rec = { nombre: s.nombre, anios: _rangoAniosDeSerie(s) };
+            _aliasesDeSerie(s).forEach(al => {
+                if (!porAlias.has(al)) porAlias.set(al, []);
+                porAlias.get(al).push(rec);
+            });
+        });
+        _cacheRunsTengo = { existentes, porAlias };
     }
-    const { existentes, series } = _cacheRunsTengo;
+    const { existentes, porAlias } = _cacheRunsTengo;
     const out = new Set();
-    series.forEach(s => {
-        const esc = s.base.replace(/[.*+?^${}()|[\]\\]/g, '\\$&');
-        const re = new RegExp(s.antes + esc + ' (Annual )?#(\\d+)(?:-(\\d+))?(?!\\d|,\\d)', 'g');
+    porAlias.forEach((candidatas, alias) => {
+        const esc = alias.replace(/[.*+?^${}()|[\]\\]/g, '\\$&');
+        const re = new RegExp('(?<![\\w/:&-])' + esc + ' (Annual )?#(\\d+)(?:-(\\d+))?(?!\\d|,\\d)', 'g');
         let m;
         while ((m = re.exec(texto)) !== null) {
             const pref = m[1] ? 'Annual ' : '';
             const a = parseInt(m[2], 10), b = m[3] ? parseInt(m[3], 10) : a;
             if (b < a || b - a > 400) continue;
-            for (let n = a; n <= b; n++) {
-                const t = s.nombre + ' ' + pref + '#' + n;
-                if (existentes.has(t)) out.add(t);
+            let validas = candidatas.filter(c => {
+                for (let n = a; n <= b; n++) if (existentes.has(c.nombre + ' ' + pref + '#' + n)) return true;
+                return false;
+            });
+            if (validas.length > 1) {
+                const my = texto.slice(m.index + m[0].length, m.index + m[0].length + 40).match(/\((\d{4})/);
+                const y = my ? parseInt(my[1], 10) : null;
+                validas = y ? validas.filter(c => c.anios && y >= c.anios[0] - 1 && y <= c.anios[1] + 1) : [];
+                if (validas.length > 1) {
+                    const exactas = validas.filter(c => c.anios && y >= c.anios[0] && y <= c.anios[1]);
+                    validas = exactas.length === 1 ? exactas : [];
+                }
             }
+            validas.forEach(c => {
+                for (let n = a; n <= b; n++) {
+                    const t = c.nombre + ' ' + pref + '#' + n;
+                    if (existentes.has(t)) out.add(t);
+                }
+            });
         }
     });
     return [...out];
