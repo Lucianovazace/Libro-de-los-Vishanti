@@ -1276,7 +1276,7 @@ const listaMedia = [
     { titulo: "Ready Player One", categoria: "steven-spielberg", subtipo: "2010", tipo: "Película", poster: "https://image.tmdb.org/t/p/original/2iuVrtC5IpwLtSFSgkIIIKLs0Zq.jpg" },
     { titulo: "A.I. Artificial Intelligence", categoria: "steven-spielberg", subtipo: "2000", tipo: "Película", poster: "https://m.media-amazon.com/images/I/61nnlxr0LML._AC_UF894,1000_QL80_.jpg" },
     { titulo: "Minority Report", categoria: "steven-spielberg", subtipo: "2000", tipo: "Película", poster: "https://image.tmdb.org/t/p/original/qtgFcnwh9dAFLocsDk2ySDVS8UF.jpg" },
-    { titulo: "Catch Me If You Can", categoria: "steven-spielberg", subtipo: "2000", tipo: "Película", poster: "https://image.tmdb.org/t/p/original/ctjEj2xM32OvBXCq8zAdK3ZrsAj.jpg" },
+    { titulo: "Catch Me If You Can", categoria: "steven-spielberg", subtipo: "2000", tipo: "Película", fichaTecnicaId: "catch-me-if-you-can-2002", poster: "https://image.tmdb.org/t/p/original/ctjEj2xM32OvBXCq8zAdK3ZrsAj.jpg" },
     { titulo: "The Terminal", categoria: "steven-spielberg", subtipo: "2000", tipo: "Película", poster: "https://image.tmdb.org/t/p/original/pXNomqKcKXAQbuWxehb2N3XFKfn.jpg" },
     { titulo: "War of the Worlds", categoria: "steven-spielberg", subtipo: "2000", tipo: "Película", poster: "https://image.tmdb.org/t/p/original/6Biy7R9LfumYshur3YKhpj56MpB.jpg" },
     { titulo: "Munich", categoria: "steven-spielberg", subtipo: "2000", tipo: "Película", poster: "https://www.originalfilmart.com/cdn/shop/products/Munich_2005_original_film_art_5000x.jpg?v=1551790338" },
@@ -1402,7 +1402,7 @@ const listaMedia = [
     { titulo: "Ocean's Twelve", categoria: "julia-roberts", subtipo: "2000", tipo: "Película", fichaTecnicaId: "oceans-twelve-2004", poster: "https://image.tmdb.org/t/p/original/Ad55M8newGWemFWCsMAkxO3fDwl.jpg" },
     { titulo: "The Ant Bully", categoria: "julia-roberts", subtipo: "2000", tipo: "Película", poster: "https://image.tmdb.org/t/p/original/oFuqX0inTvbA1XAFv2x3CQnI65m.jpg" },
     { titulo: "Charlotte's Web", categoria: "julia-roberts", subtipo: "2000", tipo: "Película", poster: "https://image.tmdb.org/t/p/original/fU0IR5HF8KxQbZijuWKPTrY81Qv.jpg" },
-    { titulo: "Charlie Wilson's War", categoria: "julia-roberts", subtipo: "2000", tipo: "Película", poster: "https://image.tmdb.org/t/p/original/6RdSGBUbidvHu0pNWob7O6BFib.jpg" },
+    { titulo: "Charlie Wilson's War", categoria: "julia-roberts", subtipo: "2000", tipo: "Película", fichaTecnicaId: "charlie-wilsons-war-2007", poster: "https://image.tmdb.org/t/p/original/6RdSGBUbidvHu0pNWob7O6BFib.jpg" },
     { titulo: "Fireflies in the Garden", categoria: "julia-roberts", subtipo: "2000", tipo: "Película", poster: "https://m.media-amazon.com/images/M/MV5BMTQ2NjMzMzIzN15BMl5BanBnXkFtZTcwMDM2MzU3Ng@@._V1_.jpg" },
     { titulo: "Pretty Woman", categoria: "julia-roberts", subtipo: "1990", tipo: "Película", poster: "https://image.tmdb.org/t/p/original/hVHUfT801LQATGd26VPzhorIYza.jpg" },
     { titulo: "Flatliners", categoria: "julia-roberts", subtipo: "1990", tipo: "Película", poster: "https://image.tmdb.org/t/p/original/wda3j7p7YHXKpFIlSzoTCtP7myF.jpg" },
@@ -1469,7 +1469,7 @@ const listaMedia = [
     { titulo: "The Beach", categoria: "leonardo-dicaprio", subtipo: "2000", tipo: "Película", poster: "https://m.media-amazon.com/images/M/MV5BYTljNTg1YjktY2I3MS00MmQwLWJkYTAtYzcwZjRjM2ExNDJjXkEyXkFqcGc@.V1.jpg" },
     { titulo: "Don's Plum", categoria: "leonardo-dicaprio", subtipo: "2000", tipo: "Película", poster: "https://m.media-amazon.com/images/M/MV5BY2U1NjdlNTEtNDAwZi00Y2IzLWFjZjItMDY5ZjI5NmM0Y2EyXkEyXkFqcGc@.V1_FMjpg_UX1000.jpg" },
     { titulo: "Gangs of New York", categoria: "leonardo-dicaprio", subtipo: "2000", tipo: "Película", poster: "https://m.media-amazon.com/images/M/MV5BMTQ0MDA0MTUtYzkzMi00NDY3LThhZDEtNGM4MWUwYzMyZDk5XkEyXkFqcGc@.V1.jpg" },
-    { titulo: "Catch Me If You Can", categoria: "leonardo-dicaprio", subtipo: "2000", tipo: "Película", poster: "https://m.media-amazon.com/images/M/MV5BMTY5MzYzNjc5NV5BMl5BanBnXkFtZTYwNTUyNTc2.V1.jpg" },
+    { titulo: "Catch Me If You Can", categoria: "leonardo-dicaprio", subtipo: "2000", tipo: "Película", fichaTecnicaId: "catch-me-if-you-can-2002", poster: "https://m.media-amazon.com/images/M/MV5BMTY5MzYzNjc5NV5BMl5BanBnXkFtZTYwNTUyNTc2.V1.jpg" },
     { titulo: "The Aviator", categoria: "leonardo-dicaprio", subtipo: "2000", tipo: "Película", poster: "https://m.media-amazon.com/images/M/MV5BNTE4ZmE3NjYtMzdiOS00NDNjLWFlNmUtZGRiMGUxOTZjNDE5XkEyXkFqcGc@.V1_FMjpg_UX1000.jpg" },
     { titulo: "The Departed", categoria: "leonardo-dicaprio", subtipo: "2000", tipo: "Película", fichaTecnicaId: "the-departed-2006", poster: "https://image.tmdb.org/t/p/original/f1JUHBq8JoXBz2NVNWeUpL2eVZs.jpg" },
     { titulo: "Blood Diamond", categoria: "leonardo-dicaprio", subtipo: "2000", tipo: "Película", poster: "https://pics.filmaffinity.com/Blood_Diamond-241959500-large.jpg" },
@@ -2029,6 +2029,58 @@ const listaMedia = [
     { titulo: "Drive-Away Dolls", categoria: "matt-damon", subtipo: "2020", tipo: "Película", fichaTecnicaId: "drive-away-dolls-2024", poster: "https://image.tmdb.org/t/p/original/mUcmJZliAwfZBhPH8IxcWudZU7f.jpg" },
     { titulo: "The Rip", categoria: "matt-damon", subtipo: "2020", tipo: "Película", fichaTecnicaId: "the-rip-2026", poster: "https://image.tmdb.org/t/p/w500/p4bW2sJKAwcHuLpfoZK7Zo63osA.jpg" },
     { titulo: "The Odyssey", categoria: "matt-damon", subtipo: "2020", tipo: "Película", fichaTecnicaId: "the-odyssey-2026", poster: "https://img.asmedia.epimg.net/resizer/v2/AP6RDKAGQVE4DEON7ETUS4UVM4.jpg?auth=5abec700c478bffaa862bc1e153efeb77076781fbd4dc9df918ddb11a11979ea&width=375" },
+    { titulo: "Drop Dead Gorgeous", categoria: "amy-adams", subtipo: "1990", tipo: "Película", fichaTecnicaId: "drop-dead-gorgeous-1999", poster: "https://image.tmdb.org/t/p/w500/vbzrmgFQbOlTSSUQjE4JaObHy7R.jpg" },
+    { titulo: "Psycho Beach Party", categoria: "amy-adams", subtipo: "2000", tipo: "Película", fichaTecnicaId: "psycho-beach-party-2000", poster: "https://image.tmdb.org/t/p/w500/kBqUuopIxvxZTkDa63BJTppFMCY.jpg" },
+    { titulo: "Cruel Intentions 2", categoria: "amy-adams", subtipo: "2000", tipo: "Película", fichaTecnicaId: "cruel-intentions-2-2001", poster: "https://image.tmdb.org/t/p/w500/u6qRlGYOOcVJDJtdiUtDfI2rtdA.jpg" },
+    { titulo: "Pumpkin", categoria: "amy-adams", subtipo: "2000", tipo: "Película", fichaTecnicaId: "pumpkin-2002", poster: "https://image.tmdb.org/t/p/w500/sCWTHVKLTzzF5NMoIAbS8A5wcZ7.jpg" },
+    { titulo: "Serving Sara", categoria: "amy-adams", subtipo: "2000", tipo: "Película", fichaTecnicaId: "serving-sara-2002", poster: "https://image.tmdb.org/t/p/w500/zi8uGxsyhxo0Uzg09ImxLzBDSK3.jpg" },
+    { titulo: "Catch Me If You Can", categoria: "amy-adams", subtipo: "2000", tipo: "Película", fichaTecnicaId: "catch-me-if-you-can-2002", poster: "https://image.tmdb.org/t/p/w500/pvWsgyMm8k9UPh3MzEyTUu1FhRG.jpg" },
+    { titulo: "The Slaughter Rule", categoria: "amy-adams", subtipo: "2000", tipo: "Película", fichaTecnicaId: "the-slaughter-rule-2003", poster: "https://image.tmdb.org/t/p/w500/menXGjXgiEaawdOUlxWI1youK6Q.jpg" },
+    { titulo: "King of the Hill", categoria: "amy-adams", subtipo: "2000", tipo: "Serie", fichaTecnicaId: "king-of-the-hill-serie", poster: "https://image.tmdb.org/t/p/w500/7r7XmRUSStCJfkQzjXqiL8B4dM5.jpg" },
+    { titulo: "Dr. Vegas", categoria: "amy-adams", subtipo: "2000", tipo: "Serie", fichaTecnicaId: "dr-vegas-serie", poster: "https://image.tmdb.org/t/p/w500/jM44NHxa9znjFz9qlo4HyLsruoB.jpg" },
+    { titulo: "The Last Run", categoria: "amy-adams", subtipo: "2000", tipo: "Película", fichaTecnicaId: "the-last-run-2004", poster: "https://image.tmdb.org/t/p/w500/rS38x39FthixABSzptu7gTfNAOY.jpg" },
+    { titulo: "The Office", categoria: "amy-adams", subtipo: "2000", tipo: "Serie", fichaTecnicaId: "the-office-serie", poster: "https://image.tmdb.org/t/p/w500/7DJKHzAi83BmQrWLrYYOqcoKfhR.jpg" },
+    { titulo: "The Wedding Date", categoria: "amy-adams", subtipo: "2000", tipo: "Película", fichaTecnicaId: "the-wedding-date-2005", poster: "https://image.tmdb.org/t/p/w500/x3o3VMEdwct54uLZmuzI4iyi2Zh.jpg" },
+    { titulo: "Standing Still", categoria: "amy-adams", subtipo: "2000", tipo: "Película", fichaTecnicaId: "standing-still-2005", poster: "https://image.tmdb.org/t/p/w500/zKn3tCS4cZAOWbrjHaAYyDqdkzH.jpg" },
+    { titulo: "Junebug", categoria: "amy-adams", subtipo: "2000", tipo: "Película", fichaTecnicaId: "junebug-2005", poster: "https://image.tmdb.org/t/p/w500/asC6UOPrR6OlNMiyXbeXWu08SOG.jpg" },
+    { titulo: "Talladega Nights: The Ballad of Ricky Bobby", categoria: "amy-adams", subtipo: "2000", tipo: "Película", fichaTecnicaId: "talladega-nights-2006", poster: "https://image.tmdb.org/t/p/w500/3iCiTqsmJz1mO85AHzTiHNkRmb6.jpg" },
+    { titulo: "Tenacious D in The Pick of Destiny", categoria: "amy-adams", subtipo: "2000", tipo: "Película", fichaTecnicaId: "tenacious-d-2006", poster: "https://image.tmdb.org/t/p/w500/8baHzEIfrBvBy5b9XKe87Skl1tf.jpg" },
+    { titulo: "The Ex", categoria: "amy-adams", subtipo: "2000", tipo: "Película", fichaTecnicaId: "the-ex-2007", poster: "https://image.tmdb.org/t/p/w500/nY9NEajTmKAyMTN8aWkoaCpbWTa.jpg" },
+    { titulo: "Underdog", categoria: "amy-adams", subtipo: "2000", tipo: "Película", fichaTecnicaId: "underdog-2007", poster: "https://image.tmdb.org/t/p/w500/2n41K7dx6oNhjM3lMZTWP21Zn5c.jpg" },
+    { titulo: "Enchanted", categoria: "amy-adams", subtipo: "2000", tipo: "Película", fichaTecnicaId: "enchanted-2007", poster: "https://image.tmdb.org/t/p/w500/rpGvFmgj5srU10njiAmPUmRGYfm.jpg" },
+    { titulo: "Charlie Wilson's War", categoria: "amy-adams", subtipo: "2000", tipo: "Película", fichaTecnicaId: "charlie-wilsons-war-2007", poster: "https://image.tmdb.org/t/p/w500/jfX3JJnWq20Z3gIh6TzKIEZB0UB.jpg" },
+    { titulo: "Miss Pettigrew Lives for a Day", categoria: "amy-adams", subtipo: "2000", tipo: "Película", fichaTecnicaId: "miss-pettigrew-lives-for-a-day-2008", poster: "https://image.tmdb.org/t/p/w500/A8ylf9VH21E9uxcl7vslJpPXnwQ.jpg" },
+    { titulo: "Doubt", categoria: "amy-adams", subtipo: "2000", tipo: "Película", fichaTecnicaId: "doubt-2008", poster: "https://image.tmdb.org/t/p/w500/eAjQfFl7opxzCeGwvmHflLVwKP3.jpg" },
+    { titulo: "Sunshine Cleaning", categoria: "amy-adams", subtipo: "2000", tipo: "Película", fichaTecnicaId: "sunshine-cleaning-2009", poster: "https://image.tmdb.org/t/p/w500/xwtJyfme086wcz9MXpP0i5Hrgxy.jpg" },
+    { titulo: "Night at the Museum: Battle of the Smithsonian", categoria: "amy-adams", subtipo: "2000", tipo: "Película", fichaTecnicaId: "night-at-the-museum-2-2009", poster: "https://image.tmdb.org/t/p/w500/l9yAQn6TyrA3gv5xZZkiMMoZsiw.jpg" },
+    { titulo: "Julie & Julia", categoria: "amy-adams", subtipo: "2000", tipo: "Película", fichaTecnicaId: "julie-and-julia-2009", poster: "https://image.tmdb.org/t/p/w500/1QZNWOOwfRi86ZApGvr2TtJZPBK.jpg" },
+    { titulo: "Moonlight Serenade", categoria: "amy-adams", subtipo: "2000", tipo: "Película", fichaTecnicaId: "moonlight-serenade-2009", poster: "https://image.tmdb.org/t/p/w500/jQbMmZcxHqFbVXIeef7ws5kyXcn.jpg" },
+    { titulo: "Leap Year", categoria: "amy-adams", subtipo: "2010", tipo: "Película", fichaTecnicaId: "leap-year-2010", poster: "https://image.tmdb.org/t/p/w500/i86hMi5iEF3WnYLCaGHdT5FPdYg.jpg" },
+    { titulo: "The Fighter", categoria: "amy-adams", subtipo: "2010", tipo: "Película", fichaTecnicaId: "the-fighter-2010", poster: "https://image.tmdb.org/t/p/original/mlQuHJlW26vJVl9nmB7X8rUeEFL.jpg" },
+    { titulo: "The Muppets", categoria: "amy-adams", subtipo: "2010", tipo: "Película", fichaTecnicaId: "the-muppets-2011", poster: "https://image.tmdb.org/t/p/w500/h5N6x5gS45wAALt5fsWVn0oCYQR.jpg" },
+    { titulo: "The Master", categoria: "amy-adams", subtipo: "2010", tipo: "Película", fichaTecnicaId: "the-master-2012", poster: "https://image.tmdb.org/t/p/w500/jjVGdNt4fYb3T2hjISGZ2qnCuaV.jpg" },
+    { titulo: "Trouble with the Curve", categoria: "amy-adams", subtipo: "2010", tipo: "Película", fichaTecnicaId: "trouble-with-the-curve-2012", poster: "https://image.tmdb.org/t/p/w500/zLZQVmxOj5kICbS5Pq7rB1cbPvP.jpg" },
+    { titulo: "On the Road", categoria: "amy-adams", subtipo: "2010", tipo: "Película", fichaTecnicaId: "on-the-road-2012", poster: "https://image.tmdb.org/t/p/w500/k7LQteD02p3VHixbS6NXHkFdFwT.jpg" },
+    { titulo: "Man of Steel", categoria: "amy-adams", subtipo: "2010", tipo: "Película", fichaTecnicaId: "man-of-steel", poster: "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQtrrTBfKpVp5mWI445MSXcFokIqvkHM737oEbS9U38ayvSDd4eIG8IVpkn&s=10" },
+    { titulo: "American Hustle", categoria: "amy-adams", subtipo: "2010", tipo: "Película", fichaTecnicaId: "american-hustle-2013", poster: "https://image.tmdb.org/t/p/w500/z6O1KDhfWDTm5ZBr6Ovr0eg8LqO.jpg" },
+    { titulo: "Her", categoria: "amy-adams", subtipo: "2010", tipo: "Película", fichaTecnicaId: "her-2013", poster: "https://image.tmdb.org/t/p/w500/eCOtqtfvn7mxGl6nfmq4b1exJRc.jpg" },
+    { titulo: "Lullaby", categoria: "amy-adams", subtipo: "2010", tipo: "Película", fichaTecnicaId: "lullaby-2014", poster: "https://image.tmdb.org/t/p/w500/ghKDvp24lXKo6b1TtILweFKy6yV.jpg" },
+    { titulo: "Big Eyes", categoria: "amy-adams", subtipo: "2010", tipo: "Película", fichaTecnicaId: "big-eyes-2014", poster: "https://image.tmdb.org/t/p/w500/203HAjJcLMl7xThcTqZx4zmEGcV.jpg" },
+    { titulo: "Batman v Superman: Dawn of Justice", categoria: "amy-adams", subtipo: "2010", tipo: "Película", fichaTecnicaId: "batman-v-superman", poster: "https://m.media-amazon.com/images/I/81o7zaih1mL._AC_UF894,1000_QL80_.jpg" },
+    { titulo: "Arrival", categoria: "amy-adams", subtipo: "2010", tipo: "Película", fichaTecnicaId: "arrival", poster: "https://cdng.europosters.eu/pod_public/1300/323453.jpg" },
+    { titulo: "Nocturnal Animals", categoria: "amy-adams", subtipo: "2010", tipo: "Película", fichaTecnicaId: "nocturnal-animals-2016", poster: "https://image.tmdb.org/t/p/w500/mdLDgQBD0va09npSQX5Zgo2evXM.jpg" },
+    { titulo: "Justice League", categoria: "amy-adams", subtipo: "2010", tipo: "Película", fichaTecnicaId: "justice-league-2017", poster: "https://www.guioteca.com/comics/files/2017/10/justice-league-final-poster-1039055.jpeg" },
+    { titulo: "Sharp Objects", categoria: "amy-adams", subtipo: "2010", tipo: "Serie", fichaTecnicaId: "sharp-objects-serie", poster: "https://image.tmdb.org/t/p/w500/jwISUypjwkjCjSsinhqt4OMRptR.jpg" },
+    { titulo: "Vice", categoria: "amy-adams", subtipo: "2010", tipo: "Película", fichaTecnicaId: "vice-2018", poster: "https://image.tmdb.org/t/p/original/1gCab6rNv1r6V64cwsU4oEr649Y.jpg" },
+    { titulo: "Hillbilly Elegy", categoria: "amy-adams", subtipo: "2020", tipo: "Película", fichaTecnicaId: "hillbilly-elegy-2020", poster: "https://image.tmdb.org/t/p/w500/aA0D6DKIfLtXYNy94Qq2IW5NiGR.jpg" },
+    { titulo: "Zack Snyder's Justice League", categoria: "amy-adams", subtipo: "2020", tipo: "Película", fichaTecnicaId: "zack-snyders-justice-league-2021", poster: "https://m.media-amazon.com/images/M/MV5BNDA0MzM5YTctZTU2My00NGQ5LWE2NTEtNDM0MjZmMDBkOTZkXkEyXkFqcGc@._V1_.jpg" },
+    { titulo: "The Woman in the Window", categoria: "amy-adams", subtipo: "2020", tipo: "Película", fichaTecnicaId: "the-woman-in-the-window-2021", poster: "https://image.tmdb.org/t/p/w500/yY6pUYnR4btKxbrk7bVpza2Fn7p.jpg" },
+    { titulo: "Dear Evan Hansen", categoria: "amy-adams", subtipo: "2020", tipo: "Película", fichaTecnicaId: "dear-evan-hansen-2021", poster: "https://image.tmdb.org/t/p/w500/hKjBQhsnCMt86kPKpPwV4meeFPo.jpg" },
+    { titulo: "Disenchanted", categoria: "amy-adams", subtipo: "2020", tipo: "Película", fichaTecnicaId: "disenchanted-2022", poster: "https://image.tmdb.org/t/p/w500/1SiWvzFZA5BYLTYAAZsD5n9pDzr.jpg" },
+    { titulo: "Nightbitch", categoria: "amy-adams", subtipo: "2020", tipo: "Película", fichaTecnicaId: "nightbitch-2024", poster: "https://image.tmdb.org/t/p/w500/m5CLqhGzQmHnaxPWrFudrFVmH7F.jpg" },
+    { titulo: "Charlotte's Web", categoria: "amy-adams", subtipo: "2020", tipo: "Serie", fichaTecnicaId: "charlottes-web-serie", poster: "https://image.tmdb.org/t/p/w500/4F33hLk91qPGsiS8k2YA2JWDHg.jpg" },
+    { titulo: "Cape Fear", categoria: "amy-adams", subtipo: "2020", tipo: "Serie", fichaTecnicaId: "cape-fear-serie", poster: "https://image.tmdb.org/t/p/w500/mpZjJ0yOxMX2GCCXJ4viTZKhdRX.jpg" },
+    { titulo: "Klara and the Sun", categoria: "amy-adams", subtipo: "2020", tipo: "Película", fichaTecnicaId: "klara-and-the-sun-2026", poster: "https://image.tmdb.org/t/p/w500/4ine5WfNoJ8999f3RMzdzGaMIuK.jpg" },
     { titulo: "Get Real", categoria: "anne-hathaway", subtipo: "1990", tipo: "Serie", fichaTecnicaId: "get-real-serie", poster: "https://image.tmdb.org/t/p/w500/gzdb06bQ6cn2jq7Xah9KBwvfGZo.jpg" },
     { titulo: "The Princess Diaries", categoria: "anne-hathaway", subtipo: "2000", tipo: "Película", fichaTecnicaId: "the-princess-diaries-2001", poster: "https://image.tmdb.org/t/p/w500/7axhsbEzFan6HQQ1aMOy7w3CFRx.jpg" },
     { titulo: "The Other Side of Heaven", categoria: "anne-hathaway", subtipo: "2000", tipo: "Película", fichaTecnicaId: "the-other-side-of-heaven-2001", poster: "https://image.tmdb.org/t/p/w500/gJOk8iJ3OUauwB8Oxn1tVQSL13J.jpg" },
@@ -2383,7 +2435,7 @@ const listaMedia = [
     { titulo: "Fantasmas", categoria: "jenna-ortega", subtipo: "2020", tipo: "Película", poster: "https://m.media-amazon.com/images/M/MV5BOGUxMmFjMjYtODQ2ZS00YTNiLWFjNDktNTRhMzgyYjcyOTMyXkEyXkFqcGc@._V1_.jpg" },
     { titulo: "Death of a Unicorn", categoria: "jenna-ortega", subtipo: "2020", tipo: "Película", poster: "https://m.media-amazon.com/images/M/MV5BNjUzMjhkZjktNTU5Mi00MzhmLWJhMTQtZjhkYjczOTEzM2M5XkEyXkFqcGc@._V1_FMjpg_UX1000_.jpg" },
     { titulo: "Hurry Up Tomorrow", categoria: "jenna-ortega", subtipo: "2020", tipo: "Película", poster: "https://m.media-amazon.com/images/M/MV5BNDQ2MGIyNDQtYjVhOS00ZjI1LWFmYzctMWI2MGZhZGFhZWM4XkEyXkFqcGc@._V1_.jpg" },
-    { titulo: "Klara and the Sun", categoria: "jenna-ortega", subtipo: "2020", tipo: "Película", poster: "https://image.tmdb.org/t/p/w500/xqovj2p6HRsgHxN81qYAYF4StgM.jpg" },
+    { titulo: "Klara and the Sun", categoria: "jenna-ortega", subtipo: "2020", tipo: "Película", fichaTecnicaId: "klara-and-the-sun-2026", poster: "https://image.tmdb.org/t/p/w500/xqovj2p6HRsgHxN81qYAYF4StgM.jpg" },
 
     // --- MARGOT ROBBIE (con filtros por década) ---
     { titulo: "Vigilante", categoria: "margot-robbie", subtipo: "2020", tipo: "Película", poster: "https://m.media-amazon.com/images/M/MV5BZjNjYjI2OGUtOTk0Zi00ZDlmLTgwZjYtOGY2YTUyZGM3ZDc5XkEyXkFqcGc@.V1.jpg" },
@@ -6102,6 +6154,16 @@ const colecciones = [
         esContenedor: true,
         etiqueta: "Actor",
         progresoCategoria: "ben-affleck",
+        peliculas: []
+    },
+    {
+        id: "amy-adams",
+        titulo: "Amy Adams",
+        categoria: "actores",
+        poster: "https://image.tmdb.org/t/p/w500/rpGvFmgj5srU10njiAmPUmRGYfm.jpg",
+        esContenedor: true,
+        etiqueta: "Actor",
+        progresoCategoria: "amy-adams",
         peliculas: []
     },
     {
@@ -9893,6 +9955,7 @@ function abrirColeccion(colId) {
         'olivia-colman': '.btn-filtro-colman[data-tipo="2020"]',
         'ben-affleck': '.btn-filtro-affleck[data-tipo="2020"]',
         'anne-hathaway': '.btn-filtro-hathaway[data-tipo="2020"]',
+        'amy-adams': '.btn-filtro-amyadams[data-tipo="2020"]',
         'matt-damon': '.btn-filtro-damon[data-tipo="2020"]',
         'diego-peretti': '.btn-filtro-peretti[data-tipo="2020"]',
         'ricardo-darin': '.btn-filtro-darin[data-tipo="2020"]',
@@ -10175,6 +10238,7 @@ function renderizarContenido() {
         "anya-taylor-joy": "seccion-anya-taylor-joy",
         "ben-affleck": "seccion-ben-affleck",
         "anne-hathaway": "seccion-anne-hathaway",
+        "amy-adams": "seccion-amy-adams",
         "matt-damon": "seccion-matt-damon",
         "diego-peretti": "seccion-diego-peretti",
         "ricardo-darin": "seccion-ricardo-darin",
@@ -12910,6 +12974,13 @@ if(btnVolverOliviaColman) {
 const btnVolverBenAffleck = document.getElementById('btn-volver-ben-affleck');
 if(btnVolverBenAffleck) {
     btnVolverBenAffleck.addEventListener('click', () => {
+        cambiarSeccion(document.getElementById('seccion-actores'));
+    });
+}
+
+const btnVolverAmyAdams = document.getElementById('btn-volver-amy-adams');
+if(btnVolverAmyAdams) {
+    btnVolverAmyAdams.addEventListener('click', () => {
         cambiarSeccion(document.getElementById('seccion-actores'));
     });
 }
@@ -17484,6 +17555,18 @@ if (btnVolverFichaHawkeyeSerie) {
     }
 });
 
+["drop-dead-gorgeous-1999", "psycho-beach-party-2000", "cruel-intentions-2-2001", "the-slaughter-rule-2003", "pumpkin-2002", "serving-sara-2002", "catch-me-if-you-can-2002", "king-of-the-hill-serie", "dr-vegas-serie", "the-last-run-2004", "the-office-serie", "the-wedding-date-2005", "standing-still-2005", "junebug-2005", "talladega-nights-2006", "tenacious-d-2006", "the-ex-2007", "underdog-2007", "enchanted-2007", "charlie-wilsons-war-2007", "sunshine-cleaning-2009", "miss-pettigrew-lives-for-a-day-2008", "doubt-2008", "night-at-the-museum-2-2009", "julie-and-julia-2009", "moonlight-serenade-2009", "leap-year-2010", "the-muppets-2011", "on-the-road-2012", "the-master-2012", "trouble-with-the-curve-2012", "her-2013", "lullaby-2014", "big-eyes-2014", "nocturnal-animals-2016", "sharp-objects-serie", "hillbilly-elegy-2020", "the-woman-in-the-window-2021", "dear-evan-hansen-2021", "disenchanted-2022", "nightbitch-2024", "klara-and-the-sun-2026", "charlottes-web-serie", "cape-fear-serie"].forEach(id => {
+    const btn = document.getElementById('btn-volver-ficha-' + id);
+    if (btn) {
+        btn.addEventListener('click', () => {
+            const seccionFicha = document.getElementById('seccion-ficha-' + id);
+            const idOrigen = seccionFicha ? seccionFicha.dataset.origen : '';
+            const seccionOrigen = idOrigen ? document.getElementById(idOrigen) : null;
+            cambiarSeccion(seccionOrigen || document.getElementById('seccion-amy-adams'));
+        });
+    }
+});
+
 ["get-real-serie", "the-princess-diaries-2001", "the-other-side-of-heaven-2001", "nicholas-nickleby-2002", "the-cat-returns-2002", "ella-enchanted-2004", "the-princess-diaries-2-royal-engagement-2004", "hoodwinked-2005", "havoc-2005", "brokeback-mountain-2005", "the-devil-wears-prada-2006", "becoming-jane-2007", "get-smart-2008", "rachel-getting-married-2008", "passengers-2008", "bride-wars-2009", "the-simpsons-serie", "alice-in-wonderland-2010", "love-and-other-drugs-2010", "family-guy-serie", "rio-2011", "one-day-2011", "don-jon-2013", "song-one-2014", "rio-2-2014", "don-peyote-2014", "the-intern-2015", "alice-through-the-looking-glass-2016", "colossal-2016", "oceans-8-2018", "serenity-2019", "the-hustle-2019", "modern-love-serie", "dark-waters-2019", "the-witches-2020", "locked-down-2021", "wecrashed-serie", "armageddon-time-2022", "eileen-2023", "she-came-to-me-2023", "mothers-instinct-2024", "the-idea-of-you-2024", "mother-mary-2026", "the-devil-wears-prada-2-2026", "verity-2026"].forEach(id => {
     const btn = document.getElementById('btn-volver-ficha-' + id);
     if (btn) {
@@ -18683,6 +18766,487 @@ function inyectarReparto(seccionFichaId, elenco, director) {
 }
 
 const REPARTO_PELICULAS = {
+    "drop-dead-gorgeous-1999": {
+        director: "Michael Patrick Jann",
+        elenco: [
+            { actor: "Kirsten Dunst", personaje: "Amber Atkins" },
+            { actor: "Ellen Barkin", personaje: "Annette Atkins" },
+            { actor: "Denise Richards", personaje: "Becky Leeman" },
+            { actor: "Kirstie Alley", personaje: "Gladys Leeman" },
+            { actor: "Allison Janney", personaje: "Loretta" },
+            { actor: "Brittany Murphy", personaje: "Lisa Swenson" },
+            { actor: "Amy Adams", personaje: "Leslie Miller" }
+        ]
+    },
+    "psycho-beach-party-2000": {
+        director: "Robert Lee King",
+        elenco: [
+            { actor: "Lauren Ambrose", personaje: "Chicklet" },
+            { actor: "Thomas Gibson", personaje: "Kanaka" },
+            { actor: "Nicholas Brendon", personaje: "Starcat" },
+            { actor: "Matt Keeslar", personaje: "Lars" },
+            { actor: "Charles Busch", personaje: "Captain Monica Stark" },
+            { actor: "Amy Adams", personaje: "Marvel Ann" }
+        ]
+    },
+    "cruel-intentions-2-2001": {
+        director: "Roger Kumble",
+        elenco: [
+            { actor: "Robin Dunne", personaje: "Sebastian Valmont" },
+            { actor: "Sarah Thompson", personaje: "Danielle Sherman" },
+            { actor: "Keri Lynn Pratt", personaje: "Cherie Claymon" },
+            { actor: "Amy Adams", personaje: "Kathryn Merteuil" },
+            { actor: "Mimi Rogers", personaje: "Tiffany Merteuil" },
+            { actor: "Barry Flatman", personaje: "Headmaster Sherman" }
+        ]
+    },
+    "the-slaughter-rule-2003": {
+        director: "Alex Smith, Andrew J. Smith",
+        elenco: [
+            { actor: "Ryan Gosling", personaje: "Roy Chutney" },
+            { actor: "David Morse", personaje: "Gideon Ferguson" },
+            { actor: "Clea DuVall", personaje: "Skyla Sisco" },
+            { actor: "Amy Adams", personaje: "Doreen" },
+            { actor: "Kelly Lynch", personaje: "Evangeline Chutney" },
+            { actor: "Eddie Spears", personaje: "Tracy Two Dogs" }
+        ]
+    },
+    "pumpkin-2002": {
+        director: "Anthony Abrams, Adam Larson Broder",
+        elenco: [
+            { actor: "Christina Ricci", personaje: "Carolyn McDuffy" },
+            { actor: "Hank Harris", personaje: "Pumpkin Romanoff" },
+            { actor: "Brenda Blethyn", personaje: "Judy Romanoff" },
+            { actor: "Dominique Swain", personaje: "Jeanine Kryszinsky" },
+            { actor: "Marisa Coughlan", personaje: "Julie Thurber" },
+            { actor: "Amy Adams", personaje: "Alex" }
+        ]
+    },
+    "serving-sara-2002": {
+        director: "Reginald Hudlin",
+        elenco: [
+            { actor: "Matthew Perry", personaje: "Joe Tyler" },
+            { actor: "Elizabeth Hurley", personaje: "Sara Moore" },
+            { actor: "Vincent Pastore", personaje: "Tony" },
+            { actor: "Bruce Campbell", personaje: "Gordon Moore" },
+            { actor: "Cedric the Entertainer", personaje: "Ray Harris" },
+            { actor: "Amy Adams", personaje: "Kate" }
+        ]
+    },
+    "catch-me-if-you-can-2002": {
+        director: "Steven Spielberg",
+        elenco: [
+            { actor: "Leonardo DiCaprio", personaje: "Frank Abagnale Jr." },
+            { actor: "Tom Hanks", personaje: "Carl Hanratty" },
+            { actor: "Christopher Walken", personaje: "Frank Abagnale" },
+            { actor: "Martin Sheen", personaje: "Roger Strong" },
+            { actor: "Nathalie Baye", personaje: "Paula Abagnale" },
+            { actor: "Amy Adams", personaje: "Brenda Strong" }
+        ]
+    },
+    "king-of-the-hill-serie": {
+        director: "Greg Daniels, Mike Judge",
+        elenco: [
+            { actor: "Mike Judge", personaje: "Hank Hill" },
+            { actor: "Kathy Najimy", personaje: "Peggy Hill" },
+            { actor: "Pamela Adlon", personaje: "Bobby Hill" },
+            { actor: "Stephen Root", personaje: "Bill Dauterive" },
+            { actor: "Brittany Murphy", personaje: "Luanne Platter" },
+            { actor: "Amy Adams", personaje: "Misty / Merilynn / Sunshine (voces)" }
+        ]
+    },
+    "dr-vegas-serie": {
+        director: "Jack Orman, John Herzfeld",
+        elenco: [
+            { actor: "Rob Lowe", personaje: "Dr. Billy Grant" },
+            { actor: "Sarah Lancaster", personaje: "Veronica Harold" },
+            { actor: "Amy Adams", personaje: "Alice Doherty" },
+            { actor: "Randy Jackson", personaje: "Desmond" },
+            { actor: "Kristin Bauer", personaje: "Portia" }
+        ]
+    },
+    "the-last-run-2004": {
+        director: "Jonathan Segal",
+        elenco: [
+            { actor: "Fred Savage", personaje: "Steven Goodson" },
+            { actor: "Amy Adams", personaje: "Alexis" },
+            { actor: "Erinn Bartlett", personaje: "Amelia" },
+            { actor: "Angela Sarafyan", personaje: "Lauren" },
+            { actor: "Steven Pasquale", personaje: "Jack Manning" },
+            { actor: "Andrea Bogart", personaje: "Chloe" }
+        ]
+    },
+    "the-office-serie": {
+        director: "Greg Daniels",
+        elenco: [
+            { actor: "Steve Carell", personaje: "Michael Scott" },
+            { actor: "Rainn Wilson", personaje: "Dwight Schrute" },
+            { actor: "John Krasinski", personaje: "Jim Halpert" },
+            { actor: "Jenna Fischer", personaje: "Pam Beesly" },
+            { actor: "Angela Kinsey", personaje: "Angela Martin" },
+            { actor: "Amy Adams", personaje: "Katy" }
+        ]
+    },
+    "the-wedding-date-2005": {
+        director: "Clare Kilner",
+        elenco: [
+            { actor: "Debra Messing", personaje: "Kat Ellis" },
+            { actor: "Dermot Mulroney", personaje: "Nick Mercer" },
+            { actor: "Amy Adams", personaje: "Amy Ellis" },
+            { actor: "Jack Davenport", personaje: "Edward Fletcher-Wooten" },
+            { actor: "Holland Taylor", personaje: "Bunny" },
+            { actor: "Sarah Parish", personaje: "TJ" }
+        ]
+    },
+    "standing-still-2005": {
+        director: "Matthew Cole Weiss",
+        elenco: [
+            { actor: "Amy Adams", personaje: "Elise" },
+            { actor: "Jon Abrahams", personaje: "Pockets" },
+            { actor: "Adam Garcia", personaje: "Michael" },
+            { actor: "Mena Suvari", personaje: "Lana" },
+            { actor: "Aaron Stanford", personaje: "Rich" },
+            { actor: "Ethan Embry", personaje: "Donovan" }
+        ]
+    },
+    "junebug-2005": {
+        director: "Phil Morrison",
+        elenco: [
+            { actor: "Amy Adams", personaje: "Ashley" },
+            { actor: "Embeth Davidtz", personaje: "Madeleine" },
+            { actor: "Alessandro Nivola", personaje: "George" },
+            { actor: "Ben McKenzie", personaje: "Johnny" },
+            { actor: "Celia Weston", personaje: "Peg" },
+            { actor: "Scott Wilson", personaje: "Eugene" }
+        ]
+    },
+    "talladega-nights-2006": {
+        director: "Adam McKay",
+        elenco: [
+            { actor: "Will Ferrell", personaje: "Ricky Bobby" },
+            { actor: "John C. Reilly", personaje: "Cal Naughton Jr." },
+            { actor: "Sacha Baron Cohen", personaje: "Jean Girard" },
+            { actor: "Gary Cole", personaje: "Reese Bobby" },
+            { actor: "Leslie Bibb", personaje: "Carley Bobby" },
+            { actor: "Amy Adams", personaje: "Susan" }
+        ]
+    },
+    "tenacious-d-2006": {
+        director: "Liam Lynch",
+        elenco: [
+            { actor: "Jack Black", personaje: "JB" },
+            { actor: "Kyle Gass", personaje: "KG" },
+            { actor: "JR Reed", personaje: "Lee" },
+            { actor: "Ronnie James Dio", personaje: "Dio" },
+            { actor: "Ned Bellamy", personaje: "Security Guard" },
+            { actor: "Amy Adams", personaje: "Gorgeous Woman" }
+        ]
+    },
+    "the-ex-2007": {
+        director: "Jesse Peretz",
+        elenco: [
+            { actor: "Zach Braff", personaje: "Tom Reilly" },
+            { actor: "Amanda Peet", personaje: "Sofia Kowalski" },
+            { actor: "Jason Bateman", personaje: "Chip Sanders" },
+            { actor: "Charles Grodin", personaje: "Bob Kowalski" },
+            { actor: "Mia Farrow", personaje: "Amelia Kowalski" },
+            { actor: "Amy Adams", personaje: "Abby March" }
+        ]
+    },
+    "underdog-2007": {
+        director: "Frederik Du Chau",
+        elenco: [
+            { actor: "Jason Lee", personaje: "Underdog (voz)" },
+            { actor: "Peter Dinklage", personaje: "Dr. Simon Barsinister" },
+            { actor: "Jim Belushi", personaje: "Dan Unger" },
+            { actor: "Patrick Warburton", personaje: "Cad" },
+            { actor: "Alex Neuberger", personaje: "Jack Unger" },
+            { actor: "Amy Adams", personaje: "Polly Purebred (voz)" }
+        ]
+    },
+    "enchanted-2007": {
+        director: "Kevin Lima",
+        elenco: [
+            { actor: "Amy Adams", personaje: "Giselle" },
+            { actor: "Patrick Dempsey", personaje: "Robert Philip" },
+            { actor: "James Marsden", personaje: "Prince Edward" },
+            { actor: "Susan Sarandon", personaje: "Queen Narissa" },
+            { actor: "Timothy Spall", personaje: "Nathaniel" },
+            { actor: "Idina Menzel", personaje: "Nancy Tremaine" }
+        ]
+    },
+    "charlie-wilsons-war-2007": {
+        director: "Mike Nichols",
+        elenco: [
+            { actor: "Tom Hanks", personaje: "Charlie Wilson" },
+            { actor: "Julia Roberts", personaje: "Joanne Herring" },
+            { actor: "Philip Seymour Hoffman", personaje: "Gust Avrakotos" },
+            { actor: "Amy Adams", personaje: "Bonnie Bach" },
+            { actor: "Emily Blunt", personaje: "Jane Liddle" },
+            { actor: "Om Puri", personaje: "President Zia" }
+        ]
+    },
+    "sunshine-cleaning-2009": {
+        director: "Christine Jeffs",
+        elenco: [
+            { actor: "Amy Adams", personaje: "Rose Lorkowski" },
+            { actor: "Emily Blunt", personaje: "Norah Lorkowski" },
+            { actor: "Alan Arkin", personaje: "Joe Lorkowski" },
+            { actor: "Steve Zahn", personaje: "Mac" },
+            { actor: "Clifton Collins Jr.", personaje: "Winston" },
+            { actor: "Jason Spevack", personaje: "Oscar Lorkowski" }
+        ]
+    },
+    "miss-pettigrew-lives-for-a-day-2008": {
+        director: "Bharat Nalluri",
+        elenco: [
+            { actor: "Frances McDormand", personaje: "Guinevere Pettigrew" },
+            { actor: "Amy Adams", personaje: "Delysia LaFosse" },
+            { actor: "Lee Pace", personaje: "Michael Pardew" },
+            { actor: "Ciarán Hinds", personaje: "Joe Blomfield" },
+            { actor: "Shirley Henderson", personaje: "Edythe Dubarry" },
+            { actor: "Mark Strong", personaje: "Nick Caldarelli" }
+        ]
+    },
+    "doubt-2008": {
+        director: "John Patrick Shanley",
+        elenco: [
+            { actor: "Meryl Streep", personaje: "Sister Aloysius" },
+            { actor: "Philip Seymour Hoffman", personaje: "Father Flynn" },
+            { actor: "Amy Adams", personaje: "Sister James" },
+            { actor: "Viola Davis", personaje: "Mrs. Miller" },
+            { actor: "Alice Drummond", personaje: "Sister Veronica" },
+            { actor: "Audrie Neenan", personaje: "Sister Raymond" }
+        ]
+    },
+    "night-at-the-museum-2-2009": {
+        director: "Shawn Levy",
+        elenco: [
+            { actor: "Ben Stiller", personaje: "Larry Daley" },
+            { actor: "Amy Adams", personaje: "Amelia Earhart" },
+            { actor: "Owen Wilson", personaje: "Jedediah" },
+            { actor: "Hank Azaria", personaje: "Kahmunrah" },
+            { actor: "Robin Williams", personaje: "Theodore Roosevelt" },
+            { actor: "Ricky Gervais", personaje: "Dr. McPhee" }
+        ]
+    },
+    "julie-and-julia-2009": {
+        director: "Nora Ephron",
+        elenco: [
+            { actor: "Meryl Streep", personaje: "Julia Child" },
+            { actor: "Amy Adams", personaje: "Julie Powell" },
+            { actor: "Stanley Tucci", personaje: "Paul Child" },
+            { actor: "Chris Messina", personaje: "Eric Powell" },
+            { actor: "Linda Emond", personaje: "Simone Beck" },
+            { actor: "Jane Lynch", personaje: "Dorothy McWilliams" }
+        ]
+    },
+    "moonlight-serenade-2009": {
+        director: "Giancarlo Tallarico",
+        elenco: [
+            { actor: "Amy Adams", personaje: "Chloe" },
+            { actor: "Alec Newman", personaje: "Nate Holden" },
+            { actor: "Scott G. Anderson", personaje: "Vince" },
+            { actor: "Moon Bloodgood", personaje: "Marie Devrenier" },
+            { actor: "Harriet Sansom Harris", personaje: "Angelica Webster" },
+            { actor: "JB Blanc", personaje: "Paul Holtzman" }
+        ]
+    },
+    "leap-year-2010": {
+        director: "Anand Tucker",
+        elenco: [
+            { actor: "Amy Adams", personaje: "Anna Brady" },
+            { actor: "Matthew Goode", personaje: "Declan" },
+            { actor: "Adam Scott", personaje: "Jeremy" },
+            { actor: "John Lithgow", personaje: "Jack Brady" }
+        ]
+    },
+    "the-muppets-2011": {
+        director: "James Bobin",
+        elenco: [
+            { actor: "Jason Segel", personaje: "Gary" },
+            { actor: "Amy Adams", personaje: "Mary" },
+            { actor: "Chris Cooper", personaje: "Tex Richman" },
+            { actor: "Rashida Jones", personaje: "Ejecutiva de TV" },
+            { actor: "Steve Whitmire", personaje: "Kermit (voz)" },
+            { actor: "Peter Linz", personaje: "Walter (voz)" }
+        ]
+    },
+    "on-the-road-2012": {
+        director: "Walter Salles",
+        elenco: [
+            { actor: "Garrett Hedlund", personaje: "Dean Moriarty" },
+            { actor: "Sam Riley", personaje: "Sal Paradise" },
+            { actor: "Kristen Stewart", personaje: "Marylou" },
+            { actor: "Amy Adams", personaje: "Jane" },
+            { actor: "Tom Sturridge", personaje: "Carlo Marx" },
+            { actor: "Kirsten Dunst", personaje: "Camille" }
+        ]
+    },
+    "the-master-2012": {
+        director: "Paul Thomas Anderson",
+        elenco: [
+            { actor: "Joaquin Phoenix", personaje: "Freddie Quell" },
+            { actor: "Philip Seymour Hoffman", personaje: "Lancaster Dodd" },
+            { actor: "Amy Adams", personaje: "Peggy Dodd" },
+            { actor: "Laura Dern", personaje: "Helen Sullivan" },
+            { actor: "Jesse Plemons", personaje: "Val Dodd" },
+            { actor: "Rami Malek", personaje: "Clark" }
+        ]
+    },
+    "trouble-with-the-curve-2012": {
+        director: "Robert Lorenz",
+        elenco: [
+            { actor: "Clint Eastwood", personaje: "Gus Lobel" },
+            { actor: "Amy Adams", personaje: "Mickey Lobel" },
+            { actor: "Justin Timberlake", personaje: "Johnny Flanagan" },
+            { actor: "John Goodman", personaje: "Pete Klein" },
+            { actor: "Matthew Lillard", personaje: "Phillip Sanderson" },
+            { actor: "Robert Patrick", personaje: "Vince" }
+        ]
+    },
+    "her-2013": {
+        director: "Spike Jonze",
+        elenco: [
+            { actor: "Joaquin Phoenix", personaje: "Theodore" },
+            { actor: "Scarlett Johansson", personaje: "Samantha (voz)" },
+            { actor: "Amy Adams", personaje: "Amy" },
+            { actor: "Rooney Mara", personaje: "Catherine" },
+            { actor: "Chris Pratt", personaje: "Paul" }
+        ]
+    },
+    "lullaby-2014": {
+        director: "Andrew Levitas",
+        elenco: [
+            { actor: "Garrett Hedlund", personaje: "Jonathan" },
+            { actor: "Richard Jenkins", personaje: "Robert" },
+            { actor: "Anne Archer", personaje: "Rachel" },
+            { actor: "Jessica Brown Findlay", personaje: "Karen" },
+            { actor: "Amy Adams", personaje: "Emily" },
+            { actor: "Jennifer Hudson", personaje: "Nurse Carrie" }
+        ]
+    },
+    "big-eyes-2014": {
+        director: "Tim Burton",
+        elenco: [
+            { actor: "Amy Adams", personaje: "Margaret Keane" },
+            { actor: "Christoph Waltz", personaje: "Walter Keane" },
+            { actor: "Danny Huston", personaje: "Dick Nolan" },
+            { actor: "Krysten Ritter", personaje: "Dee-Ann" },
+            { actor: "Jason Schwartzman", personaje: "Ruben" },
+            { actor: "Terence Stamp", personaje: "John Canaday" }
+        ]
+    },
+    "nocturnal-animals-2016": {
+        director: "Tom Ford",
+        elenco: [
+            { actor: "Amy Adams", personaje: "Susan Morrow" },
+            { actor: "Jake Gyllenhaal", personaje: "Tony Hastings / Edward" },
+            { actor: "Michael Shannon", personaje: "Bobby Andes" },
+            { actor: "Aaron Taylor-Johnson", personaje: "Ray Marcus" },
+            { actor: "Isla Fisher", personaje: "Laura Hastings" },
+            { actor: "Armie Hammer", personaje: "Hutton Morrow" }
+        ]
+    },
+    "sharp-objects-serie": {
+        director: "Marti Noxon",
+        elenco: [
+            { actor: "Amy Adams", personaje: "Camille Preaker" },
+            { actor: "Patricia Clarkson", personaje: "Adora Crellin" },
+            { actor: "Eliza Scanlen", personaje: "Amma Crellin" },
+            { actor: "Chris Messina", personaje: "Richard Willis" },
+            { actor: "Matt Craven", personaje: "Bill Vickery" },
+            { actor: "Henry Czerny", personaje: "Alan Crellin" }
+        ]
+    },
+    "hillbilly-elegy-2020": {
+        director: "Ron Howard",
+        elenco: [
+            { actor: "Amy Adams", personaje: "Bev" },
+            { actor: "Glenn Close", personaje: "Mamaw" },
+            { actor: "Gabriel Basso", personaje: "J.D. Vance" },
+            { actor: "Haley Bennett", personaje: "Lindsay" },
+            { actor: "Freida Pinto", personaje: "Usha" },
+            { actor: "Owen Asztalos", personaje: "J.D. joven" }
+        ]
+    },
+    "the-woman-in-the-window-2021": {
+        director: "Joe Wright",
+        elenco: [
+            { actor: "Amy Adams", personaje: "Anna Fox" },
+            { actor: "Gary Oldman", personaje: "Alistair Russell" },
+            { actor: "Anthony Mackie", personaje: "Ed Fox" },
+            { actor: "Fred Hechinger", personaje: "Ethan Russell" },
+            { actor: "Wyatt Russell", personaje: "David" },
+            { actor: "Julianne Moore", personaje: "Jane Russell" }
+        ]
+    },
+    "dear-evan-hansen-2021": {
+        director: "Stephen Chbosky",
+        elenco: [
+            { actor: "Ben Platt", personaje: "Evan Hansen" },
+            { actor: "Julianne Moore", personaje: "Heidi Hansen" },
+            { actor: "Kaitlyn Dever", personaje: "Zoe Murphy" },
+            { actor: "Amy Adams", personaje: "Cynthia Murphy" },
+            { actor: "Amandla Stenberg", personaje: "Alana Beck" },
+            { actor: "Danny Pino", personaje: "Larry Mora" }
+        ]
+    },
+    "disenchanted-2022": {
+        director: "Adam Shankman",
+        elenco: [
+            { actor: "Amy Adams", personaje: "Giselle" },
+            { actor: "Patrick Dempsey", personaje: "Robert Philip" },
+            { actor: "James Marsden", personaje: "Prince Edward" },
+            { actor: "Maya Rudolph", personaje: "Malvina Monroe" },
+            { actor: "Gabriella Baldacchino", personaje: "Morgan" },
+            { actor: "Idina Menzel", personaje: "Nancy Tremaine" }
+        ]
+    },
+    "nightbitch-2024": {
+        director: "Marielle Heller",
+        elenco: [
+            { actor: "Amy Adams", personaje: "Madre" },
+            { actor: "Scoot McNairy", personaje: "Esposo" },
+            { actor: "Arleigh Snowden", personaje: "Hijo" },
+            { actor: "Emmett Snowden", personaje: "Hijo" },
+            { actor: "Jessica Harper", personaje: "Norma" },
+            { actor: "Zoë Chao", personaje: "Jen" }
+        ]
+    },
+    "klara-and-the-sun-2026": {
+        director: "Taika Waititi",
+        elenco: [
+            { actor: "Jenna Ortega", personaje: "Klara" },
+            { actor: "Amy Adams", personaje: "Chrissy" },
+            { actor: "Mia Tharia", personaje: "Josie" },
+            { actor: "Aran Murphy", personaje: "Rick" },
+            { actor: "Natasha Lyonne", personaje: "Store Manager" },
+            { actor: "Steve Buscemi", personaje: "Capaldi" }
+        ]
+    },
+    "charlottes-web-serie": {
+        director: "Luke Matheny",
+        elenco: [
+            { actor: "Amy Adams", personaje: "Charlotte (voz)" },
+            { actor: "Griffin Robert Faulkner", personaje: "Wilbur (voz)" },
+            { actor: "Natalie Chan", personaje: "Fern Arable (voz)" },
+            { actor: "Cynthia Erivo", personaje: "Goose (voz)" },
+            { actor: "Randall Park", personaje: "Templeton (voz)" },
+            { actor: "Keith David", personaje: "Old Sheep (voz)" }
+        ]
+    },
+    "cape-fear-serie": {
+        director: "Nick Antosca",
+        elenco: [
+            { actor: "Amy Adams", personaje: "Anna Bowden" },
+            { actor: "Javier Bardem", personaje: "Max Cady" },
+            { actor: "Patrick Wilson", personaje: "Tom Bowden" },
+            { actor: "Joe Anders", personaje: "Zack Bowden" },
+            { actor: "Lily Collias", personaje: "Natalie Bowden" },
+            { actor: "CCH Pounder", personaje: "Noa Toussaint" }
+        ]
+    },
     "get-real-serie": {
         director: "Clyde Phillips",
         elenco: [
@@ -31305,6 +31869,16 @@ botonesFiltroAffleck.forEach(boton => {
     });
 });
 inicializarFiltroTipoActor('seccion-ben-affleck', 'btn-filtro-affleck');
+
+const botonesFiltroAmyAdams = document.querySelectorAll('.btn-filtro-amyadams');
+botonesFiltroAmyAdams.forEach(boton => {
+    boton.addEventListener('click', function() {
+        botonesFiltroAmyAdams.forEach(b => b.classList.remove('activo'));
+        this.classList.add('activo');
+        aplicarFiltroTipoYDecadaActor('seccion-amy-adams', 'btn-filtro-amyadams');
+    });
+});
+inicializarFiltroTipoActor('seccion-amy-adams', 'btn-filtro-amyadams');
 
 const botonesFiltroHathaway = document.querySelectorAll('.btn-filtro-hathaway');
 botonesFiltroHathaway.forEach(boton => {
