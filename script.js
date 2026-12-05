@@ -16282,7 +16282,10 @@ function convertirEnMenuFiltros(seccionId, gridIds) {
     // Cerrar el panel al elegir un filtro de personaje/era (no cambia
     // nada de su comportamiento, solo colapsa el menú por prolijidad).
     filtrosOriginales.querySelectorAll('button').forEach(boton => {
-        boton.addEventListener('click', () => wrapper.classList.remove('abierto'));
+        boton.addEventListener('click', () => {
+            if (boton.hasAttribute('data-no-cerrar')) return;
+            wrapper.classList.remove('abierto');
+        });
     });
 }
 
@@ -16307,6 +16310,8 @@ const SECCIONES_COMICS_CON_MENU_FILTROS = {
     "camino-villano-elseworlds": ["grilla-camino-villano-elseworlds"],
     "elseworlds-otros-dc": ["grilla-elseworlds-otros-dc"],
     "renacimiento-dc": ["grilla-renacimiento-dc"],
+    "dawn-of-dc": ["grilla-dawn-of-dc"],
+    "infinite-frontier-dc": ["grilla-infinite-frontier-dc"],
     "pre-crisis-dc": ["grilla-pre-crisis-dc"],
     "nuevos-52-orden-lectura": ["grilla-nuevos-52-orden-lectura"],
     "green-lantern-hal-jordan": ["grilla-green-lantern-hal-jordan"],
@@ -38182,48 +38187,88 @@ botonesFiltroPreCrisis.forEach(boton => {
 });
 
 // ==========================================
-// FILTROS "DAWN-OF-DC" (DC ARGENTINA) — por personaje
+// FILTRO "HÉROE / VILLANO / ANTIHÉROE" + lista de personajes
+// (Dawn of DC e Infinite Frontier). Usa las etiquetas data-subtipo.
 // ==========================================
-const botonesFiltro_btn_filtro_dawn = document.querySelectorAll('.btn-filtro-dawn');
-botonesFiltro_btn_filtro_dawn.forEach(boton => {
-    boton.addEventListener('click', function() {
-        botonesFiltro_btn_filtro_dawn.forEach(b => b.classList.remove('activo'));
-        this.classList.add('activo');
-        const tipoElegido = this.getAttribute('data-tipo');
-        const tarjetas = document.querySelectorAll('#seccion-dawn-of-dc .tarjeta-media');
+const GRUPOS_TIPO_PERSONAJE = {
+    heroes: { titulo: "Héroes", personajes: [
+        ["batman", "Batman"], ["superman", "Superman"], ["wonder-woman", "Wonder Woman"], ["dick-grayson", "Dick Grayson"],
+        ["robin", "Robin"], ["titans", "Titanes"], ["liga", "Liga de la Justicia"], ["superhijos", "Superhijos"],
+        ["flash-barry-allen", "Flash (Barry Allen)"], ["flash-wally-west", "Flash (Wally West)"], ["green-arrow", "Green Arrow"], ["supergirl", "Supergirl"] ] },
+    villanos: { titulo: "Villanos", personajes: [
+        ["joker", "Joker"], ["ras-al-ghul", "Ra's al Ghul"], ["two-face", "Dos Caras"], ["amanda-waller", "Amanda Waller"],
+        ["bane", "Bane"], ["scarecrow", "Espantapájaros"], ["mr-freeze", "Mr. Freeze"], ["blockbuster", "Blockbuster"],
+        ["brainiac", "Brainiac"], ["lex-luthor", "Lex Luthor"], ["darkseid", "Darkseid"], ["doomsday", "Doomsday"] ] },
+    antiheroes: { titulo: "Antihéroes", personajes: [
+        ["deathstroke", "Deathstroke"], ["human-target", "Human Target"] ] }
+};
 
-        tarjetas.forEach(tarjeta => {
-            if (tipoElegido === 'todos') {
-                tarjeta.style.display = 'flex';
-                return;
+function inicializarFiltroTipoPersonaje(seccionId) {
+    const seccion = document.getElementById('seccion-' + seccionId);
+    if (!seccion) return;
+    const caja = seccion.querySelector('[data-filtro-tipo-personaje]');
+    if (!caja) return;
+    const lista = caja.querySelector('.filtro-tp-lista');
+    const botonesGrupo = caja.querySelectorAll('button[data-grupo]');
+    let grupoActual = 'todos';
+    let personajeActual = null;
+
+    const etiquetasDe = t => (t.getAttribute('data-subtipo') || '').split(',');
+    const aplicar = () => {
+        seccion.querySelectorAll('.tarjeta-media').forEach(t => {
+            const et = etiquetasDe(t);
+            let visible = true;
+            if (personajeActual) visible = et.includes(personajeActual);
+            else if (grupoActual !== 'todos') visible = GRUPOS_TIPO_PERSONAJE[grupoActual].personajes.some(p => et.includes(p[0]));
+            t.style.display = visible ? 'flex' : 'none';
+        });
+    };
+    const cuantas = tag => Array.from(seccion.querySelectorAll('.tarjeta-media')).filter(t => etiquetasDe(t).includes(tag)).length;
+    const armarLista = () => {
+        lista.innerHTML = '';
+        const grupo = GRUPOS_TIPO_PERSONAJE[grupoActual];
+        const crear = (texto, tag, activo) => {
+            const b = document.createElement('button');
+            b.className = 'btn-filtro-tp-pers' + (activo ? ' activo' : '');
+            b.type = 'button';
+            b.textContent = texto;
+            b.addEventListener('click', e => {
+                e.stopPropagation();
+                personajeActual = tag;
+                lista.querySelectorAll('button').forEach(x => x.classList.remove('activo'));
+                b.classList.add('activo');
+                aplicar();
+                const wrapper = caja.closest('.filtros-menu-wrapper');
+                if (wrapper && tag) wrapper.classList.remove('abierto');
+            });
+            return b;
+        };
+        lista.appendChild(crear('Todos los ' + grupo.titulo.toLowerCase(), null, true));
+        grupo.personajes.forEach(([tag, nombre]) => {
+            const n = cuantas(tag);
+            if (n > 0) lista.appendChild(crear(nombre + ' (' + n + ')', tag, false));
+        });
+    };
+
+    botonesGrupo.forEach(boton => {
+        boton.addEventListener('click', () => {
+            botonesGrupo.forEach(b => b.classList.remove('activo'));
+            boton.classList.add('activo');
+            grupoActual = boton.getAttribute('data-grupo');
+            personajeActual = null;
+            if (grupoActual === 'todos') {
+                lista.style.display = 'none';
+                lista.innerHTML = '';
+            } else {
+                armarLista();
+                lista.style.display = 'flex';
             }
-            const etiquetas = (tarjeta.getAttribute('data-subtipo') || '').split(',');
-            tarjeta.style.display = etiquetas.includes(tipoElegido) ? 'flex' : 'none';
+            aplicar();
         });
     });
-});
-
-// ==========================================
-// FILTROS "INFINITE-FRONTIER-DC" (DC ARGENTINA) — por personaje
-// ==========================================
-const botonesFiltro_btn_filtro_infinite = document.querySelectorAll('.btn-filtro-infinite');
-botonesFiltro_btn_filtro_infinite.forEach(boton => {
-    boton.addEventListener('click', function() {
-        botonesFiltro_btn_filtro_infinite.forEach(b => b.classList.remove('activo'));
-        this.classList.add('activo');
-        const tipoElegido = this.getAttribute('data-tipo');
-        const tarjetas = document.querySelectorAll('#seccion-infinite-frontier-dc .tarjeta-media');
-
-        tarjetas.forEach(tarjeta => {
-            if (tipoElegido === 'todos') {
-                tarjeta.style.display = 'flex';
-                return;
-            }
-            const etiquetas = (tarjeta.getAttribute('data-subtipo') || '').split(',');
-            tarjeta.style.display = etiquetas.includes(tipoElegido) ? 'flex' : 'none';
-        });
-    });
-});
+}
+inicializarFiltroTipoPersonaje('dawn-of-dc');
+inicializarFiltroTipoPersonaje('infinite-frontier-dc');
 
 // ==========================================
 // FILTROS "RENACIMIENTO" (DC ARGENTINA) — por personaje
