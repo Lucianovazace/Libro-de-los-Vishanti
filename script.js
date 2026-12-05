@@ -1286,7 +1286,7 @@ const listaMedia = [
     { titulo: "Schindler's List", categoria: "steven-spielberg", subtipo: "1990", tipo: "Película", poster: "https://image.tmdb.org/t/p/original/sF1U4EUQS8YHUYjNl3pMGNIQyr0.jpg" },
     { titulo: "The Lost World: Jurassic Park", categoria: "steven-spielberg", subtipo: "1990", tipo: "Película", poster: "https://image.tmdb.org/t/p/original/5zmAU31EaoIyKXKE9FJrijY2rSj.jpg" },
     { titulo: "Amistad", categoria: "steven-spielberg", subtipo: "1990", tipo: "Película", poster: "https://m.media-amazon.com/images/M/MV5BNTE4MzJiNmYtNjI5Ny00Y2M0LTg3MzMtMTE4ZDI2MjY5MzRmXkEyXkFqcGc@._V1_.jpg" },
-    { titulo: "Saving Private Ryan", categoria: "steven-spielberg", subtipo: "1990", tipo: "Película", poster: "https://image.tmdb.org/t/p/original/uqx37cS8cpHg8U35f9U5IBlrCV3.jpg" },
+    { titulo: "Saving Private Ryan", categoria: "steven-spielberg", subtipo: "1990", tipo: "Película", fichaTecnicaId: "saving-private-ryan-1998", poster: "https://image.tmdb.org/t/p/original/uqx37cS8cpHg8U35f9U5IBlrCV3.jpg" },
     { titulo: "Indiana Jones y Los Cazadores del Arca Perdida", categoria: "steven-spielberg", subtipo: "1980", tipo: "Película", fichaTecnicaId: "raiders-of-the-lost-ark-1981", poster: "https://www.vintagemovieposters.co.uk/wp-content/uploads/2020/05/IMG_5479-scaled.jpeg" },
     { titulo: "E.T. the Extra-Terrestrial", categoria: "steven-spielberg", subtipo: "1980", tipo: "Película", poster: "https://image.tmdb.org/t/p/original/uzMlN4rtkNewJ5UDNut8yhUxNxa.jpg" },
     { titulo: "Twilight Zone: The Movie", categoria: "steven-spielberg", subtipo: "1980", tipo: "Película", poster: "https://image.tmdb.org/t/p/original/g8tVnghPYgDniKlznJeAtkzqft5.jpg" },
@@ -1303,7 +1303,7 @@ const listaMedia = [
     { titulo: "The Irishman", categoria: "martin-scorsese", subtipo: "2010", tipo: "Película", poster: "https://cdng.europosters.eu/pod_public/750/322410.jpg" },
     { titulo: "Gangs of New York", categoria: "martin-scorsese", subtipo: "2000", tipo: "Película", poster: "https://m.media-amazon.com/images/M/MV5BMTQ0MDA0MTUtYzkzMi00NDY3LThhZDEtNGM4MWUwYzMyZDk5XkEyXkFqcGc@.V1.jpg" },
     { titulo: "The Aviator", categoria: "martin-scorsese", subtipo: "2000", tipo: "Película", poster: "https://m.media-amazon.com/images/M/MV5BNTE4ZmE3NjYtMzdiOS00NDNjLWFlNmUtZGRiMGUxOTZjNDE5XkEyXkFqcGc@.V1_FMjpg_UX1000.jpg" },
-    { titulo: "The Departed", categoria: "martin-scorsese", subtipo: "2000", tipo: "Película", poster: "https://image.tmdb.org/t/p/original/f1JUHBq8JoXBz2NVNWeUpL2eVZs.jpg" },
+    { titulo: "The Departed", categoria: "martin-scorsese", subtipo: "2000", tipo: "Película", fichaTecnicaId: "the-departed-2006", poster: "https://image.tmdb.org/t/p/original/f1JUHBq8JoXBz2NVNWeUpL2eVZs.jpg" },
     { titulo: "Goodfellas", categoria: "martin-scorsese", subtipo: "1990", tipo: "Película", poster: "https://www.movieposters.com/cdn/shop/files/Goodfellas.mpw.116119.jpg?v=1762964954&width=1680" },
     { titulo: "Cape Fear", categoria: "martin-scorsese", subtipo: "1990", tipo: "Película", poster: "https://cdn.posteritati.com/posters/000/000/042/020/cape-fear-md-web.jpg" },
     { titulo: "The Age of Innocence", categoria: "martin-scorsese", subtipo: "1990", tipo: "Película", poster: "https://m.media-amazon.com/images/M/MV5BMzFkYjQzZjUtY2NjNi00ZDFkLWI4M2MtN2RjODQ0NDJkMWM0XkEyXkFqcGc@._V1_.jpg" },
@@ -1393,13 +1393,13 @@ const listaMedia = [
     { titulo: "Erin Brockovich", categoria: "julia-roberts", subtipo: "2000", tipo: "Película", poster: "https://cdng.europosters.eu/pod_public/1300/263062.jpg" },
     { titulo: "The Mexican", categoria: "julia-roberts", subtipo: "2000", tipo: "Película", poster: "https://image.tmdb.org/t/p/original/5GqF6rVjUW6CVTuj7w1A2JE49AF.jpg" },
     { titulo: "America's Sweethearts", categoria: "julia-roberts", subtipo: "2000", tipo: "Película", poster: "https://image.tmdb.org/t/p/original/4TQOYs8rCWi44O1tNbIQiRqHQkA.jpg" },
-    { titulo: "Ocean's Eleven", categoria: "julia-roberts", subtipo: "2000", tipo: "Película", poster: "https://image.tmdb.org/t/p/original/f4fnyMu4VkQ8gOgYOKF1xzugDXJ.jpg" },
+    { titulo: "Ocean's Eleven", categoria: "julia-roberts", subtipo: "2000", tipo: "Película", fichaTecnicaId: "oceans-eleven-2001", poster: "https://image.tmdb.org/t/p/original/f4fnyMu4VkQ8gOgYOKF1xzugDXJ.jpg" },
     { titulo: "Grand Champion", categoria: "julia-roberts", subtipo: "2000", tipo: "Película", poster: "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ_RfBa9IbezLhepwCPrBWAdB46soBgGIoJUI7giXI-zhzEMzJl_eGtOl_a&s=10" },
     { titulo: "Full Frontal", categoria: "julia-roberts", subtipo: "2000", tipo: "Película", poster: "https://m.media-amazon.com/images/I/71WWzUZb68L._AC_UF894,1000_QL80_.jpg" },
-    { titulo: "Confessions of a Dangerous Mind", categoria: "julia-roberts", subtipo: "2000", tipo: "Película", poster: "https://m.media-amazon.com/images/M/MV5BZjI1NDZhNDgtNjgyNS00YzJjLWJjNzctZjk3ZmZlMWNlYWI2XkEyXkFqcGc@._V1_.jpg" },
+    { titulo: "Confessions of a Dangerous Mind", categoria: "julia-roberts", subtipo: "2000", tipo: "Película", fichaTecnicaId: "confessions-of-a-dangerous-mind-2002", poster: "https://m.media-amazon.com/images/M/MV5BZjI1NDZhNDgtNjgyNS00YzJjLWJjNzctZjk3ZmZlMWNlYWI2XkEyXkFqcGc@._V1_.jpg" },
     { titulo: "Mona Lisa Smile", categoria: "julia-roberts", subtipo: "2000", tipo: "Película", poster: "https://image.tmdb.org/t/p/original/l1sMSItYV2Wa6v9BH5zQyp2QvqB.jpg" },
     { titulo: "Closer", categoria: "julia-roberts", subtipo: "2000", tipo: "Película", poster: "https://m.media-amazon.com/images/I/51qYQTmJaQL._AC_UF894,1000_QL80_.jpg" },
-    { titulo: "Ocean's Twelve", categoria: "julia-roberts", subtipo: "2000", tipo: "Película", poster: "https://image.tmdb.org/t/p/original/Ad55M8newGWemFWCsMAkxO3fDwl.jpg" },
+    { titulo: "Ocean's Twelve", categoria: "julia-roberts", subtipo: "2000", tipo: "Película", fichaTecnicaId: "oceans-twelve-2004", poster: "https://image.tmdb.org/t/p/original/Ad55M8newGWemFWCsMAkxO3fDwl.jpg" },
     { titulo: "The Ant Bully", categoria: "julia-roberts", subtipo: "2000", tipo: "Película", poster: "https://image.tmdb.org/t/p/original/oFuqX0inTvbA1XAFv2x3CQnI65m.jpg" },
     { titulo: "Charlotte's Web", categoria: "julia-roberts", subtipo: "2000", tipo: "Película", poster: "https://image.tmdb.org/t/p/original/fU0IR5HF8KxQbZijuWKPTrY81Qv.jpg" },
     { titulo: "Charlie Wilson's War", categoria: "julia-roberts", subtipo: "2000", tipo: "Película", poster: "https://image.tmdb.org/t/p/original/6RdSGBUbidvHu0pNWob7O6BFib.jpg" },
@@ -1422,7 +1422,7 @@ const listaMedia = [
     { titulo: "Notting Hill", categoria: "julia-roberts", subtipo: "1990", tipo: "Película", poster: "https://image.tmdb.org/t/p/original/z9pPrJjpiVNvfE5Yke9aoq2PjJD.jpg" },
     { titulo: "Runaway Bride", categoria: "julia-roberts", subtipo: "1990", tipo: "Película", poster: "https://image.tmdb.org/t/p/original/vBiYIvd4GxZO00iqkZzR4v82Jw3.jpg" },
     { titulo: "Satisfaction", categoria: "julia-roberts", subtipo: "1980", tipo: "Película", poster: "https://m.media-amazon.com/images/I/51QTEFW2MsL.jpg" },
-    { titulo: "Mystic Pizza", categoria: "julia-roberts", subtipo: "1980", tipo: "Película", poster: "https://i.pinimg.com/736x/86/61/37/866137de9c109ea855d2fa80afd59180.jpg" },
+    { titulo: "Mystic Pizza", categoria: "julia-roberts", subtipo: "1980", tipo: "Película", fichaTecnicaId: "mystic-pizza-1988", poster: "https://i.pinimg.com/736x/86/61/37/866137de9c109ea855d2fa80afd59180.jpg" },
     { titulo: "Blood Red", categoria: "julia-roberts", subtipo: "1980", tipo: "Película", poster: "https://m.media-amazon.com/images/M/MV5BMTgyODA0MjExMF5BMl5BanBnXkFtZTgwMjY4MzkwMzE@._V1_QL75_UX146_.jpg" },
     { titulo: "Steel Magnolias", categoria: "julia-roberts", subtipo: "1980", tipo: "Película", poster: "https://m.media-amazon.com/images/I/81rXt9MP5JL._UF1000,1000_QL80_.jpg" },
     { titulo: "Blue Valentine", categoria: "ryan-gosling", subtipo: "2010", tipo: "Película", poster: "https://m.media-amazon.com/images/I/510CkJsGCuL._AC_UF894,1000_QL80_.jpg" },
@@ -1471,7 +1471,7 @@ const listaMedia = [
     { titulo: "Gangs of New York", categoria: "leonardo-dicaprio", subtipo: "2000", tipo: "Película", poster: "https://m.media-amazon.com/images/M/MV5BMTQ0MDA0MTUtYzkzMi00NDY3LThhZDEtNGM4MWUwYzMyZDk5XkEyXkFqcGc@.V1.jpg" },
     { titulo: "Catch Me If You Can", categoria: "leonardo-dicaprio", subtipo: "2000", tipo: "Película", poster: "https://m.media-amazon.com/images/M/MV5BMTY5MzYzNjc5NV5BMl5BanBnXkFtZTYwNTUyNTc2.V1.jpg" },
     { titulo: "The Aviator", categoria: "leonardo-dicaprio", subtipo: "2000", tipo: "Película", poster: "https://m.media-amazon.com/images/M/MV5BNTE4ZmE3NjYtMzdiOS00NDNjLWFlNmUtZGRiMGUxOTZjNDE5XkEyXkFqcGc@.V1_FMjpg_UX1000.jpg" },
-    { titulo: "The Departed", categoria: "leonardo-dicaprio", subtipo: "2000", tipo: "Película", poster: "https://image.tmdb.org/t/p/original/f1JUHBq8JoXBz2NVNWeUpL2eVZs.jpg" },
+    { titulo: "The Departed", categoria: "leonardo-dicaprio", subtipo: "2000", tipo: "Película", fichaTecnicaId: "the-departed-2006", poster: "https://image.tmdb.org/t/p/original/f1JUHBq8JoXBz2NVNWeUpL2eVZs.jpg" },
     { titulo: "Blood Diamond", categoria: "leonardo-dicaprio", subtipo: "2000", tipo: "Película", poster: "https://pics.filmaffinity.com/Blood_Diamond-241959500-large.jpg" },
     { titulo: "Body of Lies", categoria: "leonardo-dicaprio", subtipo: "2000", tipo: "Película", poster: "https://m.media-amazon.com/images/M/MV5BMTgzOTY3MTM0OV5BMl5BanBnXkFtZTcwNjc5MTI5MQ@@.V1.jpg" },
     { titulo: "Revolutionary Road", categoria: "leonardo-dicaprio", subtipo: "2000", tipo: "Película", poster: "https://image.tmdb.org/t/p/original/4GZzNO86SBP9PaOTfBfmD7iGNO5.jpg" },
@@ -1622,12 +1622,12 @@ const listaMedia = [
     { titulo: "Snatch", categoria: "brad-pitt", subtipo: "2000", tipo: "Película", poster: "https://m.media-amazon.com/images/I/717j6p4oeRL.jpg" },
     { titulo: "The Mexican", categoria: "brad-pitt", subtipo: "2000", tipo: "Película", poster: "https://image.tmdb.org/t/p/original/5GqF6rVjUW6CVTuj7w1A2JE49AF.jpg" },
     { titulo: "Juego de Espías", categoria: "brad-pitt", subtipo: "2000", tipo: "Película", poster: "https://image.tmdb.org/t/p/original/6y8M1rxjKofQCRKKe6xeV91K2Fc.jpg" },
-    { titulo: "Ocean's Eleven", categoria: "brad-pitt", subtipo: "2000", tipo: "Película", poster: "https://image.tmdb.org/t/p/original/f4fnyMu4VkQ8gOgYOKF1xzugDXJ.jpg" },
+    { titulo: "Ocean's Eleven", categoria: "brad-pitt", subtipo: "2000", tipo: "Película", fichaTecnicaId: "oceans-eleven-2001", poster: "https://image.tmdb.org/t/p/original/f4fnyMu4VkQ8gOgYOKF1xzugDXJ.jpg" },
     { titulo: "Troya", categoria: "brad-pitt", subtipo: "2000", tipo: "Película", poster: "https://image.tmdb.org/t/p/original/a07wLy4ONfpsjnBqMwhlWTJTcm.jpg" },
-    { titulo: "Ocean's Twelve", categoria: "brad-pitt", subtipo: "2000", tipo: "Película", poster: "https://image.tmdb.org/t/p/original/Ad55M8newGWemFWCsMAkxO3fDwl.jpg" },
+    { titulo: "Ocean's Twelve", categoria: "brad-pitt", subtipo: "2000", tipo: "Película", fichaTecnicaId: "oceans-twelve-2004", poster: "https://image.tmdb.org/t/p/original/Ad55M8newGWemFWCsMAkxO3fDwl.jpg" },
     { titulo: "Sr. y Sra. Smith", categoria: "brad-pitt", subtipo: "2000", tipo: "Película", poster: "https://image.tmdb.org/t/p/original/kjD700RtyhveN3ZbOnSvUSne0Qj.jpg" },
     { titulo: "Babel", categoria: "brad-pitt", subtipo: "2000", tipo: "Película", poster: "https://image.tmdb.org/t/p/original/os6R4WX50SoOclBt0U9XjdyReaR.jpg" },
-    { titulo: "Ocean's Thirteen", categoria: "brad-pitt", subtipo: "2000", tipo: "Película", poster: "https://m.media-amazon.com/images/M/MV5BMTMyNTc1NzY5MV5BMl5BanBnXkFtZTcwNDM4NTQzMw@@._V1_.jpg" },
+    { titulo: "Ocean's Thirteen", categoria: "brad-pitt", subtipo: "2000", tipo: "Película", fichaTecnicaId: "oceans-thirteen-2007", poster: "https://m.media-amazon.com/images/M/MV5BMTMyNTc1NzY5MV5BMl5BanBnXkFtZTcwNDM4NTQzMw@@._V1_.jpg" },
     { titulo: "El Asesinato de Jesse James por el Cobarde Robert Ford", categoria: "brad-pitt", subtipo: "2000", tipo: "Película", poster: "https://m.media-amazon.com/images/M/MV5BMTY2NDI2MTc2NV5BMl5BanBnXkFtZTcwNjA2NTQzMw@@._V1_.jpg" },
     { titulo: "Quémese Después de Leerse", categoria: "brad-pitt", subtipo: "2000", tipo: "Película", poster: "https://image.tmdb.org/t/p/original/jdwSkQu3XirmX18MNj8CqFWsCk.jpg" },
     { titulo: "El Curioso Caso de Benjamin Button", categoria: "brad-pitt", subtipo: "2000", tipo: "Película", poster: "https://a.ltrbxd.com/resized/sm/upload/yh/ob/ip/lw/gjMR102u5hPdIAWX7O2rim8ZWgA-0-600-0-900-crop.jpg?v=3beffc5097" },
@@ -1955,6 +1955,80 @@ const listaMedia = [
     { titulo: "The Accountant 2", categoria: "ben-affleck", subtipo: "2020", tipo: "Película", fichaTecnicaId: "the-accountant-2-2025", poster: "https://image.tmdb.org/t/p/w500/AvAjlqg8gOSSfKnrSFE0yxlyZD4.jpg" },
     { titulo: "The Rip", categoria: "ben-affleck", subtipo: "2020", tipo: "Película", fichaTecnicaId: "the-rip-2026", poster: "https://image.tmdb.org/t/p/w500/p4bW2sJKAwcHuLpfoZK7Zo63osA.jpg" },
     { titulo: "Animals", categoria: "ben-affleck", subtipo: "2020", tipo: "Película", fichaTecnicaId: "animals-2026", poster: "https://image.tmdb.org/t/p/w500/iISM36voS1E8gX9BM0DVK0kgi3E.jpg" },
+    { titulo: "Mystic Pizza", categoria: "matt-damon", subtipo: "1980", tipo: "Película", fichaTecnicaId: "mystic-pizza-1988", poster: "https://image.tmdb.org/t/p/w500/2wqMKLJEMjenT7U8UqnuI070cUC.jpg" },
+    { titulo: "Rising Son", categoria: "matt-damon", subtipo: "1990", tipo: "Película", fichaTecnicaId: "rising-son-1990", poster: "https://image.tmdb.org/t/p/w500/11f1hCoLSvRhGNUWL9fnJv1puW9.jpg" },
+    { titulo: "School Ties", categoria: "matt-damon", subtipo: "1990", tipo: "Película", fichaTecnicaId: "school-ties-1992", poster: "https://image.tmdb.org/t/p/w500/A0JFDj7boz192meixPkaFV07JTY.jpg" },
+    { titulo: "Geronimo: An American Legend", categoria: "matt-damon", subtipo: "1990", tipo: "Película", fichaTecnicaId: "geronimo-an-american-legend-1993", poster: "https://image.tmdb.org/t/p/w500/qHypmMCqLiSFIhJCOzK5VV1WCf9.jpg" },
+    { titulo: "The Good Old Boys", categoria: "matt-damon", subtipo: "1990", tipo: "Película", fichaTecnicaId: "the-good-old-boys-1995", poster: "https://image.tmdb.org/t/p/w500/iMbkbVfocibpao6YoLqH87ExGA2.jpg" },
+    { titulo: "Glory Daze", categoria: "matt-damon", subtipo: "1990", tipo: "Película", fichaTecnicaId: "glory-daze-1995", poster: "https://image.tmdb.org/t/p/w500/g3CuyhJgasxcONY5AEC4MRwOGIQ.jpg" },
+    { titulo: "Courage Under Fire", categoria: "matt-damon", subtipo: "1990", tipo: "Película", fichaTecnicaId: "courage-under-fire-1996", poster: "https://image.tmdb.org/t/p/w500/eqLDfpsvGoyFGCEn9APupfcWkJj.jpg" },
+    { titulo: "The Rainmaker", categoria: "matt-damon", subtipo: "1990", tipo: "Película", fichaTecnicaId: "the-rainmaker-1997", poster: "https://image.tmdb.org/t/p/w500/cDQVS47ZiA3TsoIU6iTWhgZikoc.jpg" },
+    { titulo: "Chasing Amy", categoria: "matt-damon", subtipo: "1990", tipo: "Película", fichaTecnicaId: "chasing-amy-1997", poster: "https://image.tmdb.org/t/p/w500/tqydORBcNlQxy3ijgSpPurgDHM2.jpg" },
+    { titulo: "Good Will Hunting", categoria: "matt-damon", subtipo: "1990", tipo: "Película", fichaTecnicaId: "good-will-hunting-1997", poster: "https://image.tmdb.org/t/p/w500/z2FnLKpFi1HPO7BEJxdkv6hpJSU.jpg" },
+    { titulo: "Saving Private Ryan", categoria: "matt-damon", subtipo: "1990", tipo: "Película", fichaTecnicaId: "saving-private-ryan-1998", poster: "https://image.tmdb.org/t/p/w500/xuTy7rXyswf7gV1NeTrgTR0EB2M.jpg" },
+    { titulo: "Rounders", categoria: "matt-damon", subtipo: "1990", tipo: "Película", fichaTecnicaId: "rounders-1998", poster: "https://image.tmdb.org/t/p/w500/mqbMwYGwIChnaCO55h7v8DG8Wwy.jpg" },
+    { titulo: "The Talented Mr. Ripley", categoria: "matt-damon", subtipo: "1990", tipo: "Película", fichaTecnicaId: "the-talented-mr-ripley-1999", poster: "https://image.tmdb.org/t/p/w500/llVnT1pgen9rzpTK1Yv4guYf1Lf.jpg" },
+    { titulo: "Dogma", categoria: "matt-damon", subtipo: "1990", tipo: "Película", fichaTecnicaId: "dogma-1999", poster: "https://image.tmdb.org/t/p/w500/oxhHl2YokTqcP44QK5tiTgjgLgk.jpg" },
+    { titulo: "Titan A.E.", categoria: "matt-damon", subtipo: "2000", tipo: "Película", fichaTecnicaId: "titan-ae-2000", poster: "https://image.tmdb.org/t/p/w500/lWyoSh33Nl13avncPwcd0mAFb0D.jpg" },
+    { titulo: "The Legend of Bagger Vance", categoria: "matt-damon", subtipo: "2000", tipo: "Película", fichaTecnicaId: "the-legend-of-bagger-vance-2000", poster: "https://image.tmdb.org/t/p/w500/i3Fks5X01EHEsQIdwSAErMOHtEg.jpg" },
+    { titulo: "Finding Forrester", categoria: "matt-damon", subtipo: "2000", tipo: "Película", fichaTecnicaId: "finding-forrester-2000", poster: "https://image.tmdb.org/t/p/w500/chd9bCGNYtzDoJqGw5wUHlhrkOb.jpg" },
+    { titulo: "All the Pretty Horses", categoria: "matt-damon", subtipo: "2000", tipo: "Película", fichaTecnicaId: "all-the-pretty-horses-2000", poster: "https://image.tmdb.org/t/p/w500/6E4E7wYXw1DE2321F2hVNryLSk7.jpg" },
+    { titulo: "Ocean's Eleven", categoria: "matt-damon", subtipo: "2000", tipo: "Película", fichaTecnicaId: "oceans-eleven-2001", poster: "https://image.tmdb.org/t/p/w500/hQQCdZrsHtZyR6NbKH2YyCqd2fR.jpg" },
+    { titulo: "The Majestic", categoria: "matt-damon", subtipo: "2000", tipo: "Película", fichaTecnicaId: "the-majestic-2001", poster: "https://image.tmdb.org/t/p/w500/wxjQFCvWk2LvhB4DEinOCwmAGQG.jpg" },
+    { titulo: "Gerry", categoria: "matt-damon", subtipo: "2000", tipo: "Película", fichaTecnicaId: "gerry-2002", poster: "https://image.tmdb.org/t/p/w500/sNb7kEL8Zzvqc0VbjzOIeaf8UjM.jpg" },
+    { titulo: "Spirit: Stallion of the Cimarron", categoria: "matt-damon", subtipo: "2000", tipo: "Película", fichaTecnicaId: "spirit-stallion-of-the-cimarron-2002", poster: "https://image.tmdb.org/t/p/w500/8KDEOv9CzCPRIVbclwDbTHRA8eN.jpg" },
+    { titulo: "The Bourne Identity", categoria: "matt-damon", subtipo: "2000", tipo: "Película", fichaTecnicaId: "the-bourne-identity-2002", poster: "https://image.tmdb.org/t/p/w500/aP8swke3gmowbkfZ6lmNidu0y9p.jpg" },
+    { titulo: "Confessions of a Dangerous Mind", categoria: "matt-damon", subtipo: "2000", tipo: "Película", fichaTecnicaId: "confessions-of-a-dangerous-mind-2002", poster: "https://image.tmdb.org/t/p/w500/tRakrxuvFPqb1oR16GSZwSDdMC0.jpg" },
+    { titulo: "The Third Wheel", categoria: "matt-damon", subtipo: "2000", tipo: "Película", fichaTecnicaId: "the-third-wheel-2002", poster: "https://image.tmdb.org/t/p/w500/tP2wOztb1FW3JlyHMDzlyeZRjBS.jpg" },
+    { titulo: "Stuck on You", categoria: "matt-damon", subtipo: "2000", tipo: "Película", fichaTecnicaId: "stuck-on-you-2003", poster: "https://image.tmdb.org/t/p/w500/5vX5afVQMO5qZvRd1V5sJqmkLjd.jpg" },
+    { titulo: "EuroTrip", categoria: "matt-damon", subtipo: "2000", tipo: "Película", fichaTecnicaId: "eurotrip-2004", poster: "https://image.tmdb.org/t/p/w500/iLdO4PwbZCCQSa9rchZMwuJm9xe.jpg" },
+    { titulo: "The Bourne Supremacy", categoria: "matt-damon", subtipo: "2000", tipo: "Película", fichaTecnicaId: "the-bourne-supremacy-2004", poster: "https://image.tmdb.org/t/p/w500/xc8M958v2O9J6JeFLPrcdPoX3BG.jpg" },
+    { titulo: "Ocean's Twelve", categoria: "matt-damon", subtipo: "2000", tipo: "Película", fichaTecnicaId: "oceans-twelve-2004", poster: "https://image.tmdb.org/t/p/w500/cIs9MUtJK5UZyYRe5Tz7trUKJME.jpg" },
+    { titulo: "Jersey Girl", categoria: "matt-damon", subtipo: "2000", tipo: "Película", fichaTecnicaId: "jersey-girl-2004", poster: "https://image.tmdb.org/t/p/w500/nMmMWoSooR6QmCjdT0AvZardof1.jpg" },
+    { titulo: "The Brothers Grimm", categoria: "matt-damon", subtipo: "2000", tipo: "Película", fichaTecnicaId: "the-brothers-grimm-2005", poster: "https://image.tmdb.org/t/p/w500/7ZV7qny5HzLlGbOJ9mrCThgu2qq.jpg" },
+    { titulo: "Syriana", categoria: "matt-damon", subtipo: "2000", tipo: "Película", fichaTecnicaId: "syriana-2005", poster: "https://image.tmdb.org/t/p/w500/2Ze0aBysu7uGK10cDIwTyyJwaoR.jpg" },
+    { titulo: "The Departed", categoria: "matt-damon", subtipo: "2000", tipo: "Película", fichaTecnicaId: "the-departed-2006", poster: "https://image.tmdb.org/t/p/w500/iSwbYqqezu6J6XjUA3pseEbcoGG.jpg" },
+    { titulo: "The Good Shepherd", categoria: "matt-damon", subtipo: "2000", tipo: "Película", fichaTecnicaId: "the-good-shepherd-2006", poster: "https://image.tmdb.org/t/p/w500/i8sOSDbjNcg4MknJdHwsFW3gtfz.jpg" },
+    { titulo: "Ocean's Thirteen", categoria: "matt-damon", subtipo: "2000", tipo: "Película", fichaTecnicaId: "oceans-thirteen-2007", poster: "https://image.tmdb.org/t/p/w500/pBsZs4zYUiUTemqbikTZ76iQRaU.jpg" },
+    { titulo: "The Bourne Ultimatum", categoria: "matt-damon", subtipo: "2000", tipo: "Película", fichaTecnicaId: "the-bourne-ultimatum-2007", poster: "https://image.tmdb.org/t/p/w500/g4m7HXdLQwo1AFK5ajLQ84IKWie.jpg" },
+    { titulo: "Che: Part Two", categoria: "matt-damon", subtipo: "2000", tipo: "Película", fichaTecnicaId: "che-part-two-2008", poster: "https://image.tmdb.org/t/p/w500/pI1nFzK4YVSFRHxu4UBk6hV21fS.jpg" },
+    { titulo: "Ponyo", categoria: "matt-damon", subtipo: "2000", tipo: "Película", fichaTecnicaId: "ponyo-2008", poster: "https://image.tmdb.org/t/p/w500/yp8vEZflGynlEylxEesbYasc06i.jpg" },
+    { titulo: "The Informant!", categoria: "matt-damon", subtipo: "2000", tipo: "Película", fichaTecnicaId: "the-informant-2009", poster: "https://image.tmdb.org/t/p/w500/uWvhNUqXW0y1XDNubR2Syn01wVe.jpg" },
+    { titulo: "Invictus", categoria: "matt-damon", subtipo: "2000", tipo: "Película", fichaTecnicaId: "invictus-2009", poster: "https://image.tmdb.org/t/p/w500/runuhBAAX7PmdjGhqRKCyl4bh7z.jpg" },
+    { titulo: "30 Rock", categoria: "matt-damon", subtipo: "2010", tipo: "Serie", fichaTecnicaId: "30-rock-serie", poster: "https://image.tmdb.org/t/p/w500/sAC6V8JaFusZYPzQL6iDuIIzBRz.jpg" },
+    { titulo: "Green Zone", categoria: "matt-damon", subtipo: "2010", tipo: "Película", fichaTecnicaId: "green-zone-2010", poster: "https://image.tmdb.org/t/p/w500/czFIaeukSxNEccysQeys1PCkuOG.jpg" },
+    { titulo: "Hereafter", categoria: "matt-damon", subtipo: "2010", tipo: "Película", fichaTecnicaId: "hereafter-2010", poster: "https://image.tmdb.org/t/p/w500/d6PtgwvHJFfuzmYjblFljnfoooq.jpg" },
+    { titulo: "True Grit", categoria: "matt-damon", subtipo: "2010", tipo: "Película", fichaTecnicaId: "true-grit-2010", poster: "https://image.tmdb.org/t/p/w500/i9ZfvYoAtQKqQPgB4vygHuLkztb.jpg" },
+    { titulo: "The Adjustment Bureau", categoria: "matt-damon", subtipo: "2010", tipo: "Película", fichaTecnicaId: "the-adjustment-bureau-2011", poster: "https://image.tmdb.org/t/p/w500/nwRMpuVqvfYuVcnOPvTT2pxsOBk.jpg" },
+    { titulo: "Contagion", categoria: "matt-damon", subtipo: "2010", tipo: "Película", fichaTecnicaId: "contagion-2011", poster: "https://image.tmdb.org/t/p/w500/7y2BDZv6w6KovWWDahaidlw9Qym.jpg" },
+    { titulo: "Margaret", categoria: "matt-damon", subtipo: "2010", tipo: "Película", fichaTecnicaId: "margaret-2011", poster: "https://image.tmdb.org/t/p/w500/nLPlwi28wd5ok8NkZgzkbFIuxIy.jpg" },
+    { titulo: "Happy Feet Two", categoria: "matt-damon", subtipo: "2010", tipo: "Película", fichaTecnicaId: "happy-feet-two-2011", poster: "https://image.tmdb.org/t/p/w500/zXtg5BENE9iVUnKY0Z0CVVxbjtl.jpg" },
+    { titulo: "We Bought a Zoo", categoria: "matt-damon", subtipo: "2010", tipo: "Película", fichaTecnicaId: "we-bought-a-zoo-2011", poster: "https://image.tmdb.org/t/p/w500/sjczui7B8JOyMndytZoepmdAl6U.jpg" },
+    { titulo: "Promised Land", categoria: "matt-damon", subtipo: "2010", tipo: "Película", fichaTecnicaId: "promised-land-2012", poster: "https://image.tmdb.org/t/p/w500/5C0b6Wu4Z0V4NuA1cD8SZU7FCkb.jpg" },
+    { titulo: "Behind the Candelabra", categoria: "matt-damon", subtipo: "2010", tipo: "Película", fichaTecnicaId: "behind-the-candelabra-2013", poster: "https://image.tmdb.org/t/p/w500/aTV8pULj16uEOclx5sInQjWpEaV.jpg" },
+    { titulo: "Elysium", categoria: "matt-damon", subtipo: "2010", tipo: "Película", fichaTecnicaId: "elysium-2013", poster: "https://image.tmdb.org/t/p/w500/wU0UtO6s0qCuiXCg5cnLb463AqS.jpg" },
+    { titulo: "The Zero Theorem", categoria: "matt-damon", subtipo: "2010", tipo: "Película", fichaTecnicaId: "the-zero-theorem-2013", poster: "https://image.tmdb.org/t/p/w500/nlm2r6ER5J6x046ne61CuOgWAQX.jpg" },
+    { titulo: "The Monuments Men", categoria: "matt-damon", subtipo: "2010", tipo: "Película", fichaTecnicaId: "the-monuments-men-2014", poster: "https://image.tmdb.org/t/p/w500/nvY3ryeDoHCCjsLvubFZDokAB2b.jpg" },
+    { titulo: "Interstellar", categoria: "matt-damon", subtipo: "2010", tipo: "Película", fichaTecnicaId: "interstellar-2014", poster: "https://m.media-amazon.com/images/I/91obuWzA3XL.jpg" },
+    { titulo: "The Martian", categoria: "matt-damon", subtipo: "2010", tipo: "Película", fichaTecnicaId: "the-martian-2015", poster: "https://image.tmdb.org/t/p/w500/f8LzZXK8xOlCymaXhT32PrvJy8X.jpg" },
+    { titulo: "Jason Bourne", categoria: "matt-damon", subtipo: "2010", tipo: "Película", fichaTecnicaId: "jason-bourne-2016", poster: "https://image.tmdb.org/t/p/w500/eC1qK3knczqP6ifFyC77bEBUvcE.jpg" },
+    { titulo: "The Great Wall", categoria: "matt-damon", subtipo: "2010", tipo: "Película", fichaTecnicaId: "the-great-wall-2016", poster: "https://image.tmdb.org/t/p/w500/hodlFSvJftThzylcwFs1W0PsVuF.jpg" },
+    { titulo: "Downsizing", categoria: "matt-damon", subtipo: "2010", tipo: "Película", fichaTecnicaId: "downsizing-2017", poster: "https://image.tmdb.org/t/p/w500/uBIEKlrwAtuAVmypi08Kkg0ehWl.jpg" },
+    { titulo: "Suburbicon", categoria: "matt-damon", subtipo: "2010", tipo: "Película", fichaTecnicaId: "suburbicon-2017", poster: "https://image.tmdb.org/t/p/w500/yqYwf0kPK2SaCWM80msl4nYK6U7.jpg" },
+    { titulo: "Unsane", categoria: "matt-damon", subtipo: "2010", tipo: "Película", fichaTecnicaId: "unsane-2018", poster: "https://image.tmdb.org/t/p/w500/jzxgMYk6zRMIIp8m28iatTe70dp.jpg" },
+    { titulo: "Deadpool 2", categoria: "matt-damon", subtipo: "2010", tipo: "Película", fichaTecnicaId: "deadpool-2", poster: "https://preview.redd.it/new-deadpool-2-poster-v0-878r7e1hmle01.jpg?auto=webp&s=2f03e75ff6a45766bbbf16a95cbe0ecc3d6c7046" },
+    { titulo: "Ford v Ferrari", categoria: "matt-damon", subtipo: "2010", tipo: "Película", fichaTecnicaId: "ford-v-ferrari-2019", poster: "https://cdng.europosters.eu/pod_public/1300/322166.jpg" },
+    { titulo: "Jay and Silent Bob Reboot", categoria: "matt-damon", subtipo: "2010", tipo: "Película", fichaTecnicaId: "jay-and-silent-bob-reboot-2019", poster: "https://image.tmdb.org/t/p/w500/5uGl5lbcpGLTvtLwBMnfRC0Az5u.jpg" },
+    { titulo: "Stillwater", categoria: "matt-damon", subtipo: "2020", tipo: "Película", fichaTecnicaId: "stillwater-2021", poster: "https://image.tmdb.org/t/p/w500/1lrPR7ah1KElPKnCsxmIRE1OlIh.jpg" },
+    { titulo: "The Last Duel", categoria: "matt-damon", subtipo: "2020", tipo: "Película", fichaTecnicaId: "the-last-duel-2021", poster: "https://image.tmdb.org/t/p/w500/hbcdZHpNHvDwCYCosO0BT2rAfLV.jpg" },
+    { titulo: "Thor: Love and Thunder", categoria: "matt-damon", subtipo: "2020", tipo: "Película", fichaTecnicaId: "thor-love-and-thunder", poster: "https://lumiere-a.akamaihd.net/v1/images/fb83262af061c44d518c601e3956c3b4_2764x4096_e4f0eee2.jpeg" },
+    { titulo: "Air", categoria: "matt-damon", subtipo: "2020", tipo: "Película", fichaTecnicaId: "air-2023", poster: "https://image.tmdb.org/t/p/w500/pRWWeP2Miiwr7PnIg3KRjhFV36r.jpg" },
+    { titulo: "Oppenheimer", categoria: "matt-damon", subtipo: "2020", tipo: "Película", fichaTecnicaId: "oppenheimer-2023", poster: "https://image.tmdb.org/t/p/original/lrcuwcNiiZjoB68fzvSOPwu9JWv.jpg" },
+    { titulo: "IF", categoria: "matt-damon", subtipo: "2020", tipo: "Película", fichaTecnicaId: "if-2024", poster: "https://image.tmdb.org/t/p/w500/ylkMYnZUo8LhKN3jGzdOz2JzGnh.jpg" },
+    { titulo: "The Instigators", categoria: "matt-damon", subtipo: "2020", tipo: "Película", fichaTecnicaId: "the-instigators-2024", poster: "https://image.tmdb.org/t/p/w500/dnYWsIFDmygCjNg65rY3uBymx81.jpg" },
+    { titulo: "Drive-Away Dolls", categoria: "matt-damon", subtipo: "2020", tipo: "Película", fichaTecnicaId: "drive-away-dolls-2024", poster: "https://image.tmdb.org/t/p/original/mUcmJZliAwfZBhPH8IxcWudZU7f.jpg" },
+    { titulo: "The Rip", categoria: "matt-damon", subtipo: "2020", tipo: "Película", fichaTecnicaId: "the-rip-2026", poster: "https://image.tmdb.org/t/p/w500/p4bW2sJKAwcHuLpfoZK7Zo63osA.jpg" },
+    { titulo: "The Odyssey", categoria: "matt-damon", subtipo: "2020", tipo: "Película", fichaTecnicaId: "the-odyssey-2026", poster: "https://img.asmedia.epimg.net/resizer/v2/AP6RDKAGQVE4DEON7ETUS4UVM4.jpg?auth=5abec700c478bffaa862bc1e153efeb77076781fbd4dc9df918ddb11a11979ea&width=375" },
     { titulo: "Poliladron", categoria: "diego-peretti", subtipo: "1990", tipo: "Serie", fichaTecnicaId: "poliladron-serie", poster: "https://image.tmdb.org/t/p/w500/4DMrnaOGrOz13G7QzfDocJc8SoW.jpg" },
     { titulo: "El sueño de los héroes", categoria: "diego-peretti", subtipo: "1990", tipo: "Película", fichaTecnicaId: "el-sueno-de-los-heroes-1997", poster: "https://image.tmdb.org/t/p/w500/bPBsaEwC8r6uBL9h9x23YzuX1eI.jpg" },
     { titulo: "R.R.D.T.", categoria: "diego-peretti", subtipo: "1990", tipo: "Serie", fichaTecnicaId: "rrdt-serie", poster: "https://image.tmdb.org/t/p/w500/86z8cRdkpqbRqNv9vLRNZiwQHCm.jpg" },
@@ -5979,6 +6053,16 @@ const colecciones = [
         peliculas: []
     },
     {
+        id: "matt-damon",
+        titulo: "Matt Damon",
+        categoria: "actores",
+        poster: "https://image.tmdb.org/t/p/w500/aP8swke3gmowbkfZ6lmNidu0y9p.jpg",
+        esContenedor: true,
+        etiqueta: "Actor",
+        progresoCategoria: "matt-damon",
+        peliculas: []
+    },
+    {
         id: "diego-peretti",
         titulo: "Diego Peretti",
         categoria: "actores",
@@ -9746,6 +9830,7 @@ function abrirColeccion(colId) {
         'hugh-jackman': '.btn-filtro-jackman[data-tipo="2020"]',
         'olivia-colman': '.btn-filtro-colman[data-tipo="2020"]',
         'ben-affleck': '.btn-filtro-affleck[data-tipo="2020"]',
+        'matt-damon': '.btn-filtro-damon[data-tipo="2020"]',
         'diego-peretti': '.btn-filtro-peretti[data-tipo="2020"]',
         'ricardo-darin': '.btn-filtro-darin[data-tipo="2020"]',
         'anya-taylor-joy': '.btn-filtro-anya[data-tipo="2020"]',
@@ -10026,6 +10111,7 @@ function renderizarContenido() {
         "olivia-colman": "seccion-olivia-colman",
         "anya-taylor-joy": "seccion-anya-taylor-joy",
         "ben-affleck": "seccion-ben-affleck",
+        "matt-damon": "seccion-matt-damon",
         "diego-peretti": "seccion-diego-peretti",
         "ricardo-darin": "seccion-ricardo-darin",
         "zendaya": "seccion-zendaya",
@@ -12760,6 +12846,13 @@ if(btnVolverOliviaColman) {
 const btnVolverBenAffleck = document.getElementById('btn-volver-ben-affleck');
 if(btnVolverBenAffleck) {
     btnVolverBenAffleck.addEventListener('click', () => {
+        cambiarSeccion(document.getElementById('seccion-actores'));
+    });
+}
+
+const btnVolverMattDamon = document.getElementById('btn-volver-matt-damon');
+if(btnVolverMattDamon) {
+    btnVolverMattDamon.addEventListener('click', () => {
         cambiarSeccion(document.getElementById('seccion-actores'));
     });
 }
@@ -17320,6 +17413,18 @@ if (btnVolverFichaHawkeyeSerie) {
     }
 });
 
+["mystic-pizza-1988", "rising-son-1990", "geronimo-an-american-legend-1993", "the-good-old-boys-1995", "courage-under-fire-1996", "the-rainmaker-1997", "saving-private-ryan-1998", "rounders-1998", "the-talented-mr-ripley-1999", "titan-ae-2000", "the-legend-of-bagger-vance-2000", "finding-forrester-2000", "all-the-pretty-horses-2000", "oceans-eleven-2001", "the-majestic-2001", "gerry-2002", "spirit-stallion-of-the-cimarron-2002", "the-bourne-identity-2002", "confessions-of-a-dangerous-mind-2002", "stuck-on-you-2003", "eurotrip-2004", "the-bourne-supremacy-2004", "oceans-twelve-2004", "the-brothers-grimm-2005", "syriana-2005", "the-departed-2006", "the-good-shepherd-2006", "oceans-thirteen-2007", "the-bourne-ultimatum-2007", "che-part-two-2008", "ponyo-2008", "the-informant-2009", "invictus-2009", "green-zone-2010", "hereafter-2010", "true-grit-2010", "30-rock-serie", "the-adjustment-bureau-2011", "contagion-2011", "margaret-2011", "happy-feet-two-2011", "we-bought-a-zoo-2011", "promised-land-2012", "behind-the-candelabra-2013", "elysium-2013", "the-zero-theorem-2013", "the-monuments-men-2014", "the-martian-2015", "jason-bourne-2016", "the-great-wall-2016", "downsizing-2017", "suburbicon-2017", "unsane-2018", "stillwater-2021", "if-2024", "the-instigators-2024"].forEach(id => {
+    const btn = document.getElementById('btn-volver-ficha-' + id);
+    if (btn) {
+        btn.addEventListener('click', () => {
+            const seccionFicha = document.getElementById('seccion-ficha-' + id);
+            const idOrigen = seccionFicha ? seccionFicha.dataset.origen : '';
+            const seccionOrigen = idOrigen ? document.getElementById(idOrigen) : null;
+            cambiarSeccion(seccionOrigen || document.getElementById('seccion-matt-damon'));
+        });
+    }
+});
+
 ["el-sueno-de-los-heroes-1997", "cohen-vs-rosi-1998", "mala-epoca-1998", "alma-mia-1999", "poliladron-serie", "rrdt-serie", "gasoleros-serie", "campeones-de-la-vida-serie", "los-pintin-al-rescate-2000", "taxi-un-encuentro-2001", "culpables-serie", "los-simuladores-serie", "el-fondo-del-mar-2003", "no-sos-vos-soy-yo-2004", "locas-de-amor-serie", "tiempo-de-valientes-2005", "botines-serie", "criminal-peretti-serie", "sos-mi-vida-serie", "quien-dice-que-es-facil-2007", "el-hombre-que-volvio-de-la-muerte-serie", "cuestion-de-sexo-serie", "musica-en-espera-2009", "al-final-del-camino-2009", "revelaciones-2009", "un-amor-2011", "maktub-2011", "en-fuera-de-juego-2012", "en-terapia-serie", "la-reconstruccion-2013", "wakolda-2013", "showroom-2014", "papeles-en-el-viento-2015", "sin-hijos-2015", "mecanica-popular-2015", "la-noche-que-mi-madre-mato-a-mi-padre-2016", "casi-leyendas-2017", "mama-se-fue-de-viaje-2017", "re-loca-2018", "iniciales-sg-2019", "el-robo-del-siglo-2020", "la-noche-magica-2021", "el-reino-serie", "hoy-se-arregla-el-mundo-2022", "ecos-de-un-crimen-2022", "la-ira-de-dios-2022", "mas-respeto-que-soy-tu-madre-2022", "doble-discurso-2023", "puntos-suspensivos-2024", "la-muerte-de-un-comediante-2025", "risa-y-la-cabina-del-viento-2026", "la-casa-2026"].forEach(id => {
     const btn = document.getElementById('btn-volver-ficha-' + id);
     if (btn) {
@@ -18495,6 +18600,566 @@ function inyectarReparto(seccionFichaId, elenco, director) {
 }
 
 const REPARTO_PELICULAS = {
+    "mystic-pizza-1988": {
+        director: "Donald Petrie",
+        elenco: [
+            { actor: "Julia Roberts", personaje: "Daisy" },
+            { actor: "Annabeth Gish", personaje: "Kat" },
+            { actor: "Lili Taylor", personaje: "JoJo" },
+            { actor: "Vincent D'Onofrio", personaje: "Bill" },
+            { actor: "William R. Moses", personaje: "Tim" },
+            { actor: "Matt Damon", personaje: "Steamer" }
+        ]
+    },
+    "rising-son-1990": {
+        director: "John David Coles",
+        elenco: [
+            { actor: "Brian Dennehy", personaje: "Gus Robinson" },
+            { actor: "Piper Laurie", personaje: "Martha Robinson" },
+            { actor: "Matt Damon", personaje: "Charlie Robinson" },
+            { actor: "Graham Beckel", personaje: "Billy" },
+            { actor: "Ving Rhames", personaje: "Ed" }
+        ]
+    },
+    "geronimo-an-american-legend-1993": {
+        director: "Walter Hill",
+        elenco: [
+            { actor: "Jason Patric", personaje: "Lt. Charles Gatewood" },
+            { actor: "Gene Hackman", personaje: "Brig. Gen. George Crook" },
+            { actor: "Robert Duvall", personaje: "Al Sieber" },
+            { actor: "Wes Studi", personaje: "Geronimo" },
+            { actor: "Matt Damon", personaje: "2nd Lt. Britton Davis" }
+        ]
+    },
+    "the-good-old-boys-1995": {
+        director: "Tommy Lee Jones",
+        elenco: [
+            { actor: "Tommy Lee Jones", personaje: "Hewey Calloway" },
+            { actor: "Terry Kinney", personaje: "Walter Calloway" },
+            { actor: "Frances McDormand", personaje: "Eve Calloway" },
+            { actor: "Sam Shepard", personaje: "Tarnell" },
+            { actor: "Sissy Spacek", personaje: "Spring Renfro" },
+            { actor: "Matt Damon", personaje: "Cotton Calloway" }
+        ]
+    },
+    "courage-under-fire-1996": {
+        director: "Edward Zwick",
+        elenco: [
+            { actor: "Denzel Washington", personaje: "Teniente coronel Serling" },
+            { actor: "Meg Ryan", personaje: "Capitana Karen Walden" },
+            { actor: "Lou Diamond Phillips", personaje: "Monfriez" },
+            { actor: "Michael Moriarty", personaje: "General Hershberg" },
+            { actor: "Matt Damon", personaje: "Ilario" }
+        ]
+    },
+    "the-rainmaker-1997": {
+        director: "Francis Ford Coppola",
+        elenco: [
+            { actor: "Matt Damon", personaje: "Rudy Baylor" },
+            { actor: "Claire Danes", personaje: "Kelly Riker" },
+            { actor: "Danny DeVito", personaje: "Deck Shifflet" },
+            { actor: "Jon Voight", personaje: "Leo F. Drummond" },
+            { actor: "Mary Kay Place", personaje: "Dot Black" }
+        ]
+    },
+    "saving-private-ryan-1998": {
+        director: "Steven Spielberg",
+        elenco: [
+            { actor: "Tom Hanks", personaje: "Capitán Miller" },
+            { actor: "Tom Sizemore", personaje: "Sargento Horvath" },
+            { actor: "Edward Burns", personaje: "Soldado Reiben" },
+            { actor: "Barry Pepper", personaje: "Soldado Jackson" },
+            { actor: "Adam Goldberg", personaje: "Soldado Mellish" },
+            { actor: "Matt Damon", personaje: "Soldado Ryan" }
+        ]
+    },
+    "rounders-1998": {
+        director: "John Dahl",
+        elenco: [
+            { actor: "Matt Damon", personaje: "Mike McDermott" },
+            { actor: "Edward Norton", personaje: "Worm" },
+            { actor: "John Turturro", personaje: "Joey Knish" },
+            { actor: "Gretchen Mol", personaje: "Jo" },
+            { actor: "John Malkovich", personaje: "Teddy KGB" }
+        ]
+    },
+    "the-talented-mr-ripley-1999": {
+        director: "Anthony Minghella",
+        elenco: [
+            { actor: "Matt Damon", personaje: "Tom Ripley" },
+            { actor: "Gwyneth Paltrow", personaje: "Marge Sherwood" },
+            { actor: "Jude Law", personaje: "Dickie Greenleaf" },
+            { actor: "Cate Blanchett", personaje: "Meredith Logue" },
+            { actor: "Philip Seymour Hoffman", personaje: "Freddie Miles" }
+        ]
+    },
+    "titan-ae-2000": {
+        director: "Don Bluth y Gary Goldman",
+        elenco: [
+            { actor: "Matt Damon", personaje: "Cale (voz)" },
+            { actor: "Bill Pullman", personaje: "Korso (voz)" },
+            { actor: "Drew Barrymore", personaje: "Akima (voz)" },
+            { actor: "John Leguizamo", personaje: "Gune (voz)" },
+            { actor: "Nathan Lane", personaje: "Preed (voz)" }
+        ]
+    },
+    "the-legend-of-bagger-vance-2000": {
+        director: "Robert Redford",
+        elenco: [
+            { actor: "Matt Damon", personaje: "Rannulph Junuh" },
+            { actor: "Will Smith", personaje: "Bagger Vance" },
+            { actor: "Charlize Theron", personaje: "Adele Invergordon" },
+            { actor: "Bruce McGill", personaje: "Walter Hagen" },
+            { actor: "Joel Gretsch", personaje: "Bobby Jones" }
+        ]
+    },
+    "finding-forrester-2000": {
+        director: "Gus Van Sant",
+        elenco: [
+            { actor: "Sean Connery", personaje: "William Forrester" },
+            { actor: "Rob Brown", personaje: "Jamal Wallace" },
+            { actor: "F. Murray Abraham", personaje: "Robert Crawford" },
+            { actor: "Anna Paquin", personaje: "Claire Spence" },
+            { actor: "Matt Damon", personaje: "Steven Sanderson" }
+        ]
+    },
+    "all-the-pretty-horses-2000": {
+        director: "Billy Bob Thornton",
+        elenco: [
+            { actor: "Matt Damon", personaje: "John Grady Cole" },
+            { actor: "Henry Thomas", personaje: "Rawlins" },
+            { actor: "Lucas Black", personaje: "Blevins" },
+            { actor: "Penélope Cruz", personaje: "Alejandra" },
+            { actor: "Rubén Blades", personaje: "Rocha" }
+        ]
+    },
+    "oceans-eleven-2001": {
+        director: "Steven Soderbergh",
+        elenco: [
+            { actor: "George Clooney", personaje: "Danny Ocean" },
+            { actor: "Brad Pitt", personaje: "Rusty Ryan" },
+            { actor: "Andy Garcia", personaje: "Terry Benedict" },
+            { actor: "Matt Damon", personaje: "Linus Caldwell" },
+            { actor: "Julia Roberts", personaje: "Tess Ocean" }
+        ]
+    },
+    "the-majestic-2001": {
+        director: "Frank Darabont",
+        elenco: [
+            { actor: "Jim Carrey", personaje: "Peter Appleton" },
+            { actor: "Martin Landau", personaje: "Harry Trimble" },
+            { actor: "Laurie Holden", personaje: "Adele Stanton" },
+            { actor: "David Ogden Stiers", personaje: "Doc Stanton" },
+            { actor: "Matt Damon", personaje: "Luke Trimble (voz)" }
+        ]
+    },
+    "gerry-2002": {
+        director: "Gus Van Sant",
+        elenco: [
+            { actor: "Casey Affleck", personaje: "Gerry" },
+            { actor: "Matt Damon", personaje: "Gerry" }
+        ]
+    },
+    "spirit-stallion-of-the-cimarron-2002": {
+        director: "Kelly Asbury y Lorna Cook",
+        elenco: [
+            { actor: "Matt Damon", personaje: "Spirit (voz)" },
+            { actor: "James Cromwell", personaje: "El coronel (voz)" },
+            { actor: "Daniel Studi", personaje: "Little Creek (voz)" }
+        ]
+    },
+    "the-bourne-identity-2002": {
+        director: "Doug Liman",
+        elenco: [
+            { actor: "Matt Damon", personaje: "Jason Bourne" },
+            { actor: "Franka Potente", personaje: "Marie Kreutz" },
+            { actor: "Chris Cooper", personaje: "Conklin" },
+            { actor: "Clive Owen", personaje: "El Profesor" },
+            { actor: "Brian Cox", personaje: "Ward Abbott" }
+        ]
+    },
+    "confessions-of-a-dangerous-mind-2002": {
+        director: "George Clooney",
+        elenco: [
+            { actor: "Sam Rockwell", personaje: "Chuck Barris" },
+            { actor: "Drew Barrymore", personaje: "Penny" },
+            { actor: "George Clooney", personaje: "Jim Byrd" },
+            { actor: "Julia Roberts", personaje: "Patricia Watson" },
+            { actor: "Rutger Hauer", personaje: "Keeler" },
+            { actor: "Matt Damon", personaje: "Soltero Matt" }
+        ]
+    },
+    "stuck-on-you-2003": {
+        director: "Bobby Farrelly y Peter Farrelly",
+        elenco: [
+            { actor: "Matt Damon", personaje: "Bob" },
+            { actor: "Greg Kinnear", personaje: "Walt" },
+            { actor: "Eva Mendes", personaje: "April" },
+            { actor: "Wen Yann Shih", personaje: "May" }
+        ]
+    },
+    "eurotrip-2004": {
+        director: "Jeff Schaffer, Alec Berg y David Mandel",
+        elenco: [
+            { actor: "Scott Mechlowicz", personaje: "Scott" },
+            { actor: "Jacob Pitts", personaje: "Cooper" },
+            { actor: "Michelle Trachtenberg", personaje: "Jenny" },
+            { actor: "Travis Wester", personaje: "Jamie" },
+            { actor: "Vinnie Jones", personaje: "Mad Maynard" },
+            { actor: "Matt Damon", personaje: "Donny" }
+        ]
+    },
+    "the-bourne-supremacy-2004": {
+        director: "Paul Greengrass",
+        elenco: [
+            { actor: "Matt Damon", personaje: "Jason Bourne" },
+            { actor: "Franka Potente", personaje: "Marie" },
+            { actor: "Brian Cox", personaje: "Ward Abbott" },
+            { actor: "Julia Stiles", personaje: "Nicky Parsons" },
+            { actor: "Karl Urban", personaje: "Kirill" }
+        ]
+    },
+    "oceans-twelve-2004": {
+        director: "Steven Soderbergh",
+        elenco: [
+            { actor: "George Clooney", personaje: "Danny Ocean" },
+            { actor: "Julia Roberts", personaje: "Tess Ocean" },
+            { actor: "Brad Pitt", personaje: "Rusty Ryan" },
+            { actor: "Matt Damon", personaje: "Linus Caldwell" },
+            { actor: "Catherine Zeta-Jones", personaje: "Isabel Lahiri" }
+        ]
+    },
+    "the-brothers-grimm-2005": {
+        director: "Terry Gilliam",
+        elenco: [
+            { actor: "Matt Damon", personaje: "Wilhelm Grimm" },
+            { actor: "Heath Ledger", personaje: "Jacob Grimm" },
+            { actor: "Lena Headey", personaje: "Angelika" },
+            { actor: "Peter Stormare", personaje: "Cavaldi" },
+            { actor: "Monica Bellucci", personaje: "Reina del espejo" }
+        ]
+    },
+    "syriana-2005": {
+        director: "Stephen Gaghan",
+        elenco: [
+            { actor: "George Clooney", personaje: "Bob Barnes" },
+            { actor: "Matt Damon", personaje: "Bryan Woodman" },
+            { actor: "Jeffrey Wright", personaje: "Bennett Holiday" },
+            { actor: "Chris Cooper", personaje: "Jimmy Pope" },
+            { actor: "Amanda Peet", personaje: "Julie Woodman" }
+        ]
+    },
+    "the-departed-2006": {
+        director: "Martin Scorsese",
+        elenco: [
+            { actor: "Leonardo DiCaprio", personaje: "Billy Costigan" },
+            { actor: "Matt Damon", personaje: "Colin Sullivan" },
+            { actor: "Jack Nicholson", personaje: "Frank Costello" },
+            { actor: "Mark Wahlberg", personaje: "Dignam" },
+            { actor: "Martin Sheen", personaje: "Queenan" }
+        ]
+    },
+    "the-good-shepherd-2006": {
+        director: "Robert De Niro",
+        elenco: [
+            { actor: "Matt Damon", personaje: "Edward Wilson" },
+            { actor: "Angelina Jolie", personaje: "Margaret Russell" },
+            { actor: "Robert De Niro", personaje: "Bill Sullivan" },
+            { actor: "Alec Baldwin", personaje: "Sam Murach" },
+            { actor: "William Hurt", personaje: "Philip Allen" }
+        ]
+    },
+    "oceans-thirteen-2007": {
+        director: "Steven Soderbergh",
+        elenco: [
+            { actor: "George Clooney", personaje: "Danny Ocean" },
+            { actor: "Brad Pitt", personaje: "Rusty Ryan" },
+            { actor: "Al Pacino", personaje: "Willy Bank" },
+            { actor: "Matt Damon", personaje: "Linus Caldwell" },
+            { actor: "Don Cheadle", personaje: "Basher Tarr" }
+        ]
+    },
+    "the-bourne-ultimatum-2007": {
+        director: "Paul Greengrass",
+        elenco: [
+            { actor: "Matt Damon", personaje: "Jason Bourne" },
+            { actor: "Julia Stiles", personaje: "Nicky Parsons" },
+            { actor: "David Strathairn", personaje: "Noah Vosen" },
+            { actor: "Scott Glenn", personaje: "Ezra Kramer" },
+            { actor: "Paddy Considine", personaje: "Simon Ross" }
+        ]
+    },
+    "che-part-two-2008": {
+        director: "Steven Soderbergh",
+        elenco: [
+            { actor: "Benicio del Toro", personaje: "Ernesto Che Guevara" },
+            { actor: "Carlos Bardem", personaje: "Moisés Guevara" },
+            { actor: "Demián Bichir", personaje: "Fidel Castro" },
+            { actor: "Joaquim de Almeida", personaje: "Presidente Barrientos" },
+            { actor: "Matt Damon", personaje: "Padre Schwarz" }
+        ]
+    },
+    "ponyo-2008": {
+        director: "Hayao Miyazaki",
+        elenco: [
+            { actor: "Yuria Kozuki", personaje: "Ponyo (voz)" },
+            { actor: "Hiroki Doi", personaje: "Sosuke (voz)" },
+            { actor: "George Tokoro", personaje: "Fujimoto (voz)" },
+            { actor: "Tomoko Yamaguchi", personaje: "Risa (voz)" },
+            { actor: "Yuki Amami", personaje: "Gran Mamare (voz)" },
+            { actor: "Matt Damon", personaje: "Koichi (voz en el doblaje en inglés)" }
+        ]
+    },
+    "the-informant-2009": {
+        director: "Steven Soderbergh",
+        elenco: [
+            { actor: "Matt Damon", personaje: "Mark Whitacre" },
+            { actor: "Scott Bakula", personaje: "Brian Shepard" },
+            { actor: "Joel McHale", personaje: "Robert Herndon" },
+            { actor: "Melanie Lynskey", personaje: "Ginger Whitacre" },
+            { actor: "Tom Papa", personaje: "Mick Andreas" }
+        ]
+    },
+    "invictus-2009": {
+        director: "Clint Eastwood",
+        elenco: [
+            { actor: "Morgan Freeman", personaje: "Nelson Mandela" },
+            { actor: "Matt Damon", personaje: "Francois Pienaar" },
+            { actor: "Tony Kgoroge", personaje: "Jason Tshabalala" },
+            { actor: "Patrick Mofokeng", personaje: "Linga Moonsamy" },
+            { actor: "Matt Stern", personaje: "Hendrick Booyens" }
+        ]
+    },
+    "green-zone-2010": {
+        director: "Paul Greengrass",
+        elenco: [
+            { actor: "Matt Damon", personaje: "Roy Miller" },
+            { actor: "Greg Kinnear", personaje: "Clark Poundstone" },
+            { actor: "Brendan Gleeson", personaje: "Martin Brown" },
+            { actor: "Amy Ryan", personaje: "Lawrie Dayne" },
+            { actor: "Khalid Abdalla", personaje: "Freddy" }
+        ]
+    },
+    "hereafter-2010": {
+        director: "Clint Eastwood",
+        elenco: [
+            { actor: "Matt Damon", personaje: "George Lonegan" },
+            { actor: "Cécile de France", personaje: "Marie Lelay" },
+            { actor: "Bryce Dallas Howard", personaje: "Melanie" },
+            { actor: "Thierry Neuvic", personaje: "Didier" }
+        ]
+    },
+    "true-grit-2010": {
+        director: "Ethan Coen y Joel Coen",
+        elenco: [
+            { actor: "Jeff Bridges", personaje: "Rooster Cogburn" },
+            { actor: "Hailee Steinfeld", personaje: "Mattie Ross" },
+            { actor: "Matt Damon", personaje: "LaBoeuf" },
+            { actor: "Josh Brolin", personaje: "Tom Chaney" },
+            { actor: "Barry Pepper", personaje: "Lucky Ned Pepper" }
+        ]
+    },
+    "30-rock-serie": {
+        director: "Tina Fey (creadora)",
+        elenco: [
+            { actor: "Tina Fey", personaje: "Liz Lemon" },
+            { actor: "Alec Baldwin", personaje: "Jack Donaghy" },
+            { actor: "Tracy Morgan", personaje: "Tracy Jordan" },
+            { actor: "Jane Krakowski", personaje: "Jenna Maroney" },
+            { actor: "Jack McBrayer", personaje: "Kenneth Parcell" },
+            { actor: "Matt Damon", personaje: "Carol Burnett" }
+        ]
+    },
+    "the-adjustment-bureau-2011": {
+        director: "George Nolfi",
+        elenco: [
+            { actor: "Matt Damon", personaje: "David Norris" },
+            { actor: "Emily Blunt", personaje: "Elise Sellas" },
+            { actor: "Anthony Mackie", personaje: "Harry Mitchell" },
+            { actor: "John Slattery", personaje: "Richardson" },
+            { actor: "Michael Kelly", personaje: "Charlie Traynor" }
+        ]
+    },
+    "contagion-2011": {
+        director: "Steven Soderbergh",
+        elenco: [
+            { actor: "Marion Cotillard", personaje: "Leonora Orantes" },
+            { actor: "Matt Damon", personaje: "Mitch Emhoff" },
+            { actor: "Laurence Fishburne", personaje: "Ellis Cheever" },
+            { actor: "Jude Law", personaje: "Alan Krumwiede" },
+            { actor: "Kate Winslet", personaje: "Erin Mears" }
+        ]
+    },
+    "margaret-2011": {
+        director: "Kenneth Lonergan",
+        elenco: [
+            { actor: "Anna Paquin", personaje: "Lisa Cohen" },
+            { actor: "J. Smith-Cameron", personaje: "Joan" },
+            { actor: "Mark Ruffalo", personaje: "Maretti" },
+            { actor: "Jeannie Berlin", personaje: "Emily" },
+            { actor: "Jean Reno", personaje: "Ramon" },
+            { actor: "Matt Damon", personaje: "Sr. Aaron" }
+        ]
+    },
+    "happy-feet-two-2011": {
+        director: "George Miller",
+        elenco: [
+            { actor: "Elijah Wood", personaje: "Mumble (voz)" },
+            { actor: "Robin Williams", personaje: "Ramón / Lovelace (voz)" },
+            { actor: "P!nk", personaje: "Gloria (voz)" },
+            { actor: "Matt Damon", personaje: "Bill (voz)" }
+        ]
+    },
+    "we-bought-a-zoo-2011": {
+        director: "Cameron Crowe",
+        elenco: [
+            { actor: "Matt Damon", personaje: "Benjamin Mee" },
+            { actor: "Scarlett Johansson", personaje: "Kelly Foster" },
+            { actor: "Thomas Haden Church", personaje: "Duncan Mee" },
+            { actor: "Colin Ford", personaje: "Dylan Mee" },
+            { actor: "Maggie Elizabeth Jones", personaje: "Rosie Mee" }
+        ]
+    },
+    "promised-land-2012": {
+        director: "Gus Van Sant",
+        elenco: [
+            { actor: "Matt Damon", personaje: "Steve Butler" },
+            { actor: "Frances McDormand", personaje: "Sue Thomason" },
+            { actor: "John Krasinski", personaje: "Dustin Noble" },
+            { actor: "Rosemarie DeWitt", personaje: "Alice" },
+            { actor: "Hal Holbrook", personaje: "Frank Yates" }
+        ]
+    },
+    "behind-the-candelabra-2013": {
+        director: "Steven Soderbergh",
+        elenco: [
+            { actor: "Michael Douglas", personaje: "Liberace" },
+            { actor: "Matt Damon", personaje: "Scott Thorson" },
+            { actor: "Dan Aykroyd", personaje: "Seymour Heller" },
+            { actor: "Scott Bakula", personaje: "Bob Black" },
+            { actor: "Rob Lowe", personaje: "Dr. Jack Startz" }
+        ]
+    },
+    "elysium-2013": {
+        director: "Neill Blomkamp",
+        elenco: [
+            { actor: "Matt Damon", personaje: "Max" },
+            { actor: "Jodie Foster", personaje: "Delacourt" },
+            { actor: "Sharlto Copley", personaje: "Kruger" },
+            { actor: "Diego Luna", personaje: "Julio" },
+            { actor: "Wagner Moura", personaje: "Spider" }
+        ]
+    },
+    "the-zero-theorem-2013": {
+        director: "Terry Gilliam",
+        elenco: [
+            { actor: "Christoph Waltz", personaje: "Qohen Leth" },
+            { actor: "David Thewlis", personaje: "Joby" },
+            { actor: "Mélanie Thierry", personaje: "Bainsley" },
+            { actor: "Lucas Hedges", personaje: "Bob" },
+            { actor: "Matt Damon", personaje: "Management" }
+        ]
+    },
+    "the-monuments-men-2014": {
+        director: "George Clooney",
+        elenco: [
+            { actor: "George Clooney", personaje: "Frank Stokes" },
+            { actor: "Matt Damon", personaje: "James Granger" },
+            { actor: "Bill Murray", personaje: "Richard Campbell" },
+            { actor: "John Goodman", personaje: "Walter Garfield" },
+            { actor: "Cate Blanchett", personaje: "Claire Simone" }
+        ]
+    },
+    "the-martian-2015": {
+        director: "Ridley Scott",
+        elenco: [
+            { actor: "Matt Damon", personaje: "Mark Watney" },
+            { actor: "Jessica Chastain", personaje: "Melissa Lewis" },
+            { actor: "Kristen Wiig", personaje: "Annie Montrose" },
+            { actor: "Jeff Daniels", personaje: "Teddy Sanders" },
+            { actor: "Michael Peña", personaje: "Rick Martinez" }
+        ]
+    },
+    "jason-bourne-2016": {
+        director: "Paul Greengrass",
+        elenco: [
+            { actor: "Matt Damon", personaje: "Jason Bourne" },
+            { actor: "Tommy Lee Jones", personaje: "Robert Dewey" },
+            { actor: "Alicia Vikander", personaje: "Heather Lee" },
+            { actor: "Vincent Cassel", personaje: "El agente" },
+            { actor: "Julia Stiles", personaje: "Nicky Parsons" }
+        ]
+    },
+    "the-great-wall-2016": {
+        director: "Zhang Yimou",
+        elenco: [
+            { actor: "Matt Damon", personaje: "William" },
+            { actor: "Jing Tian", personaje: "Comandante Lin Mae" },
+            { actor: "Willem Dafoe", personaje: "Ballard" },
+            { actor: "Andy Lau", personaje: "Estratega Wang" },
+            { actor: "Pedro Pascal", personaje: "Tovar" }
+        ]
+    },
+    "downsizing-2017": {
+        director: "Alexander Payne",
+        elenco: [
+            { actor: "Matt Damon", personaje: "Paul Safranek" },
+            { actor: "Christoph Waltz", personaje: "Dusan Mirkovic" },
+            { actor: "Hong Chau", personaje: "Ngoc Lan Tran" },
+            { actor: "Kristen Wiig", personaje: "Audrey Safranek" },
+            { actor: "Rolf Lassgård", personaje: "Dr. Asbjørnsen" }
+        ]
+    },
+    "suburbicon-2017": {
+        director: "George Clooney",
+        elenco: [
+            { actor: "Matt Damon", personaje: "Gardner Lodge" },
+            { actor: "Julianne Moore", personaje: "Margaret / Rose" },
+            { actor: "Noah Jupe", personaje: "Nicky Lodge" },
+            { actor: "Oscar Isaac", personaje: "Bud Cooper" }
+        ]
+    },
+    "unsane-2018": {
+        director: "Steven Soderbergh",
+        elenco: [
+            { actor: "Claire Foy", personaje: "Sawyer Valentini" },
+            { actor: "Joshua Leonard", personaje: "David Strine" },
+            { actor: "Jay Pharoah", personaje: "Nate Hoffman" },
+            { actor: "Juno Temple", personaje: "Violet" },
+            { actor: "Matt Damon", personaje: "Detective Ferguson" }
+        ]
+    },
+    "stillwater-2021": {
+        director: "Tom McCarthy",
+        elenco: [
+            { actor: "Matt Damon", personaje: "Bill Baker" },
+            { actor: "Camille Cottin", personaje: "Virginie" },
+            { actor: "Abigail Breslin", personaje: "Allison" },
+            { actor: "Lilou Siauvaud", personaje: "Maya" },
+            { actor: "Deanna Dunagan", personaje: "Sharon" }
+        ]
+    },
+    "if-2024": {
+        director: "John Krasinski",
+        elenco: [
+            { actor: "Cailey Fleming", personaje: "Bea" },
+            { actor: "Ryan Reynolds", personaje: "Cal" },
+            { actor: "John Krasinski", personaje: "Papá / Marshmallow (voz)" },
+            { actor: "Fiona Shaw", personaje: "Abuela" },
+            { actor: "Steve Carell", personaje: "Blue (voz)" },
+            { actor: "Matt Damon", personaje: "Flower (voz)" }
+        ]
+    },
+    "the-instigators-2024": {
+        director: "Doug Liman",
+        elenco: [
+            { actor: "Matt Damon", personaje: "Rory" },
+            { actor: "Casey Affleck", personaje: "Cobby" },
+            { actor: "Ving Rhames", personaje: "Frank Toomey" },
+            { actor: "Jack Harlow", personaje: "Scalvo" },
+            { actor: "Michael Stuhlbarg", personaje: "Besegai" }
+        ]
+    },
     "the-dark-end-of-the-street-1981": {
         director: "Jan Egleson",
         elenco: [
@@ -30063,6 +30728,16 @@ botonesFiltroAffleck.forEach(boton => {
     });
 });
 inicializarFiltroTipoActor('seccion-ben-affleck', 'btn-filtro-affleck');
+
+const botonesFiltroDamon = document.querySelectorAll('.btn-filtro-damon');
+botonesFiltroDamon.forEach(boton => {
+    boton.addEventListener('click', function() {
+        botonesFiltroDamon.forEach(b => b.classList.remove('activo'));
+        this.classList.add('activo');
+        aplicarFiltroTipoYDecadaActor('seccion-matt-damon', 'btn-filtro-damon');
+    });
+});
+inicializarFiltroTipoActor('seccion-matt-damon', 'btn-filtro-damon');
 
 const botonesFiltroPeretti = document.querySelectorAll('.btn-filtro-peretti');
 botonesFiltroPeretti.forEach(boton => {
