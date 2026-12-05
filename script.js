@@ -494,7 +494,7 @@ const listaMedia = [
     { titulo: "Maul: Shadow Lord", categoria: "sw-animacion", crono: 9, tipo: "Audiodrama", fichaTecnicaId: "sw-maul-shadow-lord", poster: "https://cdn.europosters.eu/image/1300/307057.jpg" },
     { titulo: "Star Wars Rebels", categoria: "sw-animacion", crono: 11, tipo: "Serie", poster: "https://image.tmdb.org/t/p/original/eLrScs6Bs26JMcS8hiZhf7YRROr.jpg" },
     { titulo: "Star Wars: Tales of the Empire", categoria: "sw-animacion", crono: 18.5, tipo: "Serie (Antología)", poster: "https://lumiere-a.akamaihd.net/v1/images/tales-of-the-empire-key-art_2b34360a.jpeg?region=0,0,1688,2500" },
-    { titulo: "Star Wars Resistance", categoria: "sw-animacion", crono: 21, tipo: "Serie", poster: "https://m.media-amazon.com/images/M/MV5BMTkyMTc3NjAwNF5BMl5BanBnXkFtZTgwNTU1ODIyNjM@.V1.jpg" },
+    { titulo: "Star Wars Resistance", categoria: "sw-animacion", crono: 21, tipo: "Serie", fichaTecnicaId: "star-wars-resistance-serie", poster: "https://m.media-amazon.com/images/M/MV5BMTkyMTc3NjAwNF5BMl5BanBnXkFtZTgwNTU1ODIyNjM@.V1.jpg" },
     { titulo: "LEGO Star Wars: Terrifying Tales", categoria: "sw-animacion", crono: 25, tipo: "Especial", fichaTecnicaId: "lego-sw-terrifying-tales", poster: "https://lumiere-a.akamaihd.net/v1/images/image_6c11e3f5.jpeg?region=0,0,675,1000" },
     { titulo: "LEGO Star Wars Holiday Special", categoria: "sw-animacion", crono: 26, tipo: "Especial", poster: "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS29ejXflK4z26fTsqGHjefu3vSJ2xatkwqtEVLO9U-rBdaX0bXX3GhiRI&s=10" },
     { titulo: "LEGO Star Wars: La Reconstrucción de la Galaxia", categoria: "sw-animacion", crono: 27, tipo: "Especial", poster: "https://lumiere-a.akamaihd.net/v1/images/lego-star-wars-rebuild-the-galaxy-sith_100358bf.jpeg" },
@@ -1139,7 +1139,7 @@ const listaMedia = [
     { titulo: "Bugonia", categoria: "oscar-2026", subtipo: "mejor-pelicula", tipo: "Película", poster: "https://image.tmdb.org/t/p/original/zvTRaQSIx453rOiAFDdSKXifz7T.jpg" },
     { titulo: "El Agente Secreto", categoria: "oscar-2026", subtipo: "mejor-pelicula", tipo: "Película", poster: "https://acdn-us.mitiendanube.com/stores/004/687/740/products/pos-04419-d4041a352ba953990517622612447671-1024-1024.webp" },
     { titulo: "F1", categoria: "oscar-2026", subtipo: "mejor-pelicula", tipo: "Película", poster: "https://m.media-amazon.com/images/M/MV5BNGI0MDI4NjEtOWU3ZS00ODQyLWFhYTgtNGYxM2ZkM2Q2YjE3XkEyXkFqcGc@._V1_.jpg" },
-    { titulo: "Frankenstein", categoria: "oscar-2026", subtipo: "mejor-pelicula", tipo: "Película", poster: "https://m.media-amazon.com/images/M/MV5BYzYzNDYxMTQtMTU4OS00MTdlLThhMTQtZjI4NGJmMTZmNmRiXkEyXkFqcGc@._V1_.jpg" },
+    { titulo: "Frankenstein", categoria: "oscar-2026", subtipo: "mejor-pelicula", tipo: "Película", fichaTecnicaId: "frankenstein-2025", poster: "https://m.media-amazon.com/images/M/MV5BYzYzNDYxMTQtMTU4OS00MTdlLThhMTQtZjI4NGJmMTZmNmRiXkEyXkFqcGc@._V1_.jpg" },
     { titulo: "Hamnet", categoria: "oscar-2026", subtipo: "mejor-pelicula", tipo: "Película", poster: "https://competitive.ultracine.com/wp-content/uploads/2025/05/UIP-HAMNET.jpg" },
     { titulo: "Sinners", categoria: "oscar-2026", subtipo: "mejor-pelicula", tipo: "Película", fichaTecnicaId: "sinners-2025", poster: "https://m.media-amazon.com/images/M/MV5BNjIwZWY4ZDEtMmIxZS00NDA4LTg4ZGMtMzUwZTYyNzgxMzk5XkEyXkFqcGc@._V1_.jpg" },
     { titulo: "Marty Supreme", categoria: "oscar-2026", subtipo: "mejor-pelicula", tipo: "Película", poster: "https://s3.amazonaws.com/nightjarprod/content/uploads/sites/193/2026/02/09112829/lYWEXbQgRTR4ZQleSXAgRbxAjvq-scaled.jpg" },
@@ -1393,7 +1393,7 @@ const listaMedia = [
     { titulo: "300", categoria: "zack-snyder", subtipo: "2000", tipo: "Película", poster: "https://image.tmdb.org/t/p/original/staT76AYYNMF2esLjnoCMimgKSy.jpg" },
     { titulo: "Watchmen", categoria: "zack-snyder", subtipo: "2000", tipo: "Película", poster: "https://image.tmdb.org/t/p/original/bUHDON5dA0oUPsJSDWLvHpPca7D.jpg" },
     { titulo: "Legend of the Guardians: The Owls of Ga'Hoole", categoria: "zack-snyder", subtipo: "2010", tipo: "Película", poster: "https://image.tmdb.org/t/p/original/8YzzgB2Y2rfb9zhEok88UjvHuLJ.jpg" },
-    { titulo: "Sucker Punch", categoria: "zack-snyder", subtipo: "2010", tipo: "Película", poster: "https://image.tmdb.org/t/p/original/8oBc33JEnYm3rqPIwGtQXQbP96j.jpg" },
+    { titulo: "Sucker Punch", categoria: "zack-snyder", subtipo: "2010", tipo: "Película", fichaTecnicaId: "sucker-punch-2011", poster: "https://image.tmdb.org/t/p/original/8oBc33JEnYm3rqPIwGtQXQbP96j.jpg" },
     { titulo: "Man of Steel", categoria: "zack-snyder", subtipo: "2010", tipo: "Película", fichaTecnicaId: "man-of-steel", poster: "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQtrrTBfKpVp5mWI445MSXcFokIqvkHM737oEbS9U38ayvSDd4eIG8IVpkn&s=10" },
     { titulo: "Batman v Superman: Dawn of Justice", categoria: "zack-snyder", subtipo: "2010", tipo: "Película", fichaTecnicaId: "batman-v-superman", poster: "https://m.media-amazon.com/images/I/81o7zaih1mL._AC_UF894,1000_QL80_.jpg" },
     { titulo: "Zack Snyder's Justice League", categoria: "zack-snyder", subtipo: "2020", tipo: "Película", fichaTecnicaId: "zack-snyders-justice-league-2021", poster: "https://m.media-amazon.com/images/M/MV5BNDA0MzM5YTctZTU2My00NGQ5LWE2NTEtNDM0MjZmMDBkOTZkXkEyXkFqcGc@._V1_.jpg" },
@@ -1454,7 +1454,7 @@ const listaMedia = [
     { titulo: "Blue Valentine", categoria: "ryan-gosling", subtipo: "2010", tipo: "Película", poster: "https://m.media-amazon.com/images/I/510CkJsGCuL._AC_UF894,1000_QL80_.jpg" },
     { titulo: "All Good Things", categoria: "ryan-gosling", subtipo: "2010", tipo: "Película", poster: "https://m.media-amazon.com/images/M/MV5BMTcwMjIyMTc2Nl5BMl5BanBnXkFtZTcwOTQyMzc5Mw@@._V1_.jpg" },
     { titulo: "Crazy, Stupid, Love", categoria: "ryan-gosling", subtipo: "2010", tipo: "Película", fichaTecnicaId: "crazy-stupid-love-2011", poster: "https://m.media-amazon.com/images/I/61I-Y1LHbjL._AC_UF894,1000_QL80_.jpg" },
-    { titulo: "Drive", categoria: "ryan-gosling", subtipo: "2010", tipo: "Película", poster: "https://www.originalfilmart.com/cdn/shop/products/drive_2011_original_film_art_5000x.jpg?v=1562543564" },
+    { titulo: "Drive", categoria: "ryan-gosling", subtipo: "2010", tipo: "Película", fichaTecnicaId: "drive-2011", poster: "https://www.originalfilmart.com/cdn/shop/products/drive_2011_original_film_art_5000x.jpg?v=1562543564" },
     { titulo: "The Ides of March", categoria: "ryan-gosling", subtipo: "2010", tipo: "Película", fichaTecnicaId: "ides-of-march-2011", poster: "https://m.media-amazon.com/images/M/MV5BNTU4MjkzNTY0OF5BMl5BanBnXkFtZTcwNDI5ODIxNg@@._V1_.jpg" },
     { titulo: "The Place Beyond the Pines", categoria: "ryan-gosling", subtipo: "2010", tipo: "Película", poster: "https://m.media-amazon.com/images/I/518hww-QjyL._AC_UF894,1000_QL80_.jpg" },
     { titulo: "Gangster Squad", categoria: "ryan-gosling", subtipo: "2010", tipo: "Película", fichaTecnicaId: "gangster-squad-2013", poster: "https://cdng.europosters.eu/pod_public/1300/324918.jpg" },
@@ -1499,7 +1499,7 @@ const listaMedia = [
     { titulo: "The Aviator", categoria: "leonardo-dicaprio", subtipo: "2000", tipo: "Película", poster: "https://m.media-amazon.com/images/M/MV5BNTE4ZmE3NjYtMzdiOS00NDNjLWFlNmUtZGRiMGUxOTZjNDE5XkEyXkFqcGc@.V1_FMjpg_UX1000.jpg" },
     { titulo: "The Departed", categoria: "leonardo-dicaprio", subtipo: "2000", tipo: "Película", fichaTecnicaId: "the-departed-2006", poster: "https://image.tmdb.org/t/p/original/f1JUHBq8JoXBz2NVNWeUpL2eVZs.jpg" },
     { titulo: "Blood Diamond", categoria: "leonardo-dicaprio", subtipo: "2000", tipo: "Película", poster: "https://pics.filmaffinity.com/Blood_Diamond-241959500-large.jpg" },
-    { titulo: "Body of Lies", categoria: "leonardo-dicaprio", subtipo: "2000", tipo: "Película", poster: "https://m.media-amazon.com/images/M/MV5BMTgzOTY3MTM0OV5BMl5BanBnXkFtZTcwNjc5MTI5MQ@@.V1.jpg" },
+    { titulo: "Body of Lies", categoria: "leonardo-dicaprio", subtipo: "2000", tipo: "Película", fichaTecnicaId: "body-of-lies-2008", poster: "https://m.media-amazon.com/images/M/MV5BMTgzOTY3MTM0OV5BMl5BanBnXkFtZTcwNjc5MTI5MQ@@.V1.jpg" },
     { titulo: "Revolutionary Road", categoria: "leonardo-dicaprio", subtipo: "2000", tipo: "Película", poster: "https://image.tmdb.org/t/p/original/4GZzNO86SBP9PaOTfBfmD7iGNO5.jpg" },
     { titulo: "Critters 3", categoria: "leonardo-dicaprio", subtipo: "1990", tipo: "Película", poster: "https://m.media-amazon.com/images/M/MV5BMDQ2YTRiYjMtZjkwNC00ZjhiLTliZTAtOWFmYjI3ZTZhZmViXkEyXkFqcGc@.V1.jpg" },
     { titulo: "This Boy's Life", categoria: "leonardo-dicaprio", subtipo: "1990", tipo: "Película", fichaTecnicaId: "this-boys-life-1993", poster: "https://image.tmdb.org/t/p/original/pRMSZfen1Cv1eqwDbtxCBpBqxnU.jpg" },
@@ -2610,6 +2610,58 @@ const listaMedia = [
     { titulo: "Dreams", categoria: "jessica-chastain", subtipo: "2020", tipo: "Película", fichaTecnicaId: "dreams-2025", poster: "https://image.tmdb.org/t/p/w500/xP2EodZfHUiSmblsd67yy3lqQ4F.jpg" },
     { titulo: "Other Mommy", categoria: "jessica-chastain", subtipo: "2020", tipo: "Película", fichaTecnicaId: "other-mommy-2026", poster: "https://image.tmdb.org/t/p/w500/fGRNCssTRrhYZxNzykGGCoMsAVq.jpg" },
     { titulo: "Heartland", categoria: "jessica-chastain", subtipo: "2020", tipo: "Película", fichaTecnicaId: "heartland-2026", poster: "https://image.tmdb.org/t/p/w500/azArOQaVxKa3367XJv2l4ewjsdB.jpg" },
+    { titulo: "Illtown", categoria: "oscar-isaac", subtipo: "1990", tipo: "Película", fichaTecnicaId: "illtown-1996", poster: "https://image.tmdb.org/t/p/w500/biiuspF2nCXHE0ipMP2p8pWZV9o.jpg" },
+    { titulo: "All About the Benjamins", categoria: "oscar-isaac", subtipo: "2000", tipo: "Película", fichaTecnicaId: "all-about-the-benjamins-2002", poster: "https://image.tmdb.org/t/p/w500/565GpHSYDYggjSeAmRHBDvUHcuh.jpg" },
+    { titulo: "Lenny the Wonder Dog", categoria: "oscar-isaac", subtipo: "2000", tipo: "Película", fichaTecnicaId: "lenny-the-wonder-dog-2005", poster: "https://image.tmdb.org/t/p/w500/36IPhGPmTTXjHTSBfUfn1piBIT0.jpg" },
+    { titulo: "Pu-239", categoria: "oscar-isaac", subtipo: "2000", tipo: "Película", fichaTecnicaId: "pu-239-2006", poster: "https://image.tmdb.org/t/p/w500/fRyusBzphrpoEfMNff0jlR0ulQ6.jpg" },
+    { titulo: "The Nativity Story", categoria: "oscar-isaac", subtipo: "2000", tipo: "Película", fichaTecnicaId: "the-nativity-story-2006", poster: "https://image.tmdb.org/t/p/w500/nd0oj0lmEx1X8WraiVkYMZlDjKk.jpg" },
+    { titulo: "The Life Before Her Eyes", categoria: "oscar-isaac", subtipo: "2000", tipo: "Película", fichaTecnicaId: "the-life-before-her-eyes-2008", poster: "https://image.tmdb.org/t/p/w500/1Kmy4EfYegTyQNQeHZomTWvmFPe.jpg" },
+    { titulo: "Body of Lies", categoria: "oscar-isaac", subtipo: "2000", tipo: "Película", fichaTecnicaId: "body-of-lies-2008", poster: "https://image.tmdb.org/t/p/w500/sLjVDPPfNQfAma9XyOqHPClQb2V.jpg" },
+    { titulo: "Che: Part One", categoria: "oscar-isaac", subtipo: "2000", tipo: "Película", fichaTecnicaId: "che-part-one-2008", poster: "https://image.tmdb.org/t/p/w500/ndxoK8RZF1nfHvZzQ3f2sNlkkzg.jpg" },
+    { titulo: "Balibo", categoria: "oscar-isaac", subtipo: "2000", tipo: "Película", fichaTecnicaId: "balibo-2009", poster: "https://image.tmdb.org/t/p/w500/dR0j5BghFAQVApXFJKVqyExVofK.jpg" },
+    { titulo: "Agora", categoria: "oscar-isaac", subtipo: "2000", tipo: "Película", fichaTecnicaId: "agora-2009", poster: "https://image.tmdb.org/t/p/w500/eBCQicPzZJExbdBUIxK41N4uadE.jpg" },
+    { titulo: "Robin Hood", categoria: "oscar-isaac", subtipo: "2010", tipo: "Película", fichaTecnicaId: "robin-hood-2010", poster: "https://image.tmdb.org/t/p/w500/9NS5QGOfck24yL3bZqWeW06PgPC.jpg" },
+    { titulo: "Sucker Punch", categoria: "oscar-isaac", subtipo: "2010", tipo: "Película", fichaTecnicaId: "sucker-punch-2011", poster: "https://image.tmdb.org/t/p/w500/jtaUDnvIiHUd2ranDcjB5AbPx6o.jpg" },
+    { titulo: "Drive", categoria: "oscar-isaac", subtipo: "2010", tipo: "Película", fichaTecnicaId: "drive-2011", poster: "https://image.tmdb.org/t/p/w500/sRUAPNGYOF7OkNbvWbYDMQagkXt.jpg" },
+    { titulo: "W.E.", categoria: "oscar-isaac", subtipo: "2010", tipo: "Película", fichaTecnicaId: "we-2011", poster: "https://image.tmdb.org/t/p/w500/h7iS7g9gg53vN7qTN5LgTuPDtWL.jpg" },
+    { titulo: "For Greater Glory", categoria: "oscar-isaac", subtipo: "2010", tipo: "Película", fichaTecnicaId: "for-greater-glory-2012", poster: "https://image.tmdb.org/t/p/w500/7jgh0ej04j98q2NFpSZLlpDazUo.jpg" },
+    { titulo: "The Bourne Legacy", categoria: "oscar-isaac", subtipo: "2010", tipo: "Película", fichaTecnicaId: "the-bourne-legacy-2012", poster: "https://image.tmdb.org/t/p/w500/wvjxhB1CKbuP6RkrQLou56CyCFH.jpg" },
+    { titulo: "10 Years", categoria: "oscar-isaac", subtipo: "2010", tipo: "Película", fichaTecnicaId: "10-years-2012", poster: "https://image.tmdb.org/t/p/w500/AuCM5jU751cMLKOtHybzUoL6RaX.jpg" },
+    { titulo: "Won't Back Down", categoria: "oscar-isaac", subtipo: "2010", tipo: "Película", fichaTecnicaId: "wont-back-down-2012", poster: "https://image.tmdb.org/t/p/w500/7Repugxu8BQXMYSGpzqRrBjFRna.jpg" },
+    { titulo: "Revenge for Jolly!", categoria: "oscar-isaac", subtipo: "2010", tipo: "Película", fichaTecnicaId: "revenge-for-jolly-2012", poster: "https://image.tmdb.org/t/p/w500/3LDh44NHhTa27TfO0ntWiilogKo.jpg" },
+    { titulo: "Inside Llewyn Davis", categoria: "oscar-isaac", subtipo: "2010", tipo: "Película", fichaTecnicaId: "inside-llewyn-davis-2013", poster: "https://image.tmdb.org/t/p/w500/cjiE3mMvDSYqVBh1iTmPs3RNY3x.jpg" },
+    { titulo: "In Secret", categoria: "oscar-isaac", subtipo: "2010", tipo: "Película", fichaTecnicaId: "in-secret-2014", poster: "https://image.tmdb.org/t/p/w500/VkxiXAt1zl3aw2cID8Xpgl643T.jpg" },
+    { titulo: "The Two Faces of January", categoria: "oscar-isaac", subtipo: "2010", tipo: "Película", fichaTecnicaId: "the-two-faces-of-january-2014", poster: "https://image.tmdb.org/t/p/w500/9Ts7aYrxMlT65tU0UZbmuPEBIc4.jpg" },
+    { titulo: "A Most Violent Year", categoria: "oscar-isaac", subtipo: "2010", tipo: "2010", fichaTecnicaId: "a-most-violent-year-2014", poster: "https://image.tmdb.org/t/p/w500/zCiDRoN6qEWc1OMpslzrqriwgT2.jpg" },
+    { titulo: "Ex Machina", categoria: "oscar-isaac", subtipo: "2010", tipo: "Película", fichaTecnicaId: "ex-machina-2015", poster: "https://image.tmdb.org/t/p/w500/dmJW8IAKHKxFNiUnoDR7JfsK7Rp.jpg" },
+    { titulo: "Show Me a Hero", categoria: "oscar-isaac", subtipo: "2010", tipo: "Serie", fichaTecnicaId: "show-me-a-hero-serie", poster: "https://image.tmdb.org/t/p/w500/wkHSEBUOclmJiHLmIUQu7LRfm2T.jpg" },
+    { titulo: "Star Wars: Episodio VII - El Despertar de la Fuerza", categoria: "oscar-isaac", subtipo: "2010", tipo: "Película", fichaTecnicaId: "sw-episodio-7", poster: "https://lumiere-a.akamaihd.net/v1/images/image_34e17244.jpeg" },
+    { titulo: "Mojave", categoria: "oscar-isaac", subtipo: "2010", tipo: "Película", fichaTecnicaId: "mojave-2016", poster: "https://image.tmdb.org/t/p/w500/eZLpBNG84wAI5c9XCQBa7w78ElX.jpg" },
+    { titulo: "X-Men: Apocalypse", categoria: "oscar-isaac", subtipo: "2010", tipo: "Película", fichaTecnicaId: "xmen-apocalypse", poster: "https://www.scifinow.co.uk/wp-content/uploads/2015/12/xmen_apocalypse_ver2.jpg" },
+    { titulo: "The Promise", categoria: "oscar-isaac", subtipo: "2010", tipo: "2010", fichaTecnicaId: "the-promise-2016", poster: "https://image.tmdb.org/t/p/original/qM61fndC3TN023zapoNVuNIgU72.jpg" },
+    { titulo: "Suburbicon", categoria: "oscar-isaac", subtipo: "2010", tipo: "2010", fichaTecnicaId: "suburbicon-2017", poster: "https://image.tmdb.org/t/p/w500/yqYwf0kPK2SaCWM80msl4nYK6U7.jpg" },
+    { titulo: "Star Wars: Episodio VIII - Los Últimos Jedi", categoria: "oscar-isaac", subtipo: "2010", tipo: "Película", fichaTecnicaId: "sw-episodio-8", poster: "https://lumiere-a.akamaihd.net/v1/images/image_b81e5aed.jpeg" },
+    { titulo: "Annihilation", categoria: "oscar-isaac", subtipo: "2010", tipo: "Película", fichaTecnicaId: "annihilation-2018", poster: "https://image.tmdb.org/t/p/w500/4YRplSk6BhH6PRuE9gfyw9byUJ6.jpg" },
+    { titulo: "Operation Finale", categoria: "oscar-isaac", subtipo: "2010", tipo: "Película", fichaTecnicaId: "operation-finale-2018", poster: "https://image.tmdb.org/t/p/w500/oj60k0DMZrCN6Taad4XOjFivyrW.jpg" },
+    { titulo: "Life Itself", categoria: "oscar-isaac", subtipo: "2010", tipo: "Película", fichaTecnicaId: "life-itself-2018", poster: "https://image.tmdb.org/t/p/w500/9WTm4zKhQ57qt43xm3V0mVhajM.jpg" },
+    { titulo: "Star Wars Resistance", categoria: "oscar-isaac", subtipo: "2010", tipo: "Serie", fichaTecnicaId: "star-wars-resistance-serie", poster: "https://image.tmdb.org/t/p/w500/7WfY2Yw7C3mdldSP8oxkjmfF7VJ.jpg" },
+    { titulo: "At Eternity's Gate", categoria: "oscar-isaac", subtipo: "2010", tipo: "Película", fichaTecnicaId: "at-eternitys-gate-2018", poster: "https://image.tmdb.org/t/p/w500/7rUnZrcSyfwfloeI5aoccztSLSg.jpg" },
+    { titulo: "Spider-Man: Into the Spider-Verse", categoria: "oscar-isaac", subtipo: "2010", tipo: "Película", fichaTecnicaId: "spider-man-into-the-spider-verse", poster: "https://image.tmdb.org/t/p/original/mxaqynZmrnSttakmULyIb87mxeL.jpg" },
+    { titulo: "Triple Frontier", categoria: "oscar-isaac", subtipo: "2010", tipo: "2010", fichaTecnicaId: "triple-frontier-2019", poster: "https://image.tmdb.org/t/p/w500/aBw8zYuAljVM1FeK5bZKITPH8ZD.jpg" },
+    { titulo: "The Addams Family", categoria: "oscar-isaac", subtipo: "2010", tipo: "Película", fichaTecnicaId: "the-addams-family-2019", poster: "https://image.tmdb.org/t/p/w500/vJlWLbNpek5j6iLwKWS238v40EF.jpg" },
+    { titulo: "Star Wars: Episodio IX - El Ascenso de Skywalker", categoria: "oscar-isaac", subtipo: "2010", tipo: "Película", fichaTecnicaId: "sw-episodio-9", poster: "https://ew.com/thmb/ET-SRSQ4HIdJuBOZ7mAKXWOc3aQ=/2000x0/filters:no_upscale():max_bytes(150000):strip_icc()/ecwe_nmu0aaqbms-2000-7ab12ead751644029b8235a49bdf9906.jpg" },
+    { titulo: "Legend of Destruction", categoria: "oscar-isaac", subtipo: "2020", tipo: "Película", fichaTecnicaId: "legend-of-destruction-2021", poster: "https://image.tmdb.org/t/p/w500/lcFetpSuVvYyIRWaufDEMc0hKfy.jpg" },
+    { titulo: "Scenes from a Marriage", categoria: "oscar-isaac", subtipo: "2020", tipo: "2020", fichaTecnicaId: "scenes-from-a-marriage-serie", poster: "https://image.tmdb.org/t/p/w500/kmQMvnx1fCL8kpL7Wf5zoTnvcro.jpg" },
+    { titulo: "The Card Counter", categoria: "oscar-isaac", subtipo: "2020", tipo: "Película", fichaTecnicaId: "the-card-counter-2021", poster: "https://image.tmdb.org/t/p/w500/bT3mTv5mTd38iuVLQm5eC3ePr1N.jpg" },
+    { titulo: "Dune: Parte Uno", categoria: "oscar-isaac", subtipo: "2020", tipo: "mejor-pelicula", fichaTecnicaId: "dune-parte-uno", poster: "https://cdn.europosters.eu/image/1300/302577.jpg" },
+    { titulo: "The Addams Family 2", categoria: "oscar-isaac", subtipo: "2020", tipo: "Película", fichaTecnicaId: "the-addams-family-2-2021", poster: "https://image.tmdb.org/t/p/w500/fxHf5HfDksVf1AkDGZZr2iX90gj.jpg" },
+    { titulo: "Big Gold Brick", categoria: "oscar-isaac", subtipo: "2020", tipo: "Película", fichaTecnicaId: "big-gold-brick-2022", poster: "https://image.tmdb.org/t/p/w500/pioc0HaWG2Cf3zoDEGjTgJOSBvv.jpg" },
+    { titulo: "Moon Knight", categoria: "oscar-isaac", subtipo: "2020", tipo: "Serie", fichaTecnicaId: "moon-knight-2022", poster: "https://m.media-amazon.com/images/I/71pAwt4KT6L.jpg" },
+    { titulo: "Spider-Man: Across the Spider-Verse", categoria: "oscar-isaac", subtipo: "2020", tipo: "Película", fichaTecnicaId: "spider-man-across-the-spider-verse-2023", poster: "https://image.tmdb.org/t/p/original/3Ng6tqu3aaP00uh803vNN3iRXiE.jpg" },
+    { titulo: "The King of Kings", categoria: "oscar-isaac", subtipo: "2020", tipo: "Película", fichaTecnicaId: "the-king-of-kings-2025", poster: "https://image.tmdb.org/t/p/w500/mKKDrLpg73vYpjX7He4QCykU81R.jpg" },
+    { titulo: "Frankenstein", categoria: "oscar-isaac", subtipo: "2020", tipo: "Película", fichaTecnicaId: "frankenstein-2025", poster: "https://image.tmdb.org/t/p/w500/rJjNMlxbjO34myMlzZJAOORBg2O.jpg" },
+    { titulo: "Beef", categoria: "oscar-isaac", subtipo: "2020", tipo: "Serie", fichaTecnicaId: "beef-serie", poster: "https://image.tmdb.org/t/p/w500/ckbbhxX1jQbNKWLRdnHpPTL277F.jpg" },
+    { titulo: "In the Hand of Dante", categoria: "oscar-isaac", subtipo: "2020", tipo: "Película", fichaTecnicaId: "in-the-hand-of-dante-2026", poster: "https://image.tmdb.org/t/p/w500/nPPIufTBnzEg0d7NoR5RLL1oPra.jpg" },
     { titulo: "Nya tider", categoria: "rebecca-ferguson", subtipo: "1990", tipo: "Serie", fichaTecnicaId: "nya-tider-serie", poster: "https://image.tmdb.org/t/p/w500/3dodshdES4YlIr71mhMoMR4YUpg.jpg" },
     { titulo: "Ocean Ave.", categoria: "rebecca-ferguson", subtipo: "2000", tipo: "Serie", fichaTecnicaId: "ocean-ave-serie", poster: "https://image.tmdb.org/t/p/w500/omD2bYcAhlkBNnSViBEEBcvO4On.jpg" },
     { titulo: "Drowning Ghost", categoria: "rebecca-ferguson", subtipo: "2000", tipo: "Película", fichaTecnicaId: "drowning-ghost-2004", poster: "https://image.tmdb.org/t/p/w500/zkoh6mbwquEkqw8npcC1Ym7po10.jpg" },
@@ -6787,6 +6839,16 @@ const colecciones = [
         peliculas: []
     },
     {
+        id: "oscar-isaac",
+        titulo: "Oscar Isaac",
+        categoria: "actores",
+        poster: "https://image.tmdb.org/t/p/w500/cjiE3mMvDSYqVBh1iTmPs3RNY3x.jpg",
+        esContenedor: true,
+        etiqueta: "Actor",
+        progresoCategoria: "oscar-isaac",
+        peliculas: []
+    },
+    {
         id: "jessica-chastain",
         titulo: "Jessica Chastain",
         categoria: "actores",
@@ -10565,6 +10627,7 @@ function abrirColeccion(colId) {
         'emma-watson': '.btn-filtro-watson[data-tipo="2010"]',
         'chris-pratt': '.btn-filtro-chrispratt[data-tipo="2020"]',
         'chris-evans': '.btn-filtro-chrisevans[data-tipo="2020"]',
+        'oscar-isaac': '.btn-filtro-oisaac[data-tipo="2020"]',
         'jessica-chastain': '.btn-filtro-jchastain[data-tipo="2020"]',
         'rebecca-ferguson': '.btn-filtro-rferguson[data-tipo="2020"]',
         'george-clooney': '.btn-filtro-clooney[data-tipo="2020"]',
@@ -10861,6 +10924,7 @@ function renderizarContenido() {
         "emma-watson": "seccion-emma-watson",
         "chris-pratt": "seccion-chris-pratt",
         "chris-evans": "seccion-chris-evans",
+        "oscar-isaac": "seccion-oscar-isaac",
         "jessica-chastain": "seccion-jessica-chastain",
         "rebecca-ferguson": "seccion-rebecca-ferguson",
         "george-clooney": "seccion-george-clooney",
@@ -12246,6 +12310,41 @@ botonesFiltroBiblioteca.forEach(boton => {
 // idFicha -> títulos alternativos separados por "|". Para sumar uno nuevo, agregá una línea.
 // ==========================================
 const TITULOS_ES_BUSQUEDA = {
+    "all-about-the-benjamins-2002": "Todo por los Benjamins|Cuestión de dinero",
+    "pu-239-2006": "Plutonio 239",
+    "the-nativity-story-2006": "Jesús: El nacimiento|Natividad",
+    "the-life-before-her-eyes-2008": "La vida ante sus ojos",
+    "che-part-one-2008": "Che: El argentino",
+    "body-of-lies-2008": "Red de mentiras",
+    "agora-2009": "Ágora",
+    "balibo-2009": "Balibó",
+    "robin-hood-2010": "Robin Hood: El príncipe de los ladrones 2010",
+    "sucker-punch-2011": "Mundo surreal",
+    "we-2011": "El romance del siglo|W.E.: El romance que cambió la historia",
+    "10-years-2012": "10 años",
+    "drive-2011": "Drive: El escape",
+    "for-greater-glory-2012": "Cristiada",
+    "revenge-for-jolly-2012": "Venganza por Jolly",
+    "the-bourne-legacy-2012": "El legado de Bourne",
+    "wont-back-down-2012": "Un lugar para soñar|Sin retroceder",
+    "inside-llewyn-davis-2013": "Balada de un hombre común|A propósito de Llewyn Davis",
+    "in-secret-2014": "En secreto|Thérèse",
+    "the-two-faces-of-january-2014": "Las dos caras de enero",
+    "ex-machina-2015": "Ex_Machina",
+    "annihilation-2018": "Aniquilación",
+    "operation-finale-2018": "Operación final",
+    "at-eternitys-gate-2018": "Van Gogh en la puerta de la eternidad|En la puerta de la eternidad",
+    "life-itself-2018": "Como la vida misma|La vida misma",
+    "the-addams-family-2019": "Los locos Addams|La familia Addams",
+    "the-card-counter-2021": "El contador de cartas",
+    "the-addams-family-2-2021": "Los locos Addams 2|La familia Addams 2",
+    "legend-of-destruction-2021": "La leyenda de la destrucción",
+    "the-king-of-kings-2025": "Rey de reyes|El rey de reyes",
+    "frankenstein-2025": "Frankenstein de Guillermo del Toro",
+    "in-the-hand-of-dante-2026": "En la mano de Dante",
+    "show-me-a-hero-serie": "Muéstrame un héroe",
+    "star-wars-resistance-serie": "La resistencia",
+    "beef-serie": "Bronca",
     "stolen-2009": "Stolen Lives|Vidas robadas",
     "the-debt-2011": "La deuda|Al filo de la mentira",
     "take-shelter-2011": "Atormentado",
@@ -18588,6 +18687,23 @@ if (btnVolverFichaHawkeyeSerie) {
     }
 });
 
+const btnVolverOIsaac = document.getElementById('btn-volver-oscar-isaac');
+if (btnVolverOIsaac) {
+    btnVolverOIsaac.addEventListener('click', () => cambiarSeccion(document.getElementById('seccion-actores')));
+}
+
+["illtown-1996","all-about-the-benjamins-2002","lenny-the-wonder-dog-2005","pu-239-2006","the-nativity-story-2006","the-life-before-her-eyes-2008","che-part-one-2008","body-of-lies-2008","agora-2009","balibo-2009","robin-hood-2010","sucker-punch-2011","we-2011","10-years-2012","drive-2011","for-greater-glory-2012","revenge-for-jolly-2012","the-bourne-legacy-2012","wont-back-down-2012","inside-llewyn-davis-2013","in-secret-2014","the-two-faces-of-january-2014","ex-machina-2015","mojave-2016","annihilation-2018","operation-finale-2018","at-eternitys-gate-2018","life-itself-2018","the-addams-family-2019","the-card-counter-2021","the-addams-family-2-2021","big-gold-brick-2022","legend-of-destruction-2021","the-king-of-kings-2025","frankenstein-2025","in-the-hand-of-dante-2026","show-me-a-hero-serie","star-wars-resistance-serie","beef-serie"].forEach(id => {
+    const btn = document.getElementById('btn-volver-ficha-' + id);
+    if (btn) {
+        btn.addEventListener('click', () => {
+            const seccionFicha = document.getElementById('seccion-ficha-' + id);
+            const idOrigen = seccionFicha ? seccionFicha.dataset.origen : '';
+            const seccionOrigen = idOrigen ? document.getElementById(idOrigen) : null;
+            cambiarSeccion(seccionOrigen || document.getElementById('seccion-oscar-isaac'));
+        });
+    }
+});
+
 const btnVolverJChastain = document.getElementById('btn-volver-jessica-chastain');
 if (btnVolverJChastain) {
     btnVolverJChastain.addEventListener('click', () => cambiarSeccion(document.getElementById('seccion-actores')));
@@ -18633,6 +18749,45 @@ const btnVolverFichaLegoJurassicWorld = document.getElementById('btn-volver-fich
 // nueva, mientras el juego ya esté agregado a alguna colección.
 // ==========================================
 const FICHAS_TECNICAS_TITULOS = {
+    "illtown-1996": "Illtown",
+    "all-about-the-benjamins-2002": "All About the Benjamins",
+    "lenny-the-wonder-dog-2005": "Lenny the Wonder Dog",
+    "pu-239-2006": "Pu-239",
+    "the-nativity-story-2006": "The Nativity Story",
+    "the-life-before-her-eyes-2008": "The Life Before Her Eyes",
+    "che-part-one-2008": "Che: Part One",
+    "body-of-lies-2008": "Body of Lies",
+    "agora-2009": "Agora",
+    "balibo-2009": "Balibo",
+    "robin-hood-2010": "Robin Hood",
+    "sucker-punch-2011": "Sucker Punch",
+    "we-2011": "W.E.",
+    "10-years-2012": "10 Years",
+    "drive-2011": "Drive",
+    "for-greater-glory-2012": "For Greater Glory",
+    "revenge-for-jolly-2012": "Revenge for Jolly!",
+    "the-bourne-legacy-2012": "The Bourne Legacy",
+    "wont-back-down-2012": "Won't Back Down",
+    "inside-llewyn-davis-2013": "Inside Llewyn Davis",
+    "in-secret-2014": "In Secret",
+    "the-two-faces-of-january-2014": "The Two Faces of January",
+    "ex-machina-2015": "Ex Machina",
+    "mojave-2016": "Mojave",
+    "annihilation-2018": "Annihilation",
+    "operation-finale-2018": "Operation Finale",
+    "at-eternitys-gate-2018": "At Eternity's Gate",
+    "life-itself-2018": "Life Itself",
+    "the-addams-family-2019": "The Addams Family",
+    "the-card-counter-2021": "The Card Counter",
+    "the-addams-family-2-2021": "The Addams Family 2",
+    "big-gold-brick-2022": "Big Gold Brick",
+    "legend-of-destruction-2021": "Legend of Destruction",
+    "the-king-of-kings-2025": "The King of Kings",
+    "frankenstein-2025": "Frankenstein",
+    "in-the-hand-of-dante-2026": "In the Hand of Dante",
+    "show-me-a-hero-serie": "Show Me a Hero",
+    "star-wars-resistance-serie": "Star Wars Resistance",
+    "beef-serie": "Beef",
     "jolene-2008": "Jolene",
     "stolen-2009": "Stolen",
     "the-debt-2011": "The Debt",
@@ -20117,6 +20272,387 @@ function inyectarReparto(seccionFichaId, elenco, director) {
 }
 
 const REPARTO_PELICULAS = {
+    "illtown-1996": {
+        director: "Nick Gomez",
+        elenco: [
+            { actor: "Michael Rapaport", personaje: "Dante" },
+            { actor: "Lili Taylor", personaje: "Micky" },
+            { actor: "Adam Trese", personaje: "Gabriel" },
+            { actor: "Kevin Corrigan", personaje: "Francis (Cisco)" },
+            { actor: "Oscar Isaac", personaje: "Pool Boy" }
+        ]
+    },
+    "all-about-the-benjamins-2002": {
+        director: "Kevin Bray",
+        elenco: [
+            { actor: "Ice Cube", personaje: "Bucum" },
+            { actor: "Mike Epps", personaje: "Reggie" },
+            { actor: "Eva Mendes", personaje: "Gina" },
+            { actor: "Tommy Flanagan", personaje: "Williamson" },
+            { actor: "Oscar Isaac", personaje: "Frank" }
+        ]
+    },
+    "lenny-the-wonder-dog-2005": {
+        director: "Oren Goldman y Stav Ozdoba",
+        elenco: [
+            { actor: "Andy Richter", personaje: "Lenny (voz)" },
+            { actor: "Sammy Kahn", personaje: "Zach" },
+            { actor: "Joe Morton", personaje: "Dr. Island" },
+            { actor: "Craig Ferguson", personaje: "Dr. Richard Wagner" },
+            { actor: "Oscar Isaac", personaje: "Detective Fartman" }
+        ]
+    },
+    "pu-239-2006": {
+        director: "Scott Z. Burns",
+        elenco: [
+            { actor: "Paddy Considine", personaje: "Timofey" },
+            { actor: "Radha Mitchell", personaje: "Marina" },
+            { actor: "Oscar Isaac", personaje: "Shiv" }
+        ]
+    },
+    "the-nativity-story-2006": {
+        director: "Catherine Hardwicke",
+        elenco: [
+            { actor: "Keisha Castle-Hughes", personaje: "María" },
+            { actor: "Oscar Isaac", personaje: "José" },
+            { actor: "Hiam Abbass", personaje: "Ana" },
+            { actor: "Shaun Toub", personaje: "Joaquín" },
+            { actor: "Ciarán Hinds", personaje: "Herodes" }
+        ]
+    },
+    "the-life-before-her-eyes-2008": {
+        director: "Vadim Perelman",
+        elenco: [
+            { actor: "Uma Thurman", personaje: "Diana" },
+            { actor: "Evan Rachel Wood", personaje: "Diana joven" },
+            { actor: "Eva Amurri", personaje: "Maureen" },
+            { actor: "Brett Cullen", personaje: "Paul McFee" },
+            { actor: "Oscar Isaac", personaje: "Marcus" }
+        ]
+    },
+    "che-part-one-2008": {
+        director: "Steven Soderbergh",
+        elenco: [
+            { actor: "Benicio del Toro", personaje: "Ernesto Che Guevara" },
+            { actor: "Demián Bichir", personaje: "Fidel Castro" },
+            { actor: "Santiago Cabrera", personaje: "Camilo Cienfuegos" },
+            { actor: "Vladimir Cruz", personaje: "Ramiro Valdés Menéndez" },
+            { actor: "Oscar Isaac", personaje: "Intérprete" }
+        ]
+    },
+    "body-of-lies-2008": {
+        director: "Ridley Scott",
+        elenco: [
+            { actor: "Leonardo DiCaprio", personaje: "Roger Ferris" },
+            { actor: "Russell Crowe", personaje: "Ed Hoffman" },
+            { actor: "Golshifteh Farahani", personaje: "Aisha" },
+            { actor: "Mark Strong", personaje: "Hani" },
+            { actor: "Oscar Isaac", personaje: "Bassam" }
+        ]
+    },
+    "agora-2009": {
+        director: "Alejandro Amenábar",
+        elenco: [
+            { actor: "Rachel Weisz", personaje: "Hipatia" },
+            { actor: "Max Minghella", personaje: "Davo" },
+            { actor: "Oscar Isaac", personaje: "Orestes" },
+            { actor: "Ashraf Barhom", personaje: "Amonio" },
+            { actor: "Michael Lonsdale", personaje: "Teón" }
+        ]
+    },
+    "balibo-2009": {
+        director: "Robert Connolly",
+        elenco: [
+            { actor: "Anthony LaPaglia", personaje: "Roger East" },
+            { actor: "Oscar Isaac", personaje: "José Ramos-Horta" },
+            { actor: "Nathan Phillips", personaje: "Malcolm Rennie" },
+            { actor: "Damon Gameau", personaje: "Greg Shackleton" }
+        ]
+    },
+    "robin-hood-2010": {
+        director: "Ridley Scott",
+        elenco: [
+            { actor: "Russell Crowe", personaje: "Robin Longstride" },
+            { actor: "Cate Blanchett", personaje: "Marion Loxley" },
+            { actor: "Mark Strong", personaje: "Godfrey" },
+            { actor: "William Hurt", personaje: "William Marshal" },
+            { actor: "Oscar Isaac", personaje: "Príncipe Juan" }
+        ]
+    },
+    "sucker-punch-2011": {
+        director: "Zack Snyder",
+        elenco: [
+            { actor: "Emily Browning", personaje: "Babydoll" },
+            { actor: "Abbie Cornish", personaje: "Sweet Pea" },
+            { actor: "Jena Malone", personaje: "Rocket" },
+            { actor: "Vanessa Hudgens", personaje: "Blondie" },
+            { actor: "Oscar Isaac", personaje: "Blue Jones" }
+        ]
+    },
+    "we-2011": {
+        director: "Madonna",
+        elenco: [
+            { actor: "Abbie Cornish", personaje: "Wally Winthrop" },
+            { actor: "Andrea Riseborough", personaje: "Wallis Simpson" },
+            { actor: "James D'Arcy", personaje: "Eduardo" },
+            { actor: "Oscar Isaac", personaje: "Evgeni" }
+        ]
+    },
+    "10-years-2012": {
+        director: "Jamie Linden",
+        elenco: [
+            { actor: "Channing Tatum", personaje: "Jake" },
+            { actor: "Jenna Dewan", personaje: "Jess" },
+            { actor: "Justin Long", personaje: "Marty" },
+            { actor: "Oscar Isaac", personaje: "Reeves" },
+            { actor: "Chris Pratt", personaje: "Cully" }
+        ]
+    },
+    "drive-2011": {
+        director: "Nicolas Winding Refn",
+        elenco: [
+            { actor: "Ryan Gosling", personaje: "Driver" },
+            { actor: "Carey Mulligan", personaje: "Irene" },
+            { actor: "Bryan Cranston", personaje: "Shannon" },
+            { actor: "Albert Brooks", personaje: "Bernie Rose" },
+            { actor: "Oscar Isaac", personaje: "Standard" }
+        ]
+    },
+    "for-greater-glory-2012": {
+        director: "Dean Wright",
+        elenco: [
+            { actor: "Andy Garcia", personaje: "Enrique Gorostieta Velarde" },
+            { actor: "Eva Longoria", personaje: "Tulita" },
+            { actor: "Oscar Isaac", personaje: "Victoriano 'El Catorce' Ramírez" },
+            { actor: "Peter O'Toole", personaje: "Padre Christopher" },
+            { actor: "Rubén Blades", personaje: "Presidente Calles" }
+        ]
+    },
+    "revenge-for-jolly-2012": {
+        director: "Chadd Harbold",
+        elenco: [
+            { actor: "Brian Petsos", personaje: "Harry" },
+            { actor: "Oscar Isaac", personaje: "Cecil" },
+            { actor: "Elijah Wood", personaje: "Thomas" },
+            { actor: "Kristen Wiig", personaje: "Angela" },
+            { actor: "Adam Brody", personaje: "Danny" }
+        ]
+    },
+    "the-bourne-legacy-2012": {
+        director: "Tony Gilroy",
+        elenco: [
+            { actor: "Jeremy Renner", personaje: "Aaron Cross" },
+            { actor: "Rachel Weisz", personaje: "Dra. Marta Shearing" },
+            { actor: "Edward Norton", personaje: "Byer" },
+            { actor: "Stacy Keach", personaje: "Turso" },
+            { actor: "Oscar Isaac", personaje: "Outcome #3" }
+        ]
+    },
+    "wont-back-down-2012": {
+        director: "Daniel Barnz",
+        elenco: [
+            { actor: "Viola Davis", personaje: "Nona Alberts" },
+            { actor: "Maggie Gyllenhaal", personaje: "Jamie Fitzpatrick" },
+            { actor: "Ving Rhames", personaje: "Director Thompson" },
+            { actor: "Rosie Perez", personaje: "Breena Harper" },
+            { actor: "Oscar Isaac", personaje: "Michael Perry" }
+        ]
+    },
+    "inside-llewyn-davis-2013": {
+        director: "Joel Coen y Ethan Coen",
+        elenco: [
+            { actor: "Oscar Isaac", personaje: "Llewyn Davis" },
+            { actor: "Carey Mulligan", personaje: "Jean" },
+            { actor: "Justin Timberlake", personaje: "Jim" },
+            { actor: "Ethan Phillips", personaje: "Mitch Gorfein" },
+            { actor: "Robin Bartlett", personaje: "Lillian Gorfein" }
+        ]
+    },
+    "in-secret-2014": {
+        director: "Charlie Stratton",
+        elenco: [
+            { actor: "Elizabeth Olsen", personaje: "Thérèse Raquin" },
+            { actor: "Oscar Isaac", personaje: "Laurent LeClaire" },
+            { actor: "Tom Felton", personaje: "Camille Raquin" },
+            { actor: "Jessica Lange", personaje: "Madame Raquin" },
+            { actor: "Matt Lucas", personaje: "Olivier" }
+        ]
+    },
+    "the-two-faces-of-january-2014": {
+        director: "Hossein Amini",
+        elenco: [
+            { actor: "Viggo Mortensen", personaje: "Chester MacFarland" },
+            { actor: "Kirsten Dunst", personaje: "Colette MacFarland" },
+            { actor: "Oscar Isaac", personaje: "Rydal Keener" },
+            { actor: "Daisy Bevan", personaje: "Lauren" }
+        ]
+    },
+    "ex-machina-2015": {
+        director: "Alex Garland",
+        elenco: [
+            { actor: "Domhnall Gleeson", personaje: "Caleb" },
+            { actor: "Alicia Vikander", personaje: "Ava" },
+            { actor: "Oscar Isaac", personaje: "Nathan" },
+            { actor: "Sonoya Mizuno", personaje: "Kyoko" }
+        ]
+    },
+    "mojave-2016": {
+        director: "William Monahan",
+        elenco: [
+            { actor: "Garrett Hedlund", personaje: "Thomas" },
+            { actor: "Oscar Isaac", personaje: "Jack" },
+            { actor: "Louise Bourgoin", personaje: "Milly" },
+            { actor: "Walton Goggins", personaje: "Jim" },
+            { actor: "Mark Wahlberg", personaje: "Norman" }
+        ]
+    },
+    "annihilation-2018": {
+        director: "Alex Garland",
+        elenco: [
+            { actor: "Natalie Portman", personaje: "Lena" },
+            { actor: "Jennifer Jason Leigh", personaje: "Dra. Ventress" },
+            { actor: "Gina Rodriguez", personaje: "Anya Thorensen" },
+            { actor: "Tessa Thompson", personaje: "Josie Radek" },
+            { actor: "Oscar Isaac", personaje: "Kane" }
+        ]
+    },
+    "operation-finale-2018": {
+        director: "Chris Weitz",
+        elenco: [
+            { actor: "Oscar Isaac", personaje: "Peter Malkin" },
+            { actor: "Ben Kingsley", personaje: "Adolf Eichmann" },
+            { actor: "Mélanie Laurent", personaje: "Hanna Elian" },
+            { actor: "Nick Kroll", personaje: "Rafi Eitan" },
+            { actor: "Peter Strauss", personaje: "Lothar Hermann" }
+        ]
+    },
+    "at-eternitys-gate-2018": {
+        director: "Julian Schnabel",
+        elenco: [
+            { actor: "Willem Dafoe", personaje: "Vincent van Gogh" },
+            { actor: "Rupert Friend", personaje: "Theo van Gogh" },
+            { actor: "Oscar Isaac", personaje: "Paul Gauguin" },
+            { actor: "Mads Mikkelsen", personaje: "El sacerdote" },
+            { actor: "Mathieu Amalric", personaje: "Dr. Paul Gachet" }
+        ]
+    },
+    "life-itself-2018": {
+        director: "Dan Fogelman",
+        elenco: [
+            { actor: "Oscar Isaac", personaje: "Will Dempsey" },
+            { actor: "Olivia Wilde", personaje: "Abby Dempsey" },
+            { actor: "Annette Bening", personaje: "Dra. Cait Morris" },
+            { actor: "Antonio Banderas", personaje: "Vincent Saccione" }
+        ]
+    },
+    "the-addams-family-2019": {
+        director: "Conrad Vernon y Greg Tiernan",
+        elenco: [
+            { actor: "Oscar Isaac", personaje: "Gómez Addams (voz)" },
+            { actor: "Charlize Theron", personaje: "Morticia Addams (voz)" },
+            { actor: "Chloë Grace Moretz", personaje: "Merlina Addams (voz)" },
+            { actor: "Finn Wolfhard", personaje: "Pericles Addams (voz)" },
+            { actor: "Nick Kroll", personaje: "Tío Lucas (voz)" }
+        ]
+    },
+    "the-card-counter-2021": {
+        director: "Paul Schrader",
+        elenco: [
+            { actor: "Oscar Isaac", personaje: "William Tell" },
+            { actor: "Tiffany Haddish", personaje: "La Linda" },
+            { actor: "Tye Sheridan", personaje: "Cirk" },
+            { actor: "Willem Dafoe", personaje: "Gordo" }
+        ]
+    },
+    "the-addams-family-2-2021": {
+        director: "Greg Tiernan y Conrad Vernon",
+        elenco: [
+            { actor: "Oscar Isaac", personaje: "Gómez Addams (voz)" },
+            { actor: "Charlize Theron", personaje: "Morticia Addams (voz)" },
+            { actor: "Chloë Grace Moretz", personaje: "Merlina Addams (voz)" },
+            { actor: "Javon Walton", personaje: "Pericles Addams (voz)" },
+            { actor: "Nick Kroll", personaje: "Tío Lucas (voz)" }
+        ]
+    },
+    "big-gold-brick-2022": {
+        director: "Brian Petsos",
+        elenco: [
+            { actor: "Emory Cohen", personaje: "Samuel Liston" },
+            { actor: "Andy Garcia", personaje: "Floyd Deveraux" },
+            { actor: "Megan Fox", personaje: "Jacqueline" },
+            { actor: "Lucy Hale", personaje: "Lily" },
+            { actor: "Oscar Isaac", personaje: "Anselm" }
+        ]
+    },
+    "legend-of-destruction-2021": {
+        director: "Gidi Dar",
+        elenco: [
+            { actor: "Igal Naor", personaje: "Juan de Giscala (voz)" },
+            { actor: "Amos Tamam", personaje: "Simón Bar Giora (voz)" },
+            { actor: "Moni Moshonov", personaje: "Rabí Yohanan ben Zakai (voz)" },
+            { actor: "Yaël Abecassis", personaje: "Reina Berenice (voz)" },
+            { actor: "Oscar Isaac", personaje: "Ben Batih (voz en el doblaje en inglés)" }
+        ]
+    },
+    "the-king-of-kings-2025": {
+        director: "Jang Seong-ho",
+        elenco: [
+            { actor: "Oscar Isaac", personaje: "Jesús (voz)" },
+            { actor: "Kenneth Branagh", personaje: "Charles Dickens (voz)" },
+            { actor: "Uma Thurman", personaje: "Catherine Dickens (voz)" },
+            { actor: "Pierce Brosnan", personaje: "Poncio Pilato (voz)" },
+            { actor: "Roman Griffin Davis", personaje: "Walter Dickens (voz)" }
+        ]
+    },
+    "frankenstein-2025": {
+        director: "Guillermo del Toro",
+        elenco: [
+            { actor: "Oscar Isaac", personaje: "Victor Frankenstein" },
+            { actor: "Jacob Elordi", personaje: "La Criatura" },
+            { actor: "Mia Goth", personaje: "Elizabeth / Claire Frankenstein" },
+            { actor: "Christoph Waltz", personaje: "Harlander" },
+            { actor: "Felix Kammerer", personaje: "William Frankenstein" }
+        ]
+    },
+    "in-the-hand-of-dante-2026": {
+        director: "Julian Schnabel",
+        elenco: [
+            { actor: "Oscar Isaac", personaje: "Nick / Dante" },
+            { actor: "Gal Gadot", personaje: "Giulietta / Gemma" },
+            { actor: "Gerard Butler", personaje: "Louie / Papa Bonifacio" },
+            { actor: "John Malkovich", personaje: "Joe Black" }
+        ]
+    },
+    "show-me-a-hero-serie": {
+        director: "Paul Haggis",
+        elenco: [
+            { actor: "Oscar Isaac", personaje: "Nick Wasicsko" },
+            { actor: "Catherine Keener", personaje: "Mary Dorman" },
+            { actor: "Alfred Molina", personaje: "Henry J. Spallone" },
+            { actor: "Bob Balaban", personaje: "Leonard B. Sand" },
+            { actor: "Peter Riegert", personaje: "Oscar Newman" }
+        ]
+    },
+    "star-wars-resistance-serie": {
+        director: "Dave Filoni (creador)",
+        elenco: [
+            { actor: "Christopher Sean", personaje: "Kazuda Xiono (voz)" },
+            { actor: "Josh Brener", personaje: "Neeku Vozo (voz)" },
+            { actor: "Scott Lawrence", personaje: "Jarek Yeager (voz)" },
+            { actor: "Suzie McGrath", personaje: "Tam Ryvora (voz)" },
+            { actor: "Oscar Isaac", personaje: "Poe Dameron (voz)" }
+        ]
+    },
+    "beef-serie": {
+        director: "Lee Sung Jin (creador)",
+        elenco: [
+            { actor: "Oscar Isaac", personaje: "Joshua Martín" },
+            { actor: "Carey Mulligan", personaje: "Lindsay Crane-Martín" },
+            { actor: "Charles Melton", personaje: "Austin Davis" },
+            { actor: "Cailee Spaeny", personaje: "Ashley Miller" },
+            { actor: "Youn Yuh-jung", personaje: "Presidenta Park" }
+        ]
+    },
     "jolene-2008": {
         director: "Dan Ireland",
         elenco: [
@@ -35172,7 +35708,8 @@ const REPARTO_PELICULAS = {
             { actor: "Zoë Kravitz", personaje: "Mary Jane (voz)" },
             { actor: "Mahershala Ali", personaje: "Aaron Davis / Prowler (voz)" },
             { actor: "Liev Schreiber", personaje: "Kingpin (voz)" },
-            { actor: "Nicolas Cage", personaje: "Spider-Man Noir (voz)" }
+            { actor: "Nicolas Cage", personaje: "Spider-Man Noir (voz)" },
+            { actor: "Oscar Isaac", personaje: "Miguel O'Hara / Spider-Man 2099 (voz)" }
         ]
     },
     "rogue-one": {
@@ -37223,6 +37760,16 @@ botonesFiltroRobertDeNiro.forEach(boton => {
     });
 });
 inicializarFiltroTipoActor('seccion-robert-de-niro', 'btn-filtro-deniro');
+
+const botonesFiltroOIsaac = document.querySelectorAll('.btn-filtro-oisaac');
+botonesFiltroOIsaac.forEach(boton => {
+    boton.addEventListener('click', function() {
+        botonesFiltroOIsaac.forEach(b => b.classList.remove('activo'));
+        this.classList.add('activo');
+        aplicarFiltroTipoYDecadaActor('seccion-oscar-isaac', 'btn-filtro-oisaac');
+    });
+});
+inicializarFiltroTipoActor('seccion-oscar-isaac', 'btn-filtro-oisaac');
 
 const botonesFiltroJChastain = document.querySelectorAll('.btn-filtro-jchastain');
 botonesFiltroJChastain.forEach(boton => {
