@@ -38763,14 +38763,16 @@ function titulosRunCubiertosPorTomo(tituloTomo) {
     if (!_cacheRunsTengo) {
         _cacheRunsTengo = {
             existentes: new Set(listaMedia.filter(m => RUNS_USA_IDS.includes(m.categoria)).map(m => m.titulo)),
-            series: seriesDeRunsUsa().map(s => ({ nombre: s.nombre, base: s.nombre.replace(/\s*\(.*\)\s*$/, '') }))
+            series: seriesDeRunsUsa().flatMap(s => [{ nombre: s.nombre, base: s.nombre.replace(/\s*\(.*\)\s*$/, ''), antes: '(?<![\\w])' }]
+                // alias ("Batman", "Detective Comics"): solo al inicio de un ítem, para no tomar "Absolute Batman" o "Superman/Batman".
+                .concat((s.alias || []).map(al => ({ nombre: s.nombre, base: al, antes: '(?<=^|[,;+] |[\\d)] y )' }))))
         };
     }
     const { existentes, series } = _cacheRunsTengo;
     const out = new Set();
     series.forEach(s => {
         const esc = s.base.replace(/[.*+?^${}()|[\]\\]/g, '\\$&');
-        const re = new RegExp('(?<![\\w])' + esc + ' (Annual )?#(\\d+)(?:-(\\d+))?(?!\\d|,\\d)', 'g');
+        const re = new RegExp(s.antes + esc + ' (Annual )?#(\\d+)(?:-(\\d+))?(?!\\d|,\\d)', 'g');
         let m;
         while ((m = re.exec(texto)) !== null) {
             const pref = m[1] ? 'Annual ' : '';
