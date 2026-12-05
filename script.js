@@ -1271,7 +1271,7 @@ const listaMedia = [
     { titulo: "The Fifth Estate", categoria: "benedict-cumberbatch", subtipo: "2010", tipo: "Película", poster: "https://m.media-amazon.com/images/I/71v3XMCnYqL.AC_UF894,1000_QL80.jpg" },
     { titulo: "August: Osage County", categoria: "benedict-cumberbatch", subtipo: "2010", tipo: "Película", fichaTecnicaId: "august-osage-county-2013", poster: "https://cdn.posteritati.com/posters/000/000/030/057/august-osage-county-md-web.jpg" },
     { titulo: "The Hobbit: The Desolation of Smaug", categoria: "benedict-cumberbatch", subtipo: "2010", tipo: "Película", poster: "https://image.tmdb.org/t/p/original/xQYiXsheRCDBA39DOrmaw1aSpbk.jpg" },
-    { titulo: "The Imitation Game", categoria: "benedict-cumberbatch", subtipo: "2010", tipo: "Película", poster: "https://m.media-amazon.com/images/M/MV5BNjI3NjY1Mjg3MV5BMl5BanBnXkFtZTgwMzk5MDQ3MjE@.V1_FMjpg_UX1000.jpg" },
+    { titulo: "The Imitation Game", categoria: "benedict-cumberbatch", subtipo: "2010", tipo: "Película", fichaTecnicaId: "the-imitation-game-2014", poster: "https://m.media-amazon.com/images/M/MV5BNjI3NjY1Mjg3MV5BMl5BanBnXkFtZTgwMzk5MDQ3MjE@.V1_FMjpg_UX1000.jpg" },
     { titulo: "The Hobbit: The Battle of the Five Armies", categoria: "benedict-cumberbatch", subtipo: "2010", tipo: "Película", poster: "https://image.tmdb.org/t/p/original/u1F3Q9fhPmptPKsqMOFJbgiWfRq.jpg" },
     { titulo: "Black Mass", categoria: "benedict-cumberbatch", subtipo: "2010", tipo: "Película", poster: "https://image.tmdb.org/t/p/original/nSbpuyd2UySuW7kaoXzYUfes1Bl.jpg" },
     { titulo: "Zoolander 2", categoria: "benedict-cumberbatch", subtipo: "2010", tipo: "Película", poster: "https://image.tmdb.org/t/p/original/n8AJzALlTPBwe9Tkv3tdxbiAr9i.jpg" },
@@ -1287,7 +1287,7 @@ const listaMedia = [
     { titulo: "To Kill a King", categoria: "benedict-cumberbatch", subtipo: "2000", tipo: "Película", poster: "https://m.media-amazon.com/images/M/MV5BOWM0OWNjMjAtZGQzYy00MDU0LWFiNWYtYWQyODMxZjc0NTFjXkEyXkFqcGc@.V1_FMjpg_UX1000.jpg" },
     { titulo: "Starter for 10", categoria: "benedict-cumberbatch", subtipo: "2000", tipo: "Película", poster: "https://image.tmdb.org/t/p/original/yr6DgwNTqPCyIe0zBeRmXh7bXwG.jpg" },
     { titulo: "Amazing Grace", categoria: "benedict-cumberbatch", subtipo: "2000", tipo: "Película", poster: "https://i.pinimg.com/736x/0d/df/d6/0ddfd62830a837f220ea2be978f9c127.jpg" },
-    { titulo: "Atonement", categoria: "benedict-cumberbatch", subtipo: "2000", tipo: "Película", poster: "https://image.tmdb.org/t/p/original/bTwkpeOMChZtxDUPtbaQg1AbE5B.jpg" },
+    { titulo: "Atonement", categoria: "benedict-cumberbatch", subtipo: "2000", tipo: "Película", fichaTecnicaId: "atonement-2007", poster: "https://image.tmdb.org/t/p/original/bTwkpeOMChZtxDUPtbaQg1AbE5B.jpg" },
     { titulo: "The Other Boleyn Girl", categoria: "benedict-cumberbatch", subtipo: "2000", tipo: "Película", poster: "https://i.pinimg.com/736x/9e/54/94/9e54947c7b32f8e1bac409230a04fd22.jpg" },
     { titulo: "Creation", categoria: "benedict-cumberbatch", subtipo: "2000", tipo: "Película", poster: "https://image.tmdb.org/t/p/original/vS6ne76vjRH7Z88rAqYLCcQatB4.jpg" },
     { titulo: "West Side Story", categoria: "steven-spielberg", subtipo: "2020", tipo: "Película", fichaTecnicaId: "west-side-story-2021", poster: "https://cdng.europosters.eu/pod_public/1300/319296.jpg" },
@@ -2404,6 +2404,54 @@ const listaMedia = [
     { titulo: "Extraordinary Measures", categoria: "brendan-fraser", subtipo: "2010", tipo: "Película", fichaTecnicaId: "extraordinary-measures-2010", poster: "https://image.tmdb.org/t/p/w500/3KoxLZ2yeGSIHgQdE0PUU8Z6J7w.jpg" },
     { titulo: "The Whale", categoria: "brendan-fraser", subtipo: "2020", tipo: "Película", poster: "https://image.tmdb.org/t/p/original/bPlmqR1cgK8bYIo8aAVw69KkzxX.jpg" },
     { titulo: "Killers of the Flower Moon", categoria: "brendan-fraser", subtipo: "2020", tipo: "Película", poster: "https://image.tmdb.org/t/p/original/vhkmvm2tm4HBec28JET6nBU7b7x.jpg" },
+    { titulo: "Innocent Lies", categoria: "keira-knightley", subtipo: "1990", tipo: "Película", fichaTecnicaId: "innocent-lies-1995", poster: "https://image.tmdb.org/t/p/w500/3zCmSYYlf4uPqaYIn1JR9UnNA74.jpg" },
+    { titulo: "A Village Affair", categoria: "keira-knightley", subtipo: "1990", tipo: "Película", fichaTecnicaId: "a-village-affair-1995", poster: "https://image.tmdb.org/t/p/w500/xJLt850kWTpdbDxURSLO69ARTYt.jpg" },
+    { titulo: "The Treasure Seekers", categoria: "keira-knightley", subtipo: "1990", tipo: "Película", fichaTecnicaId: "the-treasure-seekers-1996", poster: "https://image.tmdb.org/t/p/w500/5tThnSi17gOMWLZGhehyvFL3vlo.jpg" },
+    { titulo: "Coming Home", categoria: "keira-knightley", subtipo: "1990", tipo: "Serie", fichaTecnicaId: "coming-home-1998-serie", poster: "https://image.tmdb.org/t/p/w500/bK23Z5cskowlmaqfpvx3LrXkptO.jpg" },
+    { titulo: "Oliver Twist", categoria: "keira-knightley", subtipo: "1990", tipo: "Serie", fichaTecnicaId: "oliver-twist-1999-serie", poster: "https://image.tmdb.org/t/p/w500/3jc57GnVsKcIOGlEWf5qF7bOaOs.jpg" },
+    { titulo: "Star Wars: Episodio I - La Amenaza Fantasma", categoria: "keira-knightley", subtipo: "1990", tipo: "Película", fichaTecnicaId: "sw-episodio-1", poster: "https://postercity.com.ar/wp-content/uploads/2017/08/Episode1.jpg" },
+    { titulo: "Princess of Thieves", categoria: "keira-knightley", subtipo: "2000", tipo: "Película", fichaTecnicaId: "princess-of-thieves-2001", poster: "https://image.tmdb.org/t/p/w500/sam9eJbqck7M0HGkR4jSPvTm55Q.jpg" },
+    { titulo: "The Hole", categoria: "keira-knightley", subtipo: "2000", tipo: "Película", fichaTecnicaId: "the-hole-2001", poster: "https://image.tmdb.org/t/p/w500/uCRwkqWCDqdjxR6SvpOAwct1y6M.jpg" },
+    { titulo: "Doctor Zhivago", categoria: "keira-knightley", subtipo: "2000", tipo: "Serie", fichaTecnicaId: "doctor-zhivago-2002-serie", poster: "https://image.tmdb.org/t/p/w500/iqQRFtJmXrTJWjuZvtKJZawagWb.jpg" },
+    { titulo: "Pure", categoria: "keira-knightley", subtipo: "2000", tipo: "Película", fichaTecnicaId: "pure-2002", poster: "https://image.tmdb.org/t/p/w500/hxlm722P1IvsMqKQ5P4QZXdiPht.jpg" },
+    { titulo: "Bend It Like Beckham", categoria: "keira-knightley", subtipo: "2000", tipo: "Película", fichaTecnicaId: "bend-it-like-beckham-2002", poster: "https://image.tmdb.org/t/p/w500/pvWge8z8h0Zz5svXkQNwIU4fMfb.jpg" },
+    { titulo: "Pirates of the Caribbean: The Curse of the Black Pearl", categoria: "keira-knightley", subtipo: "2000", tipo: "Película", fichaTecnicaId: "potc-black-pearl-2003", poster: "https://image.tmdb.org/t/p/w500/geylNaPMzypSlkeWiQFE89qpYM3.jpg" },
+    { titulo: "Love Actually", categoria: "keira-knightley", subtipo: "2000", tipo: "Película", fichaTecnicaId: "love-actually-2003", poster: "https://image.tmdb.org/t/p/w500/vpsibj2YhP9kn6g3JK5ET1d3HHz.jpg" },
+    { titulo: "King Arthur", categoria: "keira-knightley", subtipo: "2000", tipo: "Película", fichaTecnicaId: "king-arthur-2004", poster: "https://image.tmdb.org/t/p/w500/1NSjUSU4VPjZ5emmjbCO2wDSnSm.jpg" },
+    { titulo: "The Jacket", categoria: "keira-knightley", subtipo: "2000", tipo: "Película", fichaTecnicaId: "the-jacket-2005", poster: "https://image.tmdb.org/t/p/w500/92AaTQAGvzeohZv7RN8Nupm5VEJ.jpg" },
+    { titulo: "Pride & Prejudice", categoria: "keira-knightley", subtipo: "2000", tipo: "Película", fichaTecnicaId: "pride-and-prejudice-2005", poster: "https://image.tmdb.org/t/p/w500/irU1yZ8VSNEg34rAtMoOOis4ipe.jpg" },
+    { titulo: "Domino", categoria: "keira-knightley", subtipo: "2000", tipo: "Película", fichaTecnicaId: "domino-2005", poster: "https://image.tmdb.org/t/p/w500/5lsRGqnMP6JiTbcWNKOpuiLE4PF.jpg" },
+    { titulo: "Pirates of the Caribbean: Dead Man's Chest", categoria: "keira-knightley", subtipo: "2000", tipo: "Película", fichaTecnicaId: "potc-dead-mans-chest-2006", poster: "https://image.tmdb.org/t/p/w500/8nEvGuu28vJ1mYTc3LnMA37MApC.jpg" },
+    { titulo: "Pirates of the Caribbean: At World's End", categoria: "keira-knightley", subtipo: "2000", tipo: "Película", fichaTecnicaId: "potc-at-worlds-end-2007", poster: "https://image.tmdb.org/t/p/w500/2YMnBRh8F6fDGCCEIPk9Hb0cEyB.jpg" },
+    { titulo: "Atonement", categoria: "keira-knightley", subtipo: "2000", tipo: "Película", fichaTecnicaId: "atonement-2007", poster: "https://image.tmdb.org/t/p/w500/bTwkpeOMChZtxDUPtbaQg1AbE5B.jpg" },
+    { titulo: "Silk", categoria: "keira-knightley", subtipo: "2000", tipo: "Película", fichaTecnicaId: "silk-2007", poster: "https://image.tmdb.org/t/p/w500/hQyTooR8UthIcRRmBsY9ROxQWJV.jpg" },
+    { titulo: "The Edge of Love", categoria: "keira-knightley", subtipo: "2000", tipo: "Película", fichaTecnicaId: "the-edge-of-love-2008", poster: "https://image.tmdb.org/t/p/w500/v2UYipBikcsyHoGZDIhrIBEMuBN.jpg" },
+    { titulo: "The Duchess", categoria: "keira-knightley", subtipo: "2000", tipo: "Película", fichaTecnicaId: "the-duchess-2008", poster: "https://image.tmdb.org/t/p/w500/gPB8X3IySOI4BXefLWi1KKobPk1.jpg" },
+    { titulo: "Never Let Me Go", categoria: "keira-knightley", subtipo: "2010", tipo: "Película", fichaTecnicaId: "never-let-me-go-2010", poster: "https://image.tmdb.org/t/p/w500/isp4s2OXJeGdbYqif8WPvgtxeLi.jpg" },
+    { titulo: "Last Night", categoria: "keira-knightley", subtipo: "2010", tipo: "Película", fichaTecnicaId: "last-night-2010", poster: "https://image.tmdb.org/t/p/w500/wSplJDTLJJJfooFXNbb5lgl4P5h.jpg" },
+    { titulo: "London Boulevard", categoria: "keira-knightley", subtipo: "2010", tipo: "Película", fichaTecnicaId: "london-boulevard-2010", poster: "https://image.tmdb.org/t/p/w500/yCBiAP4CYzElil7eqjHFcNMw4Kr.jpg" },
+    { titulo: "Neverland", categoria: "keira-knightley", subtipo: "2010", tipo: "Serie", fichaTecnicaId: "neverland-2011-serie", poster: "https://image.tmdb.org/t/p/w500/88XlkfN7W3uUzLAsJQXsMg8a9Kt.jpg" },
+    { titulo: "A Dangerous Method", categoria: "keira-knightley", subtipo: "2010", tipo: "Película", fichaTecnicaId: "a-dangerous-method", poster: "https://m.media-amazon.com/images/M/MV5BMTU5Mjk3NjgxMl5BMl5BanBnXkFtZTcwMDM5MjA5Ng@@._V1_FMjpg_UX1000_.jpg" },
+    { titulo: "Seeking a Friend for the End of the World", categoria: "keira-knightley", subtipo: "2010", tipo: "Película", fichaTecnicaId: "seeking-a-friend-2012", poster: "https://image.tmdb.org/t/p/w500/rBbCwFLyt7Q25yaw2bEOQh7RMG1.jpg" },
+    { titulo: "Anna Karenina", categoria: "keira-knightley", subtipo: "2010", tipo: "Película", fichaTecnicaId: "anna-karenina-2012", poster: "https://image.tmdb.org/t/p/w500/jicKfZPVVJMpJUjaRSzs1XPqQBq.jpg" },
+    { titulo: "Begin Again", categoria: "keira-knightley", subtipo: "2010", tipo: "Película", fichaTecnicaId: "begin-again-2013", poster: "https://image.tmdb.org/t/p/w500/qx4HXHXt528hS4rwePZbZo20xqZ.jpg" },
+    { titulo: "Jack Ryan: Shadow Recruit", categoria: "keira-knightley", subtipo: "2010", tipo: "Película", fichaTecnicaId: "jack-ryan-shadow-recruit-2014", poster: "https://image.tmdb.org/t/p/w500/hHLi4RsM3NCVuX3NfmRJWQ8vv8W.jpg" },
+    { titulo: "Laggies", categoria: "keira-knightley", subtipo: "2010", tipo: "Película", fichaTecnicaId: "laggies-2014", poster: "https://image.tmdb.org/t/p/w500/iIbfj7UqFXY37bLKC0tEDd7wMy.jpg" },
+    { titulo: "The Imitation Game", categoria: "keira-knightley", subtipo: "2010", tipo: "Película", fichaTecnicaId: "the-imitation-game-2014", poster: "https://image.tmdb.org/t/p/w500/59QT4mV2F46O0KQuxJA8jPrCZuZ.jpg" },
+    { titulo: "Everest", categoria: "keira-knightley", subtipo: "2010", tipo: "Película", fichaTecnicaId: "everest-2015", poster: "https://image.tmdb.org/t/p/w500/4xmndWnTYTE4bDdlWrkZyaGcZlo.jpg" },
+    { titulo: "Collateral Beauty", categoria: "keira-knightley", subtipo: "2010", tipo: "Película", fichaTecnicaId: "collateral-beauty-2016", poster: "https://image.tmdb.org/t/p/w500/axbNBp9YjUyf6ugt9fPw6InpVaf.jpg" },
+    { titulo: "Pirates of the Caribbean: Dead Men Tell No Tales", categoria: "keira-knightley", subtipo: "2010", tipo: "Película", fichaTecnicaId: "potc-dead-men-tell-no-tales-2017", poster: "https://image.tmdb.org/t/p/w500/qwoGfcg6YUS55nUweKGujHE54Wy.jpg" },
+    { titulo: "Colette", categoria: "keira-knightley", subtipo: "2010", tipo: "Película", fichaTecnicaId: "colette-2018", poster: "https://image.tmdb.org/t/p/w500/z73Wer1DgObAwWnqZlOyeI33ROY.jpg" },
+    { titulo: "The Nutcracker and the Four Realms", categoria: "keira-knightley", subtipo: "2010", tipo: "Película", fichaTecnicaId: "nutcracker-four-realms-2018", poster: "https://image.tmdb.org/t/p/w500/48loYWJb0HKVRMU92cWVD0TQhYo.jpg" },
+    { titulo: "Official Secrets", categoria: "keira-knightley", subtipo: "2010", tipo: "Película", fichaTecnicaId: "official-secrets-2019", poster: "https://image.tmdb.org/t/p/w500/3oaUSdA4X146EiKbQT8mnZqkSyv.jpg" },
+    { titulo: "Berlin, I Love You", categoria: "keira-knightley", subtipo: "2010", tipo: "Película", fichaTecnicaId: "berlin-i-love-you-2019", poster: "https://image.tmdb.org/t/p/w500/9F2y8dcAKm2FixydMsAU2AmJAup.jpg" },
+    { titulo: "The Aftermath", categoria: "keira-knightley", subtipo: "2010", tipo: "Película", fichaTecnicaId: "the-aftermath-2019", poster: "https://image.tmdb.org/t/p/w500/fyJxu8ZYp6X5OSLwGAeERl7wwnH.jpg" },
+    { titulo: "Misbehaviour", categoria: "keira-knightley", subtipo: "2020", tipo: "Película", fichaTecnicaId: "misbehaviour-2020", poster: "https://image.tmdb.org/t/p/w500/1whMBmSZgT6lQTuUooB9fAgOvR9.jpg" },
+    { titulo: "Charlotte", categoria: "keira-knightley", subtipo: "2020", tipo: "Película", fichaTecnicaId: "charlotte-2021", poster: "https://image.tmdb.org/t/p/w500/goUoo1DiQen9TT6sBT6o4LW5cQs.jpg" },
+    { titulo: "Silent Night", categoria: "keira-knightley", subtipo: "2020", tipo: "Película", fichaTecnicaId: "silent-night-2021", poster: "https://image.tmdb.org/t/p/w500/bfUO1SBTfgcK77em3lOuRFY2uLc.jpg" },
+    { titulo: "Boston Strangler", categoria: "keira-knightley", subtipo: "2020", tipo: "Película", fichaTecnicaId: "boston-strangler-2023", poster: "https://image.tmdb.org/t/p/w500/uVamttI4Bnu7XQQsPX0vpOTolE3.jpg" },
+    { titulo: "Black Doves", categoria: "keira-knightley", subtipo: "2020", tipo: "Serie", fichaTecnicaId: "black-doves-serie", poster: "https://image.tmdb.org/t/p/w500/we7vUBwSMvew6kdsQ4cRHaZxNch.jpg" },
+    { titulo: "The Woman in Cabin 10", categoria: "keira-knightley", subtipo: "2020", tipo: "Película", fichaTecnicaId: "the-woman-in-cabin-10-2025", poster: "https://image.tmdb.org/t/p/w500/xeQ8mPAJpBAWijq68byikci0plQ.jpg" },
     { titulo: "Harry Potter and the Sorcerer's Stone", categoria: "emma-watson", subtipo: "2000", tipo: "Película", fichaTecnicaId: "hp-piedra-filosofal-2001", poster: "https://image.tmdb.org/t/p/w500/kZModq4nvmXhSmXdMJWSmbqWXhH.jpg" },
     { titulo: "Harry Potter and the Chamber of Secrets", categoria: "emma-watson", subtipo: "2000", tipo: "Película", fichaTecnicaId: "hp-camara-secreta-2002", poster: "https://image.tmdb.org/t/p/w500/hYQH148afEHMYZpNdvBu7w4goU6.jpg" },
     { titulo: "Harry Potter and the Prisoner of Azkaban", categoria: "emma-watson", subtipo: "2000", tipo: "Película", fichaTecnicaId: "hp-prisionero-azkaban-2004", poster: "https://image.tmdb.org/t/p/w500/1Gn7IvMu4koGY2vEEPP1jPqe6gd.jpg" },
@@ -2653,7 +2701,7 @@ const listaMedia = [
     { titulo: "Shadow of The Tomb Raider", categoria: "tomb-raider", subtipo: "survivor", tipo: "Videojuego", fichaTecnicaId: "shadow-tomb-raider", poster: "https://m.media-amazon.com/images/M/MV5BNTI1ZTM4YjgtZjY0My00YTE2LTlhMTUtMGJlY2UwNzY1NjZmXkEyXkFqcGc@._V1_.jpg" },
 
     // --- ANDREW GARFIELD: Década de 2010 ---
-    { titulo: "Never Let Me Go", categoria: "andrew-garfield", subtipo: "2010", tipo: "Película", poster: "https://image.tmdb.org/t/p/original/yUFrKRBLbVAtgSBMTVAL4wOXq6z.jpg" },
+    { titulo: "Never Let Me Go", categoria: "andrew-garfield", subtipo: "2010", tipo: "Película", fichaTecnicaId: "never-let-me-go-2010", poster: "https://image.tmdb.org/t/p/original/yUFrKRBLbVAtgSBMTVAL4wOXq6z.jpg" },
     { titulo: "The Social Network", categoria: "andrew-garfield", subtipo: "2010", tipo: "Película", poster: "https://image.tmdb.org/t/p/w500/n0ybibhJtQ5icDqTp8eRytcIHJx.jpg" },
     { titulo: "The Amazing Spider-Man", categoria: "andrew-garfield", subtipo: "2010", tipo: "Película", fichaTecnicaId: "the-amazing-spider-man-2012", poster: "https://www.mubis.es/media/articles/1554/15320/nuevo-poster-y-trailer-de-the-amazing-spider-man-original.jpg" },
     { titulo: "The Amazing Spider-Man 2", categoria: "andrew-garfield", subtipo: "2010", tipo: "Película", fichaTecnicaId: "the-amazing-spider-man-2-2014", poster: "https://cdn.europosters.eu/image/750/20688.jpg" },
@@ -6419,6 +6467,16 @@ const colecciones = [
         peliculas: []
     },
     {
+        id: "keira-knightley",
+        titulo: "Keira Knightley",
+        categoria: "actores",
+        poster: "https://image.tmdb.org/t/p/w500/irU1yZ8VSNEg34rAtMoOOis4ipe.jpg",
+        esContenedor: true,
+        etiqueta: "Actriz",
+        progresoCategoria: "keira-knightley",
+        peliculas: []
+    },
+    {
         id: "emma-watson",
         titulo: "Emma Watson",
         categoria: "actores",
@@ -10133,6 +10191,7 @@ function abrirColeccion(colId) {
         'emma-stone': '.btn-filtro-stone[data-tipo="2020"]',
         'margaret-qualley': '.btn-filtro-qualley[data-tipo="2020"]',
         'audrey-hepburn': '.btn-filtro-ahepburn[data-tipo="1980"]',
+        'keira-knightley': '.btn-filtro-knightley[data-tipo="2020"]',
         'emma-watson': '.btn-filtro-watson[data-tipo="2010"]',
         'chris-pratt': '.btn-filtro-chrispratt[data-tipo="2020"]',
         'chris-evans': '.btn-filtro-chrisevans[data-tipo="2020"]',
@@ -10422,6 +10481,7 @@ function renderizarContenido() {
         "emma-stone": "seccion-emma-stone",
         "margaret-qualley": "seccion-margaret-qualley",
         "audrey-hepburn": "seccion-audrey-hepburn",
+        "keira-knightley": "seccion-keira-knightley",
         "emma-watson": "seccion-emma-watson",
         "chris-pratt": "seccion-chris-pratt",
         "chris-evans": "seccion-chris-evans",
@@ -13290,6 +13350,13 @@ if(btnVolverBrendanFraser) {
 const btnVolverAudreyHepburn = document.getElementById('btn-volver-audrey-hepburn');
 if(btnVolverAudreyHepburn) {
     btnVolverAudreyHepburn.addEventListener('click', () => {
+        cambiarSeccion(document.getElementById('seccion-actores'));
+    });
+}
+
+const btnVolverKeiraKnightley = document.getElementById('btn-volver-keira-knightley');
+if(btnVolverKeiraKnightley) {
+    btnVolverKeiraKnightley.addEventListener('click', () => {
         cambiarSeccion(document.getElementById('seccion-actores'));
     });
 }
@@ -17911,6 +17978,18 @@ if (btnVolverFichaHawkeyeSerie) {
     }
 });
 
+["innocent-lies-1995", "a-village-affair-1995", "the-treasure-seekers-1996", "coming-home-1998-serie", "oliver-twist-1999-serie", "princess-of-thieves-2001", "the-hole-2001", "doctor-zhivago-2002-serie", "pure-2002", "bend-it-like-beckham-2002", "potc-black-pearl-2003", "love-actually-2003", "king-arthur-2004", "the-jacket-2005", "pride-and-prejudice-2005", "domino-2005", "potc-dead-mans-chest-2006", "potc-at-worlds-end-2007", "atonement-2007", "silk-2007", "the-edge-of-love-2008", "the-duchess-2008", "never-let-me-go-2010", "last-night-2010", "london-boulevard-2010", "neverland-2011-serie", "seeking-a-friend-2012", "anna-karenina-2012", "begin-again-2013", "jack-ryan-shadow-recruit-2014", "laggies-2014", "the-imitation-game-2014", "everest-2015", "collateral-beauty-2016", "potc-dead-men-tell-no-tales-2017", "colette-2018", "nutcracker-four-realms-2018", "official-secrets-2019", "berlin-i-love-you-2019", "the-aftermath-2019", "charlotte-2021", "silent-night-2021", "boston-strangler-2023", "black-doves-serie", "the-woman-in-cabin-10-2025"].forEach(id => {
+    const btn = document.getElementById('btn-volver-ficha-' + id);
+    if (btn) {
+        btn.addEventListener('click', () => {
+            const seccionFicha = document.getElementById('seccion-ficha-' + id);
+            const idOrigen = seccionFicha ? seccionFicha.dataset.origen : '';
+            const seccionOrigen = idOrigen ? document.getElementById(idOrigen) : null;
+            cambiarSeccion(seccionOrigen || document.getElementById('seccion-keira-knightley'));
+        });
+    }
+});
+
 const btnVolverFichaLegoJurassicWorld = document.getElementById('btn-volver-ficha-lego-jurassic-world');
 
 
@@ -17922,6 +18001,51 @@ const btnVolverFichaLegoJurassicWorld = document.getElementById('btn-volver-fich
 // nueva, mientras el juego ya esté agregado a alguna colección.
 // ==========================================
 const FICHAS_TECNICAS_TITULOS = {
+    "innocent-lies-1995": "Innocent Lies",
+    "a-village-affair-1995": "A Village Affair",
+    "the-treasure-seekers-1996": "The Treasure Seekers",
+    "coming-home-1998-serie": "Coming Home",
+    "oliver-twist-1999-serie": "Oliver Twist",
+    "princess-of-thieves-2001": "Princess of Thieves",
+    "the-hole-2001": "The Hole",
+    "doctor-zhivago-2002-serie": "Doctor Zhivago",
+    "pure-2002": "Pure",
+    "bend-it-like-beckham-2002": "Bend It Like Beckham",
+    "potc-black-pearl-2003": "Pirates of the Caribbean: The Curse of the Black Pearl",
+    "love-actually-2003": "Love Actually",
+    "king-arthur-2004": "King Arthur",
+    "the-jacket-2005": "The Jacket",
+    "pride-and-prejudice-2005": "Pride & Prejudice",
+    "domino-2005": "Domino",
+    "potc-dead-mans-chest-2006": "Pirates of the Caribbean: Dead Man's Chest",
+    "potc-at-worlds-end-2007": "Pirates of the Caribbean: At World's End",
+    "atonement-2007": "Atonement",
+    "silk-2007": "Silk",
+    "the-edge-of-love-2008": "The Edge of Love",
+    "the-duchess-2008": "The Duchess",
+    "never-let-me-go-2010": "Never Let Me Go",
+    "last-night-2010": "Last Night",
+    "london-boulevard-2010": "London Boulevard",
+    "neverland-2011-serie": "Neverland",
+    "seeking-a-friend-2012": "Seeking a Friend for the End of the World",
+    "anna-karenina-2012": "Anna Karenina",
+    "begin-again-2013": "Begin Again",
+    "jack-ryan-shadow-recruit-2014": "Jack Ryan: Shadow Recruit",
+    "laggies-2014": "Laggies",
+    "the-imitation-game-2014": "The Imitation Game",
+    "everest-2015": "Everest",
+    "collateral-beauty-2016": "Collateral Beauty",
+    "potc-dead-men-tell-no-tales-2017": "Pirates of the Caribbean: Dead Men Tell No Tales",
+    "colette-2018": "Colette",
+    "nutcracker-four-realms-2018": "The Nutcracker and the Four Realms",
+    "official-secrets-2019": "Official Secrets",
+    "berlin-i-love-you-2019": "Berlin, I Love You",
+    "the-aftermath-2019": "The Aftermath",
+    "charlotte-2021": "Charlotte",
+    "silent-night-2021": "Silent Night",
+    "boston-strangler-2023": "Boston Strangler",
+    "black-doves-serie": "Black Doves",
+    "the-woman-in-cabin-10-2025": "The Woman in Cabin 10",
     "laughter-in-paradise-1951": "Laughter in Paradise",
     "lavender-hill-mob-1951": "The Lavender Hill Mob",
     "young-wives-tale-1951": "Young Wives' Tale",
@@ -19092,6 +19216,471 @@ function inyectarReparto(seccionFichaId, elenco, director) {
 }
 
 const REPARTO_PELICULAS = {
+    "innocent-lies-1995": {
+        director: "Patrick Dewolf",
+        elenco: [
+            { actor: "Gabrielle Anwar", personaje: "Celia Graves" },
+            { actor: "Stephen Dorff", personaje: "Jeremy Graves" },
+            { actor: "Joanna Lumley", personaje: "Lady Helena Graves" },
+            { actor: "Keira Knightley", personaje: "Celia de niña" },
+            { actor: "Adrian Dunbar", personaje: "Alan Cross" }
+        ]
+    },
+    "a-village-affair-1995": {
+        director: "Moira Armstrong",
+        elenco: [
+            { actor: "Sophie Ward", personaje: "Alice Jordan" },
+            { actor: "Kerry Fox", personaje: "Clodagh Unwin" },
+            { actor: "Nathaniel Parker", personaje: "Martin Jordan" },
+            { actor: "Jeremy Northam", personaje: "Anthony Jordan" },
+            { actor: "Claire Bloom", personaje: "Cecily Jordan" },
+            { actor: "Keira Knightley", personaje: "Natasha Jordan" }
+        ]
+    },
+    "the-treasure-seekers-1996": {
+        director: "Juliet May",
+        elenco: [
+            { actor: "Keira Knightley", personaje: "la Princesa" },
+            { actor: "Felicity Jones", personaje: "Alice" },
+            { actor: "Camilla Power", personaje: "Dora" },
+            { actor: "Nicholas Farrell", personaje: "Bastable" },
+            { actor: "Peter Capaldi", personaje: "Jellicoe" },
+            { actor: "Ian Richardson", personaje: "Haig" }
+        ]
+    },
+    "coming-home-1998-serie": {
+        director: "Giles Foster",
+        elenco: [
+            { actor: "Emily Mortimer", personaje: "Judith Dunbar" },
+            { actor: "Peter O'Toole", personaje: "Coronel Edgar Carey-Lewis" },
+            { actor: "Joanna Lumley", personaje: "Diana Carey-Lewis" },
+            { actor: "Paul Bettany", personaje: "Edward Carey-Lewis" },
+            { actor: "Keira Knightley", personaje: "Judith de joven" }
+        ]
+    },
+    "oliver-twist-1999-serie": {
+        director: "Renny Rye",
+        elenco: [
+            { actor: "Sam Smith", personaje: "Oliver Twist" },
+            { actor: "Robert Lindsay", personaje: "Fagin" },
+            { actor: "Julie Walters", personaje: "Mrs. Mann" },
+            { actor: "Michael Kitchen", personaje: "Mr. Brownlow" },
+            { actor: "Lindsay Duncan", personaje: "Elizabeth Leeford" },
+            { actor: "Marc Warren", personaje: "Monks" },
+            { actor: "Keira Knightley", personaje: "Rose Fleming" }
+        ]
+    },
+    "princess-of-thieves-2001": {
+        director: "Peter Hewitt",
+        elenco: [
+            { actor: "Keira Knightley", personaje: "Gwyn" },
+            { actor: "Stuart Wilson", personaje: "Robin Hood" },
+            { actor: "Stephen Moyer", personaje: "Príncipe Felipe" },
+            { actor: "Malcolm McDowell", personaje: "Sheriff de Nottingham" },
+            { actor: "Jonathan Hyde", personaje: "Príncipe Juan" }
+        ]
+    },
+    "the-hole-2001": {
+        director: "Nick Hamm",
+        elenco: [
+            { actor: "Thora Birch", personaje: "Liz Dunn" },
+            { actor: "Desmond Harrington", personaje: "Mike Steel" },
+            { actor: "Keira Knightley", personaje: "Frankie Smith" },
+            { actor: "Laurence Fox", personaje: "Geoff Bingham" },
+            { actor: "Embeth Davidtz", personaje: "Dra. Philippa Horwood" }
+        ]
+    },
+    "doctor-zhivago-2002-serie": {
+        director: "Giacomo Campiotti",
+        elenco: [
+            { actor: "Hans Matheson", personaje: "Yuri Zhivago" },
+            { actor: "Keira Knightley", personaje: "Lara Antipova" },
+            { actor: "Sam Neill", personaje: "Komarovsky" },
+            { actor: "Kris Marshall", personaje: "Pasha Antipov" },
+            { actor: "Hugh Bonneville", personaje: "Yevgraf Zhivago" },
+            { actor: "Celia Imrie", personaje: "Anna Gromeko" }
+        ]
+    },
+    "pure-2002": {
+        director: "Gillies MacKinnon",
+        elenco: [
+            { actor: "Molly Parker", personaje: "Mel" },
+            { actor: "Harry Eden", personaje: "Paul" },
+            { actor: "Keira Knightley", personaje: "Louise" },
+            { actor: "David Wenham", personaje: "Lenny" },
+            { actor: "Vinnie Hunter", personaje: "Lee" }
+        ]
+    },
+    "bend-it-like-beckham-2002": {
+        director: "Gurinder Chadha",
+        elenco: [
+            { actor: "Parminder Nagra", personaje: "Jess Bhamra" },
+            { actor: "Keira Knightley", personaje: "Jules Paxton" },
+            { actor: "Jonathan Rhys Meyers", personaje: "Joe" },
+            { actor: "Anupam Kher", personaje: "Sr. Bhamra" },
+            { actor: "Archie Panjabi", personaje: "Pinky Bhamra" }
+        ]
+    },
+    "potc-black-pearl-2003": {
+        director: "Gore Verbinski",
+        elenco: [
+            { actor: "Johnny Depp", personaje: "Jack Sparrow" },
+            { actor: "Geoffrey Rush", personaje: "Barbossa" },
+            { actor: "Orlando Bloom", personaje: "Will Turner" },
+            { actor: "Keira Knightley", personaje: "Elizabeth Swann" },
+            { actor: "Jonathan Pryce", personaje: "Gobernador Swann" }
+        ]
+    },
+    "love-actually-2003": {
+        director: "Richard Curtis",
+        elenco: [
+            { actor: "Hugh Grant", personaje: "el Primer Ministro" },
+            { actor: "Emma Thompson", personaje: "Karen" },
+            { actor: "Alan Rickman", personaje: "Harry" },
+            { actor: "Colin Firth", personaje: "Jamie" },
+            { actor: "Liam Neeson", personaje: "Daniel" },
+            { actor: "Keira Knightley", personaje: "Juliet" },
+            { actor: "Bill Nighy", personaje: "Billy Mack" }
+        ]
+    },
+    "king-arthur-2004": {
+        director: "Antoine Fuqua",
+        elenco: [
+            { actor: "Clive Owen", personaje: "Arturo" },
+            { actor: "Keira Knightley", personaje: "Ginebra" },
+            { actor: "Ioan Gruffudd", personaje: "Lancelot" },
+            { actor: "Mads Mikkelsen", personaje: "Tristán" },
+            { actor: "Joel Edgerton", personaje: "Gawain" },
+            { actor: "Ray Winstone", personaje: "Bors" }
+        ]
+    },
+    "the-jacket-2005": {
+        director: "John Maybury",
+        elenco: [
+            { actor: "Adrien Brody", personaje: "Jack Starks" },
+            { actor: "Keira Knightley", personaje: "Jackie Price" },
+            { actor: "Kris Kristofferson", personaje: "Dr. Becker" },
+            { actor: "Jennifer Jason Leigh", personaje: "Dra. Lorenson" },
+            { actor: "Daniel Craig", personaje: "Rudy Mackenzie" }
+        ]
+    },
+    "pride-and-prejudice-2005": {
+        director: "Joe Wright",
+        elenco: [
+            { actor: "Keira Knightley", personaje: "Elizabeth Bennet" },
+            { actor: "Matthew Macfadyen", personaje: "Sr. Darcy" },
+            { actor: "Brenda Blethyn", personaje: "Sra. Bennet" },
+            { actor: "Rosamund Pike", personaje: "Jane Bennet" },
+            { actor: "Carey Mulligan", personaje: "Kitty Bennet" },
+            { actor: "Jena Malone", personaje: "Lydia Bennet" }
+        ]
+    },
+    "domino-2005": {
+        director: "Tony Scott",
+        elenco: [
+            { actor: "Keira Knightley", personaje: "Domino Harvey" },
+            { actor: "Mickey Rourke", personaje: "Ed" },
+            { actor: "Edgar Ramírez", personaje: "Choco" },
+            { actor: "Delroy Lindo", personaje: "Claremont Williams" },
+            { actor: "Lucy Liu", personaje: "Taryn Miles" },
+            { actor: "Christopher Walken", personaje: "Mark Heiss" }
+        ]
+    },
+    "potc-dead-mans-chest-2006": {
+        director: "Gore Verbinski",
+        elenco: [
+            { actor: "Johnny Depp", personaje: "Jack Sparrow" },
+            { actor: "Orlando Bloom", personaje: "Will Turner" },
+            { actor: "Keira Knightley", personaje: "Elizabeth Swann" },
+            { actor: "Bill Nighy", personaje: "Davy Jones" },
+            { actor: "Jack Davenport", personaje: "Norrington" }
+        ]
+    },
+    "potc-at-worlds-end-2007": {
+        director: "Gore Verbinski",
+        elenco: [
+            { actor: "Johnny Depp", personaje: "Jack Sparrow" },
+            { actor: "Geoffrey Rush", personaje: "Barbossa" },
+            { actor: "Orlando Bloom", personaje: "Will Turner" },
+            { actor: "Keira Knightley", personaje: "Elizabeth Swann" },
+            { actor: "Bill Nighy", personaje: "Davy Jones" }
+        ]
+    },
+    "atonement-2007": {
+        director: "Joe Wright",
+        elenco: [
+            { actor: "James McAvoy", personaje: "Robbie Turner" },
+            { actor: "Keira Knightley", personaje: "Cecilia Tallis" },
+            { actor: "Saoirse Ronan", personaje: "Briony Tallis (13 años)" },
+            { actor: "Romola Garai", personaje: "Briony Tallis (18 años)" },
+            { actor: "Vanessa Redgrave", personaje: "Briony mayor" },
+            { actor: "Benedict Cumberbatch", personaje: "Paul Marshall" }
+        ]
+    },
+    "silk-2007": {
+        director: "François Girard",
+        elenco: [
+            { actor: "Michael Pitt", personaje: "Hervé Joncour" },
+            { actor: "Keira Knightley", personaje: "Hélène Joncour" },
+            { actor: "Alfred Molina", personaje: "Baldabiou" },
+            { actor: "Koji Yakusho", personaje: "Hara Jubei" },
+            { actor: "Sei Ashina", personaje: "la muchacha" }
+        ]
+    },
+    "the-edge-of-love-2008": {
+        director: "John Maybury",
+        elenco: [
+            { actor: "Keira Knightley", personaje: "Vera Phillips" },
+            { actor: "Sienna Miller", personaje: "Caitlin MacNamara" },
+            { actor: "Matthew Rhys", personaje: "Dylan Thomas" },
+            { actor: "Cillian Murphy", personaje: "William Killick" }
+        ]
+    },
+    "the-duchess-2008": {
+        director: "Saul Dibb",
+        elenco: [
+            { actor: "Keira Knightley", personaje: "Georgiana Cavendish" },
+            { actor: "Ralph Fiennes", personaje: "Duque de Devonshire" },
+            { actor: "Charlotte Rampling", personaje: "Lady Spencer" },
+            { actor: "Hayley Atwell", personaje: "Bess Foster" },
+            { actor: "Dominic Cooper", personaje: "Charles Grey" }
+        ]
+    },
+    "never-let-me-go-2010": {
+        director: "Mark Romanek",
+        elenco: [
+            { actor: "Carey Mulligan", personaje: "Kathy" },
+            { actor: "Keira Knightley", personaje: "Ruth" },
+            { actor: "Andrew Garfield", personaje: "Tommy" },
+            { actor: "Sally Hawkins", personaje: "Miss Lucy" },
+            { actor: "Charlotte Rampling", personaje: "Miss Emily" }
+        ]
+    },
+    "last-night-2010": {
+        director: "Massy Tadjedin",
+        elenco: [
+            { actor: "Keira Knightley", personaje: "Joanna Reed" },
+            { actor: "Sam Worthington", personaje: "Michael Reed" },
+            { actor: "Eva Mendes", personaje: "Laura" },
+            { actor: "Guillaume Canet", personaje: "Alex Mann" },
+            { actor: "Griffin Dunne", personaje: "Truman" }
+        ]
+    },
+    "london-boulevard-2010": {
+        director: "William Monahan",
+        elenco: [
+            { actor: "Colin Farrell", personaje: "Mitchel" },
+            { actor: "Keira Knightley", personaje: "Charlotte" },
+            { actor: "David Thewlis", personaje: "Jordan" },
+            { actor: "Anna Friel", personaje: "Briony" },
+            { actor: "Ray Winstone", personaje: "Gant" }
+        ]
+    },
+    "neverland-2011-serie": {
+        director: "Nick Willing",
+        elenco: [
+            { actor: "Charlie Rowe", personaje: "Peter Pan" },
+            { actor: "Rhys Ifans", personaje: "James Hook" },
+            { actor: "Anna Friel", personaje: "Elizabeth Bonny" },
+            { actor: "Bob Hoskins", personaje: "Smee" },
+            { actor: "Charles Dance", personaje: "Dr. Fludd" },
+            { actor: "Keira Knightley", personaje: "Campanita (voz)" }
+        ]
+    },
+    "seeking-a-friend-2012": {
+        director: "Lorene Scafaria",
+        elenco: [
+            { actor: "Steve Carell", personaje: "Dodge" },
+            { actor: "Keira Knightley", personaje: "Penny" },
+            { actor: "Connie Britton", personaje: "Diane" },
+            { actor: "Adam Brody", personaje: "Owen" },
+            { actor: "Rob Corddry", personaje: "Warren" },
+            { actor: "Martin Sheen", personaje: "Frank" }
+        ]
+    },
+    "anna-karenina-2012": {
+        director: "Joe Wright",
+        elenco: [
+            { actor: "Keira Knightley", personaje: "Anna Karenina" },
+            { actor: "Jude Law", personaje: "Karenin" },
+            { actor: "Aaron Taylor-Johnson", personaje: "Vronsky" },
+            { actor: "Matthew Macfadyen", personaje: "Oblonsky" },
+            { actor: "Kelly Macdonald", personaje: "Dolly" },
+            { actor: "Alicia Vikander", personaje: "Kitty" }
+        ]
+    },
+    "begin-again-2013": {
+        director: "John Carney",
+        elenco: [
+            { actor: "Keira Knightley", personaje: "Gretta" },
+            { actor: "Mark Ruffalo", personaje: "Dan" },
+            { actor: "Hailee Steinfeld", personaje: "Violet" },
+            { actor: "Adam Levine", personaje: "Dave" },
+            { actor: "Catherine Keener", personaje: "Miriam" },
+            { actor: "James Corden", personaje: "Steve" }
+        ]
+    },
+    "jack-ryan-shadow-recruit-2014": {
+        director: "Kenneth Branagh",
+        elenco: [
+            { actor: "Chris Pine", personaje: "Jack Ryan" },
+            { actor: "Keira Knightley", personaje: "Cathy Muller" },
+            { actor: "Kevin Costner", personaje: "Harper" },
+            { actor: "Kenneth Branagh", personaje: "Viktor Cherevin" }
+        ]
+    },
+    "laggies-2014": {
+        director: "Lynn Shelton",
+        elenco: [
+            { actor: "Keira Knightley", personaje: "Megan" },
+            { actor: "Chloë Grace Moretz", personaje: "Annika" },
+            { actor: "Sam Rockwell", personaje: "Craig" },
+            { actor: "Kaitlyn Dever", personaje: "Misty" },
+            { actor: "Ellie Kemper", personaje: "Allison" }
+        ]
+    },
+    "the-imitation-game-2014": {
+        director: "Morten Tyldum",
+        elenco: [
+            { actor: "Benedict Cumberbatch", personaje: "Alan Turing" },
+            { actor: "Keira Knightley", personaje: "Joan Clarke" },
+            { actor: "Matthew Goode", personaje: "Hugh Alexander" },
+            { actor: "Mark Strong", personaje: "Stewart Menzies" },
+            { actor: "Charles Dance", personaje: "Comandante Denniston" }
+        ]
+    },
+    "everest-2015": {
+        director: "Baltasar Kormákur",
+        elenco: [
+            { actor: "Jason Clarke", personaje: "Rob Hall" },
+            { actor: "Josh Brolin", personaje: "Beck Weathers" },
+            { actor: "Jake Gyllenhaal", personaje: "Scott Fischer" },
+            { actor: "Keira Knightley", personaje: "Jan Arnold" },
+            { actor: "Robin Wright", personaje: "Peach Weathers" },
+            { actor: "Sam Worthington", personaje: "Guy Cotter" }
+        ]
+    },
+    "collateral-beauty-2016": {
+        director: "David Frankel",
+        elenco: [
+            { actor: "Will Smith", personaje: "Howard" },
+            { actor: "Edward Norton", personaje: "Whit" },
+            { actor: "Kate Winslet", personaje: "Claire" },
+            { actor: "Michael Peña", personaje: "Simon" },
+            { actor: "Helen Mirren", personaje: "Brigitte" },
+            { actor: "Keira Knightley", personaje: "Amy" }
+        ]
+    },
+    "potc-dead-men-tell-no-tales-2017": {
+        director: "Joachim Rønning y Espen Sandberg",
+        elenco: [
+            { actor: "Johnny Depp", personaje: "Jack Sparrow" },
+            { actor: "Javier Bardem", personaje: "Salazar" },
+            { actor: "Geoffrey Rush", personaje: "Barbossa" },
+            { actor: "Brenton Thwaites", personaje: "Henry Turner" },
+            { actor: "Kaya Scodelario", personaje: "Carina Smyth" }
+        ]
+    },
+    "colette-2018": {
+        director: "Wash Westmoreland",
+        elenco: [
+            { actor: "Keira Knightley", personaje: "Colette" },
+            { actor: "Dominic West", personaje: "Willy" },
+            { actor: "Denise Gough", personaje: "Missy" },
+            { actor: "Fiona Shaw", personaje: "Sido" },
+            { actor: "Eleanor Tomlinson", personaje: "Georgie" }
+        ]
+    },
+    "nutcracker-four-realms-2018": {
+        director: "Lasse Hallström y Joe Johnston",
+        elenco: [
+            { actor: "Mackenzie Foy", personaje: "Clara" },
+            { actor: "Keira Knightley", personaje: "Hada de Azúcar" },
+            { actor: "Helen Mirren", personaje: "Madre Jengibre" },
+            { actor: "Morgan Freeman", personaje: "Drosselmeyer" },
+            { actor: "Jayden Fowora-Knight", personaje: "Capitán Phillip" }
+        ]
+    },
+    "official-secrets-2019": {
+        director: "Gavin Hood",
+        elenco: [
+            { actor: "Keira Knightley", personaje: "Katharine Gun" },
+            { actor: "Matt Smith", personaje: "Martin Bright" },
+            { actor: "Ralph Fiennes", personaje: "Ben Emmerson" },
+            { actor: "Matthew Goode", personaje: "Peter Beaumont" },
+            { actor: "Rhys Ifans", personaje: "Ed Vulliamy" }
+        ]
+    },
+    "berlin-i-love-you-2019": {
+        director: "Varios directores",
+        elenco: [
+            { actor: "Keira Knightley", personaje: "Jane" },
+            { actor: "Helen Mirren", personaje: "Margaret" },
+            { actor: "Sibel Kekilli", personaje: "Yasil" },
+            { actor: "Iwan Rheon", personaje: "Greg" },
+            { actor: "Jenna Dewan", personaje: "Mandy" }
+        ]
+    },
+    "the-aftermath-2019": {
+        director: "James Kent",
+        elenco: [
+            { actor: "Keira Knightley", personaje: "Rachael Morgan" },
+            { actor: "Alexander Skarsgård", personaje: "Stefan Lubert" },
+            { actor: "Jason Clarke", personaje: "Lewis Morgan" },
+            { actor: "Kate Phillips", personaje: "Susan Burnham" },
+            { actor: "Flora Thiemann", personaje: "Freda" }
+        ]
+    },
+    "charlotte-2021": {
+        director: "Éric Warin y Tahir Rana",
+        elenco: [
+            { actor: "Keira Knightley", personaje: "Charlotte Salomon (voz)" },
+            { actor: "Sam Claflin", personaje: "Alexander Nagler (voz)" },
+            { actor: "Mark Strong", personaje: "Alfred Wolfsohn (voz)" },
+            { actor: "Jim Broadbent", personaje: "abuelo (voz)" }
+        ]
+    },
+    "silent-night-2021": {
+        director: "Camille Griffin",
+        elenco: [
+            { actor: "Keira Knightley", personaje: "Nell" },
+            { actor: "Matthew Goode", personaje: "Simon" },
+            { actor: "Roman Griffin Davis", personaje: "Art" },
+            { actor: "Annabelle Wallis", personaje: "Sandra" },
+            { actor: "Lily-Rose Depp", personaje: "Sophie" },
+            { actor: "Lucy Punch", personaje: "Bella" }
+        ]
+    },
+    "boston-strangler-2023": {
+        director: "Matt Ruskin",
+        elenco: [
+            { actor: "Keira Knightley", personaje: "Loretta McLaughlin" },
+            { actor: "Carrie Coon", personaje: "Jean Cole" },
+            { actor: "Chris Cooper", personaje: "Jack Maclaine" },
+            { actor: "Alessandro Nivola", personaje: "Detective Conley" },
+            { actor: "David Dastmalchian", personaje: "Albert DeSalvo" }
+        ]
+    },
+    "black-doves-serie": {
+        elenco: [
+            { actor: "Keira Knightley", personaje: "Helen Webb" },
+            { actor: "Ben Whishaw", personaje: "Sam Young" },
+            { actor: "Sarah Lancashire", personaje: "Mrs. Reed" },
+            { actor: "Andrew Buchan", personaje: "Wallace" },
+            { actor: "Ella Lily Hyland", personaje: "Williams" }
+        ]
+    },
+    "the-woman-in-cabin-10-2025": {
+        director: "Simon Stone",
+        elenco: [
+            { actor: "Keira Knightley", personaje: "Lo Blacklock" },
+            { actor: "Guy Pearce", personaje: "Richard Bullmer" },
+            { actor: "David Ajala", personaje: "Ben" },
+            { actor: "Art Malik", personaje: "Dr. Mehta" },
+            { actor: "Gugu Mbatha-Raw", personaje: "Rowan" },
+            { actor: "Hannah Waddingham", personaje: "Heidi" }
+        ]
+    },
     "laughter-in-paradise-1951": {
         director: "Mario Zampi",
         elenco: [
@@ -32903,6 +33492,16 @@ botonesFiltroAhepburn.forEach(boton => {
     });
 });
 inicializarFiltroTipoActor('seccion-audrey-hepburn', 'btn-filtro-ahepburn');
+
+const botonesFiltroKnightley = document.querySelectorAll('.btn-filtro-knightley');
+botonesFiltroKnightley.forEach(boton => {
+    boton.addEventListener('click', function() {
+        botonesFiltroKnightley.forEach(b => b.classList.remove('activo'));
+        this.classList.add('activo');
+        aplicarFiltroTipoYDecadaActor('seccion-keira-knightley', 'btn-filtro-knightley');
+    });
+});
+inicializarFiltroTipoActor('seccion-keira-knightley', 'btn-filtro-knightley');
 
 const botonesFiltroWatson = document.querySelectorAll('.btn-filtro-watson');
 botonesFiltroWatson.forEach(boton => {
