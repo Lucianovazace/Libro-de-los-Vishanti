@@ -2511,6 +2511,28 @@ const listaMedia = [
     { titulo: "Midnight Run", categoria: "robert-de-niro", subtipo: "1980", tipo: "Película", fichaTecnicaId: "midnight-run-1988", poster: "https://image.tmdb.org/t/p/w500/avLXoDhPPbKgdOU7wsoVlOzYfUP.jpg" },
     { titulo: "Jacknife", categoria: "robert-de-niro", subtipo: "1980", tipo: "Película", fichaTecnicaId: "jacknife-1989", poster: "https://image.tmdb.org/t/p/w500/i3tnWvBTV6d0YOldO3guhpLS8WT.jpg" },
     { titulo: "We're No Angels", categoria: "robert-de-niro", subtipo: "1980", tipo: "Película", fichaTecnicaId: "were-no-angels-1989", poster: "https://image.tmdb.org/t/p/w500/5XBVURkON7jyzxr0cONWeTbgAov.jpg" },
+    { titulo: "Grizzly II: Revenge", categoria: "george-clooney", subtipo: "1980", tipo: "Película", fichaTecnicaId: "grizzly-ii-revenge-1983", poster: "https://image.tmdb.org/t/p/w500/dKHoRIicgHLoNPKiRJpRPHd96Gx.jpg" },
+    { titulo: "E/R", categoria: "george-clooney", subtipo: "1980", tipo: "Serie", fichaTecnicaId: "er-1984-serie", poster: "https://image.tmdb.org/t/p/w500/m1yx2CaKHY8r8SlEWjH98RD4oFP.jpg" },
+    { titulo: "The Facts of Life", categoria: "george-clooney", subtipo: "1980", tipo: "Serie", fichaTecnicaId: "the-facts-of-life-serie", poster: "https://image.tmdb.org/t/p/w500/qDG2voVqh3iChAnbUHUyHgK9pdH.jpg" },
+    { titulo: "Combat Academy", categoria: "george-clooney", subtipo: "1980", tipo: "Película", fichaTecnicaId: "combat-academy-1986", poster: "https://image.tmdb.org/t/p/w500/lKa3OuZrYGPNpEsfYDFavlAqaWI.jpg" },
+    { titulo: "Return to Horror High", categoria: "george-clooney", subtipo: "1980", tipo: "Película", fichaTecnicaId: "return-to-horror-high-1987", poster: "https://image.tmdb.org/t/p/w500/wgVxrJRdxP3GYk9ASK6sSHSmNPW.jpg" },
+    { titulo: "Return of the Killer Tomatoes!", categoria: "george-clooney", subtipo: "1980", tipo: "Película", fichaTecnicaId: "return-of-the-killer-tomatoes-1988", poster: "https://image.tmdb.org/t/p/w500/gO6mxCEMcyP6teOQb32Yvq9ERCA.jpg" },
+    { titulo: "Roseanne", categoria: "george-clooney", subtipo: "1980", tipo: "Serie", fichaTecnicaId: "roseanne-serie", poster: "https://image.tmdb.org/t/p/w500/nS7k1eglGs6wpKTq5c3W5AciKhy.jpg" },
+    { titulo: "Red Surf", categoria: "george-clooney", subtipo: "1980", tipo: "Película", fichaTecnicaId: "red-surf-1989", poster: "https://image.tmdb.org/t/p/w500/eInz6pqZh8mQ8qe4luwY2LquOyn.jpg" },
+    { titulo: "Sunset Beat", categoria: "george-clooney", subtipo: "1990", tipo: "Serie", fichaTecnicaId: "sunset-beat-serie", poster: "https://image.tmdb.org/t/p/w500/5ztd0pJ3jDD05vT4fop2kokPHES.jpg" },
+    { titulo: "Baby Talk", categoria: "george-clooney", subtipo: "1990", tipo: "Serie", fichaTecnicaId: "baby-talk-serie", poster: "https://image.tmdb.org/t/p/w500/8MTwhCqTtPcVLthCRN4t33HEzlx.jpg" },
+    { titulo: "Unbecoming Age", categoria: "george-clooney", subtipo: "1990", tipo: "Película", fichaTecnicaId: "unbecoming-age-1992", poster: "https://image.tmdb.org/t/p/w500/uG5dZrLt8ETZM6Evb4A4t3A5Y5h.jpg" },
+    { titulo: "Bodies of Evidence", categoria: "george-clooney", subtipo: "1990", tipo: "Serie", fichaTecnicaId: "bodies-of-evidence-serie", poster: "https://image.tmdb.org/t/p/w500/pasB19HOSwOzqC8uOREGCwKUYDM.jpg" },
+    { titulo: "Sisters", categoria: "george-clooney", subtipo: "1990", tipo: "Serie", fichaTecnicaId: "sisters-serie", poster: "https://image.tmdb.org/t/p/w500/2T7xYsKFyAkbJLkDNIyh744CLqI.jpg" },
+    { titulo: "Without Warning: Terror in the Towers", categoria: "george-clooney", subtipo: "1990", tipo: "Película", fichaTecnicaId: "terror-in-the-towers-1993", poster: "https://image.tmdb.org/t/p/w500/wSZPkuEW4fz64WxIBJPdW9Syqtt.jpg" },
+    { titulo: "ER", categoria: "george-clooney", subtipo: "1990", tipo: "Serie", fichaTecnicaId: "er-serie", poster: "https://image.tmdb.org/t/p/w500/4Z3kI6HIQo4kerOjSbZGvomrcBT.jpg" },
+    { titulo: "From Dusk Till Dawn", categoria: "george-clooney", subtipo: "1990", tipo: "Película", fichaTecnicaId: "from-dusk-till-dawn-1996", poster: "https://image.tmdb.org/t/p/w500/xs8xS14Oyhz0GpXQHpAc1hritOW.jpg" },
+    { titulo: "One Fine Day", categoria: "george-clooney", subtipo: "1990", tipo: "Película", fichaTecnicaId: "one-fine-day-1996", poster: "https://image.tmdb.org/t/p/w500/ubEExGaBdbfZEMGLV7kWdqSY68j.jpg" },
+    { titulo: "Batman & Robin", categoria: "george-clooney", subtipo: "1990", tipo: "Película", fichaTecnicaId: "batman-and-robin-1997", poster: "https://image.tmdb.org/t/p/w500/oOKRgEP96prsk9LuhGuk2ZxdnNI.jpg" },
+    { titulo: "The Peacemaker", categoria: "george-clooney", subtipo: "1990", tipo: "Película", fichaTecnicaId: "the-peacemaker-1997", poster: "https://image.tmdb.org/t/p/w500/hc3p6pvIrfO4AmrVLb6qTviOwW2.jpg" },
+    { titulo: "Out of Sight", categoria: "george-clooney", subtipo: "1990", tipo: "Película", fichaTecnicaId: "out-of-sight-1998", poster: "https://image.tmdb.org/t/p/w500/v49q7AMR3pB4M762woWB1NYMCLF.jpg" },
+    { titulo: "The Thin Red Line", categoria: "george-clooney", subtipo: "1990", tipo: "Película", fichaTecnicaId: "the-thin-red-line-1998", poster: "https://image.tmdb.org/t/p/w500/90Ta6ylC0R9M3fH4LMzMB9WDsEY.jpg" },
+    { titulo: "Three Kings", categoria: "george-clooney", subtipo: "1990", tipo: "Película", fichaTecnicaId: "three-kings-1999", poster: "https://image.tmdb.org/t/p/w500/fClJQW8xn8wHOFqoA4jUn0PZh1f.jpg" },
     { titulo: "Fail Safe", categoria: "george-clooney", subtipo: "2000", tipo: "Película", fichaTecnicaId: "fail-safe-2000", poster: "https://image.tmdb.org/t/p/w500/alyG1UfWAZSbooH0xQJuVG6NobE.jpg" },
     { titulo: "The Perfect Storm", categoria: "george-clooney", subtipo: "2000", tipo: "Película", fichaTecnicaId: "the-perfect-storm-2000", poster: "https://image.tmdb.org/t/p/w500/rROMEGchxFjm02GWGXh7fmuMAP7.jpg" },
     { titulo: "O Brother, Where Art Thou?", categoria: "george-clooney", subtipo: "2000", tipo: "Película", fichaTecnicaId: "o-brother-where-art-thou-2000", poster: "https://image.tmdb.org/t/p/w500/s9foMAcLg8GEzzQzer04qOGdD1k.jpg" },
@@ -6317,7 +6339,7 @@ const colecciones = [
             { titulo: "Batman (1989)", poster: "https://www.originalfilmart.com/cdn/shop/products/batman_1989_original_film_art_f_1600x.jpg?v=1562541693" },
             { titulo: "Batman Regresa", poster: "https://m.media-amazon.com/images/M/MV5BZTliMDVkYTktZDdlMS00NTAwLWJhNzYtMWIwMDZjN2ViMGFiXkEyXkFqcGc@._V1_.jpg" },
             { titulo: "Batman Forever", poster: "https://www.originalfilmart.com/cdn/shop/files/BatmanForever_1995_Val_Kilmer_adv_original_film_art_5000x.webp?v=1684435176" },
-            { titulo: "Batman & Robin", poster: "https://m.media-amazon.com/images/I/71v6GPOxgGL._AC_UF894,1000_QL80_.jpg" }
+            { titulo: "Batman & Robin", fichaTecnicaId: "batman-and-robin-1997", poster: "https://m.media-amazon.com/images/I/71v6GPOxgGL._AC_UF894,1000_QL80_.jpg" }
         ]
     },
     {
@@ -18411,6 +18433,18 @@ if (btnVolverFichaHawkeyeSerie) {
     }
 });
 
+["grizzly-ii-revenge-1983", "er-1984-serie", "the-facts-of-life-serie", "combat-academy-1986", "return-to-horror-high-1987", "return-of-the-killer-tomatoes-1988", "roseanne-serie", "red-surf-1989", "sunset-beat-serie", "baby-talk-serie", "sisters-serie", "unbecoming-age-1992", "bodies-of-evidence-serie", "terror-in-the-towers-1993", "er-serie", "from-dusk-till-dawn-1996", "one-fine-day-1996", "batman-and-robin-1997", "the-peacemaker-1997", "out-of-sight-1998", "the-thin-red-line-1998", "three-kings-1999"].forEach(id => {
+    const btn = document.getElementById('btn-volver-ficha-' + id);
+    if (btn) {
+        btn.addEventListener('click', () => {
+            const seccionFicha = document.getElementById('seccion-ficha-' + id);
+            const idOrigen = seccionFicha ? seccionFicha.dataset.origen : '';
+            const seccionOrigen = idOrigen ? document.getElementById(idOrigen) : null;
+            cambiarSeccion(seccionOrigen || document.getElementById('seccion-george-clooney'));
+        });
+    }
+});
+
 const btnVolverFichaLegoJurassicWorld = document.getElementById('btn-volver-ficha-lego-jurassic-world');
 
 
@@ -18422,6 +18456,28 @@ const btnVolverFichaLegoJurassicWorld = document.getElementById('btn-volver-fich
 // nueva, mientras el juego ya esté agregado a alguna colección.
 // ==========================================
 const FICHAS_TECNICAS_TITULOS = {
+    "grizzly-ii-revenge-1983": "Grizzly II: Revenge",
+    "er-1984-serie": "E/R",
+    "the-facts-of-life-serie": "The Facts of Life",
+    "combat-academy-1986": "Combat Academy",
+    "return-to-horror-high-1987": "Return to Horror High",
+    "return-of-the-killer-tomatoes-1988": "Return of the Killer Tomatoes!",
+    "roseanne-serie": "Roseanne",
+    "red-surf-1989": "Red Surf",
+    "sunset-beat-serie": "Sunset Beat",
+    "baby-talk-serie": "Baby Talk",
+    "sisters-serie": "Sisters",
+    "unbecoming-age-1992": "Unbecoming Age",
+    "bodies-of-evidence-serie": "Bodies of Evidence",
+    "terror-in-the-towers-1993": "Without Warning: Terror in the Towers",
+    "er-serie": "ER",
+    "from-dusk-till-dawn-1996": "From Dusk Till Dawn",
+    "one-fine-day-1996": "One Fine Day",
+    "batman-and-robin-1997": "Batman & Robin",
+    "the-peacemaker-1997": "The Peacemaker",
+    "out-of-sight-1998": "Out of Sight",
+    "the-thin-red-line-1998": "The Thin Red Line",
+    "three-kings-1999": "Three Kings",
     "fail-safe-2000": "Fail Safe",
     "the-perfect-storm-2000": "The Perfect Storm",
     "o-brother-where-art-thou-2000": "O Brother, Where Art Thou?",
@@ -19828,6 +19884,234 @@ function inyectarReparto(seccionFichaId, elenco, director) {
 }
 
 const REPARTO_PELICULAS = {
+    "grizzly-ii-revenge-1983": {
+        director: "André Szöts",
+        elenco: [
+            { actor: "Steve Inwood", personaje: "Nick Hollister" },
+            { actor: "Deborah Raffin", personaje: "Samantha Owens" },
+            { actor: "John Rhys-Davies", personaje: "Bouchard" },
+            { actor: "Louise Fletcher", personaje: "Eileene Draygon" },
+            { actor: "George Clooney", personaje: "Ron" },
+            { actor: "Laura Dern", personaje: "Tina" }
+        ]
+    },
+    "er-1984-serie": {
+        director: "Bernie Orenstein y Saul Turteltaub (desarrollo)",
+        elenco: [
+            { actor: "Elliott Gould", personaje: "Howard Sheinfeld" },
+            { actor: "Mary McDonnell", personaje: "Eve Sheridan" },
+            { actor: "Conchata Ferrell", personaje: "Joan Thor" },
+            { actor: "Lynne Moody", personaje: "Julie Williams" },
+            { actor: "George Clooney", personaje: "Mark \"Ace\" Kolmar" }
+        ]
+    },
+    "the-facts-of-life-serie": {
+        director: "Dick Clair y Jenna McMahon (creadores)",
+        elenco: [
+            { actor: "Lisa Whelchel", personaje: "Blair Warner" },
+            { actor: "Kim Fields", personaje: "Tootie Ramsey" },
+            { actor: "Mindy Cohn", personaje: "Natalie Green" },
+            { actor: "Nancy McKeon", personaje: "Jo Polniaczek" },
+            { actor: "Charlotte Rae", personaje: "Edna Garrett" },
+            { actor: "George Clooney", personaje: "George Burnett" }
+        ]
+    },
+    "combat-academy-1986": {
+        director: "Neal Israel",
+        elenco: [
+            { actor: "Keith Gordon", personaje: "Max Mendelsson" },
+            { actor: "Wallace Langham", personaje: "Perry Barnett" },
+            { actor: "Dana Hill", personaje: "Sargento Andrea Pritchett" },
+            { actor: "George Clooney", personaje: "Mayor Biff Woods" }
+        ]
+    },
+    "return-to-horror-high-1987": {
+        director: "Bill Froehlich",
+        elenco: [
+            { actor: "Lori Lethin", personaje: "Callie Cassidy" },
+            { actor: "Brendan Hughes", personaje: "Steven Blake" },
+            { actor: "Alex Rocco", personaje: "Harry Sleerik" },
+            { actor: "Scott Jacoby", personaje: "Josh Forbes" },
+            { actor: "George Clooney", personaje: "Oliver" }
+        ]
+    },
+    "return-of-the-killer-tomatoes-1988": {
+        director: "John De Bello",
+        elenco: [
+            { actor: "Anthony Starke", personaje: "Chad Finletter" },
+            { actor: "George Clooney", personaje: "Matt Stevens" },
+            { actor: "Karen M. Waldron", personaje: "Tara" },
+            { actor: "John Astin", personaje: "Profesor Gangreen" },
+            { actor: "Steve Lundquist", personaje: "Igor" }
+        ]
+    },
+    "roseanne-serie": {
+        director: "Matt Williams (creador)",
+        elenco: [
+            { actor: "Roseanne Barr", personaje: "Roseanne Conner" },
+            { actor: "John Goodman", personaje: "Dan Conner" },
+            { actor: "Laurie Metcalf", personaje: "Jackie Harris" },
+            { actor: "Sara Gilbert", personaje: "Darlene Conner" },
+            { actor: "George Clooney", personaje: "Booker" }
+        ]
+    },
+    "red-surf-1989": {
+        director: "H. Gordon Boos",
+        elenco: [
+            { actor: "George Clooney", personaje: "Remar" },
+            { actor: "Doug Savant", personaje: "Attila" },
+            { actor: "Dedee Pfeiffer", personaje: "Rebecca" },
+            { actor: "Philip McKeon", personaje: "True Blue" },
+            { actor: "Gene Simmons", personaje: "Doc" }
+        ]
+    },
+    "sunset-beat-serie": {
+        director: "—",
+        elenco: [
+            { actor: "George Clooney", personaje: "Chic Chesbro" },
+            { actor: "Michael DeLuise", personaje: "Tim Kelly" },
+            { actor: "Markus Flanagan", personaje: "Bradley Coolidge" },
+            { actor: "Erik King", personaje: "Tucson Smith" },
+            { actor: "James Tolkan", personaje: "Ray Parker" }
+        ]
+    },
+    "baby-talk-serie": {
+        director: "Ed. Weinberger (desarrollo)",
+        elenco: [
+            { actor: "Mary Page Keller", personaje: "Maggie Campbell" },
+            { actor: "Tony Danza", personaje: "Mickey (voz)" },
+            { actor: "Scott Baio", personaje: "James Halbrook" },
+            { actor: "Francesca P. Roberts", personaje: "Anita Craig" },
+            { actor: "Polly Bergen", personaje: "Doris Campbell" },
+            { actor: "George Clooney", personaje: "Joe" }
+        ]
+    },
+    "sisters-serie": {
+        director: "Ron Cowen y Daniel Lipman (creadores)",
+        elenco: [
+            { actor: "Swoosie Kurtz", personaje: "Alex Reed" },
+            { actor: "Sela Ward", personaje: "Teddy Reed" },
+            { actor: "Patricia Kalember", personaje: "Georgie Reed" },
+            { actor: "Julianne Phillips", personaje: "Frankie Reed" },
+            { actor: "George Clooney", personaje: "Detective James Falconer" }
+        ]
+    },
+    "unbecoming-age-1992": {
+        director: "Alfredo Ringel y Deborah Ringel",
+        elenco: [
+            { actor: "Diane Salinger", personaje: "Julia" },
+            { actor: "John Calvin", personaje: "Charles" },
+            { actor: "Colleen Camp", personaje: "Deborah" },
+            { actor: "Priscilla Pointer", personaje: "Abuela" },
+            { actor: "George Clooney", personaje: "Mac" }
+        ]
+    },
+    "bodies-of-evidence-serie": {
+        director: "David Jacobs y James L. Conway (creadores)",
+        elenco: [
+            { actor: "Lee Horsley", personaje: "Teniente Ben Carroll" },
+            { actor: "George Clooney", personaje: "Detective Ryan Walker" },
+            { actor: "Kate McNeil", personaje: "Detective Nora Houghton" },
+            { actor: "Al Fann", personaje: "Detective Will Stratton" },
+            { actor: "Jennifer Hetrick", personaje: "Bonnie Carroll" }
+        ]
+    },
+    "terror-in-the-towers-1993": {
+        director: "Alan J. Levi",
+        elenco: [
+            { actor: "George Clooney", personaje: "Kevin Shea" },
+            { actor: "James Avery", personaje: "Fred Derby" },
+            { actor: "Andre Braugher", personaje: "Tag" },
+            { actor: "Fran Drescher", personaje: "Rosemarie Russo" },
+            { actor: "John Karlen", personaje: "Jack McAllister" }
+        ]
+    },
+    "er-serie": {
+        director: "Michael Crichton (creador)",
+        elenco: [
+            { actor: "Anthony Edwards", personaje: "Mark Greene" },
+            { actor: "George Clooney", personaje: "Doug Ross" },
+            { actor: "Julianna Margulies", personaje: "Carol Hathaway" },
+            { actor: "Noah Wyle", personaje: "John Carter" },
+            { actor: "Eriq La Salle", personaje: "Peter Benton" },
+            { actor: "Sherry Stringfield", personaje: "Susan Lewis" }
+        ]
+    },
+    "from-dusk-till-dawn-1996": {
+        director: "Robert Rodriguez",
+        elenco: [
+            { actor: "George Clooney", personaje: "Seth Gecko" },
+            { actor: "Quentin Tarantino", personaje: "Richard Gecko" },
+            { actor: "Harvey Keitel", personaje: "Jacob Fuller" },
+            { actor: "Juliette Lewis", personaje: "Kate Fuller" },
+            { actor: "Ernest Liu", personaje: "Scott Fuller" },
+            { actor: "Salma Hayek", personaje: "Santanico Pandemonium" }
+        ]
+    },
+    "one-fine-day-1996": {
+        director: "Michael Hoffman",
+        elenco: [
+            { actor: "Michelle Pfeiffer", personaje: "Melanie Parker" },
+            { actor: "George Clooney", personaje: "Jack Taylor" },
+            { actor: "Mae Whitman", personaje: "Maggie Taylor" },
+            { actor: "Alex D. Linz", personaje: "Sammy Parker" },
+            { actor: "Charles Durning", personaje: "Lew" }
+        ]
+    },
+    "batman-and-robin-1997": {
+        director: "Joel Schumacher",
+        elenco: [
+            { actor: "George Clooney", personaje: "Batman / Bruce Wayne" },
+            { actor: "Chris O'Donnell", personaje: "Robin" },
+            { actor: "Arnold Schwarzenegger", personaje: "Mr. Freeze" },
+            { actor: "Uma Thurman", personaje: "Poison Ivy" },
+            { actor: "Alicia Silverstone", personaje: "Batgirl" },
+            { actor: "Michael Gough", personaje: "Alfred" }
+        ]
+    },
+    "the-peacemaker-1997": {
+        director: "Mimi Leder",
+        elenco: [
+            { actor: "George Clooney", personaje: "Teniente coronel Thomas Devoe" },
+            { actor: "Nicole Kidman", personaje: "Dra. Julia Kelly" },
+            { actor: "Marcel Iureș", personaje: "Dusan Gavrich" },
+            { actor: "Aleksandr Baluev", personaje: "General Kodoroff" },
+            { actor: "Armin Mueller-Stahl", personaje: "Dimitri Vertikoff" }
+        ]
+    },
+    "out-of-sight-1998": {
+        director: "Steven Soderbergh",
+        elenco: [
+            { actor: "George Clooney", personaje: "Jack Foley" },
+            { actor: "Jennifer Lopez", personaje: "Karen Sisco" },
+            { actor: "Ving Rhames", personaje: "Buddy" },
+            { actor: "Don Cheadle", personaje: "Maurice Miller" },
+            { actor: "Steve Zahn", personaje: "Glenn" },
+            { actor: "Dennis Farina", personaje: "Marshall Sisco" }
+        ]
+    },
+    "the-thin-red-line-1998": {
+        director: "Terrence Malick",
+        elenco: [
+            { actor: "Jim Caviezel", personaje: "Soldado Witt" },
+            { actor: "Nick Nolte", personaje: "Teniente coronel Tall" },
+            { actor: "Sean Penn", personaje: "Sargento Welsh" },
+            { actor: "Ben Chaplin", personaje: "Soldado Bell" },
+            { actor: "Elias Koteas", personaje: "Capitán Staros" },
+            { actor: "George Clooney", personaje: "Capitán Bosche" }
+        ]
+    },
+    "three-kings-1999": {
+        director: "David O. Russell",
+        elenco: [
+            { actor: "George Clooney", personaje: "Archie Gates" },
+            { actor: "Mark Wahlberg", personaje: "Troy Barlow" },
+            { actor: "Ice Cube", personaje: "Chief Elgin" },
+            { actor: "Spike Jonze", personaje: "Conrad Vig" },
+            { actor: "Cliff Curtis", personaje: "Amir Abdullah" },
+            { actor: "Nora Dunn", personaje: "Adriana Cruz" }
+        ]
+    },
     "fail-safe-2000": {
         director: "Stephen Frears",
         elenco: [
