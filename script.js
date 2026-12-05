@@ -1889,6 +1889,72 @@ const listaMedia = [
     { titulo: "Jimpa", categoria: "olivia-colman", subtipo: "2020", tipo: "Película", fichaTecnicaId: "jimpa-2025", poster: "https://image.tmdb.org/t/p/w500/giSERsYBGUcfj9ctB0h9d5ympo8.jpg" },
     { titulo: "Wicker", categoria: "olivia-colman", subtipo: "2020", tipo: "Película", fichaTecnicaId: "wicker-2026", poster: "https://image.tmdb.org/t/p/w500/1LLAI48AJwlWOd6IE6La0OXieBt.jpg" },
     { titulo: "Pride and Prejudice", categoria: "olivia-colman", subtipo: "2020", tipo: "Serie", fichaTecnicaId: "pride-and-prejudice-2026-serie", poster: "https://image.tmdb.org/t/p/w500/bXXPLMqdWikH5KfdgKcClTssgzQ.jpg" },
+    { titulo: "The Dark End of the Street", categoria: "ben-affleck", subtipo: "1980", tipo: "Película", fichaTecnicaId: "the-dark-end-of-the-street-1981", poster: "https://image.tmdb.org/t/p/w500/m2K22cPlk6Qp12wUjfrnDE9adbw.jpg" },
+    { titulo: "The Voyage of the Mimi", categoria: "ben-affleck", subtipo: "1980", tipo: "Serie", fichaTecnicaId: "the-voyage-of-the-mimi-serie", poster: "https://image.tmdb.org/t/p/w500/eIizTdP2YcTCvGuoieIQbx3gsU5.jpg" },
+    { titulo: "Hands of a Stranger", categoria: "ben-affleck", subtipo: "1980", tipo: "Película", fichaTecnicaId: "hands-of-a-stranger-1987", poster: "https://image.tmdb.org/t/p/w500/mip3WJdbnyzKgfDnaUuw1a5fEtT.jpg" },
+    { titulo: "The Second Voyage of the Mimi", categoria: "ben-affleck", subtipo: "1980", tipo: "Serie", fichaTecnicaId: "the-second-voyage-of-the-mimi-serie", poster: "https://image.tmdb.org/t/p/w500/3qP9bc3Z7jLptYFldzjrsWzUu4u.jpg" },
+    { titulo: "Daddy", categoria: "ben-affleck", subtipo: "1990", tipo: "Película", fichaTecnicaId: "daddy-1991", poster: "https://image.tmdb.org/t/p/w500/ctq7HEWjV0fwQVc6k85uQzkCwHL.jpg" },
+    { titulo: "School Ties", categoria: "ben-affleck", subtipo: "1990", tipo: "Película", fichaTecnicaId: "school-ties-1992", poster: "https://image.tmdb.org/t/p/w500/A0JFDj7boz192meixPkaFV07JTY.jpg" },
+    { titulo: "Against the Grain", categoria: "ben-affleck", subtipo: "1990", tipo: "Serie", fichaTecnicaId: "against-the-grain-serie", poster: "https://image.tmdb.org/t/p/w500/hE7H0mk25yUiWj40RyDqfvys5nS.jpg" },
+    { titulo: "Dazed and Confused", categoria: "ben-affleck", subtipo: "1990", tipo: "Película", fichaTecnicaId: "dazed-and-confused-1993", poster: "https://image.tmdb.org/t/p/w500/tbXvFrfY0zj7WZwx1FYQOnsV4rK.jpg" },
+    { titulo: "Glory Daze", categoria: "ben-affleck", subtipo: "1990", tipo: "Película", fichaTecnicaId: "glory-daze-1995", poster: "https://image.tmdb.org/t/p/w500/g3CuyhJgasxcONY5AEC4MRwOGIQ.jpg" },
+    { titulo: "Mallrats", categoria: "ben-affleck", subtipo: "1990", tipo: "Película", fichaTecnicaId: "mallrats-1995", poster: "https://image.tmdb.org/t/p/w500/398CtbxMvyl4KsN9uVf7FfPLgN9.jpg" },
+    { titulo: "Chasing Amy", categoria: "ben-affleck", subtipo: "1990", tipo: "Película", fichaTecnicaId: "chasing-amy-1997", poster: "https://image.tmdb.org/t/p/w500/tqydORBcNlQxy3ijgSpPurgDHM2.jpg" },
+    { titulo: "Going All the Way", categoria: "ben-affleck", subtipo: "1990", tipo: "Película", fichaTecnicaId: "going-all-the-way-1997", poster: "https://image.tmdb.org/t/p/w500/kjgbdt0BWMk3rQBHE8txsQnabYS.jpg" },
+    { titulo: "Good Will Hunting", categoria: "ben-affleck", subtipo: "1990", tipo: "Película", fichaTecnicaId: "good-will-hunting-1997", poster: "https://image.tmdb.org/t/p/w500/z2FnLKpFi1HPO7BEJxdkv6hpJSU.jpg" },
+    { titulo: "Phantoms", categoria: "ben-affleck", subtipo: "1990", tipo: "Película", fichaTecnicaId: "phantoms-1998", poster: "https://image.tmdb.org/t/p/w500/jSwEKXkqKLnE7S6GHmAGXVElHgy.jpg" },
+    { titulo: "Armageddon", categoria: "ben-affleck", subtipo: "1990", tipo: "Película", fichaTecnicaId: "armageddon-1998", poster: "https://image.tmdb.org/t/p/w500/xjbbogCvT1ddcFH4YHc6aOOtX9Z.jpg" },
+    { titulo: "Shakespeare in Love", categoria: "ben-affleck", subtipo: "1990", tipo: "Película", fichaTecnicaId: "shakespeare-in-love-1998", poster: "https://image.tmdb.org/t/p/w500/zdW7jdzPi4J9KZR3TyY2jn3Xh5e.jpg" },
+    { titulo: "200 Cigarettes", categoria: "ben-affleck", subtipo: "1990", tipo: "Película", fichaTecnicaId: "200-cigarettes-1999", poster: "https://image.tmdb.org/t/p/w500/ssbx2Mk5ZCJWpXALuP2AdG0GFIT.jpg" },
+    { titulo: "Forces of Nature", categoria: "ben-affleck", subtipo: "1990", tipo: "Película", fichaTecnicaId: "forces-of-nature-1999", poster: "https://image.tmdb.org/t/p/w500/etmjiee84g6G9WALmLkJ1DhenAu.jpg" },
+    { titulo: "Dogma", categoria: "ben-affleck", subtipo: "1990", tipo: "Película", fichaTecnicaId: "dogma-1999", poster: "https://image.tmdb.org/t/p/w500/oxhHl2YokTqcP44QK5tiTgjgLgk.jpg" },
+    { titulo: "Boiler Room", categoria: "ben-affleck", subtipo: "2000", tipo: "Película", fichaTecnicaId: "boiler-room-2000", poster: "https://image.tmdb.org/t/p/w500/jFB5uvCZ3HXF00liAEAuOruCPs6.jpg" },
+    { titulo: "Reindeer Games", categoria: "ben-affleck", subtipo: "2000", tipo: "Película", fichaTecnicaId: "reindeer-games-2000", poster: "https://image.tmdb.org/t/p/w500/5ZQpRgKgRIF0IgBx3kGYSNPRtvT.jpg" },
+    { titulo: "Joseph: King of Dreams", categoria: "ben-affleck", subtipo: "2000", tipo: "Película", fichaTecnicaId: "joseph-king-of-dreams-2000", poster: "https://image.tmdb.org/t/p/w500/gD5mVK6le0aFoVZJMEmB9dstGxS.jpg" },
+    { titulo: "Bounce", categoria: "ben-affleck", subtipo: "2000", tipo: "Película", fichaTecnicaId: "bounce-2000", poster: "https://image.tmdb.org/t/p/w500/ApCThvvGbopu85xG2yz5yMHSefQ.jpg" },
+    { titulo: "Pearl Harbor", categoria: "ben-affleck", subtipo: "2000", tipo: "Película", fichaTecnicaId: "pearl-harbor-2001", poster: "https://image.tmdb.org/t/p/w500/xwmy4OABVCQSX1EswFHc7VrE593.jpg" },
+    { titulo: "Jay and Silent Bob Strike Back", categoria: "ben-affleck", subtipo: "2000", tipo: "Película", fichaTecnicaId: "jay-and-silent-bob-strike-back-2001", poster: "https://image.tmdb.org/t/p/w500/rcidq27ZRHjT239uyGce7rq2WOT.jpg" },
+    { titulo: "Daddy and Them", categoria: "ben-affleck", subtipo: "2000", tipo: "Película", fichaTecnicaId: "daddy-and-them-2001", poster: "https://image.tmdb.org/t/p/w500/7MfP7nCRhSYePUec86i31DDPNMd.jpg" },
+    { titulo: "Changing Lanes", categoria: "ben-affleck", subtipo: "2000", tipo: "Película", fichaTecnicaId: "changing-lanes-2002", poster: "https://image.tmdb.org/t/p/w500/8wh9WzTKo5pJw3EgHYWA60W7Kbl.jpg" },
+    { titulo: "The Sum of All Fears", categoria: "ben-affleck", subtipo: "2000", tipo: "Película", fichaTecnicaId: "the-sum-of-all-fears-2002", poster: "https://image.tmdb.org/t/p/w500/U5D41fSfjQqUST2aUHZcRmo3En.jpg" },
+    { titulo: "The Third Wheel", categoria: "ben-affleck", subtipo: "2000", tipo: "Película", fichaTecnicaId: "the-third-wheel-2002", poster: "https://image.tmdb.org/t/p/w500/tP2wOztb1FW3JlyHMDzlyeZRjBS.jpg" },
+    { titulo: "Gigli", categoria: "ben-affleck", subtipo: "2000", tipo: "Película", fichaTecnicaId: "gigli-2003", poster: "https://image.tmdb.org/t/p/w500/qOhAK3WDqdeVTIE59loXvEGU7Lu.jpg" },
+    { titulo: "Paycheck", categoria: "ben-affleck", subtipo: "2000", tipo: "Película", fichaTecnicaId: "paycheck-2003", poster: "https://image.tmdb.org/t/p/w500/n8xUWnx7enAUrS2PbkhExy4CqNv.jpg" },
+    { titulo: "Daredevil", categoria: "ben-affleck", subtipo: "2000", tipo: "Película", fichaTecnicaId: "daredevil-2003", poster: "https://image.tmdb.org/t/p/original/hCZbLrjHnrvWoZXqvD9JpTZYtWd.jpg" },
+    { titulo: "Jersey Girl", categoria: "ben-affleck", subtipo: "2000", tipo: "Película", fichaTecnicaId: "jersey-girl-2004", poster: "https://image.tmdb.org/t/p/w500/nMmMWoSooR6QmCjdT0AvZardof1.jpg" },
+    { titulo: "Surviving Christmas", categoria: "ben-affleck", subtipo: "2000", tipo: "Película", fichaTecnicaId: "surviving-christmas-2004", poster: "https://image.tmdb.org/t/p/w500/ngpMGfvLkg8d8ocDmEAKR8gOpQu.jpg" },
+    { titulo: "Man About Town", categoria: "ben-affleck", subtipo: "2000", tipo: "Película", fichaTecnicaId: "man-about-town-2006", poster: "https://image.tmdb.org/t/p/w500/eorqaoGq2rU923VGJE5ZmRdWfLR.jpg" },
+    { titulo: "Clerks II", categoria: "ben-affleck", subtipo: "2000", tipo: "Película", fichaTecnicaId: "clerks-ii-2006", poster: "https://image.tmdb.org/t/p/w500/qyI644vFgnITKgHouRQGvHe7e6i.jpg" },
+    { titulo: "Hollywoodland", categoria: "ben-affleck", subtipo: "2000", tipo: "Película", fichaTecnicaId: "hollywoodland-2006", poster: "https://image.tmdb.org/t/p/w500/ucfk7ED8ktwfasBwgM3mkYqeOMX.jpg" },
+    { titulo: "Smokin' Aces", categoria: "ben-affleck", subtipo: "2000", tipo: "Película", fichaTecnicaId: "smokin-aces-2006", poster: "https://image.tmdb.org/t/p/w500/vVeqaR3wu643klYLJxQI0arKCX.jpg" },
+    { titulo: "He's Just Not That Into You", categoria: "ben-affleck", subtipo: "2000", tipo: "Película", fichaTecnicaId: "hes-just-not-that-into-you-2009", poster: "https://image.tmdb.org/t/p/w500/dVSPiS7DYGJOR1HOMUhjfZOVs3E.jpg" },
+    { titulo: "State of Play", categoria: "ben-affleck", subtipo: "2000", tipo: "Película", fichaTecnicaId: "state-of-play-2009", poster: "https://image.tmdb.org/t/p/w500/mWsfeSFUM3NxWa62UrA9IIn240B.jpg" },
+    { titulo: "Extract", categoria: "ben-affleck", subtipo: "2000", tipo: "Película", fichaTecnicaId: "extract-2009", poster: "https://image.tmdb.org/t/p/w500/5KvNG9RzybwYUdvqpYiQSUqfdVz.jpg" },
+    { titulo: "The Town", categoria: "ben-affleck", subtipo: "2010", tipo: "Película", fichaTecnicaId: "the-town-2010", poster: "https://image.tmdb.org/t/p/w500/zNcWvTzEIC4u4EQANKyZ3xegVLx.jpg" },
+    { titulo: "The Company Men", categoria: "ben-affleck", subtipo: "2010", tipo: "Película", fichaTecnicaId: "the-company-men-2010", poster: "https://image.tmdb.org/t/p/w500/tKX6E1nOf4vZN903YbkjQe7x1fv.jpg" },
+    { titulo: "Argo", categoria: "ben-affleck", subtipo: "2010", tipo: "Película", fichaTecnicaId: "argo-2012", poster: "https://image.tmdb.org/t/p/w500/aYbz5sUDrUnpqRgFVnrJlGqCZe6.jpg" },
+    { titulo: "To the Wonder", categoria: "ben-affleck", subtipo: "2010", tipo: "Película", fichaTecnicaId: "to-the-wonder-2013", poster: "https://image.tmdb.org/t/p/w500/f5BJBPRnB4N9h8jRkoQ5YRin8qd.jpg" },
+    { titulo: "Runner Runner", categoria: "ben-affleck", subtipo: "2010", tipo: "Película", fichaTecnicaId: "runner-runner-2013", poster: "https://image.tmdb.org/t/p/w500/aP4AsH52nWUDTqIX7ibS19BTDiG.jpg" },
+    { titulo: "Gone Girl", categoria: "ben-affleck", subtipo: "2010", tipo: "Película", fichaTecnicaId: "gone-girl-2014", poster: "https://image.tmdb.org/t/p/w500/ts996lKsxvjkO2yiYG0ht4qAicO.jpg" },
+    { titulo: "The Accountant", categoria: "ben-affleck", subtipo: "2010", tipo: "Película", fichaTecnicaId: "the-accountant-2016", poster: "https://image.tmdb.org/t/p/w500/fceheXB5fC4WrLVuWJ6OZv9FXYr.jpg" },
+    { titulo: "Live by Night", categoria: "ben-affleck", subtipo: "2010", tipo: "Película", fichaTecnicaId: "live-by-night-2016", poster: "https://image.tmdb.org/t/p/w500/7RXqwcwKfeaHTmvLnBwScHR2MDD.jpg" },
+    { titulo: "Batman v Superman: Dawn of Justice", categoria: "ben-affleck", subtipo: "2010", tipo: "Película", fichaTecnicaId: "batman-v-superman", poster: "https://m.media-amazon.com/images/I/81o7zaih1mL._AC_UF894,1000_QL80_.jpg" },
+    { titulo: "Justice League", categoria: "ben-affleck", subtipo: "2010", tipo: "Película", fichaTecnicaId: "justice-league-2017", poster: "https://www.guioteca.com/comics/files/2017/10/justice-league-final-poster-1039055.jpeg" },
+    { titulo: "Triple Frontier", categoria: "ben-affleck", subtipo: "2010", tipo: "Película", fichaTecnicaId: "triple-frontier-2019", poster: "https://image.tmdb.org/t/p/w500/aBw8zYuAljVM1FeK5bZKITPH8ZD.jpg" },
+    { titulo: "Jay and Silent Bob Reboot", categoria: "ben-affleck", subtipo: "2010", tipo: "Película", fichaTecnicaId: "jay-and-silent-bob-reboot-2019", poster: "https://image.tmdb.org/t/p/w500/5uGl5lbcpGLTvtLwBMnfRC0Az5u.jpg" },
+    { titulo: "The Last Thing He Wanted", categoria: "ben-affleck", subtipo: "2020", tipo: "Película", fichaTecnicaId: "the-last-thing-he-wanted-2020", poster: "https://image.tmdb.org/t/p/w500/4mDbGqi8mloDdxkviq13SKCfuFH.jpg" },
+    { titulo: "The Way Back", categoria: "ben-affleck", subtipo: "2020", tipo: "Película", fichaTecnicaId: "the-way-back-2020", poster: "https://image.tmdb.org/t/p/w500/zwgPO5bamUuajIAEc02q9XZ2qhq.jpg" },
+    { titulo: "The Last Duel", categoria: "ben-affleck", subtipo: "2020", tipo: "Película", fichaTecnicaId: "the-last-duel-2021", poster: "https://image.tmdb.org/t/p/w500/hbcdZHpNHvDwCYCosO0BT2rAfLV.jpg" },
+    { titulo: "The Tender Bar", categoria: "ben-affleck", subtipo: "2020", tipo: "Película", fichaTecnicaId: "the-tender-bar-2021", poster: "https://image.tmdb.org/t/p/w500/m6Ej3F4tYTOHD26fvX1zN9bcEUg.jpg" },
+    { titulo: "Zack Snyder's Justice League", categoria: "ben-affleck", subtipo: "2020", tipo: "Película", fichaTecnicaId: "zack-snyders-justice-league-2021", poster: "https://m.media-amazon.com/images/M/MV5BNDA0MzM5YTctZTU2My00NGQ5LWE2NTEtNDM0MjZmMDBkOTZkXkEyXkFqcGc@._V1_.jpg" },
+    { titulo: "Deep Water", categoria: "ben-affleck", subtipo: "2020", tipo: "Película", fichaTecnicaId: "deep-water-2022", poster: "https://image.tmdb.org/t/p/w500/9OVVxI4qps82BR47y5m51d3RHlx.jpg" },
+    { titulo: "Clerks III", categoria: "ben-affleck", subtipo: "2020", tipo: "Película", fichaTecnicaId: "clerks-iii-2022", poster: "https://image.tmdb.org/t/p/w500/apzIqZIQLc8fNx5nbbcSSfPFtax.jpg" },
+    { titulo: "Hypnotic", categoria: "ben-affleck", subtipo: "2020", tipo: "Película", fichaTecnicaId: "hypnotic-2023", poster: "https://image.tmdb.org/t/p/w500/sNNSq5E0cciOL8QpX5oO2teGLiL.jpg" },
+    { titulo: "Air", categoria: "ben-affleck", subtipo: "2020", tipo: "Película", fichaTecnicaId: "air-2023", poster: "https://image.tmdb.org/t/p/w500/pRWWeP2Miiwr7PnIg3KRjhFV36r.jpg" },
+    { titulo: "This Is Me... Now: A Love Story", categoria: "ben-affleck", subtipo: "2020", tipo: "Película", fichaTecnicaId: "this-is-me-now-2024", poster: "https://image.tmdb.org/t/p/w500/nEMSjYpT0B7uxNwu1kEU8fTycs4.jpg" },
+    { titulo: "The Accountant 2", categoria: "ben-affleck", subtipo: "2020", tipo: "Película", fichaTecnicaId: "the-accountant-2-2025", poster: "https://image.tmdb.org/t/p/w500/AvAjlqg8gOSSfKnrSFE0yxlyZD4.jpg" },
+    { titulo: "The Rip", categoria: "ben-affleck", subtipo: "2020", tipo: "Película", fichaTecnicaId: "the-rip-2026", poster: "https://image.tmdb.org/t/p/w500/p4bW2sJKAwcHuLpfoZK7Zo63osA.jpg" },
+    { titulo: "Animals", categoria: "ben-affleck", subtipo: "2020", tipo: "Película", fichaTecnicaId: "animals-2026", poster: "https://image.tmdb.org/t/p/w500/iISM36voS1E8gX9BM0DVK0kgi3E.jpg" },
     { titulo: "Poliladron", categoria: "diego-peretti", subtipo: "1990", tipo: "Serie", fichaTecnicaId: "poliladron-serie", poster: "https://image.tmdb.org/t/p/w500/4DMrnaOGrOz13G7QzfDocJc8SoW.jpg" },
     { titulo: "El sueño de los héroes", categoria: "diego-peretti", subtipo: "1990", tipo: "Película", fichaTecnicaId: "el-sueno-de-los-heroes-1997", poster: "https://image.tmdb.org/t/p/w500/bPBsaEwC8r6uBL9h9x23YzuX1eI.jpg" },
     { titulo: "R.R.D.T.", categoria: "diego-peretti", subtipo: "1990", tipo: "Serie", fichaTecnicaId: "rrdt-serie", poster: "https://image.tmdb.org/t/p/w500/86z8cRdkpqbRqNv9vLRNZiwQHCm.jpg" },
@@ -2312,7 +2378,7 @@ const listaMedia = [
     { titulo: "The Killer", categoria: "david-fincher", subtipo: "2020", tipo: "Película", fichaTecnicaId: "the-killer", poster: "https://image.tmdb.org/t/p/original/2q719JbdFBMPo22DEW4VDZpsCuk.jpg" },
     { titulo: "The Social Network", categoria: "david-fincher", subtipo: "2010", tipo: "Película", poster: "https://image.tmdb.org/t/p/w500/n0ybibhJtQ5icDqTp8eRytcIHJx.jpg" },
     { titulo: "The Girl with the Dragon Tattoo", categoria: "david-fincher", subtipo: "2010", tipo: "Película", poster: "https://image.tmdb.org/t/p/original/vbLedKc1BUF4FOH1GyHW62FulCc.jpg" },
-    { titulo: "Gone Girl", categoria: "david-fincher", subtipo: "2010", tipo: "Película", poster: "https://image.tmdb.org/t/p/original/tQf4DUygWo64AOuqgk4jEDCE3Ws.jpg" },
+    { titulo: "Gone Girl", categoria: "david-fincher", subtipo: "2010", tipo: "Película", fichaTecnicaId: "gone-girl-2014", poster: "https://image.tmdb.org/t/p/original/tQf4DUygWo64AOuqgk4jEDCE3Ws.jpg" },
     { titulo: "Panic Room", categoria: "david-fincher", subtipo: "2000", tipo: "Película", poster: "https://image.tmdb.org/t/p/original/qdiEI16Ax9EPBbx5oSwp7eBclX9.jpg" },
     { titulo: "Zodiac", categoria: "david-fincher", subtipo: "2000", tipo: "Película", poster: "https://image.tmdb.org/t/p/original/7osnnJ0QRfsUYzp3Pk2WUzmiJJa.jpg" },
     { titulo: "El Curioso Caso de Benjamin Button", categoria: "david-fincher", subtipo: "2000", tipo: "Película", poster: "https://a.ltrbxd.com/resized/sm/upload/yh/ob/ip/lw/gjMR102u5hPdIAWX7O2rim8ZWgA-0-600-0-900-crop.jpg?v=3beffc5097" },
@@ -5900,6 +5966,16 @@ const colecciones = [
         esContenedor: true,
         etiqueta: "Actriz",
         progresoCategoria: "olivia-colman",
+        peliculas: []
+    },
+    {
+        id: "ben-affleck",
+        titulo: "Ben Affleck",
+        categoria: "actores",
+        poster: "https://image.tmdb.org/t/p/w500/zNcWvTzEIC4u4EQANKyZ3xegVLx.jpg",
+        esContenedor: true,
+        etiqueta: "Actor",
+        progresoCategoria: "ben-affleck",
         peliculas: []
     },
     {
@@ -9669,6 +9745,7 @@ function abrirColeccion(colId) {
         'emma-watson': '.btn-filtro-watson[data-tipo="2010"]',
         'hugh-jackman': '.btn-filtro-jackman[data-tipo="2020"]',
         'olivia-colman': '.btn-filtro-colman[data-tipo="2020"]',
+        'ben-affleck': '.btn-filtro-affleck[data-tipo="2020"]',
         'diego-peretti': '.btn-filtro-peretti[data-tipo="2020"]',
         'ricardo-darin': '.btn-filtro-darin[data-tipo="2020"]',
         'anya-taylor-joy': '.btn-filtro-anya[data-tipo="2020"]',
@@ -9948,6 +10025,7 @@ function renderizarContenido() {
         "hugh-jackman": "seccion-hugh-jackman",
         "olivia-colman": "seccion-olivia-colman",
         "anya-taylor-joy": "seccion-anya-taylor-joy",
+        "ben-affleck": "seccion-ben-affleck",
         "diego-peretti": "seccion-diego-peretti",
         "ricardo-darin": "seccion-ricardo-darin",
         "zendaya": "seccion-zendaya",
@@ -12675,6 +12753,13 @@ if(btnVolverHughJackman) {
 const btnVolverOliviaColman = document.getElementById('btn-volver-olivia-colman');
 if(btnVolverOliviaColman) {
     btnVolverOliviaColman.addEventListener('click', () => {
+        cambiarSeccion(document.getElementById('seccion-actores'));
+    });
+}
+
+const btnVolverBenAffleck = document.getElementById('btn-volver-ben-affleck');
+if(btnVolverBenAffleck) {
+    btnVolverBenAffleck.addEventListener('click', () => {
         cambiarSeccion(document.getElementById('seccion-actores'));
     });
 }
@@ -17223,6 +17308,18 @@ if (btnVolverFichaHawkeyeSerie) {
     }
 });
 
+["the-dark-end-of-the-street-1981", "the-voyage-of-the-mimi-serie", "hands-of-a-stranger-1987", "the-second-voyage-of-the-mimi-serie", "daddy-1991", "school-ties-1992", "against-the-grain-serie", "dazed-and-confused-1993", "glory-daze-1995", "mallrats-1995", "chasing-amy-1997", "going-all-the-way-1997", "good-will-hunting-1997", "phantoms-1998", "armageddon-1998", "shakespeare-in-love-1998", "200-cigarettes-1999", "forces-of-nature-1999", "dogma-1999", "boiler-room-2000", "reindeer-games-2000", "joseph-king-of-dreams-2000", "bounce-2000", "pearl-harbor-2001", "jay-and-silent-bob-strike-back-2001", "daddy-and-them-2001", "changing-lanes-2002", "the-sum-of-all-fears-2002", "the-third-wheel-2002", "gigli-2003", "paycheck-2003", "jersey-girl-2004", "surviving-christmas-2004", "man-about-town-2006", "clerks-ii-2006", "hollywoodland-2006", "smokin-aces-2006", "hes-just-not-that-into-you-2009", "state-of-play-2009", "extract-2009", "the-town-2010", "the-company-men-2010", "argo-2012", "to-the-wonder-2013", "runner-runner-2013", "gone-girl-2014", "the-accountant-2016", "live-by-night-2016", "triple-frontier-2019", "jay-and-silent-bob-reboot-2019", "the-last-thing-he-wanted-2020", "the-way-back-2020", "the-last-duel-2021", "the-tender-bar-2021", "deep-water-2022", "clerks-iii-2022", "hypnotic-2023", "air-2023", "this-is-me-now-2024", "the-accountant-2-2025", "the-rip-2026", "animals-2026"].forEach(id => {
+    const btn = document.getElementById('btn-volver-ficha-' + id);
+    if (btn) {
+        btn.addEventListener('click', () => {
+            const seccionFicha = document.getElementById('seccion-ficha-' + id);
+            const idOrigen = seccionFicha ? seccionFicha.dataset.origen : '';
+            const seccionOrigen = idOrigen ? document.getElementById(idOrigen) : null;
+            cambiarSeccion(seccionOrigen || document.getElementById('seccion-ben-affleck'));
+        });
+    }
+});
+
 ["el-sueno-de-los-heroes-1997", "cohen-vs-rosi-1998", "mala-epoca-1998", "alma-mia-1999", "poliladron-serie", "rrdt-serie", "gasoleros-serie", "campeones-de-la-vida-serie", "los-pintin-al-rescate-2000", "taxi-un-encuentro-2001", "culpables-serie", "los-simuladores-serie", "el-fondo-del-mar-2003", "no-sos-vos-soy-yo-2004", "locas-de-amor-serie", "tiempo-de-valientes-2005", "botines-serie", "criminal-peretti-serie", "sos-mi-vida-serie", "quien-dice-que-es-facil-2007", "el-hombre-que-volvio-de-la-muerte-serie", "cuestion-de-sexo-serie", "musica-en-espera-2009", "al-final-del-camino-2009", "revelaciones-2009", "un-amor-2011", "maktub-2011", "en-fuera-de-juego-2012", "en-terapia-serie", "la-reconstruccion-2013", "wakolda-2013", "showroom-2014", "papeles-en-el-viento-2015", "sin-hijos-2015", "mecanica-popular-2015", "la-noche-que-mi-madre-mato-a-mi-padre-2016", "casi-leyendas-2017", "mama-se-fue-de-viaje-2017", "re-loca-2018", "iniciales-sg-2019", "el-robo-del-siglo-2020", "la-noche-magica-2021", "el-reino-serie", "hoy-se-arregla-el-mundo-2022", "ecos-de-un-crimen-2022", "la-ira-de-dios-2022", "mas-respeto-que-soy-tu-madre-2022", "doble-discurso-2023", "puntos-suspensivos-2024", "la-muerte-de-un-comediante-2025", "risa-y-la-cabina-del-viento-2026", "la-casa-2026"].forEach(id => {
     const btn = document.getElementById('btn-volver-ficha-' + id);
     if (btn) {
@@ -18398,6 +18495,606 @@ function inyectarReparto(seccionFichaId, elenco, director) {
 }
 
 const REPARTO_PELICULAS = {
+    "the-dark-end-of-the-street-1981": {
+        director: "Jan Egleson",
+        elenco: [
+            { actor: "Laura Harrington", personaje: "Donna" },
+            { actor: "Henry Tomaszewski", personaje: "Billy" },
+            { actor: "Michele Greene", personaje: "Marlene" },
+            { actor: "Lance Henriksen", personaje: "Jimmy" },
+            { actor: "Ben Affleck", personaje: "Tommy" }
+        ]
+    },
+    "the-voyage-of-the-mimi-serie": {
+        director: "",
+        elenco: [
+            { actor: "Ben Affleck", personaje: "C.T. Granville" }
+        ]
+    },
+    "hands-of-a-stranger-1987": {
+        director: "Larry Elikann",
+        elenco: [
+            { actor: "Armand Assante", personaje: "Joe Hearn" },
+            { actor: "Blair Brown", personaje: "Diane Benton" },
+            { actor: "Beverly D'Angelo", personaje: "Mary Hearn" },
+            { actor: "Michael Lerner", personaje: "Capitán Cirillo" },
+            { actor: "Ben Affleck", personaje: "Billy Hearn" }
+        ]
+    },
+    "the-second-voyage-of-the-mimi-serie": {
+        director: "",
+        elenco: [
+            { actor: "Ben Affleck", personaje: "C.T. Granville" }
+        ]
+    },
+    "daddy-1991": {
+        director: "Michael Miller",
+        elenco: [
+            { actor: "Patrick Duffy", personaje: "Oliver Watson" },
+            { actor: "Kate Mulgrew", personaje: "Sara Watson" },
+            { actor: "Ben Affleck", personaje: "Ben Watson" },
+            { actor: "Lynda Carter", personaje: "Charlotte Sampson" },
+            { actor: "John Anderson", personaje: "George Watson" }
+        ]
+    },
+    "school-ties-1992": {
+        director: "Robert Mandel",
+        elenco: [
+            { actor: "Brendan Fraser", personaje: "David Greene" },
+            { actor: "Matt Damon", personaje: "Charlie Dillon" },
+            { actor: "Chris O'Donnell", personaje: "Chris Reece" },
+            { actor: "Randall Batinkoff", personaje: "Rip Van Kelt" },
+            { actor: "Ben Affleck", personaje: "Chesty Smith" }
+        ]
+    },
+    "against-the-grain-serie": {
+        director: "Michael Pavone y Dave Alan Johnson (creadores)",
+        elenco: [
+            { actor: "John Terry", personaje: "Ed Clemons" },
+            { actor: "Donna Bullock", personaje: "Maggie Clemons" },
+            { actor: "Ben Affleck", personaje: "Joe Willie Clemons" },
+            { actor: "Vanessa Evigan", personaje: "Jenny Clemons" },
+            { actor: "Stephen Tobolowsky", personaje: "Niles Hardeman" }
+        ]
+    },
+    "dazed-and-confused-1993": {
+        director: "Richard Linklater",
+        elenco: [
+            { actor: "Jason London", personaje: "Pink" },
+            { actor: "Matthew McConaughey", personaje: "Wooderson" },
+            { actor: "Joey Lauren Adams", personaje: "Simone" },
+            { actor: "Rory Cochrane", personaje: "Slater" },
+            { actor: "Wiley Wiggins", personaje: "Mitch" },
+            { actor: "Ben Affleck", personaje: "O'Bannion" }
+        ]
+    },
+    "glory-daze-1995": {
+        director: "Rich Wilkes",
+        elenco: [
+            { actor: "Ben Affleck", personaje: "Jack" },
+            { actor: "Sam Rockwell", personaje: "Rob" },
+            { actor: "Megan Ward", personaje: "Joanie" },
+            { actor: "French Stewart", personaje: "Dennis" },
+            { actor: "Vien Hong", personaje: "Slosh" }
+        ]
+    },
+    "mallrats-1995": {
+        director: "Kevin Smith",
+        elenco: [
+            { actor: "Jason Lee", personaje: "Brodie" },
+            { actor: "Jeremy London", personaje: "T.S. Quint" },
+            { actor: "Shannen Doherty", personaje: "Rene" },
+            { actor: "Claire Forlani", personaje: "Brandi" },
+            { actor: "Ben Affleck", personaje: "Shannon" }
+        ]
+    },
+    "chasing-amy-1997": {
+        director: "Kevin Smith",
+        elenco: [
+            { actor: "Ben Affleck", personaje: "Holden McNeil" },
+            { actor: "Joey Lauren Adams", personaje: "Alyssa Jones" },
+            { actor: "Jason Lee", personaje: "Banky Edwards" },
+            { actor: "Jason Mewes", personaje: "Jay" }
+        ]
+    },
+    "going-all-the-way-1997": {
+        director: "Mark Pellington",
+        elenco: [
+            { actor: "Jeremy Davies", personaje: "Sonny Burns" },
+            { actor: "Ben Affleck", personaje: "Gunner Casselman" },
+            { actor: "Amy Locane", personaje: "Buddy Porter" },
+            { actor: "Rachel Weisz", personaje: "Marty Pilcher" },
+            { actor: "Jill Clayburgh", personaje: "Alma Burns" }
+        ]
+    },
+    "good-will-hunting-1997": {
+        director: "Gus Van Sant",
+        elenco: [
+            { actor: "Matt Damon", personaje: "Will Hunting" },
+            { actor: "Robin Williams", personaje: "Sean Maguire" },
+            { actor: "Ben Affleck", personaje: "Chuckie Sullivan" },
+            { actor: "Stellan Skarsgård", personaje: "Gerald Lambeau" },
+            { actor: "Minnie Driver", personaje: "Skylar" }
+        ]
+    },
+    "phantoms-1998": {
+        director: "Joe Chappelle",
+        elenco: [
+            { actor: "Ben Affleck", personaje: "Sheriff Bryce Hammond" },
+            { actor: "Peter O'Toole", personaje: "Dr. Timothy Flyte" },
+            { actor: "Rose McGowan", personaje: "Lisa Pailey" },
+            { actor: "Joanna Going", personaje: "Jennifer Pailey" },
+            { actor: "Liev Schreiber", personaje: "Stu Wargle" }
+        ]
+    },
+    "armageddon-1998": {
+        director: "Michael Bay",
+        elenco: [
+            { actor: "Bruce Willis", personaje: "Harry Stamper" },
+            { actor: "Billy Bob Thornton", personaje: "Dan Truman" },
+            { actor: "Ben Affleck", personaje: "A.J. Frost" },
+            { actor: "Liv Tyler", personaje: "Grace Stamper" },
+            { actor: "Will Patton", personaje: "Chick" }
+        ]
+    },
+    "shakespeare-in-love-1998": {
+        director: "John Madden",
+        elenco: [
+            { actor: "Joseph Fiennes", personaje: "Will Shakespeare" },
+            { actor: "Gwyneth Paltrow", personaje: "Viola De Lesseps" },
+            { actor: "Geoffrey Rush", personaje: "Philip Henslowe" },
+            { actor: "Judi Dench", personaje: "Reina Isabel" },
+            { actor: "Ben Affleck", personaje: "Ned Alleyn" }
+        ]
+    },
+    "200-cigarettes-1999": {
+        director: "Risa Bramon Garcia",
+        elenco: [
+            { actor: "Ben Affleck", personaje: "Barman" },
+            { actor: "Casey Affleck", personaje: "Tom" },
+            { actor: "Dave Chappelle", personaje: "Taxista" },
+            { actor: "Guillermo Díaz", personaje: "Dave" },
+            { actor: "Angela Featherstone", personaje: "Caitlyn" }
+        ]
+    },
+    "forces-of-nature-1999": {
+        director: "Bronwen Hughes",
+        elenco: [
+            { actor: "Sandra Bullock", personaje: "Sarah" },
+            { actor: "Ben Affleck", personaje: "Ben" },
+            { actor: "Maura Tierney", personaje: "Bridget" },
+            { actor: "Steve Zahn", personaje: "Alan" },
+            { actor: "Blythe Danner", personaje: "Virginia" }
+        ]
+    },
+    "dogma-1999": {
+        director: "Kevin Smith",
+        elenco: [
+            { actor: "Ben Affleck", personaje: "Bartleby" },
+            { actor: "Matt Damon", personaje: "Loki" },
+            { actor: "Linda Fiorentino", personaje: "Bethany" },
+            { actor: "Salma Hayek", personaje: "Serendipity" },
+            { actor: "Jason Lee", personaje: "Azrael" }
+        ]
+    },
+    "boiler-room-2000": {
+        director: "Ben Younger",
+        elenco: [
+            { actor: "Giovanni Ribisi", personaje: "Seth Davis" },
+            { actor: "Vin Diesel", personaje: "Chris Varick" },
+            { actor: "Nia Long", personaje: "Abbie Halpert" },
+            { actor: "Nicky Katt", personaje: "Greg Weinstein" },
+            { actor: "Ben Affleck", personaje: "Jim Young" }
+        ]
+    },
+    "reindeer-games-2000": {
+        director: "John Frankenheimer",
+        elenco: [
+            { actor: "Ben Affleck", personaje: "Rudy Duncan" },
+            { actor: "Charlize Theron", personaje: "Ashley Mercer" },
+            { actor: "Gary Sinise", personaje: "Gabriel" },
+            { actor: "Dennis Farina", personaje: "Jack Bangs" },
+            { actor: "Clarence Williams III", personaje: "Merlin" }
+        ]
+    },
+    "joseph-king-of-dreams-2000": {
+        director: "Rob LaDuca y Robert C. Ramirez",
+        elenco: [
+            { actor: "Ben Affleck", personaje: "Joseph (voz)" },
+            { actor: "Mark Hamill", personaje: "Judah (voz)" },
+            { actor: "Richard Herd", personaje: "Jacob (voz)" },
+            { actor: "Maureen McGovern", personaje: "Rachel (voz)" },
+            { actor: "Jodi Benson", personaje: "Asenath (voz)" }
+        ]
+    },
+    "bounce-2000": {
+        director: "Don Roos",
+        elenco: [
+            { actor: "Ben Affleck", personaje: "Buddy Amaral" },
+            { actor: "Gwyneth Paltrow", personaje: "Abby Janello" },
+            { actor: "Natasha Henstridge", personaje: "Mimi" },
+            { actor: "Tony Goldwyn", personaje: "Greg Janello" },
+            { actor: "Johnny Galecki", personaje: "Seth" }
+        ]
+    },
+    "pearl-harbor-2001": {
+        director: "Michael Bay",
+        elenco: [
+            { actor: "Ben Affleck", personaje: "Rafe McCawley" },
+            { actor: "Josh Hartnett", personaje: "Danny Walker" },
+            { actor: "Kate Beckinsale", personaje: "Evelyn Johnson" }
+        ]
+    },
+    "jay-and-silent-bob-strike-back-2001": {
+        director: "Kevin Smith",
+        elenco: [
+            { actor: "Jason Mewes", personaje: "Jay" },
+            { actor: "Kevin Smith", personaje: "Silent Bob" },
+            { actor: "Ben Affleck", personaje: "Holden McNeil / Ben Affleck" },
+            { actor: "Shannon Elizabeth", personaje: "Justice" },
+            { actor: "Eliza Dushku", personaje: "Sissy" }
+        ]
+    },
+    "daddy-and-them-2001": {
+        director: "Billy Bob Thornton",
+        elenco: [
+            { actor: "Billy Bob Thornton", personaje: "Claude" },
+            { actor: "Laura Dern", personaje: "Ruby" },
+            { actor: "Andy Griffith", personaje: "O.T." },
+            { actor: "Diane Ladd", personaje: "Jewel" },
+            { actor: "Ben Affleck", personaje: "Lawrence Bowen" }
+        ]
+    },
+    "changing-lanes-2002": {
+        director: "Roger Michell",
+        elenco: [
+            { actor: "Ben Affleck", personaje: "Gavin Banek" },
+            { actor: "Samuel L. Jackson", personaje: "Doyle Gipson" },
+            { actor: "Toni Collette", personaje: "Michelle" },
+            { actor: "Sydney Pollack", personaje: "Stephen Delano" },
+            { actor: "William Hurt", personaje: "Padrino de Doyle" }
+        ]
+    },
+    "the-sum-of-all-fears-2002": {
+        director: "Phil Alden Robinson",
+        elenco: [
+            { actor: "Ben Affleck", personaje: "Jack Ryan" },
+            { actor: "Morgan Freeman", personaje: "William Cabot" },
+            { actor: "James Cromwell", personaje: "Presidente Fowler" },
+            { actor: "Liev Schreiber", personaje: "John Clark" },
+            { actor: "Bridget Moynahan", personaje: "Cathy Muller" }
+        ]
+    },
+    "the-third-wheel-2002": {
+        director: "Jordan Brady",
+        elenco: [
+            { actor: "Luke Wilson", personaje: "Stanley" },
+            { actor: "Denise Richards", personaje: "Diana" },
+            { actor: "Jay Lacopo", personaje: "Phil" },
+            { actor: "Ben Affleck", personaje: "Michael" },
+            { actor: "Phill Lewis", personaje: "Mitch" }
+        ]
+    },
+    "gigli-2003": {
+        director: "Martin Brest",
+        elenco: [
+            { actor: "Ben Affleck", personaje: "Larry Gigli" },
+            { actor: "Jennifer Lopez", personaje: "Ricki" },
+            { actor: "Justin Bartha", personaje: "Brian" },
+            { actor: "Lainie Kazan", personaje: "Madre de Gigli" }
+        ]
+    },
+    "paycheck-2003": {
+        director: "John Woo",
+        elenco: [
+            { actor: "Ben Affleck", personaje: "Michael Jennings" },
+            { actor: "Aaron Eckhart", personaje: "Rethrick" },
+            { actor: "Uma Thurman", personaje: "Rachel Porter" },
+            { actor: "Paul Giamatti", personaje: "Shorty" },
+            { actor: "Colm Feore", personaje: "Wolfe" }
+        ]
+    },
+    "jersey-girl-2004": {
+        director: "Kevin Smith",
+        elenco: [
+            { actor: "Ben Affleck", personaje: "Ollie Trinke" },
+            { actor: "Raquel Castro", personaje: "Gertie" },
+            { actor: "Liv Tyler", personaje: "Maya" },
+            { actor: "George Carlin", personaje: "Bart" },
+            { actor: "Stephen Root", personaje: "Greenie" }
+        ]
+    },
+    "surviving-christmas-2004": {
+        director: "Mike Mitchell",
+        elenco: [
+            { actor: "Ben Affleck", personaje: "Drew Latham" },
+            { actor: "James Gandolfini", personaje: "Tom Valco" },
+            { actor: "Christina Applegate", personaje: "Alicia" },
+            { actor: "Catherine O'Hara", personaje: "Christine" },
+            { actor: "Josh Zuckerman", personaje: "Brian" }
+        ]
+    },
+    "man-about-town-2006": {
+        director: "Mike Binder",
+        elenco: [
+            { actor: "Ben Affleck", personaje: "Jack Giamoro" },
+            { actor: "Rebecca Romijn", personaje: "Nina" },
+            { actor: "John Cleese", personaje: "Dr. Primkin" },
+            { actor: "Mike Binder", personaje: "Morty" }
+        ]
+    },
+    "clerks-ii-2006": {
+        director: "Kevin Smith",
+        elenco: [
+            { actor: "Brian O'Halloran", personaje: "Dante" },
+            { actor: "Jeff Anderson", personaje: "Randal" },
+            { actor: "Rosario Dawson", personaje: "Becky" },
+            { actor: "Jason Mewes", personaje: "Jay" },
+            { actor: "Kevin Smith", personaje: "Silent Bob" },
+            { actor: "Ben Affleck", personaje: "Cliente mirón (cameo)" }
+        ]
+    },
+    "hollywoodland-2006": {
+        director: "Allen Coulter",
+        elenco: [
+            { actor: "Adrien Brody", personaje: "Louis Simo" },
+            { actor: "Diane Lane", personaje: "Toni Mannix" },
+            { actor: "Ben Affleck", personaje: "George Reeves" },
+            { actor: "Bob Hoskins", personaje: "Eddie Mannix" },
+            { actor: "Robin Tunney", personaje: "Leonore Lemmon" }
+        ]
+    },
+    "smokin-aces-2006": {
+        director: "Joe Carnahan",
+        elenco: [
+            { actor: "Ryan Reynolds", personaje: "Messner" },
+            { actor: "Andy Garcia", personaje: "Locke" },
+            { actor: "Chris Pine", personaje: "Darwin Tremor" },
+            { actor: "Ray Liotta", personaje: "Carruthers" },
+            { actor: "Ben Affleck", personaje: "Jack Dupree" }
+        ]
+    },
+    "hes-just-not-that-into-you-2009": {
+        director: "Ken Kwapis",
+        elenco: [
+            { actor: "Ben Affleck", personaje: "Neil" },
+            { actor: "Jennifer Aniston", personaje: "Beth" },
+            { actor: "Drew Barrymore", personaje: "Mary" },
+            { actor: "Jennifer Connelly", personaje: "Janine" },
+            { actor: "Kevin Connolly", personaje: "Conor" }
+        ]
+    },
+    "state-of-play-2009": {
+        director: "Kevin Macdonald",
+        elenco: [
+            { actor: "Russell Crowe", personaje: "Cal McAffrey" },
+            { actor: "Ben Affleck", personaje: "Stephen Collins" },
+            { actor: "Rachel McAdams", personaje: "Della Frye" },
+            { actor: "Helen Mirren", personaje: "Cameron Lynne" },
+            { actor: "Robin Wright", personaje: "Anne Collins" }
+        ]
+    },
+    "extract-2009": {
+        director: "Mike Judge",
+        elenco: [
+            { actor: "Jason Bateman", personaje: "Joel" },
+            { actor: "Mila Kunis", personaje: "Cindy" },
+            { actor: "Kristen Wiig", personaje: "Suzie" },
+            { actor: "Ben Affleck", personaje: "Dean" },
+            { actor: "J.K. Simmons", personaje: "Brian" }
+        ]
+    },
+    "the-town-2010": {
+        director: "Ben Affleck",
+        elenco: [
+            { actor: "Ben Affleck", personaje: "Doug MacRay" },
+            { actor: "Jeremy Renner", personaje: "Jem Coughlin" },
+            { actor: "Rebecca Hall", personaje: "Claire Keesey" },
+            { actor: "Jon Hamm", personaje: "Adam Frawley" },
+            { actor: "Blake Lively", personaje: "Krista" }
+        ]
+    },
+    "the-company-men-2010": {
+        director: "John Wells",
+        elenco: [
+            { actor: "Ben Affleck", personaje: "Bobby Walker" },
+            { actor: "Tommy Lee Jones", personaje: "Gene McClary" },
+            { actor: "Chris Cooper", personaje: "Phil Woodward" },
+            { actor: "Kevin Costner", personaje: "Jack Dolan" },
+            { actor: "Maria Bello", personaje: "Sally Wilcox" }
+        ]
+    },
+    "argo-2012": {
+        director: "Ben Affleck",
+        elenco: [
+            { actor: "Ben Affleck", personaje: "Tony Mendez" },
+            { actor: "Bryan Cranston", personaje: "Jack O'Donnell" },
+            { actor: "Alan Arkin", personaje: "Lester Siegel" },
+            { actor: "John Goodman", personaje: "John Chambers" },
+            { actor: "Victor Garber", personaje: "Ken Taylor" }
+        ]
+    },
+    "to-the-wonder-2013": {
+        director: "Terrence Malick",
+        elenco: [
+            { actor: "Ben Affleck", personaje: "Neil" },
+            { actor: "Olga Kurylenko", personaje: "Marina" },
+            { actor: "Rachel McAdams", personaje: "Jane" },
+            { actor: "Javier Bardem", personaje: "Padre Quintana" }
+        ]
+    },
+    "runner-runner-2013": {
+        director: "Brad Furman",
+        elenco: [
+            { actor: "Justin Timberlake", personaje: "Richie Furst" },
+            { actor: "Ben Affleck", personaje: "Ivan Block" },
+            { actor: "Gemma Arterton", personaje: "Rebecca" },
+            { actor: "Anthony Mackie", personaje: "Shavers" }
+        ]
+    },
+    "gone-girl-2014": {
+        director: "David Fincher",
+        elenco: [
+            { actor: "Ben Affleck", personaje: "Nick Dunne" },
+            { actor: "Rosamund Pike", personaje: "Amy Dunne" },
+            { actor: "Neil Patrick Harris", personaje: "Desi Collings" },
+            { actor: "Tyler Perry", personaje: "Tanner Bolt" },
+            { actor: "Carrie Coon", personaje: "Margo Dunne" }
+        ]
+    },
+    "the-accountant-2016": {
+        director: "Gavin O'Connor",
+        elenco: [
+            { actor: "Ben Affleck", personaje: "Christian Wolff" },
+            { actor: "Anna Kendrick", personaje: "Dana Cummings" },
+            { actor: "J.K. Simmons", personaje: "Ray King" },
+            { actor: "Jon Bernthal", personaje: "Brax" },
+            { actor: "Jeffrey Tambor", personaje: "Francis Silverberg" }
+        ]
+    },
+    "live-by-night-2016": {
+        director: "Ben Affleck",
+        elenco: [
+            { actor: "Ben Affleck", personaje: "Joe Coughlin" },
+            { actor: "Elle Fanning", personaje: "Loretta Figgis" },
+            { actor: "Remo Girone", personaje: "Maso Pescatore" },
+            { actor: "Brendan Gleeson", personaje: "Thomas Coughlin" }
+        ]
+    },
+    "triple-frontier-2019": {
+        director: "J.C. Chandor",
+        elenco: [
+            { actor: "Ben Affleck", personaje: "Redfly" },
+            { actor: "Oscar Isaac", personaje: "Pope" },
+            { actor: "Charlie Hunnam", personaje: "Ironhead" },
+            { actor: "Garrett Hedlund", personaje: "Ben Miller" },
+            { actor: "Pedro Pascal", personaje: "Catfish" }
+        ]
+    },
+    "jay-and-silent-bob-reboot-2019": {
+        director: "Kevin Smith",
+        elenco: [
+            { actor: "Jason Mewes", personaje: "Jay" },
+            { actor: "Kevin Smith", personaje: "Silent Bob" },
+            { actor: "Harley Quinn Smith", personaje: "Milly" },
+            { actor: "Shannon Elizabeth", personaje: "Justice" },
+            { actor: "Ben Affleck", personaje: "Holden McNeil" }
+        ]
+    },
+    "the-last-thing-he-wanted-2020": {
+        director: "Dee Rees",
+        elenco: [
+            { actor: "Anne Hathaway", personaje: "Elena McMahon" },
+            { actor: "Ben Affleck", personaje: "Treat Morrison" },
+            { actor: "Rosie Perez", personaje: "Alma" },
+            { actor: "Willem Dafoe", personaje: "Richard McMahon" }
+        ]
+    },
+    "the-way-back-2020": {
+        director: "Gavin O'Connor",
+        elenco: [
+            { actor: "Ben Affleck", personaje: "Jack Cunningham" },
+            { actor: "Al Madrigal", personaje: "Dan" },
+            { actor: "Michaela Watkins", personaje: "Beth" },
+            { actor: "Janina Gavankar", personaje: "Angela" },
+            { actor: "Glynn Turman", personaje: "Doc" }
+        ]
+    },
+    "the-last-duel-2021": {
+        director: "Ridley Scott",
+        elenco: [
+            { actor: "Matt Damon", personaje: "Jean de Carrouges" },
+            { actor: "Adam Driver", personaje: "Jacques Le Gris" },
+            { actor: "Jodie Comer", personaje: "Marguerite" },
+            { actor: "Ben Affleck", personaje: "Pierre d'Alençon" }
+        ]
+    },
+    "the-tender-bar-2021": {
+        director: "George Clooney",
+        elenco: [
+            { actor: "Ben Affleck", personaje: "Charlie" },
+            { actor: "Tye Sheridan", personaje: "JR" },
+            { actor: "Daniel Ranieri", personaje: "JR niño" },
+            { actor: "Lily Rabe", personaje: "Dorothy" },
+            { actor: "Christopher Lloyd", personaje: "Abuelo" }
+        ]
+    },
+    "deep-water-2022": {
+        director: "Adrian Lyne",
+        elenco: [
+            { actor: "Ben Affleck", personaje: "Vic Van Allen" },
+            { actor: "Ana de Armas", personaje: "Melinda" },
+            { actor: "Tracy Letts", personaje: "Don Wilson" },
+            { actor: "Lil Rel Howery", personaje: "Grant" }
+        ]
+    },
+    "clerks-iii-2022": {
+        director: "Kevin Smith",
+        elenco: [
+            { actor: "Brian O'Halloran", personaje: "Dante" },
+            { actor: "Jeff Anderson", personaje: "Randal" },
+            { actor: "Rosario Dawson", personaje: "Becky" },
+            { actor: "Jason Mewes", personaje: "Jay" },
+            { actor: "Kevin Smith", personaje: "Silent Bob" },
+            { actor: "Ben Affleck", personaje: "Aspirante en el casting (cameo)" }
+        ]
+    },
+    "hypnotic-2023": {
+        director: "Robert Rodriguez",
+        elenco: [
+            { actor: "Ben Affleck", personaje: "Danny Rourke" },
+            { actor: "Alice Braga", personaje: "Diana Cruz" },
+            { actor: "William Fichtner", personaje: "Dellrayne" },
+            { actor: "J. D. Pardo", personaje: "Nicks" }
+        ]
+    },
+    "air-2023": {
+        director: "Ben Affleck",
+        elenco: [
+            { actor: "Matt Damon", personaje: "Sonny Vaccaro" },
+            { actor: "Jason Bateman", personaje: "Rob Strasser" },
+            { actor: "Ben Affleck", personaje: "Phil Knight" },
+            { actor: "Chris Messina", personaje: "David Falk" },
+            { actor: "Viola Davis", personaje: "Deloris Jordan" }
+        ]
+    },
+    "this-is-me-now-2024": {
+        director: "Dave Meyers",
+        elenco: [
+            { actor: "Jennifer Lopez", personaje: "La artista" },
+            { actor: "Ben Affleck", personaje: "Rex Stone / Motociclista" },
+            { actor: "Fat Joe", personaje: "Terapeuta" }
+        ]
+    },
+    "the-accountant-2-2025": {
+        director: "Gavin O'Connor",
+        elenco: [
+            { actor: "Ben Affleck", personaje: "Christian Wolff" },
+            { actor: "Jon Bernthal", personaje: "Braxton" },
+            { actor: "Cynthia Addai-Robinson", personaje: "Marybeth Medina" },
+            { actor: "J.K. Simmons", personaje: "Ray King" }
+        ]
+    },
+    "the-rip-2026": {
+        director: "Joe Carnahan",
+        elenco: [
+            { actor: "Matt Damon", personaje: "Dane Dumars" },
+            { actor: "Ben Affleck", personaje: "J.D. Byrne" },
+            { actor: "Teyana Taylor", personaje: "Numa Baptiste" },
+            { actor: "Steven Yeun", personaje: "Mike Ro" },
+            { actor: "Catalina Sandino Moreno", personaje: "Lolo Salazar" }
+        ]
+    },
+    "animals-2026": {
+        director: "Ben Affleck",
+        elenco: [
+            { actor: "Ben Affleck", personaje: "Mark Kimball" },
+            { actor: "Kerry Washington", personaje: "Abigail Kimball" },
+            { actor: "Gillian Anderson", personaje: "Dayle Burton" },
+            { actor: "Steven Yeun", personaje: "Sam Allison" },
+            { actor: "Adriana Paz", personaje: "Cecilia Trujillo" }
+        ]
+    },
     "el-sueno-de-los-heroes-1997": {
         director: "Sergio Renán",
         elenco: [
@@ -29356,6 +30053,16 @@ botonesFiltroColman.forEach(boton => {
     });
 });
 inicializarFiltroTipoActor('seccion-olivia-colman', 'btn-filtro-colman');
+
+const botonesFiltroAffleck = document.querySelectorAll('.btn-filtro-affleck');
+botonesFiltroAffleck.forEach(boton => {
+    boton.addEventListener('click', function() {
+        botonesFiltroAffleck.forEach(b => b.classList.remove('activo'));
+        this.classList.add('activo');
+        aplicarFiltroTipoYDecadaActor('seccion-ben-affleck', 'btn-filtro-affleck');
+    });
+});
+inicializarFiltroTipoActor('seccion-ben-affleck', 'btn-filtro-affleck');
 
 const botonesFiltroPeretti = document.querySelectorAll('.btn-filtro-peretti');
 botonesFiltroPeretti.forEach(boton => {
