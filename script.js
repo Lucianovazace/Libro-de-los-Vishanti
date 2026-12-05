@@ -1775,6 +1775,17 @@ const listaMedia = [
     { titulo: "Blue Moon", categoria: "margaret-qualley", subtipo: "2020", tipo: "Película", fichaTecnicaId: "blue-moon-2025", poster: "https://image.tmdb.org/t/p/original/AetJmEIrhww0xnfktYgNl6ztDrl.jpg" },
     { titulo: "How to Make a Killing", categoria: "margaret-qualley", subtipo: "2020", tipo: "Película", fichaTecnicaId: "how-to-make-a-killing-2026", poster: "https://image.tmdb.org/t/p/w500/vxMeKC7o5Gi8IHMi6lUgsdprTqv.jpg" },
     { titulo: "The Dog Stars", categoria: "margaret-qualley", subtipo: "2020", tipo: "Película", fichaTecnicaId: "the-dog-stars-2026", poster: "https://image.tmdb.org/t/p/original/A7i16oDi03qrKep5pBfuTWNUTb.jpg" },
+    { titulo: "Pennyworth", categoria: "emma-corrin", subtipo: "2010", tipo: "Serie", fichaTecnicaId: "pennyworth", poster: "https://image.tmdb.org/t/p/w500/sF14a0UUhdLmDMv5vQ3QudoM31w.jpg" },
+    { titulo: "Misbehaviour", categoria: "emma-corrin", subtipo: "2020", tipo: "Película", fichaTecnicaId: "misbehaviour-2020", poster: "https://image.tmdb.org/t/p/w500/1whMBmSZgT6lQTuUooB9fAgOvR9.jpg" },
+    { titulo: "The Crown", categoria: "emma-corrin", subtipo: "2020", tipo: "Serie", fichaTecnicaId: "the-crown-serie", poster: "https://image.tmdb.org/t/p/w500/7IbBxgYjpOp0i6BT1GRhrQ5EHBt.jpg" },
+    { titulo: "My Policeman", categoria: "emma-corrin", subtipo: "2020", tipo: "Película", fichaTecnicaId: "my-policeman-2022", poster: "https://image.tmdb.org/t/p/w500/8gfsAAZRtdbfMmtfquBnImS1lAT.jpg" },
+    { titulo: "Lady Chatterley's Lover", categoria: "emma-corrin", subtipo: "2020", tipo: "Película", fichaTecnicaId: "lady-chatterleys-lover-2022", poster: "https://image.tmdb.org/t/p/w500/oaNDHwBatSfIvh07gsuAumWqDKS.jpg" },
+    { titulo: "A Murder at the End of the World", categoria: "emma-corrin", subtipo: "2020", tipo: "Serie", fichaTecnicaId: "a-murder-at-the-end-of-the-world-serie", poster: "https://image.tmdb.org/t/p/w500/5m2KaFJ0nDS4kwB5lVIGJ6RjXfH.jpg" },
+    { titulo: "Good Grief", categoria: "emma-corrin", subtipo: "2020", tipo: "Película", fichaTecnicaId: "good-grief-2023", poster: "https://image.tmdb.org/t/p/w500/bKNMKOxuzkRUOLf3DXHQgLDSy1j.jpg" },
+    { titulo: "Deadpool & Wolverine", categoria: "emma-corrin", subtipo: "2020", tipo: "Película", fichaTecnicaId: "deadpool-wolverine-2024", poster: "https://image.tmdb.org/t/p/w500/ojOlgByymBEJXtUL4FNYaxfOfhN.jpg" },
+    { titulo: "Nosferatu", categoria: "emma-corrin", subtipo: "2020", tipo: "Película", fichaTecnicaId: "nosferatu-2024", poster: "https://image.tmdb.org/t/p/w500/d0B8xDdqBZlzlPEzES8lu5LlNQn.jpg" },
+    { titulo: "100 Nights of Hero", categoria: "emma-corrin", subtipo: "2020", tipo: "Película", fichaTecnicaId: "100-nights-of-hero-2025", poster: "https://image.tmdb.org/t/p/w500/kpfQAvmsDVe6nv4f0sqIkaHTjLm.jpg" },
+    { titulo: "Pride and Prejudice", categoria: "emma-corrin", subtipo: "2020", tipo: "Serie", fichaTecnicaId: "pride-and-prejudice-2026-serie", poster: "https://image.tmdb.org/t/p/w500/bXXPLMqdWikH5KfdgKcClTssgzQ.jpg" },
     { titulo: "Harry Potter and the Sorcerer's Stone", categoria: "emma-watson", subtipo: "2000", tipo: "Película", fichaTecnicaId: "hp-piedra-filosofal-2001", poster: "https://image.tmdb.org/t/p/w500/kZModq4nvmXhSmXdMJWSmbqWXhH.jpg" },
     { titulo: "Harry Potter and the Chamber of Secrets", categoria: "emma-watson", subtipo: "2000", tipo: "Película", fichaTecnicaId: "hp-camara-secreta-2002", poster: "https://image.tmdb.org/t/p/w500/hYQH148afEHMYZpNdvBu7w4goU6.jpg" },
     { titulo: "Harry Potter and the Prisoner of Azkaban", categoria: "emma-watson", subtipo: "2000", tipo: "Película", fichaTecnicaId: "hp-prisionero-azkaban-2004", poster: "https://image.tmdb.org/t/p/w500/1Gn7IvMu4koGY2vEEPP1jPqe6gd.jpg" },
@@ -5610,6 +5621,16 @@ const colecciones = [
         peliculas: []
     },
     {
+        id: "emma-corrin",
+        titulo: "Emma Corrin",
+        categoria: "actores",
+        poster: "https://image.tmdb.org/t/p/w500/oaNDHwBatSfIvh07gsuAumWqDKS.jpg",
+        esContenedor: true,
+        etiqueta: "Actor",
+        progresoCategoria: "emma-corrin",
+        peliculas: []
+    },
+    {
         id: "emma-watson",
         titulo: "Emma Watson",
         categoria: "actores",
@@ -9324,6 +9345,7 @@ function abrirColeccion(colId) {
         'emma-stone': '.btn-filtro-stone[data-tipo="2020"]',
         'margaret-qualley': '.btn-filtro-qualley[data-tipo="2020"]',
         'emma-watson': '.btn-filtro-watson[data-tipo="2010"]',
+        'emma-corrin': '.btn-filtro-corrin[data-tipo="2020"]',
         'harrison-ford': '.btn-filtro-harrisonford[data-tipo="2020"]',
         'ewan-mcgregor': '.btn-filtro-mcgregor[data-tipo="2020"]',
         'jenna-ortega': '.btn-filtro-ortega[data-tipo="2020"]',
@@ -9595,6 +9617,7 @@ function renderizarContenido() {
         "emma-stone": "seccion-emma-stone",
         "margaret-qualley": "seccion-margaret-qualley",
         "emma-watson": "seccion-emma-watson",
+        "emma-corrin": "seccion-emma-corrin",
         "harrison-ford": "seccion-harrison-ford",
         "ewan-mcgregor": "seccion-ewan-mcgregor",
         "jenna-ortega": "seccion-jenna-ortega",
@@ -10959,6 +10982,10 @@ botonesFiltroBiblioteca.forEach(boton => {
 // idFicha -> títulos alternativos separados por "|". Para sumar uno nuevo, agregá una línea.
 // ==========================================
 const TITULOS_ES_BUSQUEDA = {
+    "my-policeman-2022": "Mi policía",
+    "lady-chatterleys-lover-2022": "El amante de Lady Chatterley",
+    "a-murder-at-the-end-of-the-world-serie": "Asesinato en el fin del mundo",
+    "pride-and-prejudice-2026-serie": "Orgullo y prejuicio",
     "raiders-of-the-lost-ark-1981": "Indiana Jones y Los Cazadores del Arca Perdida",
     "temple-of-doom-1984": "Indiana Jones y El Templo de la Perdición",
     "indiana-jones-last-crusade-1989": "Indiana Jones y La Última Cruzada",
@@ -12273,6 +12300,13 @@ if(btnVolverFlorencePugh) {
 const btnVolverMargaretQualley = document.getElementById('btn-volver-margaret-qualley');
 if(btnVolverMargaretQualley) {
     btnVolverMargaretQualley.addEventListener('click', () => {
+        cambiarSeccion(document.getElementById('seccion-actores'));
+    });
+}
+
+const btnVolverEmmaCorrin = document.getElementById('btn-volver-emma-corrin');
+if(btnVolverEmmaCorrin) {
+    btnVolverEmmaCorrin.addEventListener('click', () => {
         cambiarSeccion(document.getElementById('seccion-actores'));
     });
 }
@@ -16738,6 +16772,18 @@ if (btnVolverFichaHawkeyeSerie) {
     }
 });
 
+["misbehaviour-2020", "the-crown-serie", "my-policeman-2022", "lady-chatterleys-lover-2022", "a-murder-at-the-end-of-the-world-serie", "good-grief-2023", "nosferatu-2024", "100-nights-of-hero-2025", "pride-and-prejudice-2026-serie"].forEach(id => {
+    const btn = document.getElementById('btn-volver-ficha-' + id);
+    if (btn) {
+        btn.addEventListener('click', () => {
+            const seccionFicha = document.getElementById('seccion-ficha-' + id);
+            const idOrigen = seccionFicha ? seccionFicha.dataset.origen : '';
+            const seccionOrigen = idOrigen ? document.getElementById(idOrigen) : null;
+            cambiarSeccion(seccionOrigen || document.getElementById('seccion-emma-corrin'));
+        });
+    }
+});
+
 const btnVolverFichaLegoJurassicWorld = document.getElementById('btn-volver-ficha-lego-jurassic-world');
 
 
@@ -16749,6 +16795,15 @@ const btnVolverFichaLegoJurassicWorld = document.getElementById('btn-volver-fich
 // nueva, mientras el juego ya esté agregado a alguna colección.
 // ==========================================
 const FICHAS_TECNICAS_TITULOS = {
+    "misbehaviour-2020": "Misbehaviour",
+    "the-crown-serie": "The Crown",
+    "my-policeman-2022": "My Policeman",
+    "lady-chatterleys-lover-2022": "Lady Chatterley's Lover",
+    "a-murder-at-the-end-of-the-world-serie": "A Murder at the End of the World",
+    "good-grief-2023": "Good Grief",
+    "nosferatu-2024": "Nosferatu",
+    "100-nights-of-hero-2025": "100 Nights of Hero",
+    "pride-and-prejudice-2026-serie": "Pride and Prejudice",
     "a-time-for-killing-1967": "A Time for Killing",
     "journey-to-shiloh-1968": "Journey to Shiloh",
     "the-virginian-serie": "The Virginian",
@@ -17702,6 +17757,117 @@ function inyectarReparto(seccionFichaId, elenco, director) {
 }
 
 const REPARTO_PELICULAS = {
+    "misbehaviour-2020": {
+        director: "Philippa Lowthorpe",
+        elenco: [
+            { actor: "Keira Knightley", personaje: "Sally Alexander" },
+            { actor: "Gugu Mbatha-Raw", personaje: "Jennifer Hosten" },
+            { actor: "Jessie Buckley", personaje: "Jo Robinson" },
+            { actor: "Emma Corrin", personaje: "Jillian Jessup" },
+            { actor: "Keeley Hawes", personaje: "Julia Morley" },
+            { actor: "Lesley Manville", personaje: "Dolores Hope" },
+            { actor: "Rhys Ifans", personaje: "Eric Morley" },
+            { actor: "Greg Kinnear", personaje: "Bob Hope" }
+        ]
+    },
+    "the-crown-serie": {
+        director: "Peter Morgan (creador)",
+        elenco: [
+            { actor: "Olivia Colman", personaje: "Isabel II" },
+            { actor: "Emma Corrin", personaje: "Diana Spencer" },
+            { actor: "Josh O'Connor", personaje: "Príncipe Carlos" },
+            { actor: "Gillian Anderson", personaje: "Margaret Thatcher" },
+            { actor: "Tobias Menzies", personaje: "Príncipe Felipe" },
+            { actor: "Helena Bonham Carter", personaje: "Princesa Margarita" },
+            { actor: "Erin Doherty", personaje: "Princesa Ana" },
+            { actor: "Emerald Fennell", personaje: "Camilla Parker Bowles" }
+        ]
+    },
+    "my-policeman-2022": {
+        director: "Michael Grandage",
+        elenco: [
+            { actor: "Harry Styles", personaje: "Tom (joven)" },
+            { actor: "Emma Corrin", personaje: "Marion (joven)" },
+            { actor: "David Dawson", personaje: "Patrick (joven)" },
+            { actor: "Gina McKee", personaje: "Marion" },
+            { actor: "Linus Roache", personaje: "Tom" },
+            { actor: "Rupert Everett", personaje: "Patrick" }
+        ]
+    },
+    "lady-chatterleys-lover-2022": {
+        director: "Laure de Clermont-Tonnerre",
+        elenco: [
+            { actor: "Emma Corrin", personaje: "Connie Reid / Lady Chatterley" },
+            { actor: "Jack O'Connell", personaje: "Oliver Mellors" },
+            { actor: "Matthew Duckett", personaje: "Clifford Chatterley" },
+            { actor: "Joely Richardson", personaje: "Sra. Bolton" },
+            { actor: "Faye Marsay", personaje: "Hilda" },
+            { actor: "Ella Hunt", personaje: "Sra. Flint" }
+        ]
+    },
+    "a-murder-at-the-end-of-the-world-serie": {
+        director: "Brit Marling, Zal Batmanglij (creadores)",
+        elenco: [
+            { actor: "Emma Corrin", personaje: "Darby Hart" },
+            { actor: "Brit Marling", personaje: "Lee Andersen" },
+            { actor: "Harris Dickinson", personaje: "Bill Farrah" },
+            { actor: "Clive Owen", personaje: "Andy Ronson" },
+            { actor: "Alice Braga", personaje: "Sian Cruise" },
+            { actor: "Joan Chen", personaje: "Lu Mei" },
+            { actor: "Raúl Esparza", personaje: "David Alvarez" },
+            { actor: "Jermaine Fowler", personaje: "Martin Mitchell" }
+        ]
+    },
+    "good-grief-2023": {
+        director: "Dan Levy",
+        elenco: [
+            { actor: "Dan Levy", personaje: "Marc" },
+            { actor: "Ruth Negga", personaje: "Sophie" },
+            { actor: "Himesh Patel", personaje: "Thomas" },
+            { actor: "Luke Evans", personaje: "Oliver" },
+            { actor: "Celia Imrie", personaje: "Imelda" },
+            { actor: "David Bradley", personaje: "Duncan" },
+            { actor: "Emma Corrin", personaje: "Joven artista de performance" }
+        ]
+    },
+    "nosferatu-2024": {
+        director: "Robert Eggers",
+        elenco: [
+            { actor: "Lily-Rose Depp", personaje: "Ellen Hutter" },
+            { actor: "Nicholas Hoult", personaje: "Thomas Hutter" },
+            { actor: "Bill Skarsgård", personaje: "Conde Orlok" },
+            { actor: "Aaron Taylor-Johnson", personaje: "Friedrich Harding" },
+            { actor: "Emma Corrin", personaje: "Anna Harding" },
+            { actor: "Willem Dafoe", personaje: "Prof. Albin Eberhart von Franz" },
+            { actor: "Ralph Ineson", personaje: "Dr. Wilhelm Sievers" },
+            { actor: "Simon McBurney", personaje: "Herr Knock" }
+        ]
+    },
+    "100-nights-of-hero-2025": {
+        director: "Julia Jackman",
+        elenco: [
+            { actor: "Emma Corrin", personaje: "Hero" },
+            { actor: "Maika Monroe", personaje: "Cherry" },
+            { actor: "Nicholas Galitzine", personaje: "Manfred" },
+            { actor: "Amir El-Masry", personaje: "Jerome" },
+            { actor: "Charli xcx", personaje: "Rosa" },
+            { actor: "Richard E. Grant", personaje: "Birdman" },
+            { actor: "Felicity Jones", personaje: "Narradora / Luna" }
+        ]
+    },
+    "pride-and-prejudice-2026-serie": {
+        director: "Euros Lyn",
+        elenco: [
+            { actor: "Emma Corrin", personaje: "Elizabeth Bennet" },
+            { actor: "Jack Lowden", personaje: "Sr. Darcy" },
+            { actor: "Olivia Colman", personaje: "Sra. Bennet" },
+            { actor: "Rufus Sewell", personaje: "Sr. Bennet" },
+            { actor: "Freya Mavor", personaje: "Jane Bennet" },
+            { actor: "Daryl McCormack", personaje: "Sr. Bingley" },
+            { actor: "Louis Partridge", personaje: "Sr. Wickham" },
+            { actor: "Rhea Norwood", personaje: "Lydia Bennet" }
+        ]
+    },
     "a-time-for-killing-1967": {
         director: "Phil Karlson, Roger Corman",
         elenco: [
@@ -19291,7 +19457,8 @@ const REPARTO_PELICULAS = {
             { actor: "Polly Walker", personaje: "Peggy Sykes" },
             { actor: "Ramon Tikaram", personaje: "Lord Harwood" },
             { actor: "Harriet Slater", personaje: "Sandra" },
-            { actor: "Paloma Faith", personaje: "Bet Sykes" }
+            { actor: "Paloma Faith", personaje: "Bet Sykes" },
+            { actor: "Emma Corrin", personaje: "Esme Winikus" }
         ]
     },
     "birds-of-prey-2002": {
@@ -26203,6 +26370,16 @@ botonesFiltroQualley.forEach(boton => {
     });
 });
 inicializarFiltroTipoActor('seccion-margaret-qualley', 'btn-filtro-qualley');
+
+const botonesFiltroCorrin = document.querySelectorAll('.btn-filtro-corrin');
+botonesFiltroCorrin.forEach(boton => {
+    boton.addEventListener('click', function() {
+        botonesFiltroCorrin.forEach(b => b.classList.remove('activo'));
+        this.classList.add('activo');
+        aplicarFiltroTipoYDecadaActor('seccion-emma-corrin', 'btn-filtro-corrin');
+    });
+});
+inicializarFiltroTipoActor('seccion-emma-corrin', 'btn-filtro-corrin');
 
 const botonesFiltroWatson = document.querySelectorAll('.btn-filtro-watson');
 botonesFiltroWatson.forEach(boton => {
