@@ -1889,6 +1889,14 @@ const listaMedia = [
     { titulo: "Jimpa", categoria: "olivia-colman", subtipo: "2020", tipo: "Película", fichaTecnicaId: "jimpa-2025", poster: "https://image.tmdb.org/t/p/w500/giSERsYBGUcfj9ctB0h9d5ympo8.jpg" },
     { titulo: "Wicker", categoria: "olivia-colman", subtipo: "2020", tipo: "Película", fichaTecnicaId: "wicker-2026", poster: "https://image.tmdb.org/t/p/w500/1LLAI48AJwlWOd6IE6La0OXieBt.jpg" },
     { titulo: "Pride and Prejudice", categoria: "olivia-colman", subtipo: "2020", tipo: "Serie", fichaTecnicaId: "pride-and-prejudice-2026-serie", poster: "https://image.tmdb.org/t/p/w500/bXXPLMqdWikH5KfdgKcClTssgzQ.jpg" },
+    { titulo: "Spider-Man: Homecoming", categoria: "zendaya", subtipo: "2010", tipo: "Película", fichaTecnicaId: "spiderman-homecoming", poster: "https://m.media-amazon.com/images/I/A1mjWWH6mFL.jpg" },
+    { titulo: "The Greatest Showman", categoria: "zendaya", subtipo: "2010", tipo: "Película", fichaTecnicaId: "el-gran-showman-2017", poster: "https://image.tmdb.org/t/p/original/kXHTyYMrJwuFGEXg5RXtJOboIpD.jpg" },
+    { titulo: "Spider-Man: Far From Home", categoria: "zendaya", subtipo: "2010", tipo: "Película", fichaTecnicaId: "spiderman-far-from-home", poster: "https://cdn.marvel.com/content/2x/ffh_poster_onesheet.webp" },
+    { titulo: "Dune: Parte Uno", categoria: "zendaya", subtipo: "2020", tipo: "Película", fichaTecnicaId: "dune-parte-uno", poster: "https://cdn.europosters.eu/image/1300/302577.jpg" },
+    { titulo: "Spider-Man: No Way Home", categoria: "zendaya", subtipo: "2020", tipo: "Película", fichaTecnicaId: "spider-man-no-way-home", poster: "https://www.cinemascomics.com/wp-content/uploads/2022/01/poster-Spider-man-no-way-home.jpg" },
+    { titulo: "Dune: Parte Dos", categoria: "zendaya", subtipo: "2020", tipo: "Película", fichaTecnicaId: "dune-parte-dos", poster: "https://deadline.com/wp-content/uploads/2023/05/FvIhyI9aUAUZz6l.jpeg?w=819" },
+    { titulo: "The Odyssey", categoria: "zendaya", subtipo: "2020", tipo: "Película", fichaTecnicaId: "the-odyssey-2026", poster: "https://img.asmedia.epimg.net/resizer/v2/AP6RDKAGQVE4DEON7ETUS4UVM4.jpg?auth=5abec700c478bffaa862bc1e153efeb77076781fbd4dc9df918ddb11a11979ea&width=375" },
+    { titulo: "Spider-Man: Brand New Day", categoria: "zendaya", subtipo: "2020", tipo: "Película", fichaTecnicaId: "spider-man-brand-new-day-2026", poster: "https://m.media-amazon.com/images/M/MV5BOWNjYWM3NWItOGE0ZS00MWRjLThiZWEtYjc4ZmNmMmU5ZTVmXkEyXkFqcGc@.V1_FMjpg_UX1000.jpg" },
     { titulo: "Pennyworth", categoria: "emma-corrin", subtipo: "2010", tipo: "Serie", fichaTecnicaId: "pennyworth", poster: "https://image.tmdb.org/t/p/w500/sF14a0UUhdLmDMv5vQ3QudoM31w.jpg" },
     { titulo: "Misbehaviour", categoria: "emma-corrin", subtipo: "2020", tipo: "Película", fichaTecnicaId: "misbehaviour-2020", poster: "https://image.tmdb.org/t/p/w500/1whMBmSZgT6lQTuUooB9fAgOvR9.jpg" },
     { titulo: "The Crown", categoria: "emma-corrin", subtipo: "2020", tipo: "Serie", fichaTecnicaId: "the-crown-serie", poster: "https://image.tmdb.org/t/p/w500/7IbBxgYjpOp0i6BT1GRhrQ5EHBt.jpg" },
@@ -5755,6 +5763,16 @@ const colecciones = [
         peliculas: []
     },
     {
+        id: "zendaya",
+        titulo: "Zendaya",
+        categoria: "actores",
+        poster: "https://deadline.com/wp-content/uploads/2023/05/FvIhyI9aUAUZz6l.jpeg?w=819",
+        esContenedor: true,
+        etiqueta: "Actriz",
+        progresoCategoria: "zendaya",
+        peliculas: []
+    },
+    {
         id: "emma-corrin",
         titulo: "Emma Corrin",
         categoria: "actores",
@@ -9481,6 +9499,7 @@ function abrirColeccion(colId) {
         'emma-watson': '.btn-filtro-watson[data-tipo="2010"]',
         'hugh-jackman': '.btn-filtro-jackman[data-tipo="2020"]',
         'olivia-colman': '.btn-filtro-colman[data-tipo="2020"]',
+        'zendaya': '.btn-filtro-zendaya[data-tipo="2020"]',
         'emma-corrin': '.btn-filtro-corrin[data-tipo="2020"]',
         'harrison-ford': '.btn-filtro-harrisonford[data-tipo="2020"]',
         'ewan-mcgregor': '.btn-filtro-mcgregor[data-tipo="2020"]',
@@ -9755,6 +9774,7 @@ function renderizarContenido() {
         "emma-watson": "seccion-emma-watson",
         "hugh-jackman": "seccion-hugh-jackman",
         "olivia-colman": "seccion-olivia-colman",
+        "zendaya": "seccion-zendaya",
         "emma-corrin": "seccion-emma-corrin",
         "harrison-ford": "seccion-harrison-ford",
         "ewan-mcgregor": "seccion-ewan-mcgregor",
@@ -12456,6 +12476,13 @@ if(btnVolverHughJackman) {
 const btnVolverOliviaColman = document.getElementById('btn-volver-olivia-colman');
 if(btnVolverOliviaColman) {
     btnVolverOliviaColman.addEventListener('click', () => {
+        cambiarSeccion(document.getElementById('seccion-actores'));
+    });
+}
+
+const btnVolverZendaya = document.getElementById('btn-volver-zendaya');
+if(btnVolverZendaya) {
+    btnVolverZendaya.addEventListener('click', () => {
         cambiarSeccion(document.getElementById('seccion-actores'));
     });
 }
@@ -27638,6 +27665,16 @@ botonesFiltroColman.forEach(boton => {
     });
 });
 inicializarFiltroTipoActor('seccion-olivia-colman', 'btn-filtro-colman');
+
+const botonesFiltroZendaya = document.querySelectorAll('.btn-filtro-zendaya');
+botonesFiltroZendaya.forEach(boton => {
+    boton.addEventListener('click', function() {
+        botonesFiltroZendaya.forEach(b => b.classList.remove('activo'));
+        this.classList.add('activo');
+        aplicarFiltroTipoYDecadaActor('seccion-zendaya', 'btn-filtro-zendaya');
+    });
+});
+inicializarFiltroTipoActor('seccion-zendaya', 'btn-filtro-zendaya');
 
 const botonesFiltroCorrin = document.querySelectorAll('.btn-filtro-corrin');
 botonesFiltroCorrin.forEach(boton => {
