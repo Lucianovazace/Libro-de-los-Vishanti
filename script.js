@@ -9516,7 +9516,7 @@ const colecciones = [
         id: "elseworlds-otros-dc",
         titulo: "Crossovers y Elseworlds",
         categoria: "dc-argentina",
-        poster: "https://wallpapercave.com/wp/wp4036102.jpg",
+        poster: "https://i1.whakoom.com/large/27/3f/7bb841fca4c244f8ac3ac52dc434d746.jpg",
         esContenedor: true,
         etiqueta: "Cómic",
         peliculas: []
