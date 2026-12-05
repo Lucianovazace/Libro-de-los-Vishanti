@@ -1,4 +1,30 @@
 const listaMedia = [
+    { titulo: "Laughter in Paradise", categoria: "audrey-hepburn", subtipo: "1950", tipo: "Película", fichaTecnicaId: "laughter-in-paradise-1951", poster: "https://image.tmdb.org/t/p/w500/9l8NmkbfL0lN0fC6ZqADGxHv1yo.jpg" },
+    { titulo: "The Lavender Hill Mob", categoria: "audrey-hepburn", subtipo: "1950", tipo: "Película", fichaTecnicaId: "lavender-hill-mob-1951", poster: "https://image.tmdb.org/t/p/w500/u4mZyim3CwXHu0zVhXjfK8fqoN7.jpg" },
+    { titulo: "Young Wives' Tale", categoria: "audrey-hepburn", subtipo: "1950", tipo: "Película", fichaTecnicaId: "young-wives-tale-1951", poster: "https://image.tmdb.org/t/p/w500/rbBmuKsPXHgqsOFthWUu9kgNF1b.jpg" },
+    { titulo: "Monte Carlo Baby", categoria: "audrey-hepburn", subtipo: "1950", tipo: "Película", fichaTecnicaId: "monte-carlo-baby-1951", poster: "https://image.tmdb.org/t/p/w500/pz90fqOrmr2789r98FGpqwLPDMl.jpg" },
+    { titulo: "Secret People", categoria: "audrey-hepburn", subtipo: "1950", tipo: "Película", fichaTecnicaId: "secret-people-1952", poster: "https://image.tmdb.org/t/p/w500/zDE2F9sQhlNYnRdgy7ogE0eRmRK.jpg" },
+    { titulo: "Roman Holiday", categoria: "audrey-hepburn", subtipo: "1950", tipo: "Película", fichaTecnicaId: "roman-holiday-1953", poster: "https://image.tmdb.org/t/p/w500/qT2KU2oXtkDIaoutT995BkyaoHI.jpg" },
+    { titulo: "Sabrina", categoria: "audrey-hepburn", subtipo: "1950", tipo: "Película", fichaTecnicaId: "sabrina-1954", poster: "https://image.tmdb.org/t/p/w500/e1Po9NDrH7IJZhv89467gJH5FS0.jpg" },
+    { titulo: "War and Peace", categoria: "audrey-hepburn", subtipo: "1950", tipo: "Película", fichaTecnicaId: "war-and-peace-1956", poster: "https://image.tmdb.org/t/p/w500/cIh7pBAjzxrJYNRt1JcQPFReF36.jpg" },
+    { titulo: "Funny Face", categoria: "audrey-hepburn", subtipo: "1950", tipo: "Película", fichaTecnicaId: "funny-face-1957", poster: "https://image.tmdb.org/t/p/w500/tzTjalpIz6NyFrWPPlOBFoBjb7z.jpg" },
+    { titulo: "Love in the Afternoon", categoria: "audrey-hepburn", subtipo: "1950", tipo: "Película", fichaTecnicaId: "love-in-the-afternoon-1957", poster: "https://image.tmdb.org/t/p/w500/jCHVviBhRQ7OkJFQfziO2N2ZJmh.jpg" },
+    { titulo: "Green Mansions", categoria: "audrey-hepburn", subtipo: "1950", tipo: "Película", fichaTecnicaId: "green-mansions-1959", poster: "https://image.tmdb.org/t/p/w500/stdOrgddMWUMRUFB55sqNoWS3hY.jpg" },
+    { titulo: "The Nun's Story", categoria: "audrey-hepburn", subtipo: "1950", tipo: "Película", fichaTecnicaId: "the-nuns-story-1959", poster: "https://image.tmdb.org/t/p/w500/4vNWFhPyjTehPpZsvTnTywwXSiF.jpg" },
+    { titulo: "The Unforgiven", categoria: "audrey-hepburn", subtipo: "1960", tipo: "Película", fichaTecnicaId: "the-unforgiven-1960", poster: "https://image.tmdb.org/t/p/w500/4GqBRIvNY3lsHHSYduTPYNUBDUZ.jpg" },
+    { titulo: "Breakfast at Tiffany's", categoria: "audrey-hepburn", subtipo: "1960", tipo: "Película", fichaTecnicaId: "breakfast-at-tiffanys-1961", poster: "https://image.tmdb.org/t/p/w500/79xm4gXw4l7A5D0XukUOJRocFYQ.jpg" },
+    { titulo: "The Children's Hour", categoria: "audrey-hepburn", subtipo: "1960", tipo: "Película", fichaTecnicaId: "the-childrens-hour-1961", poster: "https://image.tmdb.org/t/p/w500/goyEWixvULM2IRN4KsKibyrJE4J.jpg" },
+    { titulo: "Charade", categoria: "audrey-hepburn", subtipo: "1960", tipo: "Película", fichaTecnicaId: "charade-1963", poster: "https://image.tmdb.org/t/p/w500/ijJ73UgR6nOqjSP8MO0Z7hawCdm.jpg" },
+    { titulo: "Paris When It Sizzles", categoria: "audrey-hepburn", subtipo: "1960", tipo: "Película", fichaTecnicaId: "paris-when-it-sizzles-1964", poster: "https://image.tmdb.org/t/p/w500/aojHngnnK0kTYjvCwtlfAj8xf4B.jpg" },
+    { titulo: "My Fair Lady", categoria: "audrey-hepburn", subtipo: "1960", tipo: "Película", fichaTecnicaId: "my-fair-lady-1964", poster: "https://image.tmdb.org/t/p/w500/aDUxzDppjQkMMzK45Vf8gP314wc.jpg" },
+    { titulo: "How to Steal a Million", categoria: "audrey-hepburn", subtipo: "1960", tipo: "Película", fichaTecnicaId: "how-to-steal-a-million-1966", poster: "https://image.tmdb.org/t/p/w500/xaf3pwmITJvfz9Ab8DiGM8OOtBC.jpg" },
+    { titulo: "Two for the Road", categoria: "audrey-hepburn", subtipo: "1960", tipo: "Película", fichaTecnicaId: "two-for-the-road-1967", poster: "https://image.tmdb.org/t/p/w500/f9GAaL5gXzSP8LhXJcAx8Remfy3.jpg" },
+    { titulo: "Wait Until Dark", categoria: "audrey-hepburn", subtipo: "1960", tipo: "Película", fichaTecnicaId: "wait-until-dark-1967", poster: "https://image.tmdb.org/t/p/w500/cNW3ewCB52KkxzSE47PcE5Bqvmr.jpg" },
+    { titulo: "Robin and Marian", categoria: "audrey-hepburn", subtipo: "1970", tipo: "Película", fichaTecnicaId: "robin-and-marian-1976", poster: "https://image.tmdb.org/t/p/w500/y2UlVt6U8mFeegVL42rZjD5y6c7.jpg" },
+    { titulo: "Bloodline", categoria: "audrey-hepburn", subtipo: "1970", tipo: "Película", fichaTecnicaId: "bloodline-1979", poster: "https://image.tmdb.org/t/p/w500/3CZf4G0HN8qi1FKr8bVR0WEioYR.jpg" },
+    { titulo: "They All Laughed", categoria: "audrey-hepburn", subtipo: "1980", tipo: "Película", fichaTecnicaId: "they-all-laughed-1981", poster: "https://image.tmdb.org/t/p/w500/peLIepJoUXzfF0hXqH00dvxr51z.jpg" },
+    { titulo: "Love Among Thieves", categoria: "audrey-hepburn", subtipo: "1980", tipo: "Película", fichaTecnicaId: "love-among-thieves-1987", poster: "https://image.tmdb.org/t/p/w500/zWCyvBeGFqG3bZH1ouIjsSHzJXV.jpg" },
+    { titulo: "Always", categoria: "audrey-hepburn", subtipo: "1980", tipo: "Película", fichaTecnicaId: "always-1989", poster: "https://image.tmdb.org/t/p/w500/wh0WItAFrw3m66mDMlCCuXQwfMW.jpg" },
     // --- MUSICALES (tema de noviembre; ordenadas por fecha de estreno) ---
     // Posters provisorios (placeholder) hasta que se carguen los reales.
     { titulo: "Cantando bajo la lluvia", categoria: "peliculas-musicales", anio: 1952, rt: 100, formato: "Live Action", tipo: "Película", fichaTecnicaId: "cantando-bajo-la-lluvia-1952", poster: "https://image.tmdb.org/t/p/original/671EPwBsHGHBk0cdOeZqmOK0XB3.jpg" },
@@ -1294,7 +1320,7 @@ const listaMedia = [
     { titulo: "The Color Purple", categoria: "steven-spielberg", subtipo: "1980", tipo: "Película", poster: "https://m.media-amazon.com/images/I/71IhCAcVK-L._AC_UF894,1000_QL80_.jpg" },
     { titulo: "Empire of the Sun", categoria: "steven-spielberg", subtipo: "1980", tipo: "Película", fichaTecnicaId: "empire-of-the-sun-1987", poster: "https://www.originalfilmart.com/cdn/shop/products/empire_of_the_sun_1987_original_film_art_aab1ca68-019d-4182-baaf-b2cb25bc7ef0_5000x.jpg?v=1677881129" },
     { titulo: "Indiana Jones y La Última Cruzada", categoria: "steven-spielberg", subtipo: "1980", tipo: "Película", fichaTecnicaId: "indiana-jones-last-crusade-1989", poster: "https://www.vintagemovieposters.co.uk/wp-content/uploads/2021/06/IMG_2497-scaled.jpeg" },
-    { titulo: "Always", categoria: "steven-spielberg", subtipo: "1980", tipo: "Película", poster: "https://m.media-amazon.com/images/M/MV5BMTgzNDE0MTYzNF5BMl5BanBnXkFtZTgwMjU4MzkwMzE@._V1_.jpg" },
+    { titulo: "Always", categoria: "steven-spielberg", subtipo: "1980", tipo: "Película", fichaTecnicaId: "always-1989", poster: "https://m.media-amazon.com/images/M/MV5BMTgzNDE0MTYzNF5BMl5BanBnXkFtZTgwMjU4MzkwMzE@._V1_.jpg" },
     { titulo: "Killers of the Flower Moon", categoria: "martin-scorsese", subtipo: "2020", tipo: "Película", poster: "https://image.tmdb.org/t/p/original/vhkmvm2tm4HBec28JET6nBU7b7x.jpg" },
     { titulo: "Shutter Island", categoria: "martin-scorsese", subtipo: "2010", tipo: "Película", poster: "https://image.tmdb.org/t/p/original/nrmXQ0zcZUL8jFLrakWc90IR8z9.jpg" },
     { titulo: "Hugo", categoria: "martin-scorsese", subtipo: "2010", tipo: "Película", poster: "https://m.media-amazon.com/images/M/MV5BMjAzNzk5MzgyNF5BMl5BanBnXkFtZTcwOTE4NDU5Ng@@._V1_.jpg" },
@@ -6233,6 +6259,16 @@ const colecciones = [
         peliculas: []
     },
     {
+        id: "audrey-hepburn",
+        titulo: "Audrey Hepburn",
+        categoria: "actores",
+        poster: "https://image.tmdb.org/t/p/w500/79xm4gXw4l7A5D0XukUOJRocFYQ.jpg",
+        esContenedor: true,
+        etiqueta: "Actriz",
+        progresoCategoria: "audrey-hepburn",
+        peliculas: []
+    },
+    {
         id: "ben-affleck",
         titulo: "Ben Affleck",
         categoria: "actores",
@@ -10096,6 +10132,7 @@ function abrirColeccion(colId) {
         'florence-pugh': '.btn-filtro-pugh[data-tipo="2020"]',
         'emma-stone': '.btn-filtro-stone[data-tipo="2020"]',
         'margaret-qualley': '.btn-filtro-qualley[data-tipo="2020"]',
+        'audrey-hepburn': '.btn-filtro-ahepburn[data-tipo="1980"]',
         'emma-watson': '.btn-filtro-watson[data-tipo="2010"]',
         'chris-pratt': '.btn-filtro-chrispratt[data-tipo="2020"]',
         'chris-evans': '.btn-filtro-chrisevans[data-tipo="2020"]',
@@ -10384,6 +10421,7 @@ function renderizarContenido() {
         "florence-pugh": "seccion-florence-pugh",
         "emma-stone": "seccion-emma-stone",
         "margaret-qualley": "seccion-margaret-qualley",
+        "audrey-hepburn": "seccion-audrey-hepburn",
         "emma-watson": "seccion-emma-watson",
         "chris-pratt": "seccion-chris-pratt",
         "chris-evans": "seccion-chris-evans",
@@ -11766,6 +11804,21 @@ botonesFiltroBiblioteca.forEach(boton => {
 // idFicha -> títulos alternativos separados por "|". Para sumar uno nuevo, agregá una línea.
 // ==========================================
 const TITULOS_ES_BUSQUEDA = {
+    "laughter-in-paradise-1951": "Risa en el paraíso",
+    "lavender-hill-mob-1951": "Oro en barras",
+    "young-wives-tale-1951": "Historia de unas jóvenes esposas",
+    "secret-people-1952": "Conspiración siniestra",
+    "roman-holiday-1953": "Vacaciones en Roma",
+    "war-and-peace-1956": "Guerra y paz",
+    "green-mansions-1959": "Mansiones verdes",
+    "the-nuns-story-1959": "Historia de una monja",
+    "the-unforgiven-1960": "Los que no perdonan",
+    "charade-1963": "Charada",
+    "paris-when-it-sizzles-1964": "Encuentro en París",
+    "how-to-steal-a-million-1966": "Cómo robar un millón",
+    "two-for-the-road-1967": "Dos en la carretera",
+    "robin-and-marian-1976": "Robin y Marian",
+    "love-among-thieves-1987": "Amor entre ladrones",
     "el-faro-del-sur-1998": "El faro del sur",
     "nueve-reinas-2000": "Nine Queens",
     "el-hijo-de-la-novia-2001": "Son of the Bride",
@@ -13230,6 +13283,13 @@ if(btnVolverChrisEvans) {
 const btnVolverBrendanFraser = document.getElementById('btn-volver-brendan-fraser');
 if(btnVolverBrendanFraser) {
     btnVolverBrendanFraser.addEventListener('click', () => {
+        cambiarSeccion(document.getElementById('seccion-actores'));
+    });
+}
+
+const btnVolverAudreyHepburn = document.getElementById('btn-volver-audrey-hepburn');
+if(btnVolverAudreyHepburn) {
+    btnVolverAudreyHepburn.addEventListener('click', () => {
         cambiarSeccion(document.getElementById('seccion-actores'));
     });
 }
@@ -17839,6 +17899,18 @@ if (btnVolverFichaHawkeyeSerie) {
     }
 });
 
+["laughter-in-paradise-1951", "lavender-hill-mob-1951", "young-wives-tale-1951", "secret-people-1952", "monte-carlo-baby-1951", "roman-holiday-1953", "sabrina-1954", "war-and-peace-1956", "funny-face-1957", "love-in-the-afternoon-1957", "green-mansions-1959", "the-nuns-story-1959", "the-unforgiven-1960", "breakfast-at-tiffanys-1961", "the-childrens-hour-1961", "charade-1963", "paris-when-it-sizzles-1964", "my-fair-lady-1964", "how-to-steal-a-million-1966", "two-for-the-road-1967", "wait-until-dark-1967", "robin-and-marian-1976", "bloodline-1979", "they-all-laughed-1981", "love-among-thieves-1987", "always-1989"].forEach(id => {
+    const btn = document.getElementById('btn-volver-ficha-' + id);
+    if (btn) {
+        btn.addEventListener('click', () => {
+            const seccionFicha = document.getElementById('seccion-ficha-' + id);
+            const idOrigen = seccionFicha ? seccionFicha.dataset.origen : '';
+            const seccionOrigen = idOrigen ? document.getElementById(idOrigen) : null;
+            cambiarSeccion(seccionOrigen || document.getElementById('seccion-audrey-hepburn'));
+        });
+    }
+});
+
 const btnVolverFichaLegoJurassicWorld = document.getElementById('btn-volver-ficha-lego-jurassic-world');
 
 
@@ -17850,6 +17922,32 @@ const btnVolverFichaLegoJurassicWorld = document.getElementById('btn-volver-fich
 // nueva, mientras el juego ya esté agregado a alguna colección.
 // ==========================================
 const FICHAS_TECNICAS_TITULOS = {
+    "laughter-in-paradise-1951": "Laughter in Paradise",
+    "lavender-hill-mob-1951": "The Lavender Hill Mob",
+    "young-wives-tale-1951": "Young Wives' Tale",
+    "secret-people-1952": "Secret People",
+    "monte-carlo-baby-1951": "Monte Carlo Baby",
+    "roman-holiday-1953": "Roman Holiday",
+    "sabrina-1954": "Sabrina",
+    "war-and-peace-1956": "War and Peace",
+    "funny-face-1957": "Funny Face",
+    "love-in-the-afternoon-1957": "Love in the Afternoon",
+    "green-mansions-1959": "Green Mansions",
+    "the-nuns-story-1959": "The Nun's Story",
+    "the-unforgiven-1960": "The Unforgiven",
+    "breakfast-at-tiffanys-1961": "Breakfast at Tiffany's",
+    "the-childrens-hour-1961": "The Children's Hour",
+    "charade-1963": "Charade",
+    "paris-when-it-sizzles-1964": "Paris When It Sizzles",
+    "my-fair-lady-1964": "My Fair Lady",
+    "how-to-steal-a-million-1966": "How to Steal a Million",
+    "two-for-the-road-1967": "Two for the Road",
+    "wait-until-dark-1967": "Wait Until Dark",
+    "robin-and-marian-1976": "Robin and Marian",
+    "bloodline-1979": "Bloodline",
+    "they-all-laughed-1981": "They All Laughed",
+    "love-among-thieves-1987": "Love Among Thieves",
+    "always-1989": "Always",
     "sugar-serie": "Sugar",
     "after-yang-2022": "After Yang",
     "winters-tale-2014": "Winter's Tale",
@@ -18994,6 +19092,292 @@ function inyectarReparto(seccionFichaId, elenco, director) {
 }
 
 const REPARTO_PELICULAS = {
+    "laughter-in-paradise-1951": {
+        director: "Mario Zampi",
+        elenco: [
+            { actor: "Alastair Sim", personaje: "Deniston Russell" },
+            { actor: "Fay Compton", personaje: "Agnes Russell" },
+            { actor: "Beatrice Campbell", personaje: "Lucille Grayson" },
+            { actor: "Guy Middleton", personaje: "Simon Russell" },
+            { actor: "George Cole", personaje: "Herbert Russell" },
+            { actor: "Audrey Hepburn", personaje: "Vendedora de cigarrillos" }
+        ]
+    },
+    "lavender-hill-mob-1951": {
+        director: "Charles Crichton",
+        elenco: [
+            { actor: "Alec Guinness", personaje: "Henry Holland" },
+            { actor: "Stanley Holloway", personaje: "Albert Pendlebury" },
+            { actor: "Sidney James", personaje: "Lackery Wood" },
+            { actor: "Alfie Bass", personaje: "Shorty Fisher" },
+            { actor: "Marjorie Fielding", personaje: "Sra. Chalk" },
+            { actor: "Audrey Hepburn", personaje: "Chiquita" }
+        ]
+    },
+    "young-wives-tale-1951": {
+        director: "Henry Cass",
+        elenco: [
+            { actor: "Joan Greenwood", personaje: "Sabina Pennant" },
+            { actor: "Nigel Patrick", personaje: "Rodney Pennant" },
+            { actor: "Derek Farr", personaje: "Bruce Banning" },
+            { actor: "Guy Middleton", personaje: "Victor Manifold" },
+            { actor: "Helen Cherry", personaje: "Mary Banning" },
+            { actor: "Audrey Hepburn", personaje: "Eve Lester" }
+        ]
+    },
+    "secret-people-1952": {
+        director: "Thorold Dickinson",
+        elenco: [
+            { actor: "Valentina Cortese", personaje: "Maria Brentano" },
+            { actor: "Serge Reggiani", personaje: "Louis Balan" },
+            { actor: "Audrey Hepburn", personaje: "Nora Brentano" },
+            { actor: "Megs Jenkins", personaje: "Penny" },
+            { actor: "Irene Worth", personaje: "Miss Jackson" },
+            { actor: "Charles Goldner", personaje: "Anselmo" }
+        ]
+    },
+    "monte-carlo-baby-1951": {
+        director: "Jean Boyer y Lester Fuller",
+        elenco: [
+            { actor: "Audrey Hepburn", personaje: "Melissa Walter" },
+            { actor: "Ray Ventura", personaje: "Ray Ventura" },
+            { actor: "Henri Génès", personaje: "Julien" },
+            { actor: "Philippe Lemaire", personaje: "Jacques" },
+            { actor: "Danielle Godet", personaje: "Jacqueline" },
+            { actor: "John van Dreelen", personaje: "Rudy Walter" }
+        ]
+    },
+    "roman-holiday-1953": {
+        director: "William Wyler",
+        elenco: [
+            { actor: "Gregory Peck", personaje: "Joe Bradley" },
+            { actor: "Audrey Hepburn", personaje: "Princesa Ann" },
+            { actor: "Eddie Albert", personaje: "Irving Radovich" },
+            { actor: "Hartley Power", personaje: "Sr. Hennessy" },
+            { actor: "Harcourt Williams", personaje: "Embajador" },
+            { actor: "Margaret Rawlings", personaje: "Condesa Vereberg" }
+        ]
+    },
+    "sabrina-1954": {
+        director: "Billy Wilder",
+        elenco: [
+            { actor: "Humphrey Bogart", personaje: "Linus Larrabee" },
+            { actor: "Audrey Hepburn", personaje: "Sabrina Fairchild" },
+            { actor: "William Holden", personaje: "David Larrabee" },
+            { actor: "Walter Hampden", personaje: "Oliver Larrabee" },
+            { actor: "John Williams", personaje: "Thomas Fairchild" },
+            { actor: "Martha Hyer", personaje: "Elizabeth Tyson" }
+        ]
+    },
+    "war-and-peace-1956": {
+        director: "King Vidor",
+        elenco: [
+            { actor: "Audrey Hepburn", personaje: "Natasha Rostova" },
+            { actor: "Henry Fonda", personaje: "Pierre Bezukhov" },
+            { actor: "Mel Ferrer", personaje: "Príncipe Andrei Bolkonsky" },
+            { actor: "Vittorio Gassman", personaje: "Anatol Kuragin" },
+            { actor: "Herbert Lom", personaje: "Napoleón" },
+            { actor: "Anita Ekberg", personaje: "Helene Kuragina" }
+        ]
+    },
+    "funny-face-1957": {
+        director: "Stanley Donen",
+        elenco: [
+            { actor: "Audrey Hepburn", personaje: "Jo Stockton" },
+            { actor: "Fred Astaire", personaje: "Dick Avery" },
+            { actor: "Kay Thompson", personaje: "Maggie Prescott" },
+            { actor: "Michel Auclair", personaje: "Profesor Flostre" },
+            { actor: "Robert Flemyng", personaje: "Paul Duval" },
+            { actor: "Dovima", personaje: "Marion" }
+        ]
+    },
+    "love-in-the-afternoon-1957": {
+        director: "Billy Wilder",
+        elenco: [
+            { actor: "Gary Cooper", personaje: "Frank Flannagan" },
+            { actor: "Audrey Hepburn", personaje: "Ariane Chavasse" },
+            { actor: "Maurice Chevalier", personaje: "Claude Chavasse" },
+            { actor: "John McGiver", personaje: "Monsieur X" },
+            { actor: "Van Doude", personaje: "Michel" },
+            { actor: "Lise Bourdin", personaje: "Madame X" }
+        ]
+    },
+    "green-mansions-1959": {
+        director: "Mel Ferrer",
+        elenco: [
+            { actor: "Audrey Hepburn", personaje: "Rima" },
+            { actor: "Anthony Perkins", personaje: "Abel" },
+            { actor: "Lee J. Cobb", personaje: "Nuflo" },
+            { actor: "Sessue Hayakawa", personaje: "Runi" },
+            { actor: "Henry Silva", personaje: "Kua-Ko" },
+            { actor: "Nehemiah Persoff", personaje: "Don Panta" }
+        ]
+    },
+    "the-nuns-story-1959": {
+        director: "Fred Zinnemann",
+        elenco: [
+            { actor: "Audrey Hepburn", personaje: "Hermana Luke" },
+            { actor: "Peter Finch", personaje: "Dr. Fortunati" },
+            { actor: "Edith Evans", personaje: "Madre Emmanuel" },
+            { actor: "Peggy Ashcroft", personaje: "Madre Mathilde" },
+            { actor: "Dean Jagger", personaje: "Dr. Van Der Mal" },
+            { actor: "Mildred Dunnock", personaje: "Hermana Margharita" }
+        ]
+    },
+    "the-unforgiven-1960": {
+        director: "John Huston",
+        elenco: [
+            { actor: "Burt Lancaster", personaje: "Ben Zachary" },
+            { actor: "Audrey Hepburn", personaje: "Rachel Zachary" },
+            { actor: "Audie Murphy", personaje: "Cash Zachary" },
+            { actor: "John Saxon", personaje: "Johnny Portugal" },
+            { actor: "Charles Bickford", personaje: "Zeb Rawlins" },
+            { actor: "Lillian Gish", personaje: "Mattilda Zachary" }
+        ]
+    },
+    "breakfast-at-tiffanys-1961": {
+        director: "Blake Edwards",
+        elenco: [
+            { actor: "Audrey Hepburn", personaje: "Holly Golightly" },
+            { actor: "George Peppard", personaje: "Paul Varjak" },
+            { actor: "Patricia Neal", personaje: "2E Failenson" },
+            { actor: "Buddy Ebsen", personaje: "Doc Golightly" },
+            { actor: "Martin Balsam", personaje: "O.J. Berman" },
+            { actor: "Mickey Rooney", personaje: "Sr. Yunioshi" }
+        ]
+    },
+    "the-childrens-hour-1961": {
+        director: "William Wyler",
+        elenco: [
+            { actor: "Audrey Hepburn", personaje: "Karen Wright" },
+            { actor: "Shirley MacLaine", personaje: "Martha Dobie" },
+            { actor: "James Garner", personaje: "Joe Cardin" },
+            { actor: "Miriam Hopkins", personaje: "Lily Mortar" },
+            { actor: "Fay Bainter", personaje: "Amelia Tilford" },
+            { actor: "Karen Balkin", personaje: "Mary Tilford" }
+        ]
+    },
+    "charade-1963": {
+        director: "Stanley Donen",
+        elenco: [
+            { actor: "Cary Grant", personaje: "Peter Joshua" },
+            { actor: "Audrey Hepburn", personaje: "Regina Lampert" },
+            { actor: "Walter Matthau", personaje: "Hamilton Bartholemew" },
+            { actor: "James Coburn", personaje: "Tex Panthollow" },
+            { actor: "George Kennedy", personaje: "Herman Scobie" },
+            { actor: "Ned Glass", personaje: "Leopold Gideon" }
+        ]
+    },
+    "paris-when-it-sizzles-1964": {
+        director: "Richard Quine",
+        elenco: [
+            { actor: "William Holden", personaje: "Richard Benson" },
+            { actor: "Audrey Hepburn", personaje: "Gabrielle Simpson" },
+            { actor: "Grégoire Aslan", personaje: "Inspector Gilet" },
+            { actor: "Raymond Bussières", personaje: "François" },
+            { actor: "Christian Duvaleix", personaje: "Maître d'hôtel" },
+            { actor: "Dominique Boschero", personaje: "Chica de la pileta" }
+        ]
+    },
+    "my-fair-lady-1964": {
+        director: "George Cukor",
+        elenco: [
+            { actor: "Audrey Hepburn", personaje: "Eliza Doolittle" },
+            { actor: "Rex Harrison", personaje: "Profesor Henry Higgins" },
+            { actor: "Stanley Holloway", personaje: "Alfred P. Doolittle" },
+            { actor: "Wilfrid Hyde-White", personaje: "Coronel Pickering" },
+            { actor: "Gladys Cooper", personaje: "Sra. Higgins" },
+            { actor: "Jeremy Brett", personaje: "Freddy Eynsford-Hill" }
+        ]
+    },
+    "how-to-steal-a-million-1966": {
+        director: "William Wyler",
+        elenco: [
+            { actor: "Audrey Hepburn", personaje: "Nicole Bonnet" },
+            { actor: "Peter O'Toole", personaje: "Simon Dermott" },
+            { actor: "Eli Wallach", personaje: "Davis Leland" },
+            { actor: "Hugh Griffith", personaje: "Charles Bonnet" },
+            { actor: "Charles Boyer", personaje: "De Solnay" },
+            { actor: "Fernand Gravey", personaje: "Grammont" }
+        ]
+    },
+    "two-for-the-road-1967": {
+        director: "Stanley Donen",
+        elenco: [
+            { actor: "Audrey Hepburn", personaje: "Joanna Wallace" },
+            { actor: "Albert Finney", personaje: "Mark Wallace" },
+            { actor: "Claude Dauphin", personaje: "Maurice Dalbret" },
+            { actor: "Nadia Gray", personaje: "Françoise Dalbret" },
+            { actor: "Eleanor Bron", personaje: "Cathy Manchester" },
+            { actor: "Jacqueline Bisset", personaje: "Jackie" }
+        ]
+    },
+    "wait-until-dark-1967": {
+        director: "Terence Young",
+        elenco: [
+            { actor: "Audrey Hepburn", personaje: "Susy Hendrix" },
+            { actor: "Alan Arkin", personaje: "Roat" },
+            { actor: "Richard Crenna", personaje: "Mike Talman" },
+            { actor: "Efrem Zimbalist Jr.", personaje: "Sam Hendrix" },
+            { actor: "Jack Weston", personaje: "Carlino" },
+            { actor: "Julie Herrod", personaje: "Gloria" }
+        ]
+    },
+    "robin-and-marian-1976": {
+        director: "Richard Lester",
+        elenco: [
+            { actor: "Sean Connery", personaje: "Robin Hood" },
+            { actor: "Audrey Hepburn", personaje: "Lady Marian" },
+            { actor: "Robert Shaw", personaje: "Sheriff de Nottingham" },
+            { actor: "Richard Harris", personaje: "Rey Ricardo" },
+            { actor: "Nicol Williamson", personaje: "Little John" },
+            { actor: "Denholm Elliott", personaje: "Will Scarlet" }
+        ]
+    },
+    "bloodline-1979": {
+        director: "Terence Young",
+        elenco: [
+            { actor: "Audrey Hepburn", personaje: "Elizabeth Roffe" },
+            { actor: "Ben Gazzara", personaje: "Rhys Williams" },
+            { actor: "James Mason", personaje: "Sir Alec Nichols" },
+            { actor: "Romy Schneider", personaje: "Helene Martin" },
+            { actor: "Irene Papas", personaje: "Simonetta Palazzi" },
+            { actor: "Omar Sharif", personaje: "Ivo Palazzi" }
+        ]
+    },
+    "they-all-laughed-1981": {
+        director: "Peter Bogdanovich",
+        elenco: [
+            { actor: "Audrey Hepburn", personaje: "Angela Niotes" },
+            { actor: "Ben Gazzara", personaje: "John Russo" },
+            { actor: "Patti Hansen", personaje: "Sam" },
+            { actor: "John Ritter", personaje: "Charles Rutledge" },
+            { actor: "Dorothy Stratten", personaje: "Dolores Martin" },
+            { actor: "Blaine Novak", personaje: "Arthur Brodsky" }
+        ]
+    },
+    "love-among-thieves-1987": {
+        director: "Roger Young",
+        elenco: [
+            { actor: "Audrey Hepburn", personaje: "Baronesa Caroline DuLac" },
+            { actor: "Robert Wagner", personaje: "Mike Chambers" },
+            { actor: "Patrick Bauchau", personaje: "Alan Channing" },
+            { actor: "Jerry Orbach", personaje: "Spicer" },
+            { actor: "Brion James", personaje: "Andre" },
+            { actor: "Samantha Eggar", personaje: "Solange" }
+        ]
+    },
+    "always-1989": {
+        director: "Steven Spielberg",
+        elenco: [
+            { actor: "Richard Dreyfuss", personaje: "Pete Sandich" },
+            { actor: "Holly Hunter", personaje: "Dorinda Durston" },
+            { actor: "John Goodman", personaje: "Al Yackey" },
+            { actor: "Brad Johnson", personaje: "Ted Baker" },
+            { actor: "Audrey Hepburn", personaje: "Hap" },
+            { actor: "Keith David", personaje: "Powerhouse" }
+        ]
+    },
     "sugar-serie": {
         director: "Mark Protosevich (creador)",
         elenco: [
@@ -32509,6 +32893,16 @@ botonesFiltroBrendanFraser.forEach(boton => {
     });
 });
 inicializarFiltroTipoActor('seccion-brendan-fraser', 'btn-filtro-brendanfraser');
+
+const botonesFiltroAhepburn = document.querySelectorAll('.btn-filtro-ahepburn');
+botonesFiltroAhepburn.forEach(boton => {
+    boton.addEventListener('click', function() {
+        botonesFiltroAhepburn.forEach(b => b.classList.remove('activo'));
+        this.classList.add('activo');
+        aplicarFiltroTipoYDecadaActor('seccion-audrey-hepburn', 'btn-filtro-ahepburn');
+    });
+});
+inicializarFiltroTipoActor('seccion-audrey-hepburn', 'btn-filtro-ahepburn');
 
 const botonesFiltroWatson = document.querySelectorAll('.btn-filtro-watson');
 botonesFiltroWatson.forEach(boton => {
