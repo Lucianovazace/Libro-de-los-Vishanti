@@ -2029,6 +2029,58 @@ const listaMedia = [
     { titulo: "Drive-Away Dolls", categoria: "matt-damon", subtipo: "2020", tipo: "Película", fichaTecnicaId: "drive-away-dolls-2024", poster: "https://image.tmdb.org/t/p/original/mUcmJZliAwfZBhPH8IxcWudZU7f.jpg" },
     { titulo: "The Rip", categoria: "matt-damon", subtipo: "2020", tipo: "Película", fichaTecnicaId: "the-rip-2026", poster: "https://image.tmdb.org/t/p/w500/p4bW2sJKAwcHuLpfoZK7Zo63osA.jpg" },
     { titulo: "The Odyssey", categoria: "matt-damon", subtipo: "2020", tipo: "Película", fichaTecnicaId: "the-odyssey-2026", poster: "https://img.asmedia.epimg.net/resizer/v2/AP6RDKAGQVE4DEON7ETUS4UVM4.jpg?auth=5abec700c478bffaa862bc1e153efeb77076781fbd4dc9df918ddb11a11979ea&width=375" },
+    { titulo: "Get Real", categoria: "anne-hathaway", subtipo: "1990", tipo: "Serie", fichaTecnicaId: "get-real-serie", poster: "https://image.tmdb.org/t/p/w500/gzdb06bQ6cn2jq7Xah9KBwvfGZo.jpg" },
+    { titulo: "The Princess Diaries", categoria: "anne-hathaway", subtipo: "2000", tipo: "Película", fichaTecnicaId: "the-princess-diaries-2001", poster: "https://image.tmdb.org/t/p/w500/7axhsbEzFan6HQQ1aMOy7w3CFRx.jpg" },
+    { titulo: "The Other Side of Heaven", categoria: "anne-hathaway", subtipo: "2000", tipo: "Película", fichaTecnicaId: "the-other-side-of-heaven-2001", poster: "https://image.tmdb.org/t/p/w500/gJOk8iJ3OUauwB8Oxn1tVQSL13J.jpg" },
+    { titulo: "Nicholas Nickleby", categoria: "anne-hathaway", subtipo: "2000", tipo: "Película", fichaTecnicaId: "nicholas-nickleby-2002", poster: "https://image.tmdb.org/t/p/w500/phJBRuYFYXGtVD7uIhJ24ivwZjO.jpg" },
+    { titulo: "The Cat Returns", categoria: "anne-hathaway", subtipo: "2000", tipo: "Película", fichaTecnicaId: "the-cat-returns-2002", poster: "https://image.tmdb.org/t/p/w500/powZZvXzqqnylrAREkiU1CazK5b.jpg" },
+    { titulo: "Ella Enchanted", categoria: "anne-hathaway", subtipo: "2000", tipo: "Película", fichaTecnicaId: "ella-enchanted-2004", poster: "https://image.tmdb.org/t/p/w500/7AyNzwSEpJEG1gBdgwRfXi1cjs8.jpg" },
+    { titulo: "The Princess Diaries 2: Royal Engagement", categoria: "anne-hathaway", subtipo: "2000", tipo: "Película", fichaTecnicaId: "the-princess-diaries-2-royal-engagement-2004", poster: "https://image.tmdb.org/t/p/w500/upJOyrxxSIxlSZC7KEqJfB1vlGl.jpg" },
+    { titulo: "Hoodwinked!", categoria: "anne-hathaway", subtipo: "2000", tipo: "Película", fichaTecnicaId: "hoodwinked-2005", poster: "https://image.tmdb.org/t/p/w500/iWyxdVKPAbz0cyvpK4uw6EYCbhg.jpg" },
+    { titulo: "Havoc", categoria: "anne-hathaway", subtipo: "2000", tipo: "Película", fichaTecnicaId: "havoc-2005", poster: "https://image.tmdb.org/t/p/w500/yp7MpF4KWPampWiqkJxcERHGwYx.jpg" },
+    { titulo: "Brokeback Mountain", categoria: "anne-hathaway", subtipo: "2000", tipo: "Película", fichaTecnicaId: "brokeback-mountain-2005", poster: "https://image.tmdb.org/t/p/w500/aByfQOQBNa4CMFwIgq3QrqY2ZHh.jpg" },
+    { titulo: "The Devil Wears Prada", categoria: "anne-hathaway", subtipo: "2000", tipo: "Película", fichaTecnicaId: "the-devil-wears-prada-2006", poster: "https://image.tmdb.org/t/p/w500/hgwdSjLjXsFJbCHIzaKRj2hMaIF.jpg" },
+    { titulo: "Becoming Jane", categoria: "anne-hathaway", subtipo: "2000", tipo: "Película", fichaTecnicaId: "becoming-jane-2007", poster: "https://image.tmdb.org/t/p/w500/yHA6JEn57MBGp2yGFgYyopJvk2O.jpg" },
+    { titulo: "Get Smart", categoria: "anne-hathaway", subtipo: "2000", tipo: "Película", fichaTecnicaId: "get-smart-2008", poster: "https://image.tmdb.org/t/p/w500/gpBK7S3ZooMAP8MhA1N5JvOHwUl.jpg" },
+    { titulo: "Rachel Getting Married", categoria: "anne-hathaway", subtipo: "2000", tipo: "Película", fichaTecnicaId: "rachel-getting-married-2008", poster: "https://image.tmdb.org/t/p/w500/ykFg7zYEg3IZDaRwD0xnWxyHpud.jpg" },
+    { titulo: "Passengers", categoria: "anne-hathaway", subtipo: "2000", tipo: "Película", fichaTecnicaId: "passengers-2008", poster: "https://image.tmdb.org/t/p/w500/gt7nwosQg6hfQXBcrNkiJPB45qe.jpg" },
+    { titulo: "Bride Wars", categoria: "anne-hathaway", subtipo: "2000", tipo: "Película", fichaTecnicaId: "bride-wars-2009", poster: "https://image.tmdb.org/t/p/w500/py9ZnLM38LvQe9XmbZnvv1hwon.jpg" },
+    { titulo: "The Simpsons", categoria: "anne-hathaway", subtipo: "2000", tipo: "Serie", fichaTecnicaId: "the-simpsons-serie", poster: "https://image.tmdb.org/t/p/w500/2IWouZK4gkgHhJa3oyYuSWfSqbG.jpg" },
+    { titulo: "Alice in Wonderland", categoria: "anne-hathaway", subtipo: "2010", tipo: "Película", fichaTecnicaId: "alice-in-wonderland-2010", poster: "https://image.tmdb.org/t/p/w500/ropd9KVpMcurPHdVFCgxYZC3Ewn.jpg" },
+    { titulo: "Love & Other Drugs", categoria: "anne-hathaway", subtipo: "2010", tipo: "Película", fichaTecnicaId: "love-and-other-drugs-2010", poster: "https://image.tmdb.org/t/p/w500/wZLM2uKJRYNchLmiCIjosX0rXy8.jpg" },
+    { titulo: "Valentine's Day", categoria: "anne-hathaway", subtipo: "2010", tipo: "Película", fichaTecnicaId: "valentines-day-2010", poster: "https://www.movieposters.com/cdn/shop/products/988fb5b52c9a981b445599e034a3de8d_5a4fe266-cda9-4885-85c1-288bcf85c7be_1024x1024.jpg?v=1762470114" },
+    { titulo: "Family Guy", categoria: "anne-hathaway", subtipo: "2010", tipo: "Serie", fichaTecnicaId: "family-guy-serie", poster: "https://image.tmdb.org/t/p/w500/jC9ssYJyhmv9gUzWGNQZ6ZRYPLD.jpg" },
+    { titulo: "Rio", categoria: "anne-hathaway", subtipo: "2010", tipo: "Película", fichaTecnicaId: "rio-2011", poster: "https://image.tmdb.org/t/p/w500/BSZ2dA3G369e3pHIXGhh5orzPt.jpg" },
+    { titulo: "One Day", categoria: "anne-hathaway", subtipo: "2010", tipo: "Película", fichaTecnicaId: "one-day-2011", poster: "https://image.tmdb.org/t/p/w500/iWPwEkIDAihT5EDPZxFmhtyVrtj.jpg" },
+    { titulo: "The Dark Knight Rises", categoria: "anne-hathaway", subtipo: "2010", tipo: "Película", fichaTecnicaId: "the-dark-knight-rises-2012", poster: "https://i.pinimg.com/736x/76/bd/14/76bd1451fa0d4e66a83095bfb5ad63a8.jpg" },
+    { titulo: "Les Misérables", categoria: "anne-hathaway", subtipo: "2010", tipo: "Película", fichaTecnicaId: "los-miserables-2012", poster: "https://image.tmdb.org/t/p/original/8lgrziT1rmQLQN3CKIVbwofK3y9.jpg" },
+    { titulo: "Don Jon", categoria: "anne-hathaway", subtipo: "2010", tipo: "Película", fichaTecnicaId: "don-jon-2013", poster: "https://image.tmdb.org/t/p/w500/v6qWbZbGdKMFfM5Xu4y34ytdnlF.jpg" },
+    { titulo: "Song One", categoria: "anne-hathaway", subtipo: "2010", tipo: "Película", fichaTecnicaId: "song-one-2014", poster: "https://image.tmdb.org/t/p/w500/avcmXPaHUEInwFVBWX5KsgteS7T.jpg" },
+    { titulo: "Rio 2", categoria: "anne-hathaway", subtipo: "2010", tipo: "Película", fichaTecnicaId: "rio-2-2014", poster: "https://image.tmdb.org/t/p/w500/eFlhSuFGfK0hVXu4VE0cRreKXfS.jpg" },
+    { titulo: "Don Peyote", categoria: "anne-hathaway", subtipo: "2010", tipo: "Película", fichaTecnicaId: "don-peyote-2014", poster: "https://image.tmdb.org/t/p/w500/jIIBgSH7XE5Ns4fVcIQfb1B0cUi.jpg" },
+    { titulo: "Interstellar", categoria: "anne-hathaway", subtipo: "2010", tipo: "Película", fichaTecnicaId: "interstellar-2014", poster: "https://m.media-amazon.com/images/I/91obuWzA3XL.jpg" },
+    { titulo: "The Intern", categoria: "anne-hathaway", subtipo: "2010", tipo: "Película", fichaTecnicaId: "the-intern-2015", poster: "https://image.tmdb.org/t/p/w500/slAaLd8ar2JW8RFrfyIjEQR49OT.jpg" },
+    { titulo: "Alice Through the Looking Glass", categoria: "anne-hathaway", subtipo: "2010", tipo: "Película", fichaTecnicaId: "alice-through-the-looking-glass-2016", poster: "https://image.tmdb.org/t/p/w500/dC6doQb5KJPURNwMHT8otX31M3f.jpg" },
+    { titulo: "Colossal", categoria: "anne-hathaway", subtipo: "2010", tipo: "Película", fichaTecnicaId: "colossal-2016", poster: "https://image.tmdb.org/t/p/w500/dkR6r73871ofRQoBNpssl0jbVaW.jpg" },
+    { titulo: "Ocean's 8", categoria: "anne-hathaway", subtipo: "2010", tipo: "Película", fichaTecnicaId: "oceans-8-2018", poster: "https://image.tmdb.org/t/p/w500/MvYpKlpFukTivnlBhizGbkAe3v.jpg" },
+    { titulo: "Serenity", categoria: "anne-hathaway", subtipo: "2010", tipo: "Película", fichaTecnicaId: "serenity-2019", poster: "https://image.tmdb.org/t/p/w500/kTtoO7IyQS6Vn3qL7WOQbBGwtRJ.jpg" },
+    { titulo: "The Hustle", categoria: "anne-hathaway", subtipo: "2010", tipo: "Película", fichaTecnicaId: "the-hustle-2019", poster: "https://image.tmdb.org/t/p/w500/jGE01yHbmKghGl44Aawr0lI11rG.jpg" },
+    { titulo: "Modern Love", categoria: "anne-hathaway", subtipo: "2010", tipo: "Serie", fichaTecnicaId: "modern-love-serie", poster: "https://image.tmdb.org/t/p/w500/fkz4Zu2BNSpa2fhD5nFuH3AoOL7.jpg" },
+    { titulo: "Dark Waters", categoria: "anne-hathaway", subtipo: "2010", tipo: "Película", fichaTecnicaId: "dark-waters-2019", poster: "https://image.tmdb.org/t/p/w500/67AVxH8SM5gDUoPFCGfeUg1TuEs.jpg" },
+    { titulo: "The Witches", categoria: "anne-hathaway", subtipo: "2020", tipo: "Película", fichaTecnicaId: "the-witches-2020", poster: "https://image.tmdb.org/t/p/w500/ou0tWUJTXIkcXmgdTwQo5FHuXiS.jpg" },
+    { titulo: "The Last Thing He Wanted", categoria: "anne-hathaway", subtipo: "2020", tipo: "Película", fichaTecnicaId: "the-last-thing-he-wanted-2020", poster: "https://image.tmdb.org/t/p/w500/4mDbGqi8mloDdxkviq13SKCfuFH.jpg" },
+    { titulo: "Locked Down", categoria: "anne-hathaway", subtipo: "2020", tipo: "Película", fichaTecnicaId: "locked-down-2021", poster: "https://image.tmdb.org/t/p/w500/svHelD0Hb3TXPAQoPsoBwdDMTvf.jpg" },
+    { titulo: "WeCrashed", categoria: "anne-hathaway", subtipo: "2020", tipo: "Serie", fichaTecnicaId: "wecrashed-serie", poster: "https://image.tmdb.org/t/p/w500/gdulwhSqIIQDzFqxnXm9xgyRQF8.jpg" },
+    { titulo: "Armageddon Time", categoria: "anne-hathaway", subtipo: "2020", tipo: "Película", fichaTecnicaId: "armageddon-time-2022", poster: "https://image.tmdb.org/t/p/w500/1ResCMsWd0w4o8SJEJIZrQxbRof.jpg" },
+    { titulo: "Eileen", categoria: "anne-hathaway", subtipo: "2020", tipo: "Película", fichaTecnicaId: "eileen-2023", poster: "https://image.tmdb.org/t/p/w500/mlYBMEDysGlEcui19a00XMSs4V1.jpg" },
+    { titulo: "She Came to Me", categoria: "anne-hathaway", subtipo: "2020", tipo: "Película", fichaTecnicaId: "she-came-to-me-2023", poster: "https://image.tmdb.org/t/p/w500/2lG18RqCK8qTk7R5jA1L7ZRMWXu.jpg" },
+    { titulo: "Mothers' Instinct", categoria: "anne-hathaway", subtipo: "2020", tipo: "Película", fichaTecnicaId: "mothers-instinct-2024", poster: "https://image.tmdb.org/t/p/w500/5ihgJu6Z4m4uTUkHTU2hBU5lVLa.jpg" },
+    { titulo: "The Idea of You", categoria: "anne-hathaway", subtipo: "2020", tipo: "Película", fichaTecnicaId: "the-idea-of-you-2024", poster: "https://image.tmdb.org/t/p/w500/Y5P4Q3q8nrruZ9aD3wXeJS2Plg.jpg" },
+    { titulo: "Mother Mary", categoria: "anne-hathaway", subtipo: "2020", tipo: "Película", fichaTecnicaId: "mother-mary-2026", poster: "https://image.tmdb.org/t/p/w500/qMgUI6pxkPtIuoXX4DcJ6X7bdt2.jpg" },
+    { titulo: "The Devil Wears Prada 2", categoria: "anne-hathaway", subtipo: "2020", tipo: "Película", fichaTecnicaId: "the-devil-wears-prada-2-2026", poster: "https://image.tmdb.org/t/p/w500/xTI42pmsP5EDnvsNJPEDubwWBQO.jpg" },
+    { titulo: "Verity", categoria: "anne-hathaway", subtipo: "2020", tipo: "Película", fichaTecnicaId: "verity-2026", poster: "https://image.tmdb.org/t/p/w500/rmaNMA1seHqpjtnYKzyynFAr1g8.jpg" },
+    { titulo: "The Odyssey", categoria: "anne-hathaway", subtipo: "2020", tipo: "Película", fichaTecnicaId: "the-odyssey-2026", poster: "https://img.asmedia.epimg.net/resizer/v2/AP6RDKAGQVE4DEON7ETUS4UVM4.jpg?auth=5abec700c478bffaa862bc1e153efeb77076781fbd4dc9df918ddb11a11979ea&width=375" },
+    { titulo: "The End of Oak Street", categoria: "anne-hathaway", subtipo: "2020", tipo: "Película", fichaTecnicaId: "the-end-of-oak-street-2026", poster: "https://image.tmdb.org/t/p/original/fYXqpgPmHMphSF2W30GbTeJVIa5.jpg" },
     { titulo: "Poliladron", categoria: "diego-peretti", subtipo: "1990", tipo: "Serie", fichaTecnicaId: "poliladron-serie", poster: "https://image.tmdb.org/t/p/w500/4DMrnaOGrOz13G7QzfDocJc8SoW.jpg" },
     { titulo: "El sueño de los héroes", categoria: "diego-peretti", subtipo: "1990", tipo: "Película", fichaTecnicaId: "el-sueno-de-los-heroes-1997", poster: "https://image.tmdb.org/t/p/w500/bPBsaEwC8r6uBL9h9x23YzuX1eI.jpg" },
     { titulo: "R.R.D.T.", categoria: "diego-peretti", subtipo: "1990", tipo: "Serie", fichaTecnicaId: "rrdt-serie", poster: "https://image.tmdb.org/t/p/w500/86z8cRdkpqbRqNv9vLRNZiwQHCm.jpg" },
@@ -6053,6 +6105,16 @@ const colecciones = [
         peliculas: []
     },
     {
+        id: "anne-hathaway",
+        titulo: "Anne Hathaway",
+        categoria: "actores",
+        poster: "https://image.tmdb.org/t/p/w500/hgwdSjLjXsFJbCHIzaKRj2hMaIF.jpg",
+        esContenedor: true,
+        etiqueta: "Actor",
+        progresoCategoria: "anne-hathaway",
+        peliculas: []
+    },
+    {
         id: "matt-damon",
         titulo: "Matt Damon",
         categoria: "actores",
@@ -9830,6 +9892,7 @@ function abrirColeccion(colId) {
         'hugh-jackman': '.btn-filtro-jackman[data-tipo="2020"]',
         'olivia-colman': '.btn-filtro-colman[data-tipo="2020"]',
         'ben-affleck': '.btn-filtro-affleck[data-tipo="2020"]',
+        'anne-hathaway': '.btn-filtro-hathaway[data-tipo="2020"]',
         'matt-damon': '.btn-filtro-damon[data-tipo="2020"]',
         'diego-peretti': '.btn-filtro-peretti[data-tipo="2020"]',
         'ricardo-darin': '.btn-filtro-darin[data-tipo="2020"]',
@@ -10111,6 +10174,7 @@ function renderizarContenido() {
         "olivia-colman": "seccion-olivia-colman",
         "anya-taylor-joy": "seccion-anya-taylor-joy",
         "ben-affleck": "seccion-ben-affleck",
+        "anne-hathaway": "seccion-anne-hathaway",
         "matt-damon": "seccion-matt-damon",
         "diego-peretti": "seccion-diego-peretti",
         "ricardo-darin": "seccion-ricardo-darin",
@@ -12846,6 +12910,13 @@ if(btnVolverOliviaColman) {
 const btnVolverBenAffleck = document.getElementById('btn-volver-ben-affleck');
 if(btnVolverBenAffleck) {
     btnVolverBenAffleck.addEventListener('click', () => {
+        cambiarSeccion(document.getElementById('seccion-actores'));
+    });
+}
+
+const btnVolverAnneHathaway = document.getElementById('btn-volver-anne-hathaway');
+if(btnVolverAnneHathaway) {
+    btnVolverAnneHathaway.addEventListener('click', () => {
         cambiarSeccion(document.getElementById('seccion-actores'));
     });
 }
@@ -17413,6 +17484,18 @@ if (btnVolverFichaHawkeyeSerie) {
     }
 });
 
+["get-real-serie", "the-princess-diaries-2001", "the-other-side-of-heaven-2001", "nicholas-nickleby-2002", "the-cat-returns-2002", "ella-enchanted-2004", "the-princess-diaries-2-royal-engagement-2004", "hoodwinked-2005", "havoc-2005", "brokeback-mountain-2005", "the-devil-wears-prada-2006", "becoming-jane-2007", "get-smart-2008", "rachel-getting-married-2008", "passengers-2008", "bride-wars-2009", "the-simpsons-serie", "alice-in-wonderland-2010", "love-and-other-drugs-2010", "family-guy-serie", "rio-2011", "one-day-2011", "don-jon-2013", "song-one-2014", "rio-2-2014", "don-peyote-2014", "the-intern-2015", "alice-through-the-looking-glass-2016", "colossal-2016", "oceans-8-2018", "serenity-2019", "the-hustle-2019", "modern-love-serie", "dark-waters-2019", "the-witches-2020", "locked-down-2021", "wecrashed-serie", "armageddon-time-2022", "eileen-2023", "she-came-to-me-2023", "mothers-instinct-2024", "the-idea-of-you-2024", "mother-mary-2026", "the-devil-wears-prada-2-2026", "verity-2026"].forEach(id => {
+    const btn = document.getElementById('btn-volver-ficha-' + id);
+    if (btn) {
+        btn.addEventListener('click', () => {
+            const seccionFicha = document.getElementById('seccion-ficha-' + id);
+            const idOrigen = seccionFicha ? seccionFicha.dataset.origen : '';
+            const seccionOrigen = idOrigen ? document.getElementById(idOrigen) : null;
+            cambiarSeccion(seccionOrigen || document.getElementById('seccion-anne-hathaway'));
+        });
+    }
+});
+
 ["mystic-pizza-1988", "rising-son-1990", "geronimo-an-american-legend-1993", "the-good-old-boys-1995", "courage-under-fire-1996", "the-rainmaker-1997", "saving-private-ryan-1998", "rounders-1998", "the-talented-mr-ripley-1999", "titan-ae-2000", "the-legend-of-bagger-vance-2000", "finding-forrester-2000", "all-the-pretty-horses-2000", "oceans-eleven-2001", "the-majestic-2001", "gerry-2002", "spirit-stallion-of-the-cimarron-2002", "the-bourne-identity-2002", "confessions-of-a-dangerous-mind-2002", "stuck-on-you-2003", "eurotrip-2004", "the-bourne-supremacy-2004", "oceans-twelve-2004", "the-brothers-grimm-2005", "syriana-2005", "the-departed-2006", "the-good-shepherd-2006", "oceans-thirteen-2007", "the-bourne-ultimatum-2007", "che-part-two-2008", "ponyo-2008", "the-informant-2009", "invictus-2009", "green-zone-2010", "hereafter-2010", "true-grit-2010", "30-rock-serie", "the-adjustment-bureau-2011", "contagion-2011", "margaret-2011", "happy-feet-two-2011", "we-bought-a-zoo-2011", "promised-land-2012", "behind-the-candelabra-2013", "elysium-2013", "the-zero-theorem-2013", "the-monuments-men-2014", "the-martian-2015", "jason-bourne-2016", "the-great-wall-2016", "downsizing-2017", "suburbicon-2017", "unsane-2018", "stillwater-2021", "if-2024", "the-instigators-2024"].forEach(id => {
     const btn = document.getElementById('btn-volver-ficha-' + id);
     if (btn) {
@@ -18600,6 +18683,500 @@ function inyectarReparto(seccionFichaId, elenco, director) {
 }
 
 const REPARTO_PELICULAS = {
+    "get-real-serie": {
+        director: "Clyde Phillips",
+        elenco: [
+            { actor: "Jon Tenney", personaje: "Mitch Green" },
+            { actor: "Debrah Farentino", personaje: "Mary Green" },
+            { actor: "Eric Christian Olsen", personaje: "Cameron Green" },
+            { actor: "Anne Hathaway", personaje: "Meghan Green" },
+            { actor: "Jesse Eisenberg", personaje: "Kenny Green" },
+            { actor: "Christina Pickles", personaje: "Elizabeth Parker" }
+        ]
+    },
+    "the-princess-diaries-2001": {
+        director: "Garry Marshall",
+        elenco: [
+            { actor: "Anne Hathaway", personaje: "Mia Thermopolis" },
+            { actor: "Julie Andrews", personaje: "Queen Clarisse Renaldi" },
+            { actor: "Heather Matarazzo", personaje: "Lilly Moscovitz" },
+            { actor: "Caroline Goodall", personaje: "Helen Thermopolis" },
+            { actor: "Héctor Elizondo", personaje: "Joe" },
+            { actor: "Robert Schwartzman", personaje: "Michael Moscovitz" }
+        ]
+    },
+    "the-other-side-of-heaven-2001": {
+        director: "Mitch Davis",
+        elenco: [
+            { actor: "Christopher Gorham", personaje: "John H. Groberg" },
+            { actor: "Anne Hathaway", personaje: "Jean Sabin" },
+            { actor: "Joe Folau", personaje: "Feki" },
+            { actor: "Miriama Smith", personaje: "Lavania" },
+            { actor: "Gerald R. Molen", personaje: "President Coombs" },
+            { actor: "Nathaniel Lees", personaje: "Kelepi" }
+        ]
+    },
+    "nicholas-nickleby-2002": {
+        director: "Douglas McGrath",
+        elenco: [
+            { actor: "Charlie Hunnam", personaje: "Nicholas Nickleby" },
+            { actor: "Nathan Lane", personaje: "Vincent Crummles" },
+            { actor: "Jim Broadbent", personaje: "Mr. Wackford Squeers" },
+            { actor: "Christopher Plummer", personaje: "Ralph Nickleby" },
+            { actor: "Jamie Bell", personaje: "Smike" },
+            { actor: "Anne Hathaway", personaje: "Madeline Bray" }
+        ]
+    },
+    "the-cat-returns-2002": {
+        director: "Hiroyuki Morita",
+        elenco: [
+            { actor: "Anne Hathaway", personaje: "Haru Yoshioka (voz, doblaje en inglés)" },
+            { actor: "Cary Elwes", personaje: "Baron (voz)" },
+            { actor: "Peter Boyle", personaje: "Muta (voz)" },
+            { actor: "Elliott Gould", personaje: "Toto (voz)" },
+            { actor: "Tim Curry", personaje: "The Cat King (voz)" },
+            { actor: "Judy Greer", personaje: "Yuki (voz)" }
+        ]
+    },
+    "ella-enchanted-2004": {
+        director: "Tommy O'Haver",
+        elenco: [
+            { actor: "Anne Hathaway", personaje: "Ella" },
+            { actor: "Hugh Dancy", personaje: "Char" },
+            { actor: "Cary Elwes", personaje: "Edgar" },
+            { actor: "Aidan McArdle", personaje: "Slannen" },
+            { actor: "Joanna Lumley", personaje: "Dame Olga" },
+            { actor: "Lucy Punch", personaje: "Hattie" }
+        ]
+    },
+    "the-princess-diaries-2-royal-engagement-2004": {
+        director: "Garry Marshall",
+        elenco: [
+            { actor: "Anne Hathaway", personaje: "Mia Thermopolis" },
+            { actor: "Julie Andrews", personaje: "Queen Clarisse Renaldi" },
+            { actor: "Héctor Elizondo", personaje: "Joe" },
+            { actor: "John Rhys-Davies", personaje: "Viscount Mabrey" },
+            { actor: "Heather Matarazzo", personaje: "Lilly Moscovitz" },
+            { actor: "Chris Pine", personaje: "Nicholas Devereaux" }
+        ]
+    },
+    "hoodwinked-2005": {
+        director: "Cory Edwards",
+        elenco: [
+            { actor: "Anne Hathaway", personaje: "Red (voz)" },
+            { actor: "Glenn Close", personaje: "Granny (voz)" },
+            { actor: "Patrick Warburton", personaje: "The Wolf (voz)" },
+            { actor: "Jim Belushi", personaje: "The Woodsman (voz)" },
+            { actor: "David Ogden Stiers", personaje: "Nicky Flippers (voz)" },
+            { actor: "Xzibit", personaje: "Chief Grizzly (voz)" }
+        ]
+    },
+    "havoc-2005": {
+        director: "Barbara Kopple",
+        elenco: [
+            { actor: "Anne Hathaway", personaje: "Allison Lang" },
+            { actor: "Bijou Phillips", personaje: "Emily" },
+            { actor: "Shiri Appleby", personaje: "Amanda" },
+            { actor: "Michael Biehn", personaje: "Stuart Lang" },
+            { actor: "Joseph Gordon-Levitt", personaje: "Sam" },
+            { actor: "Matt O'Leary", personaje: "Eric" }
+        ]
+    },
+    "brokeback-mountain-2005": {
+        director: "Ang Lee",
+        elenco: [
+            { actor: "Heath Ledger", personaje: "Ennis Del Mar" },
+            { actor: "Jake Gyllenhaal", personaje: "Jack Twist" },
+            { actor: "Michelle Williams", personaje: "Alma Beers" },
+            { actor: "Anne Hathaway", personaje: "Lureen Newsome" },
+            { actor: "Randy Quaid", personaje: "Joe Aguirre" },
+            { actor: "Linda Cardellini", personaje: "Cassie Cartwright" }
+        ]
+    },
+    "the-devil-wears-prada-2006": {
+        director: "David Frankel",
+        elenco: [
+            { actor: "Meryl Streep", personaje: "Miranda Priestly" },
+            { actor: "Anne Hathaway", personaje: "Andy Sachs" },
+            { actor: "Emily Blunt", personaje: "Emily" },
+            { actor: "Stanley Tucci", personaje: "Nigel" },
+            { actor: "Simon Baker", personaje: "Christian Thompson" },
+            { actor: "Adrian Grenier", personaje: "Nate" }
+        ]
+    },
+    "becoming-jane-2007": {
+        director: "Julian Jarrold",
+        elenco: [
+            { actor: "Anne Hathaway", personaje: "Jane Austen" },
+            { actor: "James McAvoy", personaje: "Tom Lefroy" },
+            { actor: "Julie Walters", personaje: "Mrs. Austen" },
+            { actor: "James Cromwell", personaje: "Mr. Austen" },
+            { actor: "Maggie Smith", personaje: "Lady Gresham" },
+            { actor: "Joe Anderson", personaje: "Henry Austen" }
+        ]
+    },
+    "get-smart-2008": {
+        director: "Peter Segal",
+        elenco: [
+            { actor: "Steve Carell", personaje: "Maxwell Smart" },
+            { actor: "Anne Hathaway", personaje: "Agent 99" },
+            { actor: "Dwayne Johnson", personaje: "Agent 23" },
+            { actor: "Alan Arkin", personaje: "Chief" },
+            { actor: "Terence Stamp", personaje: "Siegfried" },
+            { actor: "Terry Crews", personaje: "Agent 91" }
+        ]
+    },
+    "rachel-getting-married-2008": {
+        director: "Jonathan Demme",
+        elenco: [
+            { actor: "Anne Hathaway", personaje: "Kym Buchman" },
+            { actor: "Rosemarie DeWitt", personaje: "Rachel Buchman" },
+            { actor: "Bill Irwin", personaje: "Paul Buchman" },
+            { actor: "Debra Winger", personaje: "Abby Buchman" },
+            { actor: "Tunde Adebimpe", personaje: "Sidney Williams" },
+            { actor: "Mather Zickel", personaje: "Kieran" }
+        ]
+    },
+    "passengers-2008": {
+        director: "Rodrigo García",
+        elenco: [
+            { actor: "Anne Hathaway", personaje: "Claire" },
+            { actor: "Patrick Wilson", personaje: "Eric" },
+            { actor: "Andre Braugher", personaje: "Perry" },
+            { actor: "Dianne Wiest", personaje: "Toni" },
+            { actor: "David Morse", personaje: "Arkin" },
+            { actor: "William B. Davis", personaje: "Jack" }
+        ]
+    },
+    "bride-wars-2009": {
+        director: "Gary Winick",
+        elenco: [
+            { actor: "Kate Hudson", personaje: "Liv" },
+            { actor: "Anne Hathaway", personaje: "Emma" },
+            { actor: "Bryan Greenberg", personaje: "Nate" },
+            { actor: "Chris Pratt", personaje: "Fletcher" },
+            { actor: "Steve Howey", personaje: "Daniel" },
+            { actor: "Candice Bergen", personaje: "Marion" }
+        ]
+    },
+    "the-simpsons-serie": {
+        director: "Matt Groening",
+        elenco: [
+            { actor: "Dan Castellaneta", personaje: "Homer Simpson (voz)" },
+            { actor: "Julie Kavner", personaje: "Marge Simpson (voz)" },
+            { actor: "Nancy Cartwright", personaje: "Bart Simpson (voz)" },
+            { actor: "Yeardley Smith", personaje: "Lisa Simpson (voz)" },
+            { actor: "Hank Azaria", personaje: "Moe Szyslak (voz)" },
+            { actor: "Anne Hathaway", personaje: "Jenny / Princess Penelope (voz, invitada)" }
+        ]
+    },
+    "alice-in-wonderland-2010": {
+        director: "Tim Burton",
+        elenco: [
+            { actor: "Mia Wasikowska", personaje: "Alice Kingsleigh" },
+            { actor: "Johnny Depp", personaje: "Mad Hatter" },
+            { actor: "Anne Hathaway", personaje: "Mirana / White Queen" },
+            { actor: "Helena Bonham Carter", personaje: "Iracebeth / Red Queen" },
+            { actor: "Crispin Glover", personaje: "Knave of Hearts" },
+            { actor: "Matt Lucas", personaje: "Tweedledee / Tweedledum" }
+        ]
+    },
+    "love-and-other-drugs-2010": {
+        director: "Edward Zwick",
+        elenco: [
+            { actor: "Jake Gyllenhaal", personaje: "Jamie Randall" },
+            { actor: "Anne Hathaway", personaje: "Maggie Murdock" },
+            { actor: "Oliver Platt", personaje: "Bruce Winston" },
+            { actor: "Hank Azaria", personaje: "Dr. Stan Knight" },
+            { actor: "Josh Gad", personaje: "Josh Randall" },
+            { actor: "Gabriel Macht", personaje: "Trey Hannigan" }
+        ]
+    },
+    "family-guy-serie": {
+        director: "Seth MacFarlane",
+        elenco: [
+            { actor: "Seth MacFarlane", personaje: "Peter / Brian / Stewie (voz)" },
+            { actor: "Alex Borstein", personaje: "Lois Griffin (voz)" },
+            { actor: "Seth Green", personaje: "Chris Griffin (voz)" },
+            { actor: "Mila Kunis", personaje: "Meg Griffin (voz)" },
+            { actor: "Anne Hathaway", personaje: "Voces invitadas" }
+        ]
+    },
+    "rio-2011": {
+        director: "Carlos Saldanha",
+        elenco: [
+            { actor: "Jesse Eisenberg", personaje: "Blu (voz)" },
+            { actor: "Anne Hathaway", personaje: "Jewel (voz)" },
+            { actor: "Leslie Mann", personaje: "Linda (voz)" },
+            { actor: "Jane Lynch", personaje: "Alice (voz)" },
+            { actor: "will.i.am", personaje: "Pedro (voz)" },
+            { actor: "George López", personaje: "Rafael (voz)" }
+        ]
+    },
+    "one-day-2011": {
+        director: "Lone Scherfig",
+        elenco: [
+            { actor: "Anne Hathaway", personaje: "Emma Morley" },
+            { actor: "Jim Sturgess", personaje: "Dexter Mayhew" },
+            { actor: "Tom Mison", personaje: "Callum O'Neill" },
+            { actor: "Jodie Whittaker", personaje: "Tilly Shaw" },
+            { actor: "Rafe Spall", personaje: "Ian Whitehead" },
+            { actor: "Patricia Clarkson", personaje: "Alison Mayhew" }
+        ]
+    },
+    "don-jon-2013": {
+        director: "Joseph Gordon-Levitt",
+        elenco: [
+            { actor: "Joseph Gordon-Levitt", personaje: "Jon Martello Jr." },
+            { actor: "Scarlett Johansson", personaje: "Barbara Sugarman" },
+            { actor: "Julianne Moore", personaje: "Esther" },
+            { actor: "Tony Danza", personaje: "Jon Martello Sr." },
+            { actor: "Glenne Headly", personaje: "Angela Martello" },
+            { actor: "Anne Hathaway", personaje: "Emily Lombardo" }
+        ]
+    },
+    "song-one-2014": {
+        director: "Kate Barker-Froyland",
+        elenco: [
+            { actor: "Anne Hathaway", personaje: "Franny Ellis" },
+            { actor: "Johnny Flynn", personaje: "James Forester" },
+            { actor: "Mary Steenburgen", personaje: "Karen Ellis" },
+            { actor: "Ben Rosenfield", personaje: "Henry Ellis" },
+            { actor: "Lola Kirke", personaje: "Rema" },
+            { actor: "Gideon Glick", personaje: "Everett" }
+        ]
+    },
+    "rio-2-2014": {
+        director: "Carlos Saldanha",
+        elenco: [
+            { actor: "Anne Hathaway", personaje: "Jewel (voz)" },
+            { actor: "Jesse Eisenberg", personaje: "Blu (voz)" },
+            { actor: "Jemaine Clement", personaje: "Nigel (voz)" },
+            { actor: "Kristin Chenoweth", personaje: "Gabi (voz)" },
+            { actor: "will.i.am", personaje: "Pedro (voz)" },
+            { actor: "George López", personaje: "Rafael (voz)" }
+        ]
+    },
+    "don-peyote-2014": {
+        director: "Dan Fogler y Michael Canzoniero",
+        elenco: [
+            { actor: "Dan Fogler", personaje: "Warren Allman" },
+            { actor: "Kelly Hutchinson", personaje: "Karen" },
+            { actor: "Jay Baruchel", personaje: "Bates" },
+            { actor: "Josh Duhamel", personaje: "Adam" },
+            { actor: "Joe Coleman", personaje: "John the Baptist" },
+            { actor: "Anne Hathaway", personaje: "Dream Agent" }
+        ]
+    },
+    "the-intern-2015": {
+        director: "Nancy Meyers",
+        elenco: [
+            { actor: "Robert De Niro", personaje: "Ben Whittaker" },
+            { actor: "Anne Hathaway", personaje: "Jules Ostin" },
+            { actor: "Rene Russo", personaje: "Fiona" },
+            { actor: "Anders Holm", personaje: "Matt Ostin" },
+            { actor: "JoJo Kushner", personaje: "Paige Ostin" },
+            { actor: "Andrew Rannells", personaje: "Cameron" }
+        ]
+    },
+    "alice-through-the-looking-glass-2016": {
+        director: "James Bobin",
+        elenco: [
+            { actor: "Mia Wasikowska", personaje: "Alice Kingsleigh" },
+            { actor: "Johnny Depp", personaje: "Mad Hatter" },
+            { actor: "Anne Hathaway", personaje: "Mirana / White Queen" },
+            { actor: "Helena Bonham Carter", personaje: "Iracebeth / Red Queen" },
+            { actor: "Sacha Baron Cohen", personaje: "Time" },
+            { actor: "Matt Lucas", personaje: "Tweedledee / Tweedledum" }
+        ]
+    },
+    "colossal-2016": {
+        director: "Nacho Vigalondo",
+        elenco: [
+            { actor: "Anne Hathaway", personaje: "Gloria" },
+            { actor: "Jason Sudeikis", personaje: "Oscar" },
+            { actor: "Austin Stowell", personaje: "Joel" },
+            { actor: "Tim Blake Nelson", personaje: "Garth" },
+            { actor: "Dan Stevens", personaje: "Tim" },
+            { actor: "Hannah Cheramy", personaje: "Young Gloria" }
+        ]
+    },
+    "oceans-8-2018": {
+        director: "Gary Ross",
+        elenco: [
+            { actor: "Sandra Bullock", personaje: "Debbie Ocean" },
+            { actor: "Cate Blanchett", personaje: "Lou" },
+            { actor: "Anne Hathaway", personaje: "Daphne Kluger" },
+            { actor: "Mindy Kaling", personaje: "Amita" },
+            { actor: "Sarah Paulson", personaje: "Tammy" },
+            { actor: "Awkwafina", personaje: "Constance" }
+        ]
+    },
+    "serenity-2019": {
+        director: "Steven Knight",
+        elenco: [
+            { actor: "Matthew McConaughey", personaje: "Baker Dill" },
+            { actor: "Anne Hathaway", personaje: "Karen Zariakas" },
+            { actor: "Jason Clarke", personaje: "Frank Zariakas" },
+            { actor: "Diane Lane", personaje: "Constance" },
+            { actor: "Djimon Hounsou", personaje: "Duke" },
+            { actor: "Jeremy Strong", personaje: "Reid Miller" }
+        ]
+    },
+    "the-hustle-2019": {
+        director: "Chris Addison",
+        elenco: [
+            { actor: "Anne Hathaway", personaje: "Josephine Chesterfield" },
+            { actor: "Rebel Wilson", personaje: "Penny Rust" },
+            { actor: "Alex Sharp", personaje: "Thomas Westerburg" },
+            { actor: "Dean Norris", personaje: "Howard Bacon" },
+            { actor: "Timothy Simons", personaje: "Jeremy" },
+            { actor: "Ingrid Oliver", personaje: "Brigitte Desjardins" }
+        ]
+    },
+    "modern-love-serie": {
+        director: "John Carney",
+        elenco: [
+            { actor: "Anne Hathaway", personaje: "Lexi" },
+            { actor: "Olivia Cooke", personaje: "Karla" },
+            { actor: "Quincy Tyler Bernstine", personaje: "Sylvia" },
+            { actor: "Brandon Victor Dixon", personaje: "Daniel" },
+            { actor: "Jane Alexander", personaje: "Margot" },
+            { actor: "Dev Patel", personaje: "Joshua" }
+        ]
+    },
+    "dark-waters-2019": {
+        director: "Todd Haynes",
+        elenco: [
+            { actor: "Mark Ruffalo", personaje: "Robert Bilott" },
+            { actor: "Anne Hathaway", personaje: "Sarah Bilott" },
+            { actor: "Tim Robbins", personaje: "Tom Terp" },
+            { actor: "Bill Pullman", personaje: "Harry Dietzler" },
+            { actor: "Bill Camp", personaje: "Wilbur Tennant" },
+            { actor: "Victor Garber", personaje: "Phil Donnelly" }
+        ]
+    },
+    "the-witches-2020": {
+        director: "Robert Zemeckis",
+        elenco: [
+            { actor: "Anne Hathaway", personaje: "Grand High Witch" },
+            { actor: "Octavia Spencer", personaje: "Grandma" },
+            { actor: "Stanley Tucci", personaje: "Mr. Stringer" },
+            { actor: "Jahzir Bruno", personaje: "Hero Boy" },
+            { actor: "Codie-Lei Eastick", personaje: "Bruno Jenkins" },
+            { actor: "Kristin Chenoweth", personaje: "Daisy / Mary (voz)" }
+        ]
+    },
+    "locked-down-2021": {
+        director: "Doug Liman",
+        elenco: [
+            { actor: "Anne Hathaway", personaje: "Linda" },
+            { actor: "Chiwetel Ejiofor", personaje: "Paxton" },
+            { actor: "Stephen Merchant", personaje: "Michael Morgan" },
+            { actor: "Dulé Hill", personaje: "David" },
+            { actor: "Jazmyn Simon", personaje: "Maria" },
+            { actor: "Ben Kingsley", personaje: "Malcolm" }
+        ]
+    },
+    "wecrashed-serie": {
+        director: "Lee Eisenberg y Drew Crevello",
+        elenco: [
+            { actor: "Jared Leto", personaje: "Adam Neumann" },
+            { actor: "Anne Hathaway", personaje: "Rebekah Neumann" },
+            { actor: "Kyle Marvin", personaje: "Miguel McKelvey" },
+            { actor: "Theo Stockman", personaje: "Jacob" },
+            { actor: "Anthony Edwards", personaje: "Bruce Dunlevie" },
+            { actor: "Cricket Brown", personaje: "Chloe Morgan" }
+        ]
+    },
+    "armageddon-time-2022": {
+        director: "James Gray",
+        elenco: [
+            { actor: "Banks Repeta", personaje: "Paul Graff" },
+            { actor: "Anne Hathaway", personaje: "Esther Graff" },
+            { actor: "Jeremy Strong", personaje: "Irving Graff" },
+            { actor: "Jaylin Webb", personaje: "Johnny Davis" },
+            { actor: "Anthony Hopkins", personaje: "Aaron Rabinowitz" },
+            { actor: "Ryan Sell", personaje: "Ted Graff" }
+        ]
+    },
+    "eileen-2023": {
+        director: "William Oldroyd",
+        elenco: [
+            { actor: "Thomasin McKenzie", personaje: "Eileen Dunlop" },
+            { actor: "Anne Hathaway", personaje: "Rebecca" },
+            { actor: "Shea Whigham", personaje: "Jim Dunlop" },
+            { actor: "Sam Nivola", personaje: "Lee Polk" },
+            { actor: "Marin Ireland", personaje: "Mrs. Polk" },
+            { actor: "Siobhan Fallon Hogan", personaje: "Mrs. Murray" }
+        ]
+    },
+    "she-came-to-me-2023": {
+        director: "Rebecca Miller",
+        elenco: [
+            { actor: "Peter Dinklage", personaje: "Steven Lauddem" },
+            { actor: "Anne Hathaway", personaje: "Patricia Jessup-Lauddem" },
+            { actor: "Marisa Tomei", personaje: "Katrina Trento" },
+            { actor: "Evan Ellison", personaje: "Julian Jessup" },
+            { actor: "Harlow Jane", personaje: "Tereza Szyskowski" },
+            { actor: "Joanna Kulig", personaje: "Magdalena Szyskowski" }
+        ]
+    },
+    "mothers-instinct-2024": {
+        director: "Benoît Delhomme",
+        elenco: [
+            { actor: "Jessica Chastain", personaje: "Alice" },
+            { actor: "Anne Hathaway", personaje: "Céline" },
+            { actor: "Anders Danielsen Lie", personaje: "Simon" },
+            { actor: "Josh Charles", personaje: "Damian" },
+            { actor: "Eamon Patrick O'Connell", personaje: "Theo" },
+            { actor: "Caroline Lagerfelt", personaje: "Granny Jean" }
+        ]
+    },
+    "the-idea-of-you-2024": {
+        director: "Michael Showalter",
+        elenco: [
+            { actor: "Anne Hathaway", personaje: "Solène" },
+            { actor: "Nicholas Galitzine", personaje: "Hayes" },
+            { actor: "Ella Rubin", personaje: "Izzy" },
+            { actor: "Annie Mumolo", personaje: "Tracy" },
+            { actor: "Reid Scott", personaje: "Daniel" },
+            { actor: "Perry Mattfeld", personaje: "Eva" }
+        ]
+    },
+    "mother-mary-2026": {
+        director: "David Lowery",
+        elenco: [
+            { actor: "Anne Hathaway", personaje: "Mother Mary" },
+            { actor: "Michaela Coel", personaje: "Sam Anselm" },
+            { actor: "Hunter Schafer", personaje: "Hilda" },
+            { actor: "FKA twigs", personaje: "Imogen" },
+            { actor: "Sian Clifford", personaje: "Jade" },
+            { actor: "Kaia Gerber", personaje: "Nikki" }
+        ]
+    },
+    "the-devil-wears-prada-2-2026": {
+        director: "David Frankel",
+        elenco: [
+            { actor: "Anne Hathaway", personaje: "Andy Sachs" },
+            { actor: "Meryl Streep", personaje: "Miranda Priestly" },
+            { actor: "Emily Blunt", personaje: "Emily Charlton" },
+            { actor: "Stanley Tucci", personaje: "Nigel" },
+            { actor: "Kenneth Branagh", personaje: "Stuart" },
+            { actor: "Justin Theroux", personaje: "Benji" }
+        ]
+    },
+    "verity-2026": {
+        director: "Michael Showalter",
+        elenco: [
+            { actor: "Dakota Johnson", personaje: "Lowen Ashleigh" },
+            { actor: "Anne Hathaway", personaje: "Verity Crawford" },
+            { actor: "Josh Hartnett", personaje: "Jeremy Crawford" },
+            { actor: "Brady Wagner", personaje: "Crew Crawford" },
+            { actor: "Ismael Cruz Cordova", personaje: "Corey" },
+            { actor: "Iryna Dvorovenko", personaje: "Anna" }
+        ]
+    },
     "mystic-pizza-1988": {
         director: "Donald Petrie",
         elenco: [
@@ -30728,6 +31305,16 @@ botonesFiltroAffleck.forEach(boton => {
     });
 });
 inicializarFiltroTipoActor('seccion-ben-affleck', 'btn-filtro-affleck');
+
+const botonesFiltroHathaway = document.querySelectorAll('.btn-filtro-hathaway');
+botonesFiltroHathaway.forEach(boton => {
+    boton.addEventListener('click', function() {
+        botonesFiltroHathaway.forEach(b => b.classList.remove('activo'));
+        this.classList.add('activo');
+        aplicarFiltroTipoYDecadaActor('seccion-anne-hathaway', 'btn-filtro-hathaway');
+    });
+});
+inicializarFiltroTipoActor('seccion-anne-hathaway', 'btn-filtro-hathaway');
 
 const botonesFiltroDamon = document.querySelectorAll('.btn-filtro-damon');
 botonesFiltroDamon.forEach(boton => {
