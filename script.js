@@ -96,8 +96,6 @@ const listaMedia = [
     { titulo: "Outlast", categoria: "videojuegos-halloween", tipo: "Videojuego", poster: "https://via.placeholder.com/300x450/1e2129/f1c40f?text=Poster+pendiente" },
 
     { titulo: "Batman: El Largo Halloween", categoria: "comics-halloween", tipo: "Cómic", fichaTecnicaId: "batman-largo-halloween", poster: "portadas/ovni-largo-halloween.webp" },
-    { titulo: "Marvel Zombies", categoria: "comics-halloween", tipo: "Cómic", fichaTecnicaId: "marvel-zombies-comic", poster: "https://www.quimeraquiroga.cl/cdn/shop/products/41_1200x1200.jpg?v=1629473875" },
-    { titulo: "Horror Marvel", categoria: "comics-halloween", tipo: "Cómic", fichaTecnicaId: "horror-marvel", poster: "https://via.placeholder.com/300x450/1e2129/f1c40f?text=Poster+pendiente" },
     { titulo: "Batman Vampiro", categoria: "comics-halloween", tipo: "Cómic", fichaTecnicaId: "batman-vampiro", poster: "https://acdn-us.mitiendanube.com/stores/001/184/069/products/batman_vampiro_cov-b7c08d5a081549ecf317065413017457-1024-1024.webp" },
     { titulo: "DCeased", categoria: "comics-halloween", tipo: "Cómic", fichaTecnicaId: "dceased", poster: "https://acdn-us.mitiendanube.com/stores/001/184/069/products/dceased_cov_arg1-c8cfecb30f36b9f6c616360714188285-1024-1024.webp" },
     { titulo: "Virus Zombie", categoria: "comics-halloween", tipo: "Cómic", poster: "https://via.placeholder.com/300x450/1e2129/f1c40f?text=Poster+pendiente" },
@@ -13989,7 +13987,7 @@ if (btnVolverFichaElConjuro) {
     });
 }
 
-const IDS_FICHAS_COMICS_HALLOWEEN = ["batman-largo-halloween", "marvel-zombies-comic", "horror-marvel", "batman-vampiro", "dceased"];
+const IDS_FICHAS_COMICS_HALLOWEEN = ["batman-largo-halloween", "batman-vampiro", "dceased"];
 IDS_FICHAS_COMICS_HALLOWEEN.forEach(fichaId => {
     const btnVolver = document.getElementById(`btn-volver-ficha-${fichaId}`);
     if (btnVolver) {
@@ -15399,8 +15397,6 @@ const FICHAS_TECNICAS_TITULOS = {
     "el-resplandor": "El Resplandor",
     "el-conjuro": "El Conjuro",
     "batman-largo-halloween": "Batman: El Largo Halloween",
-    "marvel-zombies-comic": "Marvel Zombies",
-    "horror-marvel": "Horror Marvel",
     "batman-vampiro": "Batman Vampiro",
     "dceased": "DCeased",
     "gotham-knights": "Gotham Knights",
