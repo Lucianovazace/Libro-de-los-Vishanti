@@ -5958,6 +5958,10 @@ if (typeof GREEN_LANTERN_ENTRADAS !== "undefined") listaMedia.push(...GREEN_LANT
 if (typeof ROBIN_ENTRADAS !== "undefined") listaMedia.push(...ROBIN_ENTRADAS);
 if (typeof HARLEY_QUINN_ENTRADAS !== "undefined") listaMedia.push(...HARLEY_QUINN_ENTRADAS);
 if (typeof CATWOMAN_ENTRADAS !== "undefined") listaMedia.push(...CATWOMAN_ENTRADAS);
+if (typeof JOKER_ENTRADAS !== "undefined") listaMedia.push(...JOKER_ENTRADAS);
+if (typeof SUICIDE_SQUAD_ENTRADAS !== "undefined") listaMedia.push(...SUICIDE_SQUAD_ENTRADAS);
+if (typeof DEATHSTROKE_ENTRADAS !== "undefined") listaMedia.push(...DEATHSTROKE_ENTRADAS);
+if (typeof HAWKMAN_ENTRADAS !== "undefined") listaMedia.push(...HAWKMAN_ENTRADAS);
 
 // ==========================================
 // COLECCIONES (fichas que se abren y muestran progreso)
@@ -6272,7 +6276,7 @@ function titulosFijosDe(colId) {
     return f ? f.titulos : null;
 }
 
-const RUNS_USA_IDS = ['flash-run-usa', 'green-arrow-run-usa', 'batman-run-usa', 'superman-run-usa', 'wonder-woman-run-usa', 'nightwing-run-usa', 'red-hood-run-usa', 'justice-league-run-usa', 'supergirl-run-usa', 'aquaman-run-usa', 'teen-titans-run-usa', 'batgirl-run-usa', 'martian-manhunter-run-usa', 'shazam-run-usa', 'green-lantern-run-usa', 'robin-run-usa', 'harley-quinn-run-usa', 'catwoman-run-usa'];
+const RUNS_USA_IDS = ['flash-run-usa', 'green-arrow-run-usa', 'batman-run-usa', 'superman-run-usa', 'wonder-woman-run-usa', 'nightwing-run-usa', 'red-hood-run-usa', 'justice-league-run-usa', 'supergirl-run-usa', 'aquaman-run-usa', 'teen-titans-run-usa', 'batgirl-run-usa', 'martian-manhunter-run-usa', 'shazam-run-usa', 'green-lantern-run-usa', 'robin-run-usa', 'harley-quinn-run-usa', 'catwoman-run-usa', 'joker-run-usa', 'suicide-squad-run-usa', 'deathstroke-run-usa', 'hawkman-run-usa'];
 const colecciones = [
     {
         id: "the-last-of-us-serie",
@@ -9785,6 +9789,46 @@ const colecciones = [
         peliculas: []
     },
     {
+        id: "joker-run-usa",
+        titulo: "Joker - Run completo en USA",
+        categoria: "dc-camino-heroe",
+        poster: "https://placehold.co/300x450?text=Joker+Run+USA",
+        esContenedor: true,
+        etiqueta: "Cómic",
+        progresoCategoria: "joker-run-usa",
+        peliculas: []
+    },
+    {
+        id: "suicide-squad-run-usa",
+        titulo: "Suicide Squad - Run completo en USA",
+        categoria: "dc-camino-heroe",
+        poster: "https://placehold.co/300x450?text=Suicide+Squad+Run+USA",
+        esContenedor: true,
+        etiqueta: "Cómic",
+        progresoCategoria: "suicide-squad-run-usa",
+        peliculas: []
+    },
+    {
+        id: "deathstroke-run-usa",
+        titulo: "Deathstroke - Run completo en USA",
+        categoria: "dc-camino-heroe",
+        poster: "https://placehold.co/300x450?text=Deathstroke+Run+USA",
+        esContenedor: true,
+        etiqueta: "Cómic",
+        progresoCategoria: "deathstroke-run-usa",
+        peliculas: []
+    },
+    {
+        id: "hawkman-run-usa",
+        titulo: "Hawkman - Run completo en USA",
+        categoria: "dc-camino-heroe",
+        poster: "https://placehold.co/300x450?text=Hawkman+Run+USA",
+        esContenedor: true,
+        etiqueta: "Cómic",
+        progresoCategoria: "hawkman-run-usa",
+        peliculas: []
+    },
+    {
         id: "marvel-comics-hub",
         etiqueta: "Colección",
         titulo: "Marvel",
@@ -10095,7 +10139,7 @@ const colecciones = [
     }
 ];
 // Los runs completos aparecen en El Camino del Héroe solo cuando tienen números cargados.
-['flash','green-arrow','batman','superman','wonder-woman','nightwing','red-hood','justice-league','supergirl','aquaman','teen-titans','batgirl','martian-manhunter','shazam','green-lantern','robin','harley-quinn','catwoman'].forEach(r => {
+['flash','green-arrow','batman','superman','wonder-woman','nightwing','red-hood','justice-league','supergirl','aquaman','teen-titans','batgirl','martian-manhunter','shazam','green-lantern','robin','harley-quinn','catwoman','joker','suicide-squad','deathstroke','hawkman'].forEach(r => {
     const id = r + '-run-usa';
     if (!listaMedia.some(m => m.categoria === id)) {
         const i = colecciones.findIndex(c => c.id === id);
@@ -10893,6 +10937,10 @@ function abrirColeccion(colId) {
     'robin-run-usa':             { u: 'DC',     n: 'Línea aparte: Robin (run completo USA)', r: 37 },
     'harley-quinn-run-usa':      { u: 'DC',     n: 'Línea aparte: Harley Quinn (run completo USA)', r: 38 },
     'catwoman-run-usa':          { u: 'DC',     n: 'Línea aparte: Catwoman (run completo USA)', r: 39 },
+    'joker-run-usa':             { u: 'DC',     n: 'Línea aparte: Joker (run completo USA)', r: 40 },
+    'suicide-squad-run-usa':     { u: 'DC',     n: 'Línea aparte: Suicide Squad (run completo USA)', r: 41 },
+    'deathstroke-run-usa':       { u: 'DC',     n: 'Línea aparte: Deathstroke (run completo USA)', r: 42 },
+    'hawkman-run-usa':           { u: 'DC',     n: 'Línea aparte: Hawkman (run completo USA)', r: 43 },
         'batman-run-usa': '.btn-filtro-run[data-tipo="todos"]',
         'superman-run-usa': '.btn-filtro-run[data-tipo="todos"]',
         'wonder-woman-run-usa': '.btn-filtro-run[data-tipo="todos"]',
@@ -10909,6 +10957,10 @@ function abrirColeccion(colId) {
         'robin-run-usa': '.btn-filtro-run[data-tipo="todos"]',
         'harley-quinn-run-usa': '.btn-filtro-run[data-tipo="todos"]',
         'catwoman-run-usa': '.btn-filtro-run[data-tipo="todos"]',
+        'joker-run-usa': '.btn-filtro-run[data-tipo="todos"]',
+        'suicide-squad-run-usa': '.btn-filtro-run[data-tipo="todos"]',
+        'deathstroke-run-usa': '.btn-filtro-run[data-tipo="todos"]',
+        'hawkman-run-usa': '.btn-filtro-run[data-tipo="todos"]',
         'nuevos-52-orden-lectura': '.btn-filtro-nuevos52[data-tipo="lanzamiento"]',
         'camino-heroe-principal': '.btn-filtro-camino-principal[data-tipo="batman"]',
         'camino-heroe-elseworlds': '.btn-filtro-camino-elseworlds[data-tipo="batman"]',
@@ -11225,6 +11277,10 @@ function renderizarContenido() {
         "robin-run-usa": "seccion-robin-run-usa",
         "harley-quinn-run-usa": "seccion-harley-quinn-run-usa",
         "catwoman-run-usa": "seccion-catwoman-run-usa",
+        "joker-run-usa": "seccion-joker-run-usa",
+        "suicide-squad-run-usa": "seccion-suicide-squad-run-usa",
+        "deathstroke-run-usa": "seccion-deathstroke-run-usa",
+        "hawkman-run-usa": "seccion-hawkman-run-usa",
         "nuevos-52-orden-lectura": "seccion-nuevos-52-orden-lectura",
         "post-crisis-dc": "seccion-post-crisis-dc",
         "pre-crisis-dc": "seccion-pre-crisis-dc",
@@ -16598,6 +16654,10 @@ const SECCIONES_COMICS_CON_MENU_FILTROS = {
     "robin-run-usa": ["grilla-robin-run-usa"],
     "harley-quinn-run-usa": ["grilla-harley-quinn-run-usa"],
     "catwoman-run-usa": ["grilla-catwoman-run-usa"],
+    "joker-run-usa": ["grilla-joker-run-usa"],
+    "suicide-squad-run-usa": ["grilla-suicide-squad-run-usa"],
+    "deathstroke-run-usa": ["grilla-deathstroke-run-usa"],
+    "hawkman-run-usa": ["grilla-hawkman-run-usa"],
     "marvel-edad-plata": ["grilla-marvel-edad-plata"],
     "marvel-edad-bronce": ["grilla-marvel-edad-bronce"],
     "marvel-edad-moderna-1": ["grilla-marvel-edad-moderna-1"],
@@ -38750,7 +38810,7 @@ function guardarTengoEnStorage() {
 // ==========================================
 function seriesDeRunsUsa() {
     const lista = [];
-    ['FLASH', 'GREEN_ARROW', 'GREEN_LANTERN', 'ROBIN', 'HARLEY_QUINN', 'CATWOMAN', 'BATMAN', 'SUPERMAN', 'WONDER_WOMAN', 'NIGHTWING', 'RED_HOOD', 'JUSTICE_LEAGUE', 'SUPERGIRL', 'AQUAMAN', 'TEEN_TITANS', 'BATGIRL', 'MARTIAN_MANHUNTER', 'SHAZAM'].forEach(n => {
+    ['FLASH', 'GREEN_ARROW', 'GREEN_LANTERN', 'ROBIN', 'HARLEY_QUINN', 'CATWOMAN', 'JOKER', 'SUICIDE_SQUAD', 'DEATHSTROKE', 'HAWKMAN', 'BATMAN', 'SUPERMAN', 'WONDER_WOMAN', 'NIGHTWING', 'RED_HOOD', 'JUSTICE_LEAGUE', 'SUPERGIRL', 'AQUAMAN', 'TEEN_TITANS', 'BATGIRL', 'MARTIAN_MANHUNTER', 'SHAZAM'].forEach(n => {
         try { const s = eval(n + '_SERIES'); if (Array.isArray(s)) lista.push(...s); } catch (e) { /* run no cargado */ }
     });
     return lista;
