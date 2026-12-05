@@ -38182,6 +38182,50 @@ botonesFiltroPreCrisis.forEach(boton => {
 });
 
 // ==========================================
+// FILTROS "DAWN-OF-DC" (DC ARGENTINA) — por personaje
+// ==========================================
+const botonesFiltro_btn_filtro_dawn = document.querySelectorAll('.btn-filtro-dawn');
+botonesFiltro_btn_filtro_dawn.forEach(boton => {
+    boton.addEventListener('click', function() {
+        botonesFiltro_btn_filtro_dawn.forEach(b => b.classList.remove('activo'));
+        this.classList.add('activo');
+        const tipoElegido = this.getAttribute('data-tipo');
+        const tarjetas = document.querySelectorAll('#seccion-dawn-of-dc .tarjeta-media');
+
+        tarjetas.forEach(tarjeta => {
+            if (tipoElegido === 'todos') {
+                tarjeta.style.display = 'flex';
+                return;
+            }
+            const etiquetas = (tarjeta.getAttribute('data-subtipo') || '').split(',');
+            tarjeta.style.display = etiquetas.includes(tipoElegido) ? 'flex' : 'none';
+        });
+    });
+});
+
+// ==========================================
+// FILTROS "INFINITE-FRONTIER-DC" (DC ARGENTINA) — por personaje
+// ==========================================
+const botonesFiltro_btn_filtro_infinite = document.querySelectorAll('.btn-filtro-infinite');
+botonesFiltro_btn_filtro_infinite.forEach(boton => {
+    boton.addEventListener('click', function() {
+        botonesFiltro_btn_filtro_infinite.forEach(b => b.classList.remove('activo'));
+        this.classList.add('activo');
+        const tipoElegido = this.getAttribute('data-tipo');
+        const tarjetas = document.querySelectorAll('#seccion-infinite-frontier-dc .tarjeta-media');
+
+        tarjetas.forEach(tarjeta => {
+            if (tipoElegido === 'todos') {
+                tarjeta.style.display = 'flex';
+                return;
+            }
+            const etiquetas = (tarjeta.getAttribute('data-subtipo') || '').split(',');
+            tarjeta.style.display = etiquetas.includes(tipoElegido) ? 'flex' : 'none';
+        });
+    });
+});
+
+// ==========================================
 // FILTROS "RENACIMIENTO" (DC ARGENTINA) — por personaje
 // ==========================================
 const botonesFiltroRenacimiento = document.querySelectorAll('.btn-filtro-renacimiento');
