@@ -466,7 +466,9 @@ function startSolo() {
   beginRound(0);
 }
 
+let countdownTimer = null;
 function beginRound(countdownSecs) {
+  clearInterval(countdownTimer);
   show(null);
   hideBubbles();
   talkCooldown = 5;
@@ -481,10 +483,10 @@ function beginRound(countdownSecs) {
     let n = countdownSecs;
     ui.countdown.textContent = n;
     ui.countdown.classList.remove('hidden');
-    const tick = setInterval(() => {
+    countdownTimer = setInterval(() => {
       n--;
       if (n > 0) { ui.countdown.textContent = n; return; }
-      clearInterval(tick);
+      clearInterval(countdownTimer);
       ui.countdown.classList.add('hidden');
       goPlay();
     }, 1000);
@@ -896,6 +898,7 @@ function onDisconnect() {
 }
 
 function cleanupPeer() {
+  clearInterval(countdownTimer);
   const c = conn, p = peer;
   conn = null; peer = null; otherNet = null;
   try { c && c.close(); } catch {}
