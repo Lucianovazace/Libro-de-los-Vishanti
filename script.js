@@ -2143,6 +2143,16 @@ const listaMedia = [
     { titulo: "Alexander", categoria: "colin-farrell", subtipo: "2000", tipo: "Película", fichaTecnicaId: "alexander-2004", poster: "https://image.tmdb.org/t/p/w500/jrwQu72sGwGqwE8Ijne89PSIvhp.jpg" },
     { titulo: "A Home at the End of the World", categoria: "colin-farrell", subtipo: "2000", tipo: "Película", fichaTecnicaId: "a-home-at-the-end-of-the-world-2004", poster: "https://image.tmdb.org/t/p/w500/o1YC1V30LR0LJzGR6JtbzpDSTYy.jpg" },
     { titulo: "Intermission", categoria: "colin-farrell", subtipo: "2000", tipo: "Película", fichaTecnicaId: "intermission-2003", poster: "https://image.tmdb.org/t/p/w500/hQdFebtqcbwKELQHKf1hcjIHD0D.jpg" },
+    { titulo: "S.W.A.T.", categoria: "colin-farrell", subtipo: "2000", tipo: "Película", fichaTecnicaId: "swat-2003", poster: "https://image.tmdb.org/t/p/w500/bf1tgM4V6NoMjOhejwaRMBKThTT.jpg" },
+    { titulo: "The Recruit", categoria: "colin-farrell", subtipo: "2000", tipo: "Película", fichaTecnicaId: "the-recruit-2003", poster: "https://image.tmdb.org/t/p/w500/xInKytrHV3EJeCAulOpn5Q0bMxh.jpg" },
+    { titulo: "Phone Booth", categoria: "colin-farrell", subtipo: "2000", tipo: "Película", fichaTecnicaId: "phone-booth-2002", poster: "https://image.tmdb.org/t/p/w500/5bRvXrcLmYz9ZNQsPIPqs7HVwb2.jpg" },
+    { titulo: "Hart's War", categoria: "colin-farrell", subtipo: "2000", tipo: "Película", fichaTecnicaId: "harts-war-2002", poster: "https://image.tmdb.org/t/p/w500/yRUhSU7vzs5ePa72LNPcKKCCMZ5.jpg" },
+    { titulo: "American Outlaws", categoria: "colin-farrell", subtipo: "2000", tipo: "Película", fichaTecnicaId: "american-outlaws-2001", poster: "https://image.tmdb.org/t/p/w500/ov9PIn56yrwvrwOfvVTKplmV0S6.jpg" },
+    { titulo: "Tigerland", categoria: "colin-farrell", subtipo: "2000", tipo: "Película", fichaTecnicaId: "tigerland-2000", poster: "https://image.tmdb.org/t/p/w500/pnFdCvxxL44sPLkKEIJCUaIZa7M.jpg" },
+    { titulo: "Ordinary Decent Criminal", categoria: "colin-farrell", subtipo: "2000", tipo: "Película", fichaTecnicaId: "ordinary-decent-criminal-2000", poster: "https://image.tmdb.org/t/p/w500/jZiORaxALVDGoMUBau85E4CWB0d.jpg" },
+    { titulo: "The War Zone", categoria: "colin-farrell", subtipo: "1990", tipo: "Película", fichaTecnicaId: "the-war-zone-1999", poster: "https://image.tmdb.org/t/p/w500/ziw5h70xBbr1eyNaMX0ONT2GBl6.jpg" },
+    { titulo: "Drinking Crude", categoria: "colin-farrell", subtipo: "1990", tipo: "Película", fichaTecnicaId: "drinking-crude-1997", poster: "https://image.tmdb.org/t/p/w500/gF3RNOCMTM432pSeyeBfaqCFC2z.jpg" },
+    { titulo: "Falling for a Dancer", categoria: "colin-farrell", subtipo: "1990", tipo: "Serie", fichaTecnicaId: "falling-for-a-dancer-1998-serie", poster: "https://image.tmdb.org/t/p/w500/cM1i1dlnuMG1NReECKnQOnizzcI.jpg" },
     { titulo: "Drop Dead Gorgeous", categoria: "amy-adams", subtipo: "1990", tipo: "Película", fichaTecnicaId: "drop-dead-gorgeous-1999", poster: "https://image.tmdb.org/t/p/w500/vbzrmgFQbOlTSSUQjE4JaObHy7R.jpg" },
     { titulo: "Psycho Beach Party", categoria: "amy-adams", subtipo: "2000", tipo: "Película", fichaTecnicaId: "psycho-beach-party-2000", poster: "https://image.tmdb.org/t/p/w500/kBqUuopIxvxZTkDa63BJTppFMCY.jpg" },
     { titulo: "Cruel Intentions 2", categoria: "amy-adams", subtipo: "2000", tipo: "Película", fichaTecnicaId: "cruel-intentions-2-2001", poster: "https://image.tmdb.org/t/p/w500/u6qRlGYOOcVJDJtdiUtDfI2rtdA.jpg" },
@@ -18948,7 +18958,7 @@ if (btnVolverFichaHawkeyeSerie) {
     }
 });
 
-["the-north-water-2021-serie", "roman-j-israel-esq-2017", "solace-2015", "true-detective-2014-serie", "saving-mr-banks-2013", "epic-2013", "dead-man-down-2013", "seven-psychopaths-2012", "total-recall-2012", "fright-night-2011", "horrible-bosses-2011", "the-way-back-2010", "ondine-2010", "crazy-heart-2009", "triage-2009", "the-imaginarium-of-doctor-parnassus-2009", "pride-and-glory-2008", "in-bruges-2008", "cassandras-dream-2007", "miami-vice-2006", "ask-the-dust-2006", "alexander-2004", "a-home-at-the-end-of-the-world-2004", "intermission-2003"].forEach(id => {
+["the-north-water-2021-serie", "roman-j-israel-esq-2017", "solace-2015", "true-detective-2014-serie", "saving-mr-banks-2013", "epic-2013", "dead-man-down-2013", "seven-psychopaths-2012", "total-recall-2012", "fright-night-2011", "horrible-bosses-2011", "the-way-back-2010", "ondine-2010", "crazy-heart-2009", "triage-2009", "the-imaginarium-of-doctor-parnassus-2009", "pride-and-glory-2008", "in-bruges-2008", "cassandras-dream-2007", "miami-vice-2006", "ask-the-dust-2006", "alexander-2004", "a-home-at-the-end-of-the-world-2004", "intermission-2003", "swat-2003", "the-recruit-2003", "phone-booth-2002", "harts-war-2002", "american-outlaws-2001", "tigerland-2000", "ordinary-decent-criminal-2000", "the-war-zone-1999", "drinking-crude-1997", "falling-for-a-dancer-1998-serie"].forEach(id => {
     const btn = document.getElementById('btn-volver-ficha-' + id);
     if (btn) {
         btn.addEventListener('click', () => {
@@ -19337,6 +19347,16 @@ const FICHAS_TECNICAS_TITULOS = {
     "alexander-2004": "Alexander",
     "a-home-at-the-end-of-the-world-2004": "A Home at the End of the World",
     "intermission-2003": "Intermission",
+    "swat-2003": "S.W.A.T.",
+    "the-recruit-2003": "The Recruit",
+    "phone-booth-2002": "Phone Booth",
+    "harts-war-2002": "Hart's War",
+    "american-outlaws-2001": "American Outlaws",
+    "tigerland-2000": "Tigerland",
+    "ordinary-decent-criminal-2000": "Ordinary Decent Criminal",
+    "the-war-zone-1999": "The War Zone",
+    "drinking-crude-1997": "Drinking Crude",
+    "falling-for-a-dancer-1998-serie": "Falling for a Dancer",
     "kc-undercover-2015-serie": "K.C. Undercover",
     "duck-duck-goose-2018": "Duck Duck Goose",
     "smallfoot-2018": "Smallfoot",
@@ -21259,6 +21279,119 @@ const REPARTO_PELICULAS = {
             { actor: "Kelly Macdonald", personaje: "Deirdre" },
             { actor: "Cillian Murphy", personaje: "John" },
             { actor: "Brían F. O'Byrne", personaje: "Mick" }
+        ]
+    },
+    "swat-2003": {
+        director: "Clark Johnson",
+        elenco: [
+            { actor: "Samuel L. Jackson", personaje: "Sgt. Dan 'Hondo' Harrelson" },
+            { actor: "Colin Farrell", personaje: "Jim Street" },
+            { actor: "Michelle Rodriguez", personaje: "Chris Sanchez" },
+            { actor: "LL Cool J", personaje: "Deacon 'Deke' Kaye" },
+            { actor: "Josh Charles", personaje: "T.J. McCabe" },
+            { actor: "Jeremy Renner", personaje: "Brian Gamble" }
+        ]
+    },
+    "the-recruit-2003": {
+        director: "Roger Donaldson",
+        elenco: [
+            { actor: "Colin Farrell", personaje: "James Clayton" },
+            { actor: "Al Pacino", personaje: "Walter Burke" },
+            { actor: "Bridget Moynahan", personaje: "Layla Moore" },
+            { actor: "Gabriel Macht", personaje: "Zack" },
+            { actor: "Karl Pruner", personaje: "Dennis Slayne" },
+            { actor: "Eugene Lipinski", personaje: "Husky Man" }
+        ]
+    },
+    "phone-booth-2002": {
+        director: "Joel Schumacher",
+        elenco: [
+            { actor: "Colin Farrell", personaje: "Stu Shepard" },
+            { actor: "Kiefer Sutherland", personaje: "The Caller" },
+            { actor: "Forest Whitaker", personaje: "Captain Ramey" },
+            { actor: "Radha Mitchell", personaje: "Kelly Shepard" },
+            { actor: "Katie Holmes", personaje: "Pamela McFadden" },
+            { actor: "Paula Jai Parker", personaje: "Felicia" }
+        ]
+    },
+    "harts-war-2002": {
+        director: "Gregory Hoblit",
+        elenco: [
+            { actor: "Bruce Willis", personaje: "Col. William A. McNamara" },
+            { actor: "Colin Farrell", personaje: "Lt. Thomas W. Hart" },
+            { actor: "Terrence Howard", personaje: "Lt. Lincoln A. Scott" },
+            { actor: "Marcel Iureș", personaje: "Col. Werner Visser" },
+            { actor: "Cole Hauser", personaje: "Staff Sgt. Vic W. Bedford" },
+            { actor: "Linus Roache", personaje: "Capt. Peter A. Ross" }
+        ]
+    },
+    "american-outlaws-2001": {
+        director: "Les Mayfield",
+        elenco: [
+            { actor: "Colin Farrell", personaje: "Jesse James" },
+            { actor: "Scott Caan", personaje: "Cole Younger" },
+            { actor: "Ali Larter", personaje: "Zerelda 'Zee' Mimms" },
+            { actor: "Gabriel Macht", personaje: "Frank James" },
+            { actor: "Gregory Smith", personaje: "Jim Younger" },
+            { actor: "Harris Yulin", personaje: "Thaddeus Rains" }
+        ]
+    },
+    "tigerland-2000": {
+        director: "Joel Schumacher",
+        elenco: [
+            { actor: "Colin Farrell", personaje: "Pvt. Roland Bozz" },
+            { actor: "Matthew Davis", personaje: "Pvt. Jim Paxton" },
+            { actor: "Clifton Collins Jr.", personaje: "Pvt. Miter" },
+            { actor: "Tom Guiry", personaje: "Pvt. Cantwell" },
+            { actor: "Shea Whigham", personaje: "Pvt. Wilson" },
+            { actor: "James MacDonald", personaje: "Staff Sgt. Thomas" }
+        ]
+    },
+    "ordinary-decent-criminal-2000": {
+        director: "Thaddeus O'Sullivan",
+        elenco: [
+            { actor: "Kevin Spacey", personaje: "Michael Lynch" },
+            { actor: "Linda Fiorentino", personaje: "Christine Lynch" },
+            { actor: "Colin Farrell", personaje: "Alec" },
+            { actor: "Peter Mullan", personaje: "Stevie" },
+            { actor: "Stephen Dillane", personaje: "Noel Quigley" },
+            { actor: "Helen Baxendale", personaje: "Lisa" }
+        ]
+    },
+    "the-war-zone-1999": {
+        director: "Tim Roth",
+        elenco: [
+            { actor: "Freddie Cunliffe", personaje: "Tom" },
+            { actor: "Lara Belmont", personaje: "Jessie" },
+            { actor: "Ray Winstone", personaje: "Dad" },
+            { actor: "Tilda Swinton", personaje: "Mum" },
+            { actor: "Kate Ashfield", personaje: "Lucy" },
+            { actor: "Aisling O'Sullivan", personaje: "Carol" },
+            { actor: "Megan Thorp", personaje: "Baby Alice" },
+            { actor: "Colin Farrell", personaje: "Nick" }
+        ]
+    },
+    "drinking-crude-1997": {
+        director: "Owen McPolin",
+        elenco: [
+            { actor: "Andrew Scott", personaje: "Paul" },
+            { actor: "James Quarton", personaje: "Al" },
+            { actor: "Eva Birthistle", personaje: "Karen" },
+            { actor: "Colin Farrell", personaje: "Click" },
+            { actor: "Heather Craney", personaje: "Julie" },
+            { actor: "Maria Hayden", personaje: "Paul's Ma" },
+            { actor: "Sarah Pilkington", personaje: "Lorraine" },
+            { actor: "Darren Monks", personaje: "Tom" }
+        ]
+    },
+    "falling-for-a-dancer-1998-serie": {
+        director: "Sin datos (miniserie de TV)",
+        elenco: [
+            { actor: "Elisabeth Dermot Walsh", personaje: "Elizabeth" },
+            { actor: "Dermot Crowley", personaje: "Neeley Scollard" },
+            { actor: "Liam Cunningham", personaje: "Mossie Sheehan" },
+            { actor: "Maureen O'Brien", personaje: "Corinne Sullivan" },
+            { actor: "Colin Farrell", personaje: "Daniel McCarthey" }
         ]
     },
     "zapped-2014": {
