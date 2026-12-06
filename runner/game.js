@@ -11,6 +11,7 @@ const SLIDE_TIME = 0.75;
 const VIEW_AHEAD = 140;
 
 import { LINES } from './chistes.js';
+import { loadSkins, updateSkins, animateSkin } from './skins.js';
 
 const pick = (a) => a[Math.floor(Math.random() * a.length)];
 
@@ -145,6 +146,7 @@ function makeCharacter({ shirt, pants, skin, hat, backLabel }) {
 }
 
 function animateRun(ch, t, speed, airborne, sliding) {
+  if (animateSkin(ch, speed, airborne, sliding)) return;
   const { body, legs, arms } = ch.userData;
   const swing = airborne ? 0.6 : Math.sin(t * speed * 0.9) * 0.9;
   legs[0].rotation.x = swing; legs[1].rotation.x = -swing;
@@ -928,10 +930,12 @@ function loop(now) {
   const dt = Math.min(0.05, (now - last) / 1000);
   last = now;
   update(dt, now / 1000);
+  updateSkins(dt);
   renderer.render(scene, camera);
   requestAnimationFrame(loop);
 }
 requestAnimationFrame(loop);
+loadSkins(runner, agent);
 // Con setInterval (y no en el bucle de dibujo) el latido sigue aunque la pestaña quede en segundo plano.
 setInterval(() => heartbeat(performance.now()), 1000);
 
