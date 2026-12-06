@@ -22,6 +22,14 @@
   .screen p { margin: 0; max-width: 460px; opacity: .9; }
   .screen button { font: inherit; font-weight: 800; font-size: 20px; padding: 14px 36px; border: 0; border-radius: 999px; background: #ffd23f; color: #1d3557; cursor: pointer; }
   .keys { font-size: 14px; opacity: .75; }
+  .screen button.alt { background: rgba(255,255,255,.15); color: #fff; }
+  .screen button:disabled { opacity: .45; cursor: default; }
+  .row { display: flex; gap: 10px; flex-wrap: wrap; justify-content: center; }
+  .code { font-size: clamp(36px, 10vw, 64px); font-weight: 900; letter-spacing: .15em; color: #ffd23f; }
+  .screen input { font: inherit; font-size: 24px; font-weight: 800; text-transform: uppercase; letter-spacing: .15em; text-align: center; width: 220px; padding: 10px; border-radius: 12px; border: 0; }
+  .roles button.sel { outline: 4px solid #fff; }
+  #countdown { position: fixed; inset: 0; display: flex; align-items: center; justify-content: center; font-size: 120px; font-weight: 900; color: #fff; text-shadow: 0 6px 20px rgba(0,0,0,.5); pointer-events: none; }
+  #roleTag { position: fixed; bottom: 10px; right: 12px; color: #fff; font-size: 13px; font-weight: 700; opacity: .8; }
   .hidden { display: none !important; }
   #back { position: fixed; bottom: 10px; left: 12px; color: #fff; font-size: 13px; opacity: .7; }
 </style>
@@ -39,15 +47,55 @@
 <div id="start" class="screen">
   <h1>La Gran Huida</h1>
   <p>Chuy sale de trabajar y el agente Johnson anda con ganas de cumplir su cuota. Corre, esquiva y junta tacos.</p>
-  <button id="playBtn">Correr</button>
+  <div class="row">
+    <button id="playBtn">Jugar solo</button>
+    <button id="mpBtn" class="alt">Con un amigo</button>
+  </div>
   <p class="keys">← → cambiar carril · ↑ saltar · ↓ deslizarse<br>En el celular: desliza el dedo</p>
 </div>
 
-<div id="over" class="screen hidden">
-  <h1>¡Te agarraron!</h1>
-  <p id="overText"></p>
-  <button id="againBtn">Otra vez</button>
+<div id="mpMenu" class="screen hidden">
+  <h1>Con un amigo</h1>
+  <p>Uno es Chuy y el otro es el agente Johnson. Chuy gana si se aleja lo suficiente; el agente gana si lo alcanza.</p>
+  <button id="hostBtn">Crear sala</button>
+  <div class="row">
+    <input id="joinCode" maxlength="5" placeholder="CÓDIGO" autocomplete="off">
+    <button id="joinBtn" class="alt">Unirme</button>
+  </div>
+  <p id="mpError" class="keys"></p>
+  <button id="mpBack" class="alt">Volver</button>
 </div>
+
+<div id="lobby" class="screen hidden">
+  <h1 id="lobbyTitle">Tu sala</h1>
+  <div id="lobbyCodeWrap">
+    <p>Pasale este código o el link a tu amigo:</p>
+    <div class="code" id="lobbyCode">·····</div>
+    <button id="copyLink" class="alt">Copiar link</button>
+  </div>
+  <div id="roleWrap">
+    <p>¿Con quién jugás vos?</p>
+    <div class="row roles">
+      <button id="roleRunner" class="sel">Chuy 🏃</button>
+      <button id="roleAgent" class="alt">Agente 👮</button>
+    </div>
+  </div>
+  <p id="lobbyStatus">Esperando a tu amigo…</p>
+  <button id="goBtn" disabled>Empezar</button>
+  <button id="lobbyLeave" class="alt">Salir</button>
+</div>
+
+<div id="over" class="screen hidden">
+  <h1 id="overTitle">¡Te agarraron!</h1>
+  <p id="overText"></p>
+  <div class="row">
+    <button id="againBtn">Otra vez</button>
+    <button id="overLeave" class="alt hidden">Salir</button>
+  </div>
+</div>
+
+<div id="countdown" class="hidden"></div>
+<div id="roleTag"></div>
 
 <a id="back" href="../">← Volver al sitio</a>
 <script type="module" src="game.js"></script>
