@@ -2131,6 +2131,18 @@ const listaMedia = [
     { titulo: "Fright Night", categoria: "colin-farrell", subtipo: "2010", tipo: "Película", fichaTecnicaId: "fright-night-2011", poster: "https://image.tmdb.org/t/p/w500/ySQ3v4Fzpy3fePs86eoLiDzwLYM.jpg" },
     { titulo: "Horrible Bosses", categoria: "colin-farrell", subtipo: "2010", tipo: "Película", fichaTecnicaId: "horrible-bosses-2011", poster: "https://image.tmdb.org/t/p/w500/uQkUwgyFHAm0jGQERPG6Z9o9Zbj.jpg" },
     { titulo: "The Way Back", categoria: "colin-farrell", subtipo: "2010", tipo: "Película", fichaTecnicaId: "the-way-back-2010", poster: "https://image.tmdb.org/t/p/w500/xQ6hxfpD5XQGJz0ekVle5zegam7.jpg" },
+    { titulo: "Ondine", categoria: "colin-farrell", subtipo: "2010", tipo: "Película", fichaTecnicaId: "ondine-2010", poster: "https://image.tmdb.org/t/p/w500/rQSQisWjIjXnGGenrpjG1GlQcRf.jpg" },
+    { titulo: "Crazy Heart", categoria: "colin-farrell", subtipo: "2000", tipo: "Película", fichaTecnicaId: "crazy-heart-2009", poster: "https://image.tmdb.org/t/p/w500/zwao2YMsqf27IzNEtDNWSe0W9jH.jpg" },
+    { titulo: "Triage", categoria: "colin-farrell", subtipo: "2000", tipo: "Película", fichaTecnicaId: "triage-2009", poster: "https://image.tmdb.org/t/p/w500/qH3QzgkqJYcTVs5QoH9SOE80B8q.jpg" },
+    { titulo: "The Imaginarium of Doctor Parnassus", categoria: "colin-farrell", subtipo: "2000", tipo: "Película", fichaTecnicaId: "the-imaginarium-of-doctor-parnassus-2009", poster: "https://image.tmdb.org/t/p/w500/DtrqQHa0wT9AWrk2WA9beROJJx.jpg" },
+    { titulo: "Pride and Glory", categoria: "colin-farrell", subtipo: "2000", tipo: "Película", fichaTecnicaId: "pride-and-glory-2008", poster: "https://image.tmdb.org/t/p/w500/8VZ1ABbtXqwPcc06yXbf3gj3anG.jpg" },
+    { titulo: "In Bruges", categoria: "colin-farrell", subtipo: "2000", tipo: "Película", fichaTecnicaId: "in-bruges-2008", poster: "https://image.tmdb.org/t/p/w500/vz3Vd6nfq9YZrVvyYx5RHFaYKV3.jpg" },
+    { titulo: "Cassandra's Dream", categoria: "colin-farrell", subtipo: "2000", tipo: "Película", fichaTecnicaId: "cassandras-dream-2007", poster: "https://image.tmdb.org/t/p/w500/rZLKa5mXJzfmJsC9DFNkcpZ5vS0.jpg" },
+    { titulo: "Miami Vice", categoria: "colin-farrell", subtipo: "2000", tipo: "Película", fichaTecnicaId: "miami-vice-2006", poster: "https://image.tmdb.org/t/p/w500/1KGD2g0wOc7WBfHc5G19reLHQxk.jpg" },
+    { titulo: "Ask the Dust", categoria: "colin-farrell", subtipo: "2000", tipo: "Película", fichaTecnicaId: "ask-the-dust-2006", poster: "https://image.tmdb.org/t/p/w500/iuJZyJNiQxnmMBBqu40mF0a2nuv.jpg" },
+    { titulo: "Alexander", categoria: "colin-farrell", subtipo: "2000", tipo: "Película", fichaTecnicaId: "alexander-2004", poster: "https://image.tmdb.org/t/p/w500/jrwQu72sGwGqwE8Ijne89PSIvhp.jpg" },
+    { titulo: "A Home at the End of the World", categoria: "colin-farrell", subtipo: "2000", tipo: "Película", fichaTecnicaId: "a-home-at-the-end-of-the-world-2004", poster: "https://image.tmdb.org/t/p/w500/o1YC1V30LR0LJzGR6JtbzpDSTYy.jpg" },
+    { titulo: "Intermission", categoria: "colin-farrell", subtipo: "2000", tipo: "Película", fichaTecnicaId: "intermission-2003", poster: "https://image.tmdb.org/t/p/w500/hQdFebtqcbwKELQHKf1hcjIHD0D.jpg" },
     { titulo: "Drop Dead Gorgeous", categoria: "amy-adams", subtipo: "1990", tipo: "Película", fichaTecnicaId: "drop-dead-gorgeous-1999", poster: "https://image.tmdb.org/t/p/w500/vbzrmgFQbOlTSSUQjE4JaObHy7R.jpg" },
     { titulo: "Psycho Beach Party", categoria: "amy-adams", subtipo: "2000", tipo: "Película", fichaTecnicaId: "psycho-beach-party-2000", poster: "https://image.tmdb.org/t/p/w500/kBqUuopIxvxZTkDa63BJTppFMCY.jpg" },
     { titulo: "Cruel Intentions 2", categoria: "amy-adams", subtipo: "2000", tipo: "Película", fichaTecnicaId: "cruel-intentions-2-2001", poster: "https://image.tmdb.org/t/p/w500/u6qRlGYOOcVJDJtdiUtDfI2rtdA.jpg" },
@@ -18936,7 +18948,7 @@ if (btnVolverFichaHawkeyeSerie) {
     }
 });
 
-["the-north-water-2021-serie", "roman-j-israel-esq-2017", "solace-2015", "true-detective-2014-serie", "saving-mr-banks-2013", "epic-2013", "dead-man-down-2013", "seven-psychopaths-2012", "total-recall-2012", "fright-night-2011", "horrible-bosses-2011", "the-way-back-2010"].forEach(id => {
+["the-north-water-2021-serie", "roman-j-israel-esq-2017", "solace-2015", "true-detective-2014-serie", "saving-mr-banks-2013", "epic-2013", "dead-man-down-2013", "seven-psychopaths-2012", "total-recall-2012", "fright-night-2011", "horrible-bosses-2011", "the-way-back-2010", "ondine-2010", "crazy-heart-2009", "triage-2009", "the-imaginarium-of-doctor-parnassus-2009", "pride-and-glory-2008", "in-bruges-2008", "cassandras-dream-2007", "miami-vice-2006", "ask-the-dust-2006", "alexander-2004", "a-home-at-the-end-of-the-world-2004", "intermission-2003"].forEach(id => {
     const btn = document.getElementById('btn-volver-ficha-' + id);
     if (btn) {
         btn.addEventListener('click', () => {
@@ -19313,6 +19325,18 @@ const FICHAS_TECNICAS_TITULOS = {
     "fright-night-2011": "Fright Night",
     "horrible-bosses-2011": "Horrible Bosses",
     "the-way-back-2010": "The Way Back",
+    "ondine-2010": "Ondine",
+    "crazy-heart-2009": "Crazy Heart",
+    "triage-2009": "Triage",
+    "the-imaginarium-of-doctor-parnassus-2009": "The Imaginarium of Doctor Parnassus",
+    "pride-and-glory-2008": "Pride and Glory",
+    "in-bruges-2008": "In Bruges",
+    "cassandras-dream-2007": "Cassandra's Dream",
+    "miami-vice-2006": "Miami Vice",
+    "ask-the-dust-2006": "Ask the Dust",
+    "alexander-2004": "Alexander",
+    "a-home-at-the-end-of-the-world-2004": "A Home at the End of the World",
+    "intermission-2003": "Intermission",
     "kc-undercover-2015-serie": "K.C. Undercover",
     "duck-duck-goose-2018": "Duck Duck Goose",
     "smallfoot-2018": "Smallfoot",
@@ -21116,6 +21140,125 @@ const REPARTO_PELICULAS = {
             { actor: "Saoirse Ronan", personaje: "Irena Zielińska" },
             { actor: "Colin Farrell", personaje: "Valka" },
             { actor: "Mark Strong", personaje: "Andrei Khabarov" }
+        ]
+    },
+    "ondine-2010": {
+        director: "Neil Jordan",
+        elenco: [
+            { actor: "Colin Farrell", personaje: "Syracuse" },
+            { actor: "Alicja Bachleda-Curuś", personaje: "Ondine" },
+            { actor: "Dervla Kirwan", personaje: "Maura" },
+            { actor: "Alison Barry", personaje: "Annie" },
+            { actor: "Tony Curran", personaje: "Alex" }
+        ]
+    },
+    "crazy-heart-2009": {
+        director: "Scott Cooper",
+        elenco: [
+            { actor: "Jeff Bridges", personaje: "Bad Blake" },
+            { actor: "Maggie Gyllenhaal", personaje: "Jean Craddock" },
+            { actor: "Robert Duvall", personaje: "Wayne" },
+            { actor: "Colin Farrell", personaje: "Tommy Sweet" },
+            { actor: "Tom Bower", personaje: "Bill Wilson" }
+        ]
+    },
+    "triage-2009": {
+        director: "Danis Tanović",
+        elenco: [
+            { actor: "Colin Farrell", personaje: "Mark Walsh" },
+            { actor: "Paz Vega", personaje: "Elena Morales" },
+            { actor: "Christopher Lee", personaje: "Joaquín Morales" },
+            { actor: "Kelly Reilly", personaje: "Diane" },
+            { actor: "Jamie Sives", personaje: "David" }
+        ]
+    },
+    "the-imaginarium-of-doctor-parnassus-2009": {
+        director: "Terry Gilliam",
+        elenco: [
+            { actor: "Christopher Plummer", personaje: "Doctor Parnassus" },
+            { actor: "Lily Cole", personaje: "Valentina" },
+            { actor: "Heath Ledger", personaje: "Tony" },
+            { actor: "Andrew Garfield", personaje: "Anton" },
+            { actor: "Colin Farrell", personaje: "Imaginarium Tony 3" }
+        ]
+    },
+    "pride-and-glory-2008": {
+        director: "Gavin O'Connor",
+        elenco: [
+            { actor: "Edward Norton", personaje: "Ray Tierney" },
+            { actor: "Jon Voight", personaje: "Francis Tierney Sr." },
+            { actor: "Colin Farrell", personaje: "Jimmy Eagan" },
+            { actor: "Noah Emmerich", personaje: "Francis Tierney Jr." },
+            { actor: "Jennifer Ehle", personaje: "Abby Tierney" }
+        ]
+    },
+    "in-bruges-2008": {
+        director: "Martin McDonagh",
+        elenco: [
+            { actor: "Colin Farrell", personaje: "Ray" },
+            { actor: "Brendan Gleeson", personaje: "Ken" },
+            { actor: "Ralph Fiennes", personaje: "Harry" },
+            { actor: "Clémence Poésy", personaje: "Chloë" },
+            { actor: "Thekla Reuten", personaje: "Marie" }
+        ]
+    },
+    "cassandras-dream-2007": {
+        director: "Woody Allen",
+        elenco: [
+            { actor: "Colin Farrell", personaje: "Terry Blaine" },
+            { actor: "Ewan McGregor", personaje: "Ian Blaine" },
+            { actor: "Hayley Atwell", personaje: "Angela" },
+            { actor: "Sally Hawkins", personaje: "Kate" },
+            { actor: "Tom Wilkinson", personaje: "Howard" }
+        ]
+    },
+    "miami-vice-2006": {
+        director: "Michael Mann",
+        elenco: [
+            { actor: "Colin Farrell", personaje: "Det. James 'Sonny' Crockett" },
+            { actor: "Jamie Foxx", personaje: "Det. Ricardo 'Rico' Tubbs" },
+            { actor: "Naomie Harris", personaje: "Det. Trudy Joplin" },
+            { actor: "Gong Li", personaje: "Isabella" },
+            { actor: "John Ortiz", personaje: "José Yero" }
+        ]
+    },
+    "ask-the-dust-2006": {
+        director: "Robert Towne",
+        elenco: [
+            { actor: "Colin Farrell", personaje: "Arturo Bandini" },
+            { actor: "Salma Hayek", personaje: "Camilla Lopez" },
+            { actor: "Donald Sutherland", personaje: "Hellfrick" },
+            { actor: "Eileen Atkins", personaje: "Mrs. Hargraves" },
+            { actor: "Idina Menzel", personaje: "Vera Rivkin" }
+        ]
+    },
+    "alexander-2004": {
+        director: "Oliver Stone",
+        elenco: [
+            { actor: "Colin Farrell", personaje: "Alejandro" },
+            { actor: "Angelina Jolie", personaje: "Olimpia" },
+            { actor: "Val Kilmer", personaje: "Filipo" },
+            { actor: "Jared Leto", personaje: "Hefestión" },
+            { actor: "Anthony Hopkins", personaje: "Ptolomeo anciano" }
+        ]
+    },
+    "a-home-at-the-end-of-the-world-2004": {
+        director: "Michael Mayer",
+        elenco: [
+            { actor: "Colin Farrell", personaje: "Bobby Morrow" },
+            { actor: "Robin Wright", personaje: "Clare" },
+            { actor: "Dallas Roberts", personaje: "Jonathan Glover" },
+            { actor: "Sissy Spacek", personaje: "Alice Glover" }
+        ]
+    },
+    "intermission-2003": {
+        director: "John Crowley",
+        elenco: [
+            { actor: "Colin Farrell", personaje: "Lehiff" },
+            { actor: "Colm Meaney", personaje: "Jerry Lynch" },
+            { actor: "Kelly Macdonald", personaje: "Deirdre" },
+            { actor: "Cillian Murphy", personaje: "John" },
+            { actor: "Brían F. O'Byrne", personaje: "Mick" }
         ]
     },
     "zapped-2014": {
