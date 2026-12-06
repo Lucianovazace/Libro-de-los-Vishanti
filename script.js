@@ -844,7 +844,7 @@ const listaMedia = [
     { titulo: "Malcolm in the Middle", categoria: "sitcoms", tipo: "Serie", poster: "https://image.tmdb.org/t/p/original/ckLLIsNy3Z0Go1PYHA2PHzVymUA.jpg" },
     { titulo: "Scrubs", categoria: "sitcoms", tipo: "Serie", poster: "https://m.media-amazon.com/images/I/713GR2dy8RL.AC_UF894,1000_QL80.jpg" },
     { titulo: "It's Always Sunny in Philadelphia", categoria: "sitcoms", tipo: "Serie", poster: "https://image.tmdb.org/t/p/original/o0tMMK33JqmtpcWw0H41cEr9xQB.jpg" },
-    { titulo: "Parks and Recreation", categoria: "sitcoms", tipo: "Serie", poster: "https://image.tmdb.org/t/p/original/6KrY1WOj8UaCtrEAIW9rLh0UtD6.jpg" },
+    { titulo: "Parks and Recreation", categoria: "sitcoms", tipo: "Serie", fichaTecnicaId: "parks-and-recreation-serie", poster: "https://image.tmdb.org/t/p/original/6KrY1WOj8UaCtrEAIW9rLh0UtD6.jpg" },
     { titulo: "The Good Place", categoria: "sitcoms", tipo: "Serie", poster: "https://m.media-amazon.com/images/M/MV5BMTgzMzAyOTg4Ml5BMl5BanBnXkFtZTgwMjA0Mjk0OTE@.V1_FMjpg_UX1000.jpg" },
     { titulo: "The Ranch", categoria: "sitcoms", tipo: "Serie", poster: "https://m.media-amazon.com/images/M/MV5BMTYxOTU5ODE0OV5BMl5BanBnXkFtZTgwNzM0MzQ1MDI@.V1_FMjpg_UX1000.jpg" },
     { titulo: "That '70s Show", categoria: "sitcoms", tipo: "Serie", poster: "https://i.pinimg.com/564x/f8/71/fe/f871fe81a5ad58b23e303b2c90994bdd.jpg" },
@@ -1042,7 +1042,7 @@ const listaMedia = [
     { titulo: "El Triángulo de la Tristeza", categoria: "oscar-2023", subtipo: "mejor-pelicula", tipo: "Película", poster: "https://m.media-amazon.com/images/M/MV5BYTViNzUyNDUtZTg3Yy00OTY4LWEyMTYtMmUzYjE3ZmZjYzUwXkEyXkFqcGc@._V1_.jpg" },
     { titulo: "Ellas Hablan", categoria: "oscar-2023", subtipo: "mejor-pelicula", tipo: "Película", poster: "https://m.media-amazon.com/images/M/MV5BNzM2YzEzOTktNTJiNy00YjAwLWI2N2YtNjBkZWM5Y2U1OTRlXkEyXkFqcGc@._V1_.jpg" },
     { titulo: "Elvis", categoria: "oscar-2023", subtipo: "mejor-pelicula", tipo: "Película", fichaTecnicaId: "elvis-2022", poster: "https://m.media-amazon.com/images/M/MV5BNTVhZmUyMDQtY2I5Ny00OWNiLTgzNjUtMTg4YTQwMTc0OTQxXkEyXkFqcGc@._V1_.jpg" },
-    { titulo: "The Banshees of Inisherin", categoria: "oscar-2023", subtipo: "mejor-pelicula", tipo: "Película", poster: "https://m.media-amazon.com/images/M/MV5BOTkzMWI4OTEtMTk0MS00MTUxLWI4NTYtYmRiNWM4Zjc1MGRhXkEyXkFqcGc@._V1_FMjpg_UX1000_.jpg" },
+    { titulo: "The Banshees of Inisherin", categoria: "oscar-2023", subtipo: "mejor-pelicula", tipo: "Película", fichaTecnicaId: "the-banshees-of-inisherin-2022", poster: "https://m.media-amazon.com/images/M/MV5BOTkzMWI4OTEtMTk0MS00MTUxLWI4NTYtYmRiNWM4Zjc1MGRhXkEyXkFqcGc@._V1_FMjpg_UX1000_.jpg" },
     { titulo: "Los Fabelman", categoria: "oscar-2023", subtipo: "mejor-pelicula", tipo: "Película", poster: "https://m.media-amazon.com/images/M/MV5BNDY5OWY4ZWYtYTM3OC00Zjg5LWFlYzYtYWI5ZGM1MDcxYzY4XkEyXkFqcGc@._V1_.jpg" },
     { titulo: "All Quiet on the Western Front", categoria: "oscar-2023", subtipo: "mejor-pelicula", tipo: "Película", poster: "https://m.media-amazon.com/images/M/MV5BOWJiYWMyYTktZThhOS00ZjgxLWE0YTQtZDMyNTQxMjMyYjI2XkEyXkFqcGc@._V1_FMjpg_UX1000_.jpg" },
     { titulo: "Tár", categoria: "oscar-2023", subtipo: "mejor-pelicula", tipo: "Película", poster: "https://image.tmdb.org/t/p/original/dRVAlaU0vbG6hMf2K45NSiIyoUe.jpg" },
@@ -1051,14 +1051,14 @@ const listaMedia = [
     // --- OSCAR 2023: MEJOR DIRECCIÓN ---
     { titulo: "Todo en Todas Partes al Mismo Tiempo", categoria: "oscar-2023", subtipo: "mejor-direccion", tipo: "Película", poster: "https://m.media-amazon.com/images/I/61tpckHUmmL._AC_UF894,1000_QL80_.jpg" },
     { titulo: "Tár", categoria: "oscar-2023", subtipo: "mejor-direccion", tipo: "Película", poster: "https://image.tmdb.org/t/p/original/dRVAlaU0vbG6hMf2K45NSiIyoUe.jpg" },
-    { titulo: "The Banshees of Inisherin", categoria: "oscar-2023", subtipo: "mejor-direccion", tipo: "Película", poster: "https://m.media-amazon.com/images/M/MV5BOTkzMWI4OTEtMTk0MS00MTUxLWI4NTYtYmRiNWM4Zjc1MGRhXkEyXkFqcGc@._V1_FMjpg_UX1000_.jpg" },
+    { titulo: "The Banshees of Inisherin", categoria: "oscar-2023", subtipo: "mejor-direccion", tipo: "Película", fichaTecnicaId: "the-banshees-of-inisherin-2022", poster: "https://m.media-amazon.com/images/M/MV5BOTkzMWI4OTEtMTk0MS00MTUxLWI4NTYtYmRiNWM4Zjc1MGRhXkEyXkFqcGc@._V1_FMjpg_UX1000_.jpg" },
     { titulo: "El Triángulo de la Tristeza", categoria: "oscar-2023", subtipo: "mejor-direccion", tipo: "Película", poster: "https://m.media-amazon.com/images/M/MV5BYTViNzUyNDUtZTg3Yy00OTY4LWEyMTYtMmUzYjE3ZmZjYzUwXkEyXkFqcGc@._V1_.jpg" },
     { titulo: "Los Fabelman", categoria: "oscar-2023", subtipo: "mejor-direccion", tipo: "Película", poster: "https://m.media-amazon.com/images/M/MV5BNDY5OWY4ZWYtYTM3OC00Zjg5LWFlYzYtYWI5ZGM1MDcxYzY4XkEyXkFqcGc@._V1_.jpg" },
 
     // --- OSCAR 2023: MEJOR ACTOR ---
-    { titulo: "The Whale", categoria: "oscar-2023", subtipo: "mejor-actor", tipo: "Película", poster: "https://image.tmdb.org/t/p/original/bPlmqR1cgK8bYIo8aAVw69KkzxX.jpg" },
+    { titulo: "The Whale", categoria: "oscar-2023", subtipo: "mejor-actor", tipo: "Película", fichaTecnicaId: "the-whale-2022", poster: "https://image.tmdb.org/t/p/original/bPlmqR1cgK8bYIo8aAVw69KkzxX.jpg" },
     { titulo: "Elvis", categoria: "oscar-2023", subtipo: "mejor-actor", tipo: "Película", fichaTecnicaId: "elvis-2022", poster: "https://m.media-amazon.com/images/M/MV5BNTVhZmUyMDQtY2I5Ny00OWNiLTgzNjUtMTg4YTQwMTc0OTQxXkEyXkFqcGc@._V1_.jpg" },
-    { titulo: "The Banshees of Inisherin", categoria: "oscar-2023", subtipo: "mejor-actor", tipo: "Película", poster: "https://m.media-amazon.com/images/M/MV5BOTkzMWI4OTEtMTk0MS00MTUxLWI4NTYtYmRiNWM4Zjc1MGRhXkEyXkFqcGc@._V1_FMjpg_UX1000_.jpg" },
+    { titulo: "The Banshees of Inisherin", categoria: "oscar-2023", subtipo: "mejor-actor", tipo: "Película", fichaTecnicaId: "the-banshees-of-inisherin-2022", poster: "https://m.media-amazon.com/images/M/MV5BOTkzMWI4OTEtMTk0MS00MTUxLWI4NTYtYmRiNWM4Zjc1MGRhXkEyXkFqcGc@._V1_FMjpg_UX1000_.jpg" },
     { titulo: "Aftersun", categoria: "oscar-2023", subtipo: "mejor-actor", tipo: "Película", poster: "https://image.tmdb.org/t/p/original/iOSHD877d2jfpd8d97CjcwFhOuZ.jpg" },
     { titulo: "Living", categoria: "oscar-2023", subtipo: "mejor-actor", tipo: "Película", poster: "https://image.tmdb.org/t/p/original/rJD2tGlYCc8ESOtJrfJk2alt2KX.jpg" },
 
@@ -1195,7 +1195,7 @@ const listaMedia = [
     { titulo: "Spies in Disguise", categoria: "tom-holland", subtipo: "2010", tipo: "Película", fichaTecnicaId: "spies-in-disguise-2019", poster: "https://image.tmdb.org/t/p/original/V47RhEtV1VDXx0guZEsVh42ahh.jpg" },
 
     // --- RYAN GOSLING (con filtros por década) ---
-    { titulo: "The Gray Man", categoria: "ryan-gosling", subtipo: "2020", tipo: "Película", poster: "https://m.media-amazon.com/images/M/MV5BZmFhZTNlNzctZGQzZi00MTA3LThiNjMtYWQzNjUzMjNjZjA3XkEyXkFqcGc@.V1.jpg" },
+    { titulo: "The Gray Man", categoria: "ryan-gosling", subtipo: "2020", tipo: "Película", fichaTecnicaId: "the-gray-man-2022", poster: "https://m.media-amazon.com/images/M/MV5BZmFhZTNlNzctZGQzZi00MTA3LThiNjMtYWQzNjUzMjNjZjA3XkEyXkFqcGc@.V1.jpg" },
     { titulo: "Men, Women and Children", categoria: "timothee-chalamet", subtipo: "2010", tipo: "Película", poster: "https://i0.wp.com/www.heyuguys.com/images/2014/11/Men-Women-and-Children-Poster.jpg?fit=961%2C1500&ssl=1" },
     { titulo: "Interstellar", categoria: "timothee-chalamet", subtipo: "2010", tipo: "Película", fichaTecnicaId: "interstellar-2014", poster: "https://m.media-amazon.com/images/I/91obuWzA3XL.jpg" },
     { titulo: "Worst Friends", categoria: "timothee-chalamet", subtipo: "2010", tipo: "Película", poster: "https://m.media-amazon.com/images/M/MV5BMzk3ODA0MzY5M15BMl5BanBnXkFtZTgwMTM3NzMyMjE@._V1_.jpg" },
@@ -1204,7 +1204,7 @@ const listaMedia = [
     { titulo: "Hostiles", categoria: "timothee-chalamet", subtipo: "2010", tipo: "Película", poster: "https://m.media-amazon.com/images/I/61Hoei3PR2L._AC_UF894,1000_QL80_.jpg" },
     { titulo: "Beautiful Boy", categoria: "timothee-chalamet", subtipo: "2010", tipo: "Película", poster: "https://cdng.europosters.eu/pod_public/1300/322566.jpg" },
     { titulo: "A Rainy Day in New York", categoria: "timothee-chalamet", subtipo: "2010", tipo: "Película", poster: "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRzaHDrp-ZVijte7TIVCzHPU-7iofJqFDvCCU1wnkbGLCE9JZDHMdPf_gT8&s=10" },
-    { titulo: "The King", categoria: "timothee-chalamet", subtipo: "2010", tipo: "Película", poster: "https://m.media-amazon.com/images/M/MV5BOTFhZTY4YWUtMmJjMy00OTE0LTlmZjctMDg5MTk4N2ZjZWNjXkEyXkFqcGc@.V1_FMjpg_UX1000.jpg" },
+    { titulo: "The King", categoria: "timothee-chalamet", subtipo: "2010", tipo: "Película", fichaTecnicaId: "the-king-2019", poster: "https://m.media-amazon.com/images/M/MV5BOTFhZTY4YWUtMmJjMy00OTE0LTlmZjctMDg5MTk4N2ZjZWNjXkEyXkFqcGc@.V1_FMjpg_UX1000.jpg" },
     { titulo: "Little Women", categoria: "timothee-chalamet", subtipo: "2010", tipo: "Película", fichaTecnicaId: "little-women-2019", poster: "https://m.media-amazon.com/images/I/61TK-+geKPL.AC_UF894,1000_QL80.jpg" },
     { titulo: "The French Dispatch", categoria: "timothee-chalamet", subtipo: "2020", tipo: "Película", poster: "https://m.media-amazon.com/images/I/71nWfxOlCTL.jpg" },
     { titulo: "Dune: Parte Uno", categoria: "timothee-chalamet", subtipo: "2020", tipo: "Película", fichaTecnicaId: "dune-parte-uno", poster: "https://cdn.europosters.eu/image/1300/302577.jpg" },
@@ -1243,7 +1243,7 @@ const listaMedia = [
     { titulo: "Los Juegos del Hambre: Sinsajo Parte Dos", categoria: "jennifer-lawrence", subtipo: "2010", tipo: "Película", poster: "https://m.media-amazon.com/images/M/MV5BNjQzNDI2NTU1Ml5BMl5BanBnXkFtZTgwNTAyMDQ5NjE@._V1_.jpg" },
     { titulo: "Joy", categoria: "jennifer-lawrence", subtipo: "2010", tipo: "Película", fichaTecnicaId: "joy-2015", poster: "https://image.tmdb.org/t/p/original/nZAs0HbW82TI1i4Xid83M941Pki.jpg" },
     { titulo: "X-Men: Apocalypse", categoria: "jennifer-lawrence", subtipo: "2010", tipo: "Película", fichaTecnicaId: "xmen-apocalypse", poster: "https://www.scifinow.co.uk/wp-content/uploads/2015/12/xmen_apocalypse_ver2.jpg" },
-    { titulo: "Passengers", categoria: "jennifer-lawrence", subtipo: "2010", tipo: "Película", poster: "https://image.tmdb.org/t/p/w500/jK9S6HANSf2no64v1x1HxfcpmcA.jpg" },
+    { titulo: "Passengers", categoria: "jennifer-lawrence", subtipo: "2010", tipo: "Película", fichaTecnicaId: "passengers-2016", poster: "https://image.tmdb.org/t/p/w500/jK9S6HANSf2no64v1x1HxfcpmcA.jpg" },
     { titulo: "Mother!", categoria: "jennifer-lawrence", subtipo: "2010", tipo: "Película", poster: "https://image.tmdb.org/t/p/original/zO7WlUOpI1obOJQ7DtpGCKQVeBo.jpg" },
     { titulo: "Red Sparrow", categoria: "jennifer-lawrence", subtipo: "2010", tipo: "Película", poster: "https://image.tmdb.org/t/p/original/peIkUiWZJpNew57V8Zay2JYGeyW.jpg" },
     { titulo: "Dark Phoenix", categoria: "jennifer-lawrence", subtipo: "2010", tipo: "Película", fichaTecnicaId: "xmen-dark-phoenix", poster: "https://www.impawards.com/2019/posters/dark_phoenix.jpg" },
@@ -1301,7 +1301,7 @@ const listaMedia = [
     { titulo: "The Post", categoria: "steven-spielberg", subtipo: "2010", tipo: "Película", poster: "https://a.ltrbxd.com/resized/sm/upload/3w/bp/ll/7n/qyRwj5VvuTRdJ76o2grP93grNxt-0-230-0-345-crop.jpg?v=62a9bdd004" },
     { titulo: "Ready Player One", categoria: "steven-spielberg", subtipo: "2010", tipo: "Película", poster: "https://image.tmdb.org/t/p/original/2iuVrtC5IpwLtSFSgkIIIKLs0Zq.jpg" },
     { titulo: "A.I. Artificial Intelligence", categoria: "steven-spielberg", subtipo: "2000", tipo: "Película", poster: "https://m.media-amazon.com/images/I/61nnlxr0LML._AC_UF894,1000_QL80_.jpg" },
-    { titulo: "Minority Report", categoria: "steven-spielberg", subtipo: "2000", tipo: "Película", poster: "https://image.tmdb.org/t/p/original/qtgFcnwh9dAFLocsDk2ySDVS8UF.jpg" },
+    { titulo: "Minority Report", categoria: "steven-spielberg", subtipo: "2000", tipo: "Película", fichaTecnicaId: "minority-report-2002", poster: "https://image.tmdb.org/t/p/original/qtgFcnwh9dAFLocsDk2ySDVS8UF.jpg" },
     { titulo: "Catch Me If You Can", categoria: "steven-spielberg", subtipo: "2000", tipo: "Película", fichaTecnicaId: "catch-me-if-you-can-2002", poster: "https://image.tmdb.org/t/p/original/ctjEj2xM32OvBXCq8zAdK3ZrsAj.jpg" },
     { titulo: "The Terminal", categoria: "steven-spielberg", subtipo: "2000", tipo: "Película", poster: "https://image.tmdb.org/t/p/original/pXNomqKcKXAQbuWxehb2N3XFKfn.jpg" },
     { titulo: "War of the Worlds", categoria: "steven-spielberg", subtipo: "2000", tipo: "Película", poster: "https://image.tmdb.org/t/p/original/6Biy7R9LfumYshur3YKhpj56MpB.jpg" },
@@ -1575,7 +1575,7 @@ const listaMedia = [
     { titulo: "La Leyenda de el Caballero Verde", categoria: "barry-keoghan", subtipo: "2020", tipo: "Película", poster: "https://m.media-amazon.com/images/M/MV5BNjRjNmU1M2ItNDU4Ni00ZGY2LTlmNzItY2MxYmY3OTllZjMwXkEyXkFqcGc@._V1_.jpg" },
     { titulo: "Eternals", categoria: "barry-keoghan", subtipo: "2020", tipo: "Película", fichaTecnicaId: "eternals", poster: "https://image.tmdb.org/t/p/original/vgUZo9aVvRvCQFXwZC9zq3qCZT9.jpg" },
     { titulo: "The Batman", categoria: "barry-keoghan", subtipo: "2020", tipo: "Película", fichaTecnicaId: "the-batman-2022", poster: "https://m.media-amazon.com/images/I/71kUTilIdiL.jpg" },
-    { titulo: "The Banshees of Inisherin", categoria: "barry-keoghan", subtipo: "2020", tipo: "Película", poster: "https://m.media-amazon.com/images/M/MV5BOTkzMWI4OTEtMTk0MS00MTUxLWI4NTYtYmRiNWM4Zjc1MGRhXkEyXkFqcGc@._V1_FMjpg_UX1000_.jpg" },
+    { titulo: "The Banshees of Inisherin", categoria: "barry-keoghan", subtipo: "2020", tipo: "Película", fichaTecnicaId: "the-banshees-of-inisherin-2022", poster: "https://m.media-amazon.com/images/M/MV5BOTkzMWI4OTEtMTk0MS00MTUxLWI4NTYtYmRiNWM4Zjc1MGRhXkEyXkFqcGc@._V1_FMjpg_UX1000_.jpg" },
     { titulo: "Saltburn", categoria: "barry-keoghan", subtipo: "2020", tipo: "Película", poster: "https://m.media-amazon.com/images/M/MV5BZjk4NGE3MWItMDRhMy00YzhiLTk0MGUtZDlkNmQxYWIxYzc2XkEyXkFqcGc@._V1_.jpg" },
     { titulo: "Bird", categoria: "barry-keoghan", subtipo: "2020", tipo: "Película", poster: "https://m.media-amazon.com/images/M/MV5BMGYzZDI4OTktZWJkZC00NjdiLTlkMjYtMzA1ZTVjMDU2M2FhXkEyXkFqcGc@._V1_.jpg" },
     { titulo: "Bring Them Down", categoria: "barry-keoghan", subtipo: "2020", tipo: "Película", poster: "https://m.media-amazon.com/images/M/MV5BNWVhMGNlODgtYzAyMS00OGJhLTkyOGItNDY3MjA4NjVjYzMzXkEyXkFqcGc@._V1_FMjpg_UX1000_.jpg" },
@@ -1617,7 +1617,7 @@ const listaMedia = [
     { titulo: "Soul", categoria: "pixar", subtipo: "2020", tipo: "Película", poster: "https://image.tmdb.org/t/p/original/xJ7MCAy4oCLerPo3JjnB8lKOhl4.jpg" },
     { titulo: "Luca", categoria: "pixar", subtipo: "2020", tipo: "Película", poster: "https://m.media-amazon.com/images/I/71kDOwRD78S.jpg" },
     { titulo: "Red", categoria: "pixar", subtipo: "2020", tipo: "Película", poster: "https://m.media-amazon.com/images/I/81afp89kELL.jpg" },
-    { titulo: "Lightyear", categoria: "pixar", subtipo: "2020", tipo: "Película", poster: "https://lumiere-a.akamaihd.net/v1/images/p_243_ster_lightyear_9209f1b3.jpeg" },
+    { titulo: "Lightyear", categoria: "pixar", subtipo: "2020", tipo: "Película", fichaTecnicaId: "lightyear-2022", poster: "https://lumiere-a.akamaihd.net/v1/images/p_243_ster_lightyear_9209f1b3.jpeg" },
     { titulo: "Elementos", categoria: "pixar", subtipo: "2020", tipo: "Película", poster: "https://m.media-amazon.com/images/I/612zBRsyHbL.jpg" },
     { titulo: "Intensa-Mente 2", categoria: "pixar", subtipo: "2020", tipo: "Película", poster: "https://mlpnk72yciwc.i.optimole.com/cqhiHLc.IIZS~2ef73/w:auto/h:auto/q:75/https://bleedingcool.com/wp-content/uploads/2023/11/IO2_Teaser_Manhole_1s_v7.2_KA_Mech7_FS.jpg" },
     { titulo: "Elio", categoria: "pixar", subtipo: "2020", tipo: "Película", poster: "https://lumiere-a.akamaihd.net/v1/images/elio_teaser2_poster_spain_1e0faa4d.jpeg" },
@@ -1632,7 +1632,7 @@ const listaMedia = [
     { titulo: "F1", categoria: "brad-pitt", subtipo: "2020", tipo: "Película", poster: "https://m.media-amazon.com/images/M/MV5BNGI0MDI4NjEtOWU3ZS00ODQyLWFhYTgtNGYxM2ZkM2Q2YjE3XkEyXkFqcGc@._V1_.jpg" },
     { titulo: "Megamente", categoria: "brad-pitt", subtipo: "2010", tipo: "Película", poster: "https://m.media-amazon.com/images/I/61OtufrnSTL._AC_UF894,1000_QL80_.jpg" },
     { titulo: "The Tree of Life", categoria: "brad-pitt", subtipo: "2010", tipo: "Película", fichaTecnicaId: "the-tree-of-life-2011", poster: "https://image.tmdb.org/t/p/original/nQu2eMr9qhrds2LbPDK0SdjC1es.jpg" },
-    { titulo: "Moneyball", categoria: "brad-pitt", subtipo: "2010", tipo: "Película", poster: "https://m.media-amazon.com/images/I/61Ify4mS7IL._AC_UF894,1000_QL80_.jpg" },
+    { titulo: "Moneyball", categoria: "brad-pitt", subtipo: "2010", tipo: "Película", fichaTecnicaId: "moneyball-2011", poster: "https://m.media-amazon.com/images/I/61Ify4mS7IL._AC_UF894,1000_QL80_.jpg" },
     { titulo: "Matalos Suavemente", categoria: "brad-pitt", subtipo: "2010", tipo: "Película", poster: "https://cdng.europosters.eu/pod_public/750/325160.jpg" },
     { titulo: "Guerra Mundial Z", categoria: "brad-pitt", subtipo: "2010", tipo: "Película", poster: "https://image.tmdb.org/t/p/original/1SWBSYJsnyhdNRfLI1T6RsCxAQ4.jpg" },
     { titulo: "12 Años de Esclavitud", categoria: "brad-pitt", subtipo: "2010", tipo: "Película", poster: "https://image.tmdb.org/t/p/original/aoDss4auoSgShf665dYCFGv7Ao0.jpg" },
@@ -2061,6 +2061,7 @@ const listaMedia = [
     { titulo: "Tenet", categoria: "robert-pattinson", subtipo: "2020", tipo: "Película", fichaTecnicaId: "tenet-2020", poster: "https://www.originalfilmart.com/cdn/shop/files/tenet_2020_advance_original_film_art_37f46c8f-cdc8-468e-b8b5-2492200deb1c_5000x.webp?v=1756494471" },
     { titulo: "The Batman", categoria: "robert-pattinson", subtipo: "2020", tipo: "Película", fichaTecnicaId: "the-batman-2022", poster: "https://m.media-amazon.com/images/I/71kUTilIdiL.jpg" },
     { titulo: "The Odyssey", categoria: "robert-pattinson", subtipo: "2020", tipo: "Película", fichaTecnicaId: "the-odyssey-2026", poster: "https://img.asmedia.epimg.net/resizer/v2/AP6RDKAGQVE4DEON7ETUS4UVM4.jpg?auth=5abec700c478bffaa862bc1e153efeb77076781fbd4dc9df918ddb11a11979ea&width=375" },
+    { titulo: "The King", categoria: "robert-pattinson", subtipo: "2010", tipo: "Película", fichaTecnicaId: "the-king-2019", poster: "https://m.media-amazon.com/images/M/MV5BOTFhZTY4YWUtMmJjMy00OTE0LTlmZjctMDg5MTk4N2ZjZWNjXkEyXkFqcGc@.V1_FMjpg_UX1000.jpg" },
     { titulo: "Guinevere Jones", categoria: "chris-hemsworth", subtipo: "2000", tipo: "Serie", fichaTecnicaId: "guinevere-jones-serie", poster: "https://image.tmdb.org/t/p/w500/3LTeNWf76DVJArpKREij5F9Tv05.jpg" },
     { titulo: "Home and Away", categoria: "chris-hemsworth", subtipo: "2000", tipo: "Serie", fichaTecnicaId: "home-and-away-serie", poster: "https://image.tmdb.org/t/p/w500/vn0eKMiG69bhQtxb7qLRo8SSqu5.jpg" },
     { titulo: "Star Trek", categoria: "chris-hemsworth", subtipo: "2000", tipo: "Película", fichaTecnicaId: "star-trek-2009", poster: "https://image.tmdb.org/t/p/w500/ml3Wkid46t2pJCZh6f7dwg873TQ.jpg" },
@@ -2095,7 +2096,7 @@ const listaMedia = [
     { titulo: "Transformers One", categoria: "chris-hemsworth", subtipo: "2020", tipo: "Película", fichaTecnicaId: "transformers-one-2024", poster: "https://image.tmdb.org/t/p/w500/bBY65ft2yCquqcm9Icx5IG3R3Jy.jpg" },
     { titulo: "Crime 101", categoria: "chris-hemsworth", subtipo: "2020", tipo: "Película", fichaTecnicaId: "crime-101-2026", poster: "https://image.tmdb.org/t/p/w500/8L1IKxEfrFHmo2Zg0qjL9yAMnbP.jpg" },
     { titulo: "Daredevil", categoria: "colin-farrell", subtipo: "2000", tipo: "Película", fichaTecnicaId: "daredevil-2003", poster: "https://image.tmdb.org/t/p/original/hCZbLrjHnrvWoZXqvD9JpTZYtWd.jpg" },
-    { titulo: "Minority Report", categoria: "colin-farrell", subtipo: "2000", tipo: "Película", poster: "https://image.tmdb.org/t/p/original/qtgFcnwh9dAFLocsDk2ySDVS8UF.jpg" },
+    { titulo: "Minority Report", categoria: "colin-farrell", subtipo: "2000", tipo: "Película", fichaTecnicaId: "minority-report-2002", poster: "https://image.tmdb.org/t/p/original/qtgFcnwh9dAFLocsDk2ySDVS8UF.jpg" },
     { titulo: "The New World", categoria: "colin-farrell", subtipo: "2000", tipo: "Película", fichaTecnicaId: "the-new-world-2005", poster: "https://image.tmdb.org/t/p/original/79d2Qvt9rk4Xvih6FlslrDaEDSB.jpg" },
     { titulo: "Winter's Tale", categoria: "colin-farrell", subtipo: "2010", tipo: "Película", fichaTecnicaId: "winters-tale-2014", poster: "https://image.tmdb.org/t/p/w500/dwDAUpidqVEql6w1o51VIPlMtbG.jpg" },
     { titulo: "The Lobster", categoria: "colin-farrell", subtipo: "2010", tipo: "Película", fichaTecnicaId: "the-lobster-2015", poster: "https://image.tmdb.org/t/p/w500/7Y9ILV1unpW9mLpGcqyGQU72LUy.jpg" },
@@ -2103,10 +2104,13 @@ const listaMedia = [
     { titulo: "The Beguiled", categoria: "colin-farrell", subtipo: "2010", tipo: "Película", fichaTecnicaId: "the-beguiled-2017", poster: "https://image.tmdb.org/t/p/w500/x4R9jyiZhJzevASus5n6WyHQTdR.jpg" },
     { titulo: "The Batman", categoria: "colin-farrell", subtipo: "2020", tipo: "Película", fichaTecnicaId: "the-batman-2022", poster: "https://m.media-amazon.com/images/I/71kUTilIdiL.jpg" },
     { titulo: "After Yang", categoria: "colin-farrell", subtipo: "2020", tipo: "Película", fichaTecnicaId: "after-yang-2022", poster: "https://image.tmdb.org/t/p/w500/3dVGTNLLPAx99XZvnFiucPX9cl4.jpg" },
-    { titulo: "The Banshees of Inisherin", categoria: "colin-farrell", subtipo: "2020", tipo: "Película", poster: "https://m.media-amazon.com/images/M/MV5BOTkzMWI4OTEtMTk0MS00MTUxLWI4NTYtYmRiNWM4Zjc1MGRhXkEyXkFqcGc@._V1_FMjpg_UX1000_.jpg" },
+    { titulo: "The Banshees of Inisherin", categoria: "colin-farrell", subtipo: "2020", tipo: "Película", fichaTecnicaId: "the-banshees-of-inisherin-2022", poster: "https://m.media-amazon.com/images/M/MV5BOTkzMWI4OTEtMTk0MS00MTUxLWI4NTYtYmRiNWM4Zjc1MGRhXkEyXkFqcGc@._V1_FMjpg_UX1000_.jpg" },
     { titulo: "Sugar", categoria: "colin-farrell", subtipo: "2020", tipo: "Serie", fichaTecnicaId: "sugar-serie", poster: "https://image.tmdb.org/t/p/w500/dNrk52Rt13MxwahLneTZJezM6qD.jpg" },
     { titulo: "The Penguin", categoria: "colin-farrell", subtipo: "2020", tipo: "Serie", fichaTecnicaId: "the-penguin-2024", poster: "https://m.media-amazon.com/images/I/81UqKIm2YhL.jpg" },
-    { titulo: "A Big Bold Beautiful Journey", categoria: "colin-farrell", subtipo: "2020", tipo: "Película", poster: "https://m.media-amazon.com/images/M/MV5BMzMwZWJiYjEtM2RkMi00ZDhjLTk4ZmMtZDQ2NDY2YTJkOTE5XkEyXkFqcGc@.V1_FMjpg_UX1000.jpg" },
+    { titulo: "A Big Bold Beautiful Journey", categoria: "colin-farrell", subtipo: "2020", tipo: "Película", fichaTecnicaId: "a-big-bold-beautiful-journey-2025", poster: "https://m.media-amazon.com/images/M/MV5BMzMwZWJiYjEtM2RkMi00ZDhjLTk4ZmMtZDQ2NDY2YTJkOTE5XkEyXkFqcGc@.V1_FMjpg_UX1000.jpg" },
+    { titulo: "Ava", categoria: "colin-farrell", subtipo: "2020", tipo: "Película", fichaTecnicaId: "ava-2020", poster: "https://image.tmdb.org/t/p/w500/zhLOFPMtQ3oSGTs3X8mwK4c15JQ.jpg" },
+    { titulo: "Miss Julie", categoria: "colin-farrell", subtipo: "2010", tipo: "Película", fichaTecnicaId: "miss-julie-2014", poster: "https://image.tmdb.org/t/p/w500/11X9DZGT3P7bJhWxfwFdCkWHILS.jpg" },
+    { titulo: "London Boulevard", categoria: "colin-farrell", subtipo: "2010", tipo: "Película", fichaTecnicaId: "london-boulevard-2010", poster: "https://image.tmdb.org/t/p/w500/yCBiAP4CYzElil7eqjHFcNMw4Kr.jpg" },
     { titulo: "Drop Dead Gorgeous", categoria: "amy-adams", subtipo: "1990", tipo: "Película", fichaTecnicaId: "drop-dead-gorgeous-1999", poster: "https://image.tmdb.org/t/p/w500/vbzrmgFQbOlTSSUQjE4JaObHy7R.jpg" },
     { titulo: "Psycho Beach Party", categoria: "amy-adams", subtipo: "2000", tipo: "Película", fichaTecnicaId: "psycho-beach-party-2000", poster: "https://image.tmdb.org/t/p/w500/kBqUuopIxvxZTkDa63BJTppFMCY.jpg" },
     { titulo: "Cruel Intentions 2", categoria: "amy-adams", subtipo: "2000", tipo: "Película", fichaTecnicaId: "cruel-intentions-2-2001", poster: "https://image.tmdb.org/t/p/w500/u6qRlGYOOcVJDJtdiUtDfI2rtdA.jpg" },
@@ -2371,11 +2375,11 @@ const listaMedia = [
     { titulo: "100 Nights of Hero", categoria: "emma-corrin", subtipo: "2020", tipo: "Película", fichaTecnicaId: "100-nights-of-hero-2025", poster: "https://image.tmdb.org/t/p/w500/kpfQAvmsDVe6nv4f0sqIkaHTjLm.jpg" },
     { titulo: "Pride and Prejudice", categoria: "emma-corrin", subtipo: "2020", tipo: "Serie", fichaTecnicaId: "pride-and-prejudice-2026-serie", poster: "https://image.tmdb.org/t/p/w500/bXXPLMqdWikH5KfdgKcClTssgzQ.jpg" },
     { titulo: "Bride Wars", categoria: "chris-pratt", subtipo: "2000", tipo: "Película", fichaTecnicaId: "bride-wars-2009", poster: "https://image.tmdb.org/t/p/w500/py9ZnLM38LvQe9XmbZnvv1hwon.jpg" },
-    { titulo: "Parks and Recreation", categoria: "chris-pratt", subtipo: "2000", tipo: "Serie", poster: "https://image.tmdb.org/t/p/original/6KrY1WOj8UaCtrEAIW9rLh0UtD6.jpg" },
-    { titulo: "Moneyball", categoria: "chris-pratt", subtipo: "2010", tipo: "Película", poster: "https://m.media-amazon.com/images/I/61Ify4mS7IL._AC_UF894,1000_QL80_.jpg" },
+    { titulo: "Parks and Recreation", categoria: "chris-pratt", subtipo: "2000", tipo: "Serie", fichaTecnicaId: "parks-and-recreation-serie", poster: "https://image.tmdb.org/t/p/original/6KrY1WOj8UaCtrEAIW9rLh0UtD6.jpg" },
+    { titulo: "Moneyball", categoria: "chris-pratt", subtipo: "2010", tipo: "Película", fichaTecnicaId: "moneyball-2011", poster: "https://m.media-amazon.com/images/I/61Ify4mS7IL._AC_UF894,1000_QL80_.jpg" },
     { titulo: "Her", categoria: "chris-pratt", subtipo: "2010", tipo: "Película", fichaTecnicaId: "her-2013", poster: "https://image.tmdb.org/t/p/w500/eCOtqtfvn7mxGl6nfmq4b1exJRc.jpg" },
     { titulo: "Guardians of the Galaxy", categoria: "chris-pratt", subtipo: "2010", tipo: "Película", fichaTecnicaId: "guardians-of-the-galaxy-1", poster: "https://collider.com/wp-content/uploads/guardians-of-the-galaxy-teaser-poster.jpg" },
-    { titulo: "Passengers", categoria: "chris-pratt", subtipo: "2010", tipo: "Película", poster: "https://image.tmdb.org/t/p/w500/jK9S6HANSf2no64v1x1HxfcpmcA.jpg" },
+    { titulo: "Passengers", categoria: "chris-pratt", subtipo: "2010", tipo: "Película", fichaTecnicaId: "passengers-2016", poster: "https://image.tmdb.org/t/p/w500/jK9S6HANSf2no64v1x1HxfcpmcA.jpg" },
     { titulo: "Guardians of the Galaxy Vol. 2", categoria: "chris-pratt", subtipo: "2010", tipo: "Película", fichaTecnicaId: "guardians-of-the-galaxy-2", poster: "https://external-preview.redd.it/official-guardians-of-the-galaxy-vol-2-teaser-poster-v0-TjDcWtSjsp7PD12icRxi9UVVWL-38pmlw29-42nNvOI.jpg?auto=webp&s=da143bea206173e3cc2b0d5a4e8f2f84b24a994e" },
     { titulo: "Avengers: Infinity War", categoria: "chris-pratt", subtipo: "2010", tipo: "Película", fichaTecnicaId: "avengers-infinity-war", poster: "https://www.blackfilm.com/read/wp-content/uploads/2017/11/Avengers-Infinity-War-Teaser-Poster.jpg" },
     { titulo: "Avengers: Endgame", categoria: "chris-pratt", subtipo: "2010", tipo: "Película", fichaTecnicaId: "avengers-endgame", poster: "https://cdn.marvel.com/content/2x/MLou2_Teaser_1-Sht_v6_Lg.jpg" },
@@ -2384,6 +2388,8 @@ const listaMedia = [
     { titulo: "Guardians of the Galaxy Vol. 3", categoria: "chris-pratt", subtipo: "2020", tipo: "Película", fichaTecnicaId: "guardians-of-the-galaxy-3", poster: "https://assets-prd.ignimgs.com/2022/12/01/guardians-of-the-galaxy-vol-3-1669932411159.jfif" },
     { titulo: "The Super Mario Bros. Movie", categoria: "chris-pratt", subtipo: "2020", tipo: "Película", fichaTecnicaId: "the-super-mario-bros-movie-2023", poster: "https://image.tmdb.org/t/p/w500/ivujxsfjTxkhaxVKq2ZSTcQl5DY.jpg" },
     { titulo: "The Super Mario Galaxy Movie", categoria: "chris-pratt", subtipo: "2020", tipo: "Película", fichaTecnicaId: "the-super-mario-galaxy-movie-2026", poster: "https://image.tmdb.org/t/p/w500/bIMyyqHs9087tvi5dU7RDgzQeWm.jpg" },
+    { titulo: "Zero Dark Thirty", categoria: "chris-pratt", subtipo: "2010", tipo: "Película", fichaTecnicaId: "zero-dark-thirty-2012", poster: "https://image.tmdb.org/t/p/w500/coeTvXKAYZlrcIfsCfYV5Hw1npu.jpg" },
+    { titulo: "Movie 43", categoria: "chris-pratt", subtipo: "2010", tipo: "Película", fichaTecnicaId: "movie-43-2013", poster: "https://image.tmdb.org/t/p/w500/uYa06GxHsCsELx9vOQ11vsT0Aa6.jpg" },
     { titulo: "Fantastic Four", categoria: "chris-evans", subtipo: "2000", tipo: "Película", fichaTecnicaId: "fantastic-four-2005", poster: "https://m.media-amazon.com/images/I/71nlKnBmb4L.jpg" },
     { titulo: "Fantastic Four: Rise of the Silver Surfer", categoria: "chris-evans", subtipo: "2000", tipo: "Película", fichaTecnicaId: "fantastic-four-silver-surfer-2007", poster: "https://imaginus.ca/cdn/shop/products/A1432F_4e5006fc-9bff-4cc9-8ded-ec5b3c1ff9e4_1604x.jpg?v=1654713321" },
     { titulo: "Captain America: The First Avenger", categoria: "chris-evans", subtipo: "2010", tipo: "Película", fichaTecnicaId: "capitan-america-1", poster: "https://m.media-amazon.com/images/I/81U9EbWexxL.jpg" },
@@ -2394,11 +2400,11 @@ const listaMedia = [
     { titulo: "Spider-Man: Homecoming", categoria: "chris-evans", subtipo: "2010", tipo: "Película", fichaTecnicaId: "spiderman-homecoming", poster: "https://m.media-amazon.com/images/I/A1mjWWH6mFL.jpg" },
     { titulo: "Avengers: Infinity War", categoria: "chris-evans", subtipo: "2010", tipo: "Película", fichaTecnicaId: "avengers-infinity-war", poster: "https://www.blackfilm.com/read/wp-content/uploads/2017/11/Avengers-Infinity-War-Teaser-Poster.jpg" },
     { titulo: "Avengers: Endgame", categoria: "chris-evans", subtipo: "2010", tipo: "Película", fichaTecnicaId: "avengers-endgame", poster: "https://cdn.marvel.com/content/2x/MLou2_Teaser_1-Sht_v6_Lg.jpg" },
-    { titulo: "Lightyear", categoria: "chris-evans", subtipo: "2020", tipo: "Película", poster: "https://lumiere-a.akamaihd.net/v1/images/p_243_ster_lightyear_9209f1b3.jpeg" },
-    { titulo: "The Gray Man", categoria: "chris-evans", subtipo: "2020", tipo: "Película", poster: "https://m.media-amazon.com/images/M/MV5BZmFhZTNlNzctZGQzZi00MTA3LThiNjMtYWQzNjUzMjNjZjA3XkEyXkFqcGc@.V1.jpg" },
+    { titulo: "Lightyear", categoria: "chris-evans", subtipo: "2020", tipo: "Película", fichaTecnicaId: "lightyear-2022", poster: "https://lumiere-a.akamaihd.net/v1/images/p_243_ster_lightyear_9209f1b3.jpeg" },
+    { titulo: "The Gray Man", categoria: "chris-evans", subtipo: "2020", tipo: "Película", fichaTecnicaId: "the-gray-man-2022", poster: "https://m.media-amazon.com/images/M/MV5BZmFhZTNlNzctZGQzZi00MTA3LThiNjMtYWQzNjUzMjNjZjA3XkEyXkFqcGc@.V1.jpg" },
     { titulo: "Deadpool & Wolverine", categoria: "chris-evans", subtipo: "2020", tipo: "Película", fichaTecnicaId: "deadpool-wolverine-2024", poster: "https://m.media-amazon.com/images/I/61AwaBKmGXL.jpg" },
     { titulo: "Honey Don’t!", categoria: "chris-evans", subtipo: "2020", tipo: "Película", fichaTecnicaId: "honey-dont-2025", poster: "https://image.tmdb.org/t/p/w500/fJm3kmd9NLZWypMas7g34oNFgbk.jpg" },
-    { titulo: "Materialists", categoria: "chris-evans", subtipo: "2020", tipo: "Película", poster: "https://images.justwatch.com/poster/329711270/s718/materialists.jpg" },
+    { titulo: "Materialists", categoria: "chris-evans", subtipo: "2020", tipo: "Película", fichaTecnicaId: "materialists-2025", poster: "https://images.justwatch.com/poster/329711270/s718/materialists.jpg" },
     { titulo: "Sacrifice", categoria: "chris-evans", subtipo: "2020", tipo: "Película", fichaTecnicaId: "sacrifice-2026", poster: "https://image.tmdb.org/t/p/w500/aq09lGYP1rK0tzse4dJRvYK87od.jpg" },
     { titulo: "The War with Grandpa", categoria: "robert-de-niro", subtipo: "2020", tipo: "Película", fichaTecnicaId: "the-war-with-grandpa-2020", poster: "https://image.tmdb.org/t/p/w500/bf0iXmSvZdJitc3kCJQpba26RoO.jpg" },
     { titulo: "The Comeback Trail", categoria: "robert-de-niro", subtipo: "2020", tipo: "Película", fichaTecnicaId: "the-comeback-trail-2021", poster: "https://image.tmdb.org/t/p/w500/gxsvZDA79tUGgSu1GsuRzkmaubZ.jpg" },
@@ -2764,7 +2770,7 @@ const listaMedia = [
     { titulo: "Bucking Fastard", categoria: "orlando-bloom", subtipo: "2020", tipo: "Película", fichaTecnicaId: "bucking-fastard-2026", poster: "https://image.tmdb.org/t/p/w500/6NVZPz2tkFkIYYX1Ji26vesxhR5.jpg" },
     { titulo: "School Ties", categoria: "brendan-fraser", subtipo: "1990", tipo: "Película", fichaTecnicaId: "school-ties-1992", poster: "https://image.tmdb.org/t/p/w500/A0JFDj7boz192meixPkaFV07JTY.jpg" },
     { titulo: "Extraordinary Measures", categoria: "brendan-fraser", subtipo: "2010", tipo: "Película", fichaTecnicaId: "extraordinary-measures-2010", poster: "https://image.tmdb.org/t/p/w500/3KoxLZ2yeGSIHgQdE0PUU8Z6J7w.jpg" },
-    { titulo: "The Whale", categoria: "brendan-fraser", subtipo: "2020", tipo: "Película", poster: "https://image.tmdb.org/t/p/original/bPlmqR1cgK8bYIo8aAVw69KkzxX.jpg" },
+    { titulo: "The Whale", categoria: "brendan-fraser", subtipo: "2020", tipo: "Película", fichaTecnicaId: "the-whale-2022", poster: "https://image.tmdb.org/t/p/original/bPlmqR1cgK8bYIo8aAVw69KkzxX.jpg" },
     { titulo: "Killers of the Flower Moon", categoria: "brendan-fraser", subtipo: "2020", tipo: "Película", fichaTecnicaId: "killers-of-the-flower-moon-2023", poster: "https://image.tmdb.org/t/p/original/vhkmvm2tm4HBec28JET6nBU7b7x.jpg" },
     { titulo: "Innocent Lies", categoria: "keira-knightley", subtipo: "1990", tipo: "Película", fichaTecnicaId: "innocent-lies-1995", poster: "https://image.tmdb.org/t/p/w500/3zCmSYYlf4uPqaYIn1JR9UnNA74.jpg" },
     { titulo: "A Village Affair", categoria: "keira-knightley", subtipo: "1990", tipo: "Película", fichaTecnicaId: "a-village-affair-1995", poster: "https://image.tmdb.org/t/p/w500/xJLt850kWTpdbDxURSLO69ARTYt.jpg" },
@@ -2986,7 +2992,7 @@ const listaMedia = [
     { titulo: "Babylon", categoria: "margot-robbie", subtipo: "2020", tipo: "Película", poster: "https://m.media-amazon.com/images/I/61hxWeyTYcL.AC_UF894,1000_QL80.jpg" },
     { titulo: "Asteroid City", categoria: "margot-robbie", subtipo: "2020", tipo: "Película", poster: "https://m.media-amazon.com/images/I/61fyOxnYzHL.AC_UF894,1000_QL80.jpg" },
     { titulo: "Barbie", categoria: "margot-robbie", subtipo: "2020", tipo: "Película", poster: "https://image.tmdb.org/t/p/original/dekMkQf0kqAmztUca9lX5e5Pjbp.jpg" },
-    { titulo: "A Big Bold Beautiful Journey", categoria: "margot-robbie", subtipo: "2020", tipo: "Película", poster: "https://m.media-amazon.com/images/M/MV5BMzMwZWJiYjEtM2RkMi00ZDhjLTk4ZmMtZDQ2NDY2YTJkOTE5XkEyXkFqcGc@.V1_FMjpg_UX1000.jpg" },
+    { titulo: "A Big Bold Beautiful Journey", categoria: "margot-robbie", subtipo: "2020", tipo: "Película", fichaTecnicaId: "a-big-bold-beautiful-journey-2025", poster: "https://m.media-amazon.com/images/M/MV5BMzMwZWJiYjEtM2RkMi00ZDhjLTk4ZmMtZDQ2NDY2YTJkOTE5XkEyXkFqcGc@.V1_FMjpg_UX1000.jpg" },
     { titulo: "Wuthering Heights", categoria: "margot-robbie", subtipo: "2020", tipo: "Película", poster: "https://www.ecartelera.com/images/img/243200/243212_m.webp" },
 
     // --- ANDREW GARFIELD (con filtros por década) ---
@@ -18859,6 +18865,66 @@ if (btnVolverFichaHawkeyeSerie) {
     }
 });
 
+["the-banshees-of-inisherin-2022", "a-big-bold-beautiful-journey-2025", "minority-report-2002"].forEach(id => {
+    const btn = document.getElementById('btn-volver-ficha-' + id);
+    if (btn) {
+        btn.addEventListener('click', () => {
+            const seccionFicha = document.getElementById('seccion-ficha-' + id);
+            const idOrigen = seccionFicha ? seccionFicha.dataset.origen : '';
+            const seccionOrigen = idOrigen ? document.getElementById(idOrigen) : null;
+            cambiarSeccion(seccionOrigen || document.getElementById('seccion-colin-farrell'));
+        });
+    }
+});
+
+["parks-and-recreation-serie", "moneyball-2011", "passengers-2016"].forEach(id => {
+    const btn = document.getElementById('btn-volver-ficha-' + id);
+    if (btn) {
+        btn.addEventListener('click', () => {
+            const seccionFicha = document.getElementById('seccion-ficha-' + id);
+            const idOrigen = seccionFicha ? seccionFicha.dataset.origen : '';
+            const seccionOrigen = idOrigen ? document.getElementById(idOrigen) : null;
+            cambiarSeccion(seccionOrigen || document.getElementById('seccion-chris-pratt'));
+        });
+    }
+});
+
+["the-whale-2022"].forEach(id => {
+    const btn = document.getElementById('btn-volver-ficha-' + id);
+    if (btn) {
+        btn.addEventListener('click', () => {
+            const seccionFicha = document.getElementById('seccion-ficha-' + id);
+            const idOrigen = seccionFicha ? seccionFicha.dataset.origen : '';
+            const seccionOrigen = idOrigen ? document.getElementById(idOrigen) : null;
+            cambiarSeccion(seccionOrigen || document.getElementById('seccion-brendan-fraser'));
+        });
+    }
+});
+
+["lightyear-2022", "the-gray-man-2022", "materialists-2025"].forEach(id => {
+    const btn = document.getElementById('btn-volver-ficha-' + id);
+    if (btn) {
+        btn.addEventListener('click', () => {
+            const seccionFicha = document.getElementById('seccion-ficha-' + id);
+            const idOrigen = seccionFicha ? seccionFicha.dataset.origen : '';
+            const seccionOrigen = idOrigen ? document.getElementById(idOrigen) : null;
+            cambiarSeccion(seccionOrigen || document.getElementById('seccion-chris-evans'));
+        });
+    }
+});
+
+["the-king-2019"].forEach(id => {
+    const btn = document.getElementById('btn-volver-ficha-' + id);
+    if (btn) {
+        btn.addEventListener('click', () => {
+            const seccionFicha = document.getElementById('seccion-ficha-' + id);
+            const idOrigen = seccionFicha ? seccionFicha.dataset.origen : '';
+            const seccionOrigen = idOrigen ? document.getElementById(idOrigen) : null;
+            cambiarSeccion(seccionOrigen || document.getElementById('seccion-robert-pattinson'));
+        });
+    }
+});
+
 ["sugar-serie", "after-yang-2022", "winters-tale-2014", "the-beguiled-2017"].forEach(id => {
     const btn = document.getElementById('btn-volver-ficha-' + id);
     if (btn) {
@@ -19149,6 +19215,17 @@ const btnVolverFichaLegoJurassicWorld = document.getElementById('btn-volver-fich
 // nueva, mientras el juego ya esté agregado a alguna colección.
 // ==========================================
 const FICHAS_TECNICAS_TITULOS = {
+    "the-banshees-of-inisherin-2022": "The Banshees of Inisherin",
+    "a-big-bold-beautiful-journey-2025": "A Big Bold Beautiful Journey",
+    "minority-report-2002": "Minority Report",
+    "parks-and-recreation-serie": "Parks and Recreation",
+    "moneyball-2011": "Moneyball",
+    "passengers-2016": "Passengers",
+    "the-whale-2022": "The Whale",
+    "lightyear-2022": "Lightyear",
+    "the-gray-man-2022": "The Gray Man",
+    "materialists-2025": "Materialists",
+    "the-king-2019": "The King",
     "illtown-1996": "Illtown",
     "all-about-the-benjamins-2002": "All About the Benjamins",
     "lenny-the-wonder-dog-2005": "Lenny the Wonder Dog",
@@ -20672,6 +20749,127 @@ function inyectarReparto(seccionFichaId, elenco, director) {
 }
 
 const REPARTO_PELICULAS = {
+    "the-banshees-of-inisherin-2022": {
+        director: "Martin McDonagh",
+        elenco: [
+            { actor: "Colin Farrell", personaje: "Pádraic Súilleabháin" },
+            { actor: "Brendan Gleeson", personaje: "Colm Doherty" },
+            { actor: "Kerry Condon", personaje: "Siobhán Súilleabháin" },
+            { actor: "Barry Keoghan", personaje: "Dominic Kearney" },
+            { actor: "Gary Lydon", personaje: "Peadar Kearney" },
+            { actor: "Pat Shortt", personaje: "Jonjo Devine" }
+        ]
+    },
+    "a-big-bold-beautiful-journey-2025": {
+        director: "Kogonada",
+        elenco: [
+            { actor: "Colin Farrell", personaje: "David" },
+            { actor: "Margot Robbie", personaje: "Sarah" },
+            { actor: "Kevin Kline", personaje: "El mecánico" },
+            { actor: "Phoebe Waller-Bridge", personaje: "La cajera" },
+            { actor: "Lily Rabe", personaje: "Madre de Sarah" },
+            { actor: "Hamish Linklater", personaje: "Padre de David" }
+        ]
+    },
+    "minority-report-2002": {
+        director: "Steven Spielberg",
+        elenco: [
+            { actor: "Tom Cruise", personaje: "John Anderton" },
+            { actor: "Colin Farrell", personaje: "Danny Witwer" },
+            { actor: "Samantha Morton", personaje: "Agatha Lively" },
+            { actor: "Max von Sydow", personaje: "Lamar Burgess" },
+            { actor: "Neal McDonough", personaje: "Fletcher" },
+            { actor: "Lois Smith", personaje: "Dra. Iris Hineman" }
+        ]
+    },
+    "parks-and-recreation-serie": {
+        director: "Greg Daniels y Michael Schur (creadores)",
+        elenco: [
+            { actor: "Amy Poehler", personaje: "Leslie Knope" },
+            { actor: "Rashida Jones", personaje: "Ann Perkins" },
+            { actor: "Aziz Ansari", personaje: "Tom Haverford" },
+            { actor: "Nick Offerman", personaje: "Ron Swanson" },
+            { actor: "Aubrey Plaza", personaje: "April Ludgate" },
+            { actor: "Chris Pratt", personaje: "Andy Dwyer" },
+            { actor: "Adam Scott", personaje: "Ben Wyatt" }
+        ]
+    },
+    "moneyball-2011": {
+        director: "Bennett Miller",
+        elenco: [
+            { actor: "Brad Pitt", personaje: "Billy Beane" },
+            { actor: "Jonah Hill", personaje: "Peter Brand" },
+            { actor: "Philip Seymour Hoffman", personaje: "Art Howe" },
+            { actor: "Robin Wright", personaje: "Sharon" },
+            { actor: "Chris Pratt", personaje: "Scott Hatteberg" },
+            { actor: "Stephen Bishop", personaje: "David Justice" }
+        ]
+    },
+    "passengers-2016": {
+        director: "Morten Tyldum",
+        elenco: [
+            { actor: "Jennifer Lawrence", personaje: "Aurora Lane" },
+            { actor: "Chris Pratt", personaje: "Jim Preston" },
+            { actor: "Michael Sheen", personaje: "Arthur" },
+            { actor: "Laurence Fishburne", personaje: "Gus Mancuso" },
+            { actor: "Andy Garcia", personaje: "Capitán Norris" }
+        ]
+    },
+    "the-whale-2022": {
+        director: "Darren Aronofsky",
+        elenco: [
+            { actor: "Brendan Fraser", personaje: "Charlie" },
+            { actor: "Sadie Sink", personaje: "Ellie" },
+            { actor: "Hong Chau", personaje: "Liz" },
+            { actor: "Ty Simpkins", personaje: "Thomas" },
+            { actor: "Samantha Morton", personaje: "Mary" }
+        ]
+    },
+    "lightyear-2022": {
+        director: "Angus MacLane",
+        elenco: [
+            { actor: "Chris Evans", personaje: "Buzz Lightyear (voz)" },
+            { actor: "Keke Palmer", personaje: "Izzy Hawthorne (voz)" },
+            { actor: "Peter Sohn", personaje: "Sox (voz)" },
+            { actor: "Taika Waititi", personaje: "Mo Morrison (voz)" },
+            { actor: "Dale Soules", personaje: "Darby Steel (voz)" },
+            { actor: "Uzo Aduba", personaje: "Alisha Hawthorne (voz)" },
+            { actor: "James Brolin", personaje: "Zurg (voz)" }
+        ]
+    },
+    "the-gray-man-2022": {
+        director: "Anthony Russo y Joe Russo",
+        elenco: [
+            { actor: "Ryan Gosling", personaje: "Sierra Six" },
+            { actor: "Chris Evans", personaje: "Lloyd Hansen" },
+            { actor: "Ana de Armas", personaje: "Dani Miranda" },
+            { actor: "Billy Bob Thornton", personaje: "Donald Fitzroy" },
+            { actor: "Jessica Henwick", personaje: "Suzanne Brewer" },
+            { actor: "Regé-Jean Page", personaje: "Denny Carmichael" }
+        ]
+    },
+    "materialists-2025": {
+        director: "Celine Song",
+        elenco: [
+            { actor: "Dakota Johnson", personaje: "Lucy Mason" },
+            { actor: "Chris Evans", personaje: "John Pitts" },
+            { actor: "Pedro Pascal", personaje: "Harry Castillo" },
+            { actor: "Zoë Winters", personaje: "Sophie" },
+            { actor: "Marin Ireland", personaje: "Violet" },
+            { actor: "Louisa Jacobson", personaje: "Charlotte" }
+        ]
+    },
+    "the-king-2019": {
+        director: "David Michôd",
+        elenco: [
+            { actor: "Timothée Chalamet", personaje: "Enrique V" },
+            { actor: "Joel Edgerton", personaje: "Sir John Falstaff" },
+            { actor: "Sean Harris", personaje: "William Gascoigne" },
+            { actor: "Lily-Rose Depp", personaje: "Catalina de Valois" },
+            { actor: "Robert Pattinson", personaje: "Delfín Luis" },
+            { actor: "Ben Mendelsohn", personaje: "Enrique IV" }
+        ]
+    },
     "illtown-1996": {
         director: "Nick Gomez",
         elenco: [
