@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no">
+<title>La Gran Huida</title>
+<style>
+  * { box-sizing: border-box; }
+  html, body { margin: 0; height: 100%; overflow: hidden; background: #87b8e8; font-family: system-ui, -apple-system, "Segoe UI", sans-serif; touch-action: none; user-select: none; -webkit-user-select: none; }
+  canvas { display: block; }
+  #hud { position: fixed; top: 12px; left: 12px; right: 12px; display: flex; justify-content: space-between; pointer-events: none; color: #fff; font-weight: 800; text-shadow: 0 2px 4px rgba(0,0,0,.5); font-size: 20px; }
+  #chase { position: fixed; top: 48px; left: 50%; transform: translateX(-50%); width: min(260px, 60vw); height: 10px; background: rgba(0,0,0,.35); border-radius: 6px; overflow: hidden; pointer-events: none; }
+  #chaseFill { height: 100%; width: 0; background: linear-gradient(90deg, #ffd23f, #e63946); transition: width .15s; }
+  #chaseLabel { position: fixed; top: 62px; left: 50%; transform: translateX(-50%); color: #fff; font-size: 12px; font-weight: 700; text-shadow: 0 1px 3px rgba(0,0,0,.6); pointer-events: none; }
+  .bubble { position: fixed; max-width: min(320px, 70vw); padding: 10px 14px; border-radius: 14px; font-size: 16px; font-weight: 700; line-height: 1.25; pointer-events: none; opacity: 0; transition: opacity .2s, transform .2s; transform: translateY(8px); box-shadow: 0 4px 12px rgba(0,0,0,.25); }
+  .bubble.show { opacity: 1; transform: translateY(0); }
+  #bubbleRunner { left: 50%; bottom: 42%; background: #fff; color: #1d3557; }
+  #bubbleAgent { right: 4%; bottom: 18%; background: #1d3557; color: #fff; }
+  .bubble small { display: block; font-size: 11px; opacity: .6; text-transform: uppercase; letter-spacing: .05em; }
+  .screen { position: fixed; inset: 0; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 14px; background: rgba(20, 30, 50, .78); color: #fff; text-align: center; padding: 24px; }
+  .screen h1 { margin: 0; font-size: clamp(32px, 8vw, 56px); letter-spacing: .02em; }
+  .screen p { margin: 0; max-width: 460px; opacity: .9; }
+  .screen button { font: inherit; font-weight: 800; font-size: 20px; padding: 14px 36px; border: 0; border-radius: 999px; background: #ffd23f; color: #1d3557; cursor: pointer; }
+  .keys { font-size: 14px; opacity: .75; }
+  .hidden { display: none !important; }
+  #back { position: fixed; bottom: 10px; left: 12px; color: #fff; font-size: 13px; opacity: .7; }
+</style>
+<script type="importmap">
+{ "imports": { "three": "https://cdn.jsdelivr.net/npm/three@0.160.0/build/three.module.js" } }
+</script>
+</head>
+<body>
+<div id="hud"><span id="score">0 m</span><span id="tacos">🌮 0</span></div>
+<div id="chase"><div id="chaseFill"></div></div>
+<div id="chaseLabel">Distancia con el agente</div>
+<div id="bubbleRunner" class="bubble"><small>Chuy</small><span></span></div>
+<div id="bubbleAgent" class="bubble"><small>Agente Johnson</small><span></span></div>
+
+<div id="start" class="screen">
+  <h1>La Gran Huida</h1>
+  <p>Chuy sale de trabajar y el agente Johnson anda con ganas de cumplir su cuota. Corre, esquiva y junta tacos.</p>
+  <button id="playBtn">Correr</button>
+  <p class="keys">← → cambiar carril · ↑ saltar · ↓ deslizarse<br>En el celular: desliza el dedo</p>
+</div>
+
+<div id="over" class="screen hidden">
+  <h1>¡Te agarraron!</h1>
+  <p id="overText"></p>
+  <button id="againBtn">Otra vez</button>
+</div>
+
+<a id="back" href="../">← Volver al sitio</a>
+<script type="module" src="game.js"></script>
+</body>
+</html>
