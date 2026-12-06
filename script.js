@@ -2431,6 +2431,18 @@ const listaMedia = [
     { titulo: "The Childhood of a Leader", categoria: "robert-pattinson", subtipo: "2010", tipo: "Película", fichaTecnicaId: "the-childhood-of-a-leader-2015", poster: "https://image.tmdb.org/t/p/w500/xf1MGzVzEpoWrE5ztcBf7Mhu0Sz.jpg" },
     { titulo: "Life", categoria: "robert-pattinson", subtipo: "2010", tipo: "Película", fichaTecnicaId: "life-2015", poster: "https://image.tmdb.org/t/p/w500/aT6joQI1aOHDFvQst7gFJkIhN6N.jpg" },
     { titulo: "Queen of the Desert", categoria: "robert-pattinson", subtipo: "2010", tipo: "Película", fichaTecnicaId: "queen-of-the-desert-2015", poster: "https://image.tmdb.org/t/p/w500/tnav7efMoc9LwNMd96Ayymk3jYd.jpg" },
+    { titulo: "The Rover", categoria: "robert-pattinson", subtipo: "2010", tipo: "Película", fichaTecnicaId: "the-rover-2014", poster: "https://image.tmdb.org/t/p/w500/734OOkr69mt8lyPk8iw3TwgQ90R.jpg" },
+    { titulo: "Maps to the Stars", categoria: "robert-pattinson", subtipo: "2010", tipo: "Película", fichaTecnicaId: "maps-to-the-stars-2014", poster: "https://image.tmdb.org/t/p/w500/aoMNfiaMmT7o7wY8oXWCLErZtah.jpg" },
+    { titulo: "Cosmopolis", categoria: "robert-pattinson", subtipo: "2010", tipo: "Película", fichaTecnicaId: "cosmopolis-2012", poster: "https://image.tmdb.org/t/p/w500/kXoaAmh0kkcAqW0ikafWEvqVezJ.jpg" },
+    { titulo: "Bel Ami", categoria: "robert-pattinson", subtipo: "2010", tipo: "Película", fichaTecnicaId: "bel-ami-2012", poster: "https://image.tmdb.org/t/p/w500/59bgVtpX6MPy2d5zberJiRNkDDx.jpg" },
+    { titulo: "Water for Elephants", categoria: "robert-pattinson", subtipo: "2010", tipo: "Película", fichaTecnicaId: "water-for-elephants-2011", poster: "https://image.tmdb.org/t/p/w500/8T7Hvb9trKvCAmbSI8cEIU0Sl2T.jpg" },
+    { titulo: "Remember Me", categoria: "robert-pattinson", subtipo: "2010", tipo: "Película", fichaTecnicaId: "remember-me-2010", poster: "https://image.tmdb.org/t/p/w500/j7umuMiLCHvWT7wYhFKJOTFSokF.jpg" },
+    { titulo: "Twilight", categoria: "robert-pattinson", subtipo: "2000", tipo: "Película", fichaTecnicaId: "twilight-2008", poster: "https://image.tmdb.org/t/p/w500/3Gkb6jm6962ADUPaCBqzz9CTbn9.jpg" },
+    { titulo: "Little Ashes", categoria: "robert-pattinson", subtipo: "2000", tipo: "Película", fichaTecnicaId: "little-ashes-2008", poster: "https://image.tmdb.org/t/p/w500/kXl85gEU0Cs4MrSBbcyZkJQgdGT.jpg" },
+    { titulo: "How to Be", categoria: "robert-pattinson", subtipo: "2000", tipo: "Película", fichaTecnicaId: "how-to-be-2008", poster: "https://image.tmdb.org/t/p/w500/rHjC31upOGARPBQvvo7ke04AZEy.jpg" },
+    { titulo: "The Twilight Saga: New Moon", categoria: "robert-pattinson", subtipo: "2000", tipo: "Película", fichaTecnicaId: "twilight-new-moon-2009", poster: "https://image.tmdb.org/t/p/w500/k2qTooPlHffgNABNWxeJdGMglPK.jpg" },
+    { titulo: "The Twilight Saga: Eclipse", categoria: "robert-pattinson", subtipo: "2010", tipo: "Película", fichaTecnicaId: "twilight-eclipse-2010", poster: "https://image.tmdb.org/t/p/w500/dK4Gi1UdMiHzHc7r7CZQG4IQ9Sr.jpg" },
+    { titulo: "The Twilight Saga: Breaking Dawn - Part 1", categoria: "robert-pattinson", subtipo: "2010", tipo: "Película", fichaTecnicaId: "twilight-breaking-dawn-part-1-2011", poster: "https://image.tmdb.org/t/p/w500/qs8LsHKYlVRmJbFUiSUhhRAygwj.jpg" },
     { titulo: "Pennyworth", categoria: "emma-corrin", subtipo: "2010", tipo: "Serie", fichaTecnicaId: "pennyworth", poster: "https://image.tmdb.org/t/p/w500/sF14a0UUhdLmDMv5vQ3QudoM31w.jpg" },
     { titulo: "Misbehaviour", categoria: "emma-corrin", subtipo: "2020", tipo: "Película", fichaTecnicaId: "misbehaviour-2020", poster: "https://image.tmdb.org/t/p/w500/1whMBmSZgT6lQTuUooB9fAgOvR9.jpg" },
     { titulo: "The Crown", categoria: "emma-corrin", subtipo: "2020", tipo: "Serie", fichaTecnicaId: "the-crown-serie", poster: "https://image.tmdb.org/t/p/w500/7IbBxgYjpOp0i6BT1GRhrQ5EHBt.jpg" },
@@ -19018,7 +19030,7 @@ if (btnVolverFichaHawkeyeSerie) {
     }
 });
 
-["the-king-2019", "primetime-2026", "die-my-love-2025", "mickey-17-2025", "the-lighthouse-2019", "waiting-for-the-barbarians-2019", "high-life-2018", "damsel-2018", "good-time-2017", "the-childhood-of-a-leader-2015", "life-2015", "queen-of-the-desert-2015"].forEach(id => {
+["the-king-2019", "primetime-2026", "die-my-love-2025", "mickey-17-2025", "the-lighthouse-2019", "waiting-for-the-barbarians-2019", "high-life-2018", "damsel-2018", "good-time-2017", "the-childhood-of-a-leader-2015", "life-2015", "queen-of-the-desert-2015", "the-rover-2014", "maps-to-the-stars-2014", "cosmopolis-2012", "bel-ami-2012", "water-for-elephants-2011", "remember-me-2010", "twilight-2008", "little-ashes-2008", "how-to-be-2008", "twilight-new-moon-2009", "twilight-eclipse-2010", "twilight-breaking-dawn-part-1-2011"].forEach(id => {
     const btn = document.getElementById('btn-volver-ficha-' + id);
     if (btn) {
         btn.addEventListener('click', () => {
@@ -19390,6 +19402,18 @@ const FICHAS_TECNICAS_TITULOS = {
     "the-childhood-of-a-leader-2015": "The Childhood of a Leader",
     "life-2015": "Life",
     "queen-of-the-desert-2015": "Queen of the Desert",
+    "the-rover-2014": "The Rover",
+    "maps-to-the-stars-2014": "Maps to the Stars",
+    "cosmopolis-2012": "Cosmopolis",
+    "bel-ami-2012": "Bel Ami",
+    "water-for-elephants-2011": "Water for Elephants",
+    "remember-me-2010": "Remember Me",
+    "twilight-2008": "Twilight",
+    "little-ashes-2008": "Little Ashes",
+    "how-to-be-2008": "How to Be",
+    "twilight-new-moon-2009": "The Twilight Saga: New Moon",
+    "twilight-eclipse-2010": "The Twilight Saga: Eclipse",
+    "twilight-breaking-dawn-part-1-2011": "The Twilight Saga: Breaking Dawn - Part 1",
     "parks-and-recreation-serie": "Parks and Recreation",
     "moneyball-2011": "Moneyball",
     "passengers-2016": "Passengers",
@@ -21615,6 +21639,112 @@ const REPARTO_PELICULAS = {
             { actor: "James Franco", personaje: "Henry Cadogan" },
             { actor: "Robert Pattinson", personaje: "T. E. Lawrence" },
             { actor: "Damian Lewis", personaje: "Richard Wylie" }
+        ]
+    },
+    "the-rover-2014": {
+        director: "David Michôd",
+        elenco: [
+            { actor: "Guy Pearce", personaje: "Eric" },
+            { actor: "Robert Pattinson", personaje: "Rey" },
+            { actor: "Scoot McNairy", personaje: "Henry" }
+        ]
+    },
+    "maps-to-the-stars-2014": {
+        director: "David Cronenberg",
+        elenco: [
+            { actor: "Julianne Moore", personaje: "Havana Segrand" },
+            { actor: "Mia Wasikowska", personaje: "Agatha Weiss" },
+            { actor: "Robert Pattinson", personaje: "Jerome Fontana" },
+            { actor: "John Cusack", personaje: "Dr. Stafford Weiss" }
+        ]
+    },
+    "cosmopolis-2012": {
+        director: "David Cronenberg",
+        elenco: [
+            { actor: "Robert Pattinson", personaje: "Eric Packer" },
+            { actor: "Juliette Binoche", personaje: "Didi Fancher" },
+            { actor: "Sarah Gadon", personaje: "Elise Shifrin" },
+            { actor: "Mathieu Amalric", personaje: "André Petrescu" },
+            { actor: "Samantha Morton", personaje: "Vija Kinsky" }
+        ]
+    },
+    "bel-ami-2012": {
+        director: "Declan Donnellan y Nick Ormerod",
+        elenco: [
+            { actor: "Robert Pattinson", personaje: "Georges Duroy" },
+            { actor: "Uma Thurman", personaje: "Madeleine Forestier" },
+            { actor: "Christina Ricci", personaje: "Clotilde de Marelle" }
+        ]
+    },
+    "water-for-elephants-2011": {
+        director: "Francis Lawrence",
+        elenco: [
+            { actor: "Robert Pattinson", personaje: "Jacob Jankowski" },
+            { actor: "Reese Witherspoon", personaje: "Marlena Rosenbluth" },
+            { actor: "Christoph Waltz", personaje: "August Rosenbluth" },
+            { actor: "Hal Holbrook", personaje: "Old Jacob" }
+        ]
+    },
+    "remember-me-2010": {
+        director: "Allen Coulter",
+        elenco: [
+            { actor: "Robert Pattinson", personaje: "Tyler Hawkins" },
+            { actor: "Emilie de Ravin", personaje: "Ally Craig" },
+            { actor: "Pierce Brosnan", personaje: "Charles Hawkins" },
+            { actor: "Lena Olin", personaje: "Diane Hirsch" },
+            { actor: "Chris Cooper", personaje: "Neil Craig" }
+        ]
+    },
+    "twilight-2008": {
+        director: "Catherine Hardwicke",
+        elenco: [
+            { actor: "Kristen Stewart", personaje: "Bella Swan" },
+            { actor: "Robert Pattinson", personaje: "Edward Cullen" },
+            { actor: "Billy Burke", personaje: "Charlie Swan" },
+            { actor: "Peter Facinelli", personaje: "Dr. Carlisle Cullen" }
+        ]
+    },
+    "little-ashes-2008": {
+        director: "Paul Morrison",
+        elenco: [
+            { actor: "Javier Beltrán", personaje: "Federico García Lorca" },
+            { actor: "Robert Pattinson", personaje: "Salvador Dalí" },
+            { actor: "Matthew McNulty", personaje: "Luis Buñuel" },
+            { actor: "Marina Gatell", personaje: "Magdalena" }
+        ]
+    },
+    "how-to-be-2008": {
+        director: "Oliver Irving",
+        elenco: [
+            { actor: "Robert Pattinson", personaje: "Art" },
+            { actor: "Powell Jones", personaje: "Dr. Levi Ellington" },
+            { actor: "Johnny White", personaje: "Ronny" },
+            { actor: "Mike Pearce", personaje: "Nikki" }
+        ]
+    },
+    "twilight-new-moon-2009": {
+        director: "Chris Weitz",
+        elenco: [
+            { actor: "Kristen Stewart", personaje: "Bella Swan" },
+            { actor: "Robert Pattinson", personaje: "Edward Cullen" },
+            { actor: "Taylor Lautner", personaje: "Jacob Black" }
+        ]
+    },
+    "twilight-eclipse-2010": {
+        director: "David Slade",
+        elenco: [
+            { actor: "Robert Pattinson", personaje: "Edward Cullen" }
+        ]
+    },
+    "twilight-breaking-dawn-part-1-2011": {
+        director: "Bill Condon",
+        elenco: [
+            { actor: "Kristen Stewart", personaje: "Bella Swan" },
+            { actor: "Robert Pattinson", personaje: "Edward Cullen" },
+            { actor: "Taylor Lautner", personaje: "Jacob Black" },
+            { actor: "Billy Burke", personaje: "Charlie Swan" },
+            { actor: "Peter Facinelli", personaje: "Dr. Carlisle Cullen" },
+            { actor: "Michael Sheen", personaje: "Aro" }
         ]
     },
     "the-drama-2026": {
