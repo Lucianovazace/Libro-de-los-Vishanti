@@ -788,11 +788,11 @@ function sendState(t) {
   send({ t: 's', z: me.z, x: me.x, y: me.y, l: me.lane, sl: me.slide, iv: me.invuln, rt: roundTime });
 }
 
-// Latido: si el otro deja de mandar datos unos segundos, se cortó.
+// Latido: si el otro deja de mandar datos 15 segundos, se cortó.
 function heartbeat(now) {
   if (!conn || !conn.open) return;
   if (now - lastPing > 1000) { lastPing = now; send({ t: 'p' }); }
-  if (now - lastRecv > 6000) onDisconnect();
+  if (now - lastRecv > 15000) onDisconnect();
 }
 
 function updateRemote(dt) {
@@ -925,11 +925,12 @@ function loop(now) {
   const dt = Math.min(0.05, (now - last) / 1000);
   last = now;
   update(dt, now / 1000);
-  heartbeat(now);
   renderer.render(scene, camera);
   requestAnimationFrame(loop);
 }
 requestAnimationFrame(loop);
+// Con setInterval (y no en el bucle de dibujo) el latido sigue aunque la pestaña quede en segundo plano.
+setInterval(() => heartbeat(performance.now()), 1000);
 
 // Para pruebas automáticas
 window.__runner = {
