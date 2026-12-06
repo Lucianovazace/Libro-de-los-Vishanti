@@ -1,9 +1,29 @@
 // ============================================================
-// MARTIAN MANHUNTER - RUN COMPLETO EN USA. Se completa por tarea programada (ver formato en flash-data.js).
-// Serie: { vol, nombre, anios, era, rangos:[[desde,hasta,eraOpcional]], numeros:[n], extras:[texto], verificado }
-// Los títulos generados (nombre + numero) son claves del progreso del usuario: NO renombrar una vez publicados.
+// MARTIAN MANHUNTER - RUN COMPLETO EN USA. Usa construirEntradasRun() de flash-data.js.
+// Volúmenes y numeración según Whakoom (dic. 2026). No incluye Absolute Martian Manhunter (otro universo).
 // ============================================================
+// Portadas reales de Whakoom (ediciones USA de DC), extraídas de las páginas de cada edición (06/12/2026).
+// Valor = ruta dentro de https://i1.whakoom.com/large/ (sin .jpg).
+const MARTIAN_MANHUNTER_PORTADAS = {
+    "mm-v1": {"#1":"25/38/7d14100259be4b3889af759401be94f8","#2":"3f/0f/7b8620c5dc124549b19159b34ae26ea7","#3":"00/3a/3b72a0061e0a47c4bc28dc44a4b5fd5a","#4":"3f/31/9ae4f98974574a44be1100906c343840"},
+    "mm-american-secrets": {"#1":"21/1e/9f6036d1d864497ebbe67f78ad0d8b49","#2":"07/29/93d9b466581846dc94ac4ab94e636344","#3":"0d/27/4871f5c113ec418f95ca74a593b297d0"},
+    "mm-v2": {"#0":"18/06/f17e208d1f5c474abbfbc88264c45878","#1":"31/27/8c9f78f702654f3cb08298f2c8cb5d4c","#2":"1d/1a/3097a68c4e764994bc9d4ab95d842128","#3":"1e/1a/603409bc0af943e194356f251f3544c3","#4":"08/06/f22f53f688ef49ae922d1e6b30504a60","#5":"39/09/8d1d159b74884ba09c3bcfd17e6b296a","#6":"06/2b/e78d2997f6124b7daf2679766ff07f7d","#7":"1e/06/5572832841624cb6a9098e3e5cfe3bdc","#8":"1b/12/0793ff6a894147df86d4ea9cb5024d83","#9":"2e/2a/075799d606314e008e8772e8caaf4038","#10":"0f/0c/3bd71fbd631f4f9085083118f9344da0","#11":"29/01/3897b8085c3d4688b520f8d143e8ed52","#12":"06/23/5cc50226bad24a7292e6d3ef8766b8f4","#13":"1b/0c/c5e83a1133174d88a39f2e3c84537813","#14":"3f/09/a29f126b9e00499eb949b7acdd030390","#15":"28/22/51cacbd660524c14893e2fcb8c1b718d","#16":"25/3d/8a0cf39828c94baa94f0d1a8ad76f0ef","#17":"31/3b/6c54da773f474a92affa55c001fd206e","#18":"32/35/ff1fee7e488e461fad118e544a9ffb10","#19":"0a/3c/b54ea2a049984d88ad20b96c13ea915b","#20":"14/2b/2c76776cf7ed49158b3d75197d7558dc","#21":"12/1d/6ffe7c86c8084ed4a0c042d3901728f3","#22":"32/09/8f22eb52662e463bb0c82de90453c577","#23":"2d/3c/b0b8fef9f1c543e5ae13883a8c6c19a1","#24":"0d/37/802b2fb0698e41249161fd51913f0b94","#25":"32/33/61f7faeb6d354334983e8842a488d92e","#26":"15/06/9af65460778740319464e5ca05ba0fae","#27":"27/27/2cb2c0017beb4f00a1561967538c89f5","#28":"2b/27/54e5942d1d2e4af380f21c4beac74d67","#29":"2e/22/5ef41b776897463bbf75d7bedf88a708","#30":"33/39/ca718c891f35458cb91092d656a5621e","#31":"30/20/3d58449dc6cd4c63a1cf2a4865b349e7","#32":"16/11/841e976e665a457596ea8dd0fe07af61","#33":"11/0d/ced5184beef64fd1b219c869d805557a","#34":"17/20/87fc5a5cf1b449a8b144656451e3e2e1","#35":"2b/33/36ffe19c3ee4429fb236aeaf9f876933","#36":"06/04/35b911746bdb449ebe0d8ae9f70c0c96","#1000000":"16/1b/55aa8bfda1d14dbaba17f55db625fe8f"},
+    "mm-v2-annual": {"Annual #1":"09/02/174dac16534748d9b185b0d7eb9809b2","Annual #2":"33/13/43c42e8f885340bc85eb7a3433328c23"},
+    "mm-v3": {"#1":"14/0b/8385b4a4709849b5b7d02bd4e7b3388f","#2":"0a/35/3696e26269ef4ca5a340deba222f85fe","#3":"33/0f/ba07e29b9e5a40e997b77e747e0857ce","#4":"14/3d/fd6651a7edbb48fdbf6eadde7a5d4d53","#5":"02/0f/d3feb687d73d41c0b5675a19dafd4c29","#6":"00/21/530ae4c1243e43cc92d804e2a5dd8d49","#7":"21/3d/60a33e7f79a744f48661f16127a780e8","#8":"24/30/5e00d5c4d6e34ca688be20cc5e58be6a"},
+    "mm-v4": {"#1":"2f/08/591534fb1f00480d80bf35cd238fcc4c","#2":"14/32/abbefd13157543c2948952114b1115ab","#3":"1d/21/16ea2b5f3c22401e99b8c756c24d98d6","#4":"2d/0d/6d1519841ff6461bb6971e1176e5ba00","#5":"08/26/9cdbaf3a012b41b282e916563b9144c4","#6":"2c/01/1357b6138463431aaef72c458dd3da5d","#7":"0c/37/a50aced7bc6b42f2b3fb17f590ddb3ae","#8":"20/24/ae96b37490034eada62b61acedab7129","#9":"3e/12/1338c9c9f16d43afb76ea92eca22c8ce","#10":"11/2f/1287c54a8cb64c16b45d762b10be35dd","#11":"0e/0d/d329874f31c341dcb9aa1c24f6e5436c","#12":"25/23/82dacef3a6ae452a96bafc8b2d91b28f"},
+    "mm-v5": {"#1":"0b/3d/0f70539769ee4cd88e6bd35f7fe97afd","#2":"09/27/2a68b3357a3d4fa7a9553047d7186d89","#3":"1f/18/c522022c529b4220b41f128bc6a20ac9","#4":"2f/02/de9b540cb1e24573bae2bb4fc246984b","#5":"27/3a/c97b996e6b4c4a9fad9b1dd222612e25","#6":"04/15/07f4d0c79301486a894d0ddeece4c031","#7":"28/06/22569c71cc1749daa8aa4108c1ea7447","#8":"09/11/dc376258504a4b89b484e01a908e932e","#9":"36/1a/3a2aa3c3641f44128799347cfdf04f61","#10":"01/29/4a55b74662e84a75bffe1806f4eb65f3","#11":"2b/3b/5aebaa3da04a44d6b58c644ced675344","#12":"25/24/ba29f0c2ac9a45519a2311228939f588"},
+    "mm-especiales": {"Special #1":"19/0b/51e4bbc56cc845ff84ed306f615e92ae","/ Marvin the Martian Special #1":"31/2f/71cd62b234814c4590b57cf757fd174d"},
+};
 const MARTIAN_MANHUNTER_SERIES = [
+    { vol: "mm-v1", nombre: "Martian Manhunter Vol. 1", anios: "1988-1988", era: "post-crisis", rangos: [[1, 4]], verificado: true },
+    { vol: "mm-american-secrets", nombre: "Martian Manhunter: American Secrets", anios: "1992-1992", era: "post-crisis", rangos: [[1, 3]], verificado: true },
+    { vol: "mm-v2", nombre: "Martian Manhunter Vol. 2", anios: "1998-2001", era: "post-crisis", rangos: [[0, 36]], extras: ["#1000000"], verificado: true },
+    { vol: "mm-v2-annual", nombre: "Martian Manhunter Vol. 2", anios: "1998-1999", era: "post-crisis", extras: ["Annual #1", "Annual #2"], verificado: true },
+    { vol: "mm-v3", nombre: "Martian Manhunter Vol. 3", anios: "2006-2007", era: "post-crisis", rangos: [[1, 8]], verificado: true },
+    { vol: "mm-v4", nombre: "Martian Manhunter Vol. 4", anios: "2015-2016", era: "nuevos-52", rangos: [[1, 12]], verificado: true },
+    { vol: "mm-v5", nombre: "Martian Manhunter Vol. 5", anios: "2018-2020", era: "renacimiento", rangos: [[1, 12]], verificado: true },
+    { vol: "mm-especiales", nombre: "Martian Manhunter", anios: "1996-2017", era: "post-crisis", extras: ["Special #1", ["/ Marvin the Martian Special #1", "renacimiento"]], verificado: true },
 ];
+MARTIAN_MANHUNTER_SERIES.forEach(s => { s.portadas = MARTIAN_MANHUNTER_PORTADAS[s.vol]; });
 const MARTIAN_MANHUNTER_ENTRADAS = construirEntradasRun(MARTIAN_MANHUNTER_SERIES, "martian-manhunter-run-usa");
 poblarBotonesVolumenRun("martian-manhunter-run-usa", MARTIAN_MANHUNTER_SERIES);
