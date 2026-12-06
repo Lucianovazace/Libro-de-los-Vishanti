@@ -2153,6 +2153,7 @@ const listaMedia = [
     { titulo: "The War Zone", categoria: "colin-farrell", subtipo: "1990", tipo: "Película", fichaTecnicaId: "the-war-zone-1999", poster: "https://image.tmdb.org/t/p/w500/ziw5h70xBbr1eyNaMX0ONT2GBl6.jpg" },
     { titulo: "Drinking Crude", categoria: "colin-farrell", subtipo: "1990", tipo: "Película", fichaTecnicaId: "drinking-crude-1997", poster: "https://image.tmdb.org/t/p/w500/gF3RNOCMTM432pSeyeBfaqCFC2z.jpg" },
     { titulo: "Falling for a Dancer", categoria: "colin-farrell", subtipo: "1990", tipo: "Serie", fichaTecnicaId: "falling-for-a-dancer-1998-serie", poster: "https://image.tmdb.org/t/p/w500/cM1i1dlnuMG1NReECKnQOnizzcI.jpg" },
+    { titulo: "Ballykissangel", categoria: "colin-farrell", subtipo: "1990", tipo: "Serie", fichaTecnicaId: "ballykissangel-1996-serie", poster: "https://image.tmdb.org/t/p/w500/nTVPcuLL1hPZbFIn26rzpjMUm81.jpg" },
     { titulo: "Drop Dead Gorgeous", categoria: "amy-adams", subtipo: "1990", tipo: "Película", fichaTecnicaId: "drop-dead-gorgeous-1999", poster: "https://image.tmdb.org/t/p/w500/vbzrmgFQbOlTSSUQjE4JaObHy7R.jpg" },
     { titulo: "Psycho Beach Party", categoria: "amy-adams", subtipo: "2000", tipo: "Película", fichaTecnicaId: "psycho-beach-party-2000", poster: "https://image.tmdb.org/t/p/w500/kBqUuopIxvxZTkDa63BJTppFMCY.jpg" },
     { titulo: "Cruel Intentions 2", categoria: "amy-adams", subtipo: "2000", tipo: "Película", fichaTecnicaId: "cruel-intentions-2-2001", poster: "https://image.tmdb.org/t/p/w500/u6qRlGYOOcVJDJtdiUtDfI2rtdA.jpg" },
@@ -18958,7 +18959,7 @@ if (btnVolverFichaHawkeyeSerie) {
     }
 });
 
-["the-north-water-2021-serie", "roman-j-israel-esq-2017", "solace-2015", "true-detective-2014-serie", "saving-mr-banks-2013", "epic-2013", "dead-man-down-2013", "seven-psychopaths-2012", "total-recall-2012", "fright-night-2011", "horrible-bosses-2011", "the-way-back-2010", "ondine-2010", "crazy-heart-2009", "triage-2009", "the-imaginarium-of-doctor-parnassus-2009", "pride-and-glory-2008", "in-bruges-2008", "cassandras-dream-2007", "miami-vice-2006", "ask-the-dust-2006", "alexander-2004", "a-home-at-the-end-of-the-world-2004", "intermission-2003", "swat-2003", "the-recruit-2003", "phone-booth-2002", "harts-war-2002", "american-outlaws-2001", "tigerland-2000", "ordinary-decent-criminal-2000", "the-war-zone-1999", "drinking-crude-1997", "falling-for-a-dancer-1998-serie"].forEach(id => {
+["the-north-water-2021-serie", "roman-j-israel-esq-2017", "solace-2015", "true-detective-2014-serie", "saving-mr-banks-2013", "epic-2013", "dead-man-down-2013", "seven-psychopaths-2012", "total-recall-2012", "fright-night-2011", "horrible-bosses-2011", "the-way-back-2010", "ondine-2010", "crazy-heart-2009", "triage-2009", "the-imaginarium-of-doctor-parnassus-2009", "pride-and-glory-2008", "in-bruges-2008", "cassandras-dream-2007", "miami-vice-2006", "ask-the-dust-2006", "alexander-2004", "a-home-at-the-end-of-the-world-2004", "intermission-2003", "swat-2003", "the-recruit-2003", "phone-booth-2002", "harts-war-2002", "american-outlaws-2001", "tigerland-2000", "ordinary-decent-criminal-2000", "the-war-zone-1999", "drinking-crude-1997", "falling-for-a-dancer-1998-serie", "ballykissangel-1996-serie"].forEach(id => {
     const btn = document.getElementById('btn-volver-ficha-' + id);
     if (btn) {
         btn.addEventListener('click', () => {
@@ -19357,6 +19358,7 @@ const FICHAS_TECNICAS_TITULOS = {
     "the-war-zone-1999": "The War Zone",
     "drinking-crude-1997": "Drinking Crude",
     "falling-for-a-dancer-1998-serie": "Falling for a Dancer",
+    "ballykissangel-1996-serie": "Ballykissangel",
     "kc-undercover-2015-serie": "K.C. Undercover",
     "duck-duck-goose-2018": "Duck Duck Goose",
     "smallfoot-2018": "Smallfoot",
@@ -21393,7 +21395,16 @@ const REPARTO_PELICULAS = {
             { actor: "Maureen O'Brien", personaje: "Corinne Sullivan" },
             { actor: "Colin Farrell", personaje: "Daniel McCarthey" }
         ]
+    },    "ballykissangel-1996-serie": {
+        director: "Kieran Prendiville (creador)",
+        elenco: [
+            { actor: "Stephen Tompkinson", personaje: "Peter Clifford" },
+            { actor: "Dervla Kirwan", personaje: "Assumpta Fitzgerald" },
+            { actor: "Tony Doyle", personaje: "Brian Quigley" },
+            { actor: "Colin Farrell", personaje: "Danny Byrne" }
+        ]
     },
+
     "zapped-2014": {
         director: "Peter DeLuise",
         elenco: [
