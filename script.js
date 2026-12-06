@@ -39211,7 +39211,7 @@ function titulosRunCubiertosPorTomo(tituloTomo) {
         while ((m = re.exec(texto)) !== null) {
             // "Batman: One Bad Day - Catwoman #1" no es también "Catwoman #1": gana el título compuesto más largo.
             const fin = m.index + alias.length;
-            if ([...porAlias.keys()].some(o => o.length > alias.length && o.endsWith(alias) && /[:-]\s$/.test(o.slice(0, -alias.length)) && texto.slice(fin - o.length, fin) === o)) continue;
+            if ([...porAlias.keys()].some(o => o.length > alias.length && o.endsWith(alias) && /[\s:-]$/.test(o.slice(0, -alias.length)) && texto.slice(fin - o.length, fin) === o)) continue;
             const pref = m[1] ? 'Annual ' : '';
             const a = parseInt(m[2], 10), b = m[3] ? parseInt(m[3], 10) : a;
             if (b < a || b - a > 400) continue;
