@@ -2363,6 +2363,19 @@ const listaMedia = [
     { titulo: "Dune: Parte Dos", categoria: "zendaya", subtipo: "2020", tipo: "Película", fichaTecnicaId: "dune-parte-dos", poster: "https://deadline.com/wp-content/uploads/2023/05/FvIhyI9aUAUZz6l.jpeg?w=819" },
     { titulo: "The Odyssey", categoria: "zendaya", subtipo: "2020", tipo: "Película", fichaTecnicaId: "the-odyssey-2026", poster: "https://img.asmedia.epimg.net/resizer/v2/AP6RDKAGQVE4DEON7ETUS4UVM4.jpg?auth=5abec700c478bffaa862bc1e153efeb77076781fbd4dc9df918ddb11a11979ea&width=375" },
     { titulo: "Spider-Man: Brand New Day", categoria: "zendaya", subtipo: "2020", tipo: "Película", fichaTecnicaId: "spider-man-brand-new-day-2026", poster: "https://m.media-amazon.com/images/M/MV5BOWNjYWM3NWItOGE0ZS00MWRjLThiZWEtYjc4ZmNmMmU5ZTVmXkEyXkFqcGc@.V1_FMjpg_UX1000.jpg" },
+    { titulo: "Shake It Up", categoria: "zendaya", subtipo: "2010", tipo: "Serie", fichaTecnicaId: "shake-it-up-2010-serie", poster: "https://image.tmdb.org/t/p/w500/xeO5PVG0JzeqejavT6azY7QV82p.jpg" },
+    { titulo: "Frenemies", categoria: "zendaya", subtipo: "2010", tipo: "Película", fichaTecnicaId: "frenemies-2012", poster: "https://image.tmdb.org/t/p/w500/tYrFy4qsmjq1x7ckZwyi25NE8Dk.jpg" },
+    { titulo: "Zapped", categoria: "zendaya", subtipo: "2010", tipo: "Película", fichaTecnicaId: "zapped-2014", poster: "https://image.tmdb.org/t/p/w500/ql1OIPj2FgxO6FlRMhGfWlzA83N.jpg" },
+    { titulo: "K.C. Undercover", categoria: "zendaya", subtipo: "2010", tipo: "Serie", fichaTecnicaId: "kc-undercover-2015-serie", poster: "https://image.tmdb.org/t/p/w500/1tq8ao1v28f6DpNfUVMKyiruBwl.jpg" },
+    { titulo: "Duck Duck Goose", categoria: "zendaya", subtipo: "2010", tipo: "Película", fichaTecnicaId: "duck-duck-goose-2018", poster: "https://image.tmdb.org/t/p/w500/6afJUBixWhtz6xyfONHI7zSKiCC.jpg" },
+    { titulo: "Smallfoot", categoria: "zendaya", subtipo: "2010", tipo: "Película", fichaTecnicaId: "smallfoot-2018", poster: "https://image.tmdb.org/t/p/w500/3HrHs1bbq8LgC8Cye2c5zL3H0kO.jpg" },
+    { titulo: "Euphoria", categoria: "zendaya", subtipo: "2010", tipo: "Serie", fichaTecnicaId: "euphoria-2019-serie", poster: "https://image.tmdb.org/t/p/w500/aJrG7OkoTMPWG5c8opz8a93AZPY.jpg" },
+    { titulo: "The OA", categoria: "zendaya", subtipo: "2010", tipo: "Serie", fichaTecnicaId: "the-oa-2016-serie", poster: "https://image.tmdb.org/t/p/w500/rueY4slMeKtTGitm0raFUJvgaa5.jpg" },
+    { titulo: "Malcolm & Marie", categoria: "zendaya", subtipo: "2020", tipo: "Película", fichaTecnicaId: "malcolm-and-marie-2021", poster: "https://image.tmdb.org/t/p/w500/bdidDnAZwchN5vTenoNuhGPJTri.jpg" },
+    { titulo: "Space Jam: A New Legacy", categoria: "zendaya", subtipo: "2020", tipo: "Película", fichaTecnicaId: "space-jam-a-new-legacy-2021", poster: "https://image.tmdb.org/t/p/w500/boATtcBEjJF7z3HEyWCCpBqRDs4.jpg" },
+    { titulo: "Challengers", categoria: "zendaya", subtipo: "2020", tipo: "Película", fichaTecnicaId: "challengers-2024", poster: "https://image.tmdb.org/t/p/w500/xKNmeRZjzGWFdcJWWTku60bs3d9.jpg" },
+    { titulo: "The Drama", categoria: "zendaya", subtipo: "2020", tipo: "Película", fichaTecnicaId: "the-drama-2026", poster: "https://image.tmdb.org/t/p/w500/rnIOUhzwJDfgQakx8EjoNyItKgs.jpg" },
+    { titulo: "The Drama", categoria: "robert-pattinson", subtipo: "2020", tipo: "Película", fichaTecnicaId: "the-drama-2026", poster: "https://image.tmdb.org/t/p/w500/rnIOUhzwJDfgQakx8EjoNyItKgs.jpg" },
     { titulo: "Pennyworth", categoria: "emma-corrin", subtipo: "2010", tipo: "Serie", fichaTecnicaId: "pennyworth", poster: "https://image.tmdb.org/t/p/w500/sF14a0UUhdLmDMv5vQ3QudoM31w.jpg" },
     { titulo: "Misbehaviour", categoria: "emma-corrin", subtipo: "2020", tipo: "Película", fichaTecnicaId: "misbehaviour-2020", poster: "https://image.tmdb.org/t/p/w500/1whMBmSZgT6lQTuUooB9fAgOvR9.jpg" },
     { titulo: "The Crown", categoria: "emma-corrin", subtipo: "2020", tipo: "Serie", fichaTecnicaId: "the-crown-serie", poster: "https://image.tmdb.org/t/p/w500/7IbBxgYjpOp0i6BT1GRhrQ5EHBt.jpg" },
@@ -13142,6 +13155,7 @@ document.addEventListener('click', (e) => {
 // Para sumar otra cartilla, agregá su grilla acá.
 // ==========================================
 var ORDEN_LANZAMIENTO_CARTILLAS = {
+    "seccion-zendaya": {"Shake It Up": "2010-11-07", "Frenemies": "2012-01-13", "Zapped": "2014-06-27", "K.C. Undercover": "2015-01-18", "Spider-Man: Homecoming": "2017-07-07", "The Greatest Showman": "2017-12-20", "Duck Duck Goose": "2018-07-20", "Smallfoot": "2018-09-28", "The OA": "2016-12-16", "Euphoria": "2019-06-16", "Spider-Man: Far From Home": "2019-07-02", "Malcolm & Marie": "2021-02-05", "Space Jam: A New Legacy": "2021-07-16", "Dune: Parte Uno": "2021-10-22", "Spider-Man: No Way Home": "2021-12-17", "Dune: Parte Dos": "2024-03-01", "Challengers": "2024-04-25", "The Drama": "2026-04-09", "The Odyssey": "2026-07-17", "Spider-Man: Brand New Day": "2026-07-31"},
     'seccion-isabela-merced': {
         'Spirit Untamed': '2021-06-04', 'Sweet Girl': '2021-08-20', 'Maya and the Three': '2021-10-22',
         'Spirit & Friends': '2022-02-12', 'Father of the Bride': '2022-06-16', 'Rosaline': '2022-10-14',
@@ -18877,6 +18891,18 @@ if (btnVolverFichaHawkeyeSerie) {
     }
 });
 
+["shake-it-up-2010-serie", "frenemies-2012", "zapped-2014", "kc-undercover-2015-serie", "duck-duck-goose-2018", "smallfoot-2018", "euphoria-2019-serie", "the-oa-2016-serie", "malcolm-and-marie-2021", "space-jam-a-new-legacy-2021", "challengers-2024", "the-drama-2026"].forEach(id => {
+    const btn = document.getElementById('btn-volver-ficha-' + id);
+    if (btn) {
+        btn.addEventListener('click', () => {
+            const seccionFicha = document.getElementById('seccion-ficha-' + id);
+            const idOrigen = seccionFicha ? seccionFicha.dataset.origen : '';
+            const seccionOrigen = idOrigen ? document.getElementById(idOrigen) : null;
+            cambiarSeccion(seccionOrigen || document.getElementById('seccion-zendaya'));
+        });
+    }
+});
+
 ["parks-and-recreation-serie", "moneyball-2011", "passengers-2016"].forEach(id => {
     const btn = document.getElementById('btn-volver-ficha-' + id);
     if (btn) {
@@ -19218,6 +19244,18 @@ const FICHAS_TECNICAS_TITULOS = {
     "the-banshees-of-inisherin-2022": "The Banshees of Inisherin",
     "a-big-bold-beautiful-journey-2025": "A Big Bold Beautiful Journey",
     "minority-report-2002": "Minority Report",
+    "shake-it-up-2010-serie": "Shake It Up",
+    "frenemies-2012": "Frenemies",
+    "zapped-2014": "Zapped",
+    "kc-undercover-2015-serie": "K.C. Undercover",
+    "duck-duck-goose-2018": "Duck Duck Goose",
+    "smallfoot-2018": "Smallfoot",
+    "euphoria-2019-serie": "Euphoria",
+    "the-oa-2016-serie": "The OA",
+    "malcolm-and-marie-2021": "Malcolm & Marie",
+    "space-jam-a-new-legacy-2021": "Space Jam: A New Legacy",
+    "challengers-2024": "Challengers",
+    "the-drama-2026": "The Drama",
     "parks-and-recreation-serie": "Parks and Recreation",
     "moneyball-2011": "Moneyball",
     "passengers-2016": "Passengers",
@@ -20780,6 +20818,125 @@ const REPARTO_PELICULAS = {
             { actor: "Max von Sydow", personaje: "Lamar Burgess" },
             { actor: "Neal McDonough", personaje: "Fletcher" },
             { actor: "Lois Smith", personaje: "Dra. Iris Hineman" }
+        ]
+    },
+    "shake-it-up-2010-serie": {
+        director: "Chris Thompson (creador)",
+        elenco: [
+            { actor: "Bella Thorne", personaje: "CeCe Jones" },
+            { actor: "Zendaya", personaje: "Rocky Blue" },
+            { actor: "Davis Cleveland", personaje: "Flynn Jones" },
+            { actor: "Roshon Fegan", personaje: "Ty Blue" },
+            { actor: "Adam Irigoyen", personaje: "Deuce Martinez" },
+            { actor: "Caroline Sunshine", personaje: "Tinka" },
+            { actor: "Kenton Duty", personaje: "Gunther" }
+        ]
+    },
+    "frenemies-2012": {
+        director: "Daisy von Scherler Mayer",
+        elenco: [
+            { actor: "Bella Thorne", personaje: "Avalon Greene" },
+            { actor: "Zendaya", personaje: "Halley Brandon" },
+            { actor: "Mary Mouser", personaje: "Savannah / Emma" },
+            { actor: "Nick Robinson", personaje: "Jake Logan" },
+            { actor: "Stefanie Scott", personaje: "Julianne" }
+        ]
+    },
+    "zapped-2014": {
+        director: "Peter DeLuise",
+        elenco: [
+            { actor: "Zendaya", personaje: "Zoey Stevens" },
+            { actor: "Chanelle Peloso", personaje: "Rachel Todds" },
+            { actor: "Spencer Boldman", personaje: "Jackson Kale" },
+            { actor: "Emilia McCarthy", personaje: "Taylor Dean" },
+            { actor: "Adam DiMarco", personaje: "Adam Thompson" }
+        ]
+    },
+    "kc-undercover-2015-serie": {
+        director: "Corinne Marshall (creadora)",
+        elenco: [
+            { actor: "Zendaya", personaje: "K.C. Cooper" },
+            { actor: "Veronica Dunne", personaje: "Marisa" },
+            { actor: "Kamil McFadden", personaje: "Ernie" },
+            { actor: "Trinitee", personaje: "Judy" },
+            { actor: "Tammy Townsend", personaje: "Kira" },
+            { actor: "Kadeem Hardison", personaje: "Craig" }
+        ]
+    },
+    "duck-duck-goose-2018": {
+        director: "Christopher Jenkins",
+        elenco: [
+            { actor: "Jim Gaffigan", personaje: "Peng (voz)" },
+            { actor: "Zendaya", personaje: "Chi (voz)" },
+            { actor: "Lance Lim", personaje: "Chao (voz)" },
+            { actor: "Greg Proops", personaje: "Banzou (voz)" },
+            { actor: "Natasha Leggero", personaje: "Jinjing (voz)" }
+        ]
+    },
+    "smallfoot-2018": {
+        director: "Karey Kirkpatrick",
+        elenco: [
+            { actor: "Channing Tatum", personaje: "Migo (voz)" },
+            { actor: "James Corden", personaje: "Percy (voz)" },
+            { actor: "Zendaya", personaje: "Meechee (voz)" },
+            { actor: "Common", personaje: "Stonekeeper (voz)" },
+            { actor: "LeBron James", personaje: "Gwangi (voz)" },
+            { actor: "Danny DeVito", personaje: "Dorgle (voz)" }
+        ]
+    },
+    "euphoria-2019-serie": {
+        director: "Sam Levinson (creador)",
+        elenco: [
+            { actor: "Zendaya", personaje: "Rue Bennett" },
+            { actor: "Hunter Schafer", personaje: "Jules Vaughn" },
+            { actor: "Sydney Sweeney", personaje: "Cassie Howard" },
+            { actor: "Jacob Elordi", personaje: "Nate Jacobs" },
+            { actor: "Alexa Demie", personaje: "Maddy Perez" },
+            { actor: "Maude Apatow", personaje: "Lexi Howard" }
+        ]
+    },
+    "the-oa-2016-serie": {
+        director: "Brit Marling y Zal Batmanglij (creadores)",
+        elenco: [
+            { actor: "Brit Marling", personaje: "Prairie Johnson / OA" },
+            { actor: "Jason Isaacs", personaje: "Dr. Hunter Percy" },
+            { actor: "Emory Cohen", personaje: "Homer Roberts" },
+            { actor: "Phyllis Smith", personaje: "Betty Broderick-Allen" },
+            { actor: "Patrick Gibson", personaje: "Steve Winchell" }
+        ]
+    },
+    "malcolm-and-marie-2021": {
+        director: "Sam Levinson",
+        elenco: [
+            { actor: "John David Washington", personaje: "Malcolm" },
+            { actor: "Zendaya", personaje: "Marie" }
+        ]
+    },
+    "space-jam-a-new-legacy-2021": {
+        director: "Malcolm D. Lee",
+        elenco: [
+            { actor: "LeBron James", personaje: "LeBron James" },
+            { actor: "Don Cheadle", personaje: "Al G. Rhythm" },
+            { actor: "Cedric Joe", personaje: "Dom" },
+            { actor: "Zendaya", personaje: "Lola Bunny (voz)" }
+        ]
+    },
+    "challengers-2024": {
+        director: "Luca Guadagnino",
+        elenco: [
+            { actor: "Zendaya", personaje: "Tashi Donaldson" },
+            { actor: "Mike Faist", personaje: "Art" },
+            { actor: "Josh O'Connor", personaje: "Patrick" }
+        ]
+    },
+    "the-drama-2026": {
+        director: "Kristoffer Borgli",
+        elenco: [
+            { actor: "Zendaya", personaje: "Emma" },
+            { actor: "Robert Pattinson", personaje: "Charlie" },
+            { actor: "Alana Haim", personaje: "Rachel" },
+            { actor: "Mamoudou Athie", personaje: "Mike" },
+            { actor: "Hailey Benton Gates", personaje: "Misha" }
         ]
     },
     "parks-and-recreation-serie": {
