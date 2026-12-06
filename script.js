@@ -2119,6 +2119,18 @@ const listaMedia = [
     { titulo: "Dumbo", categoria: "colin-farrell", subtipo: "2010", tipo: "Película", fichaTecnicaId: "dumbo-2019", poster: "https://image.tmdb.org/t/p/w500/A7XkpLfNH0El2yyDLc4b0KLAKvE.jpg" },
     { titulo: "Widows", categoria: "colin-farrell", subtipo: "2010", tipo: "Película", fichaTecnicaId: "widows-2018", poster: "https://image.tmdb.org/t/p/w500/d31SGJSaX29ba5ZUbZcesGoDE7I.jpg" },
     { titulo: "The Killing of a Sacred Deer", categoria: "colin-farrell", subtipo: "2010", tipo: "Película", fichaTecnicaId: "the-killing-of-a-sacred-deer-2017", poster: "https://image.tmdb.org/t/p/w500/e4DGlsc9g0h5AyoyvvAuIRnofN7.jpg" },
+    { titulo: "The North Water", categoria: "colin-farrell", subtipo: "2020", tipo: "Serie", fichaTecnicaId: "the-north-water-2021-serie", poster: "https://image.tmdb.org/t/p/w500/9CM0ca8pX1os3SJ24hsIc0nN8ph.jpg" },
+    { titulo: "Roman J. Israel, Esq.", categoria: "colin-farrell", subtipo: "2010", tipo: "Película", fichaTecnicaId: "roman-j-israel-esq-2017", poster: "https://image.tmdb.org/t/p/w500/epTCHVcyLkT8Aqt08Ki3PWC2sUh.jpg" },
+    { titulo: "Solace", categoria: "colin-farrell", subtipo: "2010", tipo: "Película", fichaTecnicaId: "solace-2015", poster: "https://image.tmdb.org/t/p/w500/pbcXpZgem8kgr90RwIUNAbC2ite.jpg" },
+    { titulo: "True Detective", categoria: "colin-farrell", subtipo: "2010", tipo: "Serie", fichaTecnicaId: "true-detective-2014-serie", poster: "https://image.tmdb.org/t/p/w500/cuV2O5ZyDLHSOWzg3nLVljp1ubw.jpg" },
+    { titulo: "Saving Mr. Banks", categoria: "colin-farrell", subtipo: "2010", tipo: "Película", fichaTecnicaId: "saving-mr-banks-2013", poster: "https://image.tmdb.org/t/p/w500/4RkcUe5PKnYvrCwMjk8giUAoID7.jpg" },
+    { titulo: "Epic", categoria: "colin-farrell", subtipo: "2010", tipo: "Película", fichaTecnicaId: "epic-2013", poster: "https://image.tmdb.org/t/p/w500/81cSsWzjTfR3cJSqnTiHwy1eyPK.jpg" },
+    { titulo: "Dead Man Down", categoria: "colin-farrell", subtipo: "2010", tipo: "Película", fichaTecnicaId: "dead-man-down-2013", poster: "https://image.tmdb.org/t/p/w500/8xWo2WE36JdBwlCmwvXM4bb5rBg.jpg" },
+    { titulo: "Seven Psychopaths", categoria: "colin-farrell", subtipo: "2010", tipo: "Película", fichaTecnicaId: "seven-psychopaths-2012", poster: "https://image.tmdb.org/t/p/w500/4ukEYAxlSivFcDG6vLxJB6PjTjg.jpg" },
+    { titulo: "Total Recall", categoria: "colin-farrell", subtipo: "2010", tipo: "Película", fichaTecnicaId: "total-recall-2012", poster: "https://image.tmdb.org/t/p/w500/hVUxVVzZ0WvvPIpKwsMPMDOQyqi.jpg" },
+    { titulo: "Fright Night", categoria: "colin-farrell", subtipo: "2010", tipo: "Película", fichaTecnicaId: "fright-night-2011", poster: "https://image.tmdb.org/t/p/w500/ySQ3v4Fzpy3fePs86eoLiDzwLYM.jpg" },
+    { titulo: "Horrible Bosses", categoria: "colin-farrell", subtipo: "2010", tipo: "Película", fichaTecnicaId: "horrible-bosses-2011", poster: "https://image.tmdb.org/t/p/w500/uQkUwgyFHAm0jGQERPG6Z9o9Zbj.jpg" },
+    { titulo: "The Way Back", categoria: "colin-farrell", subtipo: "2010", tipo: "Película", fichaTecnicaId: "the-way-back-2010", poster: "https://image.tmdb.org/t/p/w500/xQ6hxfpD5XQGJz0ekVle5zegam7.jpg" },
     { titulo: "Drop Dead Gorgeous", categoria: "amy-adams", subtipo: "1990", tipo: "Película", fichaTecnicaId: "drop-dead-gorgeous-1999", poster: "https://image.tmdb.org/t/p/w500/vbzrmgFQbOlTSSUQjE4JaObHy7R.jpg" },
     { titulo: "Psycho Beach Party", categoria: "amy-adams", subtipo: "2000", tipo: "Película", fichaTecnicaId: "psycho-beach-party-2000", poster: "https://image.tmdb.org/t/p/w500/kBqUuopIxvxZTkDa63BJTppFMCY.jpg" },
     { titulo: "Cruel Intentions 2", categoria: "amy-adams", subtipo: "2000", tipo: "Película", fichaTecnicaId: "cruel-intentions-2-2001", poster: "https://image.tmdb.org/t/p/w500/u6qRlGYOOcVJDJtdiUtDfI2rtdA.jpg" },
@@ -18924,6 +18936,18 @@ if (btnVolverFichaHawkeyeSerie) {
     }
 });
 
+["the-north-water-2021-serie", "roman-j-israel-esq-2017", "solace-2015", "true-detective-2014-serie", "saving-mr-banks-2013", "epic-2013", "dead-man-down-2013", "seven-psychopaths-2012", "total-recall-2012", "fright-night-2011", "horrible-bosses-2011", "the-way-back-2010"].forEach(id => {
+    const btn = document.getElementById('btn-volver-ficha-' + id);
+    if (btn) {
+        btn.addEventListener('click', () => {
+            const seccionFicha = document.getElementById('seccion-ficha-' + id);
+            const idOrigen = seccionFicha ? seccionFicha.dataset.origen : '';
+            const seccionOrigen = idOrigen ? document.getElementById(idOrigen) : null;
+            cambiarSeccion(seccionOrigen || document.getElementById('seccion-colin-farrell'));
+        });
+    }
+});
+
 ["ballad-of-a-small-player-2025", "thirteen-lives-2022", "voyagers-2021", "artemis-fowl-2020", "the-gentlemen-2020", "dumbo-2019", "widows-2018", "the-killing-of-a-sacred-deer-2017"].forEach(id => {
     const btn = document.getElementById('btn-volver-ficha-' + id);
     if (btn) {
@@ -19277,6 +19301,18 @@ const FICHAS_TECNICAS_TITULOS = {
     "dumbo-2019": "Dumbo",
     "widows-2018": "Widows",
     "the-killing-of-a-sacred-deer-2017": "The Killing of a Sacred Deer",
+    "the-north-water-2021-serie": "The North Water",
+    "roman-j-israel-esq-2017": "Roman J. Israel, Esq.",
+    "solace-2015": "Solace",
+    "true-detective-2014-serie": "True Detective",
+    "saving-mr-banks-2013": "Saving Mr. Banks",
+    "epic-2013": "Epic",
+    "dead-man-down-2013": "Dead Man Down",
+    "seven-psychopaths-2012": "Seven Psychopaths",
+    "total-recall-2012": "Total Recall",
+    "fright-night-2011": "Fright Night",
+    "horrible-bosses-2011": "Horrible Bosses",
+    "the-way-back-2010": "The Way Back",
     "kc-undercover-2015-serie": "K.C. Undercover",
     "duck-duck-goose-2018": "Duck Duck Goose",
     "smallfoot-2018": "Smallfoot",
@@ -20961,6 +20997,125 @@ const REPARTO_PELICULAS = {
             { actor: "Barry Keoghan", personaje: "Martin Lang" },
             { actor: "Raffey Cassidy", personaje: "Kim Murphy" },
             { actor: "Sunny Suljic", personaje: "Bob Murphy" }
+        ]
+    },
+    "the-north-water-2021-serie": {
+        director: "Andrew Haigh (creador)",
+        elenco: [
+            { actor: "Jack O'Connell", personaje: "Patrick Sumner" },
+            { actor: "Colin Farrell", personaje: "Henry Drax" },
+            { actor: "Roland Møller", personaje: "Otto" },
+            { actor: "Sam Spruell", personaje: "Cavendish" }
+        ]
+    },
+    "roman-j-israel-esq-2017": {
+        director: "Dan Gilroy",
+        elenco: [
+            { actor: "Denzel Washington", personaje: "Roman J. Israel" },
+            { actor: "Colin Farrell", personaje: "George Pierce" },
+            { actor: "Carmen Ejogo", personaje: "Maya Alston" },
+            { actor: "Lynda Gravatt", personaje: "Vernita Wells" }
+        ]
+    },
+    "solace-2015": {
+        director: "Afonso Poyart",
+        elenco: [
+            { actor: "Anthony Hopkins", personaje: "John Clancy" },
+            { actor: "Jeffrey Dean Morgan", personaje: "Joe Merriweather" },
+            { actor: "Abbie Cornish", personaje: "Katherine Cowles" },
+            { actor: "Colin Farrell", personaje: "Charles Ambrose" }
+        ]
+    },
+    "true-detective-2014-serie": {
+        director: "Nic Pizzolatto, Issa López (creadores)",
+        elenco: [
+            { actor: "Matthew McConaughey", personaje: "Rust Cohle (T1)" },
+            { actor: "Woody Harrelson", personaje: "Martin Hart (T1)" },
+            { actor: "Colin Farrell", personaje: "Ray Velcoro (T2)" },
+            { actor: "Vince Vaughn", personaje: "Frank Semyon (T2)" },
+            { actor: "Rachel McAdams", personaje: "Ani Bezzerides (T2)" },
+            { actor: "Mahershala Ali", personaje: "Wayne Hays (T3)" }
+        ]
+    },
+    "saving-mr-banks-2013": {
+        director: "John Lee Hancock",
+        elenco: [
+            { actor: "Emma Thompson", personaje: "P. L. Travers" },
+            { actor: "Tom Hanks", personaje: "Walt Disney" },
+            { actor: "Colin Farrell", personaje: "Travers Robert Goff" },
+            { actor: "Paul Giamatti", personaje: "Ralph" },
+            { actor: "Ruth Wilson", personaje: "Margaret Goff" }
+        ]
+    },
+    "epic-2013": {
+        director: "Chris Wedge",
+        elenco: [
+            { actor: "Colin Farrell", personaje: "Ronin (voz)" },
+            { actor: "Amanda Seyfried", personaje: "M. K. (voz)" },
+            { actor: "Christoph Waltz", personaje: "Mandrake (voz)" },
+            { actor: "Josh Hutcherson", personaje: "Nod (voz)" },
+            { actor: "Beyoncé", personaje: "Reina Tara (voz)" }
+        ]
+    },
+    "dead-man-down-2013": {
+        director: "Niels Arden Oplev",
+        elenco: [
+            { actor: "Colin Farrell", personaje: "Victor" },
+            { actor: "Noomi Rapace", personaje: "Beatrice" },
+            { actor: "Terrence Howard", personaje: "Alphonse" },
+            { actor: "Dominic Cooper", personaje: "Darcy" },
+            { actor: "Isabelle Huppert", personaje: "Valentine Louzon" }
+        ]
+    },
+    "seven-psychopaths-2012": {
+        director: "Martin McDonagh",
+        elenco: [
+            { actor: "Colin Farrell", personaje: "Marty Faranan" },
+            { actor: "Sam Rockwell", personaje: "Billy Bickle" },
+            { actor: "Woody Harrelson", personaje: "Charlie Costello" },
+            { actor: "Christopher Walken", personaje: "Hans Kieslowski" },
+            { actor: "Tom Waits", personaje: "Zachariah Rigby" }
+        ]
+    },
+    "total-recall-2012": {
+        director: "Len Wiseman",
+        elenco: [
+            { actor: "Colin Farrell", personaje: "Douglas Quaid / Hauser" },
+            { actor: "Jessica Biel", personaje: "Melina" },
+            { actor: "Kate Beckinsale", personaje: "Lori Quaid" },
+            { actor: "Bill Nighy", personaje: "Matthias" },
+            { actor: "Bryan Cranston", personaje: "Cohaagen" }
+        ]
+    },
+    "fright-night-2011": {
+        director: "Craig Gillespie",
+        elenco: [
+            { actor: "Anton Yelchin", personaje: "Charley Brewster" },
+            { actor: "Colin Farrell", personaje: "Jerry Dandrige" },
+            { actor: "Toni Collette", personaje: "Jane Brewster" },
+            { actor: "David Tennant", personaje: "Peter Vincent" },
+            { actor: "Imogen Poots", personaje: "Amy Peterson" }
+        ]
+    },
+    "horrible-bosses-2011": {
+        director: "Seth Gordon",
+        elenco: [
+            { actor: "Jason Bateman", personaje: "Nick Hendricks" },
+            { actor: "Charlie Day", personaje: "Dale Arbus" },
+            { actor: "Jason Sudeikis", personaje: "Kurt Buckman" },
+            { actor: "Kevin Spacey", personaje: "Dave Harken" },
+            { actor: "Jennifer Aniston", personaje: "Julia Harris" },
+            { actor: "Colin Farrell", personaje: "Bobby Pellitt" }
+        ]
+    },
+    "the-way-back-2010": {
+        director: "Peter Weir",
+        elenco: [
+            { actor: "Ed Harris", personaje: "Mr. Smith" },
+            { actor: "Jim Sturgess", personaje: "Janusz Wieszczek" },
+            { actor: "Saoirse Ronan", personaje: "Irena Zielińska" },
+            { actor: "Colin Farrell", personaje: "Valka" },
+            { actor: "Mark Strong", personaje: "Andrei Khabarov" }
         ]
     },
     "zapped-2014": {
