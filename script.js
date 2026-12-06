@@ -2420,6 +2420,17 @@ const listaMedia = [
     { titulo: "Challengers", categoria: "zendaya", subtipo: "2020", tipo: "Película", fichaTecnicaId: "challengers-2024", poster: "https://image.tmdb.org/t/p/w500/xKNmeRZjzGWFdcJWWTku60bs3d9.jpg" },
     { titulo: "The Drama", categoria: "zendaya", subtipo: "2020", tipo: "Película", fichaTecnicaId: "the-drama-2026", poster: "https://image.tmdb.org/t/p/w500/rnIOUhzwJDfgQakx8EjoNyItKgs.jpg" },
     { titulo: "The Drama", categoria: "robert-pattinson", subtipo: "2020", tipo: "Película", fichaTecnicaId: "the-drama-2026", poster: "https://image.tmdb.org/t/p/w500/rnIOUhzwJDfgQakx8EjoNyItKgs.jpg" },
+    { titulo: "Primetime", categoria: "robert-pattinson", subtipo: "2020", tipo: "Película", fichaTecnicaId: "primetime-2026", poster: "https://image.tmdb.org/t/p/w500/lmrulvLbmaejTix1YaMxo1oGhH1.jpg" },
+    { titulo: "Die My Love", categoria: "robert-pattinson", subtipo: "2020", tipo: "Película", fichaTecnicaId: "die-my-love-2025", poster: "https://image.tmdb.org/t/p/w500/kajpShbFhOdpl6yCrLezMrr9tB4.jpg" },
+    { titulo: "Mickey 17", categoria: "robert-pattinson", subtipo: "2020", tipo: "Película", fichaTecnicaId: "mickey-17-2025", poster: "https://image.tmdb.org/t/p/w500/edKpE9B5qN3e559OuMCLZdW1iBZ.jpg" },
+    { titulo: "The Lighthouse", categoria: "robert-pattinson", subtipo: "2010", tipo: "Película", fichaTecnicaId: "the-lighthouse-2019", poster: "https://image.tmdb.org/t/p/w500/dwXmOYJVM1VIkkSXHY5zYSaLJLC.jpg" },
+    { titulo: "Waiting for the Barbarians", categoria: "robert-pattinson", subtipo: "2010", tipo: "Película", fichaTecnicaId: "waiting-for-the-barbarians-2019", poster: "https://image.tmdb.org/t/p/w500/k50gYFDfpAyxcIGjWjnXAaOM81e.jpg" },
+    { titulo: "High Life", categoria: "robert-pattinson", subtipo: "2010", tipo: "Película", fichaTecnicaId: "high-life-2018", poster: "https://image.tmdb.org/t/p/w500/wElOvH7H6sLElsTOLu1MY6oWRUx.jpg" },
+    { titulo: "Damsel", categoria: "robert-pattinson", subtipo: "2010", tipo: "Película", fichaTecnicaId: "damsel-2018", poster: "https://image.tmdb.org/t/p/w500/dNZxjsJwmKorpPvd0kquJffYROr.jpg" },
+    { titulo: "Good Time", categoria: "robert-pattinson", subtipo: "2010", tipo: "Película", fichaTecnicaId: "good-time-2017", poster: "https://image.tmdb.org/t/p/w500/yE1c9hj5Hf8a9KplAdRdhADqUro.jpg" },
+    { titulo: "The Childhood of a Leader", categoria: "robert-pattinson", subtipo: "2010", tipo: "Película", fichaTecnicaId: "the-childhood-of-a-leader-2015", poster: "https://image.tmdb.org/t/p/w500/xf1MGzVzEpoWrE5ztcBf7Mhu0Sz.jpg" },
+    { titulo: "Life", categoria: "robert-pattinson", subtipo: "2010", tipo: "Película", fichaTecnicaId: "life-2015", poster: "https://image.tmdb.org/t/p/w500/aT6joQI1aOHDFvQst7gFJkIhN6N.jpg" },
+    { titulo: "Queen of the Desert", categoria: "robert-pattinson", subtipo: "2010", tipo: "Película", fichaTecnicaId: "queen-of-the-desert-2015", poster: "https://image.tmdb.org/t/p/w500/tnav7efMoc9LwNMd96Ayymk3jYd.jpg" },
     { titulo: "Pennyworth", categoria: "emma-corrin", subtipo: "2010", tipo: "Serie", fichaTecnicaId: "pennyworth", poster: "https://image.tmdb.org/t/p/w500/sF14a0UUhdLmDMv5vQ3QudoM31w.jpg" },
     { titulo: "Misbehaviour", categoria: "emma-corrin", subtipo: "2020", tipo: "Película", fichaTecnicaId: "misbehaviour-2020", poster: "https://image.tmdb.org/t/p/w500/1whMBmSZgT6lQTuUooB9fAgOvR9.jpg" },
     { titulo: "The Crown", categoria: "emma-corrin", subtipo: "2020", tipo: "Serie", fichaTecnicaId: "the-crown-serie", poster: "https://image.tmdb.org/t/p/w500/7IbBxgYjpOp0i6BT1GRhrQ5EHBt.jpg" },
@@ -19007,7 +19018,7 @@ if (btnVolverFichaHawkeyeSerie) {
     }
 });
 
-["the-king-2019"].forEach(id => {
+["the-king-2019", "primetime-2026", "die-my-love-2025", "mickey-17-2025", "the-lighthouse-2019", "waiting-for-the-barbarians-2019", "high-life-2018", "damsel-2018", "good-time-2017", "the-childhood-of-a-leader-2015", "life-2015", "queen-of-the-desert-2015"].forEach(id => {
     const btn = document.getElementById('btn-volver-ficha-' + id);
     if (btn) {
         btn.addEventListener('click', () => {
@@ -19368,6 +19379,17 @@ const FICHAS_TECNICAS_TITULOS = {
     "space-jam-a-new-legacy-2021": "Space Jam: A New Legacy",
     "challengers-2024": "Challengers",
     "the-drama-2026": "The Drama",
+    "primetime-2026": "Primetime",
+    "die-my-love-2025": "Die My Love",
+    "mickey-17-2025": "Mickey 17",
+    "the-lighthouse-2019": "The Lighthouse",
+    "waiting-for-the-barbarians-2019": "Waiting for the Barbarians",
+    "high-life-2018": "High Life",
+    "damsel-2018": "Damsel",
+    "good-time-2017": "Good Time",
+    "the-childhood-of-a-leader-2015": "The Childhood of a Leader",
+    "life-2015": "Life",
+    "queen-of-the-desert-2015": "Queen of the Desert",
     "parks-and-recreation-serie": "Parks and Recreation",
     "moneyball-2011": "Moneyball",
     "passengers-2016": "Passengers",
@@ -21490,6 +21512,109 @@ const REPARTO_PELICULAS = {
             { actor: "Zendaya", personaje: "Tashi Donaldson" },
             { actor: "Mike Faist", personaje: "Art" },
             { actor: "Josh O'Connor", personaje: "Patrick" }
+        ]
+    },
+    "primetime-2026": {
+        director: "Lance Oppenheim",
+        elenco: [
+            { actor: "Robert Pattinson", personaje: "Chris Hansen" },
+            { actor: "Merritt Wever", personaje: "Andie Bender" },
+            { actor: "Skyler Gisondo", personaje: "Dan Plum" },
+            { actor: "Matthew Maher", personaje: "Xavier Von Erck" }
+        ]
+    },
+    "die-my-love-2025": {
+        director: "Lynne Ramsay",
+        elenco: [
+            { actor: "Jennifer Lawrence", personaje: "Grace" },
+            { actor: "Robert Pattinson", personaje: "Jackson" },
+            { actor: "Sissy Spacek", personaje: "Pam" },
+            { actor: "LaKeith Stanfield", personaje: "Karl" },
+            { actor: "Nick Nolte", personaje: "Harry" }
+        ]
+    },
+    "mickey-17-2025": {
+        director: "Bong Joon Ho",
+        elenco: [
+            { actor: "Robert Pattinson", personaje: "Mickey Barnes" },
+            { actor: "Naomi Ackie", personaje: "Nasha" },
+            { actor: "Steven Yeun", personaje: "Timo" },
+            { actor: "Mark Ruffalo", personaje: "Kenneth Marshall" },
+            { actor: "Toni Collette", personaje: "Ylfa" }
+        ]
+    },
+    "the-lighthouse-2019": {
+        director: "Robert Eggers",
+        elenco: [
+            { actor: "Robert Pattinson", personaje: "Thomas Howard" },
+            { actor: "Willem Dafoe", personaje: "Thomas Wake" }
+        ]
+    },
+    "waiting-for-the-barbarians-2019": {
+        director: "Ciro Guerra",
+        elenco: [
+            { actor: "Mark Rylance", personaje: "El Magistrado" },
+            { actor: "Johnny Depp", personaje: "Coronel Joll" },
+            { actor: "Robert Pattinson", personaje: "Oficial Mandel" },
+            { actor: "Gana Bayarsaikhan", personaje: "La Chica" },
+            { actor: "Greta Scacchi", personaje: "Mai" }
+        ]
+    },
+    "high-life-2018": {
+        director: "Claire Denis",
+        elenco: [
+            { actor: "Robert Pattinson", personaje: "Monte" },
+            { actor: "Juliette Binoche", personaje: "Dibs" },
+            { actor: "Mia Goth", personaje: "Boyse" },
+            { actor: "André 3000", personaje: "Tcherny" },
+            { actor: "Agata Buzek", personaje: "Nansen" }
+        ]
+    },
+    "damsel-2018": {
+        director: "David Zellner y Nathan Zellner",
+        elenco: [
+            { actor: "Robert Pattinson", personaje: "Samuel Alabaster" },
+            { actor: "Mia Wasikowska", personaje: "Penelope" },
+            { actor: "David Zellner", personaje: "Parson Henry" },
+            { actor: "Nathan Zellner", personaje: "Rufus Cornell" },
+            { actor: "Robert Forster", personaje: "Old Preacher" }
+        ]
+    },
+    "good-time-2017": {
+        director: "Josh Safdie y Benny Safdie",
+        elenco: [
+            { actor: "Robert Pattinson", personaje: "Connie Nikas" },
+            { actor: "Benny Safdie", personaje: "Nick Nikas" },
+            { actor: "Buddy Duress", personaje: "Ray" },
+            { actor: "Taliah Webster", personaje: "Crystal" },
+            { actor: "Jennifer Jason Leigh", personaje: "Corey Ellman" }
+        ]
+    },
+    "the-childhood-of-a-leader-2015": {
+        director: "Brady Corbet",
+        elenco: [
+            { actor: "Bérénice Bejo", personaje: "La Madre" },
+            { actor: "Liam Cunningham", personaje: "El Padre" },
+            { actor: "Stacy Martin", personaje: "Adelaide" },
+            { actor: "Robert Pattinson", personaje: "Charles Marker" }
+        ]
+    },
+    "life-2015": {
+        director: "Anton Corbijn",
+        elenco: [
+            { actor: "Robert Pattinson", personaje: "Dennis Stock" },
+            { actor: "Dane DeHaan", personaje: "James Dean" },
+            { actor: "Joel Edgerton", personaje: "John Morris" },
+            { actor: "Ben Kingsley", personaje: "Jack Warner" }
+        ]
+    },
+    "queen-of-the-desert-2015": {
+        director: "Werner Herzog",
+        elenco: [
+            { actor: "Nicole Kidman", personaje: "Gertrude Bell" },
+            { actor: "James Franco", personaje: "Henry Cadogan" },
+            { actor: "Robert Pattinson", personaje: "T. E. Lawrence" },
+            { actor: "Damian Lewis", personaje: "Richard Wylie" }
         ]
     },
     "the-drama-2026": {
