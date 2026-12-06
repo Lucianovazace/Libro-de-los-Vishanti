@@ -2111,6 +2111,14 @@ const listaMedia = [
     { titulo: "Ava", categoria: "colin-farrell", subtipo: "2020", tipo: "Película", fichaTecnicaId: "ava-2020", poster: "https://image.tmdb.org/t/p/w500/zhLOFPMtQ3oSGTs3X8mwK4c15JQ.jpg" },
     { titulo: "Miss Julie", categoria: "colin-farrell", subtipo: "2010", tipo: "Película", fichaTecnicaId: "miss-julie-2014", poster: "https://image.tmdb.org/t/p/w500/11X9DZGT3P7bJhWxfwFdCkWHILS.jpg" },
     { titulo: "London Boulevard", categoria: "colin-farrell", subtipo: "2010", tipo: "Película", fichaTecnicaId: "london-boulevard-2010", poster: "https://image.tmdb.org/t/p/w500/yCBiAP4CYzElil7eqjHFcNMw4Kr.jpg" },
+    { titulo: "Ballad of a Small Player", categoria: "colin-farrell", subtipo: "2020", tipo: "Película", fichaTecnicaId: "ballad-of-a-small-player-2025", poster: "https://image.tmdb.org/t/p/w500/yiXpXNiBWENaSJmdKfoT5DU0bL4.jpg" },
+    { titulo: "Thirteen Lives", categoria: "colin-farrell", subtipo: "2020", tipo: "Película", fichaTecnicaId: "thirteen-lives-2022", poster: "https://image.tmdb.org/t/p/w500/yi5KcJqFxy0D6yP8nCfcF8gJGg5.jpg" },
+    { titulo: "Voyagers", categoria: "colin-farrell", subtipo: "2020", tipo: "Película", fichaTecnicaId: "voyagers-2021", poster: "https://image.tmdb.org/t/p/w500/gn2vCmWO7jQBBto9SYuBHYZARaU.jpg" },
+    { titulo: "Artemis Fowl", categoria: "colin-farrell", subtipo: "2020", tipo: "Película", fichaTecnicaId: "artemis-fowl-2020", poster: "https://image.tmdb.org/t/p/w500/tI8ocADh22GtQFV28vGHaBZVb0U.jpg" },
+    { titulo: "The Gentlemen", categoria: "colin-farrell", subtipo: "2020", tipo: "Película", fichaTecnicaId: "the-gentlemen-2020", poster: "https://image.tmdb.org/t/p/w500/jtrhTYB7xSrJxR1vusu99nvnZ1g.jpg" },
+    { titulo: "Dumbo", categoria: "colin-farrell", subtipo: "2010", tipo: "Película", fichaTecnicaId: "dumbo-2019", poster: "https://image.tmdb.org/t/p/w500/A7XkpLfNH0El2yyDLc4b0KLAKvE.jpg" },
+    { titulo: "Widows", categoria: "colin-farrell", subtipo: "2010", tipo: "Película", fichaTecnicaId: "widows-2018", poster: "https://image.tmdb.org/t/p/w500/d31SGJSaX29ba5ZUbZcesGoDE7I.jpg" },
+    { titulo: "The Killing of a Sacred Deer", categoria: "colin-farrell", subtipo: "2010", tipo: "Película", fichaTecnicaId: "the-killing-of-a-sacred-deer-2017", poster: "https://image.tmdb.org/t/p/w500/e4DGlsc9g0h5AyoyvvAuIRnofN7.jpg" },
     { titulo: "Drop Dead Gorgeous", categoria: "amy-adams", subtipo: "1990", tipo: "Película", fichaTecnicaId: "drop-dead-gorgeous-1999", poster: "https://image.tmdb.org/t/p/w500/vbzrmgFQbOlTSSUQjE4JaObHy7R.jpg" },
     { titulo: "Psycho Beach Party", categoria: "amy-adams", subtipo: "2000", tipo: "Película", fichaTecnicaId: "psycho-beach-party-2000", poster: "https://image.tmdb.org/t/p/w500/kBqUuopIxvxZTkDa63BJTppFMCY.jpg" },
     { titulo: "Cruel Intentions 2", categoria: "amy-adams", subtipo: "2000", tipo: "Película", fichaTecnicaId: "cruel-intentions-2-2001", poster: "https://image.tmdb.org/t/p/w500/u6qRlGYOOcVJDJtdiUtDfI2rtdA.jpg" },
@@ -2366,6 +2374,7 @@ const listaMedia = [
     { titulo: "Shake It Up", categoria: "zendaya", subtipo: "2010", tipo: "Serie", fichaTecnicaId: "shake-it-up-2010-serie", poster: "https://image.tmdb.org/t/p/w500/xeO5PVG0JzeqejavT6azY7QV82p.jpg" },
     { titulo: "Frenemies", categoria: "zendaya", subtipo: "2010", tipo: "Película", fichaTecnicaId: "frenemies-2012", poster: "https://image.tmdb.org/t/p/w500/tYrFy4qsmjq1x7ckZwyi25NE8Dk.jpg" },
     { titulo: "Zapped", categoria: "zendaya", subtipo: "2010", tipo: "Película", fichaTecnicaId: "zapped-2014", poster: "https://image.tmdb.org/t/p/w500/ql1OIPj2FgxO6FlRMhGfWlzA83N.jpg" },
+    { titulo: "Super Buddies", categoria: "zendaya", subtipo: "2010", tipo: "Película", fichaTecnicaId: "super-buddies-2013", poster: "https://image.tmdb.org/t/p/w500/2qYLHvdNfl9dqQnkKwVU2Yiw2CZ.jpg" },
     { titulo: "K.C. Undercover", categoria: "zendaya", subtipo: "2010", tipo: "Serie", fichaTecnicaId: "kc-undercover-2015-serie", poster: "https://image.tmdb.org/t/p/w500/1tq8ao1v28f6DpNfUVMKyiruBwl.jpg" },
     { titulo: "Duck Duck Goose", categoria: "zendaya", subtipo: "2010", tipo: "Película", fichaTecnicaId: "duck-duck-goose-2018", poster: "https://image.tmdb.org/t/p/w500/6afJUBixWhtz6xyfONHI7zSKiCC.jpg" },
     { titulo: "Smallfoot", categoria: "zendaya", subtipo: "2010", tipo: "Película", fichaTecnicaId: "smallfoot-2018", poster: "https://image.tmdb.org/t/p/w500/3HrHs1bbq8LgC8Cye2c5zL3H0kO.jpg" },
@@ -13155,7 +13164,7 @@ document.addEventListener('click', (e) => {
 // Para sumar otra cartilla, agregá su grilla acá.
 // ==========================================
 var ORDEN_LANZAMIENTO_CARTILLAS = {
-    "seccion-zendaya": {"Shake It Up": "2010-11-07", "Frenemies": "2012-01-13", "Zapped": "2014-06-27", "K.C. Undercover": "2015-01-18", "Spider-Man: Homecoming": "2017-07-07", "The Greatest Showman": "2017-12-20", "Duck Duck Goose": "2018-07-20", "Smallfoot": "2018-09-28", "The OA": "2016-12-16", "Euphoria": "2019-06-16", "Spider-Man: Far From Home": "2019-07-02", "Malcolm & Marie": "2021-02-05", "Space Jam: A New Legacy": "2021-07-16", "Dune: Parte Uno": "2021-10-22", "Spider-Man: No Way Home": "2021-12-17", "Dune: Parte Dos": "2024-03-01", "Challengers": "2024-04-25", "The Drama": "2026-04-09", "The Odyssey": "2026-07-17", "Spider-Man: Brand New Day": "2026-07-31"},
+    "seccion-zendaya": {"Shake It Up": "2010-11-07", "Frenemies": "2012-01-13", "Zapped": "2014-06-27", "K.C. Undercover": "2015-01-18", "Spider-Man: Homecoming": "2017-07-07", "The Greatest Showman": "2017-12-20", "Super Buddies": "2013-08-27", "Duck Duck Goose": "2018-07-20", "Smallfoot": "2018-09-28", "The OA": "2016-12-16", "Euphoria": "2019-06-16", "Spider-Man: Far From Home": "2019-07-02", "Malcolm & Marie": "2021-02-05", "Space Jam: A New Legacy": "2021-07-16", "Dune: Parte Uno": "2021-10-22", "Spider-Man: No Way Home": "2021-12-17", "Dune: Parte Dos": "2024-03-01", "Challengers": "2024-04-25", "The Drama": "2026-04-09", "The Odyssey": "2026-07-17", "Spider-Man: Brand New Day": "2026-07-31"},
     'seccion-isabela-merced': {
         'Spirit Untamed': '2021-06-04', 'Sweet Girl': '2021-08-20', 'Maya and the Three': '2021-10-22',
         'Spirit & Friends': '2022-02-12', 'Father of the Bride': '2022-06-16', 'Rosaline': '2022-10-14',
@@ -18891,7 +18900,7 @@ if (btnVolverFichaHawkeyeSerie) {
     }
 });
 
-["shake-it-up-2010-serie", "frenemies-2012", "zapped-2014", "kc-undercover-2015-serie", "duck-duck-goose-2018", "smallfoot-2018", "euphoria-2019-serie", "the-oa-2016-serie", "malcolm-and-marie-2021", "space-jam-a-new-legacy-2021", "challengers-2024", "the-drama-2026"].forEach(id => {
+["shake-it-up-2010-serie", "super-buddies-2013", "frenemies-2012", "zapped-2014", "kc-undercover-2015-serie", "duck-duck-goose-2018", "smallfoot-2018", "euphoria-2019-serie", "the-oa-2016-serie", "malcolm-and-marie-2021", "space-jam-a-new-legacy-2021", "challengers-2024", "the-drama-2026"].forEach(id => {
     const btn = document.getElementById('btn-volver-ficha-' + id);
     if (btn) {
         btn.addEventListener('click', () => {
@@ -18911,6 +18920,18 @@ if (btnVolverFichaHawkeyeSerie) {
             const idOrigen = seccionFicha ? seccionFicha.dataset.origen : '';
             const seccionOrigen = idOrigen ? document.getElementById(idOrigen) : null;
             cambiarSeccion(seccionOrigen || document.getElementById('seccion-chris-pratt'));
+        });
+    }
+});
+
+["ballad-of-a-small-player-2025", "thirteen-lives-2022", "voyagers-2021", "artemis-fowl-2020", "the-gentlemen-2020", "dumbo-2019", "widows-2018", "the-killing-of-a-sacred-deer-2017"].forEach(id => {
+    const btn = document.getElementById('btn-volver-ficha-' + id);
+    if (btn) {
+        btn.addEventListener('click', () => {
+            const seccionFicha = document.getElementById('seccion-ficha-' + id);
+            const idOrigen = seccionFicha ? seccionFicha.dataset.origen : '';
+            const seccionOrigen = idOrigen ? document.getElementById(idOrigen) : null;
+            cambiarSeccion(seccionOrigen || document.getElementById('seccion-colin-farrell'));
         });
     }
 });
@@ -19247,6 +19268,15 @@ const FICHAS_TECNICAS_TITULOS = {
     "shake-it-up-2010-serie": "Shake It Up",
     "frenemies-2012": "Frenemies",
     "zapped-2014": "Zapped",
+    "super-buddies-2013": "Super Buddies",
+    "ballad-of-a-small-player-2025": "Ballad of a Small Player",
+    "thirteen-lives-2022": "Thirteen Lives",
+    "voyagers-2021": "Voyagers",
+    "artemis-fowl-2020": "Artemis Fowl",
+    "the-gentlemen-2020": "The Gentlemen",
+    "dumbo-2019": "Dumbo",
+    "widows-2018": "Widows",
+    "the-killing-of-a-sacred-deer-2017": "The Killing of a Sacred Deer",
     "kc-undercover-2015-serie": "K.C. Undercover",
     "duck-duck-goose-2018": "Duck Duck Goose",
     "smallfoot-2018": "Smallfoot",
@@ -20840,6 +20870,97 @@ const REPARTO_PELICULAS = {
             { actor: "Mary Mouser", personaje: "Savannah / Emma" },
             { actor: "Nick Robinson", personaje: "Jake Logan" },
             { actor: "Stefanie Scott", personaje: "Julianne" }
+        ]
+    },
+    "super-buddies-2013": {
+        director: "Robert Vince",
+        elenco: [
+            { actor: "Michael Teigen", personaje: "Sheriff Dan" },
+            { actor: "Tim Conway", personaje: "Deputy Sniffer" },
+            { actor: "Genevieve Hannelius", personaje: "Rosebud" },
+            { actor: "Zendaya", personaje: "Lollipop (voz)" }
+        ]
+    },
+    "ballad-of-a-small-player-2025": {
+        director: "Edward Berger",
+        elenco: [
+            { actor: "Colin Farrell", personaje: "Lord Doyle" },
+            { actor: "Fala Chen", personaje: "Dao Ming" },
+            { actor: "Tilda Swinton", personaje: "Cynthia Blithe" },
+            { actor: "Deanie Ip", personaje: "Grandma" },
+            { actor: "Alex Jennings", personaje: "Adrian Lippett" }
+        ]
+    },
+    "thirteen-lives-2022": {
+        director: "Ron Howard",
+        elenco: [
+            { actor: "Viggo Mortensen", personaje: "Rick Stanton" },
+            { actor: "Colin Farrell", personaje: "John Volanthen" },
+            { actor: "Joel Edgerton", personaje: "Harry Harris" },
+            { actor: "Tom Bateman", personaje: "Chris Jewell" },
+            { actor: "Paul Gleeson", personaje: "Jason Mallinson" }
+        ]
+    },
+    "voyagers-2021": {
+        director: "Neil Burger",
+        elenco: [
+            { actor: "Tye Sheridan", personaje: "Christopher" },
+            { actor: "Lily-Rose Depp", personaje: "Sela" },
+            { actor: "Fionn Whitehead", personaje: "Zac" },
+            { actor: "Colin Farrell", personaje: "Richard" },
+            { actor: "Chanté Adams", personaje: "Phoebe" }
+        ]
+    },
+    "artemis-fowl-2020": {
+        director: "Kenneth Branagh",
+        elenco: [
+            { actor: "Ferdia Shaw", personaje: "Artemis Fowl II" },
+            { actor: "Colin Farrell", personaje: "Artemis Fowl I" },
+            { actor: "Lara McDonnell", personaje: "Holly Short" },
+            { actor: "Josh Gad", personaje: "Mulch Diggums" }
+        ]
+    },
+    "the-gentlemen-2020": {
+        director: "Guy Ritchie",
+        elenco: [
+            { actor: "Matthew McConaughey", personaje: "Michael Pearson" },
+            { actor: "Charlie Hunnam", personaje: "Ray" },
+            { actor: "Michelle Dockery", personaje: "Rosalind Pearson" },
+            { actor: "Jeremy Strong", personaje: "Matthew" },
+            { actor: "Colin Farrell", personaje: "Coach" },
+            { actor: "Henry Golding", personaje: "Dry Eye" }
+        ]
+    },
+    "dumbo-2019": {
+        director: "Tim Burton",
+        elenco: [
+            { actor: "Colin Farrell", personaje: "Holt Farrier" },
+            { actor: "Michael Keaton", personaje: "V. A. Vandevere" },
+            { actor: "Danny DeVito", personaje: "Max Medici" },
+            { actor: "Eva Green", personaje: "Colette Marchant" },
+            { actor: "Nico Parker", personaje: "Milly Farrier" }
+        ]
+    },
+    "widows-2018": {
+        director: "Steve McQueen",
+        elenco: [
+            { actor: "Viola Davis", personaje: "Veronica Rawlings" },
+            { actor: "Michelle Rodriguez", personaje: "Linda" },
+            { actor: "Elizabeth Debicki", personaje: "Alice" },
+            { actor: "Cynthia Erivo", personaje: "Belle" },
+            { actor: "Colin Farrell", personaje: "Jack Mulligan" },
+            { actor: "Robert Duvall", personaje: "Tom Mulligan" },
+            { actor: "Liam Neeson", personaje: "Harry Rawlings" }
+        ]
+    },
+    "the-killing-of-a-sacred-deer-2017": {
+        director: "Yorgos Lanthimos",
+        elenco: [
+            { actor: "Colin Farrell", personaje: "Steven Murphy" },
+            { actor: "Nicole Kidman", personaje: "Anna Murphy" },
+            { actor: "Barry Keoghan", personaje: "Martin Lang" },
+            { actor: "Raffey Cassidy", personaje: "Kim Murphy" },
+            { actor: "Sunny Suljic", personaje: "Bob Murphy" }
         ]
     },
     "zapped-2014": {
