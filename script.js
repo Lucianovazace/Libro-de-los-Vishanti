@@ -2900,6 +2900,69 @@ const listaMedia = [
     { titulo: "Ballerina", categoria: "keanu-reeves", subtipo: "2020", tipo: "Película", fichaTecnicaId: "ballerina-2025", poster: "https://image.tmdb.org/t/p/w500/2VUmvqsHb6cEtdfscEA6fqqVzLg" },
     { titulo: "Toy Story 5", categoria: "keanu-reeves", subtipo: "2020", tipo: "Película", fichaTecnicaId: "toy-story-5-2026", poster: "https://image.tmdb.org/t/p/w500/sfQtVlIHljToOwYjhe21KPGzZWK" },
     { titulo: "Outcome", categoria: "keanu-reeves", subtipo: "2020", tipo: "Película", fichaTecnicaId: "outcome-2026", poster: "https://image.tmdb.org/t/p/w500/kSzcpfbTy2pXHGvrVU2WhQTo6oU" },
+    { titulo: "A Nightmare on Elm Street", categoria: "johnny-depp", subtipo: "1980", tipo: "Película", fichaTecnicaId: "a-nightmare-on-elm-street-1984", poster: "https://image.tmdb.org/t/p/w500/b9rMHAAKISRmIonaQd9Cccx0S4X" },
+    { titulo: "Platoon", categoria: "johnny-depp", subtipo: "1980", tipo: "Película", fichaTecnicaId: "platoon-1986", poster: "https://image.tmdb.org/t/p/w500/m3mmFkPQKvPZq5exmh0bDuXlD9T" },
+    { titulo: "R.P.G.", categoria: "johnny-depp", subtipo: "1980", tipo: "Película", fichaTecnicaId: "r-p-g-1986", poster: "https://image.tmdb.org/t/p/w500/mIZysjiQmprxhR9v2htoudyrd2J" },
+    { titulo: "Slow Burn", categoria: "johnny-depp", subtipo: "1980", tipo: "Película", fichaTecnicaId: "slow-burn-1986", poster: "https://image.tmdb.org/t/p/w500/b1F3cD9NDSAxD2ym37AeQnIlZGd" },
+    { titulo: "Cry-Baby", categoria: "johnny-depp", subtipo: "1990", tipo: "Película", fichaTecnicaId: "cry-baby-1990", poster: "https://image.tmdb.org/t/p/w500/u0TXhsAgkzLaLv9n8QnxWmZQAwT" },
+    { titulo: "Edward Scissorhands", categoria: "johnny-depp", subtipo: "1990", tipo: "Película", fichaTecnicaId: "edward-scissorhands-1990", poster: "https://image.tmdb.org/t/p/w500/e0FqKFvGPdQNWG8tF9cZBtev9Em" },
+    { titulo: "Arizona Dream", categoria: "johnny-depp", subtipo: "1990", tipo: "Película", fichaTecnicaId: "arizona-dream-1993", poster: "https://image.tmdb.org/t/p/w500/jNhRjc1Q9l6tFo5aHdl8UZJPdKy" },
+    { titulo: "Benny & Joon", categoria: "johnny-depp", subtipo: "1990", tipo: "Película", fichaTecnicaId: "benny-joon-1993", poster: "https://image.tmdb.org/t/p/w500/5F6IWdsD3TqT7XA5r2LLjx9B73L" },
+    { titulo: "What's Eating Gilbert Grape", categoria: "johnny-depp", subtipo: "1990", tipo: "Película", fichaTecnicaId: "whats-eating-gilbert-grape-1993", poster: "https://image.tmdb.org/t/p/w500/8FxWgsfDNosewo7H65oE4QkOb7g" },
+    { titulo: "Ed Wood", categoria: "johnny-depp", subtipo: "1990", tipo: "Película", fichaTecnicaId: "ed-wood-1994", poster: "https://image.tmdb.org/t/p/w500/n8SrO3WbyuY2b6KazogqbQF348C" },
+    { titulo: "Don Juan DeMarco", categoria: "johnny-depp", subtipo: "1990", tipo: "Película", fichaTecnicaId: "don-juan-demarco-1994", poster: "https://image.tmdb.org/t/p/w500/fe0TuYz9jCKUba2Omj48K8bWJ8z" },
+    { titulo: "Nick of Time", categoria: "johnny-depp", subtipo: "1990", tipo: "Película", fichaTecnicaId: "nick-of-time-1995", poster: "https://image.tmdb.org/t/p/w500/A1FJwUVg84sQSjHVz5jVMXQvifJ" },
+    { titulo: "Dead Man", categoria: "johnny-depp", subtipo: "1990", tipo: "Película", fichaTecnicaId: "dead-man-1995", poster: "https://image.tmdb.org/t/p/w500/jX3wGBVoYoAY3IixBpwYk1fjT4z" },
+    { titulo: "The Brave", categoria: "johnny-depp", subtipo: "1990", tipo: "Película", fichaTecnicaId: "the-brave-1997", poster: "https://image.tmdb.org/t/p/w500/Img3pLjIsZQbOzAqei0v5920Vi" },
+    { titulo: "Donnie Brasco", categoria: "johnny-depp", subtipo: "1990", tipo: "Película", fichaTecnicaId: "donnie-brasco-1997", poster: "https://image.tmdb.org/t/p/w500/xtKLvpOfARi1XVm8u2FTdhY5Piq" },
+    { titulo: "Fear and Loathing in Las Vegas", categoria: "johnny-depp", subtipo: "1990", tipo: "Película", fichaTecnicaId: "fear-and-loathing-in-las-vegas-1998", poster: "https://image.tmdb.org/t/p/w500/tisNLcMkxryU2zxhi0PiyDFqhm0" },
+    { titulo: "Sleepy Hollow", categoria: "johnny-depp", subtipo: "1990", tipo: "Película", fichaTecnicaId: "sleepy-hollow-1999", poster: "https://image.tmdb.org/t/p/w500/1GuK965FLJxqUw9fd1pmvjbFAlv" },
+    { titulo: "The Astronaut's Wife", categoria: "johnny-depp", subtipo: "1990", tipo: "Película", fichaTecnicaId: "the-astronauts-wife-1999", poster: "https://image.tmdb.org/t/p/w500/54RGJ6INW9ERG8IaalmMKbbDgwH" },
+    { titulo: "The Ninth Gate", categoria: "johnny-depp", subtipo: "1990", tipo: "Película", fichaTecnicaId: "the-ninth-gate-1999", poster: "https://image.tmdb.org/t/p/w500/rxw9l9YNL14ODdmAavUwHLBjiDo" },
+    { titulo: "Chocolat", categoria: "johnny-depp", subtipo: "2000", tipo: "Película", fichaTecnicaId: "chocolat-2000", poster: "https://image.tmdb.org/t/p/w500/lnwPvyj8UR7MetG2pQ92453IIoR" },
+    { titulo: "The Man Who Cried", categoria: "johnny-depp", subtipo: "2000", tipo: "Película", fichaTecnicaId: "the-man-who-cried-2000", poster: "https://image.tmdb.org/t/p/w500/CDX8xSVzufb32GGWdVH2H5eUGW" },
+    { titulo: "Before Night Falls", categoria: "johnny-depp", subtipo: "2000", tipo: "Película", fichaTecnicaId: "before-night-falls-2000", poster: "https://image.tmdb.org/t/p/w500/kb2dqj73cfmt6qHAh1ySIlVm6v0" },
+    { titulo: "Blow", categoria: "johnny-depp", subtipo: "2000", tipo: "Película", fichaTecnicaId: "blow-2001", poster: "https://image.tmdb.org/t/p/w500/yYZFVfk8aeMP4GxBSU9MTvqs9mJ" },
+    { titulo: "From Hell", categoria: "johnny-depp", subtipo: "2000", tipo: "Película", fichaTecnicaId: "from-hell-2001", poster: "https://image.tmdb.org/t/p/w500/t2WpWM8nBO4sULXr2bDfNEt4qgr" },
+    { titulo: "Pirates of the Caribbean: The Curse of the Black Pearl", categoria: "johnny-depp", subtipo: "2000", tipo: "Película", fichaTecnicaId: "pirates-of-the-caribbean-the-curse-of-the-black-pearl-2003", poster: "https://image.tmdb.org/t/p/w500/poHwCZeWzJCShH7tOjg8RIoyjcw" },
+    { titulo: "Once Upon a Time in Mexico", categoria: "johnny-depp", subtipo: "2000", tipo: "Película", fichaTecnicaId: "once-upon-a-time-in-mexico-2003", poster: "https://image.tmdb.org/t/p/w500/ETUpGxmLocsfER8GT8w5sOkRG0" },
+    { titulo: "Finding Neverland", categoria: "johnny-depp", subtipo: "2000", tipo: "Película", fichaTecnicaId: "finding-neverland-2004", poster: "https://image.tmdb.org/t/p/w500/A9jgLICNCEb3lvWdNaIKAG9pRdp" },
+    { titulo: "Secret Window", categoria: "johnny-depp", subtipo: "2000", tipo: "Película", fichaTecnicaId: "secret-window-2004", poster: "https://image.tmdb.org/t/p/w500/hvzw4wufKZkDCTPVeG71Z7pGfZh" },
+    { titulo: "The Libertine", categoria: "johnny-depp", subtipo: "2000", tipo: "Película", fichaTecnicaId: "the-libertine-2004", poster: "https://image.tmdb.org/t/p/w500/11bd8chDHTPWUaUwIYIVIfwS99u" },
+    { titulo: "Corpse Bride", categoria: "johnny-depp", subtipo: "2000", tipo: "Película", fichaTecnicaId: "corpse-bride-2005", poster: "https://image.tmdb.org/t/p/w500/3RAoVTxUk1OzZClscAsynuu670p" },
+    { titulo: "Charlie and the Chocolate Factory", categoria: "johnny-depp", subtipo: "2000", tipo: "Película", fichaTecnicaId: "charlie-and-the-chocolate-factory-2005", poster: "https://image.tmdb.org/t/p/w500/iKP6wg3c6COUe8gYutoGG7qcPnO" },
+    { titulo: "Pirates of the Caribbean: Dead Man's Chest", categoria: "johnny-depp", subtipo: "2000", tipo: "Película", fichaTecnicaId: "pirates-of-the-caribbean-dead-mans-chest-2006", poster: "https://image.tmdb.org/t/p/w500/uXEqmloGyP7UXAiphJUu2v2pcuE" },
+    { titulo: "Pirates of the Caribbean: At World's End", categoria: "johnny-depp", subtipo: "2000", tipo: "Película", fichaTecnicaId: "pirates-of-the-caribbean-at-worlds-end-2007", poster: "https://image.tmdb.org/t/p/w500/jGWpG4YhpQwVmjyHEGkxEkeRf0S" },
+    { titulo: "Sweeney Todd: The Demon Barber of Fleet Street", categoria: "johnny-depp", subtipo: "2000", tipo: "Película", fichaTecnicaId: "sweeney-todd-the-demon-barber-of-fleet-street-2007", poster: "https://image.tmdb.org/t/p/w500/gAW4J1bkRjZKmFsJsIiOBASeoAp" },
+    { titulo: "The Imaginarium of Doctor Parnassus", categoria: "johnny-depp", subtipo: "2000", tipo: "Película", fichaTecnicaId: "the-imaginarium-of-doctor-parnassus-2009", poster: "https://image.tmdb.org/t/p/w500/DtrqQHa0wT9AWrk2WA9beROJJx" },
+    { titulo: "Public Enemies", categoria: "johnny-depp", subtipo: "2000", tipo: "Película", fichaTecnicaId: "public-enemies-2009", poster: "https://image.tmdb.org/t/p/w500/3KgtekisQBrHRsm2cD5UOB6Ce3k" },
+    { titulo: "The Tourist", categoria: "johnny-depp", subtipo: "2010", tipo: "Película", fichaTecnicaId: "the-tourist-2010", poster: "https://image.tmdb.org/t/p/w500/vVmek9VTnsfpQTIFWtL9h4HhOIP" },
+    { titulo: "Alice in Wonderland", categoria: "johnny-depp", subtipo: "2010", tipo: "Película", fichaTecnicaId: "alice-in-wonderland-2010", poster: "https://image.tmdb.org/t/p/w500/o0kre9wRCZz3jjSjaru7QU0UtFz" },
+    { titulo: "Pirates of the Caribbean: On Stranger Tides", categoria: "johnny-depp", subtipo: "2010", tipo: "Película", fichaTecnicaId: "pirates-of-the-caribbean-on-stranger-tides-2011", poster: "https://image.tmdb.org/t/p/w500/keGfSvCmYj7CvdRx36OdVrAEibE" },
+    { titulo: "Rango", categoria: "johnny-depp", subtipo: "2010", tipo: "Película", fichaTecnicaId: "rango-2011", poster: "https://image.tmdb.org/t/p/w500/A5MP1guV8pbruieG0tnpPIbaJtt" },
+    { titulo: "The Rum Diary", categoria: "johnny-depp", subtipo: "2010", tipo: "Película", fichaTecnicaId: "the-rum-diary-2011", poster: "https://image.tmdb.org/t/p/w500/uErFROiMrpk7owQWKK3bpD4hSJs" },
+    { titulo: "Dark Shadows", categoria: "johnny-depp", subtipo: "2010", tipo: "Película", fichaTecnicaId: "dark-shadows-2012", poster: "https://image.tmdb.org/t/p/w500/fd9Ck4cxVlmtXsbeGtQW7WFuUFI" },
+    { titulo: "The Lone Ranger", categoria: "johnny-depp", subtipo: "2010", tipo: "Película", fichaTecnicaId: "the-lone-ranger-2013", poster: "https://image.tmdb.org/t/p/w500/yDuJGq8biNMW7zM3w95UaDJv0KG" },
+    { titulo: "Tusk", categoria: "johnny-depp", subtipo: "2010", tipo: "Película", fichaTecnicaId: "tusk-2014", poster: "https://image.tmdb.org/t/p/w500/pA2SgITmH0lzet9Nn5cxeinRKMv" },
+    { titulo: "Transcendence", categoria: "johnny-depp", subtipo: "2010", tipo: "Película", fichaTecnicaId: "transcendence-2014", poster: "https://image.tmdb.org/t/p/w500/i3JqPtiJWnidaif3UA2K2Eng0hp" },
+    { titulo: "Lucky Them", categoria: "johnny-depp", subtipo: "2010", tipo: "Película", fichaTecnicaId: "lucky-them-2013", poster: "https://image.tmdb.org/t/p/w500/5DxrA5t9synimM571W8G9c1YRTx" },
+    { titulo: "Into the Woods", categoria: "johnny-depp", subtipo: "2010", tipo: "Película", fichaTecnicaId: "into-the-woods-2014", poster: "https://image.tmdb.org/t/p/w500/pf0TdnITu380Zp8DMQx0jcwDsAS" },
+    { titulo: "Black Mass", categoria: "johnny-depp", subtipo: "2010", tipo: "Película", fichaTecnicaId: "black-mass-2015", poster: "https://image.tmdb.org/t/p/w500/zfwciv4LIJkNQsfuhYGv0Nkiweg" },
+    { titulo: "Mortdecai", categoria: "johnny-depp", subtipo: "2010", tipo: "Película", fichaTecnicaId: "mortdecai-2015", poster: "https://image.tmdb.org/t/p/w500/zIRDhdAuMevOuY2vs3s1HNcqDq7" },
+    { titulo: "Fantastic Beasts and Where to Find Them", categoria: "johnny-depp", subtipo: "2010", tipo: "Película", fichaTecnicaId: "fantastic-beasts-and-where-to-find-them-2016", poster: "https://image.tmdb.org/t/p/w500/h6NYfVUyM6CDURtZSnBpz647Ldd" },
+    { titulo: "Alice Through the Looking Glass", categoria: "johnny-depp", subtipo: "2010", tipo: "Película", fichaTecnicaId: "alice-through-the-looking-glass-2016", poster: "https://image.tmdb.org/t/p/w500/kbGamUkYfgKIYIrU8kW5oc0NatZ" },
+    { titulo: "Yoga Hosers", categoria: "johnny-depp", subtipo: "2010", tipo: "Película", fichaTecnicaId: "yoga-hosers-2016", poster: "https://image.tmdb.org/t/p/w500/cc40P3lKEiK0H8ZSd8hmBBI0HEV" },
+    { titulo: "Pirates of the Caribbean: Dead Men Tell No Tales", categoria: "johnny-depp", subtipo: "2010", tipo: "Película", fichaTecnicaId: "pirates-of-the-caribbean-dead-men-tell-no-tales-2017", poster: "https://image.tmdb.org/t/p/w500/6lAPOAFYFWIO3SQRemEY2wInQMC" },
+    { titulo: "Murder on the Orient Express", categoria: "johnny-depp", subtipo: "2010", tipo: "Película", fichaTecnicaId: "murder-on-the-orient-express-2017", poster: "https://image.tmdb.org/t/p/w500/7GtdJU6iAg6fjQu3E3zta3bIAQh" },
+    { titulo: "London Fields", categoria: "johnny-depp", subtipo: "2010", tipo: "Película", fichaTecnicaId: "london-fields-2018", poster: "https://image.tmdb.org/t/p/w500/7OfQVm5GexlAREp8FoR4ILxp35T" },
+    { titulo: "Sherlock Gnomes", categoria: "johnny-depp", subtipo: "2010", tipo: "Película", fichaTecnicaId: "sherlock-gnomes-2018", poster: "https://image.tmdb.org/t/p/w500/wqnzpJR3PwS4doVkAkt9seSEpoX" },
+    { titulo: "Fantastic Beasts: The Crimes of Grindelwald", categoria: "johnny-depp", subtipo: "2010", tipo: "Película", fichaTecnicaId: "fantastic-beasts-the-crimes-of-grindelwald-2018", poster: "https://image.tmdb.org/t/p/w500/fMMrl8fD9gRCFJvsx0SuFwkEOop" },
+    { titulo: "The Professor", categoria: "johnny-depp", subtipo: "2010", tipo: "Película", fichaTecnicaId: "the-professor-2019", poster: "https://image.tmdb.org/t/p/w500/cypBSinhGuQaZ7VuOmGtcKMp91G" },
+    { titulo: "City of Lies", categoria: "johnny-depp", subtipo: "2010", tipo: "Película", fichaTecnicaId: "city-of-lies-2018", poster: "https://image.tmdb.org/t/p/w500/pK7IYQdtdWtMDBJZfMqDxgMjXEt" },
+    { titulo: "Waiting for the Barbarians", categoria: "johnny-depp", subtipo: "2020", tipo: "Película", fichaTecnicaId: "waiting-for-the-barbarians-2020", poster: "https://image.tmdb.org/t/p/w500/k50gYFDfpAyxcIGjWjnXAaOM81e" },
+    { titulo: "Minamata", categoria: "johnny-depp", subtipo: "2020", tipo: "Película", fichaTecnicaId: "minamata-2020", poster: "https://image.tmdb.org/t/p/w500/tjn9yxa5QNFsV2mFPsaWdqOOk2g" },
+    { titulo: "Jeanne du Barry", categoria: "johnny-depp", subtipo: "2020", tipo: "Película", fichaTecnicaId: "jeanne-du-barry-2023", poster: "https://image.tmdb.org/t/p/w500/rSTtGXebezwZ6GVTeZVaeJ9ZQF1" },
+    { titulo: "Ebenezer", categoria: "johnny-depp", subtipo: "2020", tipo: "Película", fichaTecnicaId: "ebenezer-2026", poster: "https://image.tmdb.org/t/p/w500/aIa9MXUMp0kfyVjD9AokUfaOsgA" },
     { titulo: "Pennyworth", categoria: "emma-corrin", subtipo: "2010", tipo: "Serie", fichaTecnicaId: "pennyworth", poster: "https://image.tmdb.org/t/p/w500/sF14a0UUhdLmDMv5vQ3QudoM31w.jpg" },
     { titulo: "Misbehaviour", categoria: "emma-corrin", subtipo: "2020", tipo: "Película", fichaTecnicaId: "misbehaviour-2020", poster: "https://image.tmdb.org/t/p/w500/1whMBmSZgT6lQTuUooB9fAgOvR9.jpg" },
     { titulo: "The Crown", categoria: "emma-corrin", subtipo: "2020", tipo: "Serie", fichaTecnicaId: "the-crown-serie", poster: "https://image.tmdb.org/t/p/w500/7IbBxgYjpOp0i6BT1GRhrQ5EHBt.jpg" },
@@ -7570,6 +7633,16 @@ const colecciones = [
         peliculas: []
     },
     {
+        id: "johnny-depp",
+        titulo: "Johnny Depp",
+        categoria: "actores",
+        poster: "https://image.tmdb.org/t/p/w500/poHwCZeWzJCShH7tOjg8RIoyjcw",
+        esContenedor: true,
+        etiqueta: "Actor",
+        progresoCategoria: "johnny-depp",
+        peliculas: []
+    },
+    {
         id: "emma-corrin",
         titulo: "Emma Corrin",
         categoria: "actores",
@@ -11640,6 +11713,7 @@ function abrirColeccion(colId) {
         'al-pacino': '.btn-filtro-alpacino[data-tipo="2020"]',
         'tom-cruise': '.btn-filtro-tomcruise[data-tipo="2020"]',
         'keanu-reeves': '.btn-filtro-keanureeves[data-tipo="2020"]',
+        'johnny-depp': '.btn-filtro-johnnydepp[data-tipo="2020"]',
         'emma-corrin': '.btn-filtro-corrin[data-tipo="2020"]',
         'harrison-ford': '.btn-filtro-harrisonford[data-tipo="2020"]',
         'ewan-mcgregor': '.btn-filtro-mcgregor[data-tipo="2020"]',
@@ -11988,6 +12062,7 @@ function renderizarContenido() {
         "al-pacino": "seccion-al-pacino",
         "tom-cruise": "seccion-tom-cruise",
         "keanu-reeves": "seccion-keanu-reeves",
+        "johnny-depp": "seccion-johnny-depp",
         "emma-corrin": "seccion-emma-corrin",
         "harrison-ford": "seccion-harrison-ford",
         "ewan-mcgregor": "seccion-ewan-mcgregor",
@@ -13892,6 +13967,7 @@ var ORDEN_LANZAMIENTO_CARTILLAS = {
     "seccion-al-pacino": {"The Godfather": "1972-01-01", "The Godfather Part II": "1974-12-20", "The Godfather Part III": "1990-01-01", "Scarface": "1983-01-01", "Dog Day Afternoon": "1975-01-01", "Serpico": "1973-01-01", "Scarecrow": "1973-04-11", "The Panic in Needle Park": "1971-07-13", "Me, Natalie": "1969-07-13", "...And Justice for All": "1979-10-19", "Bobby Deerfield": "1977-09-29", "Cruising": "1980-01-01", "Author! Author!": "1982-06-18", "Revolution": "1985-12-25", "Sea of Love": "1989-09-15", "Dick Tracy": "1990-06-15", "Frankie and Johnny": "1991-10-11", "Glengarry Glen Ross": "1992-01-01", "Scent of a Woman": "1992-01-01", "Carlito's Way": "1993-01-01", "Heat": "1995-01-01", "Two Bits": "1995-10-22", "City Hall": "1996-02-16", "Donnie Brasco": "1997-01-01", "The Devil's Advocate": "1997-01-01", "The Insider": "1999-11-05", "Any Given Sunday": "1999-01-01", "Chinese Coffee": "2000-09-02", "Insomnia": "2002-01-01", "S1m0ne": "2002-08-23", "People I Know": "2002-11-21", "The Recruit": "2003-01-31", "Gigli": "2003-08-01", "The Merchant of Venice": "2004-12-29", "Two for the Money": "2005-10-07", "88 Minutes": "2007-12-24", "Ocean's Thirteen": "2007-06-07", "Righteous Kill": "2008-09-12", "You Don't Know Jack": "2010-04-14", "The Son of No One": "2011-01-30", "Jack and Jill": "2011-11-11", "Stand Up Guys": "2012-01-01", "Phil Spector": "2013-03-24", "Salomé": "2013-08-10", "The Humbling": "2014-01-01", "Danny Collins": "2015-01-01", "Manglehorn": "2015-06-19", "Misconduct": "2016-02-05", "Hangman": "2017-12-22", "The Pirates of Somalia": "2017-12-08", "Paterno": "2018-04-07", "Once Upon a Time in... Hollywood": "2019-01-01", "The Irishman": "2019-01-01", "Hunters": "2020-01-01", "Angels in America": "2003-01-01", "House of Gucci": "2021-11-24", "American Traitor: The Trial of Axis Sally": "2021-05-28", "Knox Goes Away": "2024-03-15", "Modi, Three Days on the Wing of Madness": "2024-01-01", "The Ritual": "2025-01-01", "Dead Man's Wire": "2026-01-01", "In the Hand of Dante": "2026-06-12"},
     "seccion-tom-cruise": {"Mission: Impossible - The Final Reckoning": "2025-01-01", "Mission: Impossible - Dead Reckoning Part One": "2023-01-01", "Top Gun: Maverick": "2022-01-01", "Digger": "2026-01-01", "Mission: Impossible - Fallout": "2018-01-01", "American Made": "2017-01-01", "The Mummy": "2017-01-01", "Jack Reacher: Never Go Back": "2016-10-21", "Mission: Impossible - Rogue Nation": "2015-01-01", "Edge of Tomorrow": "2014-01-01", "Oblivion": "2013-01-01", "Jack Reacher": "2012-01-01", "Rock of Ages": "2012-01-01", "Mission: Impossible - Ghost Protocol": "2011-01-01", "Knight and Day": "2010-06-23", "Valkyrie": "2008-12-25", "Tropic Thunder": "2008-08-13", "Lions for Lambs": "2007-01-01", "Mission: Impossible III": "2006-01-01", "War of the Worlds": "2005-01-01", "Collateral": "2004-01-01", "The Last Samurai": "2003-01-01", "Minority Report": "2002-01-01", "Vanilla Sky": "2001-12-14", "Mission: Impossible II": "2000-01-01", "Magnolia": "1999-12-17", "Eyes Wide Shut": "1999-01-01", "Jerry Maguire": "1996-01-01", "Mission: Impossible": "1996-01-01", "Interview with the Vampire": "1994-01-01", "The Firm": "1993-01-01", "A Few Good Men": "1992-12-11", "Far and Away": "1992-05-22", "Days of Thunder": "1990-01-01", "Born on the Fourth of July": "1989-01-01", "Rain Man": "1988-12-12", "Cocktail": "1988-07-29", "The Color of Money": "1986-01-01", "Top Gun": "1986-01-01", "Legend": "1985-01-01", "All the Right Moves": "1983-10-21", "Risky Business": "1983-08-05", "Losin' It": "1983-01-01", "The Outsiders": "1983-03-25", "Taps": "1981-12-20", "Endless Love": "1981-07-17"},
     "seccion-keanu-reeves": {"Toy Story 5": "2026-01-01", "Outcome": "2026-01-01", "Good Fortune": "2025-01-01", "Ballerina": "2025-01-01", "Sonic the Hedgehog 3": "2024-01-01", "John Wick: Chapter 4": "2023-01-01", "DC League of Super-Pets": "2022-07-29", "The Matrix Resurrections": "2021-01-01", "Bill & Ted Face the Music": "2020-08-28", "The SpongeBob Movie: Sponge on the Run": "2021-02-27", "Toy Story 4": "2019-01-01", "Always Be My Maybe": "2019-05-31", "John Wick: Chapter 3 - Parabellum": "2019-01-01", "Replicas": "2019-01-11", "Destination Wedding": "2018-08-24", "Siberia": "2018-07-13", "The Bad Batch": "2017-06-23", "A Happening of Monumental Proportions": "2017-05-05", "John Wick: Chapter 2": "2017-01-01", "To the Bone": "2017-01-22", "Keanu": "2016-04-29", "The Neon Demon": "2016-06-24", "The Whole Truth": "2016-10-21", "Exposed": "2016-01-22", "Knock Knock": "2015-01-01", "John Wick": "2014-01-01", "47 Ronin": "2013-01-01", "Man of Tai Chi": "2013-01-01", "Generation Um...": "2013-05-02", "Henry's Crime": "2011-04-08", "The Private Lives of Pippa Lee": "2009-07-07", "The Day the Earth Stood Still": "2008-12-12", "Street Kings": "2008-01-01", "A Scanner Darkly": "2006-01-01", "The Lake House": "2006-01-01", "Thumbsucker": "2005-09-16", "Constantine": "2005-01-01", "Something's Gotta Give": "2003-12-12", "The Matrix Revolutions": "2003-11-05", "The Matrix Reloaded": "2003-05-15", "Hardball": "2001-09-14", "Sweet November": "2001-02-16", "The Gift": "2000-12-22", "The Watcher": "2000-09-08", "The Replacements": "2000-08-11", "The Matrix": "1999-01-01", "The Last Time I Committed Suicide": "1997-06-20", "Feeling Minnesota": "1996-09-13", "Chain Reaction": "1996-01-01", "A Walk in the Clouds": "1995-08-11", "Johnny Mnemonic": "1995-05-26", "Speed": "1994-06-09", "Even Cowgirls Get the Blues": "1994-05-13", "Little Buddha": "1994-05-27", "Bram Stoker's Dracula": "1992-01-01", "Bill & Ted's Bogus Journey": "1991-07-19", "Point Break": "1991-07-12", "My Own Private Idaho": "1991-01-01", "Tune in Tomorrow...": "1990-10-26", "I Love You to Death": "1990-04-06", "Parenthood": "1989-07-31", "Bill & Ted's Excellent Adventure": "1989-02-17", "Dangerous Liaisons": "1988-12-21", "The Prince of Pennsylvania": "1988-10-10", "Permanent Record": "1988-04-22", "The Night Before": "1988-04-15", "River's Edge": "1987-05-08", "Youngblood": "1986-01-31", "Babes in Toyland": "1986-12-19", "The Brotherhood of Justice": "1986-05-18", "Under the Influence": "1986-09-28", "Act of Vengeance": "1986-04-20", "The Devil's Advocate": "1997-01-01", "Much Ado About Nothing": "1993-05-07"},
+    "seccion-johnny-depp": {"Ebenezer": "2026-01-01", "Jeanne du Barry": "2023-01-01", "Waiting for the Barbarians": "2020-01-01", "Minamata": "2020-01-01", "The Professor": "2019-05-17", "Fantastic Beasts: The Crimes of Grindelwald": "2018-11-16", "London Fields": "2018-01-01", "City of Lies": "2021-03-19", "Sherlock Gnomes": "2018-03-23", "Murder on the Orient Express": "2017-11-10", "Pirates of the Caribbean: Dead Men Tell No Tales": "2017-05-26", "Fantastic Beasts and Where to Find Them": "2016-01-01", "Yoga Hosers": "2016-09-02", "Alice Through the Looking Glass": "2016-01-01", "Black Mass": "2015-01-01", "Mortdecai": "2015-01-01", "Into the Woods": "2014-12-25", "Tusk": "2014-01-01", "Transcendence": "2014-04-17", "Lucky Them": "2014-05-30", "The Lone Ranger": "2013-01-01", "Dark Shadows": "2012-01-01", "The Rum Diary": "2011-10-27", "Pirates of the Caribbean: On Stranger Tides": "2011-01-01", "Rango": "2011-03-03", "The Tourist": "2010-01-01", "Alice in Wonderland": "2010-03-05", "The Imaginarium of Doctor Parnassus": "2009-01-01", "Public Enemies": "2009-01-01", "Sweeney Todd: The Demon Barber of Fleet Street": "2007-12-21", "Pirates of the Caribbean: At World's End": "2007-05-25", "Pirates of the Caribbean: Dead Man's Chest": "2006-01-01", "Corpse Bride": "2005-01-01", "Charlie and the Chocolate Factory": "2005-01-01", "Finding Neverland": "2004-01-01", "The Libertine": "2004-09-16", "Secret Window": "2004-01-01", "Once Upon a Time in Mexico": "2003-09-11", "Pirates of the Caribbean: The Curse of the Black Pearl": "2003-01-01", "Blow": "2001-01-01", "From Hell": "2001-10-19", "Chocolat": "2000-01-01", "Before Night Falls": "2000-12-22", "The Man Who Cried": "2000-01-01", "Sleepy Hollow": "1999-01-01", "The Astronaut's Wife": "1999-01-01", "The Ninth Gate": "1999-01-01", "Fear and Loathing in Las Vegas": "1998-01-01", "The Brave": "1997-01-01", "Donnie Brasco": "1997-01-01", "Dead Man": "1996-05-05", "Nick of Time": "1995-11-22", "Don Juan DeMarco": "1994-10-12", "Ed Wood": "1994-01-01", "What's Eating Gilbert Grape": "1993-12-17", "Benny & Joon": "1993-04-16", "Arizona Dream": "1993-01-01", "Edward Scissorhands": "1990-12-07", "Cry-Baby": "1990-01-01", "Platoon": "1986-01-01", "A Nightmare on Elm Street": "1984-01-01", "Slow Burn": "1986-06-29", "R.P.G.": "1986-04-04"},
     'seccion-isabela-merced': {
         'Spirit Untamed': '2021-06-04', 'Sweet Girl': '2021-08-20', 'Maya and the Three': '2021-10-22',
         'Spirit & Friends': '2022-02-12', 'Father of the Bride': '2022-06-16', 'Rosaline': '2022-10-14',
@@ -15042,6 +15118,13 @@ if(btnVolverTomCruise) {
 const btnVolverKeanuReeves = document.getElementById('btn-volver-keanu-reeves');
 if(btnVolverKeanuReeves) {
     btnVolverKeanuReeves.addEventListener('click', () => {
+        cambiarSeccion(document.getElementById('seccion-actores'));
+    });
+}
+
+const btnVolverJohnnyDepp = document.getElementById('btn-volver-johnny-depp');
+if(btnVolverJohnnyDepp) {
+    btnVolverJohnnyDepp.addEventListener('click', () => {
         cambiarSeccion(document.getElementById('seccion-actores'));
     });
 }
@@ -19803,6 +19886,18 @@ if (btnVolverFichaHawkeyeSerie) {
     }
 });
 
+["ebenezer-2026", "jeanne-du-barry-2023", "waiting-for-the-barbarians-2020", "minamata-2020", "the-professor-2019", "fantastic-beasts-the-crimes-of-grindelwald-2018", "london-fields-2018", "city-of-lies-2018", "sherlock-gnomes-2018", "pirates-of-the-caribbean-dead-men-tell-no-tales-2017", "fantastic-beasts-and-where-to-find-them-2016", "yoga-hosers-2016", "black-mass-2015", "tusk-2014", "transcendence-2014", "lucky-them-2013", "the-lone-ranger-2013", "dark-shadows-2012", "the-rum-diary-2011", "pirates-of-the-caribbean-on-stranger-tides-2011", "rango-2011", "the-tourist-2010", "sweeney-todd-the-demon-barber-of-fleet-street-2007", "pirates-of-the-caribbean-at-worlds-end-2007", "pirates-of-the-caribbean-dead-mans-chest-2006", "corpse-bride-2005", "charlie-and-the-chocolate-factory-2005", "finding-neverland-2004", "the-libertine-2004", "secret-window-2004", "once-upon-a-time-in-mexico-2003", "pirates-of-the-caribbean-the-curse-of-the-black-pearl-2003", "blow-2001", "from-hell-2001", "chocolat-2000", "before-night-falls-2000", "the-man-who-cried-2000", "sleepy-hollow-1999", "the-astronauts-wife-1999", "the-ninth-gate-1999", "fear-and-loathing-in-las-vegas-1998", "the-brave-1997", "dead-man-1995", "nick-of-time-1995", "don-juan-demarco-1994", "ed-wood-1994", "whats-eating-gilbert-grape-1993", "benny-joon-1993", "arizona-dream-1993", "edward-scissorhands-1990", "cry-baby-1990", "platoon-1986", "a-nightmare-on-elm-street-1984", "slow-burn-1986", "r-p-g-1986"].forEach(id => {
+    const btn = document.getElementById('btn-volver-ficha-' + id);
+    if (btn) {
+        btn.addEventListener('click', () => {
+            const seccionFicha = document.getElementById('seccion-ficha-' + id);
+            const idOrigen = seccionFicha ? seccionFicha.dataset.origen : '';
+            const seccionOrigen = idOrigen ? document.getElementById(idOrigen) : null;
+            cambiarSeccion(seccionOrigen || document.getElementById('seccion-johnny-depp'));
+        });
+    }
+});
+
 ["parks-and-recreation-serie", "moneyball-2011", "passengers-2016"].forEach(id => {
     const btn = document.getElementById('btn-volver-ficha-' + id);
     if (btn) {
@@ -20201,6 +20296,61 @@ const btnVolverFichaLegoJurassicWorld = document.getElementById('btn-volver-fich
 // nueva, mientras el juego ya esté agregado a alguna colección.
 // ==========================================
 const FICHAS_TECNICAS_TITULOS = {
+    "ebenezer-2026": "Ebenezer",
+    "jeanne-du-barry-2023": "Jeanne du Barry",
+    "waiting-for-the-barbarians-2020": "Waiting for the Barbarians",
+    "minamata-2020": "Minamata",
+    "the-professor-2019": "The Professor",
+    "fantastic-beasts-the-crimes-of-grindelwald-2018": "Fantastic Beasts: The Crimes of Grindelwald",
+    "london-fields-2018": "London Fields",
+    "city-of-lies-2018": "City of Lies",
+    "sherlock-gnomes-2018": "Sherlock Gnomes",
+    "pirates-of-the-caribbean-dead-men-tell-no-tales-2017": "Pirates of the Caribbean: Dead Men Tell No Tales",
+    "fantastic-beasts-and-where-to-find-them-2016": "Fantastic Beasts and Where to Find Them",
+    "yoga-hosers-2016": "Yoga Hosers",
+    "black-mass-2015": "Black Mass",
+    "tusk-2014": "Tusk",
+    "transcendence-2014": "Transcendence",
+    "lucky-them-2013": "Lucky Them",
+    "the-lone-ranger-2013": "The Lone Ranger",
+    "dark-shadows-2012": "Dark Shadows",
+    "the-rum-diary-2011": "The Rum Diary",
+    "pirates-of-the-caribbean-on-stranger-tides-2011": "Pirates of the Caribbean: On Stranger Tides",
+    "rango-2011": "Rango",
+    "the-tourist-2010": "The Tourist",
+    "sweeney-todd-the-demon-barber-of-fleet-street-2007": "Sweeney Todd: The Demon Barber of Fleet Street",
+    "pirates-of-the-caribbean-at-worlds-end-2007": "Pirates of the Caribbean: At World's End",
+    "pirates-of-the-caribbean-dead-mans-chest-2006": "Pirates of the Caribbean: Dead Man's Chest",
+    "corpse-bride-2005": "Corpse Bride",
+    "charlie-and-the-chocolate-factory-2005": "Charlie and the Chocolate Factory",
+    "finding-neverland-2004": "Finding Neverland",
+    "the-libertine-2004": "The Libertine",
+    "secret-window-2004": "Secret Window",
+    "once-upon-a-time-in-mexico-2003": "Once Upon a Time in Mexico",
+    "pirates-of-the-caribbean-the-curse-of-the-black-pearl-2003": "Pirates of the Caribbean: The Curse of the Black Pearl",
+    "blow-2001": "Blow",
+    "from-hell-2001": "From Hell",
+    "chocolat-2000": "Chocolat",
+    "before-night-falls-2000": "Before Night Falls",
+    "the-man-who-cried-2000": "The Man Who Cried",
+    "sleepy-hollow-1999": "Sleepy Hollow",
+    "the-astronauts-wife-1999": "The Astronaut's Wife",
+    "the-ninth-gate-1999": "The Ninth Gate",
+    "fear-and-loathing-in-las-vegas-1998": "Fear and Loathing in Las Vegas",
+    "the-brave-1997": "The Brave",
+    "dead-man-1995": "Dead Man",
+    "nick-of-time-1995": "Nick of Time",
+    "don-juan-demarco-1994": "Don Juan DeMarco",
+    "ed-wood-1994": "Ed Wood",
+    "whats-eating-gilbert-grape-1993": "What's Eating Gilbert Grape",
+    "benny-joon-1993": "Benny & Joon",
+    "arizona-dream-1993": "Arizona Dream",
+    "edward-scissorhands-1990": "Edward Scissorhands",
+    "cry-baby-1990": "Cry-Baby",
+    "platoon-1986": "Platoon",
+    "a-nightmare-on-elm-street-1984": "A Nightmare on Elm Street",
+    "slow-burn-1986": "Slow Burn",
+    "r-p-g-1986": "R.P.G.",
     "outcome-2026": "Outcome",
     "good-fortune-2025": "Good Fortune",
     "ballerina-2025": "Ballerina",
@@ -22322,6 +22472,549 @@ function inyectarReparto(seccionFichaId, elenco, director) {
 }
 
 const REPARTO_PELICULAS = {
+    "ebenezer-2026": {
+        director: "Ti West",
+        elenco: [
+            { actor: "Johnny Depp", personaje: "Ebenezer Scrooge" },
+            { actor: "Rupert Grint", personaje: "Bob Cratchit" },
+            { actor: "Daisy Ridley", personaje: "Clara" },
+            { actor: "Ian McKellen", personaje: "Jacob Marley" },
+            { actor: "Andrea Riseborough", personaje: "Fantasma de las Navidades Pasadas" }
+        ]
+    },
+    "jeanne-du-barry-2023": {
+        director: "Maïwenn",
+        elenco: [
+            { actor: "Maïwenn", personaje: "Jeanne du Barry" },
+            { actor: "Johnny Depp", personaje: "Luis XV" },
+            { actor: "Benjamin Lavernhe", personaje: "La Borde" },
+            { actor: "Melvil Poupaud", personaje: "Conde du Barry" },
+            { actor: "Pierre Richard", personaje: "Duque de Richelieu" }
+        ]
+    },
+    "waiting-for-the-barbarians-2020": {
+        director: "Ciro Guerra",
+        elenco: [
+            { actor: "Mark Rylance", personaje: "El Magistrado" },
+            { actor: "Johnny Depp", personaje: "Coronel Joll" },
+            { actor: "Robert Pattinson", personaje: "Oficial Mandel" },
+            { actor: "Gana Bayarsaikhan", personaje: "La Muchacha" },
+            { actor: "Greta Scacchi", personaje: "Mai" }
+        ]
+    },
+    "minamata-2020": {
+        director: "Andrew Levitas",
+        elenco: [
+            { actor: "Johnny Depp", personaje: "W. Eugene Smith" },
+            { actor: "Minami", personaje: "Aileen" },
+            { actor: "Hiroyuki Sanada", personaje: "Mitsuo Yamazaki" },
+            { actor: "Bill Nighy", personaje: "Robert Hayes" },
+            { actor: "Jun Kunimura", personaje: "Junichi Nojima" }
+        ]
+    },
+    "the-professor-2019": {
+        director: "Wayne Roberts",
+        elenco: [
+            { actor: "Johnny Depp", personaje: "Richard Brown" },
+            { actor: "Rosemarie DeWitt", personaje: "Veronica Sinclair-Brown" },
+            { actor: "Odessa Young", personaje: "Olivia Brown" },
+            { actor: "Danny Huston", personaje: "Peter Matthew" },
+            { actor: "Zoey Deutch", personaje: "Claire" }
+        ]
+    },
+    "fantastic-beasts-the-crimes-of-grindelwald-2018": {
+        director: "David Yates",
+        elenco: [
+            { actor: "Eddie Redmayne", personaje: "Newt Scamander" },
+            { actor: "Katherine Waterston", personaje: "Tina Goldstein" },
+            { actor: "Dan Fogler", personaje: "Jacob Kowalski" },
+            { actor: "Johnny Depp", personaje: "Grindelwald" },
+            { actor: "Jude Law", personaje: "Albus Dumbledore" }
+        ]
+    },
+    "london-fields-2018": {
+        director: "Mathew Cullen",
+        elenco: [
+            { actor: "Billy Bob Thornton", personaje: "Samson Young" },
+            { actor: "Amber Heard", personaje: "Nicola Six" },
+            { actor: "Jim Sturgess", personaje: "Keith Talent" },
+            { actor: "Johnny Depp", personaje: "Chick Purchase" },
+            { actor: "Jason Isaacs", personaje: "Mark Asprey" }
+        ]
+    },
+    "city-of-lies-2018": {
+        director: "Brad Furman",
+        elenco: [
+            { actor: "Johnny Depp", personaje: "Russell Poole" },
+            { actor: "Forest Whitaker", personaje: "Jack Jackson" },
+            { actor: "Toby Huss", personaje: "Detective Fred Miller" },
+            { actor: "Shea Whigham", personaje: "Frank Lyga" }
+        ]
+    },
+    "sherlock-gnomes-2018": {
+        director: "John Stevenson",
+        elenco: [
+            { actor: "Johnny Depp", personaje: "Sherlock Gnomes (voz)" },
+            { actor: "Emily Blunt", personaje: "Juliet (voz)" },
+            { actor: "James McAvoy", personaje: "Gnomeo (voz)" },
+            { actor: "Chiwetel Ejiofor", personaje: "Dr. Watson (voz)" },
+            { actor: "Mary J. Blige", personaje: "Irene (voz)" }
+        ]
+    },
+    "pirates-of-the-caribbean-dead-men-tell-no-tales-2017": {
+        director: "Joachim Rønning, Espen Sandberg",
+        elenco: [
+            { actor: "Johnny Depp", personaje: "Jack Sparrow" },
+            { actor: "Javier Bardem", personaje: "Armando Salazar" },
+            { actor: "Geoffrey Rush", personaje: "Hector Barbossa" },
+            { actor: "Brenton Thwaites", personaje: "Henry Turner" },
+            { actor: "Kaya Scodelario", personaje: "Carina Smyth" }
+        ]
+    },
+    "fantastic-beasts-and-where-to-find-them-2016": {
+        director: "David Yates",
+        elenco: [
+            { actor: "Eddie Redmayne", personaje: "Newt Scamander" },
+            { actor: "Katherine Waterston", personaje: "Tina Goldstein" },
+            { actor: "Dan Fogler", personaje: "Jacob Kowalski" },
+            { actor: "Colin Farrell", personaje: "Graves" },
+            { actor: "Johnny Depp", personaje: "Grindelwald (cameo)" }
+        ]
+    },
+    "yoga-hosers-2016": {
+        director: "Kevin Smith",
+        elenco: [
+            { actor: "Lily-Rose Depp", personaje: "Colleen Collette" },
+            { actor: "Harley Quinn Smith", personaje: "Colleen McKenzie" },
+            { actor: "Natasha Lyonne", personaje: "Tabitha" },
+            { actor: "Johnny Depp", personaje: "Guy Lapointe" }
+        ]
+    },
+    "black-mass-2015": {
+        director: "Scott Cooper",
+        elenco: [
+            { actor: "Johnny Depp", personaje: "James 'Whitey' Bulger" },
+            { actor: "Joel Edgerton", personaje: "John Connolly" },
+            { actor: "Julianne Nicholson", personaje: "Marianne Connolly" },
+            { actor: "Dakota Johnson", personaje: "Lindsey Cyr" },
+            { actor: "Benedict Cumberbatch", personaje: "Billy Bulger" }
+        ]
+    },
+    "tusk-2014": {
+        director: "Kevin Smith",
+        elenco: [
+            { actor: "Michael Parks", personaje: "Howard Howe" },
+            { actor: "Justin Long", personaje: "Wallace Bryton" },
+            { actor: "Genesis Rodriguez", personaje: "Ally Leon" },
+            { actor: "Haley Joel Osment", personaje: "Teddy Craft" },
+            { actor: "Johnny Depp", personaje: "Guy Lapointe" }
+        ]
+    },
+    "transcendence-2014": {
+        director: "Wally Pfister",
+        elenco: [
+            { actor: "Johnny Depp", personaje: "Dr. Will Caster" },
+            { actor: "Rebecca Hall", personaje: "Evelyn Caster" },
+            { actor: "Morgan Freeman", personaje: "Joseph Tagger" },
+            { actor: "Paul Bettany", personaje: "Max Waters" },
+            { actor: "Cillian Murphy", personaje: "Agente Donald Buchanan" }
+        ]
+    },
+    "lucky-them-2013": {
+        director: "Megan Griffiths",
+        elenco: [
+            { actor: "Toni Collette", personaje: "Ellie Klug" },
+            { actor: "Thomas Haden Church", personaje: "Charlie" },
+            { actor: "Oliver Platt", personaje: "Giles" },
+            { actor: "Ryan Eggold", personaje: "Lucas Stone" },
+            { actor: "Johnny Depp", personaje: "Matthew Smith" }
+        ]
+    },
+    "the-lone-ranger-2013": {
+        director: "Gore Verbinski",
+        elenco: [
+            { actor: "Johnny Depp", personaje: "Tonto" },
+            { actor: "Armie Hammer", personaje: "John Reid / El Llanero Solitario" },
+            { actor: "Tom Wilkinson", personaje: "Cole" },
+            { actor: "William Fichtner", personaje: "Butch Cavendish" },
+            { actor: "Helena Bonham Carter", personaje: "Red Harrington" }
+        ]
+    },
+    "dark-shadows-2012": {
+        director: "Tim Burton",
+        elenco: [
+            { actor: "Johnny Depp", personaje: "Barnabas Collins" },
+            { actor: "Michelle Pfeiffer", personaje: "Elizabeth Collins Stoddard" },
+            { actor: "Eva Green", personaje: "Angelique Bouchard" },
+            { actor: "Helena Bonham Carter", personaje: "Dra. Julia Hoffman" },
+            { actor: "Chloë Grace Moretz", personaje: "Carolyn Stoddard" }
+        ]
+    },
+    "the-rum-diary-2011": {
+        director: "Bruce Robinson",
+        elenco: [
+            { actor: "Johnny Depp", personaje: "Paul Kemp" },
+            { actor: "Amber Heard", personaje: "Chenault" },
+            { actor: "Aaron Eckhart", personaje: "Sanderson" },
+            { actor: "Michael Rispoli", personaje: "Sala" },
+            { actor: "Giovanni Ribisi", personaje: "Moberg" }
+        ]
+    },
+    "pirates-of-the-caribbean-on-stranger-tides-2011": {
+        director: "Rob Marshall",
+        elenco: [
+            { actor: "Johnny Depp", personaje: "Jack Sparrow" },
+            { actor: "Penélope Cruz", personaje: "Angélica" },
+            { actor: "Geoffrey Rush", personaje: "Hector Barbossa" },
+            { actor: "Ian McShane", personaje: "Barbanegra" },
+            { actor: "Kevin McNally", personaje: "Joshamee Gibbs" }
+        ]
+    },
+    "rango-2011": {
+        director: "Gore Verbinski",
+        elenco: [
+            { actor: "Johnny Depp", personaje: "Rango (voz)" },
+            { actor: "Isla Fisher", personaje: "Beans (voz)" },
+            { actor: "Ned Beatty", personaje: "El Alcalde (voz)" },
+            { actor: "Bill Nighy", personaje: "Rattlesnake Jake (voz)" },
+            { actor: "Abigail Breslin", personaje: "Priscilla (voz)" }
+        ]
+    },
+    "the-tourist-2010": {
+        director: "Florian Henckel von Donnersmarck",
+        elenco: [
+            { actor: "Johnny Depp", personaje: "Frank Tupelo" },
+            { actor: "Angelina Jolie", personaje: "Elise Clifton-Ward" },
+            { actor: "Paul Bettany", personaje: "Inspector John Acheson" },
+            { actor: "Timothy Dalton", personaje: "Inspector Jefe Jones" },
+            { actor: "Steven Berkoff", personaje: "Reginald Shaw" }
+        ]
+    },
+    "sweeney-todd-the-demon-barber-of-fleet-street-2007": {
+        director: "Tim Burton",
+        elenco: [
+            { actor: "Johnny Depp", personaje: "Sweeney Todd" },
+            { actor: "Helena Bonham Carter", personaje: "Mrs. Lovett" },
+            { actor: "Alan Rickman", personaje: "Juez Turpin" },
+            { actor: "Timothy Spall", personaje: "Beadle" },
+            { actor: "Sacha Baron Cohen", personaje: "Pirelli" }
+        ]
+    },
+    "pirates-of-the-caribbean-at-worlds-end-2007": {
+        director: "Gore Verbinski",
+        elenco: [
+            { actor: "Johnny Depp", personaje: "Jack Sparrow" },
+            { actor: "Geoffrey Rush", personaje: "Barbossa" },
+            { actor: "Orlando Bloom", personaje: "Will Turner" },
+            { actor: "Keira Knightley", personaje: "Elizabeth Swann" },
+            { actor: "Bill Nighy", personaje: "Davy Jones" }
+        ]
+    },
+    "pirates-of-the-caribbean-dead-mans-chest-2006": {
+        director: "Gore Verbinski",
+        elenco: [
+            { actor: "Johnny Depp", personaje: "Jack Sparrow" },
+            { actor: "Orlando Bloom", personaje: "Will Turner" },
+            { actor: "Keira Knightley", personaje: "Elizabeth Swann" },
+            { actor: "Jack Davenport", personaje: "Norrington" },
+            { actor: "Bill Nighy", personaje: "Davy Jones" }
+        ]
+    },
+    "corpse-bride-2005": {
+        director: "Tim Burton, Mike Johnson",
+        elenco: [
+            { actor: "Johnny Depp", personaje: "Victor Van Dort (voz)" },
+            { actor: "Helena Bonham Carter", personaje: "La Novia Cadáver (voz)" },
+            { actor: "Emily Watson", personaje: "Victoria Everglot (voz)" },
+            { actor: "Tracey Ullman", personaje: "Nell Van Dort (voz)" },
+            { actor: "Joanna Lumley", personaje: "Maudeline Everglot (voz)" }
+        ]
+    },
+    "charlie-and-the-chocolate-factory-2005": {
+        director: "Tim Burton",
+        elenco: [
+            { actor: "Johnny Depp", personaje: "Willy Wonka" },
+            { actor: "Freddie Highmore", personaje: "Charlie Bucket" },
+            { actor: "David Kelly", personaje: "Abuelo Joe" },
+            { actor: "Helena Bonham Carter", personaje: "Sra. Bucket" },
+            { actor: "Noah Taylor", personaje: "Sr. Bucket" }
+        ]
+    },
+    "finding-neverland-2004": {
+        director: "Marc Forster",
+        elenco: [
+            { actor: "Johnny Depp", personaje: "Sir James Matthew Barrie" },
+            { actor: "Kate Winslet", personaje: "Sylvia Llewelyn Davies" },
+            { actor: "Julie Christie", personaje: "Sra. Emma du Maurier" },
+            { actor: "Dustin Hoffman", personaje: "Charles Frohman" },
+            { actor: "Freddie Highmore", personaje: "Peter Llewelyn Davies" }
+        ]
+    },
+    "the-libertine-2004": {
+        director: "Laurence Dunmore",
+        elenco: [
+            { actor: "Johnny Depp", personaje: "Rochester" },
+            { actor: "Samantha Morton", personaje: "Elizabeth Barry" },
+            { actor: "John Malkovich", personaje: "Carlos II" },
+            { actor: "Rosamund Pike", personaje: "Elizabeth Malet" },
+            { actor: "Paul Ritter", personaje: "Chiffinch" }
+        ]
+    },
+    "secret-window-2004": {
+        director: "David Koepp",
+        elenco: [
+            { actor: "Johnny Depp", personaje: "Mort Rainey" },
+            { actor: "John Turturro", personaje: "John Shooter" },
+            { actor: "Maria Bello", personaje: "Amy Rainey" },
+            { actor: "Timothy Hutton", personaje: "Ted Milner" },
+            { actor: "Charles S. Dutton", personaje: "Ken Karsch" }
+        ]
+    },
+    "once-upon-a-time-in-mexico-2003": {
+        director: "Robert Rodriguez",
+        elenco: [
+            { actor: "Antonio Banderas", personaje: "El Mariachi" },
+            { actor: "Johnny Depp", personaje: "Agente de la CIA Sands" },
+            { actor: "Cheech Marin", personaje: "Belini" },
+            { actor: "Salma Hayek", personaje: "Carolina" },
+            { actor: "Mickey Rourke", personaje: "Billy Chambers" }
+        ]
+    },
+    "pirates-of-the-caribbean-the-curse-of-the-black-pearl-2003": {
+        director: "Gore Verbinski",
+        elenco: [
+            { actor: "Johnny Depp", personaje: "Jack Sparrow" },
+            { actor: "Geoffrey Rush", personaje: "Barbossa" },
+            { actor: "Orlando Bloom", personaje: "Will Turner" },
+            { actor: "Keira Knightley", personaje: "Elizabeth Swann" },
+            { actor: "Jonathan Pryce", personaje: "Gobernador Swann" }
+        ]
+    },
+    "blow-2001": {
+        director: "Ted Demme",
+        elenco: [
+            { actor: "Johnny Depp", personaje: "George Jung" },
+            { actor: "Penélope Cruz", personaje: "Mirtha Jung" },
+            { actor: "Franka Potente", personaje: "Barbara Buckley" },
+            { actor: "Rachel Griffiths", personaje: "Ermine Jung" },
+            { actor: "Paul Reubens", personaje: "Derek Foreal" }
+        ]
+    },
+    "from-hell-2001": {
+        director: "Albert Hughes, Allen Hughes",
+        elenco: [
+            { actor: "Johnny Depp", personaje: "Fred Abberline" },
+            { actor: "Heather Graham", personaje: "Mary Kelly" },
+            { actor: "Ian Holm", personaje: "Sir William Gull" },
+            { actor: "Robbie Coltrane", personaje: "Peter Godley" },
+            { actor: "Ian Richardson", personaje: "Sir Charles Warren" }
+        ]
+    },
+    "chocolat-2000": {
+        director: "Lasse Hallström",
+        elenco: [
+            { actor: "Juliette Binoche", personaje: "Vianne Rocher" },
+            { actor: "Judi Dench", personaje: "Armande Voizin" },
+            { actor: "Alfred Molina", personaje: "Conde de Reynaud" },
+            { actor: "Lena Olin", personaje: "Josephine Muscat" },
+            { actor: "Johnny Depp", personaje: "Roux" }
+        ]
+    },
+    "before-night-falls-2000": {
+        director: "Julian Schnabel",
+        elenco: [
+            { actor: "Javier Bardem", personaje: "Reinaldo Arenas" },
+            { actor: "Olivier Martinez", personaje: "Lázaro Gómez Carilles" },
+            { actor: "Johnny Depp", personaje: "Bon Bon / Teniente Víctor" },
+            { actor: "Andrea Di Stefano", personaje: "Pepe Malas" },
+            { actor: "John Ortiz", personaje: "Juan Abreu" }
+        ]
+    },
+    "the-man-who-cried-2000": {
+        director: "Sally Potter",
+        elenco: [
+            { actor: "Christina Ricci", personaje: "Suzie" },
+            { actor: "Johnny Depp", personaje: "Cesar" },
+            { actor: "Cate Blanchett", personaje: "Lola" },
+            { actor: "John Turturro", personaje: "Dante Dominio" },
+            { actor: "Harry Dean Stanton", personaje: "Felix Perlman" }
+        ]
+    },
+    "sleepy-hollow-1999": {
+        director: "Tim Burton",
+        elenco: [
+            { actor: "Johnny Depp", personaje: "Ichabod Crane" },
+            { actor: "Christina Ricci", personaje: "Katrina Van Tassel" },
+            { actor: "Miranda Richardson", personaje: "Lady Van Tassel" },
+            { actor: "Michael Gambon", personaje: "Baltus Van Tassel" },
+            { actor: "Casper Van Dien", personaje: "Brom Van Brunt" }
+        ]
+    },
+    "the-astronauts-wife-1999": {
+        director: "Rand Ravich",
+        elenco: [
+            { actor: "Johnny Depp", personaje: "Comandante Spencer Armacost" },
+            { actor: "Charlize Theron", personaje: "Jillian Armacost" },
+            { actor: "Joe Morton", personaje: "Sherman Reese" },
+            { actor: "Clea DuVall", personaje: "Nan" },
+            { actor: "Nick Cassavetes", personaje: "Capitán Alex Streck" }
+        ]
+    },
+    "the-ninth-gate-1999": {
+        director: "Roman Polanski",
+        elenco: [
+            { actor: "Johnny Depp", personaje: "Dean Corso" },
+            { actor: "Frank Langella", personaje: "Boris Balkan" },
+            { actor: "Lena Olin", personaje: "Liana Telfer" },
+            { actor: "Emmanuelle Seigner", personaje: "La Chica" },
+            { actor: "Barbara Jefford", personaje: "Baronesa Kessler" }
+        ]
+    },
+    "fear-and-loathing-in-las-vegas-1998": {
+        director: "Terry Gilliam",
+        elenco: [
+            { actor: "Johnny Depp", personaje: "Raoul Duke" },
+            { actor: "Benicio del Toro", personaje: "Dr. Gonzo" },
+            { actor: "Tobey Maguire", personaje: "Autoestopista" }
+        ]
+    },
+    "the-brave-1997": {
+        director: "Johnny Depp",
+        elenco: [
+            { actor: "Johnny Depp", personaje: "Raphael" },
+            { actor: "Marshall Bell", personaje: "Larry" },
+            { actor: "Elpidia Carrillo", personaje: "Rita" },
+            { actor: "Marlon Brando", personaje: "McCarthy" },
+            { actor: "Frederic Forrest", personaje: "Lou Sr." }
+        ]
+    },
+    "dead-man-1995": {
+        director: "Jim Jarmusch",
+        elenco: [
+            { actor: "Johnny Depp", personaje: "William Blake" },
+            { actor: "Gary Farmer", personaje: "Nadie" },
+            { actor: "Crispin Glover", personaje: "Fogonero" },
+            { actor: "Lance Henriksen", personaje: "Cole Wilson" },
+            { actor: "Michael Wincott", personaje: "Conway Twill" }
+        ]
+    },
+    "nick-of-time-1995": {
+        director: "John Badham",
+        elenco: [
+            { actor: "Johnny Depp", personaje: "Gene Watson" },
+            { actor: "Courtney Chase", personaje: "Lynn Watson" },
+            { actor: "Charles S. Dutton", personaje: "Huey" },
+            { actor: "Christopher Walken", personaje: "Sr. Smith" },
+            { actor: "Roma Maffia", personaje: "Sra. Jones" }
+        ]
+    },
+    "don-juan-demarco-1994": {
+        director: "Jeremy Leven",
+        elenco: [
+            { actor: "Johnny Depp", personaje: "Don Juan DeMarco" },
+            { actor: "Marlon Brando", personaje: "Dr. Jack Mickler" },
+            { actor: "Faye Dunaway", personaje: "Marilyn Mickler" },
+            { actor: "Géraldine Pailhas", personaje: "Doña Ana" },
+            { actor: "Rachel Ticotin", personaje: "Doña Inez" }
+        ]
+    },
+    "ed-wood-1994": {
+        director: "Tim Burton",
+        elenco: [
+            { actor: "Johnny Depp", personaje: "Ed Wood" },
+            { actor: "Martin Landau", personaje: "Bela Lugosi" },
+            { actor: "Sarah Jessica Parker", personaje: "Dolores Fuller" },
+            { actor: "Patricia Arquette", personaje: "Kathy O'Hara" },
+            { actor: "Jeffrey Jones", personaje: "Criswell" }
+        ]
+    },
+    "whats-eating-gilbert-grape-1993": {
+        director: "Lasse Hallström",
+        elenco: [
+            { actor: "Johnny Depp", personaje: "Gilbert Grape" },
+            { actor: "Leonardo DiCaprio", personaje: "Arnie Grape" },
+            { actor: "Juliette Lewis", personaje: "Becky" },
+            { actor: "Mary Steenburgen", personaje: "Betty Carver" },
+            { actor: "Darlene Cates", personaje: "Mamá" }
+        ]
+    },
+    "benny-joon-1993": {
+        director: "Jeremiah S. Chechik",
+        elenco: [
+            { actor: "Johnny Depp", personaje: "Sam" },
+            { actor: "Mary Stuart Masterson", personaje: "Juniper Joon Pearl" },
+            { actor: "Aidan Quinn", personaje: "Benjamin Benny Pearl" },
+            { actor: "Julianne Moore", personaje: "Ruthie" },
+            { actor: "Oliver Platt", personaje: "Eric" }
+        ]
+    },
+    "arizona-dream-1993": {
+        director: "Emir Kusturica",
+        elenco: [
+            { actor: "Johnny Depp", personaje: "Axel Blackmar" },
+            { actor: "Jerry Lewis", personaje: "Leo Sweetie" },
+            { actor: "Faye Dunaway", personaje: "Elaine Stalker" },
+            { actor: "Lili Taylor", personaje: "Grace Stalker" },
+            { actor: "Vincent Gallo", personaje: "Paul Leger" }
+        ]
+    },
+    "edward-scissorhands-1990": {
+        director: "Tim Burton",
+        elenco: [
+            { actor: "Johnny Depp", personaje: "Edward Manostijeras" },
+            { actor: "Winona Ryder", personaje: "Kim" },
+            { actor: "Dianne Wiest", personaje: "Peg" },
+            { actor: "Anthony Michael Hall", personaje: "Jim" },
+            { actor: "Kathy Baker", personaje: "Joyce" }
+        ]
+    },
+    "cry-baby-1990": {
+        director: "John Waters",
+        elenco: [
+            { actor: "Johnny Depp", personaje: "Wade Cry-Baby Walker" },
+            { actor: "Amy Locane", personaje: "Allison Vernon-Williams" },
+            { actor: "Susan Tyrrell", personaje: "Ramona Rickettes" },
+            { actor: "Iggy Pop", personaje: "Belvedere Rickettes" },
+            { actor: "Ricki Lake", personaje: "Pepper Walker" }
+        ]
+    },
+    "platoon-1986": {
+        director: "Oliver Stone",
+        elenco: [
+            { actor: "Charlie Sheen", personaje: "Chris Taylor" },
+            { actor: "Willem Dafoe", personaje: "Sargento Elias Grodin" },
+            { actor: "Tom Berenger", personaje: "Sargento Bob Barnes" },
+            { actor: "Johnny Depp", personaje: "Gator Lerner" },
+            { actor: "Forest Whitaker", personaje: "Big Harold" }
+        ]
+    },
+    "a-nightmare-on-elm-street-1984": {
+        director: "Wes Craven",
+        elenco: [
+            { actor: "Heather Langenkamp", personaje: "Nancy Thompson" },
+            { actor: "Robert Englund", personaje: "Fred Krueger" },
+            { actor: "Johnny Depp", personaje: "Glen Lantz" },
+            { actor: "Amanda Wyss", personaje: "Tina Gray" },
+            { actor: "John Saxon", personaje: "Teniente Thompson" }
+        ]
+    },
+    "slow-burn-1986": {
+        director: "Matthew Chapman",
+        elenco: [
+            { actor: "Eric Roberts", personaje: "Jacob Asch" },
+            { actor: "Beverly D'Angelo", personaje: "Laine Fleischer" },
+            { actor: "Johnny Depp", personaje: "Donnie Fleischer" },
+            { actor: "Raymond J. Barry", personaje: "Gerald McMurty" }
+        ]
+    },
+    "r-p-g-1986": {
+        director: "Charlie Sheen",
+        elenco: [
+            { actor: "Johnny Depp", personaje: "Vinnie Dooler" },
+            { actor: "Clint Howard", personaje: "K-Bar Rimes" },
+            { actor: "Dolly Fox", personaje: "Chica de la cámara" }
+        ]
+    },
     "outcome-2026": {
         director: "Jonah Hill",
         elenco: [
@@ -45680,6 +46373,16 @@ botonesFiltroKeanuReeves.forEach(boton => {
     });
 });
 inicializarFiltroTipoActor('seccion-keanu-reeves', 'btn-filtro-keanureeves');
+
+const botonesFiltroJohnnyDepp = document.querySelectorAll('.btn-filtro-johnnydepp');
+botonesFiltroJohnnyDepp.forEach(boton => {
+    boton.addEventListener('click', function() {
+        botonesFiltroJohnnyDepp.forEach(b => b.classList.remove('activo'));
+        this.classList.add('activo');
+        aplicarFiltroTipoYDecadaActor('seccion-johnny-depp', 'btn-filtro-johnnydepp');
+    });
+});
+inicializarFiltroTipoActor('seccion-johnny-depp', 'btn-filtro-johnnydepp');
 
 const botonesFiltroZendaya = document.querySelectorAll('.btn-filtro-zendaya');
 botonesFiltroZendaya.forEach(boton => {
