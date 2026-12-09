@@ -2534,6 +2534,67 @@ const listaMedia = [
     { titulo: "Isle of Dogs", categoria: "greta-gerwig-actriz", subtipo: "2010", tipo: "Película", fichaTecnicaId: "isle-of-dogs-2018", poster: "https://image.tmdb.org/t/p/w500/4C7ZHv5LUPq7XzxC3nq8mBr77sP.jpg" },
     { titulo: "White Noise", categoria: "greta-gerwig-actriz", subtipo: "2020", tipo: "Película", fichaTecnicaId: "white-noise-2022", poster: "https://image.tmdb.org/t/p/w500/kesxNdLZlmGoTRspDHU1WgdEuGw.jpg" },
     { titulo: "Jay Kelly", categoria: "greta-gerwig-actriz", subtipo: "2020", tipo: "Película", fichaTecnicaId: "jay-kelly-2025", poster: "https://image.tmdb.org/t/p/w500/aeOCq6H3he7AGQdmr0we7q0o2zk.jpg" },
+    { titulo: "Bosom Buddies", categoria: "tom-hanks", subtipo: "1980", tipo: "Serie", fichaTecnicaId: "bosom-buddies-1980-serie", poster: "https://image.tmdb.org/t/p/w500/ocUYoa7QptPAg4jsyQB88f5M8tP" },
+    { titulo: "Mazes and Monsters", categoria: "tom-hanks", subtipo: "1980", tipo: "Película", fichaTecnicaId: "mazes-and-monsters-1982", poster: "https://image.tmdb.org/t/p/w500/4i0ISVGGZczwl3RaTIAa8BMu6Df" },
+    { titulo: "Splash", categoria: "tom-hanks", subtipo: "1980", tipo: "Película", fichaTecnicaId: "splash-1984", poster: "https://image.tmdb.org/t/p/w500/7FutTsMWBwVhjk1Ujf1wtndUVZh" },
+    { titulo: "Bachelor Party", categoria: "tom-hanks", subtipo: "1980", tipo: "Película", fichaTecnicaId: "bachelor-party-1984", poster: "https://image.tmdb.org/t/p/w500/dZf3UpPZDvJYTODSUJQy7wYEop" },
+    { titulo: "The Man with One Red Shoe", categoria: "tom-hanks", subtipo: "1980", tipo: "Película", fichaTecnicaId: "the-man-with-one-red-shoe-1985", poster: "https://image.tmdb.org/t/p/w500/lD44uiCKnLVCKiEnB0urtqIR0nE" },
+    { titulo: "Volunteers", categoria: "tom-hanks", subtipo: "1980", tipo: "Película", fichaTecnicaId: "volunteers-1985", poster: "https://image.tmdb.org/t/p/w500/tua28Wyv9uGBtPTBGCP7GsN3Znu" },
+    { titulo: "The Money Pit", categoria: "tom-hanks", subtipo: "1980", tipo: "Película", fichaTecnicaId: "the-money-pit-1986", poster: "https://image.tmdb.org/t/p/w500/bohhidIi1WWU5NNYF9l5wLQu3Ii" },
+    { titulo: "Nothing in Common", categoria: "tom-hanks", subtipo: "1980", tipo: "Película", fichaTecnicaId: "nothing-in-common-1986", poster: "https://image.tmdb.org/t/p/w500/6lIWlFX1A1PaCo1wPNwF0Q8PWc4" },
+    { titulo: "Every Time We Say Goodbye", categoria: "tom-hanks", subtipo: "1980", tipo: "Película", fichaTecnicaId: "every-time-we-say-goodbye-1986", poster: "https://image.tmdb.org/t/p/w500/fMiWlS4jNZysUquP6CZfKswukMo" },
+    { titulo: "Dragnet", categoria: "tom-hanks", subtipo: "1980", tipo: "Película", fichaTecnicaId: "dragnet-1987", poster: "https://image.tmdb.org/t/p/w500/77H17YDeHoJCHebpfGF1rY3Dfof" },
+    { titulo: "Big", categoria: "tom-hanks", subtipo: "1980", tipo: "Película", fichaTecnicaId: "big-1988", poster: "https://image.tmdb.org/t/p/w500/eWhCDJiwxvx3YXkAFRiHjimnF0j" },
+    { titulo: "Punchline", categoria: "tom-hanks", subtipo: "1980", tipo: "Película", fichaTecnicaId: "punchline-1988", poster: "https://image.tmdb.org/t/p/w500/dgbLnnEJIGldXOMt6OWy3X1l0AC" },
+    { titulo: "The 'Burbs", categoria: "tom-hanks", subtipo: "1980", tipo: "Película", fichaTecnicaId: "the-burbs-1989", poster: "https://image.tmdb.org/t/p/w500/jwYKzJS0C3A711hmg1G4ptI0InF" },
+    { titulo: "Turner & Hooch", categoria: "tom-hanks", subtipo: "1980", tipo: "Película", fichaTecnicaId: "turner-hooch-1989", poster: "https://image.tmdb.org/t/p/w500/nllMNbjgvUpw378czm5vBYzZqg1" },
+    { titulo: "Joe Versus the Volcano", categoria: "tom-hanks", subtipo: "1990", tipo: "Película", fichaTecnicaId: "joe-versus-the-volcano-1990", poster: "https://image.tmdb.org/t/p/w500/fwjMUuDZUxedfsUpVQKQN8cYfzB" },
+    { titulo: "The Bonfire of the Vanities", categoria: "tom-hanks", subtipo: "1990", tipo: "Película", fichaTecnicaId: "the-bonfire-of-the-vanities-1990", poster: "https://image.tmdb.org/t/p/w500/pdrPrygZ5dVKi8UxrUXMmq1k2iO" },
+    { titulo: "A League of Their Own", categoria: "tom-hanks", subtipo: "1990", tipo: "Película", fichaTecnicaId: "a-league-of-their-own-1992", poster: "https://image.tmdb.org/t/p/w500/f9BtX6wYOwJUyfUr4vyeT3COz6m" },
+    { titulo: "Sleepless in Seattle", categoria: "tom-hanks", subtipo: "1990", tipo: "Película", fichaTecnicaId: "sleepless-in-seattle-1993", poster: "https://image.tmdb.org/t/p/w500/jAXfku1u1uaLGh4cUmK0ESf1pPu" },
+    { titulo: "Philadelphia", categoria: "tom-hanks", subtipo: "1990", tipo: "Película", fichaTecnicaId: "philadelphia-1993", poster: "https://image.tmdb.org/t/p/w500/tFe5Yoo5zT495okA49bq1vPPkiV" },
+    { titulo: "Forrest Gump", categoria: "tom-hanks", subtipo: "1990", tipo: "Película", fichaTecnicaId: "forrest-gump-1994", poster: "https://image.tmdb.org/t/p/w500/Cw4hIUIAmSYfK9QfaUW5igp9La" },
+    { titulo: "Toy Story", categoria: "tom-hanks", subtipo: "1990", tipo: "Película", fichaTecnicaId: "toy-story-1995", poster: "https://image.tmdb.org/t/p/w500/uXDfjJbdP4ijW5hWSBrPrlKpxab" },
+    { titulo: "Apollo 13", categoria: "tom-hanks", subtipo: "1990", tipo: "Película", fichaTecnicaId: "apollo-13-1995", poster: "https://image.tmdb.org/t/p/w500/tVeKscCm2fY1xDXZk8PgnZ87h9S" },
+    { titulo: "That Thing You Do!", categoria: "tom-hanks", subtipo: "1990", tipo: "Película", fichaTecnicaId: "that-thing-you-do-1996", poster: "https://image.tmdb.org/t/p/w500/9RmZu33qHdyZFGLfhEOmkTjdNEu" },
+    { titulo: "You've Got Mail", categoria: "tom-hanks", subtipo: "1990", tipo: "Película", fichaTecnicaId: "youve-got-mail-1998", poster: "https://image.tmdb.org/t/p/w500/rJLUSpmdxSMqqEsyzeCni3vy1ca" },
+    { titulo: "Saving Private Ryan", categoria: "tom-hanks", subtipo: "1990", tipo: "Película", fichaTecnicaId: "saving-private-ryan-1998", poster: "https://image.tmdb.org/t/p/w500/uqx37cS8cpHg8U35f9U5IBlrCV3" },
+    { titulo: "The Green Mile", categoria: "tom-hanks", subtipo: "1990", tipo: "Película", fichaTecnicaId: "the-green-mile-1999", poster: "https://image.tmdb.org/t/p/w500/8VG8fDNiy50H4FedGwdSVUPoaJe" },
+    { titulo: "Toy Story 2", categoria: "tom-hanks", subtipo: "1990", tipo: "Película", fichaTecnicaId: "toy-story-2-1999", poster: "https://image.tmdb.org/t/p/w500/4rbcp3ng8n1MKHjpeqW0L7Fnpzz" },
+    { titulo: "Cast Away", categoria: "tom-hanks", subtipo: "2000", tipo: "Película", fichaTecnicaId: "cast-away-2000", poster: "https://image.tmdb.org/t/p/w500/7lLJgKnAicAcR5UEuo8xhSMj18w" },
+    { titulo: "Catch Me If You Can", categoria: "tom-hanks", subtipo: "2000", tipo: "Película", fichaTecnicaId: "catch-me-if-you-can-2002", poster: "https://image.tmdb.org/t/p/w500/ctjEj2xM32OvBXCq8zAdK3ZrsAj" },
+    { titulo: "Road to Perdition", categoria: "tom-hanks", subtipo: "2000", tipo: "Película", fichaTecnicaId: "road-to-perdition-2002", poster: "https://image.tmdb.org/t/p/w500/loSpBeirRfTPJ3cMIqpQArstGhh" },
+    { titulo: "The Polar Express", categoria: "tom-hanks", subtipo: "2000", tipo: "Película", fichaTecnicaId: "the-polar-express-2004", poster: "https://image.tmdb.org/t/p/w500/eOoCzH0MqeGr2taUZO4SwG416PF" },
+    { titulo: "The Terminal", categoria: "tom-hanks", subtipo: "2000", tipo: "Película", fichaTecnicaId: "the-terminal-2004", poster: "https://image.tmdb.org/t/p/w500/cPB3ZMM4UdsSAhNdS4c7ps5nypY" },
+    { titulo: "The Ladykillers", categoria: "tom-hanks", subtipo: "2000", tipo: "Película", fichaTecnicaId: "the-ladykillers-2004", poster: "https://image.tmdb.org/t/p/w500/l4g9R39NCp6VaYFrw6q8JwKNW9x" },
+    { titulo: "The Da Vinci Code", categoria: "tom-hanks", subtipo: "2000", tipo: "Película", fichaTecnicaId: "the-da-vinci-code-2006", poster: "https://image.tmdb.org/t/p/w500/9ejKfNk0LBhSI9AahH4f9NJNZNM" },
+    { titulo: "Charlie Wilson's War", categoria: "tom-hanks", subtipo: "2000", tipo: "Película", fichaTecnicaId: "charlie-wilsons-war-2007", poster: "https://image.tmdb.org/t/p/w500/45FghqcdSYRWK7PsHUInaFPNd8l" },
+    { titulo: "The Great Buck Howard", categoria: "tom-hanks", subtipo: "2000", tipo: "Película", fichaTecnicaId: "the-great-buck-howard-2008", poster: "https://image.tmdb.org/t/p/w500/iglKvmA7sq6Pnd6KWFnT6WW9Vpn" },
+    { titulo: "Angels & Demons", categoria: "tom-hanks", subtipo: "2000", tipo: "Película", fichaTecnicaId: "angels-demons-2009", poster: "https://image.tmdb.org/t/p/w500/tFZQAuulEOtFTp0gHbVdEXwGrYe" },
+    { titulo: "Toy Story 3", categoria: "tom-hanks", subtipo: "2010", tipo: "Película", fichaTecnicaId: "toy-story-3-2010", poster: "https://image.tmdb.org/t/p/w500/AbbXspMOwdvwWZgVN0nabZq03Ec" },
+    { titulo: "Extremely Loud & Incredibly Close", categoria: "tom-hanks", subtipo: "2010", tipo: "Película", fichaTecnicaId: "extremely-loud-incredibly-close-2011", poster: "https://image.tmdb.org/t/p/w500/6pszViNvKr1r31pP7gJNYDHEx5P" },
+    { titulo: "Larry Crowne", categoria: "tom-hanks", subtipo: "2010", tipo: "Película", fichaTecnicaId: "larry-crowne-2011", poster: "https://image.tmdb.org/t/p/w500/8GDM7RqM6J1vNUdlU94rmtlNa3e" },
+    { titulo: "Cloud Atlas", categoria: "tom-hanks", subtipo: "2010", tipo: "Película", fichaTecnicaId: "cloud-atlas-2012", poster: "https://image.tmdb.org/t/p/w500/8naVv2Xu3rWI5JKHz0vCujx6GaJ" },
+    { titulo: "Saving Mr. Banks", categoria: "tom-hanks", subtipo: "2010", tipo: "Película", fichaTecnicaId: "saving-mr-banks-2013", poster: "https://image.tmdb.org/t/p/w500/4RkcUe5PKnYvrCwMjk8giUAoID7" },
+    { titulo: "Captain Phillips", categoria: "tom-hanks", subtipo: "2010", tipo: "Película", fichaTecnicaId: "captain-phillips-2013", poster: "https://image.tmdb.org/t/p/w500/8Td0kkocW6sD3uRpzwfMfkqMWhx" },
+    { titulo: "Bridge of Spies", categoria: "tom-hanks", subtipo: "2010", tipo: "Película", fichaTecnicaId: "bridge-of-spies-2015", poster: "https://image.tmdb.org/t/p/w500/fmOOjHAQzxr0c1sfcY4qkiSRBH6" },
+    { titulo: "A Hologram for the King", categoria: "tom-hanks", subtipo: "2010", tipo: "Película", fichaTecnicaId: "a-hologram-for-the-king-2016", poster: "https://image.tmdb.org/t/p/w500/wmjWGb2tqtOA4XPnK1tpIfzRtSQ" },
+    { titulo: "Sully", categoria: "tom-hanks", subtipo: "2010", tipo: "Película", fichaTecnicaId: "sully-2016", poster: "https://image.tmdb.org/t/p/w500/4vs83YcJ8TsabADDtaeCJ6ZTjYY" },
+    { titulo: "Inferno", categoria: "tom-hanks", subtipo: "2010", tipo: "Película", fichaTecnicaId: "inferno-2016", poster: "https://image.tmdb.org/t/p/w500/5T6iVetK5AB1kgwAEKbDM2hTZJU" },
+    { titulo: "The Circle", categoria: "tom-hanks", subtipo: "2010", tipo: "Película", fichaTecnicaId: "the-circle-2017", poster: "https://image.tmdb.org/t/p/w500/bQVqd5rWrx5GbXhJNuvKy4Viz6j" },
+    { titulo: "The Post", categoria: "tom-hanks", subtipo: "2010", tipo: "Película", fichaTecnicaId: "the-post-2017", poster: "https://image.tmdb.org/t/p/w500/h4XG3g6uMMPIBPjAoQhC2QIMdkl" },
+    { titulo: "Toy Story 4", categoria: "tom-hanks", subtipo: "2010", tipo: "Película", fichaTecnicaId: "toy-story-4-2019", poster: "https://image.tmdb.org/t/p/w500/w9kR8qbmQ01HwnvK4alvnQ2ca0L" },
+    { titulo: "A Beautiful Day in the Neighborhood", categoria: "tom-hanks", subtipo: "2010", tipo: "Película", fichaTecnicaId: "a-beautiful-day-in-the-neighborhood-2019", poster: "https://image.tmdb.org/t/p/w500/pgxn1siPnWbSOKUeovfC86OwhWU" },
+    { titulo: "News of the World", categoria: "tom-hanks", subtipo: "2020", tipo: "Película", fichaTecnicaId: "news-of-the-world-2020", poster: "https://image.tmdb.org/t/p/w500/fYQCgVRsQTEfUrP7cW5iAFVYOlh" },
+    { titulo: "Greyhound", categoria: "tom-hanks", subtipo: "2020", tipo: "Película", fichaTecnicaId: "greyhound-2020", poster: "https://image.tmdb.org/t/p/w500/AsdB9A2XGalCZVjlyG9tRf03IfW" },
+    { titulo: "Finch", categoria: "tom-hanks", subtipo: "2020", tipo: "Película", fichaTecnicaId: "finch-2021", poster: "https://image.tmdb.org/t/p/w500/eEJtzD1F05xDipFEDY98CTH5yZn" },
+    { titulo: "Pinocchio", categoria: "tom-hanks", subtipo: "2020", tipo: "Película", fichaTecnicaId: "pinocchio-2022", poster: "https://image.tmdb.org/t/p/w500/zaZhjKrJeWczQ3AotKoQObppEbH" },
+    { titulo: "Elvis", categoria: "tom-hanks", subtipo: "2020", tipo: "Película", fichaTecnicaId: "elvis-2022", poster: "https://image.tmdb.org/t/p/w500/qBOKWqAFbveZ4ryjJJwbie6tXkQ" },
+    { titulo: "A Man Called Otto", categoria: "tom-hanks", subtipo: "2020", tipo: "Película", fichaTecnicaId: "a-man-called-otto-2022", poster: "https://image.tmdb.org/t/p/w500/130H1gap9lFfiTF9iDrqNIkFvC9" },
+    { titulo: "Asteroid City", categoria: "tom-hanks", subtipo: "2020", tipo: "Película", fichaTecnicaId: "asteroid-city-2023", poster: "https://image.tmdb.org/t/p/w500/hfo7pvL9Fys7rocfL4VOzw9qDEQ" },
+    { titulo: "Here", categoria: "tom-hanks", subtipo: "2020", tipo: "Película", fichaTecnicaId: "here-2024", poster: "https://image.tmdb.org/t/p/w500/79euHUJJtfgeGU63ef38KtNjXEn" },
+    { titulo: "The Phoenician Scheme", categoria: "tom-hanks", subtipo: "2020", tipo: "Película", fichaTecnicaId: "the-phoenician-scheme-2025", poster: "https://image.tmdb.org/t/p/w500/iXxIUVqpQAlyy98UjUlzjkMYuj6" },
+    { titulo: "Toy Story 5", categoria: "tom-hanks", subtipo: "2020", tipo: "Película", fichaTecnicaId: "toy-story-5-2026", poster: "https://image.tmdb.org/t/p/w500/sfQtVlIHljToOwYjhe21KPGzZWK" },
     { titulo: "Pennyworth", categoria: "emma-corrin", subtipo: "2010", tipo: "Serie", fichaTecnicaId: "pennyworth", poster: "https://image.tmdb.org/t/p/w500/sF14a0UUhdLmDMv5vQ3QudoM31w.jpg" },
     { titulo: "Misbehaviour", categoria: "emma-corrin", subtipo: "2020", tipo: "Película", fichaTecnicaId: "misbehaviour-2020", poster: "https://image.tmdb.org/t/p/w500/1whMBmSZgT6lQTuUooB9fAgOvR9.jpg" },
     { titulo: "The Crown", categoria: "emma-corrin", subtipo: "2020", tipo: "Serie", fichaTecnicaId: "the-crown-serie", poster: "https://image.tmdb.org/t/p/w500/7IbBxgYjpOp0i6BT1GRhrQ5EHBt.jpg" },
@@ -7144,6 +7205,16 @@ const colecciones = [
         peliculas: []
     },
     {
+        id: "tom-hanks",
+        titulo: "Tom Hanks",
+        categoria: "actores",
+        poster: "https://image.tmdb.org/t/p/w500/Cw4hIUIAmSYfK9QfaUW5igp9La",
+        esContenedor: true,
+        etiqueta: "Actor",
+        progresoCategoria: "tom-hanks",
+        peliculas: []
+    },
+    {
         id: "emma-corrin",
         titulo: "Emma Corrin",
         categoria: "actores",
@@ -11208,6 +11279,7 @@ function abrirColeccion(colId) {
         'zendaya': '.btn-filtro-zendaya[data-tipo="2020"]',
         'elizabeth-taylor': '.btn-filtro-eliztaylor[data-tipo="2000"]',
         'greta-gerwig-actriz': '.btn-filtro-gretagerwig[data-tipo="2020"]',
+        'tom-hanks': '.btn-filtro-tomhanks[data-tipo="2020"]',
         'emma-corrin': '.btn-filtro-corrin[data-tipo="2020"]',
         'harrison-ford': '.btn-filtro-harrisonford[data-tipo="2020"]',
         'ewan-mcgregor': '.btn-filtro-mcgregor[data-tipo="2020"]',
@@ -11550,6 +11622,7 @@ function renderizarContenido() {
         "zendaya": "seccion-zendaya",
         "elizabeth-taylor": "seccion-elizabeth-taylor",
         "greta-gerwig-actriz": "seccion-greta-gerwig-actriz",
+        "tom-hanks": "seccion-tom-hanks",
         "emma-corrin": "seccion-emma-corrin",
         "harrison-ford": "seccion-harrison-ford",
         "ewan-mcgregor": "seccion-ewan-mcgregor",
@@ -13448,6 +13521,7 @@ var ORDEN_LANZAMIENTO_CARTILLAS = {
     "seccion-chris-evans": {"Fantastic Four": "2005-07-08", "Fantastic Four: Rise of the Silver Surfer": "2007-06-15", "Captain America: The First Avenger": "2011-07-22", "The Avengers": "2012-05-04", "Captain America: The Winter Soldier": "2014-04-04", "Avengers: Age of Ultron": "2015-05-01", "Captain America: Civil War": "2016-05-06", "Spider-Man: Homecoming": "2017-07-07", "Avengers: Infinity War": "2018-04-27", "Avengers: Endgame": "2019-04-26", "Lightyear": "2022-06-17", "The Gray Man": "2022-07-22", "Deadpool & Wolverine": "2024-07-26", "Honey Don’t!": "2025-08-22", "Materialists": "2025-06-13", "Sacrifice": "2024-01-01", "Defending Jacob": "2020-01-01", "Scott Pilgrim Takes Off": "2023-01-01", "Ghosted": "2023-01-01", "Pain Hustlers": "2023-10-20", "Red One": "2024-11-15", "The Losers": "2010-04-23", "Scott Pilgrim vs. the World": "2010-08-13", "Puncture": "2011-09-23", "What's Your Number?": "2011-09-30", "The Iceman": "2012-01-01", "Snowpiercer": "2013-01-01", "Push": "2009-02-06", "The Loss of a Teardrop Diamond": "2008-01-01", "Street Kings": "2008-01-01", "Battle for Terra": "2009-05-01", "The Nanny Diaries": "2007-08-24", "Sunshine": "2007-01-01", "TMNT": "2007-03-23", "Fierce People": "2006-01-01", "London": "2006-02-10", "Cellular": "2004-09-10", "The Perfect Score": "2004-01-01", "Not Another Teen Movie": "2001-12-07", "Boston Public": "2000-01-01", "The Newcomers": "2000-10-01", "Opposite Sex": "2000-01-01", "Before We Go": "2015-09-04", "Playing It Cool": "2015-05-08", "Gifted": "2017-01-01", "The Red Sea Diving Resort": "2019-07-28", "Knives Out": "2019-01-01"},
     "seccion-chris-pratt": {"Bride Wars": "2009-01-09", "Parks and Recreation": "2009-04-09", "Moneyball": "2011-09-23", "Zero Dark Thirty": "2012-12-19", "Movie 43": "2013-01-25", "Her": "2013-12-18", "Guardians of the Galaxy": "2014-08-01", "Passengers": "2016-12-21", "Guardians of the Galaxy Vol. 2": "2017-05-05", "Avengers: Infinity War": "2018-04-27", "Avengers: Endgame": "2019-04-26", "Onward": "2020-03-06", "Thor: Love and Thunder": "2022-07-08", "The Super Mario Bros. Movie": "2023-04-05", "Guardians of the Galaxy Vol. 3": "2023-05-05", "The Super Mario Galaxy Movie": "2026-04-03", "What's Your Number?": "2011-09-30", "The Electric State": "2025-01-01", "The Garfield Movie": "2024-01-01", "The Terminal List": "2022-01-01", "Jurassic World Dominion": "2022-06-10", "The Tomorrow War": "2021-01-01", "The Guardians of the Galaxy Holiday Special": "2022-01-01", "The Lego Movie": "2014-01-01", "Jurassic World": "2015-01-01", "The Magnificent Seven": "2016-01-01", "Jurassic World: Fallen Kingdom": "2018-06-22", "The Kid": "2019-03-08", "The Lego Movie 2: The Second Part": "2019-01-01", "Delivery Man": "2013-01-01", "The Five-Year Engagement": "2012-04-27", "Take Me Home Tonight": "2011-01-01", "Jennifer's Body": "2009-01-01", "Wanted": "2008-06-19", "Deep in the Valley": "2009-09-30", "Wieners": "2008-06-03", "Walk the Talk": "2007-06-15", "Strangers with Candy": "2006-06-28", "Path of Destruction": "2005-09-24", "The Extreme Team": "2003-01-01", "The O.C.": "2003-01-01", "Everwood": "2002-01-01", "The Huntress": "2000-01-01", "Mercy": "2026-01-01", "10 Years": "2012-09-14"},
     "seccion-brendan-fraser": {"School Ties": "1992-09-18", "Extraordinary Measures": "2010-01-22", "The Whale": "2022-12-09", "Killers of the Flower Moon": "2023-10-20", "Rental Family": "2025-01-01", "Pressure": "2026-01-01", "Brothers": "2024-10-10", "Diamond": "2026-01-01", "No Sudden Move": "2021-06-18", "Doom Patrol": "2019-01-01", "The Poison Rose": "2019-05-24", "Condor": "2018-01-01", "Trust": "2018-01-01", "The Affair": "2014-01-01", "Texas Rising": "2015-01-01", "The Nut Job": "2014-01-01", "Gimme Shelter": "2013-10-17", "Escape from Planet Earth": "2013-01-01", "Furry Vengeance": "2010-04-30", "Whole Lotta Sole": "2011-01-01", "Journey to the Center of the Earth": "2008-01-01", "Inkheart": "2008-01-01", "The Mummy: Tomb of the Dragon Emperor": "2008-07-31", "The Air I Breathe": "2008-01-25", "The Last Time": "2006-10-01", "Crash": "2005-01-01", "The Quiet American": "2002-01-01", "The Mummy Returns": "2001-01-01", "Monkeybone": "2001-02-23", "Bedazzled": "2000-01-01", "Dudley Do-Right": "1999-08-27", "The Mummy": "1999-01-01", "Blast from the Past": "1999-02-12", "Gods and Monsters": "1998-11-04", "George of the Jungle": "1997-07-15", "Still Breathing": "1997-01-01", "Mrs. Winterbourne": "1996-04-19", "The Passion of Darkly Noon": "1995-01-01", "The Scout": "1994-09-30", "Airheads": "1994-08-05", "With Honors": "1994-04-29", "Twenty Bucks": "1993-10-22", "Younger and Younger": "1993-01-01", "Encino Man": "1992-05-22", "The Twilight of the Golds": "1996-10-10", "Hairbrained": "2014-02-28", "A Case of You": "2013-11-06", "Pawn Shop Chronicles": "2013-07-12", "Glory Daze": "1995-01-01"},
+    "seccion-tom-hanks": {"Here": "2024-01-01", "Asteroid City": "2023-01-01", "A Man Called Otto": "2022-12-30", "Pinocchio": "2022-01-01", "Elvis": "2022-01-01", "Finch": "2021-01-01", "News of the World": "2020-01-01", "Greyhound": "2020-01-01", "A Beautiful Day in the Neighborhood": "2019-11-22", "Toy Story 4": "2019-01-01", "The Post": "2017-12-22", "The Circle": "2017-01-01", "Inferno": "2016-10-28", "Sully": "2016-09-09", "A Hologram for the King": "2016-01-01", "Bridge of Spies": "2015-01-01", "Saving Mr. Banks": "2013-01-01", "Captain Phillips": "2013-01-01", "Cloud Atlas": "2012-01-01", "Extremely Loud & Incredibly Close": "2011-01-01", "Larry Crowne": "2011-06-30", "Toy Story 3": "2010-01-01", "Angels & Demons": "2009-01-01", "The Great Buck Howard": "2008-01-01", "Charlie Wilson's War": "2007-12-21", "The Da Vinci Code": "2006-01-01", "The Polar Express": "2004-01-01", "The Terminal": "2004-01-01", "The Ladykillers": "2004-03-26", "Catch Me If You Can": "2002-01-01", "Road to Perdition": "2002-01-01", "Cast Away": "2000-01-01", "The Green Mile": "1999-01-01", "Toy Story 2": "1999-11-24", "You've Got Mail": "1998-01-01", "Saving Private Ryan": "1998-01-01", "That Thing You Do!": "1996-10-04", "Toy Story": "1995-01-01", "Apollo 13": "1995-01-01", "Forrest Gump": "1994-01-01", "Philadelphia": "1993-12-22", "Sleepless in Seattle": "1993-01-01", "A League of Their Own": "1992-01-01", "The Bonfire of the Vanities": "1990-12-21", "Joe Versus the Volcano": "1990-03-09", "Turner & Hooch": "1989-07-28", "The 'Burbs": "1989-02-17", "Punchline": "1988-10-07", "Big": "1988-06-03", "Dragnet": "1987-06-26", "Nothing in Common": "1986-07-29", "The Money Pit": "1986-01-01", "Volunteers": "1985-08-16", "The Man with One Red Shoe": "1985-07-18", "Bachelor Party": "1984-06-29", "Splash": "1984-03-09", "Mazes and Monsters": "1982-12-28", "Every Time We Say Goodbye": "1986-11-14", "The Phoenician Scheme": "2025-01-01", "Toy Story 5": "2026-01-01", "Bosom Buddies": "1980-01-01"},
     'seccion-isabela-merced': {
         'Spirit Untamed': '2021-06-04', 'Sweet Girl': '2021-08-20', 'Maya and the Three': '2021-10-22',
         'Spirit & Friends': '2022-02-12', 'Father of the Bride': '2022-06-16', 'Rosaline': '2022-10-14',
@@ -14556,6 +14630,13 @@ if(btnVolverElizabethTaylor) {
 const btnVolverGretaGerwigActriz = document.getElementById('btn-volver-greta-gerwig-actriz');
 if(btnVolverGretaGerwigActriz) {
     btnVolverGretaGerwigActriz.addEventListener('click', () => {
+        cambiarSeccion(document.getElementById('seccion-actores'));
+    });
+}
+
+const btnVolverTomHanks = document.getElementById('btn-volver-tom-hanks');
+if(btnVolverTomHanks) {
+    btnVolverTomHanks.addEventListener('click', () => {
         cambiarSeccion(document.getElementById('seccion-actores'));
     });
 }
@@ -19245,6 +19326,18 @@ if (btnVolverFichaHawkeyeSerie) {
     }
 });
 
+["here-2024", "asteroid-city-2023", "a-man-called-otto-2022", "pinocchio-2022", "finch-2021", "news-of-the-world-2020", "greyhound-2020", "a-beautiful-day-in-the-neighborhood-2019", "toy-story-4-2019", "the-post-2017", "inferno-2016", "sully-2016", "a-hologram-for-the-king-2016", "bridge-of-spies-2015", "captain-phillips-2013", "cloud-atlas-2012", "extremely-loud-incredibly-close-2011", "toy-story-3-2010", "angels-demons-2009", "the-great-buck-howard-2008", "the-da-vinci-code-2006", "the-polar-express-2004", "the-terminal-2004", "the-ladykillers-2004", "road-to-perdition-2002", "cast-away-2000", "the-green-mile-1999", "toy-story-2-1999", "youve-got-mail-1998", "that-thing-you-do-1996", "toy-story-1995", "apollo-13-1995", "forrest-gump-1994", "philadelphia-1993", "sleepless-in-seattle-1993", "a-league-of-their-own-1992", "the-bonfire-of-the-vanities-1990", "joe-versus-the-volcano-1990", "turner-hooch-1989", "the-burbs-1989", "punchline-1988", "big-1988", "dragnet-1987", "nothing-in-common-1986", "the-money-pit-1986", "volunteers-1985", "the-man-with-one-red-shoe-1985", "bachelor-party-1984", "splash-1984", "mazes-and-monsters-1982", "every-time-we-say-goodbye-1986", "the-phoenician-scheme-2025", "toy-story-5-2026", "bosom-buddies-1980-serie"].forEach(id => {
+    const btn = document.getElementById('btn-volver-ficha-' + id);
+    if (btn) {
+        btn.addEventListener('click', () => {
+            const seccionFicha = document.getElementById('seccion-ficha-' + id);
+            const idOrigen = seccionFicha ? seccionFicha.dataset.origen : '';
+            const seccionOrigen = idOrigen ? document.getElementById(idOrigen) : null;
+            cambiarSeccion(seccionOrigen || document.getElementById('seccion-tom-hanks'));
+        });
+    }
+});
+
 ["parks-and-recreation-serie", "moneyball-2011", "passengers-2016"].forEach(id => {
     const btn = document.getElementById('btn-volver-ficha-' + id);
     if (btn) {
@@ -19643,6 +19736,60 @@ const btnVolverFichaLegoJurassicWorld = document.getElementById('btn-volver-fich
 // nueva, mientras el juego ya esté agregado a alguna colección.
 // ==========================================
 const FICHAS_TECNICAS_TITULOS = {
+    "here-2024": "Here",
+    "asteroid-city-2023": "Asteroid City",
+    "a-man-called-otto-2022": "A Man Called Otto",
+    "pinocchio-2022": "Pinocchio",
+    "finch-2021": "Finch",
+    "news-of-the-world-2020": "News of the World",
+    "greyhound-2020": "Greyhound",
+    "a-beautiful-day-in-the-neighborhood-2019": "A Beautiful Day in the Neighborhood",
+    "toy-story-4-2019": "Toy Story 4",
+    "the-post-2017": "The Post",
+    "inferno-2016": "Inferno",
+    "sully-2016": "Sully",
+    "a-hologram-for-the-king-2016": "A Hologram for the King",
+    "bridge-of-spies-2015": "Bridge of Spies",
+    "captain-phillips-2013": "Captain Phillips",
+    "cloud-atlas-2012": "Cloud Atlas",
+    "extremely-loud-incredibly-close-2011": "Extremely Loud & Incredibly Close",
+    "toy-story-3-2010": "Toy Story 3",
+    "angels-demons-2009": "Angels & Demons",
+    "the-great-buck-howard-2008": "The Great Buck Howard",
+    "the-da-vinci-code-2006": "The Da Vinci Code",
+    "the-polar-express-2004": "The Polar Express",
+    "the-terminal-2004": "The Terminal",
+    "the-ladykillers-2004": "The Ladykillers",
+    "road-to-perdition-2002": "Road to Perdition",
+    "cast-away-2000": "Cast Away",
+    "the-green-mile-1999": "The Green Mile",
+    "toy-story-2-1999": "Toy Story 2",
+    "youve-got-mail-1998": "You've Got Mail",
+    "that-thing-you-do-1996": "That Thing You Do!",
+    "toy-story-1995": "Toy Story",
+    "apollo-13-1995": "Apollo 13",
+    "forrest-gump-1994": "Forrest Gump",
+    "philadelphia-1993": "Philadelphia",
+    "sleepless-in-seattle-1993": "Sleepless in Seattle",
+    "a-league-of-their-own-1992": "A League of Their Own",
+    "the-bonfire-of-the-vanities-1990": "The Bonfire of the Vanities",
+    "joe-versus-the-volcano-1990": "Joe Versus the Volcano",
+    "turner-hooch-1989": "Turner & Hooch",
+    "the-burbs-1989": "The 'Burbs",
+    "punchline-1988": "Punchline",
+    "big-1988": "Big",
+    "dragnet-1987": "Dragnet",
+    "nothing-in-common-1986": "Nothing in Common",
+    "the-money-pit-1986": "The Money Pit",
+    "volunteers-1985": "Volunteers",
+    "the-man-with-one-red-shoe-1985": "The Man with One Red Shoe",
+    "bachelor-party-1984": "Bachelor Party",
+    "splash-1984": "Splash",
+    "mazes-and-monsters-1982": "Mazes and Monsters",
+    "every-time-we-say-goodbye-1986": "Every Time We Say Goodbye",
+    "the-phoenician-scheme-2025": "The Phoenician Scheme",
+    "toy-story-5-2026": "Toy Story 5",
+    "bosom-buddies-1980-serie": "Bosom Buddies",
     "the-twilight-saga-breaking-dawn-part-2-2012": "The Twilight Saga: Breaking Dawn - Part 2",
     "the-bad-mothers-handbook-2007": "The Bad Mother's Handbook",
     "the-haunted-airman-2006": "The Haunted Airman",
@@ -21447,6 +21594,490 @@ function inyectarReparto(seccionFichaId, elenco, director) {
 }
 
 const REPARTO_PELICULAS = {
+    "here-2024": {
+        director: "Robert Zemeckis",
+        elenco: [
+            { actor: "Tom Hanks", personaje: "Richard" },
+            { actor: "Robin Wright", personaje: "Margaret" },
+            { actor: "Paul Bettany", personaje: "Al" },
+            { actor: "Kelly Reilly", personaje: "Rose" }
+        ]
+    },
+    "asteroid-city-2023": {
+        director: "Wes Anderson",
+        elenco: [
+            { actor: "Jason Schwartzman", personaje: "Augie Steenbeck" },
+            { actor: "Scarlett Johansson", personaje: "Midge Campbell" },
+            { actor: "Tom Hanks", personaje: "Stanley Zak" },
+            { actor: "Jeffrey Wright", personaje: "General Gibson" }
+        ]
+    },
+    "a-man-called-otto-2022": {
+        director: "Marc Forster",
+        elenco: [
+            { actor: "Tom Hanks", personaje: "Otto Anderson" },
+            { actor: "Mariana Treviño", personaje: "Marisol" },
+            { actor: "Cameron Britton", personaje: "Jimmy" },
+            { actor: "Manuel Garcia-Rulfo", personaje: "Tommy" }
+        ]
+    },
+    "pinocchio-2022": {
+        director: "Robert Zemeckis",
+        elenco: [
+            { actor: "Joseph Gordon-Levitt", personaje: "Jiminy Cricket (voz)" },
+            { actor: "Tom Hanks", personaje: "Geppetto" },
+            { actor: "Benjamin Evan Ainsworth", personaje: "Pinocchio (voz)" },
+            { actor: "Cynthia Erivo", personaje: "Hada Azul" }
+        ]
+    },
+    "finch-2021": {
+        director: "Miguel Sapochnik",
+        elenco: [
+            { actor: "Tom Hanks", personaje: "Finch" },
+            { actor: "Caleb Landry Jones", personaje: "Jeff (voz)" }
+        ]
+    },
+    "news-of-the-world-2020": {
+        director: "Paul Greengrass",
+        elenco: [
+            { actor: "Tom Hanks", personaje: "Capitán Jefferson Kyle Kidd" },
+            { actor: "Helena Zengel", personaje: "Johanna Leonberger" },
+            { actor: "Ray McKinnon", personaje: "Simon Boudlin" },
+            { actor: "Mare Winningham", personaje: "Doris Boudlin" }
+        ]
+    },
+    "greyhound-2020": {
+        director: "Aaron Schneider",
+        elenco: [
+            { actor: "Tom Hanks", personaje: "Comandante Krause" },
+            { actor: "Stephen Graham", personaje: "Charlie Cole" },
+            { actor: "Rob Morgan", personaje: "Cleveland" },
+            { actor: "Tom Brittney", personaje: "Tte. Watson" }
+        ]
+    },
+    "a-beautiful-day-in-the-neighborhood-2019": {
+        director: "Marielle Heller",
+        elenco: [
+            { actor: "Matthew Rhys", personaje: "Lloyd Vogel" },
+            { actor: "Tom Hanks", personaje: "Fred Rogers" },
+            { actor: "Chris Cooper", personaje: "Jerry Vogel" },
+            { actor: "Susan Kelechi Watson", personaje: "Andrea Vogel" }
+        ]
+    },
+    "toy-story-4-2019": {
+        director: "Josh Cooley",
+        elenco: [
+            { actor: "Tom Hanks", personaje: "Woody (voz)" },
+            { actor: "Tim Allen", personaje: "Buzz Lightyear (voz)" },
+            { actor: "Annie Potts", personaje: "Bo Peep (voz)" },
+            { actor: "Tony Hale", personaje: "Forky (voz)" }
+        ]
+    },
+    "the-post-2017": {
+        director: "Steven Spielberg",
+        elenco: [
+            { actor: "Meryl Streep", personaje: "Kay Graham" },
+            { actor: "Tom Hanks", personaje: "Ben Bradlee" },
+            { actor: "Sarah Paulson", personaje: "Tony Bradlee" },
+            { actor: "Bob Odenkirk", personaje: "Ben Bagdikian" }
+        ]
+    },
+    "inferno-2016": {
+        director: "Ron Howard",
+        elenco: [
+            { actor: "Tom Hanks", personaje: "Robert Langdon" },
+            { actor: "Felicity Jones", personaje: "Sienna Brooks" },
+            { actor: "Omar Sy", personaje: "Christoph Bouchard" },
+            { actor: "Irrfan Khan", personaje: "Harry Sims" }
+        ]
+    },
+    "sully-2016": {
+        director: "Clint Eastwood",
+        elenco: [
+            { actor: "Tom Hanks", personaje: "Chesley 'Sully' Sullenberger" },
+            { actor: "Aaron Eckhart", personaje: "Jeff Skiles" },
+            { actor: "Anna Gunn", personaje: "Elizabeth Davis" },
+            { actor: "Mike O'Malley", personaje: "Charles Porter" }
+        ]
+    },
+    "a-hologram-for-the-king-2016": {
+        director: "Tom Tykwer",
+        elenco: [
+            { actor: "Tom Hanks", personaje: "Alan Clay" },
+            { actor: "Sarita Choudhury", personaje: "Dra. Zahra Hakeem" },
+            { actor: "Sidse Babett Knudsen", personaje: "Hanne" },
+            { actor: "Ben Whishaw", personaje: "Dave" }
+        ]
+    },
+    "bridge-of-spies-2015": {
+        director: "Steven Spielberg",
+        elenco: [
+            { actor: "Tom Hanks", personaje: "James B. Donovan" },
+            { actor: "Mark Rylance", personaje: "Rudolf Abel" },
+            { actor: "Amy Ryan", personaje: "Mary Donovan" },
+            { actor: "Alan Alda", personaje: "Thomas Watters Jr." }
+        ]
+    },
+    "captain-phillips-2013": {
+        director: "Paul Greengrass",
+        elenco: [
+            { actor: "Tom Hanks", personaje: "Capitán Richard Phillips" },
+            { actor: "Barkhad Abdi", personaje: "Muse" },
+            { actor: "Barkhad Abdirahman", personaje: "Bilal" },
+            { actor: "Faysal Ahmed", personaje: "Najee" }
+        ]
+    },
+    "cloud-atlas-2012": {
+        director: "Lana Wachowski, Lilly Wachowski, Tom Tykwer",
+        elenco: [
+            { actor: "Tom Hanks", personaje: "Dr. Henry Goose y otros seis papeles" },
+            { actor: "Halle Berry", personaje: "Luisa Rey y otros papeles" },
+            { actor: "Jim Broadbent", personaje: "Capitán Molyneux y otros papeles" },
+            { actor: "Hugo Weaving", personaje: "Haskell Moore y otros papeles" },
+            { actor: "Jim Sturgess", personaje: "Adam Ewing y otros papeles" }
+        ]
+    },
+    "extremely-loud-incredibly-close-2011": {
+        director: "Stephen Daldry",
+        elenco: [
+            { actor: "Tom Hanks", personaje: "Thomas Schell" },
+            { actor: "Sandra Bullock", personaje: "Linda Schell" },
+            { actor: "Thomas Horn", personaje: "Oskar Schell" },
+            { actor: "Viola Davis", personaje: "Abby Black" }
+        ]
+    },
+    "toy-story-3-2010": {
+        director: "Lee Unkrich",
+        elenco: [
+            { actor: "Tom Hanks", personaje: "Woody (voz)" },
+            { actor: "Tim Allen", personaje: "Buzz Lightyear (voz)" },
+            { actor: "Joan Cusack", personaje: "Jessie (voz)" },
+            { actor: "Don Rickles", personaje: "Mr. Potato Head (voz)" }
+        ]
+    },
+    "angels-demons-2009": {
+        director: "Ron Howard",
+        elenco: [
+            { actor: "Tom Hanks", personaje: "Robert Langdon" },
+            { actor: "Ewan McGregor", personaje: "Camarlengo Patrick McKenna" },
+            { actor: "Ayelet Zurer", personaje: "Vittoria Vetra" },
+            { actor: "Stellan Skarsgård", personaje: "Comandante Richter" }
+        ]
+    },
+    "the-great-buck-howard-2008": {
+        director: "Sean McGinly",
+        elenco: [
+            { actor: "John Malkovich", personaje: "Buck Howard" },
+            { actor: "Colin Hanks", personaje: "Troy Gable" },
+            { actor: "Emily Blunt", personaje: "Valerie Brennan" },
+            { actor: "Tom Hanks", personaje: "Mr. Gable" }
+        ]
+    },
+    "the-da-vinci-code-2006": {
+        director: "Ron Howard",
+        elenco: [
+            { actor: "Tom Hanks", personaje: "Robert Langdon" },
+            { actor: "Audrey Tautou", personaje: "Sophie Neveu" },
+            { actor: "Ian McKellen", personaje: "Sir Leigh Teabing" },
+            { actor: "Jean Reno", personaje: "Capitán Bezu Fache" }
+        ]
+    },
+    "the-polar-express-2004": {
+        director: "Robert Zemeckis",
+        elenco: [
+            { actor: "Tom Hanks", personaje: "Niño Héroe (adulto) / Padre / Conductor y otros papeles" },
+            { actor: "Leslie Zemeckis", personaje: "Hermana Sarah / Madre" },
+            { actor: "Eddie Deezen", personaje: "Sabelotodo" },
+            { actor: "Nona Gaye", personaje: "Niña Heroína (voz)" }
+        ]
+    },
+    "the-terminal-2004": {
+        director: "Steven Spielberg",
+        elenco: [
+            { actor: "Tom Hanks", personaje: "Viktor Navorski" },
+            { actor: "Catherine Zeta-Jones", personaje: "Amelia Warren" },
+            { actor: "Stanley Tucci", personaje: "Frank Dixon" },
+            { actor: "Diego Luna", personaje: "Enrique Cruz" }
+        ]
+    },
+    "the-ladykillers-2004": {
+        director: "Joel Coen, Ethan Coen",
+        elenco: [
+            { actor: "Tom Hanks", personaje: "Profesor G.H. Dorr" },
+            { actor: "Irma P. Hall", personaje: "Marva Munson" },
+            { actor: "Marlon Wayans", personaje: "Gawain MacSam" },
+            { actor: "J.K. Simmons", personaje: "Garth Pancake" }
+        ]
+    },
+    "road-to-perdition-2002": {
+        director: "Sam Mendes",
+        elenco: [
+            { actor: "Tom Hanks", personaje: "Michael Sullivan" },
+            { actor: "Paul Newman", personaje: "John Rooney" },
+            { actor: "Jude Law", personaje: "Harlen Maguire" },
+            { actor: "Daniel Craig", personaje: "Connor Rooney" }
+        ]
+    },
+    "cast-away-2000": {
+        director: "Robert Zemeckis",
+        elenco: [
+            { actor: "Tom Hanks", personaje: "Chuck Noland" },
+            { actor: "Helen Hunt", personaje: "Kelly Frears" },
+            { actor: "Nick Searcy", personaje: "Stan" },
+            { actor: "Jenifer Lewis", personaje: "Becca Twig" }
+        ]
+    },
+    "the-green-mile-1999": {
+        director: "Frank Darabont",
+        elenco: [
+            { actor: "Tom Hanks", personaje: "Paul Edgecomb" },
+            { actor: "David Morse", personaje: "Brutus 'Brutal' Howell" },
+            { actor: "Bonnie Hunt", personaje: "Jan Edgecomb" },
+            { actor: "Michael Clarke Duncan", personaje: "John Coffey" }
+        ]
+    },
+    "toy-story-2-1999": {
+        director: "John Lasseter",
+        elenco: [
+            { actor: "Tom Hanks", personaje: "Woody (voz)" },
+            { actor: "Tim Allen", personaje: "Buzz Lightyear (voz)" },
+            { actor: "Joan Cusack", personaje: "Jessie (voz)" },
+            { actor: "Kelsey Grammer", personaje: "El Buscador (voz)" }
+        ]
+    },
+    "youve-got-mail-1998": {
+        director: "Nora Ephron",
+        elenco: [
+            { actor: "Meg Ryan", personaje: "Kathleen Kelly" },
+            { actor: "Tom Hanks", personaje: "Joe Fox" },
+            { actor: "Greg Kinnear", personaje: "Frank Navasky" },
+            { actor: "Parker Posey", personaje: "Patricia Eden" }
+        ]
+    },
+    "that-thing-you-do-1996": {
+        director: "Tom Hanks",
+        elenco: [
+            { actor: "Tom Hanks", personaje: "Mr. White" },
+            { actor: "Tom Everett Scott", personaje: "Guy Patterson" },
+            { actor: "Liv Tyler", personaje: "Faye Dolan" },
+            { actor: "Steve Zahn", personaje: "Lenny Haise" }
+        ]
+    },
+    "toy-story-1995": {
+        director: "John Lasseter",
+        elenco: [
+            { actor: "Tom Hanks", personaje: "Woody (voz)" },
+            { actor: "Tim Allen", personaje: "Buzz Lightyear (voz)" },
+            { actor: "Don Rickles", personaje: "Mr. Potato Head (voz)" },
+            { actor: "Jim Varney", personaje: "Slinky Dog (voz)" }
+        ]
+    },
+    "apollo-13-1995": {
+        director: "Ron Howard",
+        elenco: [
+            { actor: "Tom Hanks", personaje: "Jim Lovell" },
+            { actor: "Bill Paxton", personaje: "Fred Haise" },
+            { actor: "Kevin Bacon", personaje: "Jack Swigert" },
+            { actor: "Gary Sinise", personaje: "Ken Mattingly" }
+        ]
+    },
+    "forrest-gump-1994": {
+        director: "Robert Zemeckis",
+        elenco: [
+            { actor: "Tom Hanks", personaje: "Forrest Gump" },
+            { actor: "Robin Wright", personaje: "Jenny Curran" },
+            { actor: "Gary Sinise", personaje: "Teniente Dan Taylor" },
+            { actor: "Mykelti Williamson", personaje: "Bubba Blue" }
+        ]
+    },
+    "philadelphia-1993": {
+        director: "Jonathan Demme",
+        elenco: [
+            { actor: "Tom Hanks", personaje: "Andrew Beckett" },
+            { actor: "Denzel Washington", personaje: "Joe Miller" },
+            { actor: "Jason Robards", personaje: "Charles Wheeler" },
+            { actor: "Antonio Banderas", personaje: "Miguel Alvarez" }
+        ]
+    },
+    "sleepless-in-seattle-1993": {
+        director: "Nora Ephron",
+        elenco: [
+            { actor: "Meg Ryan", personaje: "Annie Reed" },
+            { actor: "Tom Hanks", personaje: "Sam Baldwin" },
+            { actor: "Ross Malinger", personaje: "Jonah Baldwin" },
+            { actor: "Bill Pullman", personaje: "Walter" }
+        ]
+    },
+    "a-league-of-their-own-1992": {
+        director: "Penny Marshall",
+        elenco: [
+            { actor: "Tom Hanks", personaje: "Jimmy Dugan" },
+            { actor: "Geena Davis", personaje: "Dottie Hinson" },
+            { actor: "Lori Petty", personaje: "Kit Keller" },
+            { actor: "Madonna", personaje: "Mae Mordabito" }
+        ]
+    },
+    "the-bonfire-of-the-vanities-1990": {
+        director: "Brian De Palma",
+        elenco: [
+            { actor: "Tom Hanks", personaje: "Sherman McCoy" },
+            { actor: "Bruce Willis", personaje: "Peter Fallow" },
+            { actor: "Melanie Griffith", personaje: "Maria Ruskin" },
+            { actor: "Kim Cattrall", personaje: "Judy McCoy" }
+        ]
+    },
+    "joe-versus-the-volcano-1990": {
+        director: "John Patrick Shanley",
+        elenco: [
+            { actor: "Tom Hanks", personaje: "Joe Banks" },
+            { actor: "Meg Ryan", personaje: "DeDe / Angelica / Patricia Graynamor" },
+            { actor: "Lloyd Bridges", personaje: "Samuel Harvey Graynamore" },
+            { actor: "Dan Hedaya", personaje: "Frank Waturi" }
+        ]
+    },
+    "turner-hooch-1989": {
+        director: "Roger Spottiswoode",
+        elenco: [
+            { actor: "Tom Hanks", personaje: "Scott Turner" },
+            { actor: "Mare Winningham", personaje: "Emily Carson" },
+            { actor: "Craig T. Nelson", personaje: "Howard Hyde" },
+            { actor: "Scott Paulin", personaje: "Zack Gregory" }
+        ]
+    },
+    "the-burbs-1989": {
+        director: "Joe Dante",
+        elenco: [
+            { actor: "Tom Hanks", personaje: "Ray Peterson" },
+            { actor: "Bruce Dern", personaje: "Tte. Mark Rumsfield" },
+            { actor: "Carrie Fisher", personaje: "Carol Peterson" },
+            { actor: "Rick Ducommun", personaje: "Art Weingartner" }
+        ]
+    },
+    "punchline-1988": {
+        director: "David Seltzer",
+        elenco: [
+            { actor: "Sally Field", personaje: "Lilah Krytsick" },
+            { actor: "Tom Hanks", personaje: "Steven Gold" },
+            { actor: "John Goodman", personaje: "John Krytsick" },
+            { actor: "Mark Rydell", personaje: "Romeo" }
+        ]
+    },
+    "big-1988": {
+        director: "Penny Marshall",
+        elenco: [
+            { actor: "Tom Hanks", personaje: "Josh" },
+            { actor: "Elizabeth Perkins", personaje: "Susan" },
+            { actor: "Robert Loggia", personaje: "MacMillan" },
+            { actor: "John Heard", personaje: "Paul" }
+        ]
+    },
+    "dragnet-1987": {
+        director: "Tom Mankiewicz",
+        elenco: [
+            { actor: "Dan Aykroyd", personaje: "Sgt. Joe Friday" },
+            { actor: "Tom Hanks", personaje: "Pep Streebeck" },
+            { actor: "Christopher Plummer", personaje: "Reverendo Jonathan Whirley" },
+            { actor: "Harry Morgan", personaje: "Capitán Gannon" }
+        ]
+    },
+    "nothing-in-common-1986": {
+        director: "Garry Marshall",
+        elenco: [
+            { actor: "Tom Hanks", personaje: "David Basner" },
+            { actor: "Jackie Gleason", personaje: "Max Basner" },
+            { actor: "Eva Marie Saint", personaje: "Lorraine Basner" },
+            { actor: "Héctor Elizondo", personaje: "Charlie Gargas" }
+        ]
+    },
+    "the-money-pit-1986": {
+        director: "Richard Benjamin",
+        elenco: [
+            { actor: "Tom Hanks", personaje: "Walter Fielding Jr." },
+            { actor: "Shelley Long", personaje: "Anna Crowley" },
+            { actor: "Alexander Godunov", personaje: "Max Beissart" },
+            { actor: "Maureen Stapleton", personaje: "Estelle" }
+        ]
+    },
+    "volunteers-1985": {
+        director: "Nicholas Meyer",
+        elenco: [
+            { actor: "Tom Hanks", personaje: "Lawrence Whatley Bourne III" },
+            { actor: "John Candy", personaje: "Tom Tuttle" },
+            { actor: "Rita Wilson", personaje: "Beth Wexler" },
+            { actor: "Gedde Watanabe", personaje: "At Toon" }
+        ]
+    },
+    "the-man-with-one-red-shoe-1985": {
+        director: "Stan Dragoti",
+        elenco: [
+            { actor: "Tom Hanks", personaje: "Richard" },
+            { actor: "Dabney Coleman", personaje: "Cooper" },
+            { actor: "Lori Singer", personaje: "Maddy" },
+            { actor: "Charles Durning", personaje: "Ross" }
+        ]
+    },
+    "bachelor-party-1984": {
+        director: "Neal Israel",
+        elenco: [
+            { actor: "Tom Hanks", personaje: "Rick Gassko" },
+            { actor: "Tawny Kitaen", personaje: "Debbie Thompson" },
+            { actor: "Adrian Zmed", personaje: "Jay O'Neill" },
+            { actor: "George Grizzard", personaje: "Ed Thompson" }
+        ]
+    },
+    "splash-1984": {
+        director: "Ron Howard",
+        elenco: [
+            { actor: "Tom Hanks", personaje: "Allen Bauer" },
+            { actor: "Daryl Hannah", personaje: "Madison" },
+            { actor: "Eugene Levy", personaje: "Walter Kornbluth" },
+            { actor: "John Candy", personaje: "Freddie Bauer" }
+        ]
+    },
+    "mazes-and-monsters-1982": {
+        director: "Steven Hilliard Stern",
+        elenco: [
+            { actor: "Tom Hanks", personaje: "Robbie Wheeling" },
+            { actor: "Wendy Crewson", personaje: "Kate Finch" },
+            { actor: "David Wallace", personaje: "Daniel" },
+            { actor: "Chris Makepeace", personaje: "Jay Jay Brockway" }
+        ]
+    },
+    "every-time-we-say-goodbye-1986": {
+        director: "Moshé Mizrahi",
+        elenco: [
+            { actor: "Tom Hanks", personaje: "David" },
+            { actor: "Cristina Marsillach", personaje: "Sarah" },
+            { actor: "Benedict Taylor", personaje: "Peter" },
+            { actor: "Gila Almagor", personaje: "Lea" }
+        ]
+    },
+    "the-phoenician-scheme-2025": {
+        director: "Wes Anderson",
+        elenco: [
+            { actor: "Benicio del Toro", personaje: "Zsa-zsa Korda" },
+            { actor: "Mia Threapleton", personaje: "Hermana Liesl" },
+            { actor: "Michael Cera", personaje: "Bjorn Lund" },
+            { actor: "Tom Hanks", personaje: "Leland" }
+        ]
+    },
+    "toy-story-5-2026": {
+        director: "Andrew Stanton",
+        elenco: [
+            { actor: "Joan Cusack", personaje: "Jessie (voz)" },
+            { actor: "Tom Hanks", personaje: "Woody (voz)" },
+            { actor: "Tim Allen", personaje: "Buzz Lightyear (voz)" },
+            { actor: "Conan O'Brien", personaje: "Smarty Pants (voz)" }
+        ]
+    },
+    "bosom-buddies-1980-serie": {
+        elenco: [
+            { actor: "Tom Hanks", personaje: "Kip Wilson / Buffy" },
+            { actor: "Peter Scolari", personaje: "Henry Desmond / Hildegarde" },
+            { actor: "Donna Dixon", personaje: "Sonny Lumet" },
+            { actor: "Holland Taylor", personaje: "Ruth Dunbar" }
+        ]
+    },
     "the-twilight-saga-breaking-dawn-part-2-2012": {
         director: "Bill Condon",
         elenco: [
@@ -41853,6 +42484,16 @@ botonesFiltroGretaGerwig.forEach(boton => {
     });
 });
 inicializarFiltroTipoActor('seccion-greta-gerwig-actriz', 'btn-filtro-gretagerwig');
+
+const botonesFiltroTomHanks = document.querySelectorAll('.btn-filtro-tomhanks');
+botonesFiltroTomHanks.forEach(boton => {
+    boton.addEventListener('click', function() {
+        botonesFiltroTomHanks.forEach(b => b.classList.remove('activo'));
+        this.classList.add('activo');
+        aplicarFiltroTipoYDecadaActor('seccion-tom-hanks', 'btn-filtro-tomhanks');
+    });
+});
+inicializarFiltroTipoActor('seccion-tom-hanks', 'btn-filtro-tomhanks');
 
 const botonesFiltroZendaya = document.querySelectorAll('.btn-filtro-zendaya');
 botonesFiltroZendaya.forEach(boton => {
