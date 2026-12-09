@@ -2443,6 +2443,64 @@ const listaMedia = [
     { titulo: "The Twilight Saga: New Moon", categoria: "robert-pattinson", subtipo: "2000", tipo: "Película", fichaTecnicaId: "twilight-new-moon-2009", poster: "https://image.tmdb.org/t/p/w500/k2qTooPlHffgNABNWxeJdGMglPK.jpg" },
     { titulo: "The Twilight Saga: Eclipse", categoria: "robert-pattinson", subtipo: "2010", tipo: "Película", fichaTecnicaId: "twilight-eclipse-2010", poster: "https://image.tmdb.org/t/p/w500/dK4Gi1UdMiHzHc7r7CZQG4IQ9Sr.jpg" },
     { titulo: "The Twilight Saga: Breaking Dawn - Part 1", categoria: "robert-pattinson", subtipo: "2010", tipo: "Película", fichaTecnicaId: "twilight-breaking-dawn-part-1-2011", poster: "https://image.tmdb.org/t/p/w500/qs8LsHKYlVRmJbFUiSUhhRAygwj.jpg" },
+    { titulo: "There's One Born Every Minute", categoria: "elizabeth-taylor", subtipo: "1940", tipo: "Película", fichaTecnicaId: "theres-one-born-every-minute-1942", poster: "https://image.tmdb.org/t/p/w500/v7Tv0ZKhKGHVRnQ1OAqGjUzwW1H.jpg" },
+    { titulo: "Lassie Come Home", categoria: "elizabeth-taylor", subtipo: "1940", tipo: "Película", fichaTecnicaId: "lassie-come-home-1943", poster: "https://image.tmdb.org/t/p/w500/boMs7uR8yJEnHKSvzkszS6eenmz.jpg" },
+    { titulo: "The White Cliffs of Dover", categoria: "elizabeth-taylor", subtipo: "1940", tipo: "Película", fichaTecnicaId: "the-white-cliffs-of-dover-1944", poster: "https://image.tmdb.org/t/p/w500/l6g71AmExvAIKOZB3vdEBR5WArm.jpg" },
+    { titulo: "National Velvet", categoria: "elizabeth-taylor", subtipo: "1940", tipo: "Película", fichaTecnicaId: "national-velvet-1945", poster: "https://image.tmdb.org/t/p/w500/iUQfP3s967V3SIAbyomNT8z8MIf.jpg" },
+    { titulo: "Courage of Lassie", categoria: "elizabeth-taylor", subtipo: "1940", tipo: "Película", fichaTecnicaId: "courage-of-lassie-1946", poster: "https://image.tmdb.org/t/p/w500/gRff56Vpe3xw9I94k7gFa2NR68s.jpg" },
+    { titulo: "Cynthia", categoria: "elizabeth-taylor", subtipo: "1940", tipo: "Película", fichaTecnicaId: "cynthia-1947", poster: "https://image.tmdb.org/t/p/w500/bp7vgbjOlMSnHp8ugHhid4ZlROF.jpg" },
+    { titulo: "Life with Father", categoria: "elizabeth-taylor", subtipo: "1940", tipo: "Película", fichaTecnicaId: "life-with-father-1947", poster: "https://image.tmdb.org/t/p/w500/6b7xRttshmonGW6xzSCDMrHMTjA.jpg" },
+    { titulo: "A Date with Judy", categoria: "elizabeth-taylor", subtipo: "1940", tipo: "Película", fichaTecnicaId: "a-date-with-judy-1948", poster: "https://image.tmdb.org/t/p/w500/akvjD6n3AGT4QzMvtaIi7vgHYky.jpg" },
+    { titulo: "Julia Misbehaves", categoria: "elizabeth-taylor", subtipo: "1940", tipo: "Película", fichaTecnicaId: "julia-misbehaves-1948", poster: "https://image.tmdb.org/t/p/w500/qX9lZApUTrJvgvzj6mUttkKL4Ze.jpg" },
+    { titulo: "Little Women", categoria: "elizabeth-taylor", subtipo: "1940", tipo: "Película", fichaTecnicaId: "little-women-1949", poster: "https://image.tmdb.org/t/p/w500/qrshhX8dywIOljtITGHGNK6TJcB.jpg" },
+    { titulo: "Conspirator", categoria: "elizabeth-taylor", subtipo: "1940", tipo: "Película", fichaTecnicaId: "conspirator-1949", poster: "https://image.tmdb.org/t/p/w500/uqK0Nxp88M6G2wuQWWTyLejfIHN.jpg" },
+    { titulo: "Father of the Bride", categoria: "elizabeth-taylor", subtipo: "1950", tipo: "Película", fichaTecnicaId: "father-of-the-bride-1950", poster: "https://image.tmdb.org/t/p/w500/sygyqqXq41SBZiYjY8nuQRAcuUv.jpg" },
+    { titulo: "The Big Hangover", categoria: "elizabeth-taylor", subtipo: "1950", tipo: "Película", fichaTecnicaId: "the-big-hangover-1950", poster: "https://image.tmdb.org/t/p/w500/yJerQQjk7pUYhCekctX1wXZk0u5.jpg" },
+    { titulo: "Father's Little Dividend", categoria: "elizabeth-taylor", subtipo: "1950", tipo: "Película", fichaTecnicaId: "fathers-little-dividend-1951", poster: "https://image.tmdb.org/t/p/w500/nqGO8WJwha5Shc4I640s5xBndOM.jpg" },
+    { titulo: "A Place in the Sun", categoria: "elizabeth-taylor", subtipo: "1950", tipo: "Película", fichaTecnicaId: "a-place-in-the-sun-1951", poster: "https://image.tmdb.org/t/p/w500/tkaFbPy8kEQ06xggPqhdiGJuVA4.jpg" },
+    { titulo: "Love Is Better Than Ever", categoria: "elizabeth-taylor", subtipo: "1950", tipo: "Película", fichaTecnicaId: "love-is-better-than-ever-1952", poster: "https://image.tmdb.org/t/p/w500/gC0WrX2JOR0USgTMZKPdncw6Pwi.jpg" },
+    { titulo: "Ivanhoe", categoria: "elizabeth-taylor", subtipo: "1950", tipo: "Película", fichaTecnicaId: "ivanhoe-1952", poster: "https://image.tmdb.org/t/p/w500/2Se7dafuvchdSr6vdZ5L0DXsYWv.jpg" },
+    { titulo: "The Girl Who Had Everything", categoria: "elizabeth-taylor", subtipo: "1950", tipo: "Película", fichaTecnicaId: "the-girl-who-had-everything-1953", poster: "https://image.tmdb.org/t/p/w500/hiNT1b2YurzGipu1l5lnCFxIQ6T.jpg" },
+    { titulo: "Rhapsody", categoria: "elizabeth-taylor", subtipo: "1950", tipo: "Película", fichaTecnicaId: "rhapsody-1954", poster: "https://image.tmdb.org/t/p/w500/hlCoTzHXiv9zPjux1z6DvLe6ZgH.jpg" },
+    { titulo: "Elephant Walk", categoria: "elizabeth-taylor", subtipo: "1950", tipo: "Película", fichaTecnicaId: "elephant-walk-1954", poster: "https://image.tmdb.org/t/p/w500/82DMbgX6Mo9eT2oGpbZCHC3wDfh.jpg" },
+    { titulo: "Beau Brummell", categoria: "elizabeth-taylor", subtipo: "1950", tipo: "Película", fichaTecnicaId: "beau-brummell-1954", poster: "https://image.tmdb.org/t/p/w500/5fPDFzIiJQ1YKMKcgGA9agUuQ9t.jpg" },
+    { titulo: "The Last Time I Saw Paris", categoria: "elizabeth-taylor", subtipo: "1950", tipo: "Película", fichaTecnicaId: "the-last-time-i-saw-paris-1954", poster: "https://image.tmdb.org/t/p/w500/yARMwDXPi5fjcDkWuBApfXQhb2s.jpg" },
+    { titulo: "Giant", categoria: "elizabeth-taylor", subtipo: "1950", tipo: "Película", fichaTecnicaId: "giant-1956", poster: "https://image.tmdb.org/t/p/w500/h5RRYPVVuHzd7QOJyP5Dsi8J9XZ.jpg" },
+    { titulo: "Raintree County", categoria: "elizabeth-taylor", subtipo: "1950", tipo: "Película", fichaTecnicaId: "raintree-county-1957", poster: "https://image.tmdb.org/t/p/w500/23JBLEhaOi1ltOTzFOR5r60bVn9.jpg" },
+    { titulo: "Cat on a Hot Tin Roof", categoria: "elizabeth-taylor", subtipo: "1950", tipo: "Película", fichaTecnicaId: "cat-on-a-hot-tin-roof-1958", poster: "https://image.tmdb.org/t/p/w500/5djZZECgqDGuSI1INmrdAcGRBb0.jpg" },
+    { titulo: "Suddenly, Last Summer", categoria: "elizabeth-taylor", subtipo: "1950", tipo: "Película", fichaTecnicaId: "suddenly-last-summer-1959", poster: "https://image.tmdb.org/t/p/w500/igma0zn9J5srRvOMDRnxyUDQXJL.jpg" },
+    { titulo: "BUtterfield 8", categoria: "elizabeth-taylor", subtipo: "1960", tipo: "Película", fichaTecnicaId: "butterfield-8-1960", poster: "https://image.tmdb.org/t/p/w500/zwMaEBrNWFv9I9NiJVNTQ8znAM4.jpg" },
+    { titulo: "Cleopatra", categoria: "elizabeth-taylor", subtipo: "1960", tipo: "Película", fichaTecnicaId: "cleopatra-1963", poster: "https://image.tmdb.org/t/p/w500/bj7rUGUewofA9cpHt1h36gvDFfy.jpg" },
+    { titulo: "The V.I.P.s", categoria: "elizabeth-taylor", subtipo: "1960", tipo: "Película", fichaTecnicaId: "the-v-i-p-s-1963", poster: "https://image.tmdb.org/t/p/w500/rlDromcNudpKl69gzqnBNotu9lo.jpg" },
+    { titulo: "The Sandpiper", categoria: "elizabeth-taylor", subtipo: "1960", tipo: "Película", fichaTecnicaId: "the-sandpiper-1965", poster: "https://image.tmdb.org/t/p/w500/cOEIl9QjFe6Pt5W7hbkt2Hy7EfX.jpg" },
+    { titulo: "Who's Afraid of Virginia Woolf?", categoria: "elizabeth-taylor", subtipo: "1960", tipo: "Película", fichaTecnicaId: "whos-afraid-of-virginia-woolf-1966", poster: "https://image.tmdb.org/t/p/w500/wF7ihB5V5gSm6zxjv3ZhHOpgREI.jpg" },
+    { titulo: "The Taming of the Shrew", categoria: "elizabeth-taylor", subtipo: "1960", tipo: "Película", fichaTecnicaId: "the-taming-of-the-shrew-1967", poster: "https://image.tmdb.org/t/p/w500/2LpU3kyg1PowiQoEHf7oUXOUmVa.jpg" },
+    { titulo: "Doctor Faustus", categoria: "elizabeth-taylor", subtipo: "1960", tipo: "Película", fichaTecnicaId: "doctor-faustus-1967", poster: "https://image.tmdb.org/t/p/w500/5jF0JpqgrnGBhrIe0tns1ZljChg.jpg" },
+    { titulo: "Reflections in a Golden Eye", categoria: "elizabeth-taylor", subtipo: "1960", tipo: "Película", fichaTecnicaId: "reflections-in-a-golden-eye-1967", poster: "https://image.tmdb.org/t/p/w500/aB2q0EqCedMUlGdsulIqE1REf4a.jpg" },
+    { titulo: "The Comedians", categoria: "elizabeth-taylor", subtipo: "1960", tipo: "Película", fichaTecnicaId: "the-comedians-1967", poster: "https://image.tmdb.org/t/p/w500/xlFWqgh0Uyyn21kIaDlRgJk0YYA.jpg" },
+    { titulo: "Boom!", categoria: "elizabeth-taylor", subtipo: "1960", tipo: "Película", fichaTecnicaId: "boom-1968", poster: "https://image.tmdb.org/t/p/w500/fnZXyiICb8mJzXNMnnJnq6nQwEr.jpg" },
+    { titulo: "Secret Ceremony", categoria: "elizabeth-taylor", subtipo: "1960", tipo: "Película", fichaTecnicaId: "secret-ceremony-1968", poster: "https://image.tmdb.org/t/p/w500/ezkV9lbSwbA76qomzhBNpGEHrkI.jpg" },
+    { titulo: "The Only Game in Town", categoria: "elizabeth-taylor", subtipo: "1970", tipo: "Película", fichaTecnicaId: "the-only-game-in-town-1970", poster: "https://image.tmdb.org/t/p/w500/2mv5BbmqCNRsYYrEXEUAcWplXrQ.jpg" },
+    { titulo: "X, Y & Zee", categoria: "elizabeth-taylor", subtipo: "1970", tipo: "Película", fichaTecnicaId: "x-y-zee-1972", poster: "https://image.tmdb.org/t/p/w500/9jh2dEmg5n9xOKDRjaeq3pvhxJU.jpg" },
+    { titulo: "Hammersmith Is Out", categoria: "elizabeth-taylor", subtipo: "1970", tipo: "Película", fichaTecnicaId: "hammersmith-is-out-1972", poster: "https://image.tmdb.org/t/p/w500/pzJFtS697u8AhEhwOXqxaZ5k1b8.jpg" },
+    { titulo: "Divorce His, Divorce Hers", categoria: "elizabeth-taylor", subtipo: "1970", tipo: "Película", fichaTecnicaId: "divorce-his-divorce-hers-1973", poster: "https://image.tmdb.org/t/p/w500/tYxcSQCxzWtMPIitZy7RTrSTows.jpg" },
+    { titulo: "Under Milk Wood", categoria: "elizabeth-taylor", subtipo: "1970", tipo: "Película", fichaTecnicaId: "under-milk-wood-1972", poster: "https://image.tmdb.org/t/p/w500/isohcI3ZWD3VxLSMW4GvCrDUAJu.jpg" },
+    { titulo: "Ash Wednesday", categoria: "elizabeth-taylor", subtipo: "1970", tipo: "Película", fichaTecnicaId: "ash-wednesday-1973", poster: "https://image.tmdb.org/t/p/w500/l7jtFC9QYmgdZSrmJfx1aHmMYjT.jpg" },
+    { titulo: "Night Watch", categoria: "elizabeth-taylor", subtipo: "1970", tipo: "Película", fichaTecnicaId: "night-watch-1973", poster: "https://image.tmdb.org/t/p/w500/uuWf1nMHYkKegwJB0iOzbPuiKkO.jpg" },
+    { titulo: "Identikit", categoria: "elizabeth-taylor", subtipo: "1970", tipo: "Película", fichaTecnicaId: "identikit-1974", poster: "https://image.tmdb.org/t/p/w500/b2ehm2SbIcLmMt6TvLZlNjhuznu.jpg" },
+    { titulo: "The Blue Bird", categoria: "elizabeth-taylor", subtipo: "1970", tipo: "Película", fichaTecnicaId: "the-blue-bird-1976", poster: "https://image.tmdb.org/t/p/w500/fYfA91L3nA83UkM0hfuXoEteGva.jpg" },
+    { titulo: "Victory at Entebbe", categoria: "elizabeth-taylor", subtipo: "1970", tipo: "Película", fichaTecnicaId: "victory-at-entebbe-1976", poster: "https://image.tmdb.org/t/p/w500/bBa8AZkQTjhf9gLk8yzoEbQg9eI.jpg" },
+    { titulo: "A Little Night Music", categoria: "elizabeth-taylor", subtipo: "1970", tipo: "Película", fichaTecnicaId: "a-little-night-music-1977", poster: "https://image.tmdb.org/t/p/w500/ynpFczKWhvqP47OsIk5FIzUsK7X.jpg" },
+    { titulo: "The Mirror Crack'd", categoria: "elizabeth-taylor", subtipo: "1980", tipo: "Película", fichaTecnicaId: "the-mirror-crackd-1980", poster: "https://image.tmdb.org/t/p/w500/5rirt2BbnEDzgWfUzsAew0qHm1N.jpg" },
+    { titulo: "Between Friends", categoria: "elizabeth-taylor", subtipo: "1980", tipo: "Película", fichaTecnicaId: "between-friends-1983", poster: "https://image.tmdb.org/t/p/w500/bIQ8dHvGTJk6aZWsheshkaoWKGW.jpg" },
+    { titulo: "North and South", categoria: "elizabeth-taylor", subtipo: "1980", tipo: "Serie", fichaTecnicaId: "north-and-south-1985-serie", poster: "https://image.tmdb.org/t/p/w500/yd6Gtg8GntTsOqPf27gGIkS9vIe.jpg" },
+    { titulo: "Malice in Wonderland", categoria: "elizabeth-taylor", subtipo: "1980", tipo: "Película", fichaTecnicaId: "malice-in-wonderland-1985", poster: "https://image.tmdb.org/t/p/w500/aK8DiDUYHzNIDPxHE63sAC5CSwZ.jpg" },
+    { titulo: "There Must Be a Pony", categoria: "elizabeth-taylor", subtipo: "1980", tipo: "Película", fichaTecnicaId: "there-must-be-a-pony-1986", poster: "https://image.tmdb.org/t/p/w500/fabZZUKuy3yYmoA3U8h2ARrWWVI.jpg" },
+    { titulo: "Poker Alice", categoria: "elizabeth-taylor", subtipo: "1980", tipo: "Película", fichaTecnicaId: "poker-alice-1987", poster: "https://image.tmdb.org/t/p/w500/cWmq1K8EGJyPK5EecnsJkQ7aMHp.jpg" },
+    { titulo: "Young Toscanini", categoria: "elizabeth-taylor", subtipo: "1980", tipo: "Película", fichaTecnicaId: "young-toscanini-1988", poster: "https://image.tmdb.org/t/p/w500/kRCKenFfrEC37qywFkeTq6TsxpJ.jpg" },
+    { titulo: "Sweet Bird of Youth", categoria: "elizabeth-taylor", subtipo: "1980", tipo: "Película", fichaTecnicaId: "sweet-bird-of-youth-1989", poster: "https://image.tmdb.org/t/p/w500/uNx3J2DcM3V0MuHEUy0bETUXXsD.jpg" },
+    { titulo: "The Flintstones", categoria: "elizabeth-taylor", subtipo: "1990", tipo: "Película", fichaTecnicaId: "the-flintstones-1994", poster: "https://image.tmdb.org/t/p/w500/qbojLbbpSaNSerWa2moIrt0C8hy.jpg" },
+    { titulo: "These Old Broads", categoria: "elizabeth-taylor", subtipo: "2000", tipo: "Película", fichaTecnicaId: "these-old-broads-2001", poster: "https://image.tmdb.org/t/p/w500/3X9nm1Zmiwtebi0gBWGPYCkSPyv.jpg" },
     { titulo: "Pennyworth", categoria: "emma-corrin", subtipo: "2010", tipo: "Serie", fichaTecnicaId: "pennyworth", poster: "https://image.tmdb.org/t/p/w500/sF14a0UUhdLmDMv5vQ3QudoM31w.jpg" },
     { titulo: "Misbehaviour", categoria: "emma-corrin", subtipo: "2020", tipo: "Película", fichaTecnicaId: "misbehaviour-2020", poster: "https://image.tmdb.org/t/p/w500/1whMBmSZgT6lQTuUooB9fAgOvR9.jpg" },
     { titulo: "The Crown", categoria: "emma-corrin", subtipo: "2020", tipo: "Serie", fichaTecnicaId: "the-crown-serie", poster: "https://image.tmdb.org/t/p/w500/7IbBxgYjpOp0i6BT1GRhrQ5EHBt.jpg" },
@@ -6928,6 +6986,16 @@ const colecciones = [
         peliculas: []
     },
     {
+        id: "elizabeth-taylor",
+        titulo: "Elizabeth Taylor",
+        categoria: "actores",
+        poster: "https://image.tmdb.org/t/p/w500/bj7rUGUewofA9cpHt1h36gvDFfy.jpg",
+        esContenedor: true,
+        etiqueta: "Actriz",
+        progresoCategoria: "elizabeth-taylor",
+        peliculas: []
+    },
+    {
         id: "emma-corrin",
         titulo: "Emma Corrin",
         categoria: "actores",
@@ -10990,6 +11058,7 @@ function abrirColeccion(colId) {
         'ricardo-darin': '.btn-filtro-darin[data-tipo="2020"]',
         'anya-taylor-joy': '.btn-filtro-anya[data-tipo="2020"]',
         'zendaya': '.btn-filtro-zendaya[data-tipo="2020"]',
+        'elizabeth-taylor': '.btn-filtro-eliztaylor[data-tipo="2000"]',
         'emma-corrin': '.btn-filtro-corrin[data-tipo="2020"]',
         'harrison-ford': '.btn-filtro-harrisonford[data-tipo="2020"]',
         'ewan-mcgregor': '.btn-filtro-mcgregor[data-tipo="2020"]',
@@ -11330,6 +11399,7 @@ function renderizarContenido() {
         "diego-peretti": "seccion-diego-peretti",
         "ricardo-darin": "seccion-ricardo-darin",
         "zendaya": "seccion-zendaya",
+        "elizabeth-taylor": "seccion-elizabeth-taylor",
         "emma-corrin": "seccion-emma-corrin",
         "harrison-ford": "seccion-harrison-ford",
         "ewan-mcgregor": "seccion-ewan-mcgregor",
@@ -13223,6 +13293,7 @@ document.addEventListener('click', (e) => {
 // ==========================================
 var ORDEN_LANZAMIENTO_CARTILLAS = {
     "seccion-zendaya": {"Shake It Up": "2010-11-07", "Frenemies": "2012-01-13", "Zapped": "2014-06-27", "K.C. Undercover": "2015-01-18", "Spider-Man: Homecoming": "2017-07-07", "The Greatest Showman": "2017-12-20", "Super Buddies": "2013-08-27", "Duck Duck Goose": "2018-07-20", "Smallfoot": "2018-09-28", "The OA": "2016-12-16", "Euphoria": "2019-06-16", "Spider-Man: Far From Home": "2019-07-02", "Malcolm & Marie": "2021-02-05", "Space Jam: A New Legacy": "2021-07-16", "Dune: Parte Uno": "2021-10-22", "Spider-Man: No Way Home": "2021-12-17", "Dune: Parte Dos": "2024-03-01", "Challengers": "2024-04-25", "The Drama": "2026-04-09", "The Odyssey": "2026-07-17", "Spider-Man: Brand New Day": "2026-07-31"},
+    "seccion-elizabeth-taylor": {"Giant": "1956-01-01", "Father of the Bride": "1950-05-18", "The Big Hangover": "1950-05-26", "Father's Little Dividend": "1951-04-05", "A Place in the Sun": "1951-08-28", "Love Is Better Than Ever": "1952-02-23", "Ivanhoe": "1952-07-31", "The Girl Who Had Everything": "1953-03-27", "Rhapsody": "1954-04-16", "Elephant Walk": "1954-04-21", "Beau Brummell": "1954-11-16", "The Last Time I Saw Paris": "1954-11-18", "Raintree County": "1957-12-20", "Cat on a Hot Tin Roof": "1958-01-01", "Suddenly, Last Summer": "1959-01-01", "BUtterfield 8": "1960-11-04", "Cleopatra": "1963-01-01", "The V.I.P.s": "1963-09-19", "The Sandpiper": "1965-06-23", "Who's Afraid of Virginia Woolf?": "1966-06-22", "The Taming of the Shrew": "1967-03-23", "Reflections in a Golden Eye": "1967-10-13", "Doctor Faustus": "1967-10-10", "The Comedians": "1967-10-31", "Boom!": "1968-05-26", "Secret Ceremony": "1968-10-23", "The Only Game in Town": "1970-01-21", "Under Milk Wood": "1973-01-21", "X, Y & Zee": "1972-01-21", "Hammersmith Is Out": "1972-05-12", "Night Watch": "1973-11-08", "Ash Wednesday": "1973-11-01", "Identikit": "1974-09-26", "The Blue Bird": "1976-04-30", "Victory at Entebbe": "1976-12-13", "A Little Night Music": "1977-09-30", "The Mirror Crack'd": "1980-09-19", "Between Friends": "1983-09-11", "Malice in Wonderland": "1985-05-12", "There Must Be a Pony": "1986-10-05", "Poker Alice": "1987-05-22", "Young Toscanini": "1988-10-07", "Sweet Bird of Youth": "1989-10-01", "The Flintstones": "1994-05-27", "These Old Broads": "2001-02-12", "There's One Born Every Minute": "1942-06-26", "Lassie Come Home": "1943-12-01", "The White Cliffs of Dover": "1944-05-11", "National Velvet": "1945-01-26", "Courage of Lassie": "1946-11-08", "Life with Father": "1947-09-13", "Cynthia": "1947-08-29", "A Date with Judy": "1948-07-29", "Julia Misbehaves": "1948-08-08", "Little Women": "1949-03-10", "Conspirator": "1949-07-28", "North and South": "1985-01-01", "Divorce His, Divorce Hers": "1973-01-01"},
     'seccion-isabela-merced': {
         'Spirit Untamed': '2021-06-04', 'Sweet Girl': '2021-08-20', 'Maya and the Three': '2021-10-22',
         'Spirit & Friends': '2022-02-12', 'Father of the Bride': '2022-06-16', 'Rosaline': '2022-10-14',
@@ -14317,6 +14388,13 @@ if(btnVolverDarin) {
 const btnVolverAnya = document.getElementById('btn-volver-anya-taylor-joy');
 if(btnVolverAnya) {
     btnVolverAnya.addEventListener('click', () => {
+        cambiarSeccion(document.getElementById('seccion-actores'));
+    });
+}
+
+const btnVolverElizabethTaylor = document.getElementById('btn-volver-elizabeth-taylor');
+if(btnVolverElizabethTaylor) {
+    btnVolverElizabethTaylor.addEventListener('click', () => {
         cambiarSeccion(document.getElementById('seccion-actores'));
     });
 }
@@ -18970,6 +19048,18 @@ if (btnVolverFichaHawkeyeSerie) {
     }
 });
 
+["giant-1956", "father-of-the-bride-1950", "the-big-hangover-1950", "fathers-little-dividend-1951", "a-place-in-the-sun-1951", "love-is-better-than-ever-1952", "ivanhoe-1952", "the-girl-who-had-everything-1953", "rhapsody-1954", "elephant-walk-1954", "beau-brummell-1954", "the-last-time-i-saw-paris-1954", "raintree-county-1957", "cat-on-a-hot-tin-roof-1958", "suddenly-last-summer-1959", "butterfield-8-1960", "cleopatra-1963", "the-v-i-p-s-1963", "the-sandpiper-1965", "whos-afraid-of-virginia-woolf-1966", "the-taming-of-the-shrew-1967", "reflections-in-a-golden-eye-1967", "doctor-faustus-1967", "the-comedians-1967", "boom-1968", "secret-ceremony-1968", "the-only-game-in-town-1970", "under-milk-wood-1972", "x-y-zee-1972", "hammersmith-is-out-1972", "night-watch-1973", "ash-wednesday-1973", "identikit-1974", "the-blue-bird-1976", "victory-at-entebbe-1976", "a-little-night-music-1977", "the-mirror-crackd-1980", "between-friends-1983", "malice-in-wonderland-1985", "there-must-be-a-pony-1986", "poker-alice-1987", "young-toscanini-1988", "sweet-bird-of-youth-1989", "the-flintstones-1994", "these-old-broads-2001", "theres-one-born-every-minute-1942", "lassie-come-home-1943", "the-white-cliffs-of-dover-1944", "national-velvet-1945", "courage-of-lassie-1946", "life-with-father-1947", "cynthia-1947", "a-date-with-judy-1948", "julia-misbehaves-1948", "little-women-1949", "conspirator-1949", "north-and-south-1985-serie", "divorce-his-divorce-hers-1973"].forEach(id => {
+    const btn = document.getElementById('btn-volver-ficha-' + id);
+    if (btn) {
+        btn.addEventListener('click', () => {
+            const seccionFicha = document.getElementById('seccion-ficha-' + id);
+            const idOrigen = seccionFicha ? seccionFicha.dataset.origen : '';
+            const seccionOrigen = idOrigen ? document.getElementById(idOrigen) : null;
+            cambiarSeccion(seccionOrigen || document.getElementById('seccion-elizabeth-taylor'));
+        });
+    }
+});
+
 ["parks-and-recreation-serie", "moneyball-2011", "passengers-2016"].forEach(id => {
     const btn = document.getElementById('btn-volver-ficha-' + id);
     if (btn) {
@@ -19332,6 +19422,64 @@ const btnVolverFichaLegoJurassicWorld = document.getElementById('btn-volver-fich
 // nueva, mientras el juego ya esté agregado a alguna colección.
 // ==========================================
 const FICHAS_TECNICAS_TITULOS = {
+    "giant-1956": "Giant",
+    "father-of-the-bride-1950": "Father of the Bride",
+    "the-big-hangover-1950": "The Big Hangover",
+    "fathers-little-dividend-1951": "Father's Little Dividend",
+    "a-place-in-the-sun-1951": "A Place in the Sun",
+    "love-is-better-than-ever-1952": "Love Is Better Than Ever",
+    "ivanhoe-1952": "Ivanhoe",
+    "the-girl-who-had-everything-1953": "The Girl Who Had Everything",
+    "rhapsody-1954": "Rhapsody",
+    "elephant-walk-1954": "Elephant Walk",
+    "beau-brummell-1954": "Beau Brummell",
+    "the-last-time-i-saw-paris-1954": "The Last Time I Saw Paris",
+    "raintree-county-1957": "Raintree County",
+    "cat-on-a-hot-tin-roof-1958": "Cat on a Hot Tin Roof",
+    "suddenly-last-summer-1959": "Suddenly, Last Summer",
+    "butterfield-8-1960": "BUtterfield 8",
+    "cleopatra-1963": "Cleopatra",
+    "the-v-i-p-s-1963": "The V.I.P.s",
+    "the-sandpiper-1965": "The Sandpiper",
+    "whos-afraid-of-virginia-woolf-1966": "Who's Afraid of Virginia Woolf?",
+    "the-taming-of-the-shrew-1967": "The Taming of the Shrew",
+    "reflections-in-a-golden-eye-1967": "Reflections in a Golden Eye",
+    "doctor-faustus-1967": "Doctor Faustus",
+    "the-comedians-1967": "The Comedians",
+    "boom-1968": "Boom!",
+    "secret-ceremony-1968": "Secret Ceremony",
+    "the-only-game-in-town-1970": "The Only Game in Town",
+    "under-milk-wood-1972": "Under Milk Wood",
+    "x-y-zee-1972": "X, Y & Zee",
+    "hammersmith-is-out-1972": "Hammersmith Is Out",
+    "night-watch-1973": "Night Watch",
+    "ash-wednesday-1973": "Ash Wednesday",
+    "identikit-1974": "Identikit",
+    "the-blue-bird-1976": "The Blue Bird",
+    "victory-at-entebbe-1976": "Victory at Entebbe",
+    "a-little-night-music-1977": "A Little Night Music",
+    "the-mirror-crackd-1980": "The Mirror Crack'd",
+    "between-friends-1983": "Between Friends",
+    "malice-in-wonderland-1985": "Malice in Wonderland",
+    "there-must-be-a-pony-1986": "There Must Be a Pony",
+    "poker-alice-1987": "Poker Alice",
+    "young-toscanini-1988": "Young Toscanini",
+    "sweet-bird-of-youth-1989": "Sweet Bird of Youth",
+    "the-flintstones-1994": "The Flintstones",
+    "these-old-broads-2001": "These Old Broads",
+    "theres-one-born-every-minute-1942": "There's One Born Every Minute",
+    "lassie-come-home-1943": "Lassie Come Home",
+    "the-white-cliffs-of-dover-1944": "The White Cliffs of Dover",
+    "national-velvet-1945": "National Velvet",
+    "courage-of-lassie-1946": "Courage of Lassie",
+    "life-with-father-1947": "Life with Father",
+    "cynthia-1947": "Cynthia",
+    "a-date-with-judy-1948": "A Date with Judy",
+    "julia-misbehaves-1948": "Julia Misbehaves",
+    "little-women-1949": "Little Women",
+    "conspirator-1949": "Conspirator",
+    "north-and-south-1985-serie": "North and South",
+    "divorce-his-divorce-hers-1973": "Divorce His, Divorce Hers",
     "the-banshees-of-inisherin-2022": "The Banshees of Inisherin",
     "a-big-bold-beautiful-journey-2025": "A Big Bold Beautiful Journey",
     "minority-report-2002": "Minority Report",
@@ -20945,6 +21093,609 @@ function inyectarReparto(seccionFichaId, elenco, director) {
 }
 
 const REPARTO_PELICULAS = {
+    "giant-1956": {
+        director: "George Stevens",
+        elenco: [
+            { actor: "Elizabeth Taylor", personaje: "Leslie Lynnton Benedict" },
+            { actor: "Rock Hudson", personaje: "Jordan 'Bick' Benedict" },
+            { actor: "James Dean", personaje: "Jett Rink" },
+            { actor: "Carroll Baker", personaje: "Luz Benedict II" },
+            { actor: "Jane Withers", personaje: "Vashti Synthe" },
+            { actor: "Mercedes McCambridge", personaje: "Luz Benedict" }
+        ]
+    },
+    "father-of-the-bride-1950": {
+        director: "Vincente Minnelli",
+        elenco: [
+            { actor: "Spencer Tracy", personaje: "Stanley T. Banks" },
+            { actor: "Joan Bennett", personaje: "Ellie Banks" },
+            { actor: "Elizabeth Taylor", personaje: "Kay Banks" },
+            { actor: "Don Taylor", personaje: "Buckley Dunstan" },
+            { actor: "Billie Burke", personaje: "Doris Dunstan" },
+            { actor: "Leo G. Carroll", personaje: "Mr. Massoula" }
+        ]
+    },
+    "the-big-hangover-1950": {
+        director: "Norman Krasna",
+        elenco: [
+            { actor: "Van Johnson", personaje: "David Maldon" },
+            { actor: "Elizabeth Taylor", personaje: "Mary Belney" },
+            { actor: "Leon Ames", personaje: "Carl Bellcap" },
+            { actor: "Gene Lockhart", personaje: "Charles Parkford" },
+            { actor: "Percy Waram", personaje: "John Belney" },
+            { actor: "Fay Holden", personaje: "Martha Belney" }
+        ]
+    },
+    "fathers-little-dividend-1951": {
+        director: "Vincente Minnelli",
+        elenco: [
+            { actor: "Spencer Tracy", personaje: "Stanley Banks" },
+            { actor: "Joan Bennett", personaje: "Ellie Banks" },
+            { actor: "Elizabeth Taylor", personaje: "Kay Dunstan" },
+            { actor: "Don Taylor", personaje: "Buckley Dunstan" },
+            { actor: "Billie Burke", personaje: "Doris Dunstan" },
+            { actor: "Moroni Olsen", personaje: "Herbert Dunstan" }
+        ]
+    },
+    "a-place-in-the-sun-1951": {
+        director: "George Stevens",
+        elenco: [
+            { actor: "Montgomery Clift", personaje: "George Eastman" },
+            { actor: "Elizabeth Taylor", personaje: "Angela Vickers" },
+            { actor: "Shelley Winters", personaje: "Alice Tripp" },
+            { actor: "Anne Revere", personaje: "Hannah Eastman" },
+            { actor: "Keefe Brasselle", personaje: "Earl Eastman" },
+            { actor: "Raymond Burr", personaje: "R. Frank Marlowe" }
+        ]
+    },
+    "love-is-better-than-ever-1952": {
+        director: "Stanley Donen",
+        elenco: [
+            { actor: "Larry Parks", personaje: "Jud Parker" },
+            { actor: "Elizabeth Taylor", personaje: "Anastacia (Stacie) Macaboy" },
+            { actor: "Josephine Hutchinson", personaje: "Mrs. Macaboy" },
+            { actor: "Tom Tully", personaje: "Mr. Macaboy" },
+            { actor: "Ann Doran", personaje: "Mrs. Levoy" }
+        ]
+    },
+    "ivanhoe-1952": {
+        director: "Richard Thorpe",
+        elenco: [
+            { actor: "Robert Taylor", personaje: "Wilfred de Ivanhoe" },
+            { actor: "Elizabeth Taylor", personaje: "Rebecca" },
+            { actor: "Joan Fontaine", personaje: "Rowena" },
+            { actor: "George Sanders", personaje: "Sir Brian de Bois-Guilbert" },
+            { actor: "Emlyn Williams", personaje: "Wamba" },
+            { actor: "Finlay Currie", personaje: "Cedric" }
+        ]
+    },
+    "the-girl-who-had-everything-1953": {
+        director: "Richard Thorpe",
+        elenco: [
+            { actor: "Elizabeth Taylor", personaje: "Jean Latimer" },
+            { actor: "Fernando Lamas", personaje: "Victor Raimondi" },
+            { actor: "William Powell", personaje: "Steve Latimer" },
+            { actor: "Gig Young", personaje: "Vance Court" },
+            { actor: "James Whitmore", personaje: "Chico Menlow" }
+        ]
+    },
+    "rhapsody-1954": {
+        director: "Charles Vidor",
+        elenco: [
+            { actor: "Elizabeth Taylor", personaje: "Louise Durant" },
+            { actor: "Vittorio Gassman", personaje: "Paul Bronte" },
+            { actor: "John Ericson", personaje: "James Guest" },
+            { actor: "Louis Calhern", personaje: "Nicholas Durant" },
+            { actor: "Michael Chekhov", personaje: "Prof. Schuman" }
+        ]
+    },
+    "elephant-walk-1954": {
+        director: "William Dieterle",
+        elenco: [
+            { actor: "Elizabeth Taylor", personaje: "Ruth Wiley" },
+            { actor: "Peter Finch", personaje: "John Wiley" },
+            { actor: "Dana Andrews", personaje: "Dick Carver" },
+            { actor: "Abraham Sofaer", personaje: "Appuhamy" },
+            { actor: "Abner Biberman", personaje: "Dr. Pereira" }
+        ]
+    },
+    "beau-brummell-1954": {
+        director: "Curtis Bernhardt",
+        elenco: [
+            { actor: "Stewart Granger", personaje: "Beau Brummell" },
+            { actor: "Elizabeth Taylor", personaje: "Lady Patricia" },
+            { actor: "Peter Ustinov", personaje: "Jorge, Príncipe de Gales" },
+            { actor: "Robert Morley", personaje: "Rey Jorge III" },
+            { actor: "James Donald", personaje: "Lord Edwin Mercer" }
+        ]
+    },
+    "the-last-time-i-saw-paris-1954": {
+        director: "Richard Brooks",
+        elenco: [
+            { actor: "Elizabeth Taylor", personaje: "Helen Ellswirth" },
+            { actor: "Van Johnson", personaje: "Charles Wills" },
+            { actor: "Walter Pidgeon", personaje: "James Ellswirth" },
+            { actor: "Donna Reed", personaje: "Marion Ellswirth" },
+            { actor: "Eva Gabor", personaje: "Lorraine Quarl" },
+            { actor: "Kurt Kasznar", personaje: "Maurice" }
+        ]
+    },
+    "raintree-county-1957": {
+        director: "Edward Dmytryk",
+        elenco: [
+            { actor: "Elizabeth Taylor", personaje: "Susanna Drake Shawnessy" },
+            { actor: "Montgomery Clift", personaje: "John Wickliff Shawnessy" },
+            { actor: "Eva Marie Saint", personaje: "Nell Gaither" },
+            { actor: "Nigel Patrick", personaje: "Prof. Jerusalem Webster Stiles" },
+            { actor: "Lee Marvin", personaje: "Orville 'Flash' Perkins" },
+            { actor: "Rod Taylor", personaje: "Garwood B. Jones" }
+        ]
+    },
+    "cat-on-a-hot-tin-roof-1958": {
+        director: "Richard Brooks",
+        elenco: [
+            { actor: "Elizabeth Taylor", personaje: "Maggie Pollitt" },
+            { actor: "Paul Newman", personaje: "Brick Pollitt" },
+            { actor: "Burl Ives", personaje: "Harvey 'Big Daddy' Pollitt" },
+            { actor: "Judith Anderson", personaje: "Ida 'Big Mama' Pollitt" },
+            { actor: "Jack Carson", personaje: "Gooper Pollitt" },
+            { actor: "Madeleine Sherwood", personaje: "Mae Pollitt" }
+        ]
+    },
+    "suddenly-last-summer-1959": {
+        director: "Joseph L. Mankiewicz",
+        elenco: [
+            { actor: "Elizabeth Taylor", personaje: "Catherine Holly" },
+            { actor: "Katharine Hepburn", personaje: "Violet Venable" },
+            { actor: "Montgomery Clift", personaje: "Dr. Cukrowicz" },
+            { actor: "Albert Dekker", personaje: "Lawrence Hockstader" },
+            { actor: "Mercedes McCambridge", personaje: "Grace Holly" },
+            { actor: "Gary Raymond", personaje: "George Holly" }
+        ]
+    },
+    "butterfield-8-1960": {
+        director: "Daniel Mann",
+        elenco: [
+            { actor: "Elizabeth Taylor", personaje: "Gloria Wandrous" },
+            { actor: "Laurence Harvey", personaje: "Weston Liggett" },
+            { actor: "Eddie Fisher", personaje: "Steve Carpenter" },
+            { actor: "Dina Merrill", personaje: "Emily Liggett" },
+            { actor: "Mildred Dunnock", personaje: "Mrs. Wandrous" },
+            { actor: "Betty Field", personaje: "Mrs. Fanny Thurber" }
+        ]
+    },
+    "cleopatra-1963": {
+        director: "Joseph L. Mankiewicz",
+        elenco: [
+            { actor: "Elizabeth Taylor", personaje: "Cleopatra" },
+            { actor: "Richard Burton", personaje: "Marco Antonio" },
+            { actor: "Rex Harrison", personaje: "Julio César" },
+            { actor: "Pamela Brown", personaje: "Sacerdotisa" },
+            { actor: "George Cole", personaje: "Flavio" },
+            { actor: "Hume Cronyn", personaje: "Sosígenes" }
+        ]
+    },
+    "the-v-i-p-s-1963": {
+        director: "Anthony Asquith",
+        elenco: [
+            { actor: "Elizabeth Taylor", personaje: "Frances Andros" },
+            { actor: "Richard Burton", personaje: "Paul Andros" },
+            { actor: "Louis Jourdan", personaje: "Marc Champselle" },
+            { actor: "Elsa Martinelli", personaje: "Gloria Gritti" },
+            { actor: "Margaret Rutherford", personaje: "Duquesa de Brighton" },
+            { actor: "Maggie Smith", personaje: "Miss Mead" }
+        ]
+    },
+    "the-sandpiper-1965": {
+        director: "Vincente Minnelli",
+        elenco: [
+            { actor: "Elizabeth Taylor", personaje: "Laura Reynolds" },
+            { actor: "Richard Burton", personaje: "Edward Hewitt" },
+            { actor: "Eva Marie Saint", personaje: "Claire Hewitt" },
+            { actor: "Charles Bronson", personaje: "Cos Erickson" },
+            { actor: "Robert Webber", personaje: "Ward Hendricks" }
+        ]
+    },
+    "whos-afraid-of-virginia-woolf-1966": {
+        director: "Mike Nichols",
+        elenco: [
+            { actor: "Elizabeth Taylor", personaje: "Martha" },
+            { actor: "Richard Burton", personaje: "George" },
+            { actor: "George Segal", personaje: "Nick" },
+            { actor: "Sandy Dennis", personaje: "Honey" }
+        ]
+    },
+    "the-taming-of-the-shrew-1967": {
+        director: "Franco Zeffirelli",
+        elenco: [
+            { actor: "Elizabeth Taylor", personaje: "Katharina" },
+            { actor: "Richard Burton", personaje: "Petruchio" },
+            { actor: "Natasha Pyne", personaje: "Bianca" },
+            { actor: "Michael York", personaje: "Lucentio" },
+            { actor: "Cyril Cusack", personaje: "Grumio" },
+            { actor: "Michael Hordern", personaje: "Baptista" }
+        ]
+    },
+    "reflections-in-a-golden-eye-1967": {
+        director: "John Huston",
+        elenco: [
+            { actor: "Elizabeth Taylor", personaje: "Leonora Penderton" },
+            { actor: "Marlon Brando", personaje: "Maj. Weldon Penderton" },
+            { actor: "Brian Keith", personaje: "Lt. Col. Morris Langdon" },
+            { actor: "Julie Harris", personaje: "Alison Langdon" }
+        ]
+    },
+    "doctor-faustus-1967": {
+        director: "Richard Burton, Nevill Coghill",
+        elenco: [
+            { actor: "Richard Burton", personaje: "Doctor Faustus" },
+            { actor: "Elizabeth Taylor", personaje: "Helena de Troya" },
+            { actor: "Andreas Teuber", personaje: "Mefistófeles" },
+            { actor: "Ian Marter", personaje: "Soberbia / Emperador" }
+        ]
+    },
+    "the-comedians-1967": {
+        director: "Peter Glenville",
+        elenco: [
+            { actor: "Richard Burton", personaje: "Brown" },
+            { actor: "Elizabeth Taylor", personaje: "Martha Pineda" },
+            { actor: "Alec Guinness", personaje: "Mayor H. O. Jones" },
+            { actor: "Peter Ustinov", personaje: "Embajador Manuel Pineda" },
+            { actor: "Paul Ford", personaje: "Smith" },
+            { actor: "Lillian Gish", personaje: "Sra. Smith" }
+        ]
+    },
+    "boom-1968": {
+        director: "Joseph Losey",
+        elenco: [
+            { actor: "Elizabeth Taylor", personaje: "Flora 'Sissy' Goforth" },
+            { actor: "Richard Burton", personaje: "Chris Flanders" },
+            { actor: "Noël Coward", personaje: "La Bruja de Capri" },
+            { actor: "Joanna Shimkus", personaje: "Miss Black" },
+            { actor: "Michael Dunn", personaje: "Rudi" }
+        ]
+    },
+    "secret-ceremony-1968": {
+        director: "Joseph Losey",
+        elenco: [
+            { actor: "Elizabeth Taylor", personaje: "Leonora" },
+            { actor: "Mia Farrow", personaje: "Cenci" },
+            { actor: "Robert Mitchum", personaje: "Albert" },
+            { actor: "Peggy Ashcroft", personaje: "Hannah" },
+            { actor: "Pamela Brown", personaje: "Hilda" }
+        ]
+    },
+    "the-only-game-in-town-1970": {
+        director: "George Stevens",
+        elenco: [
+            { actor: "Warren Beatty", personaje: "Joe Grady" },
+            { actor: "Elizabeth Taylor", personaje: "Fran Walker" },
+            { actor: "Charles Braswell", personaje: "Lockwood" },
+            { actor: "Hank Henry", personaje: "Tony" }
+        ]
+    },
+    "under-milk-wood-1972": {
+        director: "Andrew Sinclair",
+        elenco: [
+            { actor: "Richard Burton", personaje: "Primer Hombre" },
+            { actor: "Elizabeth Taylor", personaje: "Rosie Probert" },
+            { actor: "Peter O'Toole", personaje: "Capitán Tom Cat" },
+            { actor: "Glynis Johns", personaje: "Myfanwy Price" },
+            { actor: "Vivien Merchant", personaje: "Sra. Pugh" },
+            { actor: "Siân Phillips", personaje: "Sra. Ogmore-Pritchard" }
+        ]
+    },
+    "x-y-zee-1972": {
+        director: "Brian G. Hutton",
+        elenco: [
+            { actor: "Elizabeth Taylor", personaje: "Zee Blakeley" },
+            { actor: "Michael Caine", personaje: "Robert Blakeley" },
+            { actor: "Susannah York", personaje: "Stella" },
+            { actor: "Margaret Leighton", personaje: "Gladys" },
+            { actor: "John Standing", personaje: "Gordon" }
+        ]
+    },
+    "hammersmith-is-out-1972": {
+        director: "Peter Ustinov",
+        elenco: [
+            { actor: "Elizabeth Taylor", personaje: "Jimmie Jean Jackson" },
+            { actor: "Richard Burton", personaje: "Hammersmith" },
+            { actor: "Peter Ustinov", personaje: "Doctor" },
+            { actor: "Beau Bridges", personaje: "Billy Breedlove" },
+            { actor: "Leon Ames", personaje: "General Sam Pembroke" }
+        ]
+    },
+    "night-watch-1973": {
+        director: "Brian G. Hutton",
+        elenco: [
+            { actor: "Elizabeth Taylor", personaje: "Ellen Wheeler" },
+            { actor: "Laurence Harvey", personaje: "John Wheeler" },
+            { actor: "Billie Whitelaw", personaje: "Sarah Cooke" },
+            { actor: "Tony Britton", personaje: "Tony" },
+            { actor: "Bill Dean", personaje: "Inspector Walker" }
+        ]
+    },
+    "ash-wednesday-1973": {
+        director: "Larry Peerce",
+        elenco: [
+            { actor: "Elizabeth Taylor", personaje: "Barbara Sawyer" },
+            { actor: "Henry Fonda", personaje: "Mark Sawyer" },
+            { actor: "Helmut Berger", personaje: "Erich" },
+            { actor: "Keith Baxter", personaje: "David" },
+            { actor: "Maurice Teynac", personaje: "Dr. Lambert" },
+            { actor: "Margaret Blye", personaje: "Kate Sawyer" }
+        ]
+    },
+    "identikit-1974": {
+        director: "Giuseppe Patroni Griffi",
+        elenco: [
+            { actor: "Elizabeth Taylor", personaje: "Lise" },
+            { actor: "Ian Bannen", personaje: "Bill" },
+            { actor: "Guido Mannari", personaje: "Carlo" },
+            { actor: "Mona Washbourne", personaje: "Sra. Helen Fiedke" },
+            { actor: "Maxence Mailfort", personaje: "Pierre" }
+        ]
+    },
+    "the-blue-bird-1976": {
+        director: "George Cukor",
+        elenco: [
+            { actor: "Patsy Kensit", personaje: "Mytyl" },
+            { actor: "Todd Lookinland", personaje: "Tyltyl" },
+            { actor: "Elizabeth Taylor", personaje: "Reina de la Luz / Madre / Bruja / Amor Maternal" },
+            { actor: "Jane Fonda", personaje: "La Noche" },
+            { actor: "Cicely Tyson", personaje: "Tylette" },
+            { actor: "Ava Gardner", personaje: "El Lujo" }
+        ]
+    },
+    "victory-at-entebbe-1976": {
+        director: "Marvin J. Chomsky",
+        elenco: [
+            { actor: "Kirk Douglas", personaje: "Herschel Vilnofsky" },
+            { actor: "Linda Blair", personaje: "Chana Vilnofsky" },
+            { actor: "Richard Dreyfuss", personaje: "Coronel Yonatan 'Yonni' Netanyahu" },
+            { actor: "Theodore Bikel", personaje: "Yakov Shlomo" },
+            { actor: "Helmut Berger", personaje: "Wilfried Böse" }
+        ]
+    },
+    "a-little-night-music-1977": {
+        director: "Hal Prince",
+        elenco: [
+            { actor: "Elizabeth Taylor", personaje: "Desirée Armfeldt" },
+            { actor: "Diana Rigg", personaje: "Charlotte Mittelheim" },
+            { actor: "Len Cariou", personaje: "Frederick Egerman" },
+            { actor: "Lesley-Anne Down", personaje: "Anne Egerman" },
+            { actor: "Hermione Gingold", personaje: "Madame Armfeldt" },
+            { actor: "Laurence Guittard", personaje: "Carl-Magnus Mittelheim" }
+        ]
+    },
+    "the-mirror-crackd-1980": {
+        director: "Guy Hamilton",
+        elenco: [
+            { actor: "Angela Lansbury", personaje: "Miss Marple" },
+            { actor: "Elizabeth Taylor", personaje: "Marina Rudd" },
+            { actor: "Rock Hudson", personaje: "Jason Rudd" },
+            { actor: "Geraldine Chaplin", personaje: "Ella Zielinsky" },
+            { actor: "Tony Curtis", personaje: "Martin N. Fenn" },
+            { actor: "Kim Novak", personaje: "Lola Brewster" },
+            { actor: "Edward Fox", personaje: "Inspector Craddock" }
+        ]
+    },
+    "between-friends-1983": {
+        director: "Lou Antonio",
+        elenco: [
+            { actor: "Elizabeth Taylor", personaje: "Deborah Shapiro" },
+            { actor: "Carol Burnett", personaje: "Mary Catherine Castelli" },
+            { actor: "Chuck Shamata", personaje: "Dr. Seth Simpson" },
+            { actor: "Barbara Tyson", personaje: "Francie" }
+        ]
+    },
+    "malice-in-wonderland-1985": {
+        director: "Gus Trikonis",
+        elenco: [
+            { actor: "Elizabeth Taylor", personaje: "Louella Parsons" },
+            { actor: "Jane Alexander", personaje: "Hedda Hopper" },
+            { actor: "Richard Dysart", personaje: "Louis B. Mayer" },
+            { actor: "Joyce Van Patten", personaje: "Dema Harshbarger" }
+        ]
+    },
+    "there-must-be-a-pony-1986": {
+        director: "Joseph Sargent",
+        elenco: [
+            { actor: "Elizabeth Taylor", personaje: "Marguerite Sydney" },
+            { actor: "Robert Wagner", personaje: "Ben Nichols" },
+            { actor: "James Coco", personaje: "Mervin Trellis" },
+            { actor: "William Windom", personaje: "Lee Hertzig" }
+        ]
+    },
+    "poker-alice-1987": {
+        director: "Arthur Allan Seidelman",
+        elenco: [
+            { actor: "Elizabeth Taylor", personaje: "Alice Moffit" },
+            { actor: "Tom Skerritt", personaje: "Jeremy Collins" },
+            { actor: "George Hamilton", personaje: "Primo John Moffit" },
+            { actor: "Richard Mulligan", personaje: "Sears" },
+            { actor: "Susan Tyrrell", personaje: "Mad Mary" }
+        ]
+    },
+    "young-toscanini-1988": {
+        director: "Franco Zeffirelli",
+        elenco: [
+            { actor: "C. Thomas Howell", personaje: "Arturo Toscanini" },
+            { actor: "Elizabeth Taylor", personaje: "Nadina Bulichoff" },
+            { actor: "Sophie Ward", personaje: "Hermana Margherita" },
+            { actor: "John Rhys-Davies", personaje: "Rossi" },
+            { actor: "Pat Heywood", personaje: "Madre Allegri" },
+            { actor: "Philippe Noiret", personaje: "Dom Pedro II" }
+        ]
+    },
+    "sweet-bird-of-youth-1989": {
+        director: "Nicolas Roeg",
+        elenco: [
+            { actor: "Elizabeth Taylor", personaje: "Alexandra Del Lago" },
+            { actor: "Mark Harmon", personaje: "Chance Wayne" },
+            { actor: "Valerie Perrine", personaje: "Miss Lucy" },
+            { actor: "Seymour Cassel", personaje: "Hatcher" },
+            { actor: "Rip Torn", personaje: "Boss Finley" }
+        ]
+    },
+    "the-flintstones-1994": {
+        director: "Brian Levant",
+        elenco: [
+            { actor: "John Goodman", personaje: "Fred Picapiedra" },
+            { actor: "Elizabeth Perkins", personaje: "Wilma Picapiedra" },
+            { actor: "Rick Moranis", personaje: "Barney Rubble" },
+            { actor: "Rosie O'Donnell", personaje: "Betty Rubble" },
+            { actor: "Kyle MacLachlan", personaje: "Cliff Vandercave" },
+            { actor: "Halle Berry", personaje: "Sharon Stone" }
+        ]
+    },
+    "these-old-broads-2001": {
+        director: "Matthew Diamond",
+        elenco: [
+            { actor: "Shirley MacLaine", personaje: "Kate Westbourne" },
+            { actor: "Debbie Reynolds", personaje: "Piper Grayson" },
+            { actor: "Joan Collins", personaje: "Addie Holden" },
+            { actor: "Elizabeth Taylor", personaje: "Beryl Mason" },
+            { actor: "Jonathan Silverman", personaje: "Wesley Westbourne" }
+        ]
+    },
+    "theres-one-born-every-minute-1942": {
+        director: "Harold Young",
+        elenco: [
+            { actor: "Hugh Herbert", personaje: "Lemuel P. Twine" },
+            { actor: "Peggy Moran", personaje: "Helen Barbara Twine" },
+            { actor: "Tom Brown", personaje: "Jimmy Hanagan" },
+            { actor: "Guy Kibbee", personaje: "Lester Cadwalader Sr." },
+            { actor: "Catherine Doucet", personaje: "Minerva Twine" },
+            { actor: "Edgar Kennedy", personaje: "Alcalde Moe Carson" }
+        ]
+    },
+    "lassie-come-home-1943": {
+        director: "Fred M. Wilcox",
+        elenco: [
+            { actor: "Roddy McDowall", personaje: "Joe Carraclough" },
+            { actor: "Donald Crisp", personaje: "Sam Carraclough" },
+            { actor: "May Whitty", personaje: "Dally" },
+            { actor: "Edmund Gwenn", personaje: "Rowlie Palmer" },
+            { actor: "Nigel Bruce", personaje: "Duque de Rudling" },
+            { actor: "Elsa Lanchester", personaje: "Sra. Helen Carraclough" }
+        ]
+    },
+    "the-white-cliffs-of-dover-1944": {
+        director: "Clarence Brown",
+        elenco: [
+            { actor: "Irene Dunne", personaje: "Susan Dunn" },
+            { actor: "Alan Marshal", personaje: "John Ashwood" },
+            { actor: "Roddy McDowall", personaje: "John Ashwood II (niño)" },
+            { actor: "Frank Morgan", personaje: "Hiram Porter Dunn" },
+            { actor: "Van Johnson", personaje: "Sam Bennett" },
+            { actor: "C. Aubrey Smith", personaje: "Walter Forsythe" }
+        ]
+    },
+    "national-velvet-1945": {
+        director: "Clarence Brown",
+        elenco: [
+            { actor: "Mickey Rooney", personaje: "Michael 'Mi' Taylor" },
+            { actor: "Donald Crisp", personaje: "Sr. Herbert Brown" },
+            { actor: "Elizabeth Taylor", personaje: "Velvet Brown" },
+            { actor: "Anne Revere", personaje: "Sra. Araminty Brown" },
+            { actor: "Angela Lansbury", personaje: "Edwina Brown" },
+            { actor: "Jackie 'Butch' Jenkins", personaje: "Donald Brown" }
+        ]
+    },
+    "courage-of-lassie-1946": {
+        director: "Fred M. Wilcox",
+        elenco: [
+            { actor: "Elizabeth Taylor", personaje: "Kathie Eleanor Merrick" },
+            { actor: "Frank Morgan", personaje: "Harry MacBain" },
+            { actor: "Tom Drake", personaje: "Sargento Smitty" },
+            { actor: "Selena Royle", personaje: "Sra. Merrick" },
+            { actor: "Harry Davenport", personaje: "Juez Payson" }
+        ]
+    },
+    "life-with-father-1947": {
+        director: "Michael Curtiz",
+        elenco: [
+            { actor: "William Powell", personaje: "Clarence Day Sr." },
+            { actor: "Irene Dunne", personaje: "Vinnie Day" },
+            { actor: "Elizabeth Taylor", personaje: "Mary Skinner" },
+            { actor: "Edmund Gwenn", personaje: "Rev. Dr. Lloyd" },
+            { actor: "Zasu Pitts", personaje: "Prima Cora Cartwright" },
+            { actor: "Jimmy Lydon", personaje: "Clarence Day Jr." }
+        ]
+    },
+    "cynthia-1947": {
+        director: "Robert Z. Leonard",
+        elenco: [
+            { actor: "Elizabeth Taylor", personaje: "Cynthia Bishop" },
+            { actor: "George Murphy", personaje: "Larry Bishop" },
+            { actor: "S.Z. Sakall", personaje: "Prof. Rosenkrantz" },
+            { actor: "Mary Astor", personaje: "Louise Bishop" },
+            { actor: "Gene Lockhart", personaje: "Dr. Fred I. Jannings" },
+            { actor: "Spring Byington", personaje: "Carrie Bishop Jannings" }
+        ]
+    },
+    "a-date-with-judy-1948": {
+        director: "Richard Thorpe",
+        elenco: [
+            { actor: "Wallace Beery", personaje: "Melvin R. Foster" },
+            { actor: "Jane Powell", personaje: "Judy Foster" },
+            { actor: "Elizabeth Taylor", personaje: "Carol Pringle" },
+            { actor: "Carmen Miranda", personaje: "Rosita Cochellas" },
+            { actor: "Xavier Cugat", personaje: "Xavier Cugat" },
+            { actor: "Robert Stack", personaje: "Stephen Andrews" }
+        ]
+    },
+    "julia-misbehaves-1948": {
+        director: "Jack Conway",
+        elenco: [
+            { actor: "Greer Garson", personaje: "Julia Packett" },
+            { actor: "Walter Pidgeon", personaje: "William Sylvester Packett" },
+            { actor: "Peter Lawford", personaje: "Ritchie Lorgan" },
+            { actor: "Elizabeth Taylor", personaje: "Susan Packett" },
+            { actor: "Cesar Romero", personaje: "Fred Ghenoccio" }
+        ]
+    },
+    "little-women-1949": {
+        director: "Mervyn LeRoy",
+        elenco: [
+            { actor: "June Allyson", personaje: "Jo" },
+            { actor: "Peter Lawford", personaje: "Theodore 'Laurie' Laurence" },
+            { actor: "Margaret O'Brien", personaje: "Beth" },
+            { actor: "Elizabeth Taylor", personaje: "Amy" },
+            { actor: "Janet Leigh", personaje: "Meg" },
+            { actor: "Rossano Brazzi", personaje: "Profesor Bhaer" }
+        ]
+    },
+    "conspirator-1949": {
+        director: "Victor Saville",
+        elenco: [
+            { actor: "Robert Taylor", personaje: "Mayor Michael Curragh" },
+            { actor: "Elizabeth Taylor", personaje: "Melinda Greyton" },
+            { actor: "Robert Flemyng", personaje: "Capitán Hugh Ladholme" },
+            { actor: "Harold Warrender", personaje: "Coronel Hammerbrook" },
+            { actor: "Honor Blackman", personaje: "Joyce" }
+        ]
+    },
+    "north-and-south-1985-serie": {
+        director: "Richard T. Heffron",
+        elenco: [
+            { actor: "James Read", personaje: "George Hazard" },
+            { actor: "Lesley-Anne Down", personaje: "Madeline Fabray LaMotte" },
+            { actor: "Patrick Swayze", personaje: "Orry Main" },
+            { actor: "Jean Simmons", personaje: "Clarissa Main" },
+            { actor: "Jonathan Frakes", personaje: "Stanley Hazard" }
+        ]
+    },
+    "divorce-his-divorce-hers-1973": {
+        elenco: [
+            { actor: "Richard Burton", personaje: "Martin Reynolds" },
+            { actor: "Elizabeth Taylor", personaje: "Jane Reynolds" },
+            { actor: "Carrie Nye", personaje: "Diana Proctor" },
+            { actor: "Barry Foster", personaje: "Donald Trenton" },
+            { actor: "Gabriele Ferzetti", personaje: "Turi Livicci" }
+        ]
+    },
     "the-banshees-of-inisherin-2022": {
         director: "Martin McDonagh",
         elenco: [
@@ -39293,6 +40044,16 @@ botonesFiltroPattinson.forEach(boton => {
     });
 });
 inicializarFiltroTipoActor('seccion-robert-pattinson', 'btn-filtro-pattinson');
+
+const botonesFiltroElizTaylor = document.querySelectorAll('.btn-filtro-eliztaylor');
+botonesFiltroElizTaylor.forEach(boton => {
+    boton.addEventListener('click', function() {
+        botonesFiltroElizTaylor.forEach(b => b.classList.remove('activo'));
+        this.classList.add('activo');
+        aplicarFiltroTipoYDecadaActor('seccion-elizabeth-taylor', 'btn-filtro-eliztaylor');
+    });
+});
+inicializarFiltroTipoActor('seccion-elizabeth-taylor', 'btn-filtro-eliztaylor');
 
 const botonesFiltroZendaya = document.querySelectorAll('.btn-filtro-zendaya');
 botonesFiltroZendaya.forEach(boton => {
