@@ -2963,6 +2963,53 @@ const listaMedia = [
     { titulo: "Minamata", categoria: "johnny-depp", subtipo: "2020", tipo: "Película", fichaTecnicaId: "minamata-2020", poster: "https://image.tmdb.org/t/p/w500/tjn9yxa5QNFsV2mFPsaWdqOOk2g" },
     { titulo: "Jeanne du Barry", categoria: "johnny-depp", subtipo: "2020", tipo: "Película", fichaTecnicaId: "jeanne-du-barry-2023", poster: "https://image.tmdb.org/t/p/w500/rSTtGXebezwZ6GVTeZVaeJ9ZQF1" },
     { titulo: "Ebenezer", categoria: "johnny-depp", subtipo: "2020", tipo: "Película", fichaTecnicaId: "ebenezer-2026", poster: "https://image.tmdb.org/t/p/w500/aIa9MXUMp0kfyVjD9AokUfaOsgA" },
+    { titulo: "Dark Season", categoria: "kate-winslet", subtipo: "1990", tipo: "Serie", fichaTecnicaId: "dark-season-1991-serie", poster: "https://image.tmdb.org/t/p/w500/fDoCUCRUy1UIPN0mFvmfcqZm24b.jpg" },
+    { titulo: "Heavenly Creatures", categoria: "kate-winslet", subtipo: "1990", tipo: "Película", fichaTecnicaId: "heavenly-creatures-1994", poster: "https://image.tmdb.org/t/p/w500/uvb86wVCIqD3Rlbr0GTNgWDF7Zo" },
+    { titulo: "A Kid in King Arthur's Court", categoria: "kate-winslet", subtipo: "1990", tipo: "Película", fichaTecnicaId: "a-kid-in-king-arthurs-court-1995", poster: "https://image.tmdb.org/t/p/w500/q7A67rr8f3hESsr4MYb4CEOzF7v" },
+    { titulo: "Sense and Sensibility", categoria: "kate-winslet", subtipo: "1990", tipo: "Película", fichaTecnicaId: "sense-and-sensibility-1995", poster: "https://image.tmdb.org/t/p/w500/cBK2yL3HqhFvIVd7lLtazWlRZPR" },
+    { titulo: "Jude", categoria: "kate-winslet", subtipo: "1990", tipo: "Película", fichaTecnicaId: "jude-1996", poster: "https://image.tmdb.org/t/p/w500/pK7hcjrvgRisQC7i1XwiA1B97sJ" },
+    { titulo: "Hamlet", categoria: "kate-winslet", subtipo: "1990", tipo: "Película", fichaTecnicaId: "hamlet-1996", poster: "https://image.tmdb.org/t/p/w500/ilurgUOp6SCl4cuhfjctj1qxlfZ" },
+    { titulo: "Titanic", categoria: "kate-winslet", subtipo: "1990", tipo: "Película", fichaTecnicaId: "titanic-1997", poster: "https://image.tmdb.org/t/p/w500/9xjZS2rlVxm8SFx8kPC3aIGCOYQ" },
+    { titulo: "Holy Smoke", categoria: "kate-winslet", subtipo: "1990", tipo: "Película", fichaTecnicaId: "holy-smoke-1999", poster: "https://image.tmdb.org/t/p/w500/xcovgjKOnNsJTz8uADbCVF98wS1" },
+    { titulo: "Hideous Kinky", categoria: "kate-winslet", subtipo: "1990", tipo: "Película", fichaTecnicaId: "hideous-kinky-1999", poster: "https://image.tmdb.org/t/p/w500/c1uprmmhS6LFt5GDcUuugcTBqDw" },
+    { titulo: "Quills", categoria: "kate-winslet", subtipo: "2000", tipo: "Película", fichaTecnicaId: "quills-2000", poster: "https://image.tmdb.org/t/p/w500/AvGdw3BpvJV2wHmK2qY0N7XHqET" },
+    { titulo: "Christmas Carol: The Movie", categoria: "kate-winslet", subtipo: "2000", tipo: "Película", fichaTecnicaId: "christmas-carol-the-movie-2001", poster: "https://image.tmdb.org/t/p/w500/38NCcPC1zJ6hzQYvzPor5uguvDs" },
+    { titulo: "Enigma", categoria: "kate-winslet", subtipo: "2000", tipo: "Película", fichaTecnicaId: "enigma-2001", poster: "https://image.tmdb.org/t/p/w500/7gBFkDYBqvSzrPOWlpGTXRp97NQ" },
+    { titulo: "Iris", categoria: "kate-winslet", subtipo: "2000", tipo: "Película", fichaTecnicaId: "iris-2001", poster: "https://image.tmdb.org/t/p/w500/yheTJ4f7Qlw96GdBjSj6FidvEZg" },
+    { titulo: "The Life of David Gale", categoria: "kate-winslet", subtipo: "2000", tipo: "Película", fichaTecnicaId: "the-life-of-david-gale-2003", poster: "https://image.tmdb.org/t/p/w500/7tcAvE82JyxIi79cwQV5br90KVz" },
+    { titulo: "Finding Neverland", categoria: "kate-winslet", subtipo: "2000", tipo: "Película", fichaTecnicaId: "finding-neverland-2004", poster: "https://image.tmdb.org/t/p/w500/A9jgLICNCEb3lvWdNaIKAG9pRdp" },
+    { titulo: "Eternal Sunshine of the Spotless Mind", categoria: "kate-winslet", subtipo: "2000", tipo: "Película", fichaTecnicaId: "eternal-sunshine-of-the-spotless-mind-2004", poster: "https://image.tmdb.org/t/p/w500/5MwkWH9tYHv3mV9OdYTMR5qreIz" },
+    { titulo: "Flushed Away", categoria: "kate-winslet", subtipo: "2000", tipo: "Película", fichaTecnicaId: "flushed-away-2006", poster: "https://image.tmdb.org/t/p/w500/ahVxu86XwxMp8RkartqY4B3mK9l" },
+    { titulo: "Romance & Cigarettes", categoria: "kate-winslet", subtipo: "2000", tipo: "Película", fichaTecnicaId: "romance-cigarettes-2006", poster: "https://image.tmdb.org/t/p/w500/phSntD46jD5IfYAa2lSoU6xJDJ6" },
+    { titulo: "All the King's Men", categoria: "kate-winslet", subtipo: "2000", tipo: "Película", fichaTecnicaId: "all-the-kings-men-2006", poster: "https://image.tmdb.org/t/p/w500/r3Yu6JdufxUSqy6PJgT887UpSMt" },
+    { titulo: "Little Children", categoria: "kate-winslet", subtipo: "2000", tipo: "Película", fichaTecnicaId: "little-children-2006", poster: "https://image.tmdb.org/t/p/w500/so9xla7b7WfFiarDwOukhQpRuyd" },
+    { titulo: "The Holiday", categoria: "kate-winslet", subtipo: "2000", tipo: "Película", fichaTecnicaId: "the-holiday-2006", poster: "https://image.tmdb.org/t/p/w500/h1ITOpvJN3Tw4Sy60w2QTfYMvdd" },
+    { titulo: "The Reader", categoria: "kate-winslet", subtipo: "2000", tipo: "Película", fichaTecnicaId: "the-reader-2008", poster: "https://image.tmdb.org/t/p/w500/r0WURbmnhgKeBpHcpDULBgRedQM" },
+    { titulo: "Revolutionary Road", categoria: "kate-winslet", subtipo: "2000", tipo: "Película", fichaTecnicaId: "revolutionary-road-2008", poster: "https://image.tmdb.org/t/p/w500/cvkD3yiVXLg3as8EAG3LaTycONQ" },
+    { titulo: "Carnage", categoria: "kate-winslet", subtipo: "2010", tipo: "Película", fichaTecnicaId: "carnage-2011", poster: "https://image.tmdb.org/t/p/w500/3Imx53XV3T02ADlMxYazYXVNysZ" },
+    { titulo: "Mildred Pierce", categoria: "kate-winslet", subtipo: "2010", tipo: "Serie", fichaTecnicaId: "mildred-pierce-2011-serie", poster: "https://image.tmdb.org/t/p/w500/eZ7TUocetldADAXZfnMSEVl7SbJ.jpg" },
+    { titulo: "Contagion", categoria: "kate-winslet", subtipo: "2010", tipo: "Película", fichaTecnicaId: "contagion-2011", poster: "https://image.tmdb.org/t/p/w500/2xYil8iO3uaNncmTTMxKbwV3MP" },
+    { titulo: "Labor Day", categoria: "kate-winslet", subtipo: "2010", tipo: "Película", fichaTecnicaId: "labor-day-2013", poster: "https://image.tmdb.org/t/p/w500/iQdbCtk1Q3TdZRBKSLU1Vh870l7" },
+    { titulo: "Divergent", categoria: "kate-winslet", subtipo: "2010", tipo: "Película", fichaTecnicaId: "divergent-2014", poster: "https://image.tmdb.org/t/p/w500/aNh4Q3iuPKDMPi2SL7GgOpiLukX" },
+    { titulo: "The Dressmaker", categoria: "kate-winslet", subtipo: "2010", tipo: "Película", fichaTecnicaId: "the-dressmaker-2015", poster: "https://image.tmdb.org/t/p/w500/5Loofmo5GTt1Qe2Dz5ERLVlN98T" },
+    { titulo: "Steve Jobs", categoria: "kate-winslet", subtipo: "2010", tipo: "Película", fichaTecnicaId: "steve-jobs-2015", poster: "https://image.tmdb.org/t/p/w500/ljiRO29Y9khEERRqMluptUYunJ9" },
+    { titulo: "A Little Chaos", categoria: "kate-winslet", subtipo: "2010", tipo: "Película", fichaTecnicaId: "a-little-chaos-2015", poster: "https://image.tmdb.org/t/p/w500/xFtSpvgTqQJC2IMaoKd7WsLPknN" },
+    { titulo: "Insurgent", categoria: "kate-winslet", subtipo: "2010", tipo: "Película", fichaTecnicaId: "insurgent-2015", poster: "https://image.tmdb.org/t/p/w500/dP5Fb6YRfzmCQtRbHOr2kO7tJW9" },
+    { titulo: "Triple 9", categoria: "kate-winslet", subtipo: "2010", tipo: "Película", fichaTecnicaId: "triple-9-2016", poster: "https://image.tmdb.org/t/p/w500/q2kIq9yzEkOVhl1aeo0alJHtdfz" },
+    { titulo: "Collateral Beauty", categoria: "kate-winslet", subtipo: "2010", tipo: "Película", fichaTecnicaId: "collateral-beauty-2016", poster: "https://image.tmdb.org/t/p/w500/4vfqosgik5pLb32RpskYifp8PWJ" },
+    { titulo: "The Mountain Between Us", categoria: "kate-winslet", subtipo: "2010", tipo: "Película", fichaTecnicaId: "the-mountain-between-us-2017", poster: "https://image.tmdb.org/t/p/w500/3XNfYTW4XGscI81nXMSWGsQ8cpu" },
+    { titulo: "Wonder Wheel", categoria: "kate-winslet", subtipo: "2010", tipo: "Película", fichaTecnicaId: "wonder-wheel-2017", poster: "https://image.tmdb.org/t/p/w500/gKYpAL1A01T9a1taGXAyfqXjI5x" },
+    { titulo: "Manou the Swift", categoria: "kate-winslet", subtipo: "2010", tipo: "Película", fichaTecnicaId: "manou-the-swift-2019", poster: "https://image.tmdb.org/t/p/w500/boUXx3KWFkhYe8OllT1VCfI2kpu" },
+    { titulo: "Blackbird", categoria: "kate-winslet", subtipo: "2010", tipo: "Película", fichaTecnicaId: "blackbird-2019", poster: "https://image.tmdb.org/t/p/w500/c4GpcTZjX8zIU9RbG7j6w7OJFua" },
+    { titulo: "Ammonite", categoria: "kate-winslet", subtipo: "2020", tipo: "Película", fichaTecnicaId: "ammonite-2020", poster: "https://image.tmdb.org/t/p/w500/5lx4pUHWZoOKJWsVsvurRRNW9FK" },
+    { titulo: "Black Beauty", categoria: "kate-winslet", subtipo: "2020", tipo: "Película", fichaTecnicaId: "black-beauty-2020", poster: "https://image.tmdb.org/t/p/w500/5ZjMNJJabwBEnGVQoR2yoMEL9um" },
+    { titulo: "Mare of Easttown", categoria: "kate-winslet", subtipo: "2020", tipo: "Serie", fichaTecnicaId: "mare-of-easttown-2021-serie", poster: "https://image.tmdb.org/t/p/w500/78aK4Msbr22A5PGa6PZV0pAvdwf.jpg" },
+    { titulo: "Avatar: The Way of Water", categoria: "kate-winslet", subtipo: "2020", tipo: "Película", fichaTecnicaId: "avatar-the-way-of-water-2022", poster: "https://image.tmdb.org/t/p/w500/t6HIqrRAclMCA60NsSmeqe9RmNV" },
+    { titulo: "Lee", categoria: "kate-winslet", subtipo: "2020", tipo: "Película", fichaTecnicaId: "lee-2024", poster: "https://image.tmdb.org/t/p/w500/zdNWyuim8gpJHe1LtKaDrs43dWz" },
+    { titulo: "The Regime", categoria: "kate-winslet", subtipo: "2020", tipo: "Serie", fichaTecnicaId: "the-regime-2024-serie", poster: "https://image.tmdb.org/t/p/w500/ztqPixNyezY6pWSNIP2AlhwPMO0.jpg" },
+    { titulo: "Avatar: Fire and Ash", categoria: "kate-winslet", subtipo: "2020", tipo: "Película", fichaTecnicaId: "avatar-fire-and-ash-2025", poster: "https://image.tmdb.org/t/p/w500/bRBeSHfGHwkEpImlhxPmOcUsaeg" },
+    { titulo: "Goodbye June", categoria: "kate-winslet", subtipo: "2020", tipo: "Película", fichaTecnicaId: "goodbye-june-2025", poster: "https://image.tmdb.org/t/p/w500/ygsMOnttVCekvJZgvmnvaemxPHA" },
+    { titulo: "The Pelicot Trial", categoria: "kate-winslet", subtipo: "2020", tipo: "Película", fichaTecnicaId: "the-pelicot-trial-2026", poster: "https://image.tmdb.org/t/p/w500/xUIx9A8nVQPSBUCH0Q7rZ34K7eC" },
     { titulo: "Pennyworth", categoria: "emma-corrin", subtipo: "2010", tipo: "Serie", fichaTecnicaId: "pennyworth", poster: "https://image.tmdb.org/t/p/w500/sF14a0UUhdLmDMv5vQ3QudoM31w.jpg" },
     { titulo: "Misbehaviour", categoria: "emma-corrin", subtipo: "2020", tipo: "Película", fichaTecnicaId: "misbehaviour-2020", poster: "https://image.tmdb.org/t/p/w500/1whMBmSZgT6lQTuUooB9fAgOvR9.jpg" },
     { titulo: "The Crown", categoria: "emma-corrin", subtipo: "2020", tipo: "Serie", fichaTecnicaId: "the-crown-serie", poster: "https://image.tmdb.org/t/p/w500/7IbBxgYjpOp0i6BT1GRhrQ5EHBt.jpg" },
@@ -7643,6 +7690,16 @@ const colecciones = [
         peliculas: []
     },
     {
+        id: "kate-winslet",
+        titulo: "Kate Winslet",
+        categoria: "actores",
+        poster: "https://image.tmdb.org/t/p/w500/9xjZS2rlVxm8SFx8kPC3aIGCOYQ",
+        esContenedor: true,
+        etiqueta: "Actor",
+        progresoCategoria: "kate-winslet",
+        peliculas: []
+    },
+    {
         id: "emma-corrin",
         titulo: "Emma Corrin",
         categoria: "actores",
@@ -11714,6 +11771,7 @@ function abrirColeccion(colId) {
         'tom-cruise': '.btn-filtro-tomcruise[data-tipo="2020"]',
         'keanu-reeves': '.btn-filtro-keanureeves[data-tipo="2020"]',
         'johnny-depp': '.btn-filtro-johnnydepp[data-tipo="2020"]',
+        'kate-winslet': '.btn-filtro-katewinslet[data-tipo="2020"]',
         'emma-corrin': '.btn-filtro-corrin[data-tipo="2020"]',
         'harrison-ford': '.btn-filtro-harrisonford[data-tipo="2020"]',
         'ewan-mcgregor': '.btn-filtro-mcgregor[data-tipo="2020"]',
@@ -12063,6 +12121,7 @@ function renderizarContenido() {
         "tom-cruise": "seccion-tom-cruise",
         "keanu-reeves": "seccion-keanu-reeves",
         "johnny-depp": "seccion-johnny-depp",
+        "kate-winslet": "seccion-kate-winslet",
         "emma-corrin": "seccion-emma-corrin",
         "harrison-ford": "seccion-harrison-ford",
         "ewan-mcgregor": "seccion-ewan-mcgregor",
@@ -13968,6 +14027,7 @@ var ORDEN_LANZAMIENTO_CARTILLAS = {
     "seccion-tom-cruise": {"Mission: Impossible - The Final Reckoning": "2025-01-01", "Mission: Impossible - Dead Reckoning Part One": "2023-01-01", "Top Gun: Maverick": "2022-01-01", "Digger": "2026-01-01", "Mission: Impossible - Fallout": "2018-01-01", "American Made": "2017-01-01", "The Mummy": "2017-01-01", "Jack Reacher: Never Go Back": "2016-10-21", "Mission: Impossible - Rogue Nation": "2015-01-01", "Edge of Tomorrow": "2014-01-01", "Oblivion": "2013-01-01", "Jack Reacher": "2012-01-01", "Rock of Ages": "2012-01-01", "Mission: Impossible - Ghost Protocol": "2011-01-01", "Knight and Day": "2010-06-23", "Valkyrie": "2008-12-25", "Tropic Thunder": "2008-08-13", "Lions for Lambs": "2007-01-01", "Mission: Impossible III": "2006-01-01", "War of the Worlds": "2005-01-01", "Collateral": "2004-01-01", "The Last Samurai": "2003-01-01", "Minority Report": "2002-01-01", "Vanilla Sky": "2001-12-14", "Mission: Impossible II": "2000-01-01", "Magnolia": "1999-12-17", "Eyes Wide Shut": "1999-01-01", "Jerry Maguire": "1996-01-01", "Mission: Impossible": "1996-01-01", "Interview with the Vampire": "1994-01-01", "The Firm": "1993-01-01", "A Few Good Men": "1992-12-11", "Far and Away": "1992-05-22", "Days of Thunder": "1990-01-01", "Born on the Fourth of July": "1989-01-01", "Rain Man": "1988-12-12", "Cocktail": "1988-07-29", "The Color of Money": "1986-01-01", "Top Gun": "1986-01-01", "Legend": "1985-01-01", "All the Right Moves": "1983-10-21", "Risky Business": "1983-08-05", "Losin' It": "1983-01-01", "The Outsiders": "1983-03-25", "Taps": "1981-12-20", "Endless Love": "1981-07-17"},
     "seccion-keanu-reeves": {"Toy Story 5": "2026-01-01", "Outcome": "2026-01-01", "Good Fortune": "2025-01-01", "Ballerina": "2025-01-01", "Sonic the Hedgehog 3": "2024-01-01", "John Wick: Chapter 4": "2023-01-01", "DC League of Super-Pets": "2022-07-29", "The Matrix Resurrections": "2021-01-01", "Bill & Ted Face the Music": "2020-08-28", "The SpongeBob Movie: Sponge on the Run": "2021-02-27", "Toy Story 4": "2019-01-01", "Always Be My Maybe": "2019-05-31", "John Wick: Chapter 3 - Parabellum": "2019-01-01", "Replicas": "2019-01-11", "Destination Wedding": "2018-08-24", "Siberia": "2018-07-13", "The Bad Batch": "2017-06-23", "A Happening of Monumental Proportions": "2017-05-05", "John Wick: Chapter 2": "2017-01-01", "To the Bone": "2017-01-22", "Keanu": "2016-04-29", "The Neon Demon": "2016-06-24", "The Whole Truth": "2016-10-21", "Exposed": "2016-01-22", "Knock Knock": "2015-01-01", "John Wick": "2014-01-01", "47 Ronin": "2013-01-01", "Man of Tai Chi": "2013-01-01", "Generation Um...": "2013-05-02", "Henry's Crime": "2011-04-08", "The Private Lives of Pippa Lee": "2009-07-07", "The Day the Earth Stood Still": "2008-12-12", "Street Kings": "2008-01-01", "A Scanner Darkly": "2006-01-01", "The Lake House": "2006-01-01", "Thumbsucker": "2005-09-16", "Constantine": "2005-01-01", "Something's Gotta Give": "2003-12-12", "The Matrix Revolutions": "2003-11-05", "The Matrix Reloaded": "2003-05-15", "Hardball": "2001-09-14", "Sweet November": "2001-02-16", "The Gift": "2000-12-22", "The Watcher": "2000-09-08", "The Replacements": "2000-08-11", "The Matrix": "1999-01-01", "The Last Time I Committed Suicide": "1997-06-20", "Feeling Minnesota": "1996-09-13", "Chain Reaction": "1996-01-01", "A Walk in the Clouds": "1995-08-11", "Johnny Mnemonic": "1995-05-26", "Speed": "1994-06-09", "Even Cowgirls Get the Blues": "1994-05-13", "Little Buddha": "1994-05-27", "Bram Stoker's Dracula": "1992-01-01", "Bill & Ted's Bogus Journey": "1991-07-19", "Point Break": "1991-07-12", "My Own Private Idaho": "1991-01-01", "Tune in Tomorrow...": "1990-10-26", "I Love You to Death": "1990-04-06", "Parenthood": "1989-07-31", "Bill & Ted's Excellent Adventure": "1989-02-17", "Dangerous Liaisons": "1988-12-21", "The Prince of Pennsylvania": "1988-10-10", "Permanent Record": "1988-04-22", "The Night Before": "1988-04-15", "River's Edge": "1987-05-08", "Youngblood": "1986-01-31", "Babes in Toyland": "1986-12-19", "The Brotherhood of Justice": "1986-05-18", "Under the Influence": "1986-09-28", "Act of Vengeance": "1986-04-20", "The Devil's Advocate": "1997-01-01", "Much Ado About Nothing": "1993-05-07"},
     "seccion-johnny-depp": {"Ebenezer": "2026-01-01", "Jeanne du Barry": "2023-01-01", "Waiting for the Barbarians": "2020-01-01", "Minamata": "2020-01-01", "The Professor": "2019-05-17", "Fantastic Beasts: The Crimes of Grindelwald": "2018-11-16", "London Fields": "2018-01-01", "City of Lies": "2021-03-19", "Sherlock Gnomes": "2018-03-23", "Murder on the Orient Express": "2017-11-10", "Pirates of the Caribbean: Dead Men Tell No Tales": "2017-05-26", "Fantastic Beasts and Where to Find Them": "2016-01-01", "Yoga Hosers": "2016-09-02", "Alice Through the Looking Glass": "2016-01-01", "Black Mass": "2015-01-01", "Mortdecai": "2015-01-01", "Into the Woods": "2014-12-25", "Tusk": "2014-01-01", "Transcendence": "2014-04-17", "Lucky Them": "2014-05-30", "The Lone Ranger": "2013-01-01", "Dark Shadows": "2012-01-01", "The Rum Diary": "2011-10-27", "Pirates of the Caribbean: On Stranger Tides": "2011-01-01", "Rango": "2011-03-03", "The Tourist": "2010-01-01", "Alice in Wonderland": "2010-03-05", "The Imaginarium of Doctor Parnassus": "2009-01-01", "Public Enemies": "2009-01-01", "Sweeney Todd: The Demon Barber of Fleet Street": "2007-12-21", "Pirates of the Caribbean: At World's End": "2007-05-25", "Pirates of the Caribbean: Dead Man's Chest": "2006-01-01", "Corpse Bride": "2005-01-01", "Charlie and the Chocolate Factory": "2005-01-01", "Finding Neverland": "2004-01-01", "The Libertine": "2004-09-16", "Secret Window": "2004-01-01", "Once Upon a Time in Mexico": "2003-09-11", "Pirates of the Caribbean: The Curse of the Black Pearl": "2003-01-01", "Blow": "2001-01-01", "From Hell": "2001-10-19", "Chocolat": "2000-01-01", "Before Night Falls": "2000-12-22", "The Man Who Cried": "2000-01-01", "Sleepy Hollow": "1999-01-01", "The Astronaut's Wife": "1999-01-01", "The Ninth Gate": "1999-01-01", "Fear and Loathing in Las Vegas": "1998-01-01", "The Brave": "1997-01-01", "Donnie Brasco": "1997-01-01", "Dead Man": "1996-05-05", "Nick of Time": "1995-11-22", "Don Juan DeMarco": "1994-10-12", "Ed Wood": "1994-01-01", "What's Eating Gilbert Grape": "1993-12-17", "Benny & Joon": "1993-04-16", "Arizona Dream": "1993-01-01", "Edward Scissorhands": "1990-12-07", "Cry-Baby": "1990-01-01", "Platoon": "1986-01-01", "A Nightmare on Elm Street": "1984-01-01", "Slow Burn": "1986-06-29", "R.P.G.": "1986-04-04"},
+    "seccion-kate-winslet": {"The Pelicot Trial": "2026-01-01", "Avatar: Fire and Ash": "2025-01-01", "Goodbye June": "2025-01-01", "Lee": "2024-01-01", "Avatar: The Way of Water": "2022-01-01", "Black Beauty": "2020-11-27", "Ammonite": "2020-01-01", "Blackbird": "2019-10-12", "Manou the Swift": "2019-01-01", "Wonder Wheel": "2017-12-01", "The Mountain Between Us": "2017-10-06", "Collateral Beauty": "2016-12-16", "Triple 9": "2016-02-26", "The Dressmaker": "2015-01-01", "Steve Jobs": "2015-01-01", "A Little Chaos": "2015-01-01", "Insurgent": "2015-01-01", "Divergent": "2014-03-21", "Labor Day": "2013-01-01", "Carnage": "2011-01-01", "Contagion": "2011-09-09", "Revolutionary Road": "2008-12-19", "The Reader": "2008-12-10", "The Holiday": "2006-12-08", "Flushed Away": "2006-01-01", "Little Children": "2006-10-06", "All the King's Men": "2006-09-10", "Romance & Cigarettes": "2006-01-01", "Eternal Sunshine of the Spotless Mind": "2004-03-19", "Finding Neverland": "2004-01-01", "The Life of David Gale": "2003-02-21", "Christmas Carol: The Movie": "2001-01-01", "Iris": "2001-12-14", "Enigma": "2001-01-22", "Quills": "2000-11-22", "Holy Smoke": "1999-01-01", "Hideous Kinky": "1999-01-01", "Titanic": "1997-01-01", "Hamlet": "1996-12-25", "Jude": "1996-10-18", "Sense and Sensibility": "1996-02-23", "A Kid in King Arthur's Court": "1995-08-11", "Heavenly Creatures": "1994-01-01", "Mare of Easttown": "2021-01-01", "The Regime": "2024-01-01", "Mildred Pierce": "2011-01-01", "Dark Season": "1991-01-01"},
     'seccion-isabela-merced': {
         'Spirit Untamed': '2021-06-04', 'Sweet Girl': '2021-08-20', 'Maya and the Three': '2021-10-22',
         'Spirit & Friends': '2022-02-12', 'Father of the Bride': '2022-06-16', 'Rosaline': '2022-10-14',
@@ -15125,6 +15185,13 @@ if(btnVolverKeanuReeves) {
 const btnVolverJohnnyDepp = document.getElementById('btn-volver-johnny-depp');
 if(btnVolverJohnnyDepp) {
     btnVolverJohnnyDepp.addEventListener('click', () => {
+        cambiarSeccion(document.getElementById('seccion-actores'));
+    });
+}
+
+const btnVolverKateWinslet = document.getElementById('btn-volver-kate-winslet');
+if(btnVolverKateWinslet) {
+    btnVolverKateWinslet.addEventListener('click', () => {
         cambiarSeccion(document.getElementById('seccion-actores'));
     });
 }
@@ -19898,6 +19965,18 @@ if (btnVolverFichaHawkeyeSerie) {
     }
 });
 
+["the-pelicot-trial-2026", "avatar-fire-and-ash-2025", "goodbye-june-2025", "lee-2024", "avatar-the-way-of-water-2022", "black-beauty-2020", "ammonite-2020", "blackbird-2019", "manou-the-swift-2019", "wonder-wheel-2017", "the-mountain-between-us-2017", "triple-9-2016", "the-dressmaker-2015", "a-little-chaos-2015", "insurgent-2015", "divergent-2014", "labor-day-2013", "carnage-2011", "revolutionary-road-2008", "the-reader-2008", "the-holiday-2006", "little-children-2006", "all-the-kings-men-2006", "romance-cigarettes-2006", "eternal-sunshine-of-the-spotless-mind-2004", "the-life-of-david-gale-2003", "christmas-carol-the-movie-2001", "iris-2001", "enigma-2001", "quills-2000", "holy-smoke-1999", "hideous-kinky-1999", "titanic-1997", "hamlet-1996", "jude-1996", "sense-and-sensibility-1995", "a-kid-in-king-arthurs-court-1995", "heavenly-creatures-1994", "mare-of-easttown-2021-serie", "the-regime-2024-serie", "mildred-pierce-2011-serie", "dark-season-1991-serie"].forEach(id => {
+    const btn = document.getElementById('btn-volver-ficha-' + id);
+    if (btn) {
+        btn.addEventListener('click', () => {
+            const seccionFicha = document.getElementById('seccion-ficha-' + id);
+            const idOrigen = seccionFicha ? seccionFicha.dataset.origen : '';
+            const seccionOrigen = idOrigen ? document.getElementById(idOrigen) : null;
+            cambiarSeccion(seccionOrigen || document.getElementById('seccion-kate-winslet'));
+        });
+    }
+});
+
 ["parks-and-recreation-serie", "moneyball-2011", "passengers-2016"].forEach(id => {
     const btn = document.getElementById('btn-volver-ficha-' + id);
     if (btn) {
@@ -20296,6 +20375,48 @@ const btnVolverFichaLegoJurassicWorld = document.getElementById('btn-volver-fich
 // nueva, mientras el juego ya esté agregado a alguna colección.
 // ==========================================
 const FICHAS_TECNICAS_TITULOS = {
+    "the-pelicot-trial-2026": "The Pelicot Trial",
+    "avatar-fire-and-ash-2025": "Avatar: Fire and Ash",
+    "goodbye-june-2025": "Goodbye June",
+    "lee-2024": "Lee",
+    "avatar-the-way-of-water-2022": "Avatar: The Way of Water",
+    "black-beauty-2020": "Black Beauty",
+    "ammonite-2020": "Ammonite",
+    "blackbird-2019": "Blackbird",
+    "manou-the-swift-2019": "Manou the Swift",
+    "wonder-wheel-2017": "Wonder Wheel",
+    "the-mountain-between-us-2017": "The Mountain Between Us",
+    "triple-9-2016": "Triple 9",
+    "the-dressmaker-2015": "The Dressmaker",
+    "a-little-chaos-2015": "A Little Chaos",
+    "insurgent-2015": "Insurgent",
+    "divergent-2014": "Divergent",
+    "labor-day-2013": "Labor Day",
+    "carnage-2011": "Carnage",
+    "revolutionary-road-2008": "Revolutionary Road",
+    "the-reader-2008": "The Reader",
+    "the-holiday-2006": "The Holiday",
+    "little-children-2006": "Little Children",
+    "all-the-kings-men-2006": "All the King's Men",
+    "romance-cigarettes-2006": "Romance & Cigarettes",
+    "eternal-sunshine-of-the-spotless-mind-2004": "Eternal Sunshine of the Spotless Mind",
+    "the-life-of-david-gale-2003": "The Life of David Gale",
+    "christmas-carol-the-movie-2001": "Christmas Carol: The Movie",
+    "iris-2001": "Iris",
+    "enigma-2001": "Enigma",
+    "quills-2000": "Quills",
+    "holy-smoke-1999": "Holy Smoke",
+    "hideous-kinky-1999": "Hideous Kinky",
+    "titanic-1997": "Titanic",
+    "hamlet-1996": "Hamlet",
+    "jude-1996": "Jude",
+    "sense-and-sensibility-1995": "Sense and Sensibility",
+    "a-kid-in-king-arthurs-court-1995": "A Kid in King Arthur's Court",
+    "heavenly-creatures-1994": "Heavenly Creatures",
+    "mare-of-easttown-2021-serie": "Mare of Easttown",
+    "the-regime-2024-serie": "The Regime",
+    "mildred-pierce-2011-serie": "Mildred Pierce",
+    "dark-season-1991-serie": "Dark Season",
     "ebenezer-2026": "Ebenezer",
     "jeanne-du-barry-2023": "Jeanne du Barry",
     "waiting-for-the-barbarians-2020": "Waiting for the Barbarians",
@@ -22472,6 +22593,422 @@ function inyectarReparto(seccionFichaId, elenco, director) {
 }
 
 const REPARTO_PELICULAS = {
+    "the-pelicot-trial-2026": {
+        director: "Servane Dècle, Milo Rau",
+        elenco: [
+            { actor: "Kate Winslet", personaje: "Gisèle Pelicot" },
+            { actor: "Brian Cox", personaje: "Dominique Pelicot" },
+            { actor: "Adjoa Andoh", personaje: "Aurore L." },
+            { actor: "Lorraine Ashbourne", personaje: "Cilia M." }
+        ]
+    },
+    "avatar-fire-and-ash-2025": {
+        director: "James Cameron",
+        elenco: [
+            { actor: "Sam Worthington", personaje: "Jake Sully" },
+            { actor: "Zoe Saldaña", personaje: "Neytiri" },
+            { actor: "Sigourney Weaver", personaje: "Kiri" },
+            { actor: "Stephen Lang", personaje: "Quaritch" },
+            { actor: "Kate Winslet", personaje: "Ronal" },
+            { actor: "Oona Chaplin", personaje: "Varang" }
+        ]
+    },
+    "goodbye-june-2025": {
+        director: "Kate Winslet",
+        elenco: [
+            { actor: "Helen Mirren", personaje: "June" },
+            { actor: "Toni Collette", personaje: "Helen" },
+            { actor: "Johnny Flynn", personaje: "Connor" },
+            { actor: "Andrea Riseborough", personaje: "Molly" },
+            { actor: "Kate Winslet", personaje: "Julia" },
+            { actor: "Timothy Spall", personaje: "Bernie" }
+        ]
+    },
+    "lee-2024": {
+        director: "Ellen Kuras",
+        elenco: [
+            { actor: "Kate Winslet", personaje: "Elizabeth Lee Miller" },
+            { actor: "Andy Samberg", personaje: "David E. Scherman" },
+            { actor: "Alexander Skarsgård", personaje: "Roland Penrose" },
+            { actor: "Marion Cotillard", personaje: "Solange D'Ayen" },
+            { actor: "Andrea Riseborough", personaje: "Audrey Withers" }
+        ]
+    },
+    "avatar-the-way-of-water-2022": {
+        director: "James Cameron",
+        elenco: [
+            { actor: "Sam Worthington", personaje: "Jake Sully" },
+            { actor: "Zoe Saldaña", personaje: "Neytiri" },
+            { actor: "Sigourney Weaver", personaje: "Kiri" },
+            { actor: "Stephen Lang", personaje: "Coronel Miles Quaritch" },
+            { actor: "Kate Winslet", personaje: "Ronal" },
+            { actor: "Cliff Curtis", personaje: "Tonowari" }
+        ]
+    },
+    "black-beauty-2020": {
+        director: "Ashley Avis",
+        elenco: [
+            { actor: "Kate Winslet", personaje: "Black Beauty (voz)" },
+            { actor: "Mackenzie Foy", personaje: "Jo Green" },
+            { actor: "Iain Glen", personaje: "John Manly" },
+            { actor: "Calam Lynch", personaje: "George Winthorp" },
+            { actor: "Claire Forlani", personaje: "Sra. Winthorp" }
+        ]
+    },
+    "ammonite-2020": {
+        director: "Francis Lee",
+        elenco: [
+            { actor: "Kate Winslet", personaje: "Mary Anning" },
+            { actor: "Saoirse Ronan", personaje: "Charlotte Murchison" },
+            { actor: "Gemma Jones", personaje: "Molly Anning" },
+            { actor: "James McArdle", personaje: "Roderick Murchison" },
+            { actor: "Fiona Shaw", personaje: "Elizabeth Philpot" }
+        ]
+    },
+    "blackbird-2019": {
+        director: "Roger Michell",
+        elenco: [
+            { actor: "Susan Sarandon", personaje: "Lily" },
+            { actor: "Kate Winslet", personaje: "Jennifer" },
+            { actor: "Mia Wasikowska", personaje: "Anna" },
+            { actor: "Sam Neill", personaje: "Tom" },
+            { actor: "Lindsay Duncan", personaje: "Liz" },
+            { actor: "Rainn Wilson", personaje: "Michael" }
+        ]
+    },
+    "manou-the-swift-2019": {
+        director: "Andrea Block, Christian Haas",
+        elenco: [
+            { actor: "Willem Dafoe", personaje: "Padre de Manou (voz)" },
+            { actor: "Kate Winslet", personaje: "Madre de Manou (voz)" },
+            { actor: "Rob Paulsen", personaje: "Correlimos (voz)" },
+            { actor: "Josh Keaton", personaje: "Manou (voz)" }
+        ]
+    },
+    "wonder-wheel-2017": {
+        director: "Woody Allen",
+        elenco: [
+            { actor: "Kate Winslet", personaje: "Ginny" },
+            { actor: "Juno Temple", personaje: "Carolina" },
+            { actor: "Jim Belushi", personaje: "Humpty" },
+            { actor: "Justin Timberlake", personaje: "Mickey Rubin" },
+            { actor: "Max Casella", personaje: "Ryan" }
+        ]
+    },
+    "the-mountain-between-us-2017": {
+        director: "Hany Abu-Assad",
+        elenco: [
+            { actor: "Idris Elba", personaje: "Dr. Ben Bass" },
+            { actor: "Kate Winslet", personaje: "Alex Martin" },
+            { actor: "Dermot Mulroney", personaje: "Mark Robertson" },
+            { actor: "Beau Bridges", personaje: "Walter" }
+        ]
+    },
+    "triple-9-2016": {
+        director: "John Hillcoat",
+        elenco: [
+            { actor: "Casey Affleck", personaje: "Chris Allen" },
+            { actor: "Chiwetel Ejiofor", personaje: "Michael Atwood" },
+            { actor: "Anthony Mackie", personaje: "Marcus Belmont" },
+            { actor: "Kate Winslet", personaje: "Irina Vlaslov" },
+            { actor: "Woody Harrelson", personaje: "Sargento Jeffrey Allen" }
+        ]
+    },
+    "the-dressmaker-2015": {
+        director: "Jocelyn Moorhouse",
+        elenco: [
+            { actor: "Kate Winslet", personaje: "Myrtle Tilly Dunnage" },
+            { actor: "Liam Hemsworth", personaje: "Teddy McSwiney" },
+            { actor: "Caroline Goodall", personaje: "Elsbeth Beaumont" },
+            { actor: "Judy Davis", personaje: "Molly Dunnage" },
+            { actor: "Hugo Weaving", personaje: "Sargento Farrat" }
+        ]
+    },
+    "a-little-chaos-2015": {
+        director: "Alan Rickman",
+        elenco: [
+            { actor: "Kate Winslet", personaje: "Sabine De Barra" },
+            { actor: "Matthias Schoenaerts", personaje: "André Le Nôtre" },
+            { actor: "Alan Rickman", personaje: "Rey Luis XIV" },
+            { actor: "Stanley Tucci", personaje: "Felipe, duque de Orleans" },
+            { actor: "Helen McCrory", personaje: "Madame Le Nôtre" }
+        ]
+    },
+    "insurgent-2015": {
+        director: "Robert Schwentke",
+        elenco: [
+            { actor: "Shailene Woodley", personaje: "Tris Prior" },
+            { actor: "Theo James", personaje: "Cuatro" },
+            { actor: "Miles Teller", personaje: "Peter Hayes" },
+            { actor: "Kate Winslet", personaje: "Jeanine Matthews" },
+            { actor: "Ansel Elgort", personaje: "Caleb Prior" }
+        ]
+    },
+    "divergent-2014": {
+        director: "Neil Burger",
+        elenco: [
+            { actor: "Shailene Woodley", personaje: "Tris" },
+            { actor: "Theo James", personaje: "Cuatro" },
+            { actor: "Ashley Judd", personaje: "Natalie" },
+            { actor: "Jai Courtney", personaje: "Eric" },
+            { actor: "Kate Winslet", personaje: "Jeanine Matthews" }
+        ]
+    },
+    "labor-day-2013": {
+        director: "Jason Reitman",
+        elenco: [
+            { actor: "Kate Winslet", personaje: "Adele" },
+            { actor: "Josh Brolin", personaje: "Frank" },
+            { actor: "Gattlin Griffith", personaje: "Henry" },
+            { actor: "Tobey Maguire", personaje: "Henry adulto" },
+            { actor: "Maika Monroe", personaje: "Mandy" }
+        ]
+    },
+    "carnage-2011": {
+        director: "Roman Polanski",
+        elenco: [
+            { actor: "Jodie Foster", personaje: "Penelope Longstreet" },
+            { actor: "Kate Winslet", personaje: "Nancy Cowan" },
+            { actor: "Christoph Waltz", personaje: "Alan Cowan" },
+            { actor: "John C. Reilly", personaje: "Michael Longstreet" }
+        ]
+    },
+    "revolutionary-road-2008": {
+        director: "Sam Mendes",
+        elenco: [
+            { actor: "Leonardo DiCaprio", personaje: "Frank Wheeler" },
+            { actor: "Kate Winslet", personaje: "April Wheeler" },
+            { actor: "Kathy Bates", personaje: "Sra. Helen Givings" },
+            { actor: "Michael Shannon", personaje: "John Givings" },
+            { actor: "Kathryn Hahn", personaje: "Milly Campbell" }
+        ]
+    },
+    "the-reader-2008": {
+        director: "Stephen Daldry",
+        elenco: [
+            { actor: "Ralph Fiennes", personaje: "Michael Berg" },
+            { actor: "Kate Winslet", personaje: "Hanna Schmitz" },
+            { actor: "David Kross", personaje: "Michael Berg joven" },
+            { actor: "Lena Olin", personaje: "Rose Mather" },
+            { actor: "Bruno Ganz", personaje: "Profesor Rohl" }
+        ]
+    },
+    "the-holiday-2006": {
+        director: "Nancy Meyers",
+        elenco: [
+            { actor: "Cameron Diaz", personaje: "Amanda" },
+            { actor: "Kate Winslet", personaje: "Iris" },
+            { actor: "Jude Law", personaje: "Graham" },
+            { actor: "Jack Black", personaje: "Miles" },
+            { actor: "Eli Wallach", personaje: "Arthur" }
+        ]
+    },
+    "little-children-2006": {
+        director: "Todd Field",
+        elenco: [
+            { actor: "Kate Winslet", personaje: "Sarah Pierce" },
+            { actor: "Patrick Wilson", personaje: "Brad Adamson" },
+            { actor: "Jennifer Connelly", personaje: "Kathy Adamson" },
+            { actor: "Gregg Edelman", personaje: "Richard Pierce" },
+            { actor: "Ty Simpkins", personaje: "Aaron Adamson" }
+        ]
+    },
+    "all-the-kings-men-2006": {
+        director: "Steven Zaillian",
+        elenco: [
+            { actor: "Sean Penn", personaje: "Willie Stark" },
+            { actor: "Jude Law", personaje: "Jack Burden" },
+            { actor: "Anthony Hopkins", personaje: "Juez Irwin" },
+            { actor: "Kate Winslet", personaje: "Anne Stanton" },
+            { actor: "Mark Ruffalo", personaje: "Adam Stanton" }
+        ]
+    },
+    "romance-cigarettes-2006": {
+        director: "John Turturro",
+        elenco: [
+            { actor: "James Gandolfini", personaje: "Nick Murder" },
+            { actor: "Susan Sarandon", personaje: "Kitty Murder" },
+            { actor: "Kate Winslet", personaje: "Tula" },
+            { actor: "Steve Buscemi", personaje: "Angelo" },
+            { actor: "Bobby Cannavale", personaje: "Fryburg" }
+        ]
+    },
+    "eternal-sunshine-of-the-spotless-mind-2004": {
+        director: "Michel Gondry",
+        elenco: [
+            { actor: "Jim Carrey", personaje: "Joel Barish" },
+            { actor: "Kate Winslet", personaje: "Clementine Kruczynski" },
+            { actor: "Kirsten Dunst", personaje: "Mary" },
+            { actor: "Mark Ruffalo", personaje: "Stan" },
+            { actor: "Elijah Wood", personaje: "Patrick" }
+        ]
+    },
+    "the-life-of-david-gale-2003": {
+        director: "Alan Parker",
+        elenco: [
+            { actor: "Kevin Spacey", personaje: "David Gale" },
+            { actor: "Kate Winslet", personaje: "Bitsey Bloom" },
+            { actor: "Laura Linney", personaje: "Constance Hallaway" },
+            { actor: "Rhona Mitra", personaje: "Berlin" },
+            { actor: "Gabriel Mann", personaje: "Zack Stemmons" }
+        ]
+    },
+    "christmas-carol-the-movie-2001": {
+        director: "Jimmy T. Murakami",
+        elenco: [
+            { actor: "Simon Callow", personaje: "Charles Dickens / Ebenezer Scrooge (voz)" },
+            { actor: "Kate Winslet", personaje: "Belle (voz)" },
+            { actor: "Nicolas Cage", personaje: "Jacob Marley (voz)" },
+            { actor: "Michael Gambon", personaje: "Fantasma de la Navidad Presente (voz)" },
+            { actor: "Rhys Ifans", personaje: "Bob Cratchit (voz)" }
+        ]
+    },
+    "iris-2001": {
+        director: "Richard Eyre",
+        elenco: [
+            { actor: "Kate Winslet", personaje: "Iris Murdoch joven" },
+            { actor: "Judi Dench", personaje: "Iris Murdoch" },
+            { actor: "Jim Broadbent", personaje: "John Bayley" },
+            { actor: "Hugh Bonneville", personaje: "John Bayley joven" },
+            { actor: "Penelope Wilton", personaje: "Janet Stone" }
+        ]
+    },
+    "enigma-2001": {
+        director: "Michael Apted",
+        elenco: [
+            { actor: "Dougray Scott", personaje: "Tom Jericho" },
+            { actor: "Kate Winslet", personaje: "Hester Wallace" },
+            { actor: "Saffron Burrows", personaje: "Claire Romilly" },
+            { actor: "Jeremy Northam", personaje: "Sr. Wigram" },
+            { actor: "Nikolaj Coster-Waldau", personaje: "Puck" }
+        ]
+    },
+    "quills-2000": {
+        director: "Philip Kaufman",
+        elenco: [
+            { actor: "Geoffrey Rush", personaje: "Marqués de Sade" },
+            { actor: "Kate Winslet", personaje: "Madeleine LeClerc" },
+            { actor: "Joaquin Phoenix", personaje: "Abate du Coulmier" },
+            { actor: "Michael Caine", personaje: "Dr. Royer-Collard" },
+            { actor: "Billie Whitelaw", personaje: "Madame LeClerc" }
+        ]
+    },
+    "holy-smoke-1999": {
+        director: "Jane Campion",
+        elenco: [
+            { actor: "Kate Winslet", personaje: "Ruth Barron" },
+            { actor: "Harvey Keitel", personaje: "PJ Waters" },
+            { actor: "Julie Hamilton", personaje: "Mamá" },
+            { actor: "Sophie Lee", personaje: "Yvonne" },
+            { actor: "Dan Wyllie", personaje: "Robbie" }
+        ]
+    },
+    "hideous-kinky-1999": {
+        director: "Gillies MacKinnon",
+        elenco: [
+            { actor: "Kate Winslet", personaje: "Julia" },
+            { actor: "Saïd Taghmaoui", personaje: "Bilal" },
+            { actor: "Bella Riza", personaje: "Bea" },
+            { actor: "Carrie Mullan", personaje: "Lucy" },
+            { actor: "Pierre Clémenti", personaje: "Santoni" }
+        ]
+    },
+    "titanic-1997": {
+        director: "James Cameron",
+        elenco: [
+            { actor: "Leonardo DiCaprio", personaje: "Jack Dawson" },
+            { actor: "Kate Winslet", personaje: "Rose DeWitt Bukater" },
+            { actor: "Billy Zane", personaje: "Cal Hockley" },
+            { actor: "Kathy Bates", personaje: "Molly Brown" },
+            { actor: "Gloria Stuart", personaje: "Rose anciana" }
+        ]
+    },
+    "hamlet-1996": {
+        director: "Kenneth Branagh",
+        elenco: [
+            { actor: "Kenneth Branagh", personaje: "Hamlet" },
+            { actor: "Derek Jacobi", personaje: "Claudio" },
+            { actor: "Kate Winslet", personaje: "Ofelia" },
+            { actor: "Julie Christie", personaje: "Gertrudis" },
+            { actor: "Richard Briers", personaje: "Polonio" }
+        ]
+    },
+    "jude-1996": {
+        director: "Michael Winterbottom",
+        elenco: [
+            { actor: "Kate Winslet", personaje: "Sue Bridehead" },
+            { actor: "Christopher Eccleston", personaje: "Jude Fawley" },
+            { actor: "Liam Cunningham", personaje: "Phillotson" },
+            { actor: "Rachel Griffiths", personaje: "Arabella" },
+            { actor: "James Nesbitt", personaje: "Tío Joe" }
+        ]
+    },
+    "sense-and-sensibility-1995": {
+        director: "Ang Lee",
+        elenco: [
+            { actor: "Emma Thompson", personaje: "Elinor Dashwood" },
+            { actor: "Kate Winslet", personaje: "Marianne Dashwood" },
+            { actor: "Alan Rickman", personaje: "Coronel Christopher Brandon" },
+            { actor: "Hugh Grant", personaje: "Edward Ferrars" },
+            { actor: "Gemma Jones", personaje: "Sra. Dashwood" }
+        ]
+    },
+    "a-kid-in-king-arthurs-court-1995": {
+        director: "Michael Gottlieb",
+        elenco: [
+            { actor: "Thomas Ian Nicholas", personaje: "Calvin Fuller" },
+            { actor: "Joss Ackland", personaje: "Rey Arturo" },
+            { actor: "Art Malik", personaje: "Lord Belasco" },
+            { actor: "Daniel Craig", personaje: "Maestro Kane" },
+            { actor: "Kate Winslet", personaje: "Princesa Sarah" }
+        ]
+    },
+    "heavenly-creatures-1994": {
+        director: "Peter Jackson",
+        elenco: [
+            { actor: "Melanie Lynskey", personaje: "Pauline Parker" },
+            { actor: "Kate Winslet", personaje: "Juliet Hulme" },
+            { actor: "Sarah Peirse", personaje: "Honorah Parker Rieper" },
+            { actor: "Diana Kent", personaje: "Hilda Hulme" },
+            { actor: "Clive Merrison", personaje: "Dr. Henry Hulme" }
+        ]
+    },
+    "mare-of-easttown-2021-serie": {
+        elenco: [
+            { actor: "Kate Winslet", personaje: "Marianne \"Mare\" Sheehan" },
+            { actor: "Jean Smart", personaje: "Helen Fahey" },
+            { actor: "Julianne Nicholson", personaje: "Lori Ross" },
+            { actor: "Angourie Rice", personaje: "Siobhan Sheehan" },
+            { actor: "Evan Peters", personaje: "Colin Zabel" }
+        ]
+    },
+    "the-regime-2024-serie": {
+        elenco: [
+            { actor: "Kate Winslet", personaje: "Canciller Elena Vernham" },
+            { actor: "Matthias Schoenaerts", personaje: "Cabo Herbert Zubak" },
+            { actor: "Guillaume Gallienne", personaje: "Nicholas" },
+            { actor: "Andrea Riseborough", personaje: "Agnes" },
+            { actor: "Danny Webb", personaje: "Laskin" }
+        ]
+    },
+    "mildred-pierce-2011-serie": {
+        elenco: [
+            { actor: "Kate Winslet", personaje: "Mildred Pierce" },
+            { actor: "Guy Pearce", personaje: "Monte Beragon" },
+            { actor: "Evan Rachel Wood", personaje: "Veda Pierce" },
+            { actor: "Brían F. O'Byrne", personaje: "Bert Pierce" },
+            { actor: "Melissa Leo", personaje: "Lucy Gessler" }
+        ]
+    },
+    "dark-season-1991-serie": {
+        elenco: [
+            { actor: "Victoria Lambert", personaje: "Marcie Hatter" },
+            { actor: "Ben Chandler", personaje: "Thomas" },
+            { actor: "Kate Winslet", personaje: "Reet" },
+            { actor: "Brigit Forsyth", personaje: "Miss Maitland" },
+            { actor: "Grant Parsons", personaje: "Mr Eldritch" }
+        ]
+    },
     "ebenezer-2026": {
         director: "Ti West",
         elenco: [
@@ -46383,6 +46920,16 @@ botonesFiltroJohnnyDepp.forEach(boton => {
     });
 });
 inicializarFiltroTipoActor('seccion-johnny-depp', 'btn-filtro-johnnydepp');
+
+const botonesFiltroKateWinslet = document.querySelectorAll('.btn-filtro-katewinslet');
+botonesFiltroKateWinslet.forEach(boton => {
+    boton.addEventListener('click', function() {
+        botonesFiltroKateWinslet.forEach(b => b.classList.remove('activo'));
+        this.classList.add('activo');
+        aplicarFiltroTipoYDecadaActor('seccion-kate-winslet', 'btn-filtro-katewinslet');
+    });
+});
+inicializarFiltroTipoActor('seccion-kate-winslet', 'btn-filtro-katewinslet');
 
 const botonesFiltroZendaya = document.querySelectorAll('.btn-filtro-zendaya');
 botonesFiltroZendaya.forEach(boton => {
