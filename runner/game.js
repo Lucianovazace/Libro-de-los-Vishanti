@@ -271,6 +271,85 @@ function buildMine(startZ, endZ) {
 buildMine(MINE_START_Z, MINE_END_Z);
 buildRoadTunnel(TUNNEL_START_Z, TUNNEL_END_Z);
 
+// Bienvenida a Tijuana: cartel de ruta al salir de la mina y el Arco sobre la avenida.
+function buildTijuana(exitZ) {
+  const g = new THREE.Group();
+  // Cartel verde sobre la calle, sostenido por un pórtico
+  const signTex = (() => {
+    const c = document.createElement('canvas');
+    c.width = 512; c.height = 192;
+    const x = c.getContext('2d');
+    x.fillStyle = '#0b6b3a'; x.fillRect(0, 0, 512, 192);
+    x.strokeStyle = '#fff'; x.lineWidth = 8; x.strokeRect(10, 10, 492, 172);
+    x.fillStyle = '#fff'; x.textAlign = 'center';
+    x.font = 'bold 34px sans-serif'; x.fillText('Bienvenidos a', 256, 62);
+    x.font = 'bold 92px sans-serif'; x.fillText('TIJUANA', 256, 156);
+    const t = new THREE.CanvasTexture(c);
+    t.colorSpace = THREE.SRGBColorSpace;
+    return t;
+  })();
+  const signZ = exitZ - 30;
+  const panel = new THREE.Mesh(new THREE.BoxGeometry(7.5, 2.8, 0.2), [
+    mat(0x0b6b3a), mat(0x0b6b3a), mat(0x0b6b3a), mat(0x0b6b3a),
+    new THREE.MeshBasicMaterial({ map: signTex }), mat(0x0b6b3a),
+  ]);
+  panel.position.set(0, 7.2, signZ);
+  g.add(panel);
+  const steel = mat(0x8d99a6);
+  for (const sgn of [-1, 1]) {
+    const post = box(0.3, 8.6, 0.3, steel);
+    post.position.set(sgn * (HALF_W + 0.4), 4.3, signZ);
+    g.add(post);
+  }
+  const bar = box(HALF_W * 2 + 1.1, 0.3, 0.3, steel);
+  bar.position.set(0, 8.4, signZ - 0.2);
+  g.add(bar);
+
+  // El Arco: dos tubos metálicos curvos que cruzan la avenida, con el reloj arriba
+  const arcZ = exitZ - 120;
+  const metal = new THREE.MeshLambertMaterial({ color: 0xc9ced3 });
+  const R = 14;
+  for (const [dz, r, tube] of [[-0.7, R, 0.7], [0.7, R - 0.4, 0.5]]) {
+    const arc = new THREE.Mesh(new THREE.TorusGeometry(r, tube, 12, 64, Math.PI), metal);
+    arc.position.set(0, 0, arcZ + dz);
+    arc.castShadow = true;
+    g.add(arc);
+  }
+  // Travesaños entre los dos tubos
+  for (let a = 0.15; a < Math.PI; a += Math.PI / 14) {
+    const t = box(0.25, 0.25, 1.5, metal);
+    t.position.set(Math.cos(a) * (R - 0.2), Math.sin(a) * (R - 0.2), arcZ);
+    g.add(t);
+  }
+  // Reloj
+  const clockTex = (() => {
+    const c = document.createElement('canvas');
+    c.width = c.height = 256;
+    const x = c.getContext('2d');
+    x.fillStyle = '#f4ede1'; x.beginPath(); x.arc(128, 128, 124, 0, Math.PI * 2); x.fill();
+    x.strokeStyle = '#333'; x.lineWidth = 10; x.stroke();
+    x.lineWidth = 6;
+    for (let i = 0; i < 12; i++) {
+      const a = (i / 12) * Math.PI * 2;
+      x.beginPath(); x.moveTo(128 + Math.cos(a) * 100, 128 + Math.sin(a) * 100);
+      x.lineTo(128 + Math.cos(a) * 115, 128 + Math.sin(a) * 115); x.stroke();
+    }
+    x.lineWidth = 10; x.beginPath(); x.moveTo(128, 128); x.lineTo(128, 60); x.stroke();
+    x.lineWidth = 7; x.beginPath(); x.moveTo(128, 128); x.lineTo(185, 150); x.stroke();
+    const t = new THREE.CanvasTexture(c);
+    t.colorSpace = THREE.SRGBColorSpace;
+    return t;
+  })();
+  const clock = new THREE.Mesh(new THREE.CylinderGeometry(1.6, 1.6, 0.4, 32), [
+    metal, new THREE.MeshBasicMaterial({ map: clockTex }), new THREE.MeshBasicMaterial({ map: clockTex }),
+  ]);
+  clock.rotation.x = Math.PI / 2;
+  clock.position.set(0, R + 1.6, arcZ);
+  g.add(clock);
+  scene.add(g);
+}
+buildTijuana(MINE_END_Z);
+
 function smooth01(t) {
   const k = Math.max(0, Math.min(1, t));
   return k * k * (3 - 2 * k);
