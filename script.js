@@ -2826,6 +2826,80 @@ const listaMedia = [
     { titulo: "Mission: Impossible - Dead Reckoning Part One", categoria: "tom-cruise", subtipo: "2020", tipo: "Película", fichaTecnicaId: "mission-impossible-dead-reckoning-part-one-2023", poster: "https://image.tmdb.org/t/p/w500/NNxYkU70HPurnNCSiCjYAmacwm" },
     { titulo: "Mission: Impossible - The Final Reckoning", categoria: "tom-cruise", subtipo: "2020", tipo: "Película", fichaTecnicaId: "mission-impossible-the-final-reckoning-2025", poster: "https://image.tmdb.org/t/p/w500/iKPsC9EFUafRP9SrUznI61getVP" },
     { titulo: "Digger", categoria: "tom-cruise", subtipo: "2020", tipo: "Película", fichaTecnicaId: "digger-2026", poster: "https://image.tmdb.org/t/p/w500/1ATXKrIPJyKNwnJ6lcG088Sa6zi" },
+    { titulo: "Youngblood", categoria: "keanu-reeves", subtipo: "1980", tipo: "Película", fichaTecnicaId: "youngblood-1986", poster: "https://image.tmdb.org/t/p/w500/eJaFD8wiY9uNrRqLPqFPWU5wQh5" },
+    { titulo: "Act of Vengeance", categoria: "keanu-reeves", subtipo: "1980", tipo: "Película", fichaTecnicaId: "act-of-vengeance-1986", poster: "https://image.tmdb.org/t/p/w500/c02XGBUqvyroChhhZL8STXnQvgX" },
+    { titulo: "The Brotherhood of Justice", categoria: "keanu-reeves", subtipo: "1980", tipo: "Película", fichaTecnicaId: "the-brotherhood-of-justice-1986", poster: "https://image.tmdb.org/t/p/w500/xXh7NVsOIIn5c4FE6apl5ToXgr0" },
+    { titulo: "Under the Influence", categoria: "keanu-reeves", subtipo: "1980", tipo: "Película", fichaTecnicaId: "under-the-influence-1986", poster: "https://image.tmdb.org/t/p/w500/ldKURCRqy7LG1D11RBA84OBbROk" },
+    { titulo: "Babes in Toyland", categoria: "keanu-reeves", subtipo: "1980", tipo: "Película", fichaTecnicaId: "babes-in-toyland-1986", poster: "https://image.tmdb.org/t/p/w500/mTg72oYoK18oV1uuuZGW2JI752x" },
+    { titulo: "River's Edge", categoria: "keanu-reeves", subtipo: "1980", tipo: "Película", fichaTecnicaId: "rivers-edge-1986", poster: "https://image.tmdb.org/t/p/w500/bT68aKa9d7zDF7Z8MaskbWBRqzb" },
+    { titulo: "The Night Before", categoria: "keanu-reeves", subtipo: "1980", tipo: "Película", fichaTecnicaId: "the-night-before-1988", poster: "https://image.tmdb.org/t/p/w500/o3GOrWh7ytlKsdOGI77WFauZORr" },
+    { titulo: "Permanent Record", categoria: "keanu-reeves", subtipo: "1980", tipo: "Película", fichaTecnicaId: "permanent-record-1988", poster: "https://image.tmdb.org/t/p/w500/AsoyWPJwtuRJuHyMhXpcsK0XrbX" },
+    { titulo: "The Prince of Pennsylvania", categoria: "keanu-reeves", subtipo: "1980", tipo: "Película", fichaTecnicaId: "the-prince-of-pennsylvania-1988", poster: "https://image.tmdb.org/t/p/w500/h8GSRQUFQe0vaJXQdhINaUCNsYi" },
+    { titulo: "Dangerous Liaisons", categoria: "keanu-reeves", subtipo: "1980", tipo: "Película", fichaTecnicaId: "dangerous-liaisons-1988", poster: "https://image.tmdb.org/t/p/w500/7etDozwd9Pf5oCcyo4h1Hki6U13" },
+    { titulo: "Bill & Ted's Excellent Adventure", categoria: "keanu-reeves", subtipo: "1980", tipo: "Película", fichaTecnicaId: "bill-teds-excellent-adventure-1989", poster: "https://image.tmdb.org/t/p/w500/tV25lGWGWGEqUe3U0xjQTBgilSx" },
+    { titulo: "Parenthood", categoria: "keanu-reeves", subtipo: "1980", tipo: "Película", fichaTecnicaId: "parenthood-1989", poster: "https://image.tmdb.org/t/p/w500/29Y6yg0gSurkFYTh54yxDzLBmrT" },
+    { titulo: "I Love You to Death", categoria: "keanu-reeves", subtipo: "1990", tipo: "Película", fichaTecnicaId: "i-love-you-to-death-1990", poster: "https://image.tmdb.org/t/p/w500/8LdWJLUfEa5JeUJ7SljJQMIJikZ" },
+    { titulo: "Tune in Tomorrow...", categoria: "keanu-reeves", subtipo: "1990", tipo: "Película", fichaTecnicaId: "tune-in-tomorrow-1990", poster: "https://image.tmdb.org/t/p/w500/cMabi4aTi9mYs29tFS5Bh2DSEPi" },
+    { titulo: "My Own Private Idaho", categoria: "keanu-reeves", subtipo: "1990", tipo: "Película", fichaTecnicaId: "my-own-private-idaho-1991", poster: "https://image.tmdb.org/t/p/w500/p9TF90Pb5yg2MNb2UztzyXktMm4" },
+    { titulo: "Point Break", categoria: "keanu-reeves", subtipo: "1990", tipo: "Película", fichaTecnicaId: "point-break-1991", poster: "https://image.tmdb.org/t/p/w500/tlbERIghrQ4oofqlbF7H0K0EYnx" },
+    { titulo: "Bill & Ted's Bogus Journey", categoria: "keanu-reeves", subtipo: "1990", tipo: "Película", fichaTecnicaId: "bill-teds-bogus-journey-1991", poster: "https://image.tmdb.org/t/p/w500/tldtDfLnPFOtTWp758EmIP2Hbz5" },
+    { titulo: "Bram Stoker's Dracula", categoria: "keanu-reeves", subtipo: "1990", tipo: "Película", fichaTecnicaId: "bram-stokers-dracula-1992", poster: "https://image.tmdb.org/t/p/w500/wpRrdm6g8zWtJnzVqME5QwSKkn7" },
+    { titulo: "Much Ado About Nothing", categoria: "keanu-reeves", subtipo: "1990", tipo: "Película", fichaTecnicaId: "much-ado-about-nothing-1993", poster: "https://image.tmdb.org/t/p/w500/tvltGP6vYOkHdURag0jPSjhPUAV" },
+    { titulo: "Even Cowgirls Get the Blues", categoria: "keanu-reeves", subtipo: "1990", tipo: "Película", fichaTecnicaId: "even-cowgirls-get-the-blues-1994", poster: "https://image.tmdb.org/t/p/w500/20x8nm0nPXkYv04COAHFA2AHyAl" },
+    { titulo: "Little Buddha", categoria: "keanu-reeves", subtipo: "1990", tipo: "Película", fichaTecnicaId: "little-buddha-1993", poster: "https://image.tmdb.org/t/p/w500/xy70xtdoKZ3PxlKkakwdhL3UFDQ" },
+    { titulo: "Speed", categoria: "keanu-reeves", subtipo: "1990", tipo: "Película", fichaTecnicaId: "speed-1994", poster: "https://image.tmdb.org/t/p/w500/82PkCE4R95KhHICUDF7G4Ly2z3l" },
+    { titulo: "Johnny Mnemonic", categoria: "keanu-reeves", subtipo: "1990", tipo: "Película", fichaTecnicaId: "johnny-mnemonic-1995", poster: "https://image.tmdb.org/t/p/w500/iH8Jgi8qvb7pnBfI8fVGaUbyRna" },
+    { titulo: "A Walk in the Clouds", categoria: "keanu-reeves", subtipo: "1990", tipo: "Película", fichaTecnicaId: "a-walk-in-the-clouds-1995", poster: "https://image.tmdb.org/t/p/w500/xencQzZnUWDRAOUydjf9PWet8Ae" },
+    { titulo: "Chain Reaction", categoria: "keanu-reeves", subtipo: "1990", tipo: "Película", fichaTecnicaId: "chain-reaction-1996", poster: "https://image.tmdb.org/t/p/w500/4ahjVHwXXsq5zK57ds8FwWY73MS" },
+    { titulo: "Feeling Minnesota", categoria: "keanu-reeves", subtipo: "1990", tipo: "Película", fichaTecnicaId: "feeling-minnesota-1996", poster: "https://image.tmdb.org/t/p/w500/fCJ5eUZw6mGS53spQxGUu7rzFm1" },
+    { titulo: "The Devil's Advocate", categoria: "keanu-reeves", subtipo: "1990", tipo: "Película", fichaTecnicaId: "the-devils-advocate-1997", poster: "https://image.tmdb.org/t/p/w500/5ZzBGpxy55OQzHxKVY11IpY6a0o" },
+    { titulo: "The Last Time I Committed Suicide", categoria: "keanu-reeves", subtipo: "1990", tipo: "Película", fichaTecnicaId: "the-last-time-i-committed-suicide-1997", poster: "https://image.tmdb.org/t/p/w500/5AM1oDIlsWBBLYecetUAHOWv9dW" },
+    { titulo: "The Matrix", categoria: "keanu-reeves", subtipo: "1990", tipo: "Película", fichaTecnicaId: "the-matrix-1999", poster: "https://image.tmdb.org/t/p/w500/dXNAPwY7VrqMAo51EKhhCJfaGb5" },
+    { titulo: "The Replacements", categoria: "keanu-reeves", subtipo: "2000", tipo: "Película", fichaTecnicaId: "the-replacements-2000", poster: "https://image.tmdb.org/t/p/w500/6qerI41HqkdRlio1sG0d5HLZcFN" },
+    { titulo: "The Watcher", categoria: "keanu-reeves", subtipo: "2000", tipo: "Película", fichaTecnicaId: "the-watcher-2000", poster: "https://image.tmdb.org/t/p/w500/hsMvndtd3KPAvJ3q7zKZuNSB1R3" },
+    { titulo: "The Gift", categoria: "keanu-reeves", subtipo: "2000", tipo: "Película", fichaTecnicaId: "the-gift-2000", poster: "https://image.tmdb.org/t/p/w500/nQdBE1P0r4ZrgGqy5EX8sL2kXG6" },
+    { titulo: "Sweet November", categoria: "keanu-reeves", subtipo: "2000", tipo: "Película", fichaTecnicaId: "sweet-november-2001", poster: "https://image.tmdb.org/t/p/w500/3biEHZSBSYqSkawU2sQyNbLcjgE" },
+    { titulo: "Hardball", categoria: "keanu-reeves", subtipo: "2000", tipo: "Película", fichaTecnicaId: "hardball-2001", poster: "https://image.tmdb.org/t/p/w500/9RMcwwnK8a9WCt8dVlwmtNsFCg3" },
+    { titulo: "The Matrix Reloaded", categoria: "keanu-reeves", subtipo: "2000", tipo: "Película", fichaTecnicaId: "the-matrix-reloaded-2003", poster: "https://image.tmdb.org/t/p/w500/8xEVAe84zlL9rkfYT6dZXero4KK" },
+    { titulo: "The Matrix Revolutions", categoria: "keanu-reeves", subtipo: "2000", tipo: "Película", fichaTecnicaId: "the-matrix-revolutions-2003", poster: "https://image.tmdb.org/t/p/w500/qEWiBXJGXK28jGBAm8oFKKTB0WD" },
+    { titulo: "Something's Gotta Give", categoria: "keanu-reeves", subtipo: "2000", tipo: "Película", fichaTecnicaId: "somethings-gotta-give-2003", poster: "https://image.tmdb.org/t/p/w500/1cpdqe0SpiHzzbOLq9GDUUlZdSl" },
+    { titulo: "Constantine", categoria: "keanu-reeves", subtipo: "2000", tipo: "Película", fichaTecnicaId: "constantine-2005", poster: "https://image.tmdb.org/t/p/w500/vPYgvd2MwHlxTamAOjwVQp4qs1W" },
+    { titulo: "Thumbsucker", categoria: "keanu-reeves", subtipo: "2000", tipo: "Película", fichaTecnicaId: "thumbsucker-2005", poster: "https://image.tmdb.org/t/p/w500/fBLjXNRkH0KuC5JEnGBUZx3SQw3" },
+    { titulo: "A Scanner Darkly", categoria: "keanu-reeves", subtipo: "2000", tipo: "Película", fichaTecnicaId: "a-scanner-darkly-2006", poster: "https://image.tmdb.org/t/p/w500/lUKudOpHICDj6A6SO7DdaZM4W48" },
+    { titulo: "The Lake House", categoria: "keanu-reeves", subtipo: "2000", tipo: "Película", fichaTecnicaId: "the-lake-house-2006", poster: "https://image.tmdb.org/t/p/w500/tHpc1118dYWLnHZleGhwZxRbpae" },
+    { titulo: "Street Kings", categoria: "keanu-reeves", subtipo: "2000", tipo: "Película", fichaTecnicaId: "street-kings-2008", poster: "https://image.tmdb.org/t/p/w500/iTO7sBfVTr7LUqiFtGeFW7g2Ncf" },
+    { titulo: "The Day the Earth Stood Still", categoria: "keanu-reeves", subtipo: "2000", tipo: "Película", fichaTecnicaId: "the-day-the-earth-stood-still-2008", poster: "https://image.tmdb.org/t/p/w500/vBgFSYmG5tb7GsZ3tHR0WNaWaxA" },
+    { titulo: "The Private Lives of Pippa Lee", categoria: "keanu-reeves", subtipo: "2000", tipo: "Película", fichaTecnicaId: "the-private-lives-of-pippa-lee-2009", poster: "https://image.tmdb.org/t/p/w500/eHN6AaAcks2c8HTVaQzJKSJLp7h" },
+    { titulo: "Henry's Crime", categoria: "keanu-reeves", subtipo: "2010", tipo: "Película", fichaTecnicaId: "henrys-crime-2010", poster: "https://image.tmdb.org/t/p/w500/1i1sDWOZecbUZ4Yp9DG5UiTBBRl" },
+    { titulo: "47 Ronin", categoria: "keanu-reeves", subtipo: "2010", tipo: "Película", fichaTecnicaId: "47-ronin-2013", poster: "https://image.tmdb.org/t/p/w500/xDHnmcroujCRG0ysYQaiswjbyHd" },
+    { titulo: "Man of Tai Chi", categoria: "keanu-reeves", subtipo: "2010", tipo: "Película", fichaTecnicaId: "man-of-tai-chi-2013", poster: "https://image.tmdb.org/t/p/w500/wnuT1D0fsFu7chFLtcQqwPBaBVg" },
+    { titulo: "Generation Um...", categoria: "keanu-reeves", subtipo: "2010", tipo: "Película", fichaTecnicaId: "generation-um-2012", poster: "https://image.tmdb.org/t/p/w500/8n1Ww3FZQ3VE8OU7vhHClFLzxZG" },
+    { titulo: "John Wick", categoria: "keanu-reeves", subtipo: "2010", tipo: "Película", fichaTecnicaId: "john-wick-2014", poster: "https://image.tmdb.org/t/p/w500/wXqWR7dHncNRbxoEGybEy7QTe9h" },
+    { titulo: "Knock Knock", categoria: "keanu-reeves", subtipo: "2010", tipo: "Película", fichaTecnicaId: "knock-knock-2015", poster: "https://image.tmdb.org/t/p/w500/cUC4rUb1Cs2KMaZ6RD4uYUEEwls" },
+    { titulo: "Exposed", categoria: "keanu-reeves", subtipo: "2010", tipo: "Película", fichaTecnicaId: "exposed-2016", poster: "https://image.tmdb.org/t/p/w500/nM26QosEfgjEegONCiNNrYMBTxD" },
+    { titulo: "Keanu", categoria: "keanu-reeves", subtipo: "2010", tipo: "Película", fichaTecnicaId: "keanu-2016", poster: "https://image.tmdb.org/t/p/w500/dPWlBmCixh9k3Jjb7c7jkIaxBbL" },
+    { titulo: "The Neon Demon", categoria: "keanu-reeves", subtipo: "2010", tipo: "Película", fichaTecnicaId: "the-neon-demon-2016", poster: "https://image.tmdb.org/t/p/w500/d93h9dHIez9zRg4ooG6o1ZiQ776" },
+    { titulo: "The Whole Truth", categoria: "keanu-reeves", subtipo: "2010", tipo: "Película", fichaTecnicaId: "the-whole-truth-2016", poster: "https://image.tmdb.org/t/p/w500/iL3Bx4YOqYdAMlx4czLyygA09MC" },
+    { titulo: "John Wick: Chapter 2", categoria: "keanu-reeves", subtipo: "2010", tipo: "Película", fichaTecnicaId: "john-wick-chapter-2-2017", poster: "https://image.tmdb.org/t/p/w500/hXWBc0ioZP3cN4zCu6SN3YHXZVO" },
+    { titulo: "To the Bone", categoria: "keanu-reeves", subtipo: "2010", tipo: "Película", fichaTecnicaId: "to-the-bone-2017", poster: "https://image.tmdb.org/t/p/w500/pkdxhdB3dRUqazqoy9lzUvhayjc" },
+    { titulo: "A Happening of Monumental Proportions", categoria: "keanu-reeves", subtipo: "2010", tipo: "Película", fichaTecnicaId: "a-happening-of-monumental-proportions-2017", poster: "https://image.tmdb.org/t/p/w500/pEpxxeWWdp4G2hz1DicObq98KhF" },
+    { titulo: "The Bad Batch", categoria: "keanu-reeves", subtipo: "2010", tipo: "Película", fichaTecnicaId: "the-bad-batch-2017", poster: "https://image.tmdb.org/t/p/w500/7o14VaMphEIzPwzeW6FP3A6zb4W" },
+    { titulo: "Siberia", categoria: "keanu-reeves", subtipo: "2010", tipo: "Película", fichaTecnicaId: "siberia-2018", poster: "https://image.tmdb.org/t/p/w500/eGfIsvdrUhTlQOkxQIELU7obDYj" },
+    { titulo: "Destination Wedding", categoria: "keanu-reeves", subtipo: "2010", tipo: "Película", fichaTecnicaId: "destination-wedding-2018", poster: "https://image.tmdb.org/t/p/w500/ioj2FMnMgD0eHgYfd31HtWOtBWU" },
+    { titulo: "Toy Story 4", categoria: "keanu-reeves", subtipo: "2010", tipo: "Película", fichaTecnicaId: "toy-story-4-2019", poster: "https://image.tmdb.org/t/p/w500/w9kR8qbmQ01HwnvK4alvnQ2ca0L" },
+    { titulo: "John Wick: Chapter 3 - Parabellum", categoria: "keanu-reeves", subtipo: "2010", tipo: "Película", fichaTecnicaId: "john-wick-chapter-3-parabellum-2019", poster: "https://image.tmdb.org/t/p/w500/ziEuG1essDuWuC5lpWUaw1uXY2O" },
+    { titulo: "Replicas", categoria: "keanu-reeves", subtipo: "2010", tipo: "Película", fichaTecnicaId: "replicas-2018", poster: "https://image.tmdb.org/t/p/w500/hhPBTAn9b4TYOxc1JYNsX4BFAlW" },
+    { titulo: "Always Be My Maybe", categoria: "keanu-reeves", subtipo: "2010", tipo: "Película", fichaTecnicaId: "always-be-my-maybe-2019", poster: "https://image.tmdb.org/t/p/w500/3BO6pPa7qDcpPYct061Luh9fvst" },
+    { titulo: "Bill & Ted Face the Music", categoria: "keanu-reeves", subtipo: "2020", tipo: "Película", fichaTecnicaId: "bill-ted-face-the-music-2020", poster: "https://image.tmdb.org/t/p/w500/4V2nTPfeB59TcqJcUfQ9ziTi7VN" },
+    { titulo: "The Matrix Resurrections", categoria: "keanu-reeves", subtipo: "2020", tipo: "Película", fichaTecnicaId: "the-matrix-resurrections-2021", poster: "https://image.tmdb.org/t/p/w500/8c4a8kE7PizaGQQnditMmI1xbRp" },
+    { titulo: "The SpongeBob Movie: Sponge on the Run", categoria: "keanu-reeves", subtipo: "2020", tipo: "Película", fichaTecnicaId: "the-spongebob-movie-sponge-on-the-run-2020", poster: "https://image.tmdb.org/t/p/w500/jlJ8nDhMhCYJuzOw3f52CP1W8MW" },
+    { titulo: "DC League of Super-Pets", categoria: "keanu-reeves", subtipo: "2020", tipo: "Película", fichaTecnicaId: "dc-league-of-super-pets-2022", poster: "https://image.tmdb.org/t/p/w500/qpPMewlugFaejXjz4YNDnpTniFX" },
+    { titulo: "John Wick: Chapter 4", categoria: "keanu-reeves", subtipo: "2020", tipo: "Película", fichaTecnicaId: "john-wick-chapter-4-2023", poster: "https://image.tmdb.org/t/p/w500/vZloFAK7NmvMGKE7VkF5UHaz0I" },
+    { titulo: "Sonic the Hedgehog 3", categoria: "keanu-reeves", subtipo: "2020", tipo: "Película", fichaTecnicaId: "sonic-the-hedgehog-3-2024", poster: "https://image.tmdb.org/t/p/w500/d8Ryb8AunYAuycVKDp5HpdWPKgC" },
+    { titulo: "Good Fortune", categoria: "keanu-reeves", subtipo: "2020", tipo: "Película", fichaTecnicaId: "good-fortune-2025", poster: "https://image.tmdb.org/t/p/w500/rywxUbd4zvHiRP7nOHeDzuQSLIZ" },
+    { titulo: "Ballerina", categoria: "keanu-reeves", subtipo: "2020", tipo: "Película", fichaTecnicaId: "ballerina-2025", poster: "https://image.tmdb.org/t/p/w500/2VUmvqsHb6cEtdfscEA6fqqVzLg" },
+    { titulo: "Toy Story 5", categoria: "keanu-reeves", subtipo: "2020", tipo: "Película", fichaTecnicaId: "toy-story-5-2026", poster: "https://image.tmdb.org/t/p/w500/sfQtVlIHljToOwYjhe21KPGzZWK" },
+    { titulo: "Outcome", categoria: "keanu-reeves", subtipo: "2020", tipo: "Película", fichaTecnicaId: "outcome-2026", poster: "https://image.tmdb.org/t/p/w500/kSzcpfbTy2pXHGvrVU2WhQTo6oU" },
     { titulo: "Pennyworth", categoria: "emma-corrin", subtipo: "2010", tipo: "Serie", fichaTecnicaId: "pennyworth", poster: "https://image.tmdb.org/t/p/w500/sF14a0UUhdLmDMv5vQ3QudoM31w.jpg" },
     { titulo: "Misbehaviour", categoria: "emma-corrin", subtipo: "2020", tipo: "Película", fichaTecnicaId: "misbehaviour-2020", poster: "https://image.tmdb.org/t/p/w500/1whMBmSZgT6lQTuUooB9fAgOvR9.jpg" },
     { titulo: "The Crown", categoria: "emma-corrin", subtipo: "2020", tipo: "Serie", fichaTecnicaId: "the-crown-serie", poster: "https://image.tmdb.org/t/p/w500/7IbBxgYjpOp0i6BT1GRhrQ5EHBt.jpg" },
@@ -7486,6 +7560,16 @@ const colecciones = [
         peliculas: []
     },
     {
+        id: "keanu-reeves",
+        titulo: "Keanu Reeves",
+        categoria: "actores",
+        poster: "https://image.tmdb.org/t/p/w500/dXNAPwY7VrqMAo51EKhhCJfaGb5",
+        esContenedor: true,
+        etiqueta: "Actor",
+        progresoCategoria: "keanu-reeves",
+        peliculas: []
+    },
+    {
         id: "emma-corrin",
         titulo: "Emma Corrin",
         categoria: "actores",
@@ -11555,6 +11639,7 @@ function abrirColeccion(colId) {
         'denzel-washington': '.btn-filtro-denzelwashington[data-tipo="2020"]',
         'al-pacino': '.btn-filtro-alpacino[data-tipo="2020"]',
         'tom-cruise': '.btn-filtro-tomcruise[data-tipo="2020"]',
+        'keanu-reeves': '.btn-filtro-keanureeves[data-tipo="2020"]',
         'emma-corrin': '.btn-filtro-corrin[data-tipo="2020"]',
         'harrison-ford': '.btn-filtro-harrisonford[data-tipo="2020"]',
         'ewan-mcgregor': '.btn-filtro-mcgregor[data-tipo="2020"]',
@@ -11902,6 +11987,7 @@ function renderizarContenido() {
         "denzel-washington": "seccion-denzel-washington",
         "al-pacino": "seccion-al-pacino",
         "tom-cruise": "seccion-tom-cruise",
+        "keanu-reeves": "seccion-keanu-reeves",
         "emma-corrin": "seccion-emma-corrin",
         "harrison-ford": "seccion-harrison-ford",
         "ewan-mcgregor": "seccion-ewan-mcgregor",
@@ -13805,6 +13891,7 @@ var ORDEN_LANZAMIENTO_CARTILLAS = {
     "seccion-denzel-washington": {"Highest 2 Lowest": "2025-01-01", "Gladiator II": "2024-01-01", "The Equalizer 3": "2023-09-01", "The Tragedy of Macbeth": "2021-01-01", "The Little Things": "2021-01-29", "The Equalizer 2": "2018-01-01", "Roman J. Israel, Esq.": "2017-01-01", "Fences": "2016-12-16", "The Magnificent Seven": "2016-01-01", "The Equalizer": "2014-01-01", "2 Guns": "2013-08-02", "Flight": "2012-01-01", "Safe House": "2012-01-01", "Unstoppable": "2010-11-12", "The Book of Eli": "2010-01-01", "The Taking of Pelham 1 2 3": "2009-01-01", "The Great Debaters": "2007-12-27", "American Gangster": "2007-01-01", "Déjà Vu": "2006-01-01", "Inside Man": "2006-01-01", "Man on Fire": "2004-01-01", "Out of Time": "2003-01-01", "Antwone Fisher": "2002-01-01", "John Q": "2002-01-01", "Training Day": "2001-10-05", "Remember the Titans": "2000-01-01", "The Bone Collector": "1999-01-01", "The Hurricane": "1999-12-29", "The Siege": "1998-01-01", "He Got Game": "1998-05-01", "Fallen": "1998-01-01", "The Preacher's Wife": "1996-12-13", "Courage Under Fire": "1996-07-04", "Devil in a Blue Dress": "1995-01-01", "Virtuosity": "1995-01-01", "Crimson Tide": "1995-01-01", "The Pelican Brief": "1993-01-01", "Much Ado About Nothing": "1993-05-07", "Malcolm X": "1992-01-01", "Ricochet": "1991-10-04", "Mississippi Masala": "1991-01-01", "Mo' Better Blues": "1990-08-03", "Heart Condition": "1990-02-02", "Glory": "1989-01-01", "The Mighty Quinn": "1989-02-17", "The George McKenna Story": "1986-11-11", "For Queen & Country": "1988-01-01", "Cry Freedom": "1987-01-01", "Power": "1986-01-31", "A Soldier's Story": "1984-09-14", "Carbon Copy": "1981-09-25", "The Manchurian Candidate": "2004-01-01", "Philadelphia": "1993-12-22", "St. Elsewhere": "1982-01-01"},
     "seccion-al-pacino": {"The Godfather": "1972-01-01", "The Godfather Part II": "1974-12-20", "The Godfather Part III": "1990-01-01", "Scarface": "1983-01-01", "Dog Day Afternoon": "1975-01-01", "Serpico": "1973-01-01", "Scarecrow": "1973-04-11", "The Panic in Needle Park": "1971-07-13", "Me, Natalie": "1969-07-13", "...And Justice for All": "1979-10-19", "Bobby Deerfield": "1977-09-29", "Cruising": "1980-01-01", "Author! Author!": "1982-06-18", "Revolution": "1985-12-25", "Sea of Love": "1989-09-15", "Dick Tracy": "1990-06-15", "Frankie and Johnny": "1991-10-11", "Glengarry Glen Ross": "1992-01-01", "Scent of a Woman": "1992-01-01", "Carlito's Way": "1993-01-01", "Heat": "1995-01-01", "Two Bits": "1995-10-22", "City Hall": "1996-02-16", "Donnie Brasco": "1997-01-01", "The Devil's Advocate": "1997-01-01", "The Insider": "1999-11-05", "Any Given Sunday": "1999-01-01", "Chinese Coffee": "2000-09-02", "Insomnia": "2002-01-01", "S1m0ne": "2002-08-23", "People I Know": "2002-11-21", "The Recruit": "2003-01-31", "Gigli": "2003-08-01", "The Merchant of Venice": "2004-12-29", "Two for the Money": "2005-10-07", "88 Minutes": "2007-12-24", "Ocean's Thirteen": "2007-06-07", "Righteous Kill": "2008-09-12", "You Don't Know Jack": "2010-04-14", "The Son of No One": "2011-01-30", "Jack and Jill": "2011-11-11", "Stand Up Guys": "2012-01-01", "Phil Spector": "2013-03-24", "Salomé": "2013-08-10", "The Humbling": "2014-01-01", "Danny Collins": "2015-01-01", "Manglehorn": "2015-06-19", "Misconduct": "2016-02-05", "Hangman": "2017-12-22", "The Pirates of Somalia": "2017-12-08", "Paterno": "2018-04-07", "Once Upon a Time in... Hollywood": "2019-01-01", "The Irishman": "2019-01-01", "Hunters": "2020-01-01", "Angels in America": "2003-01-01", "House of Gucci": "2021-11-24", "American Traitor: The Trial of Axis Sally": "2021-05-28", "Knox Goes Away": "2024-03-15", "Modi, Three Days on the Wing of Madness": "2024-01-01", "The Ritual": "2025-01-01", "Dead Man's Wire": "2026-01-01", "In the Hand of Dante": "2026-06-12"},
     "seccion-tom-cruise": {"Mission: Impossible - The Final Reckoning": "2025-01-01", "Mission: Impossible - Dead Reckoning Part One": "2023-01-01", "Top Gun: Maverick": "2022-01-01", "Digger": "2026-01-01", "Mission: Impossible - Fallout": "2018-01-01", "American Made": "2017-01-01", "The Mummy": "2017-01-01", "Jack Reacher: Never Go Back": "2016-10-21", "Mission: Impossible - Rogue Nation": "2015-01-01", "Edge of Tomorrow": "2014-01-01", "Oblivion": "2013-01-01", "Jack Reacher": "2012-01-01", "Rock of Ages": "2012-01-01", "Mission: Impossible - Ghost Protocol": "2011-01-01", "Knight and Day": "2010-06-23", "Valkyrie": "2008-12-25", "Tropic Thunder": "2008-08-13", "Lions for Lambs": "2007-01-01", "Mission: Impossible III": "2006-01-01", "War of the Worlds": "2005-01-01", "Collateral": "2004-01-01", "The Last Samurai": "2003-01-01", "Minority Report": "2002-01-01", "Vanilla Sky": "2001-12-14", "Mission: Impossible II": "2000-01-01", "Magnolia": "1999-12-17", "Eyes Wide Shut": "1999-01-01", "Jerry Maguire": "1996-01-01", "Mission: Impossible": "1996-01-01", "Interview with the Vampire": "1994-01-01", "The Firm": "1993-01-01", "A Few Good Men": "1992-12-11", "Far and Away": "1992-05-22", "Days of Thunder": "1990-01-01", "Born on the Fourth of July": "1989-01-01", "Rain Man": "1988-12-12", "Cocktail": "1988-07-29", "The Color of Money": "1986-01-01", "Top Gun": "1986-01-01", "Legend": "1985-01-01", "All the Right Moves": "1983-10-21", "Risky Business": "1983-08-05", "Losin' It": "1983-01-01", "The Outsiders": "1983-03-25", "Taps": "1981-12-20", "Endless Love": "1981-07-17"},
+    "seccion-keanu-reeves": {"Toy Story 5": "2026-01-01", "Outcome": "2026-01-01", "Good Fortune": "2025-01-01", "Ballerina": "2025-01-01", "Sonic the Hedgehog 3": "2024-01-01", "John Wick: Chapter 4": "2023-01-01", "DC League of Super-Pets": "2022-07-29", "The Matrix Resurrections": "2021-01-01", "Bill & Ted Face the Music": "2020-08-28", "The SpongeBob Movie: Sponge on the Run": "2021-02-27", "Toy Story 4": "2019-01-01", "Always Be My Maybe": "2019-05-31", "John Wick: Chapter 3 - Parabellum": "2019-01-01", "Replicas": "2019-01-11", "Destination Wedding": "2018-08-24", "Siberia": "2018-07-13", "The Bad Batch": "2017-06-23", "A Happening of Monumental Proportions": "2017-05-05", "John Wick: Chapter 2": "2017-01-01", "To the Bone": "2017-01-22", "Keanu": "2016-04-29", "The Neon Demon": "2016-06-24", "The Whole Truth": "2016-10-21", "Exposed": "2016-01-22", "Knock Knock": "2015-01-01", "John Wick": "2014-01-01", "47 Ronin": "2013-01-01", "Man of Tai Chi": "2013-01-01", "Generation Um...": "2013-05-02", "Henry's Crime": "2011-04-08", "The Private Lives of Pippa Lee": "2009-07-07", "The Day the Earth Stood Still": "2008-12-12", "Street Kings": "2008-01-01", "A Scanner Darkly": "2006-01-01", "The Lake House": "2006-01-01", "Thumbsucker": "2005-09-16", "Constantine": "2005-01-01", "Something's Gotta Give": "2003-12-12", "The Matrix Revolutions": "2003-11-05", "The Matrix Reloaded": "2003-05-15", "Hardball": "2001-09-14", "Sweet November": "2001-02-16", "The Gift": "2000-12-22", "The Watcher": "2000-09-08", "The Replacements": "2000-08-11", "The Matrix": "1999-01-01", "The Last Time I Committed Suicide": "1997-06-20", "Feeling Minnesota": "1996-09-13", "Chain Reaction": "1996-01-01", "A Walk in the Clouds": "1995-08-11", "Johnny Mnemonic": "1995-05-26", "Speed": "1994-06-09", "Even Cowgirls Get the Blues": "1994-05-13", "Little Buddha": "1994-05-27", "Bram Stoker's Dracula": "1992-01-01", "Bill & Ted's Bogus Journey": "1991-07-19", "Point Break": "1991-07-12", "My Own Private Idaho": "1991-01-01", "Tune in Tomorrow...": "1990-10-26", "I Love You to Death": "1990-04-06", "Parenthood": "1989-07-31", "Bill & Ted's Excellent Adventure": "1989-02-17", "Dangerous Liaisons": "1988-12-21", "The Prince of Pennsylvania": "1988-10-10", "Permanent Record": "1988-04-22", "The Night Before": "1988-04-15", "River's Edge": "1987-05-08", "Youngblood": "1986-01-31", "Babes in Toyland": "1986-12-19", "The Brotherhood of Justice": "1986-05-18", "Under the Influence": "1986-09-28", "Act of Vengeance": "1986-04-20", "The Devil's Advocate": "1997-01-01", "Much Ado About Nothing": "1993-05-07"},
     'seccion-isabela-merced': {
         'Spirit Untamed': '2021-06-04', 'Sweet Girl': '2021-08-20', 'Maya and the Three': '2021-10-22',
         'Spirit & Friends': '2022-02-12', 'Father of the Bride': '2022-06-16', 'Rosaline': '2022-10-14',
@@ -14948,6 +15035,13 @@ if(btnVolverAlPacino) {
 const btnVolverTomCruise = document.getElementById('btn-volver-tom-cruise');
 if(btnVolverTomCruise) {
     btnVolverTomCruise.addEventListener('click', () => {
+        cambiarSeccion(document.getElementById('seccion-actores'));
+    });
+}
+
+const btnVolverKeanuReeves = document.getElementById('btn-volver-keanu-reeves');
+if(btnVolverKeanuReeves) {
+    btnVolverKeanuReeves.addEventListener('click', () => {
         cambiarSeccion(document.getElementById('seccion-actores'));
     });
 }
@@ -19697,6 +19791,18 @@ if (btnVolverFichaHawkeyeSerie) {
     }
 });
 
+["outcome-2026", "good-fortune-2025", "ballerina-2025", "sonic-the-hedgehog-3-2024", "john-wick-chapter-4-2023", "dc-league-of-super-pets-2022", "the-matrix-resurrections-2021", "bill-ted-face-the-music-2020", "the-spongebob-movie-sponge-on-the-run-2020", "always-be-my-maybe-2019", "john-wick-chapter-3-parabellum-2019", "replicas-2018", "destination-wedding-2018", "siberia-2018", "the-bad-batch-2017", "a-happening-of-monumental-proportions-2017", "john-wick-chapter-2-2017", "to-the-bone-2017", "keanu-2016", "the-neon-demon-2016", "the-whole-truth-2016", "exposed-2016", "knock-knock-2015", "john-wick-2014", "47-ronin-2013", "man-of-tai-chi-2013", "generation-um-2012", "henrys-crime-2010", "the-private-lives-of-pippa-lee-2009", "the-day-the-earth-stood-still-2008", "a-scanner-darkly-2006", "the-lake-house-2006", "thumbsucker-2005", "constantine-2005", "somethings-gotta-give-2003", "the-matrix-revolutions-2003", "the-matrix-reloaded-2003", "sweet-november-2001", "the-gift-2000", "the-watcher-2000", "the-replacements-2000", "the-matrix-1999", "the-last-time-i-committed-suicide-1997", "feeling-minnesota-1996", "chain-reaction-1996", "a-walk-in-the-clouds-1995", "johnny-mnemonic-1995", "speed-1994", "even-cowgirls-get-the-blues-1994", "little-buddha-1993", "bram-stokers-dracula-1992", "bill-teds-bogus-journey-1991", "point-break-1991", "my-own-private-idaho-1991", "tune-in-tomorrow-1990", "i-love-you-to-death-1990", "parenthood-1989", "bill-teds-excellent-adventure-1989", "dangerous-liaisons-1988", "the-prince-of-pennsylvania-1988", "permanent-record-1988", "the-night-before-1988", "rivers-edge-1986", "youngblood-1986", "babes-in-toyland-1986", "the-brotherhood-of-justice-1986", "under-the-influence-1986", "act-of-vengeance-1986"].forEach(id => {
+    const btn = document.getElementById('btn-volver-ficha-' + id);
+    if (btn) {
+        btn.addEventListener('click', () => {
+            const seccionFicha = document.getElementById('seccion-ficha-' + id);
+            const idOrigen = seccionFicha ? seccionFicha.dataset.origen : '';
+            const seccionOrigen = idOrigen ? document.getElementById(idOrigen) : null;
+            cambiarSeccion(seccionOrigen || document.getElementById('seccion-keanu-reeves'));
+        });
+    }
+});
+
 ["parks-and-recreation-serie", "moneyball-2011", "passengers-2016"].forEach(id => {
     const btn = document.getElementById('btn-volver-ficha-' + id);
     if (btn) {
@@ -20095,6 +20201,74 @@ const btnVolverFichaLegoJurassicWorld = document.getElementById('btn-volver-fich
 // nueva, mientras el juego ya esté agregado a alguna colección.
 // ==========================================
 const FICHAS_TECNICAS_TITULOS = {
+    "outcome-2026": "Outcome",
+    "good-fortune-2025": "Good Fortune",
+    "ballerina-2025": "Ballerina",
+    "sonic-the-hedgehog-3-2024": "Sonic the Hedgehog 3",
+    "john-wick-chapter-4-2023": "John Wick: Chapter 4",
+    "dc-league-of-super-pets-2022": "DC League of Super-Pets",
+    "the-matrix-resurrections-2021": "The Matrix Resurrections",
+    "bill-ted-face-the-music-2020": "Bill & Ted Face the Music",
+    "the-spongebob-movie-sponge-on-the-run-2020": "The SpongeBob Movie: Sponge on the Run",
+    "always-be-my-maybe-2019": "Always Be My Maybe",
+    "john-wick-chapter-3-parabellum-2019": "John Wick: Chapter 3 - Parabellum",
+    "replicas-2018": "Replicas",
+    "destination-wedding-2018": "Destination Wedding",
+    "siberia-2018": "Siberia",
+    "the-bad-batch-2017": "The Bad Batch",
+    "a-happening-of-monumental-proportions-2017": "A Happening of Monumental Proportions",
+    "john-wick-chapter-2-2017": "John Wick: Chapter 2",
+    "to-the-bone-2017": "To the Bone",
+    "keanu-2016": "Keanu",
+    "the-neon-demon-2016": "The Neon Demon",
+    "the-whole-truth-2016": "The Whole Truth",
+    "exposed-2016": "Exposed",
+    "knock-knock-2015": "Knock Knock",
+    "john-wick-2014": "John Wick",
+    "47-ronin-2013": "47 Ronin",
+    "man-of-tai-chi-2013": "Man of Tai Chi",
+    "generation-um-2012": "Generation Um...",
+    "henrys-crime-2010": "Henry's Crime",
+    "the-private-lives-of-pippa-lee-2009": "The Private Lives of Pippa Lee",
+    "the-day-the-earth-stood-still-2008": "The Day the Earth Stood Still",
+    "a-scanner-darkly-2006": "A Scanner Darkly",
+    "the-lake-house-2006": "The Lake House",
+    "thumbsucker-2005": "Thumbsucker",
+    "constantine-2005": "Constantine",
+    "somethings-gotta-give-2003": "Something's Gotta Give",
+    "the-matrix-revolutions-2003": "The Matrix Revolutions",
+    "the-matrix-reloaded-2003": "The Matrix Reloaded",
+    "sweet-november-2001": "Sweet November",
+    "the-gift-2000": "The Gift",
+    "the-watcher-2000": "The Watcher",
+    "the-replacements-2000": "The Replacements",
+    "the-matrix-1999": "The Matrix",
+    "the-last-time-i-committed-suicide-1997": "The Last Time I Committed Suicide",
+    "feeling-minnesota-1996": "Feeling Minnesota",
+    "chain-reaction-1996": "Chain Reaction",
+    "a-walk-in-the-clouds-1995": "A Walk in the Clouds",
+    "johnny-mnemonic-1995": "Johnny Mnemonic",
+    "speed-1994": "Speed",
+    "even-cowgirls-get-the-blues-1994": "Even Cowgirls Get the Blues",
+    "little-buddha-1993": "Little Buddha",
+    "bram-stokers-dracula-1992": "Bram Stoker's Dracula",
+    "bill-teds-bogus-journey-1991": "Bill & Ted's Bogus Journey",
+    "point-break-1991": "Point Break",
+    "my-own-private-idaho-1991": "My Own Private Idaho",
+    "tune-in-tomorrow-1990": "Tune in Tomorrow...",
+    "i-love-you-to-death-1990": "I Love You to Death",
+    "parenthood-1989": "Parenthood",
+    "bill-teds-excellent-adventure-1989": "Bill & Ted's Excellent Adventure",
+    "dangerous-liaisons-1988": "Dangerous Liaisons",
+    "the-prince-of-pennsylvania-1988": "The Prince of Pennsylvania",
+    "permanent-record-1988": "Permanent Record",
+    "the-night-before-1988": "The Night Before",
+    "rivers-edge-1986": "River's Edge",
+    "youngblood-1986": "Youngblood",
+    "babes-in-toyland-1986": "Babes in Toyland",
+    "the-brotherhood-of-justice-1986": "The Brotherhood of Justice",
+    "under-the-influence-1986": "Under the Influence",
+    "act-of-vengeance-1986": "Act of Vengeance",
     "mission-impossible-the-final-reckoning-2025": "Mission: Impossible - The Final Reckoning",
     "mission-impossible-dead-reckoning-part-one-2023": "Mission: Impossible - Dead Reckoning Part One",
     "top-gun-maverick-2022": "Top Gun: Maverick",
@@ -22148,6 +22322,656 @@ function inyectarReparto(seccionFichaId, elenco, director) {
 }
 
 const REPARTO_PELICULAS = {
+    "outcome-2026": {
+        director: "Jonah Hill",
+        elenco: [
+            { actor: "Keanu Reeves", personaje: "Reef Hawk" },
+            { actor: "Jonah Hill", personaje: "Ira Slitz" },
+            { actor: "Cameron Diaz", personaje: "Kyle Applebaum" },
+            { actor: "Matt Bomer", personaje: "Xander Alexander" }
+        ]
+    },
+    "good-fortune-2025": {
+        director: "Aziz Ansari",
+        elenco: [
+            { actor: "Aziz Ansari", personaje: "Arj" },
+            { actor: "Keanu Reeves", personaje: "Gabriel" },
+            { actor: "Seth Rogen", personaje: "Jeff" },
+            { actor: "Keke Palmer", personaje: "Elena" },
+            { actor: "Sandra Oh", personaje: "Martha" }
+        ]
+    },
+    "ballerina-2025": {
+        director: "Len Wiseman",
+        elenco: [
+            { actor: "Ana de Armas", personaje: "Eve" },
+            { actor: "Keanu Reeves", personaje: "John Wick" },
+            { actor: "Ian McShane", personaje: "Winston" },
+            { actor: "Anjelica Huston", personaje: "La Directora" }
+        ]
+    },
+    "sonic-the-hedgehog-3-2024": {
+        director: "Jeff Fowler",
+        elenco: [
+            { actor: "Ben Schwartz", personaje: "Sonic (voz)" },
+            { actor: "Jim Carrey", personaje: "Ivo Robotnik / Gerald Robotnik" },
+            { actor: "Keanu Reeves", personaje: "Shadow (voz)" },
+            { actor: "Idris Elba", personaje: "Knuckles (voz)" }
+        ]
+    },
+    "john-wick-chapter-4-2023": {
+        director: "Chad Stahelski",
+        elenco: [
+            { actor: "Keanu Reeves", personaje: "John Wick" },
+            { actor: "Donnie Yen", personaje: "Caine" },
+            { actor: "Bill Skarsgård", personaje: "Marqués" },
+            { actor: "Ian McShane", personaje: "Winston" },
+            { actor: "Laurence Fishburne", personaje: "Rey del Bowery" }
+        ]
+    },
+    "dc-league-of-super-pets-2022": {
+        director: "Jared Stern",
+        elenco: [
+            { actor: "Dwayne Johnson", personaje: "Krypto (voz)" },
+            { actor: "Kevin Hart", personaje: "Ace (voz)" },
+            { actor: "John Krasinski", personaje: "Clark Kent / Superman (voz)" },
+            { actor: "Keanu Reeves", personaje: "Bruce Wayne / Batman (voz)" }
+        ]
+    },
+    "the-matrix-resurrections-2021": {
+        director: "Lana Wachowski",
+        elenco: [
+            { actor: "Keanu Reeves", personaje: "Neo / Thomas Anderson" },
+            { actor: "Carrie-Anne Moss", personaje: "Trinity / Tiffany" },
+            { actor: "Yahya Abdul-Mateen II", personaje: "Morfeo / Agente Smith" },
+            { actor: "Jonathan Groff", personaje: "Smith" }
+        ]
+    },
+    "bill-ted-face-the-music-2020": {
+        director: "Dean Parisot",
+        elenco: [
+            { actor: "Keanu Reeves", personaje: "Ted" },
+            { actor: "Alex Winter", personaje: "Bill" },
+            { actor: "Kristen Schaal", personaje: "Kelly" },
+            { actor: "Samara Weaving", personaje: "Thea" }
+        ]
+    },
+    "the-spongebob-movie-sponge-on-the-run-2020": {
+        director: "Tim Hill",
+        elenco: [
+            { actor: "Tom Kenny", personaje: "Bob Esponja (voz)" },
+            { actor: "Bill Fagerbakke", personaje: "Patricio Estrella (voz)" },
+            { actor: "Keanu Reeves", personaje: "Sage (voz)" },
+            { actor: "Clancy Brown", personaje: "Sr. Cangrejo (voz)" }
+        ]
+    },
+    "always-be-my-maybe-2019": {
+        director: "Nahnatchka Khan",
+        elenco: [
+            { actor: "Ali Wong", personaje: "Sasha" },
+            { actor: "Randall Park", personaje: "Marcus" },
+            { actor: "James Saito", personaje: "Harry" },
+            { actor: "Keanu Reeves", personaje: "Él mismo" }
+        ]
+    },
+    "john-wick-chapter-3-parabellum-2019": {
+        director: "Chad Stahelski",
+        elenco: [
+            { actor: "Keanu Reeves", personaje: "John Wick" },
+            { actor: "Halle Berry", personaje: "Sofia" },
+            { actor: "Ian McShane", personaje: "Winston" },
+            { actor: "Laurence Fishburne", personaje: "Rey del Bowery" },
+            { actor: "Mark Dacascos", personaje: "Zero" }
+        ]
+    },
+    "replicas-2018": {
+        director: "Jeffrey Nachmanoff",
+        elenco: [
+            { actor: "Keanu Reeves", personaje: "William Foster" },
+            { actor: "Alice Eve", personaje: "Mona Foster" },
+            { actor: "Thomas Middleditch", personaje: "Ed Whittle" },
+            { actor: "John Ortiz", personaje: "Jones" }
+        ]
+    },
+    "destination-wedding-2018": {
+        director: "Victor Levin",
+        elenco: [
+            { actor: "Winona Ryder", personaje: "Lindsay" },
+            { actor: "Keanu Reeves", personaje: "Frank" }
+        ]
+    },
+    "siberia-2018": {
+        director: "Matthew Ross",
+        elenco: [
+            { actor: "Keanu Reeves", personaje: "Lucas Hill" },
+            { actor: "Ana Ularu", personaje: "Katya" },
+            { actor: "Pasha D. Lychnikoff", personaje: "Boris Volkov" }
+        ]
+    },
+    "the-bad-batch-2017": {
+        director: "Ana Lily Amirpour",
+        elenco: [
+            { actor: "Suki Waterhouse", personaje: "Arlen" },
+            { actor: "Jason Momoa", personaje: "Hombre de Miami" },
+            { actor: "Keanu Reeves", personaje: "El Sueño" },
+            { actor: "Giovanni Ribisi", personaje: "El Gritón" },
+            { actor: "Jim Carrey", personaje: "El Ermitaño" }
+        ]
+    },
+    "a-happening-of-monumental-proportions-2017": {
+        director: "Judy Greer",
+        elenco: [
+            { actor: "Keanu Reeves", personaje: "Bob" },
+            { actor: "Common", personaje: "Daniel" },
+            { actor: "Bradley Whitford", personaje: "Sr. Schneedy" },
+            { actor: "Allison Janney", personaje: "Directora Nichols" }
+        ]
+    },
+    "john-wick-chapter-2-2017": {
+        director: "Chad Stahelski",
+        elenco: [
+            { actor: "Keanu Reeves", personaje: "John Wick" },
+            { actor: "Common", personaje: "Cassian" },
+            { actor: "Laurence Fishburne", personaje: "Rey del Bowery" },
+            { actor: "Riccardo Scamarcio", personaje: "Santino D'Antonio" },
+            { actor: "Ruby Rose", personaje: "Ares" }
+        ]
+    },
+    "to-the-bone-2017": {
+        director: "Marti Noxon",
+        elenco: [
+            { actor: "Lily Collins", personaje: "Ellen" },
+            { actor: "Keanu Reeves", personaje: "Dr. William Beckham" },
+            { actor: "Carrie Preston", personaje: "Susan" },
+            { actor: "Lili Taylor", personaje: "Judy" }
+        ]
+    },
+    "keanu-2016": {
+        director: "Peter Atencio",
+        elenco: [
+            { actor: "Jordan Peele", personaje: "Rell Williams" },
+            { actor: "Keegan-Michael Key", personaje: "Clarence Goobril" },
+            { actor: "Keanu Reeves", personaje: "Keanu (voz)" },
+            { actor: "Tiffany Haddish", personaje: "Hi-C" },
+            { actor: "Method Man", personaje: "Cheddar" }
+        ]
+    },
+    "the-neon-demon-2016": {
+        director: "Nicolas Winding Refn",
+        elenco: [
+            { actor: "Elle Fanning", personaje: "Jesse" },
+            { actor: "Karl Glusman", personaje: "Dean" },
+            { actor: "Jena Malone", personaje: "Ruby" },
+            { actor: "Bella Heathcote", personaje: "Gigi" },
+            { actor: "Keanu Reeves", personaje: "Hank" }
+        ]
+    },
+    "the-whole-truth-2016": {
+        director: "Courtney Hunt",
+        elenco: [
+            { actor: "Keanu Reeves", personaje: "Richard Ramsey" },
+            { actor: "Renée Zellweger", personaje: "Loretta Lassiter" },
+            { actor: "Gugu Mbatha-Raw", personaje: "Janelle" },
+            { actor: "Gabriel Basso", personaje: "Mike Lassiter" },
+            { actor: "Jim Belushi", personaje: "Boone Lassiter" }
+        ]
+    },
+    "exposed-2016": {
+        director: "Gee Malik Linton",
+        elenco: [
+            { actor: "Keanu Reeves", personaje: "Detective Scott Galban" },
+            { actor: "Ana de Armas", personaje: "Isabel de La Cruz" },
+            { actor: "Mira Sorvino", personaje: "Janine Cullen" },
+            { actor: "Christopher McDonald", personaje: "Teniente Galban" }
+        ]
+    },
+    "knock-knock-2015": {
+        director: "Eli Roth",
+        elenco: [
+            { actor: "Keanu Reeves", personaje: "Evan Webber" },
+            { actor: "Lorenza Izzo", personaje: "Genesis" },
+            { actor: "Ana de Armas", personaje: "Bel" },
+            { actor: "Aaron Burns", personaje: "Louis" },
+            { actor: "Colleen Camp", personaje: "Vivian" }
+        ]
+    },
+    "john-wick-2014": {
+        director: "Chad Stahelski",
+        elenco: [
+            { actor: "Keanu Reeves", personaje: "John Wick" },
+            { actor: "Michael Nyqvist", personaje: "Viggo Tarasov" },
+            { actor: "Alfie Allen", personaje: "Iosef Tarasov" },
+            { actor: "Willem Dafoe", personaje: "Marcus" },
+            { actor: "Adrianne Palicki", personaje: "Ms. Perkins" }
+        ]
+    },
+    "47-ronin-2013": {
+        director: "Carl Rinsch",
+        elenco: [
+            { actor: "Keanu Reeves", personaje: "Kai" },
+            { actor: "Hiroyuki Sanada", personaje: "Kuranosuke Ôishi" },
+            { actor: "Ko Shibasaki", personaje: "Mika" },
+            { actor: "Tadanobu Asano", personaje: "Lord Kira" },
+            { actor: "Rinko Kikuchi", personaje: "La Bruja" }
+        ]
+    },
+    "man-of-tai-chi-2013": {
+        director: "Keanu Reeves",
+        elenco: [
+            { actor: "Tiger Chen", personaje: "Tiger Chen Lin Hu" },
+            { actor: "Keanu Reeves", personaje: "Donaka Mark" },
+            { actor: "Karen Mok", personaje: "Inspectora Suen Jing Si" },
+            { actor: "Simon Yam", personaje: "Superintendente Wong" }
+        ]
+    },
+    "generation-um-2012": {
+        director: "Mark Mann",
+        elenco: [
+            { actor: "Keanu Reeves", personaje: "John" },
+            { actor: "Bojana Novaković", personaje: "Violet" },
+            { actor: "Adelaide Clemens", personaje: "Mia" },
+            { actor: "Jake Hoffman", personaje: "Rob" }
+        ]
+    },
+    "henrys-crime-2010": {
+        director: "Malcolm Venville",
+        elenco: [
+            { actor: "Keanu Reeves", personaje: "Henry Torne" },
+            { actor: "Vera Farmiga", personaje: "Julie Ivanova" },
+            { actor: "James Caan", personaje: "Max Saltzman" },
+            { actor: "Judy Greer", personaje: "Debbie Torne" },
+            { actor: "Fisher Stevens", personaje: "Eddie Vibes" }
+        ]
+    },
+    "the-private-lives-of-pippa-lee-2009": {
+        director: "Rebecca Miller",
+        elenco: [
+            { actor: "Robin Wright", personaje: "Pippa Lee" },
+            { actor: "Alan Arkin", personaje: "Herb Lee" },
+            { actor: "Keanu Reeves", personaje: "Chris Nadeau" },
+            { actor: "Blake Lively", personaje: "Pippa Lee joven" },
+            { actor: "Winona Ryder", personaje: "Sandra Dulles" }
+        ]
+    },
+    "the-day-the-earth-stood-still-2008": {
+        director: "Scott Derrickson",
+        elenco: [
+            { actor: "Keanu Reeves", personaje: "Klaatu" },
+            { actor: "Jennifer Connelly", personaje: "Helen Benson" },
+            { actor: "Jaden Smith", personaje: "Jacob Benson" },
+            { actor: "Jon Hamm", personaje: "Michael Granier" },
+            { actor: "Kathy Bates", personaje: "Regina Jackson" }
+        ]
+    },
+    "a-scanner-darkly-2006": {
+        director: "Richard Linklater",
+        elenco: [
+            { actor: "Keanu Reeves", personaje: "Bob Arctor" },
+            { actor: "Robert Downey Jr.", personaje: "James Barris" },
+            { actor: "Woody Harrelson", personaje: "Ernie Luckman" },
+            { actor: "Winona Ryder", personaje: "Donna Hawthorne" },
+            { actor: "Rory Cochrane", personaje: "Charles Freck" }
+        ]
+    },
+    "the-lake-house-2006": {
+        director: "Alejandro Agresti",
+        elenco: [
+            { actor: "Keanu Reeves", personaje: "Alex Wyler" },
+            { actor: "Sandra Bullock", personaje: "Dra. Kate Forster" },
+            { actor: "Christopher Plummer", personaje: "Simon Wyler" },
+            { actor: "Ebon Moss-Bachrach", personaje: "Henry Wyler" }
+        ]
+    },
+    "thumbsucker-2005": {
+        director: "Mike Mills",
+        elenco: [
+            { actor: "Lou Taylor Pucci", personaje: "Justin Cobb" },
+            { actor: "Tilda Swinton", personaje: "Audrey Cobb" },
+            { actor: "Vincent D'Onofrio", personaje: "Mike Cobb" },
+            { actor: "Keanu Reeves", personaje: "Perry" },
+            { actor: "Benjamin Bratt", personaje: "Matt Schramm" }
+        ]
+    },
+    "constantine-2005": {
+        director: "Francis Lawrence",
+        elenco: [
+            { actor: "Keanu Reeves", personaje: "John Constantine" },
+            { actor: "Rachel Weisz", personaje: "Angela Dodson" },
+            { actor: "Shia LaBeouf", personaje: "Chas Kramer" },
+            { actor: "Djimon Hounsou", personaje: "Midnite" },
+            { actor: "Pruitt Taylor Vince", personaje: "Padre Hennessy" }
+        ]
+    },
+    "somethings-gotta-give-2003": {
+        director: "Nancy Meyers",
+        elenco: [
+            { actor: "Jack Nicholson", personaje: "Harry Sanborn" },
+            { actor: "Diane Keaton", personaje: "Erica Barry" },
+            { actor: "Keanu Reeves", personaje: "Julian Mercer" },
+            { actor: "Frances McDormand", personaje: "Zoe" },
+            { actor: "Amanda Peet", personaje: "Marin" }
+        ]
+    },
+    "the-matrix-revolutions-2003": {
+        director: "Lilly Wachowski, Lana Wachowski",
+        elenco: [
+            { actor: "Keanu Reeves", personaje: "Neo" },
+            { actor: "Laurence Fishburne", personaje: "Morfeo" },
+            { actor: "Carrie-Anne Moss", personaje: "Trinity" },
+            { actor: "Hugo Weaving", personaje: "Agente Smith" },
+            { actor: "Jada Pinkett Smith", personaje: "Niobe" }
+        ]
+    },
+    "the-matrix-reloaded-2003": {
+        director: "Lilly Wachowski, Lana Wachowski",
+        elenco: [
+            { actor: "Keanu Reeves", personaje: "Neo" },
+            { actor: "Laurence Fishburne", personaje: "Morfeo" },
+            { actor: "Carrie-Anne Moss", personaje: "Trinity" },
+            { actor: "Hugo Weaving", personaje: "Agente Smith" },
+            { actor: "Jada Pinkett Smith", personaje: "Niobe" }
+        ]
+    },
+    "sweet-november-2001": {
+        director: "Pat O'Connor",
+        elenco: [
+            { actor: "Keanu Reeves", personaje: "Nelson" },
+            { actor: "Charlize Theron", personaje: "Sara" },
+            { actor: "Jason Isaacs", personaje: "Chaz" },
+            { actor: "Greg Germann", personaje: "Vince" },
+            { actor: "Liam Aiken", personaje: "Abner" }
+        ]
+    },
+    "the-gift-2000": {
+        director: "Sam Raimi",
+        elenco: [
+            { actor: "Cate Blanchett", personaje: "Annie Wilson" },
+            { actor: "Giovanni Ribisi", personaje: "Buddy Cole" },
+            { actor: "Keanu Reeves", personaje: "Donnie Barksdale" },
+            { actor: "Katie Holmes", personaje: "Jessica King" },
+            { actor: "Greg Kinnear", personaje: "Wayne Collins" }
+        ]
+    },
+    "the-watcher-2000": {
+        director: "Joe Charbanic",
+        elenco: [
+            { actor: "James Spader", personaje: "Joel Campbell" },
+            { actor: "Keanu Reeves", personaje: "David Allen Griffin" },
+            { actor: "Marisa Tomei", personaje: "Dra. Polly Beilman" },
+            { actor: "Ernie Hudson", personaje: "Mike Ibby" }
+        ]
+    },
+    "the-replacements-2000": {
+        director: "Howard Deutch",
+        elenco: [
+            { actor: "Keanu Reeves", personaje: "Shane Falco" },
+            { actor: "Gene Hackman", personaje: "Jimmy McGinty" },
+            { actor: "Brooke Langton", personaje: "Annabelle Farrell" },
+            { actor: "Orlando Jones", personaje: "Clifford Franklin" },
+            { actor: "Faizon Love", personaje: "Jamal Jackson" }
+        ]
+    },
+    "the-matrix-1999": {
+        director: "Lana Wachowski, Lilly Wachowski",
+        elenco: [
+            { actor: "Keanu Reeves", personaje: "Neo" },
+            { actor: "Laurence Fishburne", personaje: "Morfeo" },
+            { actor: "Carrie-Anne Moss", personaje: "Trinity" },
+            { actor: "Hugo Weaving", personaje: "Agente Smith" },
+            { actor: "Joe Pantoliano", personaje: "Cypher" }
+        ]
+    },
+    "the-last-time-i-committed-suicide-1997": {
+        director: "Stephen Kay",
+        elenco: [
+            { actor: "Thomas Jane", personaje: "Neal Cassady" },
+            { actor: "Keanu Reeves", personaje: "Harry" },
+            { actor: "Adrien Brody", personaje: "Ben" },
+            { actor: "Claire Forlani", personaje: "Joan" }
+        ]
+    },
+    "feeling-minnesota-1996": {
+        director: "Steven Baigelman",
+        elenco: [
+            { actor: "Keanu Reeves", personaje: "Jjaks Clayton" },
+            { actor: "Vincent D'Onofrio", personaje: "Sam Clayton" },
+            { actor: "Cameron Diaz", personaje: "Freddie" },
+            { actor: "Delroy Lindo", personaje: "Red" },
+            { actor: "Courtney Love", personaje: "Rhonda" }
+        ]
+    },
+    "chain-reaction-1996": {
+        director: "Andrew Davis",
+        elenco: [
+            { actor: "Keanu Reeves", personaje: "Eddie Kasalivich" },
+            { actor: "Morgan Freeman", personaje: "Paul Shannon" },
+            { actor: "Rachel Weisz", personaje: "Dra. Lily Sinclair" },
+            { actor: "Fred Ward", personaje: "Agente Leon Ford" },
+            { actor: "Brian Cox", personaje: "Lyman Earl Collier" }
+        ]
+    },
+    "a-walk-in-the-clouds-1995": {
+        director: "Alfonso Arau",
+        elenco: [
+            { actor: "Keanu Reeves", personaje: "Paul Sutton" },
+            { actor: "Aitana Sánchez-Gijón", personaje: "Victoria Aragón" },
+            { actor: "Anthony Quinn", personaje: "Don Pedro Aragón" },
+            { actor: "Angélica Aragón", personaje: "María José Aragón" },
+            { actor: "Debra Messing", personaje: "Betty Sutton" }
+        ]
+    },
+    "johnny-mnemonic-1995": {
+        director: "Robert Longo",
+        elenco: [
+            { actor: "Keanu Reeves", personaje: "Johnny Mnemonic" },
+            { actor: "Dina Meyer", personaje: "Jane" },
+            { actor: "Takeshi Kitano", personaje: "Takahashi" },
+            { actor: "Ice-T", personaje: "J-Bone" },
+            { actor: "Dolph Lundgren", personaje: "Predicador callejero" }
+        ]
+    },
+    "speed-1994": {
+        director: "Jan de Bont",
+        elenco: [
+            { actor: "Keanu Reeves", personaje: "Jack Traven" },
+            { actor: "Dennis Hopper", personaje: "Howard Payne" },
+            { actor: "Sandra Bullock", personaje: "Annie" },
+            { actor: "Joe Morton", personaje: "Capitán McMahon" },
+            { actor: "Jeff Daniels", personaje: "Harry" }
+        ]
+    },
+    "even-cowgirls-get-the-blues-1994": {
+        director: "Gus Van Sant",
+        elenco: [
+            { actor: "Uma Thurman", personaje: "Sissy Hankshaw" },
+            { actor: "Lorraine Bracco", personaje: "Delores Del Ruby" },
+            { actor: "Angie Dickinson", personaje: "Miss Adrian" },
+            { actor: "Keanu Reeves", personaje: "Julian Gitche" },
+            { actor: "John Hurt", personaje: "La Condesa" }
+        ]
+    },
+    "little-buddha-1993": {
+        director: "Bernardo Bertolucci",
+        elenco: [
+            { actor: "Keanu Reeves", personaje: "Siddhartha" },
+            { actor: "Bridget Fonda", personaje: "Lisa Conrad" },
+            { actor: "Chris Isaak", personaje: "Dean Conrad" },
+            { actor: "Ying Ruocheng", personaje: "Lama Norbu" }
+        ]
+    },
+    "bram-stokers-dracula-1992": {
+        director: "Francis Ford Coppola",
+        elenco: [
+            { actor: "Gary Oldman", personaje: "Drácula" },
+            { actor: "Winona Ryder", personaje: "Mina Murray" },
+            { actor: "Anthony Hopkins", personaje: "Profesor Van Helsing" },
+            { actor: "Keanu Reeves", personaje: "Jonathan Harker" },
+            { actor: "Sadie Frost", personaje: "Lucy Westenra" }
+        ]
+    },
+    "bill-teds-bogus-journey-1991": {
+        director: "Peter Hewitt",
+        elenco: [
+            { actor: "Keanu Reeves", personaje: "Ted" },
+            { actor: "Alex Winter", personaje: "Bill" },
+            { actor: "William Sadler", personaje: "La Parca" },
+            { actor: "Joss Ackland", personaje: "De Nomolos" },
+            { actor: "George Carlin", personaje: "Rufus" }
+        ]
+    },
+    "point-break-1991": {
+        director: "Kathryn Bigelow",
+        elenco: [
+            { actor: "Patrick Swayze", personaje: "Bodhi" },
+            { actor: "Keanu Reeves", personaje: "Agente Johnny Utah" },
+            { actor: "Lori Petty", personaje: "Tyler Endicott" },
+            { actor: "Gary Busey", personaje: "Agente Angelo Pappas" },
+            { actor: "John C. McGinley", personaje: "Ben Harp" }
+        ]
+    },
+    "my-own-private-idaho-1991": {
+        director: "Gus Van Sant",
+        elenco: [
+            { actor: "River Phoenix", personaje: "Mike Waters" },
+            { actor: "Keanu Reeves", personaje: "Scott Favor" },
+            { actor: "James Russo", personaje: "Richard Waters" },
+            { actor: "William Richert", personaje: "Bob Pigeon" },
+            { actor: "Chiara Caselli", personaje: "Carmella" }
+        ]
+    },
+    "tune-in-tomorrow-1990": {
+        director: "Jon Amiel",
+        elenco: [
+            { actor: "Barbara Hershey", personaje: "Tía Julia" },
+            { actor: "Keanu Reeves", personaje: "Martin Loader" },
+            { actor: "Peter Falk", personaje: "Pedro Carmichael" },
+            { actor: "Patricia Clarkson", personaje: "Tía Olga" }
+        ]
+    },
+    "i-love-you-to-death-1990": {
+        director: "Lawrence Kasdan",
+        elenco: [
+            { actor: "Kevin Kline", personaje: "Joey Boca" },
+            { actor: "Tracey Ullman", personaje: "Rosalie Boca" },
+            { actor: "William Hurt", personaje: "Harlan James" },
+            { actor: "River Phoenix", personaje: "Devo Nod" },
+            { actor: "Keanu Reeves", personaje: "Marlon James" }
+        ]
+    },
+    "parenthood-1989": {
+        director: "Ron Howard",
+        elenco: [
+            { actor: "Steve Martin", personaje: "Gil Buckman" },
+            { actor: "Mary Steenburgen", personaje: "Karen Buckman" },
+            { actor: "Dianne Wiest", personaje: "Helen" },
+            { actor: "Jason Robards", personaje: "Frank Buckman" },
+            { actor: "Keanu Reeves", personaje: "Tod Higgins" }
+        ]
+    },
+    "bill-teds-excellent-adventure-1989": {
+        director: "Stephen Herek",
+        elenco: [
+            { actor: "Keanu Reeves", personaje: "Ted Logan" },
+            { actor: "Alex Winter", personaje: "Bill S. Preston" },
+            { actor: "George Carlin", personaje: "Rufus" },
+            { actor: "Terry Camilleri", personaje: "Napoleón" },
+            { actor: "Dan Shor", personaje: "Billy el Niño" }
+        ]
+    },
+    "dangerous-liaisons-1988": {
+        director: "Stephen Frears",
+        elenco: [
+            { actor: "Glenn Close", personaje: "Marquesa de Merteuil" },
+            { actor: "John Malkovich", personaje: "Vizconde de Valmont" },
+            { actor: "Michelle Pfeiffer", personaje: "Madame de Tourvel" },
+            { actor: "Uma Thurman", personaje: "Cécile de Volanges" },
+            { actor: "Keanu Reeves", personaje: "Chevalier Danceny" }
+        ]
+    },
+    "the-prince-of-pennsylvania-1988": {
+        director: "Ron Nyswaner",
+        elenco: [
+            { actor: "Keanu Reeves", personaje: "Rupert Marshetta" },
+            { actor: "Fred Ward", personaje: "Gary Marshetta" },
+            { actor: "Bonnie Bedelia", personaje: "Pam Marshetta" },
+            { actor: "Amy Madigan", personaje: "Carla Headlee" }
+        ]
+    },
+    "permanent-record-1988": {
+        director: "Marisa Silver",
+        elenco: [
+            { actor: "Keanu Reeves", personaje: "Chris Townsend" },
+            { actor: "Alan Boyce", personaje: "David Sinclair" },
+            { actor: "Michelle Meyrink", personaje: "M.G." },
+            { actor: "Jennifer Rubin", personaje: "Lauren" },
+            { actor: "Barry Corbin", personaje: "Jim Sinclair" }
+        ]
+    },
+    "the-night-before-1988": {
+        director: "Thom Eberhardt",
+        elenco: [
+            { actor: "Keanu Reeves", personaje: "Winston Connelly" },
+            { actor: "Lori Loughlin", personaje: "Tara Mitchell" },
+            { actor: "Theresa Saldana", personaje: "Rhonda" },
+            { actor: "Trinidad Silva", personaje: "Tito" }
+        ]
+    },
+    "rivers-edge-1986": {
+        director: "Tim Hunter",
+        elenco: [
+            { actor: "Crispin Glover", personaje: "Layne" },
+            { actor: "Keanu Reeves", personaje: "Matt" },
+            { actor: "Ione Skye", personaje: "Clarissa" },
+            { actor: "Roxana Zal", personaje: "Maggie" },
+            { actor: "Dennis Hopper", personaje: "Feck" }
+        ]
+    },
+    "youngblood-1986": {
+        director: "Peter Markle",
+        elenco: [
+            { actor: "Rob Lowe", personaje: "Dean Youngblood" },
+            { actor: "Cynthia Gibb", personaje: "Jessie Chadwick" },
+            { actor: "Patrick Swayze", personaje: "Derek Sutton" },
+            { actor: "Keanu Reeves", personaje: "Heaver" }
+        ]
+    },
+    "babes-in-toyland-1986": {
+        director: "Clive Donner",
+        elenco: [
+            { actor: "Drew Barrymore", personaje: "Lisa Piper" },
+            { actor: "Richard Mulligan", personaje: "Barnaby Barnicle" },
+            { actor: "Eileen Brennan", personaje: "Sra. Piper" },
+            { actor: "Keanu Reeves", personaje: "Jack Fenton" },
+            { actor: "Pat Morita", personaje: "El Juguetero" }
+        ]
+    },
+    "the-brotherhood-of-justice-1986": {
+        director: "Charles Braverman",
+        elenco: [
+            { actor: "Keanu Reeves", personaje: "Derek" },
+            { actor: "Kiefer Sutherland", personaje: "Victor" },
+            { actor: "Lori Loughlin", personaje: "Christie" },
+            { actor: "Joe Spano", personaje: "Director Grootemat" }
+        ]
+    },
+    "under-the-influence-1986": {
+        director: "Thomas Carter",
+        elenco: [
+            { actor: "Andy Griffith", personaje: "Noah Talbot" },
+            { actor: "Joyce Van Patten", personaje: "Helen Talbot" },
+            { actor: "Season Hubley", personaje: "Ann Talbot Simpson" },
+            { actor: "Keanu Reeves", personaje: "Eddie Talbot" }
+        ]
+    },
+    "act-of-vengeance-1986": {
+        director: "John Mackenzie",
+        elenco: [
+            { actor: "Charles Bronson", personaje: "Joseph Yablonski" },
+            { actor: "Ellen Burstyn", personaje: "Margaret Yablonski" },
+            { actor: "Wilford Brimley", personaje: "Tony Boyle" },
+            { actor: "Keanu Reeves", personaje: "Buddy Martin" }
+        ]
+    },
     "mission-impossible-the-final-reckoning-2025": {
         director: "Christopher McQuarrie",
         elenco: [
@@ -44846,6 +45670,16 @@ botonesFiltroTomCruise.forEach(boton => {
     });
 });
 inicializarFiltroTipoActor('seccion-tom-cruise', 'btn-filtro-tomcruise');
+
+const botonesFiltroKeanuReeves = document.querySelectorAll('.btn-filtro-keanureeves');
+botonesFiltroKeanuReeves.forEach(boton => {
+    boton.addEventListener('click', function() {
+        botonesFiltroKeanuReeves.forEach(b => b.classList.remove('activo'));
+        this.classList.add('activo');
+        aplicarFiltroTipoYDecadaActor('seccion-keanu-reeves', 'btn-filtro-keanureeves');
+    });
+});
+inicializarFiltroTipoActor('seccion-keanu-reeves', 'btn-filtro-keanureeves');
 
 const botonesFiltroZendaya = document.querySelectorAll('.btn-filtro-zendaya');
 botonesFiltroZendaya.forEach(boton => {
