@@ -2501,6 +2501,35 @@ const listaMedia = [
     { titulo: "Sweet Bird of Youth", categoria: "elizabeth-taylor", subtipo: "1980", tipo: "Película", fichaTecnicaId: "sweet-bird-of-youth-1989", poster: "https://image.tmdb.org/t/p/w500/uNx3J2DcM3V0MuHEUy0bETUXXsD.jpg" },
     { titulo: "The Flintstones", categoria: "elizabeth-taylor", subtipo: "1990", tipo: "Película", fichaTecnicaId: "the-flintstones-1994", poster: "https://image.tmdb.org/t/p/w500/qbojLbbpSaNSerWa2moIrt0C8hy.jpg" },
     { titulo: "These Old Broads", categoria: "elizabeth-taylor", subtipo: "2000", tipo: "Película", fichaTecnicaId: "these-old-broads-2001", poster: "https://image.tmdb.org/t/p/w500/3X9nm1Zmiwtebi0gBWGPYCkSPyv.jpg" },
+    { titulo: "LOL", categoria: "greta-gerwig-actriz", subtipo: "2000", tipo: "Película", fichaTecnicaId: "lol-2006", poster: "https://image.tmdb.org/t/p/w500/mNlTN77u8XVzXCnxRl8lVpWUdYQ.jpg" },
+    { titulo: "Hannah Takes the Stairs", categoria: "greta-gerwig-actriz", subtipo: "2000", tipo: "Película", fichaTecnicaId: "hannah-takes-the-stairs-2007", poster: "https://image.tmdb.org/t/p/w500/hy0wRpAtjed2yV1WE78gWj4BLrJ.jpg" },
+    { titulo: "Baghead", categoria: "greta-gerwig-actriz", subtipo: "2000", tipo: "Película", fichaTecnicaId: "baghead-2008", poster: "https://image.tmdb.org/t/p/w500/pO3Au8iDpZsJt7Xco6fRsNvm3vz.jpg" },
+    { titulo: "Yeast", categoria: "greta-gerwig-actriz", subtipo: "2000", tipo: "Película", fichaTecnicaId: "yeast-2008", poster: "https://image.tmdb.org/t/p/w500/pTu1bIwaMnHa1t1lfD9JlWeeVXx.jpg" },
+    { titulo: "Nights and Weekends", categoria: "greta-gerwig-actriz", subtipo: "2000", tipo: "Película", fichaTecnicaId: "nights-and-weekends-2008", poster: "https://image.tmdb.org/t/p/w500/zFPvD0dxmqrfKu0qqAgzGVEfCn3.jpg" },
+    { titulo: "You Wont Miss Me", categoria: "greta-gerwig-actriz", subtipo: "2000", tipo: "Película", fichaTecnicaId: "you-wont-miss-me-2009", poster: "https://image.tmdb.org/t/p/w500/tRT9203rHo3DyLuKWXZFKroESBX.jpg" },
+    { titulo: "A NY Thing", categoria: "greta-gerwig-actriz", subtipo: "2000", tipo: "Película", fichaTecnicaId: "a-ny-thing-2009", poster: "https://image.tmdb.org/t/p/w500/3IcNwsmNq6X5PzTcrJjYf6XtPVo.jpg" },
+    { titulo: "The House of the Devil", categoria: "greta-gerwig-actriz", subtipo: "2000", tipo: "Película", fichaTecnicaId: "the-house-of-the-devil-2009", poster: "https://image.tmdb.org/t/p/w500/4abKUbc9IbsndbaY1hacN1iPM0Y.jpg" },
+    { titulo: "Art House", categoria: "greta-gerwig-actriz", subtipo: "2010", tipo: "Película", fichaTecnicaId: "art-house-2010", poster: "https://image.tmdb.org/t/p/w500/2hsmWiGY71MlmhfMoi6bbsfgi0r.jpg" },
+    { titulo: "Greenberg", categoria: "greta-gerwig-actriz", subtipo: "2010", tipo: "Película", fichaTecnicaId: "greenberg-2010", poster: "https://image.tmdb.org/t/p/w500/jAsN4vPpycVxC89QlA6NYBXRuK7.jpg" },
+    { titulo: "Northern Comfort", categoria: "greta-gerwig-actriz", subtipo: "2010", tipo: "Película", fichaTecnicaId: "northern-comfort-2010", poster: "https://image.tmdb.org/t/p/w500/kdfDbS2FiBpaomOFSYQzXsFx1U6.jpg" },
+    { titulo: "China, IL", categoria: "greta-gerwig-actriz", subtipo: "2010", tipo: "Serie", fichaTecnicaId: "china-il-2011-serie", poster: "https://image.tmdb.org/t/p/w500/gxzKGspzftXVmhIquL2tYdt9ZU5.jpg" },
+    { titulo: "No Strings Attached", categoria: "greta-gerwig-actriz", subtipo: "2010", tipo: "Película", fichaTecnicaId: "no-strings-attached-2011", poster: "https://image.tmdb.org/t/p/w500/9C09L1U9S13J4Ut029Qhu0oLcTQ.jpg" },
+    { titulo: "The Dish & the Spoon", categoria: "greta-gerwig-actriz", subtipo: "2010", tipo: "Película", fichaTecnicaId: "the-dish-the-spoon-2011", poster: "https://image.tmdb.org/t/p/w500/qx3hlKJIsd0Im2Iulak49FgVwE9.jpg" },
+    { titulo: "Arthur", categoria: "greta-gerwig-actriz", subtipo: "2010", tipo: "Película", fichaTecnicaId: "arthur-2011", poster: "https://image.tmdb.org/t/p/w500/foUTAJurvnbUoIUbnuUk5dyHx7M.jpg" },
+    { titulo: "To Rome with Love", categoria: "greta-gerwig-actriz", subtipo: "2010", tipo: "Película", fichaTecnicaId: "to-rome-with-love-2012", poster: "https://image.tmdb.org/t/p/w500/qxFFJXEAZWtsfTiRgjOfZg85OMV.jpg" },
+    { titulo: "Damsels in Distress", categoria: "greta-gerwig-actriz", subtipo: "2010", tipo: "Película", fichaTecnicaId: "damsels-in-distress-2012", poster: "https://image.tmdb.org/t/p/w500/kF5kdsQbRh1U8Bvjyu6iIxOAsEx.jpg" },
+    { titulo: "Lola Versus", categoria: "greta-gerwig-actriz", subtipo: "2010", tipo: "Película", fichaTecnicaId: "lola-versus-2012", poster: "https://image.tmdb.org/t/p/w500/vAmofQjo2lECavOLlK72O3kFNc0.jpg" },
+    { titulo: "Frances Ha", categoria: "greta-gerwig-actriz", subtipo: "2010", tipo: "Película", fichaTecnicaId: "frances-ha-2013", poster: "https://image.tmdb.org/t/p/w500/jrq1NoKvsxWCcffVOjegiYwloFN.jpg" },
+    { titulo: "The Humbling", categoria: "greta-gerwig-actriz", subtipo: "2010", tipo: "Película", fichaTecnicaId: "the-humbling-2014", poster: "https://image.tmdb.org/t/p/w500/8x8NUmtcuNqlIH1JDAoxUjoDX7P.jpg" },
+    { titulo: "Eden", categoria: "greta-gerwig-actriz", subtipo: "2010", tipo: "Película", fichaTecnicaId: "eden-2014", poster: "https://image.tmdb.org/t/p/w500/9Cy49FxqqcW4ybj1EWtTaahRIRv.jpg" },
+    { titulo: "Mistress America", categoria: "greta-gerwig-actriz", subtipo: "2010", tipo: "Película", fichaTecnicaId: "mistress-america-2015", poster: "https://image.tmdb.org/t/p/w500/w0V4M9nY9bjsoTKdaAYzL9gRpWY.jpg" },
+    { titulo: "Jackie", categoria: "greta-gerwig-actriz", subtipo: "2010", tipo: "Película", fichaTecnicaId: "jackie-2016", poster: "https://image.tmdb.org/t/p/w500/nF9N33PfhizMEzbfxHoxXBo2vx9.jpg" },
+    { titulo: "Maggie's Plan", categoria: "greta-gerwig-actriz", subtipo: "2010", tipo: "Película", fichaTecnicaId: "maggies-plan-2016", poster: "https://image.tmdb.org/t/p/w500/irz7aLl87kGnwzdHoYs4iObLdFa.jpg" },
+    { titulo: "Wiener-Dog", categoria: "greta-gerwig-actriz", subtipo: "2010", tipo: "Película", fichaTecnicaId: "wiener-dog-2016", poster: "https://image.tmdb.org/t/p/w500/jL5j9K51S2EraokuheEJki7NUxw.jpg" },
+    { titulo: "20th Century Women", categoria: "greta-gerwig-actriz", subtipo: "2010", tipo: "Película", fichaTecnicaId: "20th-century-women-2016", poster: "https://image.tmdb.org/t/p/w500/rjgQQZ7u3UE9StEXZLJuos0bWQZ.jpg" },
+    { titulo: "Isle of Dogs", categoria: "greta-gerwig-actriz", subtipo: "2010", tipo: "Película", fichaTecnicaId: "isle-of-dogs-2018", poster: "https://image.tmdb.org/t/p/w500/4C7ZHv5LUPq7XzxC3nq8mBr77sP.jpg" },
+    { titulo: "White Noise", categoria: "greta-gerwig-actriz", subtipo: "2020", tipo: "Película", fichaTecnicaId: "white-noise-2022", poster: "https://image.tmdb.org/t/p/w500/kesxNdLZlmGoTRspDHU1WgdEuGw.jpg" },
+    { titulo: "Jay Kelly", categoria: "greta-gerwig-actriz", subtipo: "2020", tipo: "Película", fichaTecnicaId: "jay-kelly-2025", poster: "https://image.tmdb.org/t/p/w500/aeOCq6H3he7AGQdmr0we7q0o2zk.jpg" },
     { titulo: "Pennyworth", categoria: "emma-corrin", subtipo: "2010", tipo: "Serie", fichaTecnicaId: "pennyworth", poster: "https://image.tmdb.org/t/p/w500/sF14a0UUhdLmDMv5vQ3QudoM31w.jpg" },
     { titulo: "Misbehaviour", categoria: "emma-corrin", subtipo: "2020", tipo: "Película", fichaTecnicaId: "misbehaviour-2020", poster: "https://image.tmdb.org/t/p/w500/1whMBmSZgT6lQTuUooB9fAgOvR9.jpg" },
     { titulo: "The Crown", categoria: "emma-corrin", subtipo: "2020", tipo: "Serie", fichaTecnicaId: "the-crown-serie", poster: "https://image.tmdb.org/t/p/w500/7IbBxgYjpOp0i6BT1GRhrQ5EHBt.jpg" },
@@ -6996,6 +7025,16 @@ const colecciones = [
         peliculas: []
     },
     {
+        id: "greta-gerwig-actriz",
+        titulo: "Greta Gerwig",
+        categoria: "actores",
+        poster: "https://image.tmdb.org/t/p/w500/jrq1NoKvsxWCcffVOjegiYwloFN.jpg",
+        esContenedor: true,
+        etiqueta: "Actriz",
+        progresoCategoria: "greta-gerwig-actriz",
+        peliculas: []
+    },
+    {
         id: "emma-corrin",
         titulo: "Emma Corrin",
         categoria: "actores",
@@ -11059,6 +11098,7 @@ function abrirColeccion(colId) {
         'anya-taylor-joy': '.btn-filtro-anya[data-tipo="2020"]',
         'zendaya': '.btn-filtro-zendaya[data-tipo="2020"]',
         'elizabeth-taylor': '.btn-filtro-eliztaylor[data-tipo="2000"]',
+        'greta-gerwig-actriz': '.btn-filtro-gretagerwig[data-tipo="2020"]',
         'emma-corrin': '.btn-filtro-corrin[data-tipo="2020"]',
         'harrison-ford': '.btn-filtro-harrisonford[data-tipo="2020"]',
         'ewan-mcgregor': '.btn-filtro-mcgregor[data-tipo="2020"]',
@@ -11400,6 +11440,7 @@ function renderizarContenido() {
         "ricardo-darin": "seccion-ricardo-darin",
         "zendaya": "seccion-zendaya",
         "elizabeth-taylor": "seccion-elizabeth-taylor",
+        "greta-gerwig-actriz": "seccion-greta-gerwig-actriz",
         "emma-corrin": "seccion-emma-corrin",
         "harrison-ford": "seccion-harrison-ford",
         "ewan-mcgregor": "seccion-ewan-mcgregor",
@@ -13294,6 +13335,7 @@ document.addEventListener('click', (e) => {
 var ORDEN_LANZAMIENTO_CARTILLAS = {
     "seccion-zendaya": {"Shake It Up": "2010-11-07", "Frenemies": "2012-01-13", "Zapped": "2014-06-27", "K.C. Undercover": "2015-01-18", "Spider-Man: Homecoming": "2017-07-07", "The Greatest Showman": "2017-12-20", "Super Buddies": "2013-08-27", "Duck Duck Goose": "2018-07-20", "Smallfoot": "2018-09-28", "The OA": "2016-12-16", "Euphoria": "2019-06-16", "Spider-Man: Far From Home": "2019-07-02", "Malcolm & Marie": "2021-02-05", "Space Jam: A New Legacy": "2021-07-16", "Dune: Parte Uno": "2021-10-22", "Spider-Man: No Way Home": "2021-12-17", "Dune: Parte Dos": "2024-03-01", "Challengers": "2024-04-25", "The Drama": "2026-04-09", "The Odyssey": "2026-07-17", "Spider-Man: Brand New Day": "2026-07-31"},
     "seccion-elizabeth-taylor": {"Giant": "1956-01-01", "Father of the Bride": "1950-05-18", "The Big Hangover": "1950-05-26", "Father's Little Dividend": "1951-04-05", "A Place in the Sun": "1951-08-28", "Love Is Better Than Ever": "1952-02-23", "Ivanhoe": "1952-07-31", "The Girl Who Had Everything": "1953-03-27", "Rhapsody": "1954-04-16", "Elephant Walk": "1954-04-21", "Beau Brummell": "1954-11-16", "The Last Time I Saw Paris": "1954-11-18", "Raintree County": "1957-12-20", "Cat on a Hot Tin Roof": "1958-01-01", "Suddenly, Last Summer": "1959-01-01", "BUtterfield 8": "1960-11-04", "Cleopatra": "1963-01-01", "The V.I.P.s": "1963-09-19", "The Sandpiper": "1965-06-23", "Who's Afraid of Virginia Woolf?": "1966-06-22", "The Taming of the Shrew": "1967-03-23", "Reflections in a Golden Eye": "1967-10-13", "Doctor Faustus": "1967-10-10", "The Comedians": "1967-10-31", "Boom!": "1968-05-26", "Secret Ceremony": "1968-10-23", "The Only Game in Town": "1970-01-21", "Under Milk Wood": "1973-01-21", "X, Y & Zee": "1972-01-21", "Hammersmith Is Out": "1972-05-12", "Night Watch": "1973-11-08", "Ash Wednesday": "1973-11-01", "Identikit": "1974-09-26", "The Blue Bird": "1976-04-30", "Victory at Entebbe": "1976-12-13", "A Little Night Music": "1977-09-30", "The Mirror Crack'd": "1980-09-19", "Between Friends": "1983-09-11", "Malice in Wonderland": "1985-05-12", "There Must Be a Pony": "1986-10-05", "Poker Alice": "1987-05-22", "Young Toscanini": "1988-10-07", "Sweet Bird of Youth": "1989-10-01", "The Flintstones": "1994-05-27", "These Old Broads": "2001-02-12", "There's One Born Every Minute": "1942-06-26", "Lassie Come Home": "1943-12-01", "The White Cliffs of Dover": "1944-05-11", "National Velvet": "1945-01-26", "Courage of Lassie": "1946-11-08", "Life with Father": "1947-09-13", "Cynthia": "1947-08-29", "A Date with Judy": "1948-07-29", "Julia Misbehaves": "1948-08-08", "Little Women": "1949-03-10", "Conspirator": "1949-07-28", "North and South": "1985-01-01", "Divorce His, Divorce Hers": "1973-01-01"},
+    "seccion-greta-gerwig-actriz": {"White Noise": "2022-01-01", "Greenberg": "2010-03-26", "Art House": "2010-01-01", "Northern Comfort": "2010-05-28", "The Dish & the Spoon": "2011-03-12", "No Strings Attached": "2011-01-21", "Damsels in Distress": "2012-04-06", "Arthur": "2011-04-08", "China, IL": "2011-01-01", "Lola Versus": "2012-04-24", "To Rome with Love": "2012-01-01", "Frances Ha": "2013-05-17", "Eden": "2014-11-19", "The Humbling": "2014-01-01", "Mistress America": "2015-08-14", "Maggie's Plan": "2016-05-20", "Wiener-Dog": "2016-06-24", "Jackie": "2016-01-01", "20th Century Women": "2016-12-28", "Isle of Dogs": "2018-01-01", "LOL": "2006-03-13", "Hannah Takes the Stairs": "2007-08-22", "Baghead": "2008-01-01", "Yeast": "2008-03-10", "Nights and Weekends": "2008-10-10", "You Wont Miss Me": "2009-01-16", "The House of the Devil": "2009-10-30", "A NY Thing": "2009-09-19"},
     'seccion-isabela-merced': {
         'Spirit Untamed': '2021-06-04', 'Sweet Girl': '2021-08-20', 'Maya and the Three': '2021-10-22',
         'Spirit & Friends': '2022-02-12', 'Father of the Bride': '2022-06-16', 'Rosaline': '2022-10-14',
@@ -14395,6 +14437,13 @@ if(btnVolverAnya) {
 const btnVolverElizabethTaylor = document.getElementById('btn-volver-elizabeth-taylor');
 if(btnVolverElizabethTaylor) {
     btnVolverElizabethTaylor.addEventListener('click', () => {
+        cambiarSeccion(document.getElementById('seccion-actores'));
+    });
+}
+
+const btnVolverGretaGerwigActriz = document.getElementById('btn-volver-greta-gerwig-actriz');
+if(btnVolverGretaGerwigActriz) {
+    btnVolverGretaGerwigActriz.addEventListener('click', () => {
         cambiarSeccion(document.getElementById('seccion-actores'));
     });
 }
@@ -19060,6 +19109,18 @@ if (btnVolverFichaHawkeyeSerie) {
     }
 });
 
+["white-noise-2022", "greenberg-2010", "art-house-2010", "northern-comfort-2010", "the-dish-the-spoon-2011", "no-strings-attached-2011", "damsels-in-distress-2012", "arthur-2011", "china-il-2011-serie", "lola-versus-2012", "to-rome-with-love-2012", "frances-ha-2013", "eden-2014", "the-humbling-2014", "mistress-america-2015", "maggies-plan-2016", "wiener-dog-2016", "jackie-2016", "20th-century-women-2016", "isle-of-dogs-2018", "lol-2006", "hannah-takes-the-stairs-2007", "baghead-2008", "yeast-2008", "nights-and-weekends-2008", "you-wont-miss-me-2009", "the-house-of-the-devil-2009", "a-ny-thing-2009"].forEach(id => {
+    const btn = document.getElementById('btn-volver-ficha-' + id);
+    if (btn) {
+        btn.addEventListener('click', () => {
+            const seccionFicha = document.getElementById('seccion-ficha-' + id);
+            const idOrigen = seccionFicha ? seccionFicha.dataset.origen : '';
+            const seccionOrigen = idOrigen ? document.getElementById(idOrigen) : null;
+            cambiarSeccion(seccionOrigen || document.getElementById('seccion-greta-gerwig-actriz'));
+        });
+    }
+});
+
 ["parks-and-recreation-serie", "moneyball-2011", "passengers-2016"].forEach(id => {
     const btn = document.getElementById('btn-volver-ficha-' + id);
     if (btn) {
@@ -19422,6 +19483,34 @@ const btnVolverFichaLegoJurassicWorld = document.getElementById('btn-volver-fich
 // nueva, mientras el juego ya esté agregado a alguna colección.
 // ==========================================
 const FICHAS_TECNICAS_TITULOS = {
+    "white-noise-2022": "White Noise",
+    "greenberg-2010": "Greenberg",
+    "art-house-2010": "Art House",
+    "northern-comfort-2010": "Northern Comfort",
+    "the-dish-the-spoon-2011": "The Dish & the Spoon",
+    "no-strings-attached-2011": "No Strings Attached",
+    "damsels-in-distress-2012": "Damsels in Distress",
+    "arthur-2011": "Arthur",
+    "china-il-2011-serie": "China, IL",
+    "lola-versus-2012": "Lola Versus",
+    "to-rome-with-love-2012": "To Rome with Love",
+    "frances-ha-2013": "Frances Ha",
+    "eden-2014": "Eden",
+    "the-humbling-2014": "The Humbling",
+    "mistress-america-2015": "Mistress America",
+    "maggies-plan-2016": "Maggie's Plan",
+    "wiener-dog-2016": "Wiener-Dog",
+    "jackie-2016": "Jackie",
+    "20th-century-women-2016": "20th Century Women",
+    "isle-of-dogs-2018": "Isle of Dogs",
+    "lol-2006": "LOL",
+    "hannah-takes-the-stairs-2007": "Hannah Takes the Stairs",
+    "baghead-2008": "Baghead",
+    "yeast-2008": "Yeast",
+    "nights-and-weekends-2008": "Nights and Weekends",
+    "you-wont-miss-me-2009": "You Wont Miss Me",
+    "the-house-of-the-devil-2009": "The House of the Devil",
+    "a-ny-thing-2009": "A NY Thing",
     "giant-1956": "Giant",
     "father-of-the-bride-1950": "Father of the Bride",
     "the-big-hangover-1950": "The Big Hangover",
@@ -21093,6 +21182,307 @@ function inyectarReparto(seccionFichaId, elenco, director) {
 }
 
 const REPARTO_PELICULAS = {
+    "white-noise-2022": {
+        director: "Noah Baumbach",
+        elenco: [
+            { actor: "Adam Driver", personaje: "Jack Gladney" },
+            { actor: "Greta Gerwig", personaje: "Babette Gladney" },
+            { actor: "Don Cheadle", personaje: "Murray Siskind" },
+            { actor: "Raffey Cassidy", personaje: "Denise Gladney" },
+            { actor: "Sam Nivola", personaje: "Heinrich Gladney" },
+            { actor: "May Nivola", personaje: "Steffie Gladney" }
+        ]
+    },
+    "greenberg-2010": {
+        director: "Noah Baumbach",
+        elenco: [
+            { actor: "Ben Stiller", personaje: "Roger Greenberg" },
+            { actor: "Greta Gerwig", personaje: "Florence Marr" },
+            { actor: "Rhys Ifans", personaje: "Ivan Schrank" },
+            { actor: "Jennifer Jason Leigh", personaje: "Beth" },
+            { actor: "Mark Duplass", personaje: "Eric Beller" },
+            { actor: "Merritt Wever", personaje: "Gina" }
+        ]
+    },
+    "art-house-2010": {
+        director: "Victor Fanucchi",
+        elenco: [
+            { actor: "Greta Gerwig", personaje: "Nora Ohr" },
+            { actor: "Chris Beier", personaje: "Jack" },
+            { actor: "Iggy Pop", personaje: "Gordon Ohr" },
+            { actor: "Hayes Hargrove", personaje: "Emanuel" },
+            { actor: "Timothy Brennen", personaje: "Kenneth" },
+            { actor: "Danny Mooney", personaje: "Ben" }
+        ]
+    },
+    "northern-comfort-2010": {
+        director: "Rod Webber",
+        elenco: [
+            { actor: "Rod Webber", personaje: "Horace" },
+            { actor: "Greta Gerwig", personaje: "Cassandra" },
+            { actor: "Joseph James Bellamy", personaje: "Owen" },
+            { actor: "Irina Peligrad", personaje: "Denise" }
+        ]
+    },
+    "the-dish-the-spoon-2011": {
+        director: "Alison Bagnall",
+        elenco: [
+            { actor: "Greta Gerwig", personaje: "Rose" },
+            { actor: "Olly Alexander", personaje: "Boy" },
+            { actor: "Eléonore Hendricks", personaje: "Emma" },
+            { actor: "Amy Seimetz", personaje: "Amiga de Emma" },
+            { actor: "Adam Rothenberg", personaje: "Marido" }
+        ]
+    },
+    "no-strings-attached-2011": {
+        director: "Ivan Reitman",
+        elenco: [
+            { actor: "Natalie Portman", personaje: "Emma Kurtzman" },
+            { actor: "Ashton Kutcher", personaje: "Adam Franklin" },
+            { actor: "Kevin Kline", personaje: "Alvin Franklin" },
+            { actor: "Cary Elwes", personaje: "Dr. Stephen Metzner" },
+            { actor: "Greta Gerwig", personaje: "Patrice" },
+            { actor: "Lake Bell", personaje: "Lucy" }
+        ]
+    },
+    "damsels-in-distress-2012": {
+        director: "Whit Stillman",
+        elenco: [
+            { actor: "Greta Gerwig", personaje: "Violet Wister" },
+            { actor: "Lio Tipton", personaje: "Lily" },
+            { actor: "Megalyn Echikunwoke", personaje: "Rose" },
+            { actor: "Carrie MacLemore", personaje: "Heather" },
+            { actor: "Ryan Metcalf", personaje: "Frank" },
+            { actor: "Jermaine Crawford", personaje: "Jimbo" }
+        ]
+    },
+    "arthur-2011": {
+        director: "Jason Winer",
+        elenco: [
+            { actor: "Russell Brand", personaje: "Arthur" },
+            { actor: "Helen Mirren", personaje: "Hobson" },
+            { actor: "Greta Gerwig", personaje: "Naomi Quinn" },
+            { actor: "Jennifer Garner", personaje: "Susan Johnson" },
+            { actor: "Geraldine James", personaje: "Vivienne" },
+            { actor: "Luis Guzmán", personaje: "Bitterman" }
+        ]
+    },
+    "lola-versus-2012": {
+        director: "Daryl Wein",
+        elenco: [
+            { actor: "Greta Gerwig", personaje: "Lola" },
+            { actor: "Joel Kinnaman", personaje: "Luke" },
+            { actor: "Zoe Lister-Jones", personaje: "Alice" },
+            { actor: "Hamish Linklater", personaje: "Henry" },
+            { actor: "Bill Pullman", personaje: "Lenny" },
+            { actor: "Debra Winger", personaje: "Robin" }
+        ]
+    },
+    "to-rome-with-love-2012": {
+        director: "Woody Allen",
+        elenco: [
+            { actor: "Woody Allen", personaje: "Jerry" },
+            { actor: "Roberto Benigni", personaje: "Leopoldo" },
+            { actor: "Penélope Cruz", personaje: "Anna" },
+            { actor: "Alec Baldwin", personaje: "John" },
+            { actor: "Judy Davis", personaje: "Phyllis" },
+            { actor: "Jesse Eisenberg", personaje: "Jack" },
+            { actor: "Greta Gerwig", personaje: "Sally" }
+        ]
+    },
+    "frances-ha-2013": {
+        director: "Noah Baumbach",
+        elenco: [
+            { actor: "Greta Gerwig", personaje: "Frances Halladay" },
+            { actor: "Mickey Sumner", personaje: "Sophie Levee" },
+            { actor: "Michael Zegen", personaje: "Benji" },
+            { actor: "Adam Driver", personaje: "Lev Shapiro" },
+            { actor: "Charlotte d'Amboise", personaje: "Colleen" },
+            { actor: "Patrick Heusinger", personaje: "Reade Krause" }
+        ]
+    },
+    "eden-2014": {
+        director: "Mia Hansen-Løve",
+        elenco: [
+            { actor: "Félix de Givry", personaje: "Paul Vallée" },
+            { actor: "Pauline Étienne", personaje: "Louise" },
+            { actor: "Vincent Macaigne", personaje: "Arnaud" },
+            { actor: "Golshifteh Farahani", personaje: "Yasmin" },
+            { actor: "Hugo Conzelmann", personaje: "Stan" },
+            { actor: "Greta Gerwig", personaje: "Julia" }
+        ]
+    },
+    "the-humbling-2014": {
+        director: "Barry Levinson",
+        elenco: [
+            { actor: "Al Pacino", personaje: "Simon Axler" },
+            { actor: "Greta Gerwig", personaje: "Pegeen Mike Stapleford" },
+            { actor: "Dylan Baker", personaje: "Dr. Farr" },
+            { actor: "Charles Grodin", personaje: "Jerry" },
+            { actor: "Nina Arianda", personaje: "Sybil" },
+            { actor: "Kyra Sedgwick", personaje: "Louise Trenner" }
+        ]
+    },
+    "mistress-america-2015": {
+        director: "Noah Baumbach",
+        elenco: [
+            { actor: "Greta Gerwig", personaje: "Brooke Cardinas" },
+            { actor: "Lola Kirke", personaje: "Tracy Fishko" },
+            { actor: "Matthew Shear", personaje: "Tony" },
+            { actor: "Jasmine Cephas Jones", personaje: "Nicolette" },
+            { actor: "Heather Lind", personaje: "Mamie-Claire" },
+            { actor: "Michael Chernus", personaje: "Dylan" }
+        ]
+    },
+    "maggies-plan-2016": {
+        director: "Rebecca Miller",
+        elenco: [
+            { actor: "Greta Gerwig", personaje: "Maggie Hardin" },
+            { actor: "Ethan Hawke", personaje: "John Harding" },
+            { actor: "Julianne Moore", personaje: "Georgette Nørgaard" },
+            { actor: "Bill Hader", personaje: "Tony" },
+            { actor: "Maya Rudolph", personaje: "Felicia" },
+            { actor: "Travis Fimmel", personaje: "Guy Childers" }
+        ]
+    },
+    "wiener-dog-2016": {
+        director: "Todd Solondz",
+        elenco: [
+            { actor: "Ellen Burstyn", personaje: "Nana" },
+            { actor: "Kieran Culkin", personaje: "Brandon McCarthy" },
+            { actor: "Julie Delpy", personaje: "Dina" },
+            { actor: "Danny DeVito", personaje: "Dave Schmerz" },
+            { actor: "Greta Gerwig", personaje: "Dawn Wiener" },
+            { actor: "Tracy Letts", personaje: "Danny" }
+        ]
+    },
+    "jackie-2016": {
+        director: "Pablo Larraín",
+        elenco: [
+            { actor: "Natalie Portman", personaje: "Jackie Kennedy" },
+            { actor: "Peter Sarsgaard", personaje: "Robert Kennedy" },
+            { actor: "Greta Gerwig", personaje: "Nancy Tuckerman" },
+            { actor: "Billy Crudup", personaje: "El periodista" },
+            { actor: "John Hurt", personaje: "El sacerdote" },
+            { actor: "Richard E. Grant", personaje: "Bill Walton" }
+        ]
+    },
+    "20th-century-women-2016": {
+        director: "Mike Mills",
+        elenco: [
+            { actor: "Annette Bening", personaje: "Dorothea" },
+            { actor: "Elle Fanning", personaje: "Julie" },
+            { actor: "Greta Gerwig", personaje: "Abbie" },
+            { actor: "Billy Crudup", personaje: "William" },
+            { actor: "Lucas Jade Zumann", personaje: "Jamie" }
+        ]
+    },
+    "isle-of-dogs-2018": {
+        director: "Wes Anderson",
+        elenco: [
+            { actor: "Bryan Cranston", personaje: "Chief (voz)" },
+            { actor: "Koyu Rankin", personaje: "Atari Kobayashi (voz)" },
+            { actor: "Bob Balaban", personaje: "King (voz)" },
+            { actor: "Edward Norton", personaje: "Rex (voz)" },
+            { actor: "Bill Murray", personaje: "Boss (voz)" },
+            { actor: "Jeff Goldblum", personaje: "Duke (voz)" },
+            { actor: "Greta Gerwig", personaje: "Tracy Walker (voz)" }
+        ]
+    },
+    "lol-2006": {
+        director: "Joe Swanberg",
+        elenco: [
+            { actor: "Joe Swanberg", personaje: "Tim" },
+            { actor: "Greta Gerwig", personaje: "Greta" },
+            { actor: "Tipper Newton", personaje: "Walter" },
+            { actor: "C. Mason Wells", personaje: "Chris" },
+            { actor: "Kevin Bewersdorf", personaje: "Alex" },
+            { actor: "Brigid Reagan", personaje: "Ada" }
+        ]
+    },
+    "hannah-takes-the-stairs-2007": {
+        director: "Joe Swanberg",
+        elenco: [
+            { actor: "Greta Gerwig", personaje: "Hannah" },
+            { actor: "Kent Osborne", personaje: "Matt" },
+            { actor: "Andrew Bujalski", personaje: "Paul" },
+            { actor: "Ry Russo-Young", personaje: "Rocco" },
+            { actor: "Mark Duplass", personaje: "Mike" },
+            { actor: "Todd Rohal", personaje: "Brian Duges" }
+        ]
+    },
+    "baghead-2008": {
+        director: "Jay Duplass, Mark Duplass",
+        elenco: [
+            { actor: "Steve Zissis", personaje: "Chad" },
+            { actor: "Ross Partridge", personaje: "Matt" },
+            { actor: "Greta Gerwig", personaje: "Michelle" },
+            { actor: "Elise Muller", personaje: "Catherine" },
+            { actor: "Jett Garner", personaje: "Jett Garner" }
+        ]
+    },
+    "yeast-2008": {
+        director: "Mary Bronstein",
+        elenco: [
+            { actor: "Mary Bronstein", personaje: "Rachel" },
+            { actor: "Greta Gerwig", personaje: "Gen" },
+            { actor: "Amy Judd Lieberman", personaje: "Alice" },
+            { actor: "Sean Price Williams", personaje: "Tony" },
+            { actor: "Josh Safdie", personaje: "Riverguy 1" },
+            { actor: "Benny Safdie", personaje: "Riverguy 2" }
+        ]
+    },
+    "nights-and-weekends-2008": {
+        director: "Joe Swanberg, Greta Gerwig",
+        elenco: [
+            { actor: "Greta Gerwig", personaje: "Mattie" },
+            { actor: "Joe Swanberg", personaje: "James" },
+            { actor: "Jay Duplass", personaje: "Hermano de James" },
+            { actor: "Lynn Shelton", personaje: "Hermana de Mattie" },
+            { actor: "Kent Osborne", personaje: "Novio de la hermana de Mattie" }
+        ]
+    },
+    "you-wont-miss-me-2009": {
+        director: "Ry Russo-Young",
+        elenco: [
+            { actor: "Stella Schnabel", personaje: "Shelly Brown" },
+            { actor: "Simon O'Connor", personaje: "Simon" },
+            { actor: "Zachary Tucker", personaje: "David" },
+            { actor: "Noah Kimmerling", personaje: "Dr. Schwartz" },
+            { actor: "Carlen Altman", personaje: "Carlen" },
+            { actor: "Greta Gerwig", personaje: "Bridget" }
+        ]
+    },
+    "the-house-of-the-devil-2009": {
+        director: "Ti West",
+        elenco: [
+            { actor: "Jocelin Donahue", personaje: "Samantha" },
+            { actor: "Tom Noonan", personaje: "Sr. Ulman" },
+            { actor: "Mary Woronov", personaje: "Sra. Ulman" },
+            { actor: "Greta Gerwig", personaje: "Megan" },
+            { actor: "AJ Bowen", personaje: "Victor Ulman" },
+            { actor: "Dee Wallace", personaje: "Casera" }
+        ]
+    },
+    "a-ny-thing-2009": {
+        director: "Olivier Lécot",
+        elenco: [
+            { actor: "Jonathan Zaccaï", personaje: "Antoine" },
+            { actor: "Fanny Valette", personaje: "Alice" },
+            { actor: "Ebon Moss-Bachrach", personaje: "Arthur" },
+            { actor: "Greta Gerwig", personaje: "Tamera" },
+            { actor: "Leo Fitzpatrick", personaje: "Nick" }
+        ]
+    },
+    "china-il-2011-serie": {
+        elenco: [
+            { actor: "Brad Neely", personaje: "Frank Smith / Steve Smith / Baby Cakes (voz)" },
+            { actor: "Greta Gerwig", personaje: "Pony Merks (voz)" },
+            { actor: "Hulk Hogan", personaje: "El Decano (voz)" },
+            { actor: "Jason Walden", personaje: "Sammy Davis (voz)" },
+            { actor: "Jeffrey Tambor", personaje: "Profesor Cakes (voz)" }
+        ]
+    },
     "giant-1956": {
         director: "George Stevens",
         elenco: [
@@ -40054,6 +40444,16 @@ botonesFiltroElizTaylor.forEach(boton => {
     });
 });
 inicializarFiltroTipoActor('seccion-elizabeth-taylor', 'btn-filtro-eliztaylor');
+
+const botonesFiltroGretaGerwig = document.querySelectorAll('.btn-filtro-gretagerwig');
+botonesFiltroGretaGerwig.forEach(boton => {
+    boton.addEventListener('click', function() {
+        botonesFiltroGretaGerwig.forEach(b => b.classList.remove('activo'));
+        this.classList.add('activo');
+        aplicarFiltroTipoYDecadaActor('seccion-greta-gerwig-actriz', 'btn-filtro-gretagerwig');
+    });
+});
+inicializarFiltroTipoActor('seccion-greta-gerwig-actriz', 'btn-filtro-gretagerwig');
 
 const botonesFiltroZendaya = document.querySelectorAll('.btn-filtro-zendaya');
 botonesFiltroZendaya.forEach(boton => {
