@@ -2780,6 +2780,52 @@ const listaMedia = [
     { titulo: "The Ritual", categoria: "al-pacino", subtipo: "2020", tipo: "Película", fichaTecnicaId: "the-ritual-2025", poster: "https://image.tmdb.org/t/p/w500/uubL8yvtEBjz3V7DFQHjCuSQO8w" },
     { titulo: "Dead Man's Wire", categoria: "al-pacino", subtipo: "2020", tipo: "Película", fichaTecnicaId: "dead-mans-wire-2026", poster: "https://image.tmdb.org/t/p/w500/dgSoeebklY0IGKWbp36r9FwRXlv" },
     { titulo: "In the Hand of Dante", categoria: "al-pacino", subtipo: "2020", tipo: "Película", fichaTecnicaId: "in-the-hand-of-dante-2026", poster: "https://image.tmdb.org/t/p/w500/nPPIufTBnzEg0d7NoR5RLL1oPra" },
+    { titulo: "Endless Love", categoria: "tom-cruise", subtipo: "1980", tipo: "Película", fichaTecnicaId: "endless-love-1981", poster: "https://image.tmdb.org/t/p/w500/eAU5kEn3n2PROao46iqs0w57Tqr" },
+    { titulo: "Taps", categoria: "tom-cruise", subtipo: "1980", tipo: "Película", fichaTecnicaId: "taps-1981", poster: "https://image.tmdb.org/t/p/w500/m6w9QiuYQSBle3jygH9oV5JC8sP" },
+    { titulo: "Losin' It", categoria: "tom-cruise", subtipo: "1980", tipo: "Película", fichaTecnicaId: "losin-it-1983", poster: "https://image.tmdb.org/t/p/w500/7BQP8GzBW4ZZxqcc5tDH68yNeAI" },
+    { titulo: "The Outsiders", categoria: "tom-cruise", subtipo: "1980", tipo: "Película", fichaTecnicaId: "the-outsiders-1983", poster: "https://image.tmdb.org/t/p/w500/fWoauna09D6J1HsFwSlj32L2pOd" },
+    { titulo: "Risky Business", categoria: "tom-cruise", subtipo: "1980", tipo: "Película", fichaTecnicaId: "risky-business-1983", poster: "https://image.tmdb.org/t/p/w500/82KOHShH9raGhkcAN3TztVjqjj3" },
+    { titulo: "All the Right Moves", categoria: "tom-cruise", subtipo: "1980", tipo: "Película", fichaTecnicaId: "all-the-right-moves-1983", poster: "https://image.tmdb.org/t/p/w500/y8OSutSNEi84ROcqyV7Tu7p8xYg" },
+    { titulo: "Legend", categoria: "tom-cruise", subtipo: "1980", tipo: "Película", fichaTecnicaId: "legend-1985", poster: "https://image.tmdb.org/t/p/w500/6n3PQSYpZRK5YPk2w8JEwED7AZk" },
+    { titulo: "The Color of Money", categoria: "tom-cruise", subtipo: "1980", tipo: "Película", fichaTecnicaId: "the-color-of-money-1986", poster: "https://image.tmdb.org/t/p/w500/dVdnHmdQu3JtLAAksjTmTEF76gD" },
+    { titulo: "Top Gun", categoria: "tom-cruise", subtipo: "1980", tipo: "Película", fichaTecnicaId: "top-gun-1986", poster: "https://image.tmdb.org/t/p/w500/xUuHj3CgmZQ9P2cMaqQs4J0d4Zc" },
+    { titulo: "Cocktail", categoria: "tom-cruise", subtipo: "1980", tipo: "Película", fichaTecnicaId: "cocktail-1988", poster: "https://image.tmdb.org/t/p/w500/jFRhEPhtsln9tDwzMdZN3OlhUob" },
+    { titulo: "Rain Man", categoria: "tom-cruise", subtipo: "1980", tipo: "Película", fichaTecnicaId: "rain-man-1988", poster: "https://image.tmdb.org/t/p/w500/iTNHwO896WKkaoPtpMMS74d8VNi" },
+    { titulo: "Born on the Fourth of July", categoria: "tom-cruise", subtipo: "1980", tipo: "Película", fichaTecnicaId: "born-on-the-fourth-of-july-1989", poster: "https://image.tmdb.org/t/p/w500/c5gSie6ZA90iBs62yNM5MV4y9R7" },
+    { titulo: "Days of Thunder", categoria: "tom-cruise", subtipo: "1990", tipo: "Película", fichaTecnicaId: "days-of-thunder-1990", poster: "https://image.tmdb.org/t/p/w500/4kHzXHRJGcRxxRvkCvb5yTxZwml" },
+    { titulo: "Far and Away", categoria: "tom-cruise", subtipo: "1990", tipo: "Película", fichaTecnicaId: "far-and-away-1992", poster: "https://image.tmdb.org/t/p/w500/is80o8p0sCok3UqtnHEE2oyXyad" },
+    { titulo: "A Few Good Men", categoria: "tom-cruise", subtipo: "1990", tipo: "Película", fichaTecnicaId: "a-few-good-men-1992", poster: "https://image.tmdb.org/t/p/w500/rLOk4z9zL1tTukIYV56P94aZXKk" },
+    { titulo: "The Firm", categoria: "tom-cruise", subtipo: "1990", tipo: "Película", fichaTecnicaId: "the-firm-1993", poster: "https://image.tmdb.org/t/p/w500/kFexXCzidkm4LwlgZqxsJsDQB5v" },
+    { titulo: "Interview with the Vampire", categoria: "tom-cruise", subtipo: "1990", tipo: "Película", fichaTecnicaId: "interview-with-the-vampire-1994", poster: "https://image.tmdb.org/t/p/w500/t7NU8IcmcNBrlunCxiycX9JV7Rp" },
+    { titulo: "Jerry Maguire", categoria: "tom-cruise", subtipo: "1990", tipo: "Película", fichaTecnicaId: "jerry-maguire-1996", poster: "https://image.tmdb.org/t/p/w500/lABvGN7fDk5ifnwZoxij6G96t2w" },
+    { titulo: "Mission: Impossible", categoria: "tom-cruise", subtipo: "1990", tipo: "Película", fichaTecnicaId: "mission-impossible-1996", poster: "https://image.tmdb.org/t/p/w500/l5uxY5m5OInWpcExIpKG6AR3rgL" },
+    { titulo: "Eyes Wide Shut", categoria: "tom-cruise", subtipo: "1990", tipo: "Película", fichaTecnicaId: "eyes-wide-shut-1999", poster: "https://image.tmdb.org/t/p/w500/knEIz1eNGl5MQDbrEAVWA7iRqF9" },
+    { titulo: "Magnolia", categoria: "tom-cruise", subtipo: "1990", tipo: "Película", fichaTecnicaId: "magnolia-1999", poster: "https://image.tmdb.org/t/p/w500/tpfC325Jk6S38VTe5dDWjWtoyxr" },
+    { titulo: "Mission: Impossible II", categoria: "tom-cruise", subtipo: "2000", tipo: "Película", fichaTecnicaId: "mission-impossible-ii-2000", poster: "https://image.tmdb.org/t/p/w500/hfnrual76gPeNFduhD4xzHWpfTw" },
+    { titulo: "Vanilla Sky", categoria: "tom-cruise", subtipo: "2000", tipo: "Película", fichaTecnicaId: "vanilla-sky-2001", poster: "https://image.tmdb.org/t/p/w500/cAh2pCiNPftsY3aSqJuIOde7uWr" },
+    { titulo: "Minority Report", categoria: "tom-cruise", subtipo: "2000", tipo: "Película", fichaTecnicaId: "minority-report-2002", poster: "https://image.tmdb.org/t/p/w500/qtgFcnwh9dAFLocsDk2ySDVS8UF" },
+    { titulo: "The Last Samurai", categoria: "tom-cruise", subtipo: "2000", tipo: "Película", fichaTecnicaId: "the-last-samurai-2003", poster: "https://image.tmdb.org/t/p/w500/a8jmJPs5eZBARmnuEEvZwbjwyz4" },
+    { titulo: "Collateral", categoria: "tom-cruise", subtipo: "2000", tipo: "Película", fichaTecnicaId: "collateral-2004", poster: "https://image.tmdb.org/t/p/w500/nV5316WUsVij8sVXLCF1g7TFitg" },
+    { titulo: "War of the Worlds", categoria: "tom-cruise", subtipo: "2000", tipo: "Película", fichaTecnicaId: "war-of-the-worlds-2005", poster: "https://image.tmdb.org/t/p/w500/6Biy7R9LfumYshur3YKhpj56MpB" },
+    { titulo: "Mission: Impossible III", categoria: "tom-cruise", subtipo: "2000", tipo: "Película", fichaTecnicaId: "mission-impossible-iii-2006", poster: "https://image.tmdb.org/t/p/w500/vKGYCpmQyV9uHybWDzXuII8Los5" },
+    { titulo: "Lions for Lambs", categoria: "tom-cruise", subtipo: "2000", tipo: "Película", fichaTecnicaId: "lions-for-lambs-2007", poster: "https://image.tmdb.org/t/p/w500/tpwq5AHgj13uBE06B07xWqWQV5i" },
+    { titulo: "Tropic Thunder", categoria: "tom-cruise", subtipo: "2000", tipo: "Película", fichaTecnicaId: "tropic-thunder-2008", poster: "https://image.tmdb.org/t/p/w500/zAurB9mNxfYRoVrVjAJJwGV3sPg" },
+    { titulo: "Valkyrie", categoria: "tom-cruise", subtipo: "2000", tipo: "Película", fichaTecnicaId: "valkyrie-2008", poster: "https://image.tmdb.org/t/p/w500/8eoRtXswC8IQDsqW7iJWO56NhAv" },
+    { titulo: "Knight and Day", categoria: "tom-cruise", subtipo: "2010", tipo: "Película", fichaTecnicaId: "knight-and-day-2010", poster: "https://image.tmdb.org/t/p/w500/phhp52CZZJiGYmiOTp9ZBDkGHB3" },
+    { titulo: "Mission: Impossible - Ghost Protocol", categoria: "tom-cruise", subtipo: "2010", tipo: "Película", fichaTecnicaId: "mission-impossible-ghost-protocol-2011", poster: "https://image.tmdb.org/t/p/w500/eRZTGx7GsiKqPch96k27LK005ZL" },
+    { titulo: "Jack Reacher", categoria: "tom-cruise", subtipo: "2010", tipo: "Película", fichaTecnicaId: "jack-reacher-2012", poster: "https://image.tmdb.org/t/p/w500/uQBbjrLVsUibWxNDGA4Czzo8lwz" },
+    { titulo: "Rock of Ages", categoria: "tom-cruise", subtipo: "2010", tipo: "Película", fichaTecnicaId: "rock-of-ages-2012", poster: "https://image.tmdb.org/t/p/w500/oVeE2QTUb14jPU2lYEGPE3s8T9j" },
+    { titulo: "Oblivion", categoria: "tom-cruise", subtipo: "2010", tipo: "Película", fichaTecnicaId: "oblivion-2013", poster: "https://image.tmdb.org/t/p/w500/eO3r38fwnhb58M1YgcjQBd3VNcp" },
+    { titulo: "Edge of Tomorrow", categoria: "tom-cruise", subtipo: "2010", tipo: "Película", fichaTecnicaId: "edge-of-tomorrow-2014", poster: "https://image.tmdb.org/t/p/w500/nBM9MMa2WCwvMG4IJ3eiGUdbPe6" },
+    { titulo: "Mission: Impossible - Rogue Nation", categoria: "tom-cruise", subtipo: "2010", tipo: "Película", fichaTecnicaId: "mission-impossible-rogue-nation-2015", poster: "https://image.tmdb.org/t/p/w500/mXwC63mlpijqllhoeGnKBGgPtBa" },
+    { titulo: "Jack Reacher: Never Go Back", categoria: "tom-cruise", subtipo: "2010", tipo: "Película", fichaTecnicaId: "jack-reacher-never-go-back-2016", poster: "https://image.tmdb.org/t/p/w500/cOg3UT2NYWHZxp41vpxAnVCOC4M" },
+    { titulo: "American Made", categoria: "tom-cruise", subtipo: "2010", tipo: "Película", fichaTecnicaId: "american-made-2017", poster: "https://image.tmdb.org/t/p/w500/23ILgoPSO5ShKcTZOuiTVfqFAUB" },
+    { titulo: "The Mummy", categoria: "tom-cruise", subtipo: "2010", tipo: "Película", fichaTecnicaId: "the-mummy-2017", poster: "https://image.tmdb.org/t/p/w500/zxkY8byBnCsXodEYpK8tmwEGXBI" },
+    { titulo: "Mission: Impossible - Fallout", categoria: "tom-cruise", subtipo: "2010", tipo: "Película", fichaTecnicaId: "mission-impossible-fallout-2018", poster: "https://image.tmdb.org/t/p/w500/AkJQpZp9WoNdj7pLYSj1L0RcMMN" },
+    { titulo: "Top Gun: Maverick", categoria: "tom-cruise", subtipo: "2020", tipo: "Película", fichaTecnicaId: "top-gun-maverick-2022", poster: "https://image.tmdb.org/t/p/w500/n0YuM4f5lvGAP6MAW2kBIzugXnc" },
+    { titulo: "Mission: Impossible - Dead Reckoning Part One", categoria: "tom-cruise", subtipo: "2020", tipo: "Película", fichaTecnicaId: "mission-impossible-dead-reckoning-part-one-2023", poster: "https://image.tmdb.org/t/p/w500/NNxYkU70HPurnNCSiCjYAmacwm" },
+    { titulo: "Mission: Impossible - The Final Reckoning", categoria: "tom-cruise", subtipo: "2020", tipo: "Película", fichaTecnicaId: "mission-impossible-the-final-reckoning-2025", poster: "https://image.tmdb.org/t/p/w500/iKPsC9EFUafRP9SrUznI61getVP" },
+    { titulo: "Digger", categoria: "tom-cruise", subtipo: "2020", tipo: "Película", fichaTecnicaId: "digger-2026", poster: "https://image.tmdb.org/t/p/w500/1ATXKrIPJyKNwnJ6lcG088Sa6zi" },
     { titulo: "Pennyworth", categoria: "emma-corrin", subtipo: "2010", tipo: "Serie", fichaTecnicaId: "pennyworth", poster: "https://image.tmdb.org/t/p/w500/sF14a0UUhdLmDMv5vQ3QudoM31w.jpg" },
     { titulo: "Misbehaviour", categoria: "emma-corrin", subtipo: "2020", tipo: "Película", fichaTecnicaId: "misbehaviour-2020", poster: "https://image.tmdb.org/t/p/w500/1whMBmSZgT6lQTuUooB9fAgOvR9.jpg" },
     { titulo: "The Crown", categoria: "emma-corrin", subtipo: "2020", tipo: "Serie", fichaTecnicaId: "the-crown-serie", poster: "https://image.tmdb.org/t/p/w500/7IbBxgYjpOp0i6BT1GRhrQ5EHBt.jpg" },
@@ -7430,6 +7476,16 @@ const colecciones = [
         peliculas: []
     },
     {
+        id: "tom-cruise",
+        titulo: "Tom Cruise",
+        categoria: "actores",
+        poster: "https://image.tmdb.org/t/p/w500/n0YuM4f5lvGAP6MAW2kBIzugXnc",
+        esContenedor: true,
+        etiqueta: "Actor",
+        progresoCategoria: "tom-cruise",
+        peliculas: []
+    },
+    {
         id: "emma-corrin",
         titulo: "Emma Corrin",
         categoria: "actores",
@@ -11498,6 +11554,7 @@ function abrirColeccion(colId) {
         'meryl-streep': '.btn-filtro-merylstreep[data-tipo="2020"]',
         'denzel-washington': '.btn-filtro-denzelwashington[data-tipo="2020"]',
         'al-pacino': '.btn-filtro-alpacino[data-tipo="2020"]',
+        'tom-cruise': '.btn-filtro-tomcruise[data-tipo="2020"]',
         'emma-corrin': '.btn-filtro-corrin[data-tipo="2020"]',
         'harrison-ford': '.btn-filtro-harrisonford[data-tipo="2020"]',
         'ewan-mcgregor': '.btn-filtro-mcgregor[data-tipo="2020"]',
@@ -11844,6 +11901,7 @@ function renderizarContenido() {
         "meryl-streep": "seccion-meryl-streep",
         "denzel-washington": "seccion-denzel-washington",
         "al-pacino": "seccion-al-pacino",
+        "tom-cruise": "seccion-tom-cruise",
         "emma-corrin": "seccion-emma-corrin",
         "harrison-ford": "seccion-harrison-ford",
         "ewan-mcgregor": "seccion-ewan-mcgregor",
@@ -13746,6 +13804,7 @@ var ORDEN_LANZAMIENTO_CARTILLAS = {
     "seccion-meryl-streep": {"The Devil Wears Prada 2": "2026-01-01", "Hoppers": "2026-01-01", "Don't Look Up": "2021-01-01", "Let Them All Talk": "2020-01-01", "The Prom": "2020-12-04", "Little Women": "2019-12-25", "The Laundromat": "2019-01-01", "Mary Poppins Returns": "2018-12-19", "Mamma Mia! Here We Go Again": "2018-01-01", "The Post": "2017-12-22", "Florence Foster Jenkins": "2016-01-01", "Suffragette": "2015-01-01", "Ricki and the Flash": "2015-01-01", "Into the Woods": "2014-12-25", "The Giver": "2014-01-01", "The Homesman": "2014-11-14", "August: Osage County": "2013-01-01", "Hope Springs": "2012-01-01", "The Iron Lady": "2011-01-01", "It's Complicated": "2009-12-25", "Fantastic Mr. Fox": "2009-11-13", "Julie & Julia": "2009-08-07", "Doubt": "2008-12-12", "Mamma Mia!": "2008-01-01", "Dark Matter": "2008-04-24", "Lions for Lambs": "2007-01-01", "Rendition": "2007-09-07", "Evening": "2007-06-09", "The Ant Bully": "2006-01-01", "The Devil Wears Prada": "2006-01-01", "A Prairie Home Companion": "2006-06-09", "Prime": "2005-09-21", "Lemony Snicket's A Series of Unfortunate Events": "2004-01-01", "The Manchurian Candidate": "2004-01-01", "The Hours": "2002-12-27", "Adaptation.": "2002-12-06", "A.I. Artificial Intelligence": "2001-01-01", "Music of the Heart": "1999-10-29", "One True Thing": "1998-09-18", "Dancing at Lughnasa": "1998-09-04", "First Do No Harm": "1997-02-16", "Marvin's Room": "1996-12-18", "Before and After": "1996-02-23", "The Bridges of Madison County": "1995-06-02", "The River Wild": "1994-09-30", "The House of the Spirits": "1993-01-01", "Death Becomes Her": "1992-07-30", "Defending Your Life": "1991-03-22", "Postcards from the Edge": "1990-09-14", "She-Devil": "1989-12-08", "Evil Angels": "1988-01-01", "Ironweed": "1987-12-18", "Heartburn": "1986-07-25", "Out of Africa": "1985-12-20", "Plenty": "1985-09-20", "Falling in Love": "1984-01-01", "Silkwood": "1983-12-14", "Sophie's Choice": "1982-12-08", "Still of the Night": "1982-11-19", "The French Lieutenant's Woman": "1981-01-01", "Kramer vs. Kramer": "1979-01-01", "The Seduction of Joe Tynan": "1979-08-17", "Manhattan": "1979-04-25", "The Deer Hunter": "1978-12-08", "Julia": "1977-10-02", "Holocaust": "1978-01-01", "Angels in America": "2003-01-01", "Big Little Lies": "2017-01-01", "Only Murders in the Building": "2021-01-01"},
     "seccion-denzel-washington": {"Highest 2 Lowest": "2025-01-01", "Gladiator II": "2024-01-01", "The Equalizer 3": "2023-09-01", "The Tragedy of Macbeth": "2021-01-01", "The Little Things": "2021-01-29", "The Equalizer 2": "2018-01-01", "Roman J. Israel, Esq.": "2017-01-01", "Fences": "2016-12-16", "The Magnificent Seven": "2016-01-01", "The Equalizer": "2014-01-01", "2 Guns": "2013-08-02", "Flight": "2012-01-01", "Safe House": "2012-01-01", "Unstoppable": "2010-11-12", "The Book of Eli": "2010-01-01", "The Taking of Pelham 1 2 3": "2009-01-01", "The Great Debaters": "2007-12-27", "American Gangster": "2007-01-01", "Déjà Vu": "2006-01-01", "Inside Man": "2006-01-01", "Man on Fire": "2004-01-01", "Out of Time": "2003-01-01", "Antwone Fisher": "2002-01-01", "John Q": "2002-01-01", "Training Day": "2001-10-05", "Remember the Titans": "2000-01-01", "The Bone Collector": "1999-01-01", "The Hurricane": "1999-12-29", "The Siege": "1998-01-01", "He Got Game": "1998-05-01", "Fallen": "1998-01-01", "The Preacher's Wife": "1996-12-13", "Courage Under Fire": "1996-07-04", "Devil in a Blue Dress": "1995-01-01", "Virtuosity": "1995-01-01", "Crimson Tide": "1995-01-01", "The Pelican Brief": "1993-01-01", "Much Ado About Nothing": "1993-05-07", "Malcolm X": "1992-01-01", "Ricochet": "1991-10-04", "Mississippi Masala": "1991-01-01", "Mo' Better Blues": "1990-08-03", "Heart Condition": "1990-02-02", "Glory": "1989-01-01", "The Mighty Quinn": "1989-02-17", "The George McKenna Story": "1986-11-11", "For Queen & Country": "1988-01-01", "Cry Freedom": "1987-01-01", "Power": "1986-01-31", "A Soldier's Story": "1984-09-14", "Carbon Copy": "1981-09-25", "The Manchurian Candidate": "2004-01-01", "Philadelphia": "1993-12-22", "St. Elsewhere": "1982-01-01"},
     "seccion-al-pacino": {"The Godfather": "1972-01-01", "The Godfather Part II": "1974-12-20", "The Godfather Part III": "1990-01-01", "Scarface": "1983-01-01", "Dog Day Afternoon": "1975-01-01", "Serpico": "1973-01-01", "Scarecrow": "1973-04-11", "The Panic in Needle Park": "1971-07-13", "Me, Natalie": "1969-07-13", "...And Justice for All": "1979-10-19", "Bobby Deerfield": "1977-09-29", "Cruising": "1980-01-01", "Author! Author!": "1982-06-18", "Revolution": "1985-12-25", "Sea of Love": "1989-09-15", "Dick Tracy": "1990-06-15", "Frankie and Johnny": "1991-10-11", "Glengarry Glen Ross": "1992-01-01", "Scent of a Woman": "1992-01-01", "Carlito's Way": "1993-01-01", "Heat": "1995-01-01", "Two Bits": "1995-10-22", "City Hall": "1996-02-16", "Donnie Brasco": "1997-01-01", "The Devil's Advocate": "1997-01-01", "The Insider": "1999-11-05", "Any Given Sunday": "1999-01-01", "Chinese Coffee": "2000-09-02", "Insomnia": "2002-01-01", "S1m0ne": "2002-08-23", "People I Know": "2002-11-21", "The Recruit": "2003-01-31", "Gigli": "2003-08-01", "The Merchant of Venice": "2004-12-29", "Two for the Money": "2005-10-07", "88 Minutes": "2007-12-24", "Ocean's Thirteen": "2007-06-07", "Righteous Kill": "2008-09-12", "You Don't Know Jack": "2010-04-14", "The Son of No One": "2011-01-30", "Jack and Jill": "2011-11-11", "Stand Up Guys": "2012-01-01", "Phil Spector": "2013-03-24", "Salomé": "2013-08-10", "The Humbling": "2014-01-01", "Danny Collins": "2015-01-01", "Manglehorn": "2015-06-19", "Misconduct": "2016-02-05", "Hangman": "2017-12-22", "The Pirates of Somalia": "2017-12-08", "Paterno": "2018-04-07", "Once Upon a Time in... Hollywood": "2019-01-01", "The Irishman": "2019-01-01", "Hunters": "2020-01-01", "Angels in America": "2003-01-01", "House of Gucci": "2021-11-24", "American Traitor: The Trial of Axis Sally": "2021-05-28", "Knox Goes Away": "2024-03-15", "Modi, Three Days on the Wing of Madness": "2024-01-01", "The Ritual": "2025-01-01", "Dead Man's Wire": "2026-01-01", "In the Hand of Dante": "2026-06-12"},
+    "seccion-tom-cruise": {"Mission: Impossible - The Final Reckoning": "2025-01-01", "Mission: Impossible - Dead Reckoning Part One": "2023-01-01", "Top Gun: Maverick": "2022-01-01", "Digger": "2026-01-01", "Mission: Impossible - Fallout": "2018-01-01", "American Made": "2017-01-01", "The Mummy": "2017-01-01", "Jack Reacher: Never Go Back": "2016-10-21", "Mission: Impossible - Rogue Nation": "2015-01-01", "Edge of Tomorrow": "2014-01-01", "Oblivion": "2013-01-01", "Jack Reacher": "2012-01-01", "Rock of Ages": "2012-01-01", "Mission: Impossible - Ghost Protocol": "2011-01-01", "Knight and Day": "2010-06-23", "Valkyrie": "2008-12-25", "Tropic Thunder": "2008-08-13", "Lions for Lambs": "2007-01-01", "Mission: Impossible III": "2006-01-01", "War of the Worlds": "2005-01-01", "Collateral": "2004-01-01", "The Last Samurai": "2003-01-01", "Minority Report": "2002-01-01", "Vanilla Sky": "2001-12-14", "Mission: Impossible II": "2000-01-01", "Magnolia": "1999-12-17", "Eyes Wide Shut": "1999-01-01", "Jerry Maguire": "1996-01-01", "Mission: Impossible": "1996-01-01", "Interview with the Vampire": "1994-01-01", "The Firm": "1993-01-01", "A Few Good Men": "1992-12-11", "Far and Away": "1992-05-22", "Days of Thunder": "1990-01-01", "Born on the Fourth of July": "1989-01-01", "Rain Man": "1988-12-12", "Cocktail": "1988-07-29", "The Color of Money": "1986-01-01", "Top Gun": "1986-01-01", "Legend": "1985-01-01", "All the Right Moves": "1983-10-21", "Risky Business": "1983-08-05", "Losin' It": "1983-01-01", "The Outsiders": "1983-03-25", "Taps": "1981-12-20", "Endless Love": "1981-07-17"},
     'seccion-isabela-merced': {
         'Spirit Untamed': '2021-06-04', 'Sweet Girl': '2021-08-20', 'Maya and the Three': '2021-10-22',
         'Spirit & Friends': '2022-02-12', 'Father of the Bride': '2022-06-16', 'Rosaline': '2022-10-14',
@@ -14882,6 +14941,13 @@ if(btnVolverDenzelWashington) {
 const btnVolverAlPacino = document.getElementById('btn-volver-al-pacino');
 if(btnVolverAlPacino) {
     btnVolverAlPacino.addEventListener('click', () => {
+        cambiarSeccion(document.getElementById('seccion-actores'));
+    });
+}
+
+const btnVolverTomCruise = document.getElementById('btn-volver-tom-cruise');
+if(btnVolverTomCruise) {
+    btnVolverTomCruise.addEventListener('click', () => {
         cambiarSeccion(document.getElementById('seccion-actores'));
     });
 }
@@ -19619,6 +19685,18 @@ if (btnVolverFichaHawkeyeSerie) {
     }
 });
 
+["mission-impossible-the-final-reckoning-2025", "mission-impossible-dead-reckoning-part-one-2023", "top-gun-maverick-2022", "digger-2026", "american-made-2017", "the-mummy-2017", "jack-reacher-never-go-back-2016", "edge-of-tomorrow-2014", "oblivion-2013", "jack-reacher-2012", "rock-of-ages-2012", "mission-impossible-ghost-protocol-2011", "knight-and-day-2010", "valkyrie-2008", "tropic-thunder-2008", "mission-impossible-iii-2006", "war-of-the-worlds-2005", "collateral-2004", "the-last-samurai-2003", "vanilla-sky-2001", "mission-impossible-ii-2000", "magnolia-1999", "eyes-wide-shut-1999", "jerry-maguire-1996", "mission-impossible-1996", "interview-with-the-vampire-1994", "the-firm-1993", "a-few-good-men-1992", "far-and-away-1992", "days-of-thunder-1990", "born-on-the-fourth-of-july-1989", "rain-man-1988", "cocktail-1988", "the-color-of-money-1986", "top-gun-1986", "legend-1985", "all-the-right-moves-1983", "risky-business-1983", "losin-it-1983", "the-outsiders-1983", "taps-1981", "endless-love-1981"].forEach(id => {
+    const btn = document.getElementById('btn-volver-ficha-' + id);
+    if (btn) {
+        btn.addEventListener('click', () => {
+            const seccionFicha = document.getElementById('seccion-ficha-' + id);
+            const idOrigen = seccionFicha ? seccionFicha.dataset.origen : '';
+            const seccionOrigen = idOrigen ? document.getElementById(idOrigen) : null;
+            cambiarSeccion(seccionOrigen || document.getElementById('seccion-tom-cruise'));
+        });
+    }
+});
+
 ["parks-and-recreation-serie", "moneyball-2011", "passengers-2016"].forEach(id => {
     const btn = document.getElementById('btn-volver-ficha-' + id);
     if (btn) {
@@ -20017,6 +20095,48 @@ const btnVolverFichaLegoJurassicWorld = document.getElementById('btn-volver-fich
 // nueva, mientras el juego ya esté agregado a alguna colección.
 // ==========================================
 const FICHAS_TECNICAS_TITULOS = {
+    "mission-impossible-the-final-reckoning-2025": "Mission: Impossible - The Final Reckoning",
+    "mission-impossible-dead-reckoning-part-one-2023": "Mission: Impossible - Dead Reckoning Part One",
+    "top-gun-maverick-2022": "Top Gun: Maverick",
+    "digger-2026": "Digger",
+    "american-made-2017": "American Made",
+    "the-mummy-2017": "The Mummy",
+    "jack-reacher-never-go-back-2016": "Jack Reacher: Never Go Back",
+    "edge-of-tomorrow-2014": "Edge of Tomorrow",
+    "oblivion-2013": "Oblivion",
+    "jack-reacher-2012": "Jack Reacher",
+    "rock-of-ages-2012": "Rock of Ages",
+    "mission-impossible-ghost-protocol-2011": "Mission: Impossible - Ghost Protocol",
+    "knight-and-day-2010": "Knight and Day",
+    "valkyrie-2008": "Valkyrie",
+    "tropic-thunder-2008": "Tropic Thunder",
+    "mission-impossible-iii-2006": "Mission: Impossible III",
+    "war-of-the-worlds-2005": "War of the Worlds",
+    "collateral-2004": "Collateral",
+    "the-last-samurai-2003": "The Last Samurai",
+    "vanilla-sky-2001": "Vanilla Sky",
+    "mission-impossible-ii-2000": "Mission: Impossible II",
+    "magnolia-1999": "Magnolia",
+    "eyes-wide-shut-1999": "Eyes Wide Shut",
+    "jerry-maguire-1996": "Jerry Maguire",
+    "mission-impossible-1996": "Mission: Impossible",
+    "interview-with-the-vampire-1994": "Interview with the Vampire",
+    "the-firm-1993": "The Firm",
+    "a-few-good-men-1992": "A Few Good Men",
+    "far-and-away-1992": "Far and Away",
+    "days-of-thunder-1990": "Days of Thunder",
+    "born-on-the-fourth-of-july-1989": "Born on the Fourth of July",
+    "rain-man-1988": "Rain Man",
+    "cocktail-1988": "Cocktail",
+    "the-color-of-money-1986": "The Color of Money",
+    "top-gun-1986": "Top Gun",
+    "legend-1985": "Legend",
+    "all-the-right-moves-1983": "All the Right Moves",
+    "risky-business-1983": "Risky Business",
+    "losin-it-1983": "Losin' It",
+    "the-outsiders-1983": "The Outsiders",
+    "taps-1981": "Taps",
+    "endless-love-1981": "Endless Love",
     "the-godfather-1972": "The Godfather",
     "the-godfather-part-iii-1990": "The Godfather Part III",
     "scarface-1983": "Scarface",
@@ -22028,6 +22148,389 @@ function inyectarReparto(seccionFichaId, elenco, director) {
 }
 
 const REPARTO_PELICULAS = {
+    "mission-impossible-the-final-reckoning-2025": {
+        director: "Christopher McQuarrie",
+        elenco: [
+            { actor: "Tom Cruise", personaje: "Ethan Hunt" },
+            { actor: "Hayley Atwell", personaje: "Grace" },
+            { actor: "Ving Rhames", personaje: "Luther Stickell" },
+            { actor: "Simon Pegg", personaje: "Benji Dunn" },
+            { actor: "Esai Morales", personaje: "Gabriel" }
+        ]
+    },
+    "mission-impossible-dead-reckoning-part-one-2023": {
+        director: "Christopher McQuarrie",
+        elenco: [
+            { actor: "Tom Cruise", personaje: "Ethan Hunt" },
+            { actor: "Hayley Atwell", personaje: "Grace" },
+            { actor: "Ving Rhames", personaje: "Luther Stickell" },
+            { actor: "Rebecca Ferguson", personaje: "Ilsa Faust" },
+            { actor: "Vanessa Kirby", personaje: "La Viuda Blanca" }
+        ]
+    },
+    "top-gun-maverick-2022": {
+        director: "Joseph Kosinski",
+        elenco: [
+            { actor: "Tom Cruise", personaje: "Capitán Pete 'Maverick' Mitchell" },
+            { actor: "Miles Teller", personaje: "Tte. Bradley 'Rooster' Bradshaw" },
+            { actor: "Jennifer Connelly", personaje: "Penny Benjamin" },
+            { actor: "Jon Hamm", personaje: "Almirante Beau 'Cyclone' Simpson" }
+        ]
+    },
+    "digger-2026": {
+        director: "Alejandro G. Iñárritu",
+        elenco: [
+            { actor: "Tom Cruise", personaje: "Rockwell" },
+            { actor: "Riz Ahmed", personaje: "Ganesh" },
+            { actor: "John Goodman", personaje: "Presidente Compson" },
+            { actor: "Sandra Hüller", personaje: "Emma" }
+        ]
+    },
+    "american-made-2017": {
+        director: "Doug Liman",
+        elenco: [
+            { actor: "Tom Cruise", personaje: "Barry Seal" },
+            { actor: "Domhnall Gleeson", personaje: "Monty 'Schafer'" },
+            { actor: "Sarah Wright", personaje: "Lucy Seal" },
+            { actor: "Jesse Plemons", personaje: "Sheriff Downing" }
+        ]
+    },
+    "the-mummy-2017": {
+        director: "Alex Kurtzman",
+        elenco: [
+            { actor: "Tom Cruise", personaje: "Nick Morton" },
+            { actor: "Annabelle Wallis", personaje: "Jennifer Halsey" },
+            { actor: "Sofia Boutella", personaje: "Ahmanet" },
+            { actor: "Jake Johnson", personaje: "Chris Vail" }
+        ]
+    },
+    "jack-reacher-never-go-back-2016": {
+        director: "Edward Zwick",
+        elenco: [
+            { actor: "Tom Cruise", personaje: "Jack Reacher" },
+            { actor: "Cobie Smulders", personaje: "Turner" },
+            { actor: "Aldis Hodge", personaje: "Espin" },
+            { actor: "Danika Yarosh", personaje: "Samantha" }
+        ]
+    },
+    "edge-of-tomorrow-2014": {
+        director: "Doug Liman",
+        elenco: [
+            { actor: "Tom Cruise", personaje: "Cage" },
+            { actor: "Emily Blunt", personaje: "Rita" },
+            { actor: "Brendan Gleeson", personaje: "General Brigham" },
+            { actor: "Bill Paxton", personaje: "Sargento Mayor Farell" }
+        ]
+    },
+    "oblivion-2013": {
+        director: "Joseph Kosinski",
+        elenco: [
+            { actor: "Tom Cruise", personaje: "Jack" },
+            { actor: "Morgan Freeman", personaje: "Beech" },
+            { actor: "Olga Kurylenko", personaje: "Julia" },
+            { actor: "Andrea Riseborough", personaje: "Victoria" }
+        ]
+    },
+    "jack-reacher-2012": {
+        director: "Christopher McQuarrie",
+        elenco: [
+            { actor: "Tom Cruise", personaje: "Jack Reacher" },
+            { actor: "Rosamund Pike", personaje: "Helen Rodin" },
+            { actor: "Richard Jenkins", personaje: "Fiscal Alex Rodin" },
+            { actor: "David Oyelowo", personaje: "Det. Emerson" }
+        ]
+    },
+    "rock-of-ages-2012": {
+        director: "Adam Shankman",
+        elenco: [
+            { actor: "Julianne Hough", personaje: "Sherrie Christian" },
+            { actor: "Diego Boneta", personaje: "Drew Boley" },
+            { actor: "Alec Baldwin", personaje: "Dennis Dupree" },
+            { actor: "Tom Cruise", personaje: "Stacee Jaxx" }
+        ]
+    },
+    "mission-impossible-ghost-protocol-2011": {
+        director: "Brad Bird",
+        elenco: [
+            { actor: "Tom Cruise", personaje: "Ethan Hunt" },
+            { actor: "Paula Patton", personaje: "Jane" },
+            { actor: "Simon Pegg", personaje: "Benji" },
+            { actor: "Jeremy Renner", personaje: "Brandt" }
+        ]
+    },
+    "knight-and-day-2010": {
+        director: "James Mangold",
+        elenco: [
+            { actor: "Tom Cruise", personaje: "Roy Miller" },
+            { actor: "Cameron Diaz", personaje: "June Havens" },
+            { actor: "Peter Sarsgaard", personaje: "Fitzgerald" },
+            { actor: "Viola Davis", personaje: "Directora de la CIA Isabel George" }
+        ]
+    },
+    "valkyrie-2008": {
+        director: "Bryan Singer",
+        elenco: [
+            { actor: "Tom Cruise", personaje: "Claus Schenk Graf von Stauffenberg" },
+            { actor: "Kenneth Branagh", personaje: "Henning von Tresckow" },
+            { actor: "Bill Nighy", personaje: "Friedrich Olbricht" },
+            { actor: "Terence Stamp", personaje: "Ludwig Beck" }
+        ]
+    },
+    "tropic-thunder-2008": {
+        director: "Ben Stiller",
+        elenco: [
+            { actor: "Ben Stiller", personaje: "Tugg Speedman" },
+            { actor: "Robert Downey Jr.", personaje: "Kirk Lazarus" },
+            { actor: "Jack Black", personaje: "Jeff Portnoy" },
+            { actor: "Tom Cruise", personaje: "Les Grossman" }
+        ]
+    },
+    "mission-impossible-iii-2006": {
+        director: "J.J. Abrams",
+        elenco: [
+            { actor: "Tom Cruise", personaje: "Ethan Hunt" },
+            { actor: "Philip Seymour Hoffman", personaje: "Owen Davian" },
+            { actor: "Ving Rhames", personaje: "Luther" },
+            { actor: "Michelle Monaghan", personaje: "Julia" }
+        ]
+    },
+    "war-of-the-worlds-2005": {
+        director: "Steven Spielberg",
+        elenco: [
+            { actor: "Tom Cruise", personaje: "Ray" },
+            { actor: "Dakota Fanning", personaje: "Rachel" },
+            { actor: "Miranda Otto", personaje: "Mary Ann" },
+            { actor: "Justin Chatwin", personaje: "Robbie" }
+        ]
+    },
+    "collateral-2004": {
+        director: "Michael Mann",
+        elenco: [
+            { actor: "Tom Cruise", personaje: "Vincent" },
+            { actor: "Jamie Foxx", personaje: "Max Durocher" },
+            { actor: "Jada Pinkett Smith", personaje: "Annie Farrell" },
+            { actor: "Mark Ruffalo", personaje: "Det. Ray Fanning" }
+        ]
+    },
+    "the-last-samurai-2003": {
+        director: "Edward Zwick",
+        elenco: [
+            { actor: "Tom Cruise", personaje: "Nathan Algren" },
+            { actor: "Ken Watanabe", personaje: "Moritsugu Katsumoto" },
+            { actor: "Timothy Spall", personaje: "Simon Graham" },
+            { actor: "Tony Goldwyn", personaje: "Cnel. Benjamin Bagley" }
+        ]
+    },
+    "vanilla-sky-2001": {
+        director: "Cameron Crowe",
+        elenco: [
+            { actor: "Tom Cruise", personaje: "David Aames" },
+            { actor: "Penélope Cruz", personaje: "Sofia Serrano" },
+            { actor: "Cameron Diaz", personaje: "Julie Gianni" },
+            { actor: "Kurt Russell", personaje: "Curtis McCabe" }
+        ]
+    },
+    "mission-impossible-ii-2000": {
+        director: "John Woo",
+        elenco: [
+            { actor: "Tom Cruise", personaje: "Ethan Hunt" },
+            { actor: "Dougray Scott", personaje: "Sean Ambrose" },
+            { actor: "Thandiwe Newton", personaje: "Nyah Hall" },
+            { actor: "Ving Rhames", personaje: "Luther Stickell" }
+        ]
+    },
+    "magnolia-1999": {
+        director: "Paul Thomas Anderson",
+        elenco: [
+            { actor: "Tom Cruise", personaje: "Frank T.J. Mackey" },
+            { actor: "Philip Baker Hall", personaje: "Jimmy Gator" },
+            { actor: "Philip Seymour Hoffman", personaje: "Phil Parma" },
+            { actor: "Julianne Moore", personaje: "Linda Partridge" },
+            { actor: "William H. Macy", personaje: "Donnie Smith" }
+        ]
+    },
+    "eyes-wide-shut-1999": {
+        director: "Stanley Kubrick",
+        elenco: [
+            { actor: "Tom Cruise", personaje: "Dr. William Harford" },
+            { actor: "Nicole Kidman", personaje: "Alice Harford" },
+            { actor: "Sydney Pollack", personaje: "Victor Ziegler" },
+            { actor: "Marie Richardson", personaje: "Marion" }
+        ]
+    },
+    "jerry-maguire-1996": {
+        director: "Cameron Crowe",
+        elenco: [
+            { actor: "Tom Cruise", personaje: "Jerry Maguire" },
+            { actor: "Renée Zellweger", personaje: "Dorothy Boyd" },
+            { actor: "Cuba Gooding Jr.", personaje: "Rod Tidwell" },
+            { actor: "Kelly Preston", personaje: "Avery Bishop" }
+        ]
+    },
+    "mission-impossible-1996": {
+        director: "Brian De Palma",
+        elenco: [
+            { actor: "Tom Cruise", personaje: "Ethan Hunt" },
+            { actor: "Jon Voight", personaje: "Jim Phelps" },
+            { actor: "Emmanuelle Béart", personaje: "Claire" },
+            { actor: "Jean Reno", personaje: "Krieger" }
+        ]
+    },
+    "interview-with-the-vampire-1994": {
+        director: "Neil Jordan",
+        elenco: [
+            { actor: "Tom Cruise", personaje: "Lestat" },
+            { actor: "Brad Pitt", personaje: "Louis" },
+            { actor: "Antonio Banderas", personaje: "Armand" },
+            { actor: "Christian Slater", personaje: "Malloy" }
+        ]
+    },
+    "the-firm-1993": {
+        director: "Sydney Pollack",
+        elenco: [
+            { actor: "Tom Cruise", personaje: "Mitch McDeere" },
+            { actor: "Jeanne Tripplehorn", personaje: "Abby McDeere" },
+            { actor: "Gene Hackman", personaje: "Avery Tolar" },
+            { actor: "Hal Holbrook", personaje: "Oliver Lambert" }
+        ]
+    },
+    "a-few-good-men-1992": {
+        director: "Rob Reiner",
+        elenco: [
+            { actor: "Tom Cruise", personaje: "Tte. Daniel Kaffee" },
+            { actor: "Jack Nicholson", personaje: "Cnel. Nathan R. Jessep" },
+            { actor: "Demi Moore", personaje: "Tte. Cdr. JoAnne Galloway" },
+            { actor: "Kevin Bacon", personaje: "Capitán Jack Ross" }
+        ]
+    },
+    "far-and-away-1992": {
+        director: "Ron Howard",
+        elenco: [
+            { actor: "Tom Cruise", personaje: "Joseph Donnelly" },
+            { actor: "Nicole Kidman", personaje: "Shannon Christie" },
+            { actor: "Thomas Gibson", personaje: "Stephen Chase" },
+            { actor: "Robert Prosky", personaje: "Daniel Christie" }
+        ]
+    },
+    "days-of-thunder-1990": {
+        director: "Tony Scott",
+        elenco: [
+            { actor: "Tom Cruise", personaje: "Cole Trickle" },
+            { actor: "Robert Duvall", personaje: "Harry Hogge" },
+            { actor: "Nicole Kidman", personaje: "Dra. Claire Lewicki" },
+            { actor: "Randy Quaid", personaje: "Tim Dalander" }
+        ]
+    },
+    "born-on-the-fourth-of-july-1989": {
+        director: "Oliver Stone",
+        elenco: [
+            { actor: "Tom Cruise", personaje: "Ron Kovic" },
+            { actor: "Raymond J. Barry", personaje: "Sr. Kovic" },
+            { actor: "Caroline Kava", personaje: "Sra. Kovic" },
+            { actor: "Willem Dafoe", personaje: "Charlie" }
+        ]
+    },
+    "rain-man-1988": {
+        director: "Barry Levinson",
+        elenco: [
+            { actor: "Dustin Hoffman", personaje: "Raymond Babbitt" },
+            { actor: "Tom Cruise", personaje: "Charlie Babbitt" },
+            { actor: "Valeria Golino", personaje: "Susanna" },
+            { actor: "Gerald R. Molen", personaje: "Dr. Bruner" }
+        ]
+    },
+    "cocktail-1988": {
+        director: "Roger Donaldson",
+        elenco: [
+            { actor: "Tom Cruise", personaje: "Brian Flanagan" },
+            { actor: "Bryan Brown", personaje: "Douglas \"Doug\" Coughlin" },
+            { actor: "Elisabeth Shue", personaje: "Jordan Mooney" },
+            { actor: "Lisa Banes", personaje: "Bonnie" }
+        ]
+    },
+    "the-color-of-money-1986": {
+        director: "Martin Scorsese",
+        elenco: [
+            { actor: "Paul Newman", personaje: "Eddie Felson" },
+            { actor: "Tom Cruise", personaje: "Vincent Lauria" },
+            { actor: "Mary Elizabeth Mastrantonio", personaje: "Carmen" },
+            { actor: "Helen Shaver", personaje: "Janelle" }
+        ]
+    },
+    "top-gun-1986": {
+        director: "Tony Scott",
+        elenco: [
+            { actor: "Tom Cruise", personaje: "Maverick" },
+            { actor: "Kelly McGillis", personaje: "Charlie" },
+            { actor: "Val Kilmer", personaje: "Ice" },
+            { actor: "Anthony Edwards", personaje: "Goose" },
+            { actor: "Tom Skerritt", personaje: "Viper" }
+        ]
+    },
+    "legend-1985": {
+        director: "Ridley Scott",
+        elenco: [
+            { actor: "Tom Cruise", personaje: "Jack" },
+            { actor: "Mia Sara", personaje: "Princesa Lili" },
+            { actor: "Tim Curry", personaje: "Señor de la Oscuridad" },
+            { actor: "David Bennent", personaje: "Honeythorn Gump" }
+        ]
+    },
+    "all-the-right-moves-1983": {
+        director: "Michael Chapman",
+        elenco: [
+            { actor: "Tom Cruise", personaje: "Stefen Djordjevic" },
+            { actor: "Craig T. Nelson", personaje: "Nickerson" },
+            { actor: "Lea Thompson", personaje: "Lisa" },
+            { actor: "Charles Cioffi", personaje: "Pop Djordjevic" }
+        ]
+    },
+    "risky-business-1983": {
+        director: "Paul Brickman",
+        elenco: [
+            { actor: "Tom Cruise", personaje: "Joel" },
+            { actor: "Rebecca De Mornay", personaje: "Lana" },
+            { actor: "Joe Pantoliano", personaje: "Guido" },
+            { actor: "Bronson Pinchot", personaje: "Barry" }
+        ]
+    },
+    "losin-it-1983": {
+        director: "Curtis Hanson",
+        elenco: [
+            { actor: "Tom Cruise", personaje: "Woody" },
+            { actor: "Jackie Earle Haley", personaje: "Dave" },
+            { actor: "John Stockwell", personaje: "Spider" },
+            { actor: "Shelley Long", personaje: "Kathy" }
+        ]
+    },
+    "the-outsiders-1983": {
+        director: "Francis Ford Coppola",
+        elenco: [
+            { actor: "C. Thomas Howell", personaje: "Ponyboy Curtis" },
+            { actor: "Matt Dillon", personaje: "Dallas Winston" },
+            { actor: "Ralph Macchio", personaje: "Johnny Cade" },
+            { actor: "Tom Cruise", personaje: "Steve Randle" },
+            { actor: "Rob Lowe", personaje: "Sodapop Curtis" }
+        ]
+    },
+    "taps-1981": {
+        director: "Harold Becker",
+        elenco: [
+            { actor: "George C. Scott", personaje: "General Harlan Bache" },
+            { actor: "Timothy Hutton", personaje: "Cadete Mayor Brian Moreland" },
+            { actor: "Sean Penn", personaje: "Cadete Capitán Alex Dwyer" },
+            { actor: "Tom Cruise", personaje: "Cadete Capitán David Shawn" }
+        ]
+    },
+    "endless-love-1981": {
+        director: "Franco Zeffirelli",
+        elenco: [
+            { actor: "Brooke Shields", personaje: "Jade" },
+            { actor: "Martin Hewitt", personaje: "David" },
+            { actor: "Shirley Knight", personaje: "Ann" },
+            { actor: "Tom Cruise", personaje: "Billy" }
+        ]
+    },
     "the-godfather-1972": {
         director: "Francis Ford Coppola",
         elenco: [
@@ -44333,6 +44836,16 @@ botonesFiltroAlPacino.forEach(boton => {
     });
 });
 inicializarFiltroTipoActor('seccion-al-pacino', 'btn-filtro-alpacino');
+
+const botonesFiltroTomCruise = document.querySelectorAll('.btn-filtro-tomcruise');
+botonesFiltroTomCruise.forEach(boton => {
+    boton.addEventListener('click', function() {
+        botonesFiltroTomCruise.forEach(b => b.classList.remove('activo'));
+        this.classList.add('activo');
+        aplicarFiltroTipoYDecadaActor('seccion-tom-cruise', 'btn-filtro-tomcruise');
+    });
+});
+inicializarFiltroTipoActor('seccion-tom-cruise', 'btn-filtro-tomcruise');
 
 const botonesFiltroZendaya = document.querySelectorAll('.btn-filtro-zendaya');
 botonesFiltroZendaya.forEach(boton => {
