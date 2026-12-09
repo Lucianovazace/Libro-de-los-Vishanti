@@ -2664,6 +2664,60 @@ const listaMedia = [
     { titulo: "Only Murders in the Building", categoria: "meryl-streep", subtipo: "2020", tipo: "Serie", fichaTecnicaId: "only-murders-in-the-building-2021-serie", poster: "https://image.tmdb.org/t/p/w500/tvdmO28R440JQVdThrNPrOl5vBm" },
     { titulo: "The Devil Wears Prada 2", categoria: "meryl-streep", subtipo: "2020", tipo: "Película", fichaTecnicaId: "the-devil-wears-prada-2-2026", poster: "https://image.tmdb.org/t/p/w500/fCAURTUx3YfsJ8k9I0UamjSILiR" },
     { titulo: "Hoppers", categoria: "meryl-streep", subtipo: "2020", tipo: "Película", fichaTecnicaId: "hoppers-2026", poster: "https://image.tmdb.org/t/p/w500/xjtWQ2CL1mpmMNwuU5HeS4Iuwuu" },
+    { titulo: "Carbon Copy", categoria: "denzel-washington", subtipo: "1980", tipo: "Película", fichaTecnicaId: "carbon-copy-1981", poster: "https://image.tmdb.org/t/p/w500/gFmDrQ3yHENKHhfk3LH1wClhN14" },
+    { titulo: "St. Elsewhere", categoria: "denzel-washington", subtipo: "1980", tipo: "Serie", fichaTecnicaId: "st-elsewhere-1982-serie", poster: "https://image.tmdb.org/t/p/w500/mEfcA56iisaOfnK8FsY1sSE2wLu" },
+    { titulo: "A Soldier's Story", categoria: "denzel-washington", subtipo: "1980", tipo: "Película", fichaTecnicaId: "a-soldiers-story-1984", poster: "https://image.tmdb.org/t/p/w500/vSLrddsvH8bJzryOS5BD9qtTtFa" },
+    { titulo: "Power", categoria: "denzel-washington", subtipo: "1980", tipo: "Película", fichaTecnicaId: "power-1986", poster: "https://image.tmdb.org/t/p/w500/6sj8HFCODqHah4DTCWs8uPp4IyL" },
+    { titulo: "The George McKenna Story", categoria: "denzel-washington", subtipo: "1980", tipo: "Película", fichaTecnicaId: "the-george-mckenna-story-1986", poster: "https://image.tmdb.org/t/p/w500/3giHNZZ347b7vsCEEzddJPAWS5O" },
+    { titulo: "Cry Freedom", categoria: "denzel-washington", subtipo: "1980", tipo: "Película", fichaTecnicaId: "cry-freedom-1987", poster: "https://image.tmdb.org/t/p/w500/zEONV1NAzzoQGFFgSIEs7vJzDrN" },
+    { titulo: "For Queen & Country", categoria: "denzel-washington", subtipo: "1980", tipo: "Película", fichaTecnicaId: "for-queen-country-1988", poster: "https://image.tmdb.org/t/p/w500/rwiOZ5gT6dbRQVgpvrAmYvRoDFs" },
+    { titulo: "Glory", categoria: "denzel-washington", subtipo: "1980", tipo: "Película", fichaTecnicaId: "glory-1989", poster: "https://image.tmdb.org/t/p/w500/pGDzBjZvzmSCIEduQBfESLMiwtp" },
+    { titulo: "The Mighty Quinn", categoria: "denzel-washington", subtipo: "1980", tipo: "Película", fichaTecnicaId: "the-mighty-quinn-1989", poster: "https://image.tmdb.org/t/p/w500/4slxiAx6kBl7h80df2xOobWRUTZ" },
+    { titulo: "Heart Condition", categoria: "denzel-washington", subtipo: "1990", tipo: "Película", fichaTecnicaId: "heart-condition-1990", poster: "https://image.tmdb.org/t/p/w500/2ApuvU24UEBlWeBiQGRyyOYFeqe" },
+    { titulo: "Mo' Better Blues", categoria: "denzel-washington", subtipo: "1990", tipo: "Película", fichaTecnicaId: "mo-better-blues-1990", poster: "https://image.tmdb.org/t/p/w500/sEa6m5RjfrqfTzY1eHkC85shiUF" },
+    { titulo: "Mississippi Masala", categoria: "denzel-washington", subtipo: "1990", tipo: "Película", fichaTecnicaId: "mississippi-masala-1991", poster: "https://image.tmdb.org/t/p/w500/b2Gks4Stt98FRI5isaL6Wu1luhh" },
+    { titulo: "Ricochet", categoria: "denzel-washington", subtipo: "1990", tipo: "Película", fichaTecnicaId: "ricochet-1991", poster: "https://image.tmdb.org/t/p/w500/5isHYEcUY0nE90uMhkGrs1nnal" },
+    { titulo: "Malcolm X", categoria: "denzel-washington", subtipo: "1990", tipo: "Película", fichaTecnicaId: "malcolm-x-1992", poster: "https://image.tmdb.org/t/p/w500/o2s9ow0uRRm1BcF3teznk5twd90" },
+    { titulo: "The Pelican Brief", categoria: "denzel-washington", subtipo: "1990", tipo: "Película", fichaTecnicaId: "the-pelican-brief-1993", poster: "https://image.tmdb.org/t/p/w500/7B1HS0SqfJR1jbeHS6V0ZWdzLXP" },
+    { titulo: "Much Ado About Nothing", categoria: "denzel-washington", subtipo: "1990", tipo: "Película", fichaTecnicaId: "much-ado-about-nothing-1993", poster: "https://image.tmdb.org/t/p/w500/tvltGP6vYOkHdURag0jPSjhPUAV" },
+    { titulo: "Philadelphia", categoria: "denzel-washington", subtipo: "1990", tipo: "Película", fichaTecnicaId: "philadelphia-1993", poster: "https://image.tmdb.org/t/p/w500/tFe5Yoo5zT495okA49bq1vPPkiV" },
+    { titulo: "Devil in a Blue Dress", categoria: "denzel-washington", subtipo: "1990", tipo: "Película", fichaTecnicaId: "devil-in-a-blue-dress-1995", poster: "https://image.tmdb.org/t/p/w500/yZ9vNEKOkd0GWWozsopW3SqflYQ" },
+    { titulo: "Virtuosity", categoria: "denzel-washington", subtipo: "1990", tipo: "Película", fichaTecnicaId: "virtuosity-1995", poster: "https://image.tmdb.org/t/p/w500/rLQh1tZZoiMRUKwNk92jHTaIClP" },
+    { titulo: "Crimson Tide", categoria: "denzel-washington", subtipo: "1990", tipo: "Película", fichaTecnicaId: "crimson-tide-1995", poster: "https://image.tmdb.org/t/p/w500/21nqRJ6ofEgVvEl68J4O9V26Xzy" },
+    { titulo: "Courage Under Fire", categoria: "denzel-washington", subtipo: "1990", tipo: "Película", fichaTecnicaId: "courage-under-fire-1996", poster: "https://image.tmdb.org/t/p/w500/vDJurMJkrx049AiXa3DJx5Zx7a4" },
+    { titulo: "The Preacher's Wife", categoria: "denzel-washington", subtipo: "1990", tipo: "Película", fichaTecnicaId: "the-preachers-wife-1996", poster: "https://image.tmdb.org/t/p/w500/z1mU4g9poAgoDQRNLcfNdj3iiMs" },
+    { titulo: "The Siege", categoria: "denzel-washington", subtipo: "1990", tipo: "Película", fichaTecnicaId: "the-siege-1998", poster: "https://image.tmdb.org/t/p/w500/8CbmUVbiJ2VNiwVRnpI3GLLHOhV" },
+    { titulo: "Fallen", categoria: "denzel-washington", subtipo: "1990", tipo: "Película", fichaTecnicaId: "fallen-1998", poster: "https://image.tmdb.org/t/p/w500/sWGqNkWVr6JWL4grHFFGV3datuQ" },
+    { titulo: "He Got Game", categoria: "denzel-washington", subtipo: "1990", tipo: "Película", fichaTecnicaId: "he-got-game-1998", poster: "https://image.tmdb.org/t/p/w500/kd8hRaysUQOz7AvSorZDJHuihcJ" },
+    { titulo: "The Bone Collector", categoria: "denzel-washington", subtipo: "1990", tipo: "Película", fichaTecnicaId: "the-bone-collector-1999", poster: "https://image.tmdb.org/t/p/w500/7atMCqRaDpAOnGsteTRm17zmvN3" },
+    { titulo: "The Hurricane", categoria: "denzel-washington", subtipo: "1990", tipo: "Película", fichaTecnicaId: "the-hurricane-1999", poster: "https://image.tmdb.org/t/p/w500/zhnxjsNnnpsBMF5V1H7Pzkec45Y" },
+    { titulo: "Remember the Titans", categoria: "denzel-washington", subtipo: "2000", tipo: "Película", fichaTecnicaId: "remember-the-titans-2000", poster: "https://image.tmdb.org/t/p/w500/825ohvC4wZ3gCuncCaqkWeQnK8h" },
+    { titulo: "Training Day", categoria: "denzel-washington", subtipo: "2000", tipo: "Película", fichaTecnicaId: "training-day-2001", poster: "https://image.tmdb.org/t/p/w500/bUeiwBQdupBLQthMCHKV7zv56uv" },
+    { titulo: "Antwone Fisher", categoria: "denzel-washington", subtipo: "2000", tipo: "Película", fichaTecnicaId: "antwone-fisher-2002", poster: "https://image.tmdb.org/t/p/w500/j9lCK1aFXqMO3hzhGiqCNU8coIX" },
+    { titulo: "John Q", categoria: "denzel-washington", subtipo: "2000", tipo: "Película", fichaTecnicaId: "john-q-2002", poster: "https://image.tmdb.org/t/p/w500/xEE91LvXiqgs7Hmdl44LCzHtFf6" },
+    { titulo: "Out of Time", categoria: "denzel-washington", subtipo: "2000", tipo: "Película", fichaTecnicaId: "out-of-time-2003", poster: "https://image.tmdb.org/t/p/w500/zMExJ6RdJQmRMydvozhEBlOLX1m" },
+    { titulo: "Man on Fire", categoria: "denzel-washington", subtipo: "2000", tipo: "Película", fichaTecnicaId: "man-on-fire-2004", poster: "https://image.tmdb.org/t/p/w500/grCGLCcTHv9TChibzOwzUpykcjB" },
+    { titulo: "The Manchurian Candidate", categoria: "denzel-washington", subtipo: "2000", tipo: "Película", fichaTecnicaId: "the-manchurian-candidate-2004", poster: "https://image.tmdb.org/t/p/w500/4xEWtEbKK2EXMZ8UPff8hDCSiVW" },
+    { titulo: "Déjà Vu", categoria: "denzel-washington", subtipo: "2000", tipo: "Película", fichaTecnicaId: "d-j-vu-2006", poster: "https://image.tmdb.org/t/p/w500/wJAz3m9kTbdTWfQ2ZJEFojWKeoj" },
+    { titulo: "Inside Man", categoria: "denzel-washington", subtipo: "2000", tipo: "Película", fichaTecnicaId: "inside-man-2006", poster: "https://image.tmdb.org/t/p/w500/ffMUgkDZICNiyaws1Jkv8qG8uFW" },
+    { titulo: "American Gangster", categoria: "denzel-washington", subtipo: "2000", tipo: "Película", fichaTecnicaId: "american-gangster-2007", poster: "https://image.tmdb.org/t/p/w500/sX9idXDqRUxE5ffww3n3RV5gL55" },
+    { titulo: "The Great Debaters", categoria: "denzel-washington", subtipo: "2000", tipo: "Película", fichaTecnicaId: "the-great-debaters-2007", poster: "https://image.tmdb.org/t/p/w500/nuF3DDlZzNb2qq0tEsYU0zpXf8K" },
+    { titulo: "The Taking of Pelham 1 2 3", categoria: "denzel-washington", subtipo: "2000", tipo: "Película", fichaTecnicaId: "the-taking-of-pelham-1-2-3-2009", poster: "https://image.tmdb.org/t/p/w500/baRXNiLDOpz3rH3VyjhayhgkWll" },
+    { titulo: "The Book of Eli", categoria: "denzel-washington", subtipo: "2010", tipo: "Película", fichaTecnicaId: "the-book-of-eli-2010", poster: "https://image.tmdb.org/t/p/w500/1H1y9ZiqNFaLgQiRDDZLA55PviW" },
+    { titulo: "Unstoppable", categoria: "denzel-washington", subtipo: "2010", tipo: "Película", fichaTecnicaId: "unstoppable-2010", poster: "https://image.tmdb.org/t/p/w500/zKvHwL0GqLOear8rTnUPSTRYY0r" },
+    { titulo: "Flight", categoria: "denzel-washington", subtipo: "2010", tipo: "Película", fichaTecnicaId: "flight-2012", poster: "https://image.tmdb.org/t/p/w500/tFsHDNclXoCKy2xMxskzXXMaFJS" },
+    { titulo: "Safe House", categoria: "denzel-washington", subtipo: "2010", tipo: "Película", fichaTecnicaId: "safe-house-2012", poster: "https://image.tmdb.org/t/p/w500/7SYBPjv5ywF6cI4BSFFtlDyChT2" },
+    { titulo: "2 Guns", categoria: "denzel-washington", subtipo: "2010", tipo: "Película", fichaTecnicaId: "2-guns-2013", poster: "https://image.tmdb.org/t/p/w500/ptURGAFktibhk7DEAbMazlmNqWa" },
+    { titulo: "The Equalizer", categoria: "denzel-washington", subtipo: "2010", tipo: "Película", fichaTecnicaId: "the-equalizer-2014", poster: "https://image.tmdb.org/t/p/w500/9u4yW7yPA0BQ2pv9XwiNzItwvp8" },
+    { titulo: "The Magnificent Seven", categoria: "denzel-washington", subtipo: "2010", tipo: "Película", fichaTecnicaId: "the-magnificent-seven-2016", poster: "https://image.tmdb.org/t/p/w500/ezcS78TIjgr85pVdaPDd2rSPVNs" },
+    { titulo: "Fences", categoria: "denzel-washington", subtipo: "2010", tipo: "Película", fichaTecnicaId: "fences-2016", poster: "https://image.tmdb.org/t/p/w500/8NvnB8aeWQvBEz2ruN4g313j991" },
+    { titulo: "Roman J. Israel, Esq.", categoria: "denzel-washington", subtipo: "2010", tipo: "Película", fichaTecnicaId: "roman-j-israel-esq-2017", poster: "https://image.tmdb.org/t/p/w500/epTCHVcyLkT8Aqt08Ki3PWC2sUh" },
+    { titulo: "The Equalizer 2", categoria: "denzel-washington", subtipo: "2010", tipo: "Película", fichaTecnicaId: "the-equalizer-2-2018", poster: "https://image.tmdb.org/t/p/w500/cQvc9N6JiMVKqol3wcYrGshsIdZ" },
+    { titulo: "The Tragedy of Macbeth", categoria: "denzel-washington", subtipo: "2020", tipo: "Película", fichaTecnicaId: "the-tragedy-of-macbeth-2021", poster: "https://image.tmdb.org/t/p/w500/tDNJEhcLbX3jIk3BMCur9pCdaVD" },
+    { titulo: "The Little Things", categoria: "denzel-washington", subtipo: "2020", tipo: "Película", fichaTecnicaId: "the-little-things-2021", poster: "https://image.tmdb.org/t/p/w500/tLO1aD1ghdtVMT32z2sRmzgYKYd" },
+    { titulo: "The Equalizer 3", categoria: "denzel-washington", subtipo: "2020", tipo: "Película", fichaTecnicaId: "the-equalizer-3-2023", poster: "https://image.tmdb.org/t/p/w500/b0Ej6fnXAP8fK75hlyi2jKqdhHz" },
+    { titulo: "Gladiator II", categoria: "denzel-washington", subtipo: "2020", tipo: "Película", fichaTecnicaId: "gladiator-ii-2024", poster: "https://image.tmdb.org/t/p/w500/2cxhvwyEwRlysAmRH4iodkvo0z5" },
+    { titulo: "Highest 2 Lowest", categoria: "denzel-washington", subtipo: "2020", tipo: "Película", fichaTecnicaId: "highest-2-lowest-2025", poster: "https://image.tmdb.org/t/p/w500/RFQtinuiHhOnbmJaCn3uzegCYF" },
     { titulo: "Pennyworth", categoria: "emma-corrin", subtipo: "2010", tipo: "Serie", fichaTecnicaId: "pennyworth", poster: "https://image.tmdb.org/t/p/w500/sF14a0UUhdLmDMv5vQ3QudoM31w.jpg" },
     { titulo: "Misbehaviour", categoria: "emma-corrin", subtipo: "2020", tipo: "Película", fichaTecnicaId: "misbehaviour-2020", poster: "https://image.tmdb.org/t/p/w500/1whMBmSZgT6lQTuUooB9fAgOvR9.jpg" },
     { titulo: "The Crown", categoria: "emma-corrin", subtipo: "2020", tipo: "Serie", fichaTecnicaId: "the-crown-serie", poster: "https://image.tmdb.org/t/p/w500/7IbBxgYjpOp0i6BT1GRhrQ5EHBt.jpg" },
@@ -7294,6 +7348,16 @@ const colecciones = [
         peliculas: []
     },
     {
+        id: "denzel-washington",
+        titulo: "Denzel Washington",
+        categoria: "actores",
+        poster: "https://image.tmdb.org/t/p/w500/bUeiwBQdupBLQthMCHKV7zv56uv",
+        esContenedor: true,
+        etiqueta: "Actor",
+        progresoCategoria: "denzel-washington",
+        peliculas: []
+    },
+    {
         id: "emma-corrin",
         titulo: "Emma Corrin",
         categoria: "actores",
@@ -11360,6 +11424,7 @@ function abrirColeccion(colId) {
         'greta-gerwig-actriz': '.btn-filtro-gretagerwig[data-tipo="2020"]',
         'tom-hanks': '.btn-filtro-tomhanks[data-tipo="2020"]',
         'meryl-streep': '.btn-filtro-merylstreep[data-tipo="2020"]',
+        'denzel-washington': '.btn-filtro-denzelwashington[data-tipo="2020"]',
         'emma-corrin': '.btn-filtro-corrin[data-tipo="2020"]',
         'harrison-ford': '.btn-filtro-harrisonford[data-tipo="2020"]',
         'ewan-mcgregor': '.btn-filtro-mcgregor[data-tipo="2020"]',
@@ -11704,6 +11769,7 @@ function renderizarContenido() {
         "greta-gerwig-actriz": "seccion-greta-gerwig-actriz",
         "tom-hanks": "seccion-tom-hanks",
         "meryl-streep": "seccion-meryl-streep",
+        "denzel-washington": "seccion-denzel-washington",
         "emma-corrin": "seccion-emma-corrin",
         "harrison-ford": "seccion-harrison-ford",
         "ewan-mcgregor": "seccion-ewan-mcgregor",
@@ -13604,6 +13670,7 @@ var ORDEN_LANZAMIENTO_CARTILLAS = {
     "seccion-brendan-fraser": {"School Ties": "1992-09-18", "Extraordinary Measures": "2010-01-22", "The Whale": "2022-12-09", "Killers of the Flower Moon": "2023-10-20", "Rental Family": "2025-01-01", "Pressure": "2026-01-01", "Brothers": "2024-10-10", "Diamond": "2026-01-01", "No Sudden Move": "2021-06-18", "Doom Patrol": "2019-01-01", "The Poison Rose": "2019-05-24", "Condor": "2018-01-01", "Trust": "2018-01-01", "The Affair": "2014-01-01", "Texas Rising": "2015-01-01", "The Nut Job": "2014-01-01", "Gimme Shelter": "2013-10-17", "Escape from Planet Earth": "2013-01-01", "Furry Vengeance": "2010-04-30", "Whole Lotta Sole": "2011-01-01", "Journey to the Center of the Earth": "2008-01-01", "Inkheart": "2008-01-01", "The Mummy: Tomb of the Dragon Emperor": "2008-07-31", "The Air I Breathe": "2008-01-25", "The Last Time": "2006-10-01", "Crash": "2005-01-01", "The Quiet American": "2002-01-01", "The Mummy Returns": "2001-01-01", "Monkeybone": "2001-02-23", "Bedazzled": "2000-01-01", "Dudley Do-Right": "1999-08-27", "The Mummy": "1999-01-01", "Blast from the Past": "1999-02-12", "Gods and Monsters": "1998-11-04", "George of the Jungle": "1997-07-15", "Still Breathing": "1997-01-01", "Mrs. Winterbourne": "1996-04-19", "The Passion of Darkly Noon": "1995-01-01", "The Scout": "1994-09-30", "Airheads": "1994-08-05", "With Honors": "1994-04-29", "Twenty Bucks": "1993-10-22", "Younger and Younger": "1993-01-01", "Encino Man": "1992-05-22", "The Twilight of the Golds": "1996-10-10", "Hairbrained": "2014-02-28", "A Case of You": "2013-11-06", "Pawn Shop Chronicles": "2013-07-12", "Glory Daze": "1995-01-01"},
     "seccion-tom-hanks": {"Here": "2024-01-01", "Asteroid City": "2023-01-01", "A Man Called Otto": "2022-12-30", "Pinocchio": "2022-01-01", "Elvis": "2022-01-01", "Finch": "2021-01-01", "News of the World": "2020-01-01", "Greyhound": "2020-01-01", "A Beautiful Day in the Neighborhood": "2019-11-22", "Toy Story 4": "2019-01-01", "The Post": "2017-12-22", "The Circle": "2017-01-01", "Inferno": "2016-10-28", "Sully": "2016-09-09", "A Hologram for the King": "2016-01-01", "Bridge of Spies": "2015-01-01", "Saving Mr. Banks": "2013-01-01", "Captain Phillips": "2013-01-01", "Cloud Atlas": "2012-01-01", "Extremely Loud & Incredibly Close": "2011-01-01", "Larry Crowne": "2011-06-30", "Toy Story 3": "2010-01-01", "Angels & Demons": "2009-01-01", "The Great Buck Howard": "2008-01-01", "Charlie Wilson's War": "2007-12-21", "The Da Vinci Code": "2006-01-01", "The Polar Express": "2004-01-01", "The Terminal": "2004-01-01", "The Ladykillers": "2004-03-26", "Catch Me If You Can": "2002-01-01", "Road to Perdition": "2002-01-01", "Cast Away": "2000-01-01", "The Green Mile": "1999-01-01", "Toy Story 2": "1999-11-24", "You've Got Mail": "1998-01-01", "Saving Private Ryan": "1998-01-01", "That Thing You Do!": "1996-10-04", "Toy Story": "1995-01-01", "Apollo 13": "1995-01-01", "Forrest Gump": "1994-01-01", "Philadelphia": "1993-12-22", "Sleepless in Seattle": "1993-01-01", "A League of Their Own": "1992-01-01", "The Bonfire of the Vanities": "1990-12-21", "Joe Versus the Volcano": "1990-03-09", "Turner & Hooch": "1989-07-28", "The 'Burbs": "1989-02-17", "Punchline": "1988-10-07", "Big": "1988-06-03", "Dragnet": "1987-06-26", "Nothing in Common": "1986-07-29", "The Money Pit": "1986-01-01", "Volunteers": "1985-08-16", "The Man with One Red Shoe": "1985-07-18", "Bachelor Party": "1984-06-29", "Splash": "1984-03-09", "Mazes and Monsters": "1982-12-28", "Every Time We Say Goodbye": "1986-11-14", "The Phoenician Scheme": "2025-01-01", "Toy Story 5": "2026-01-01", "Bosom Buddies": "1980-01-01"},
     "seccion-meryl-streep": {"The Devil Wears Prada 2": "2026-01-01", "Hoppers": "2026-01-01", "Don't Look Up": "2021-01-01", "Let Them All Talk": "2020-01-01", "The Prom": "2020-12-04", "Little Women": "2019-12-25", "The Laundromat": "2019-01-01", "Mary Poppins Returns": "2018-12-19", "Mamma Mia! Here We Go Again": "2018-01-01", "The Post": "2017-12-22", "Florence Foster Jenkins": "2016-01-01", "Suffragette": "2015-01-01", "Ricki and the Flash": "2015-01-01", "Into the Woods": "2014-12-25", "The Giver": "2014-01-01", "The Homesman": "2014-11-14", "August: Osage County": "2013-01-01", "Hope Springs": "2012-01-01", "The Iron Lady": "2011-01-01", "It's Complicated": "2009-12-25", "Fantastic Mr. Fox": "2009-11-13", "Julie & Julia": "2009-08-07", "Doubt": "2008-12-12", "Mamma Mia!": "2008-01-01", "Dark Matter": "2008-04-24", "Lions for Lambs": "2007-01-01", "Rendition": "2007-09-07", "Evening": "2007-06-09", "The Ant Bully": "2006-01-01", "The Devil Wears Prada": "2006-01-01", "A Prairie Home Companion": "2006-06-09", "Prime": "2005-09-21", "Lemony Snicket's A Series of Unfortunate Events": "2004-01-01", "The Manchurian Candidate": "2004-01-01", "The Hours": "2002-12-27", "Adaptation.": "2002-12-06", "A.I. Artificial Intelligence": "2001-01-01", "Music of the Heart": "1999-10-29", "One True Thing": "1998-09-18", "Dancing at Lughnasa": "1998-09-04", "First Do No Harm": "1997-02-16", "Marvin's Room": "1996-12-18", "Before and After": "1996-02-23", "The Bridges of Madison County": "1995-06-02", "The River Wild": "1994-09-30", "The House of the Spirits": "1993-01-01", "Death Becomes Her": "1992-07-30", "Defending Your Life": "1991-03-22", "Postcards from the Edge": "1990-09-14", "She-Devil": "1989-12-08", "Evil Angels": "1988-01-01", "Ironweed": "1987-12-18", "Heartburn": "1986-07-25", "Out of Africa": "1985-12-20", "Plenty": "1985-09-20", "Falling in Love": "1984-01-01", "Silkwood": "1983-12-14", "Sophie's Choice": "1982-12-08", "Still of the Night": "1982-11-19", "The French Lieutenant's Woman": "1981-01-01", "Kramer vs. Kramer": "1979-01-01", "The Seduction of Joe Tynan": "1979-08-17", "Manhattan": "1979-04-25", "The Deer Hunter": "1978-12-08", "Julia": "1977-10-02", "Holocaust": "1978-01-01", "Angels in America": "2003-01-01", "Big Little Lies": "2017-01-01", "Only Murders in the Building": "2021-01-01"},
+    "seccion-denzel-washington": {"Highest 2 Lowest": "2025-01-01", "Gladiator II": "2024-01-01", "The Equalizer 3": "2023-09-01", "The Tragedy of Macbeth": "2021-01-01", "The Little Things": "2021-01-29", "The Equalizer 2": "2018-01-01", "Roman J. Israel, Esq.": "2017-01-01", "Fences": "2016-12-16", "The Magnificent Seven": "2016-01-01", "The Equalizer": "2014-01-01", "2 Guns": "2013-08-02", "Flight": "2012-01-01", "Safe House": "2012-01-01", "Unstoppable": "2010-11-12", "The Book of Eli": "2010-01-01", "The Taking of Pelham 1 2 3": "2009-01-01", "The Great Debaters": "2007-12-27", "American Gangster": "2007-01-01", "Déjà Vu": "2006-01-01", "Inside Man": "2006-01-01", "Man on Fire": "2004-01-01", "Out of Time": "2003-01-01", "Antwone Fisher": "2002-01-01", "John Q": "2002-01-01", "Training Day": "2001-10-05", "Remember the Titans": "2000-01-01", "The Bone Collector": "1999-01-01", "The Hurricane": "1999-12-29", "The Siege": "1998-01-01", "He Got Game": "1998-05-01", "Fallen": "1998-01-01", "The Preacher's Wife": "1996-12-13", "Courage Under Fire": "1996-07-04", "Devil in a Blue Dress": "1995-01-01", "Virtuosity": "1995-01-01", "Crimson Tide": "1995-01-01", "The Pelican Brief": "1993-01-01", "Much Ado About Nothing": "1993-05-07", "Malcolm X": "1992-01-01", "Ricochet": "1991-10-04", "Mississippi Masala": "1991-01-01", "Mo' Better Blues": "1990-08-03", "Heart Condition": "1990-02-02", "Glory": "1989-01-01", "The Mighty Quinn": "1989-02-17", "The George McKenna Story": "1986-11-11", "For Queen & Country": "1988-01-01", "Cry Freedom": "1987-01-01", "Power": "1986-01-31", "A Soldier's Story": "1984-09-14", "Carbon Copy": "1981-09-25", "The Manchurian Candidate": "2004-01-01", "Philadelphia": "1993-12-22", "St. Elsewhere": "1982-01-01"},
     'seccion-isabela-merced': {
         'Spirit Untamed': '2021-06-04', 'Sweet Girl': '2021-08-20', 'Maya and the Three': '2021-10-22',
         'Spirit & Friends': '2022-02-12', 'Father of the Bride': '2022-06-16', 'Rosaline': '2022-10-14',
@@ -14726,6 +14793,13 @@ if(btnVolverTomHanks) {
 const btnVolverMerylStreep = document.getElementById('btn-volver-meryl-streep');
 if(btnVolverMerylStreep) {
     btnVolverMerylStreep.addEventListener('click', () => {
+        cambiarSeccion(document.getElementById('seccion-actores'));
+    });
+}
+
+const btnVolverDenzelWashington = document.getElementById('btn-volver-denzel-washington');
+if(btnVolverDenzelWashington) {
+    btnVolverDenzelWashington.addEventListener('click', () => {
         cambiarSeccion(document.getElementById('seccion-actores'));
     });
 }
@@ -19439,6 +19513,18 @@ if (btnVolverFichaHawkeyeSerie) {
     }
 });
 
+["highest-2-lowest-2025", "gladiator-ii-2024", "the-equalizer-3-2023", "the-tragedy-of-macbeth-2021", "the-little-things-2021", "the-equalizer-2-2018", "fences-2016", "the-equalizer-2014", "2-guns-2013", "flight-2012", "safe-house-2012", "unstoppable-2010", "the-book-of-eli-2010", "the-taking-of-pelham-1-2-3-2009", "the-great-debaters-2007", "american-gangster-2007", "d-j-vu-2006", "inside-man-2006", "man-on-fire-2004", "out-of-time-2003", "antwone-fisher-2002", "john-q-2002", "training-day-2001", "remember-the-titans-2000", "the-bone-collector-1999", "the-hurricane-1999", "the-siege-1998", "he-got-game-1998", "fallen-1998", "the-preachers-wife-1996", "devil-in-a-blue-dress-1995", "virtuosity-1995", "crimson-tide-1995", "the-pelican-brief-1993", "much-ado-about-nothing-1993", "malcolm-x-1992", "ricochet-1991", "mississippi-masala-1991", "mo-better-blues-1990", "heart-condition-1990", "glory-1989", "the-mighty-quinn-1989", "the-george-mckenna-story-1986", "for-queen-country-1988", "cry-freedom-1987", "power-1986", "a-soldiers-story-1984", "carbon-copy-1981", "st-elsewhere-1982-serie"].forEach(id => {
+    const btn = document.getElementById('btn-volver-ficha-' + id);
+    if (btn) {
+        btn.addEventListener('click', () => {
+            const seccionFicha = document.getElementById('seccion-ficha-' + id);
+            const idOrigen = seccionFicha ? seccionFicha.dataset.origen : '';
+            const seccionOrigen = idOrigen ? document.getElementById(idOrigen) : null;
+            cambiarSeccion(seccionOrigen || document.getElementById('seccion-denzel-washington'));
+        });
+    }
+});
+
 ["parks-and-recreation-serie", "moneyball-2011", "passengers-2016"].forEach(id => {
     const btn = document.getElementById('btn-volver-ficha-' + id);
     if (btn) {
@@ -19837,6 +19923,55 @@ const btnVolverFichaLegoJurassicWorld = document.getElementById('btn-volver-fich
 // nueva, mientras el juego ya esté agregado a alguna colección.
 // ==========================================
 const FICHAS_TECNICAS_TITULOS = {
+    "highest-2-lowest-2025": "Highest 2 Lowest",
+    "gladiator-ii-2024": "Gladiator II",
+    "the-equalizer-3-2023": "The Equalizer 3",
+    "the-tragedy-of-macbeth-2021": "The Tragedy of Macbeth",
+    "the-little-things-2021": "The Little Things",
+    "the-equalizer-2-2018": "The Equalizer 2",
+    "fences-2016": "Fences",
+    "the-equalizer-2014": "The Equalizer",
+    "2-guns-2013": "2 Guns",
+    "flight-2012": "Flight",
+    "safe-house-2012": "Safe House",
+    "unstoppable-2010": "Unstoppable",
+    "the-book-of-eli-2010": "The Book of Eli",
+    "the-taking-of-pelham-1-2-3-2009": "The Taking of Pelham 1 2 3",
+    "the-great-debaters-2007": "The Great Debaters",
+    "american-gangster-2007": "American Gangster",
+    "d-j-vu-2006": "Déjà Vu",
+    "inside-man-2006": "Inside Man",
+    "man-on-fire-2004": "Man on Fire",
+    "out-of-time-2003": "Out of Time",
+    "antwone-fisher-2002": "Antwone Fisher",
+    "john-q-2002": "John Q",
+    "training-day-2001": "Training Day",
+    "remember-the-titans-2000": "Remember the Titans",
+    "the-bone-collector-1999": "The Bone Collector",
+    "the-hurricane-1999": "The Hurricane",
+    "the-siege-1998": "The Siege",
+    "he-got-game-1998": "He Got Game",
+    "fallen-1998": "Fallen",
+    "the-preachers-wife-1996": "The Preacher's Wife",
+    "devil-in-a-blue-dress-1995": "Devil in a Blue Dress",
+    "virtuosity-1995": "Virtuosity",
+    "crimson-tide-1995": "Crimson Tide",
+    "the-pelican-brief-1993": "The Pelican Brief",
+    "much-ado-about-nothing-1993": "Much Ado About Nothing",
+    "malcolm-x-1992": "Malcolm X",
+    "ricochet-1991": "Ricochet",
+    "mississippi-masala-1991": "Mississippi Masala",
+    "mo-better-blues-1990": "Mo' Better Blues",
+    "heart-condition-1990": "Heart Condition",
+    "glory-1989": "Glory",
+    "the-mighty-quinn-1989": "The Mighty Quinn",
+    "the-george-mckenna-story-1986": "The George McKenna Story",
+    "for-queen-country-1988": "For Queen & Country",
+    "cry-freedom-1987": "Cry Freedom",
+    "power-1986": "Power",
+    "a-soldiers-story-1984": "A Soldier's Story",
+    "carbon-copy-1981": "Carbon Copy",
+    "st-elsewhere-1982-serie": "St. Elsewhere",
     "hoppers-2026": "Hoppers",
     "dont-look-up-2021": "Don't Look Up",
     "let-them-all-talk-2020": "Let Them All Talk",
@@ -21749,6 +21884,445 @@ function inyectarReparto(seccionFichaId, elenco, director) {
 }
 
 const REPARTO_PELICULAS = {
+    "highest-2-lowest-2025": {
+        director: "Spike Lee",
+        elenco: [
+            { actor: "Denzel Washington", personaje: "David King" },
+            { actor: "Jeffrey Wright", personaje: "Paul Christopher" },
+            { actor: "Ilfenesh Hadera", personaje: "Pam King" },
+            { actor: "A$AP Rocky", personaje: "Yung Felon" }
+        ]
+    },
+    "gladiator-ii-2024": {
+        director: "Ridley Scott",
+        elenco: [
+            { actor: "Paul Mescal", personaje: "Lucius" },
+            { actor: "Denzel Washington", personaje: "Macrinus" },
+            { actor: "Pedro Pascal", personaje: "General Acacius" },
+            { actor: "Connie Nielsen", personaje: "Lucilla" }
+        ]
+    },
+    "the-equalizer-3-2023": {
+        director: "Antoine Fuqua",
+        elenco: [
+            { actor: "Denzel Washington", personaje: "Robert McCall" },
+            { actor: "Dakota Fanning", personaje: "Emma Collins" },
+            { actor: "Eugenio Mastrandrea", personaje: "Gio Bonucci" },
+            { actor: "David Denman", personaje: "Frank Conroy" }
+        ]
+    },
+    "the-tragedy-of-macbeth-2021": {
+        director: "Joel Coen",
+        elenco: [
+            { actor: "Denzel Washington", personaje: "Macbeth" },
+            { actor: "Frances McDormand", personaje: "Lady Macbeth" },
+            { actor: "Alex Hassell", personaje: "Ross" },
+            { actor: "Brendan Gleeson", personaje: "Duncan" }
+        ]
+    },
+    "the-little-things-2021": {
+        director: "John Lee Hancock",
+        elenco: [
+            { actor: "Denzel Washington", personaje: "Joe 'Deke' Deacon" },
+            { actor: "Rami Malek", personaje: "Jim Baxter" },
+            { actor: "Jared Leto", personaje: "Albert Sparma" },
+            { actor: "Chris Bauer", personaje: "Detective Sal Rizoli" }
+        ]
+    },
+    "the-equalizer-2-2018": {
+        director: "Antoine Fuqua",
+        elenco: [
+            { actor: "Denzel Washington", personaje: "Robert McCall" },
+            { actor: "Pedro Pascal", personaje: "Dave York" },
+            { actor: "Ashton Sanders", personaje: "Miles Whittaker" },
+            { actor: "Bill Pullman", personaje: "Brian Plummer" }
+        ]
+    },
+    "fences-2016": {
+        director: "Denzel Washington",
+        elenco: [
+            { actor: "Denzel Washington", personaje: "Troy Maxson" },
+            { actor: "Viola Davis", personaje: "Rose Maxson" },
+            { actor: "Stephen McKinley Henderson", personaje: "Jim Bono" },
+            { actor: "Jovan Adepo", personaje: "Cory Maxson" }
+        ]
+    },
+    "the-equalizer-2014": {
+        director: "Antoine Fuqua",
+        elenco: [
+            { actor: "Denzel Washington", personaje: "Robert McCall" },
+            { actor: "Marton Csokas", personaje: "Teddy" },
+            { actor: "Chloë Grace Moretz", personaje: "Teri" },
+            { actor: "David Harbour", personaje: "Masters" }
+        ]
+    },
+    "2-guns-2013": {
+        director: "Baltasar Kormákur",
+        elenco: [
+            { actor: "Denzel Washington", personaje: "Robert 'Bobby' Trench" },
+            { actor: "Mark Wahlberg", personaje: "Michael 'Stig' Stigman" },
+            { actor: "Paula Patton", personaje: "Deb Rees" },
+            { actor: "Edward James Olmos", personaje: "Papi Greco" }
+        ]
+    },
+    "flight-2012": {
+        director: "Robert Zemeckis",
+        elenco: [
+            { actor: "Denzel Washington", personaje: "Whip Whitaker" },
+            { actor: "Don Cheadle", personaje: "Hugh Lang" },
+            { actor: "Kelly Reilly", personaje: "Nicole" },
+            { actor: "John Goodman", personaje: "Harling Mays" }
+        ]
+    },
+    "safe-house-2012": {
+        director: "Daniel Espinosa",
+        elenco: [
+            { actor: "Denzel Washington", personaje: "Tobin Frost" },
+            { actor: "Ryan Reynolds", personaje: "Matt Weston" },
+            { actor: "Vera Farmiga", personaje: "Catherine Linklater" },
+            { actor: "Brendan Gleeson", personaje: "David Barlow" }
+        ]
+    },
+    "unstoppable-2010": {
+        director: "Tony Scott",
+        elenco: [
+            { actor: "Denzel Washington", personaje: "Frank Barnes" },
+            { actor: "Chris Pine", personaje: "Will Colson" },
+            { actor: "Rosario Dawson", personaje: "Connie Hooper" },
+            { actor: "Kevin Dunn", personaje: "Oscar Galvin" }
+        ]
+    },
+    "the-book-of-eli-2010": {
+        director: "Albert Hughes, Allen Hughes",
+        elenco: [
+            { actor: "Denzel Washington", personaje: "Eli" },
+            { actor: "Gary Oldman", personaje: "Carnegie" },
+            { actor: "Mila Kunis", personaje: "Solara" },
+            { actor: "Ray Stevenson", personaje: "Redridge" }
+        ]
+    },
+    "the-taking-of-pelham-1-2-3-2009": {
+        director: "Tony Scott",
+        elenco: [
+            { actor: "Denzel Washington", personaje: "Walter Garber" },
+            { actor: "John Travolta", personaje: "Ryder" },
+            { actor: "John Turturro", personaje: "Tte. Camonetti" },
+            { actor: "James Gandolfini", personaje: "Alcalde" }
+        ]
+    },
+    "the-great-debaters-2007": {
+        director: "Denzel Washington",
+        elenco: [
+            { actor: "Denzel Whitaker", personaje: "James Farmer Jr." },
+            { actor: "Denzel Washington", personaje: "Melvin B. Tolson" },
+            { actor: "Nate Parker", personaje: "Henry Lowe" },
+            { actor: "Forest Whitaker", personaje: "Dr. James Farmer Sr." }
+        ]
+    },
+    "american-gangster-2007": {
+        director: "Ridley Scott",
+        elenco: [
+            { actor: "Denzel Washington", personaje: "Frank Lucas" },
+            { actor: "Russell Crowe", personaje: "Richie Roberts" },
+            { actor: "Josh Brolin", personaje: "Detective Trupo" },
+            { actor: "Chiwetel Ejiofor", personaje: "Huey Lucas" }
+        ]
+    },
+    "d-j-vu-2006": {
+        director: "Tony Scott",
+        elenco: [
+            { actor: "Denzel Washington", personaje: "Doug Carlin" },
+            { actor: "Paula Patton", personaje: "Claire Kuchever" },
+            { actor: "Val Kilmer", personaje: "Paul Pryzwarra" },
+            { actor: "Jim Caviezel", personaje: "Carroll Oerstadt" }
+        ]
+    },
+    "inside-man-2006": {
+        director: "Spike Lee",
+        elenco: [
+            { actor: "Denzel Washington", personaje: "Keith Frazier" },
+            { actor: "Clive Owen", personaje: "Dalton Russell" },
+            { actor: "Jodie Foster", personaje: "Madeleine White" },
+            { actor: "Christopher Plummer", personaje: "Arthur Case" }
+        ]
+    },
+    "man-on-fire-2004": {
+        director: "Tony Scott",
+        elenco: [
+            { actor: "Denzel Washington", personaje: "John W. Creasy" },
+            { actor: "Dakota Fanning", personaje: "Lupita Ramos" },
+            { actor: "Christopher Walken", personaje: "Paul Rayburn" },
+            { actor: "Radha Mitchell", personaje: "Lisa Ramos" }
+        ]
+    },
+    "out-of-time-2003": {
+        director: "Carl Franklin",
+        elenco: [
+            { actor: "Denzel Washington", personaje: "Matt Lee Whitlock" },
+            { actor: "Eva Mendes", personaje: "Alex Diaz Whitlock" },
+            { actor: "Sanaa Lathan", personaje: "Ann Merai Harrison" },
+            { actor: "Dean Cain", personaje: "Chris Harrison" }
+        ]
+    },
+    "antwone-fisher-2002": {
+        director: "Denzel Washington",
+        elenco: [
+            { actor: "Denzel Washington", personaje: "Dr. Jerome Davenport" },
+            { actor: "Derek Luke", personaje: "Antwone Fisher" },
+            { actor: "Viola Davis", personaje: "Eva May" }
+        ]
+    },
+    "john-q-2002": {
+        director: "Nick Cassavetes",
+        elenco: [
+            { actor: "Denzel Washington", personaje: "John Quincy Archibald" },
+            { actor: "James Woods", personaje: "Dr. Raymond Turner" },
+            { actor: "Kimberly Elise", personaje: "Denise Archibald" },
+            { actor: "Robert Duvall", personaje: "Lt. Frank Grimes" }
+        ]
+    },
+    "training-day-2001": {
+        director: "Antoine Fuqua",
+        elenco: [
+            { actor: "Denzel Washington", personaje: "Alonzo" },
+            { actor: "Ethan Hawke", personaje: "Jake" },
+            { actor: "Scott Glenn", personaje: "Roger" },
+            { actor: "Tom Berenger", personaje: "Stan Gursky" }
+        ]
+    },
+    "remember-the-titans-2000": {
+        director: "Boaz Yakin",
+        elenco: [
+            { actor: "Denzel Washington", personaje: "Coach Herman Boone" },
+            { actor: "Will Patton", personaje: "Coach Bill Yoast" },
+            { actor: "Wood Harris", personaje: "Julius Campbell" },
+            { actor: "Ryan Hurst", personaje: "Gerry Bertier" }
+        ]
+    },
+    "the-bone-collector-1999": {
+        director: "Phillip Noyce",
+        elenco: [
+            { actor: "Denzel Washington", personaje: "Lincoln Rhyme" },
+            { actor: "Angelina Jolie", personaje: "Amelia Donaghy" },
+            { actor: "Queen Latifah", personaje: "Thelma" },
+            { actor: "Michael Rooker", personaje: "Capitán Howard Cheney" }
+        ]
+    },
+    "the-hurricane-1999": {
+        director: "Norman Jewison",
+        elenco: [
+            { actor: "Denzel Washington", personaje: "Rubin \"Hurricane\" Carter" },
+            { actor: "Vicellous Shannon", personaje: "Lesra Martin" },
+            { actor: "Deborah Kara Unger", personaje: "Lisa Peters" },
+            { actor: "Liev Schreiber", personaje: "Sam Chaiton" }
+        ]
+    },
+    "the-siege-1998": {
+        director: "Edward Zwick",
+        elenco: [
+            { actor: "Denzel Washington", personaje: "Anthony 'Hub' Hubbard" },
+            { actor: "Annette Bening", personaje: "Elise Kraft" },
+            { actor: "Bruce Willis", personaje: "Gral. William Devereaux" },
+            { actor: "Tony Shalhoub", personaje: "Agente Frank Haddad" }
+        ]
+    },
+    "he-got-game-1998": {
+        director: "Spike Lee",
+        elenco: [
+            { actor: "Denzel Washington", personaje: "Jake Shuttlesworth" },
+            { actor: "Ray Allen", personaje: "Jesus Shuttlesworth" },
+            { actor: "Rosario Dawson", personaje: "Lala Bonilla" },
+            { actor: "Milla Jovovich", personaje: "Dakota Burns" }
+        ]
+    },
+    "fallen-1998": {
+        director: "Gregory Hoblit",
+        elenco: [
+            { actor: "Denzel Washington", personaje: "John Hobbes" },
+            { actor: "John Goodman", personaje: "Jonesy" },
+            { actor: "Donald Sutherland", personaje: "Tte. Stanton" },
+            { actor: "Embeth Davidtz", personaje: "Gretta Milano" }
+        ]
+    },
+    "the-preachers-wife-1996": {
+        director: "Penny Marshall",
+        elenco: [
+            { actor: "Denzel Washington", personaje: "Dudley" },
+            { actor: "Whitney Houston", personaje: "Julia Biggs" },
+            { actor: "Courtney B. Vance", personaje: "Reverendo Henry Biggs" },
+            { actor: "Gregory Hines", personaje: "Joe Hamilton" }
+        ]
+    },
+    "devil-in-a-blue-dress-1995": {
+        director: "Carl Franklin",
+        elenco: [
+            { actor: "Denzel Washington", personaje: "Easy Rawlins" },
+            { actor: "Tom Sizemore", personaje: "DeWitt Albright" },
+            { actor: "Jennifer Beals", personaje: "Daphne Monet" },
+            { actor: "Don Cheadle", personaje: "Mouse Alexander" }
+        ]
+    },
+    "virtuosity-1995": {
+        director: "Brett Leonard",
+        elenco: [
+            { actor: "Denzel Washington", personaje: "Parker Barnes" },
+            { actor: "Russell Crowe", personaje: "Sid 6.7" },
+            { actor: "Kelly Lynch", personaje: "Madison Carter" },
+            { actor: "William Forsythe", personaje: "William Cochran" }
+        ]
+    },
+    "crimson-tide-1995": {
+        director: "Tony Scott",
+        elenco: [
+            { actor: "Denzel Washington", personaje: "Tte. Comandante Ronald 'Ron' Hunter" },
+            { actor: "Gene Hackman", personaje: "Capitán Franklin 'Frank' Ramsey" },
+            { actor: "Matt Craven", personaje: "Tte. Roy Zimmer" },
+            { actor: "Viggo Mortensen", personaje: "Tte. Peter 'Weps' Ince" }
+        ]
+    },
+    "the-pelican-brief-1993": {
+        director: "Alan J. Pakula",
+        elenco: [
+            { actor: "Julia Roberts", personaje: "Darby Shaw" },
+            { actor: "Denzel Washington", personaje: "Gray Grantham" },
+            { actor: "Sam Shepard", personaje: "Thomas Callahan" },
+            { actor: "John Heard", personaje: "Gavin Verheek" }
+        ]
+    },
+    "much-ado-about-nothing-1993": {
+        director: "Kenneth Branagh",
+        elenco: [
+            { actor: "Emma Thompson", personaje: "Beatrice" },
+            { actor: "Kenneth Branagh", personaje: "Benedick" },
+            { actor: "Kate Beckinsale", personaje: "Hero" },
+            { actor: "Denzel Washington", personaje: "Don Pedro" }
+        ]
+    },
+    "malcolm-x-1992": {
+        director: "Spike Lee",
+        elenco: [
+            { actor: "Denzel Washington", personaje: "Malcolm X" },
+            { actor: "Angela Bassett", personaje: "Betty Shabazz" },
+            { actor: "Albert Hall", personaje: "Baines" },
+            { actor: "Delroy Lindo", personaje: "West Indian Archie" }
+        ]
+    },
+    "ricochet-1991": {
+        director: "Russell Mulcahy",
+        elenco: [
+            { actor: "Denzel Washington", personaje: "Nick Styles" },
+            { actor: "John Lithgow", personaje: "Earl Talbott Blake" },
+            { actor: "Ice-T", personaje: "Odessa" },
+            { actor: "Kevin Pollak", personaje: "Det. Larry Doyle" }
+        ]
+    },
+    "mississippi-masala-1991": {
+        director: "Mira Nair",
+        elenco: [
+            { actor: "Denzel Washington", personaje: "Demetrius Williams" },
+            { actor: "Sarita Choudhury", personaje: "Mina" },
+            { actor: "Roshan Seth", personaje: "Jay" },
+            { actor: "Charles S. Dutton", personaje: "Tyrone Williams" }
+        ]
+    },
+    "mo-better-blues-1990": {
+        director: "Spike Lee",
+        elenco: [
+            { actor: "Denzel Washington", personaje: "Bleek Gilliam" },
+            { actor: "Spike Lee", personaje: "Giant" },
+            { actor: "Wesley Snipes", personaje: "Shadow Henderson" },
+            { actor: "Giancarlo Esposito", personaje: "Left Hand Lacey" }
+        ]
+    },
+    "heart-condition-1990": {
+        director: "James D. Parriott",
+        elenco: [
+            { actor: "Bob Hoskins", personaje: "Jack Moony" },
+            { actor: "Denzel Washington", personaje: "Napoleon Stone" },
+            { actor: "Chloe Webb", personaje: "Crystal Gerrity" },
+            { actor: "Roger E. Mosley", personaje: "Capitán Wendt" }
+        ]
+    },
+    "glory-1989": {
+        director: "Edward Zwick",
+        elenco: [
+            { actor: "Matthew Broderick", personaje: "Cnel. Robert Gould Shaw" },
+            { actor: "Denzel Washington", personaje: "Soldado Trip" },
+            { actor: "Cary Elwes", personaje: "Mayor Cabot Forbes" },
+            { actor: "Morgan Freeman", personaje: "Sgto. Mayor John Rawlins" }
+        ]
+    },
+    "the-mighty-quinn-1989": {
+        director: "Carl Schenkel",
+        elenco: [
+            { actor: "Denzel Washington", personaje: "Xavier Quinn" },
+            { actor: "James Fox", personaje: "Thomas Elgin" },
+            { actor: "Mimi Rogers", personaje: "Hadley Elgin" },
+            { actor: "M. Emmet Walsh", personaje: "Fred Miller" }
+        ]
+    },
+    "the-george-mckenna-story-1986": {
+        director: "Eric Laneuville",
+        elenco: [
+            { actor: "Denzel Washington", personaje: "George McKenna" },
+            { actor: "Lynn Whitfield", personaje: "Bobbie Maxwell" },
+            { actor: "Akosua Busia", personaje: "Cynthia Byers" },
+            { actor: "Richard Masur", personaje: "Ben Proctor" }
+        ]
+    },
+    "for-queen-country-1988": {
+        director: "Martin Stellman",
+        elenco: [
+            { actor: "Denzel Washington", personaje: "Reuben" },
+            { actor: "Dorian Healy", personaje: "Tony" },
+            { actor: "Amanda Redman", personaje: "Stacey" },
+            { actor: "Bruce Payne", personaje: "Colin" }
+        ]
+    },
+    "cry-freedom-1987": {
+        director: "Richard Attenborough",
+        elenco: [
+            { actor: "Kevin Kline", personaje: "Donald Woods" },
+            { actor: "Denzel Washington", personaje: "Steve Biko" },
+            { actor: "Penelope Wilton", personaje: "Wendy Woods" },
+            { actor: "Kate Hardie", personaje: "Jane Woods" }
+        ]
+    },
+    "power-1986": {
+        director: "Sidney Lumet",
+        elenco: [
+            { actor: "Richard Gere", personaje: "Pete St. John" },
+            { actor: "Denzel Washington", personaje: "Arnold Billings" },
+            { actor: "Gene Hackman", personaje: "Wilfred Buckley" },
+            { actor: "Julie Christie", personaje: "Ellen Freeman" }
+        ]
+    },
+    "a-soldiers-story-1984": {
+        director: "Norman Jewison",
+        elenco: [
+            { actor: "Howard E. Rollins Jr.", personaje: "Capitán Davenport" },
+            { actor: "Adolph Caesar", personaje: "Sargento Waters" },
+            { actor: "Art Evans", personaje: "Soldado Wilkie" },
+            { actor: "Denzel Washington", personaje: "Soldado de Primera Peterson" }
+        ]
+    },
+    "carbon-copy-1981": {
+        director: "Michael Schultz",
+        elenco: [
+            { actor: "Denzel Washington", personaje: "Roger Porter" },
+            { actor: "George Segal", personaje: "Walter Whitney" },
+            { actor: "Susan Saint James", personaje: "Vivian Whitney" },
+            { actor: "Jack Warden", personaje: "Nelson Longhurst" }
+        ]
+    },
+    "st-elsewhere-1982-serie": {
+        elenco: [
+            { actor: "William Daniels", personaje: "Mark Craig" },
+            { actor: "Ed Begley Jr.", personaje: "Victor Ehrlich" },
+            { actor: "Howie Mandel", personaje: "Wayne Fiscus" },
+            { actor: "Denzel Washington", personaje: "Dr. Philip Chandler" }
+        ]
+    },
     "hoppers-2026": {
         director: "Daniel Chong",
         elenco: [
@@ -43141,6 +43715,16 @@ botonesFiltroMerylStreep.forEach(boton => {
     });
 });
 inicializarFiltroTipoActor('seccion-meryl-streep', 'btn-filtro-merylstreep');
+
+const botonesFiltroDenzelWashington = document.querySelectorAll('.btn-filtro-denzelwashington');
+botonesFiltroDenzelWashington.forEach(boton => {
+    boton.addEventListener('click', function() {
+        botonesFiltroDenzelWashington.forEach(b => b.classList.remove('activo'));
+        this.classList.add('activo');
+        aplicarFiltroTipoYDecadaActor('seccion-denzel-washington', 'btn-filtro-denzelwashington');
+    });
+});
+inicializarFiltroTipoActor('seccion-denzel-washington', 'btn-filtro-denzelwashington');
 
 const botonesFiltroZendaya = document.querySelectorAll('.btn-filtro-zendaya');
 botonesFiltroZendaya.forEach(boton => {
