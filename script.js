@@ -2541,6 +2541,35 @@ const listaMedia = [
     { titulo: "Nosferatu", categoria: "emma-corrin", subtipo: "2020", tipo: "Película", fichaTecnicaId: "nosferatu-2024", poster: "https://image.tmdb.org/t/p/w500/d0B8xDdqBZlzlPEzES8lu5LlNQn.jpg" },
     { titulo: "100 Nights of Hero", categoria: "emma-corrin", subtipo: "2020", tipo: "Película", fichaTecnicaId: "100-nights-of-hero-2025", poster: "https://image.tmdb.org/t/p/w500/kpfQAvmsDVe6nv4f0sqIkaHTjLm.jpg" },
     { titulo: "Pride and Prejudice", categoria: "emma-corrin", subtipo: "2020", tipo: "Serie", fichaTecnicaId: "pride-and-prejudice-2026-serie", poster: "https://image.tmdb.org/t/p/w500/bXXPLMqdWikH5KfdgKcClTssgzQ.jpg" },
+    { titulo: "The Huntress", categoria: "chris-pratt", subtipo: "2000", tipo: "Serie", fichaTecnicaId: "the-huntress-2000-serie", poster: "https://image.tmdb.org/t/p/w500/ceMizkmCteKqux9MYQopeqUDrkW.jpg" },
+    { titulo: "Everwood", categoria: "chris-pratt", subtipo: "2000", tipo: "Serie", fichaTecnicaId: "everwood-2002-serie", poster: "https://image.tmdb.org/t/p/w500/k2y3U5nXskIAzAICvdlkr9VqOuO.jpg" },
+    { titulo: "The Extreme Team", categoria: "chris-pratt", subtipo: "2000", tipo: "Película", fichaTecnicaId: "the-extreme-team-2003", poster: "https://image.tmdb.org/t/p/w500/bCXzCQFWqawHn1XvVHGsZBx0S0B.jpg" },
+    { titulo: "The O.C.", categoria: "chris-pratt", subtipo: "2000", tipo: "Serie", fichaTecnicaId: "the-o-c-2003-serie", poster: "https://image.tmdb.org/t/p/w500/xDc6BMGDaeyalpSZ9KKk7RCBCz5.jpg" },
+    { titulo: "Path of Destruction", categoria: "chris-pratt", subtipo: "2000", tipo: "Película", fichaTecnicaId: "path-of-destruction-2005", poster: "https://image.tmdb.org/t/p/w500/hrgQE2JRt4TWh6NE6YM3S3hYzpD.jpg" },
+    { titulo: "Strangers with Candy", categoria: "chris-pratt", subtipo: "2000", tipo: "Película", fichaTecnicaId: "strangers-with-candy-2006", poster: "https://image.tmdb.org/t/p/w500/hPx4aELIbpf6ZRdHPmBH5h5Qs95.jpg" },
+    { titulo: "Walk the Talk", categoria: "chris-pratt", subtipo: "2000", tipo: "Película", fichaTecnicaId: "walk-the-talk-2007", poster: "https://image.tmdb.org/t/p/w500/afHK15gVKfhgEMkutD2MOVGu6sd.jpg" },
+    { titulo: "Wieners", categoria: "chris-pratt", subtipo: "2000", tipo: "Película", fichaTecnicaId: "wieners-2008", poster: "https://image.tmdb.org/t/p/w500/bEvjo0S31AproMQ0jA4EqpXj0RK.jpg" },
+    { titulo: "Wanted", categoria: "chris-pratt", subtipo: "2000", tipo: "Película", fichaTecnicaId: "wanted-2008", poster: "https://image.tmdb.org/t/p/w500/njy7Pz7ZHZceO7lNfGIHKphY8Hd.jpg" },
+    { titulo: "Jennifer's Body", categoria: "chris-pratt", subtipo: "2000", tipo: "Película", fichaTecnicaId: "jennifers-body-2009", poster: "https://image.tmdb.org/t/p/w500/wrkjsGcFJxcQqR56kJUYAEKKg2T.jpg" },
+    { titulo: "Deep in the Valley", categoria: "chris-pratt", subtipo: "2000", tipo: "Película", fichaTecnicaId: "deep-in-the-valley-2009", poster: "https://image.tmdb.org/t/p/w500/obMNcO8izVF6Zv7crsmwvsDeyK9.jpg" },
+    { titulo: "Take Me Home Tonight", categoria: "chris-pratt", subtipo: "2010", tipo: "Película", fichaTecnicaId: "take-me-home-tonight-2011", poster: "https://image.tmdb.org/t/p/w500/nInduPOusI1alDIC0UttFjDIKsO.jpg" },
+    { titulo: "The Five-Year Engagement", categoria: "chris-pratt", subtipo: "2010", tipo: "Película", fichaTecnicaId: "the-five-year-engagement-2012", poster: "https://image.tmdb.org/t/p/w500/4Bj6pw3ZCo1f2DXP4k7AUDwMTFX.jpg" },
+    { titulo: "10 Years", categoria: "chris-pratt", subtipo: "2010", tipo: "Película", fichaTecnicaId: "10-years-2012", poster: "https://image.tmdb.org/t/p/w500/AuCM5jU751cMLKOtHybzUoL6RaX.jpg" },
+    { titulo: "Delivery Man", categoria: "chris-pratt", subtipo: "2010", tipo: "Película", fichaTecnicaId: "delivery-man-2013", poster: "https://image.tmdb.org/t/p/w500/huXHYDclKT4RM1OvS3O7SXYRAU0.jpg" },
+    { titulo: "The Lego Movie", categoria: "chris-pratt", subtipo: "2010", tipo: "Película", fichaTecnicaId: "the-lego-movie-2014", poster: "https://image.tmdb.org/t/p/w500/lbctonEnewCYZ4FYoTZhs8cidAl.jpg" },
+    { titulo: "Jurassic World", categoria: "chris-pratt", subtipo: "2010", tipo: "Película", fichaTecnicaId: "jurassic-world-2015", poster: "https://image.tmdb.org/t/p/w500/bkXjL03yWPmiuFqxWEp4zSYVZBY.jpg" },
+    { titulo: "The Magnificent Seven", categoria: "chris-pratt", subtipo: "2010", tipo: "Película", fichaTecnicaId: "the-magnificent-seven-2016", poster: "https://image.tmdb.org/t/p/w500/ezcS78TIjgr85pVdaPDd2rSPVNs.jpg" },
+    { titulo: "Jurassic World: Fallen Kingdom", categoria: "chris-pratt", subtipo: "2010", tipo: "Película", fichaTecnicaId: "jurassic-world-fallen-kingdom-2018", poster: "https://image.tmdb.org/t/p/w500/x2Us3jR6ToMJjbcPbLimYoxf6xr.jpg" },
+    { titulo: "The Lego Movie 2: The Second Part", categoria: "chris-pratt", subtipo: "2010", tipo: "Película", fichaTecnicaId: "the-lego-movie-2-the-second-part-2019", poster: "https://image.tmdb.org/t/p/w500/QTESAsBVZwjtGJNDP7utiGV37z.jpg" },
+    { titulo: "The Kid", categoria: "chris-pratt", subtipo: "2010", tipo: "Película", fichaTecnicaId: "the-kid-2019", poster: "https://image.tmdb.org/t/p/w500/62kTr2OP9itiyboPCpbhdvty9eV.jpg" },
+    { titulo: "The Tomorrow War", categoria: "chris-pratt", subtipo: "2020", tipo: "Película", fichaTecnicaId: "the-tomorrow-war-2021", poster: "https://image.tmdb.org/t/p/w500/34nDCQZwaEvsy4CFO5hkGRFDCVU.jpg" },
+    { titulo: "The Terminal List", categoria: "chris-pratt", subtipo: "2020", tipo: "Serie", fichaTecnicaId: "the-terminal-list-2022-serie", poster: "https://image.tmdb.org/t/p/w500/xyFAzP7RKK8cARCSalIZ9A9T0jV.jpg" },
+    { titulo: "The Guardians of the Galaxy Holiday Special", categoria: "chris-pratt", subtipo: "2020", tipo: "Película", fichaTecnicaId: "the-guardians-of-the-galaxy-holiday-special-2022", poster: "https://image.tmdb.org/t/p/w500/8dqXyslZ2hv49Oiob9UjlGSHSTR.jpg" },
+    { titulo: "Jurassic World Dominion", categoria: "chris-pratt", subtipo: "2020", tipo: "Película", fichaTecnicaId: "jurassic-world-dominion-2022", poster: "https://image.tmdb.org/t/p/w500/jbAvCACjLf1ZG0unB2tdmx5HAf1.jpg" },
+    { titulo: "The Garfield Movie", categoria: "chris-pratt", subtipo: "2020", tipo: "Película", fichaTecnicaId: "the-garfield-movie-2024", poster: "https://image.tmdb.org/t/p/w500/xYduFGuch9OwbCOEUiamml18ZoB.jpg" },
+    { titulo: "The Electric State", categoria: "chris-pratt", subtipo: "2020", tipo: "Película", fichaTecnicaId: "the-electric-state-2025", poster: "https://image.tmdb.org/t/p/w500/sI2NiMU8o65hmIMY0JI9CjJ0p7f.jpg" },
+    { titulo: "Mercy", categoria: "chris-pratt", subtipo: "2020", tipo: "Película", fichaTecnicaId: "mercy-2026", poster: "https://image.tmdb.org/t/p/w500/pyok1kZJCfyuFapYXzHcy7BLlQa.jpg" },
+    { titulo: "What's Your Number?", categoria: "chris-pratt", subtipo: "2010", tipo: "Película", fichaTecnicaId: "whats-your-number-2011", poster: "https://image.tmdb.org/t/p/w500/eqn3UeXMY9W1Ow3jIZ6COqbjUWX.jpg" },
     { titulo: "Bride Wars", categoria: "chris-pratt", subtipo: "2000", tipo: "Película", fichaTecnicaId: "bride-wars-2009", poster: "https://image.tmdb.org/t/p/w500/py9ZnLM38LvQe9XmbZnvv1hwon.jpg" },
     { titulo: "Parks and Recreation", categoria: "chris-pratt", subtipo: "2000", tipo: "Serie", fichaTecnicaId: "parks-and-recreation-serie", poster: "https://image.tmdb.org/t/p/original/6KrY1WOj8UaCtrEAIW9rLh0UtD6.jpg" },
     { titulo: "Moneyball", categoria: "chris-pratt", subtipo: "2010", tipo: "Película", fichaTecnicaId: "moneyball-2011", poster: "https://m.media-amazon.com/images/I/61Ify4mS7IL._AC_UF894,1000_QL80_.jpg" },
@@ -13368,6 +13397,7 @@ var ORDEN_LANZAMIENTO_CARTILLAS = {
     "seccion-elizabeth-taylor": {"Giant": "1956-01-01", "Father of the Bride": "1950-05-18", "The Big Hangover": "1950-05-26", "Father's Little Dividend": "1951-04-05", "A Place in the Sun": "1951-08-28", "Love Is Better Than Ever": "1952-02-23", "Ivanhoe": "1952-07-31", "The Girl Who Had Everything": "1953-03-27", "Rhapsody": "1954-04-16", "Elephant Walk": "1954-04-21", "Beau Brummell": "1954-11-16", "The Last Time I Saw Paris": "1954-11-18", "Raintree County": "1957-12-20", "Cat on a Hot Tin Roof": "1958-01-01", "Suddenly, Last Summer": "1959-01-01", "BUtterfield 8": "1960-11-04", "Cleopatra": "1963-01-01", "The V.I.P.s": "1963-09-19", "The Sandpiper": "1965-06-23", "Who's Afraid of Virginia Woolf?": "1966-06-22", "The Taming of the Shrew": "1967-03-23", "Reflections in a Golden Eye": "1967-10-13", "Doctor Faustus": "1967-10-10", "The Comedians": "1967-10-31", "Boom!": "1968-05-26", "Secret Ceremony": "1968-10-23", "The Only Game in Town": "1970-01-21", "Under Milk Wood": "1973-01-21", "X, Y & Zee": "1972-01-21", "Hammersmith Is Out": "1972-05-12", "Night Watch": "1973-11-08", "Ash Wednesday": "1973-11-01", "Identikit": "1974-09-26", "The Blue Bird": "1976-04-30", "Victory at Entebbe": "1976-12-13", "A Little Night Music": "1977-09-30", "The Mirror Crack'd": "1980-09-19", "Between Friends": "1983-09-11", "Malice in Wonderland": "1985-05-12", "There Must Be a Pony": "1986-10-05", "Poker Alice": "1987-05-22", "Young Toscanini": "1988-10-07", "Sweet Bird of Youth": "1989-10-01", "The Flintstones": "1994-05-27", "These Old Broads": "2001-02-12", "There's One Born Every Minute": "1942-06-26", "Lassie Come Home": "1943-12-01", "The White Cliffs of Dover": "1944-05-11", "National Velvet": "1945-01-26", "Courage of Lassie": "1946-11-08", "Life with Father": "1947-09-13", "Cynthia": "1947-08-29", "A Date with Judy": "1948-07-29", "Julia Misbehaves": "1948-08-08", "Little Women": "1949-03-10", "Conspirator": "1949-07-28", "North and South": "1985-01-01", "Divorce His, Divorce Hers": "1973-01-01"},
     "seccion-greta-gerwig-actriz": {"White Noise": "2022-01-01", "Greenberg": "2010-03-26", "Art House": "2010-01-01", "Northern Comfort": "2010-05-28", "The Dish & the Spoon": "2011-03-12", "No Strings Attached": "2011-01-21", "Damsels in Distress": "2012-04-06", "Arthur": "2011-04-08", "China, IL": "2011-01-01", "Lola Versus": "2012-04-24", "To Rome with Love": "2012-01-01", "Frances Ha": "2013-05-17", "Eden": "2014-11-19", "The Humbling": "2014-01-01", "Mistress America": "2015-08-14", "Maggie's Plan": "2016-05-20", "Wiener-Dog": "2016-06-24", "Jackie": "2016-01-01", "20th Century Women": "2016-12-28", "Isle of Dogs": "2018-01-01", "LOL": "2006-03-13", "Hannah Takes the Stairs": "2007-08-22", "Baghead": "2008-01-01", "Yeast": "2008-03-10", "Nights and Weekends": "2008-10-10", "You Wont Miss Me": "2009-01-16", "The House of the Devil": "2009-10-30", "A NY Thing": "2009-09-19"},
     "seccion-chris-evans": {"Fantastic Four": "2005-07-08", "Fantastic Four: Rise of the Silver Surfer": "2007-06-15", "Captain America: The First Avenger": "2011-07-22", "The Avengers": "2012-05-04", "Captain America: The Winter Soldier": "2014-04-04", "Avengers: Age of Ultron": "2015-05-01", "Captain America: Civil War": "2016-05-06", "Spider-Man: Homecoming": "2017-07-07", "Avengers: Infinity War": "2018-04-27", "Avengers: Endgame": "2019-04-26", "Lightyear": "2022-06-17", "The Gray Man": "2022-07-22", "Deadpool & Wolverine": "2024-07-26", "Honey Don’t!": "2025-08-22", "Materialists": "2025-06-13", "Sacrifice": "2024-01-01", "Defending Jacob": "2020-01-01", "Scott Pilgrim Takes Off": "2023-01-01", "Ghosted": "2023-01-01", "Pain Hustlers": "2023-10-20", "Red One": "2024-11-15", "The Losers": "2010-04-23", "Scott Pilgrim vs. the World": "2010-08-13", "Puncture": "2011-09-23", "What's Your Number?": "2011-09-30", "The Iceman": "2012-01-01", "Snowpiercer": "2013-01-01", "Push": "2009-02-06", "The Loss of a Teardrop Diamond": "2008-01-01", "Street Kings": "2008-01-01", "Battle for Terra": "2009-05-01", "The Nanny Diaries": "2007-08-24", "Sunshine": "2007-01-01", "TMNT": "2007-03-23", "Fierce People": "2006-01-01", "London": "2006-02-10", "Cellular": "2004-09-10", "The Perfect Score": "2004-01-01", "Not Another Teen Movie": "2001-12-07", "Boston Public": "2000-01-01", "The Newcomers": "2000-10-01", "Opposite Sex": "2000-01-01", "Before We Go": "2015-09-04", "Playing It Cool": "2015-05-08", "Gifted": "2017-01-01", "The Red Sea Diving Resort": "2019-07-28", "Knives Out": "2019-01-01"},
+    "seccion-chris-pratt": {"Bride Wars": "2009-01-09", "Parks and Recreation": "2009-04-09", "Moneyball": "2011-09-23", "Zero Dark Thirty": "2012-12-19", "Movie 43": "2013-01-25", "Her": "2013-12-18", "Guardians of the Galaxy": "2014-08-01", "Passengers": "2016-12-21", "Guardians of the Galaxy Vol. 2": "2017-05-05", "Avengers: Infinity War": "2018-04-27", "Avengers: Endgame": "2019-04-26", "Onward": "2020-03-06", "Thor: Love and Thunder": "2022-07-08", "The Super Mario Bros. Movie": "2023-04-05", "Guardians of the Galaxy Vol. 3": "2023-05-05", "The Super Mario Galaxy Movie": "2026-04-03", "What's Your Number?": "2011-09-30", "The Electric State": "2025-01-01", "The Garfield Movie": "2024-01-01", "The Terminal List": "2022-01-01", "Jurassic World Dominion": "2022-06-10", "The Tomorrow War": "2021-01-01", "The Guardians of the Galaxy Holiday Special": "2022-01-01", "The Lego Movie": "2014-01-01", "Jurassic World": "2015-01-01", "The Magnificent Seven": "2016-01-01", "Jurassic World: Fallen Kingdom": "2018-06-22", "The Kid": "2019-03-08", "The Lego Movie 2: The Second Part": "2019-01-01", "Delivery Man": "2013-01-01", "The Five-Year Engagement": "2012-04-27", "Take Me Home Tonight": "2011-01-01", "Jennifer's Body": "2009-01-01", "Wanted": "2008-06-19", "Deep in the Valley": "2009-09-30", "Wieners": "2008-06-03", "Walk the Talk": "2007-06-15", "Strangers with Candy": "2006-06-28", "Path of Destruction": "2005-09-24", "The Extreme Team": "2003-01-01", "The O.C.": "2003-01-01", "Everwood": "2002-01-01", "The Huntress": "2000-01-01", "Mercy": "2026-01-01", "10 Years": "2012-09-14"},
     'seccion-isabela-merced': {
         'Spirit Untamed': '2021-06-04', 'Sweet Girl': '2021-08-20', 'Maya and the Three': '2021-10-22',
         'Spirit & Friends': '2022-02-12', 'Father of the Bride': '2022-06-16', 'Rosaline': '2022-10-14',
@@ -19153,6 +19183,18 @@ if (btnVolverFichaHawkeyeSerie) {
     }
 });
 
+["the-electric-state-2025", "the-garfield-movie-2024", "the-terminal-list-2022-serie", "jurassic-world-dominion-2022", "the-tomorrow-war-2021", "the-guardians-of-the-galaxy-holiday-special-2022", "the-lego-movie-2014", "jurassic-world-2015", "the-magnificent-seven-2016", "jurassic-world-fallen-kingdom-2018", "the-kid-2019", "the-lego-movie-2-the-second-part-2019", "delivery-man-2013", "the-five-year-engagement-2012", "take-me-home-tonight-2011", "jennifers-body-2009", "wanted-2008", "deep-in-the-valley-2009", "wieners-2008", "walk-the-talk-2007", "strangers-with-candy-2006", "path-of-destruction-2005", "the-extreme-team-2003", "the-o-c-2003-serie", "everwood-2002-serie", "the-huntress-2000-serie"].forEach(id => {
+    const btn = document.getElementById('btn-volver-ficha-' + id);
+    if (btn) {
+        btn.addEventListener('click', () => {
+            const seccionFicha = document.getElementById('seccion-ficha-' + id);
+            const idOrigen = seccionFicha ? seccionFicha.dataset.origen : '';
+            const seccionOrigen = idOrigen ? document.getElementById(idOrigen) : null;
+            cambiarSeccion(seccionOrigen || document.getElementById('seccion-chris-pratt'));
+        });
+    }
+});
+
 ["parks-and-recreation-serie", "moneyball-2011", "passengers-2016"].forEach(id => {
     const btn = document.getElementById('btn-volver-ficha-' + id);
     if (btn) {
@@ -19527,6 +19569,32 @@ const btnVolverFichaLegoJurassicWorld = document.getElementById('btn-volver-fich
 // nueva, mientras el juego ya esté agregado a alguna colección.
 // ==========================================
 const FICHAS_TECNICAS_TITULOS = {
+    "the-electric-state-2025": "The Electric State",
+    "the-garfield-movie-2024": "The Garfield Movie",
+    "the-terminal-list-2022-serie": "The Terminal List",
+    "jurassic-world-dominion-2022": "Jurassic World Dominion",
+    "the-tomorrow-war-2021": "The Tomorrow War",
+    "the-guardians-of-the-galaxy-holiday-special-2022": "The Guardians of the Galaxy Holiday Special",
+    "the-lego-movie-2014": "The Lego Movie",
+    "jurassic-world-2015": "Jurassic World",
+    "the-magnificent-seven-2016": "The Magnificent Seven",
+    "jurassic-world-fallen-kingdom-2018": "Jurassic World: Fallen Kingdom",
+    "the-kid-2019": "The Kid",
+    "the-lego-movie-2-the-second-part-2019": "The Lego Movie 2: The Second Part",
+    "delivery-man-2013": "Delivery Man",
+    "the-five-year-engagement-2012": "The Five-Year Engagement",
+    "take-me-home-tonight-2011": "Take Me Home Tonight",
+    "jennifers-body-2009": "Jennifer's Body",
+    "wanted-2008": "Wanted",
+    "deep-in-the-valley-2009": "Deep in the Valley",
+    "wieners-2008": "Wieners",
+    "walk-the-talk-2007": "Walk the Talk",
+    "strangers-with-candy-2006": "Strangers with Candy",
+    "path-of-destruction-2005": "Path of Destruction",
+    "the-extreme-team-2003": "The Extreme Team",
+    "the-o-c-2003-serie": "The O.C.",
+    "everwood-2002-serie": "Everwood",
+    "the-huntress-2000-serie": "The Huntress",
     "defending-jacob-2020-serie": "Defending Jacob",
     "scott-pilgrim-takes-off-2023-serie": "Scott Pilgrim Takes Off",
     "ghosted-2023": "Ghosted",
@@ -21257,6 +21325,285 @@ function inyectarReparto(seccionFichaId, elenco, director) {
 }
 
 const REPARTO_PELICULAS = {
+    "the-electric-state-2025": {
+        director: "Joe Russo, Anthony Russo",
+        elenco: [
+            { actor: "Millie Bobby Brown", personaje: "Michelle" },
+            { actor: "Chris Pratt", personaje: "Keats" },
+            { actor: "Ke Huy Quan", personaje: "Dr. Amherst / P.C. (voz)" },
+            { actor: "Jason Alexander", personaje: "Ted / Wingman" },
+            { actor: "Woody Norman", personaje: "Christopher" },
+            { actor: "Giancarlo Esposito", personaje: "Coronel Bradbury / The Marshall" }
+        ]
+    },
+    "the-garfield-movie-2024": {
+        director: "Mark Dindal",
+        elenco: [
+            { actor: "Chris Pratt", personaje: "Garfield (voz)" },
+            { actor: "Samuel L. Jackson", personaje: "Vic (voz)" },
+            { actor: "Hannah Waddingham", personaje: "Jinx (voz)" },
+            { actor: "Ving Rhames", personaje: "Otto (voz)" },
+            { actor: "Nicholas Hoult", personaje: "Jon (voz)" },
+            { actor: "Cecily Strong", personaje: "Marge Malone (voz)" }
+        ]
+    },
+    "the-terminal-list-2022-serie": {
+        elenco: [
+            { actor: "Chris Pratt", personaje: "James Reece" },
+            { actor: "Constance Wu", personaje: "Katie Buranek" },
+            { actor: "Jared Shaw", personaje: "Ernest 'Boozer' Vickers" },
+            { actor: "Taylor Kitsch", personaje: "Ben Edwards" },
+            { actor: "Jeanne Tripplehorn", personaje: "Secretaria Hartley" },
+            { actor: "Riley Keough", personaje: "Lauren Reece" }
+        ]
+    },
+    "jurassic-world-dominion-2022": {
+        director: "Colin Trevorrow",
+        elenco: [
+            { actor: "Chris Pratt", personaje: "Owen Grady" },
+            { actor: "Bryce Dallas Howard", personaje: "Claire Dearing" },
+            { actor: "Laura Dern", personaje: "Ellie Sattler" },
+            { actor: "Sam Neill", personaje: "Alan Grant" },
+            { actor: "Jeff Goldblum", personaje: "Ian Malcolm" },
+            { actor: "DeWanda Wise", personaje: "Kayla Watts" }
+        ]
+    },
+    "the-tomorrow-war-2021": {
+        director: "Chris McKay",
+        elenco: [
+            { actor: "Chris Pratt", personaje: "Dan Forester" },
+            { actor: "Yvonne Strahovski", personaje: "Coronel Muri Forester" },
+            { actor: "J.K. Simmons", personaje: "James Forester" },
+            { actor: "Betty Gilpin", personaje: "Emmy Forester" },
+            { actor: "Sam Richardson", personaje: "Charlie" },
+            { actor: "Edwin Hodge", personaje: "Dorian" }
+        ]
+    },
+    "the-guardians-of-the-galaxy-holiday-special-2022": {
+        director: "James Gunn",
+        elenco: [
+            { actor: "Chris Pratt", personaje: "Peter Quill / Star-Lord" },
+            { actor: "Dave Bautista", personaje: "Drax" },
+            { actor: "Karen Gillan", personaje: "Nebula" },
+            { actor: "Pom Klementieff", personaje: "Mantis" },
+            { actor: "Vin Diesel", personaje: "Groot (voz)" },
+            { actor: "Bradley Cooper", personaje: "Rocket (voz)" }
+        ]
+    },
+    "the-lego-movie-2014": {
+        director: "Phil Lord, Christopher Miller",
+        elenco: [
+            { actor: "Chris Pratt", personaje: "Emmet Brickowski (voz)" },
+            { actor: "Elizabeth Banks", personaje: "Wyldstyle / Lucy (voz)" },
+            { actor: "Will Ferrell", personaje: "Lord Business (voz)" },
+            { actor: "Morgan Freeman", personaje: "Vitruvius (voz)" },
+            { actor: "Will Arnett", personaje: "Batman / Bruce Wayne (voz)" },
+            { actor: "Liam Neeson", personaje: "Bad Cop / Good Cop (voz)" }
+        ]
+    },
+    "jurassic-world-2015": {
+        director: "Colin Trevorrow",
+        elenco: [
+            { actor: "Chris Pratt", personaje: "Owen" },
+            { actor: "Bryce Dallas Howard", personaje: "Claire" },
+            { actor: "Irrfan Khan", personaje: "Masrani" },
+            { actor: "Vincent D'Onofrio", personaje: "Hoskins" },
+            { actor: "Ty Simpkins", personaje: "Gray" },
+            { actor: "Nick Robinson", personaje: "Zach" }
+        ]
+    },
+    "the-magnificent-seven-2016": {
+        director: "Antoine Fuqua",
+        elenco: [
+            { actor: "Denzel Washington", personaje: "Sam Chisolm" },
+            { actor: "Chris Pratt", personaje: "Joshua Farraday" },
+            { actor: "Ethan Hawke", personaje: "Goodnight Robicheaux" },
+            { actor: "Vincent D'Onofrio", personaje: "Jack Horne" },
+            { actor: "Lee Byung-hun", personaje: "Billy Rocks" },
+            { actor: "Manuel Garcia-Rulfo", personaje: "Vasquez" }
+        ]
+    },
+    "jurassic-world-fallen-kingdom-2018": {
+        director: "J. A. Bayona",
+        elenco: [
+            { actor: "Chris Pratt", personaje: "Owen Grady" },
+            { actor: "Bryce Dallas Howard", personaje: "Claire Dearing" },
+            { actor: "Rafe Spall", personaje: "Eli Mills" },
+            { actor: "Justice Smith", personaje: "Franklin Webb" },
+            { actor: "Daniella Pineda", personaje: "Zia Rodriguez" },
+            { actor: "James Cromwell", personaje: "Benjamin Lockwood" }
+        ]
+    },
+    "the-kid-2019": {
+        director: "Vincent D'Onofrio",
+        elenco: [
+            { actor: "Ethan Hawke", personaje: "Sheriff Pat Garrett" },
+            { actor: "Dane DeHaan", personaje: "Billy 'The Kid' Bonney" },
+            { actor: "Jake Schur", personaje: "Rio Cutler" },
+            { actor: "Leila George", personaje: "Sara Cutler" },
+            { actor: "Adam Baldwin", personaje: "Bob Orlinger" },
+            { actor: "Chris Pratt", personaje: "Grant Cutler" }
+        ]
+    },
+    "the-lego-movie-2-the-second-part-2019": {
+        director: "Mike Mitchell",
+        elenco: [
+            { actor: "Chris Pratt", personaje: "Emmet Brickowski / Rex Dangervest (voz)" },
+            { actor: "Elizabeth Banks", personaje: "Wyldstyle / Lucy (voz)" },
+            { actor: "Will Arnett", personaje: "Batman (voz)" },
+            { actor: "Tiffany Haddish", personaje: "Reina Watevra Wa'Nabi (voz)" },
+            { actor: "Stephanie Beatriz", personaje: "General Mayhem / Sweet Mayhem (voz)" },
+            { actor: "Alison Brie", personaje: "Unikitty / Ultrakatty (voz)" }
+        ]
+    },
+    "delivery-man-2013": {
+        director: "Ken Scott",
+        elenco: [
+            { actor: "Vince Vaughn", personaje: "David" },
+            { actor: "Cobie Smulders", personaje: "Emma" },
+            { actor: "Chris Pratt", personaje: "Brett" },
+            { actor: "Britt Robertson", personaje: "Kristen" },
+            { actor: "Jack Reynor", personaje: "Josh" },
+            { actor: "Bobby Moynihan", personaje: "Aleksy" }
+        ]
+    },
+    "the-five-year-engagement-2012": {
+        director: "Nicholas Stoller",
+        elenco: [
+            { actor: "Jason Segel", personaje: "Tom Solomon" },
+            { actor: "Emily Blunt", personaje: "Violet Barnes" },
+            { actor: "Rhys Ifans", personaje: "Winton Childs" },
+            { actor: "Chris Pratt", personaje: "Alex Eilhauer" },
+            { actor: "Alison Brie", personaje: "Suzie Barnes" },
+            { actor: "Jacki Weaver", personaje: "Sylvia Dickerson-Barnes" }
+        ]
+    },
+    "take-me-home-tonight-2011": {
+        director: "Michael Dowse",
+        elenco: [
+            { actor: "Topher Grace", personaje: "Matt Franklin" },
+            { actor: "Anna Faris", personaje: "Wendy Franklin" },
+            { actor: "Dan Fogler", personaje: "Barry Nathan" },
+            { actor: "Teresa Palmer", personaje: "Tori Frederking" },
+            { actor: "Chris Pratt", personaje: "Kyle Masterson" },
+            { actor: "Michael Biehn", personaje: "Bill Franklin" }
+        ]
+    },
+    "jennifers-body-2009": {
+        director: "Karyn Kusama",
+        elenco: [
+            { actor: "Megan Fox", personaje: "Jennifer" },
+            { actor: "Amanda Seyfried", personaje: "Needy" },
+            { actor: "Johnny Simmons", personaje: "Chip" },
+            { actor: "Adam Brody", personaje: "Nikolai" },
+            { actor: "Chris Pratt", personaje: "Roman Duda" }
+        ]
+    },
+    "wanted-2008": {
+        director: "Timur Bekmambetov",
+        elenco: [
+            { actor: "James McAvoy", personaje: "Wesley Gibson" },
+            { actor: "Angelina Jolie", personaje: "Fox" },
+            { actor: "Morgan Freeman", personaje: "Sloan" },
+            { actor: "Terence Stamp", personaje: "Pekwarsky" },
+            { actor: "Thomas Kretschmann", personaje: "Cross" },
+            { actor: "Chris Pratt", personaje: "Barry" }
+        ]
+    },
+    "deep-in-the-valley-2009": {
+        director: "Christian Forte",
+        elenco: [
+            { actor: "Chris Pratt", personaje: "Lester" },
+            { actor: "Brendan Hines", personaje: "Carl" },
+            { actor: "Scott Caan", personaje: "Rod Cannon" },
+            { actor: "Rachel Specter", personaje: "Bambi" },
+            { actor: "Denise Richards", personaje: "Autumn Bliss" },
+            { actor: "Kate Albrecht", personaje: "Daphne" }
+        ]
+    },
+    "wieners-2008": {
+        director: "Mark Steilen",
+        elenco: [
+            { actor: "Kenan Thompson", personaje: "Wyatt" },
+            { actor: "Zachary Levi", personaje: "Ben" },
+            { actor: "Fran Kranz", personaje: "Joel" },
+            { actor: "Jenny McCarthy", personaje: "Sra. Isaac" },
+            { actor: "Chris Pratt", personaje: "Bobby" }
+        ]
+    },
+    "walk-the-talk-2007": {
+        director: "Matthew Allen",
+        elenco: [
+            { actor: "Cary Elwes", personaje: "Erik" },
+            { actor: "Katie Cassidy", personaje: "Jessie" },
+            { actor: "Evan Ellingson", personaje: "Roy Naybor" },
+            { actor: "Illeana Douglas", personaje: "Jill" },
+            { actor: "Chris Pratt", personaje: "Cam" },
+            { actor: "Katie Finneran", personaje: "Linda" }
+        ]
+    },
+    "strangers-with-candy-2006": {
+        director: "Paul Dinello",
+        elenco: [
+            { actor: "Amy Sedaris", personaje: "Jerri Blank" },
+            { actor: "Stephen Colbert", personaje: "Chuck Noblet" },
+            { actor: "Paul Dinello", personaje: "Geoffrey Jellineck" },
+            { actor: "Philip Seymour Hoffman", personaje: "Henry" },
+            { actor: "Ian Holm", personaje: "Dr. Putney" },
+            { actor: "Chris Pratt", personaje: "Brason" }
+        ]
+    },
+    "path-of-destruction-2005": {
+        director: "Stephen Furst",
+        elenco: [
+            { actor: "Danica McKellar", personaje: "Katherine Stern" },
+            { actor: "Chris Pratt", personaje: "Nathan McCain" },
+            { actor: "Stephen Furst", personaje: "Terry" },
+            { actor: "Franklin Dennis Jones", personaje: "Coronel Thomas Miller" },
+            { actor: "David Keith", personaje: "Roy Stark" },
+            { actor: "Richard Wharton", personaje: "Dr. Van Owen" }
+        ]
+    },
+    "the-extreme-team-2003": {
+        director: "Leslie Libman",
+        elenco: [
+            { actor: "Jay Saussey", personaje: "Carrie" },
+            { actor: "Ben Baker", personaje: "Eric Blenhein" },
+            { actor: "Owen Black", personaje: "Randy" },
+            { actor: "Emma Lung", personaje: "Kelly" },
+            { actor: "Bai Ling", personaje: "RJ" },
+            { actor: "Chris Pratt", personaje: "Keenan" }
+        ]
+    },
+    "the-o-c-2003-serie": {
+        elenco: [
+            { actor: "Peter Gallagher", personaje: "Sandy Cohen" },
+            { actor: "Kelly Rowan", personaje: "Kirsten Cohen" },
+            { actor: "Ben McKenzie", personaje: "Ryan Atwood" },
+            { actor: "Adam Brody", personaje: "Seth Cohen" },
+            { actor: "Melinda Clarke", personaje: "Julie Cooper" },
+            { actor: "Chris Pratt", personaje: "Ché" }
+        ]
+    },
+    "everwood-2002-serie": {
+        elenco: [
+            { actor: "Treat Williams", personaje: "Andrew Brown" },
+            { actor: "Gregory Smith", personaje: "Ephram Brown" },
+            { actor: "Emily VanCamp", personaje: "Amy Abbott" },
+            { actor: "Debra Mooney", personaje: "Edna Harper" },
+            { actor: "John Beasley", personaje: "Irv Harper" },
+            { actor: "Chris Pratt", personaje: "Bright Abbott" }
+        ]
+    },
+    "the-huntress-2000-serie": {
+        elenco: [
+            { actor: "Annette O'Toole", personaje: "Dottie Thorson" },
+            { actor: "Jordana Spiro", personaje: "Brandi Thorson" },
+            { actor: "Luis Antonio Ramos", personaje: "Ricky Guzman" },
+            { actor: "James Remar", personaje: "Tiny Bellows" },
+            { actor: "Chris Pratt", personaje: "Nick Owens" }
+        ]
+    },
     "defending-jacob-2020-serie": {
         elenco: [
             { actor: "Chris Evans", personaje: "Andy Barber" },
