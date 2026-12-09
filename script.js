@@ -2557,6 +2557,37 @@ const listaMedia = [
     { titulo: "The Super Mario Galaxy Movie", categoria: "chris-pratt", subtipo: "2020", tipo: "Película", fichaTecnicaId: "the-super-mario-galaxy-movie-2026", poster: "https://image.tmdb.org/t/p/w500/bIMyyqHs9087tvi5dU7RDgzQeWm.jpg" },
     { titulo: "Zero Dark Thirty", categoria: "chris-pratt", subtipo: "2010", tipo: "Película", fichaTecnicaId: "zero-dark-thirty-2012", poster: "https://image.tmdb.org/t/p/w500/coeTvXKAYZlrcIfsCfYV5Hw1npu.jpg" },
     { titulo: "Movie 43", categoria: "chris-pratt", subtipo: "2010", tipo: "Película", fichaTecnicaId: "movie-43-2013", poster: "https://image.tmdb.org/t/p/w500/uYa06GxHsCsELx9vOQ11vsT0Aa6.jpg" },
+    { titulo: "Boston Public", categoria: "chris-evans", subtipo: "2000", tipo: "Serie", fichaTecnicaId: "boston-public-2000-serie", poster: "https://image.tmdb.org/t/p/w500/yUEMfetlqwab7mOzrZIoAOGwfKi.jpg" },
+    { titulo: "Opposite Sex", categoria: "chris-evans", subtipo: "2000", tipo: "Serie", fichaTecnicaId: "opposite-sex-2000-serie", poster: "https://image.tmdb.org/t/p/w500/oYSX5NFjFbHPVMbo26M3VJtPYYl.jpg" },
+    { titulo: "The Newcomers", categoria: "chris-evans", subtipo: "2000", tipo: "Película", fichaTecnicaId: "the-newcomers-2000", poster: "https://image.tmdb.org/t/p/w500/cTMbdhhrMfQpL2drdcAzKoNCQVq.jpg" },
+    { titulo: "Not Another Teen Movie", categoria: "chris-evans", subtipo: "2000", tipo: "Película", fichaTecnicaId: "not-another-teen-movie-2001", poster: "https://image.tmdb.org/t/p/w500/9ZaGxvj1mqdKVLpSloq4mzS7SK6.jpg" },
+    { titulo: "The Perfect Score", categoria: "chris-evans", subtipo: "2000", tipo: "Película", fichaTecnicaId: "the-perfect-score-2004", poster: "https://image.tmdb.org/t/p/w500/xflTliVBvCztaLzTJx9luHnSqwD.jpg" },
+    { titulo: "Cellular", categoria: "chris-evans", subtipo: "2000", tipo: "Película", fichaTecnicaId: "cellular-2004", poster: "https://image.tmdb.org/t/p/w500/bNewNDngsYMCmzYJJjKY0SNy65q.jpg" },
+    { titulo: "Fierce People", categoria: "chris-evans", subtipo: "2000", tipo: "Película", fichaTecnicaId: "fierce-people-2006", poster: "https://image.tmdb.org/t/p/w500/mv4WXcAudHDCxm8xFvVDvqAl36f.jpg" },
+    { titulo: "London", categoria: "chris-evans", subtipo: "2000", tipo: "Película", fichaTecnicaId: "london-2005", poster: "https://image.tmdb.org/t/p/w500/zvNHklUZcrwdN8xpL7Vsqedru5l.jpg" },
+    { titulo: "Sunshine", categoria: "chris-evans", subtipo: "2000", tipo: "Película", fichaTecnicaId: "sunshine-2007", poster: "https://image.tmdb.org/t/p/w500/oKGGeJ8qvm0UmClz43VJ31fzPP7.jpg" },
+    { titulo: "TMNT", categoria: "chris-evans", subtipo: "2000", tipo: "Película", fichaTecnicaId: "tmnt-2007", poster: "https://image.tmdb.org/t/p/w500/poi1xctCgyzTRkNwiVYp6auQNhj.jpg" },
+    { titulo: "The Nanny Diaries", categoria: "chris-evans", subtipo: "2000", tipo: "Película", fichaTecnicaId: "the-nanny-diaries-2007", poster: "https://image.tmdb.org/t/p/w500/8hX6rcxnCidaqegPCyeFm9PODBn.jpg" },
+    { titulo: "The Loss of a Teardrop Diamond", categoria: "chris-evans", subtipo: "2000", tipo: "Película", fichaTecnicaId: "the-loss-of-a-teardrop-diamond-2008", poster: "https://image.tmdb.org/t/p/w500/2immR0qBuTDab4Wx3iigKepAOV7.jpg" },
+    { titulo: "Street Kings", categoria: "chris-evans", subtipo: "2000", tipo: "Película", fichaTecnicaId: "street-kings-2008", poster: "https://image.tmdb.org/t/p/w500/iTO7sBfVTr7LUqiFtGeFW7g2Ncf.jpg" },
+    { titulo: "Push", categoria: "chris-evans", subtipo: "2000", tipo: "Película", fichaTecnicaId: "push-2009", poster: "https://image.tmdb.org/t/p/w500/fHStfRjQGstuqtUz4Q22lbFU58M.jpg" },
+    { titulo: "Battle for Terra", categoria: "chris-evans", subtipo: "2000", tipo: "Película", fichaTecnicaId: "battle-for-terra-2007", poster: "https://image.tmdb.org/t/p/w500/iAcPYIsYwFqAyY7KctWkkdkJGhI.jpg" },
+    { titulo: "The Losers", categoria: "chris-evans", subtipo: "2010", tipo: "Película", fichaTecnicaId: "the-losers-2010", poster: "https://image.tmdb.org/t/p/w500/e5oD3fuQpjZ8Po6WNW0VkUJmW52.jpg" },
+    { titulo: "Scott Pilgrim vs. the World", categoria: "chris-evans", subtipo: "2010", tipo: "Película", fichaTecnicaId: "scott-pilgrim-vs-the-world-2010", poster: "https://image.tmdb.org/t/p/w500/g5IoYeudx9XBEfwNL0fHvSckLBz.jpg" },
+    { titulo: "Puncture", categoria: "chris-evans", subtipo: "2010", tipo: "Película", fichaTecnicaId: "puncture-2011", poster: "https://image.tmdb.org/t/p/w500/sQD8NLW8ZsKHZMx9n7dLHSDgseH.jpg" },
+    { titulo: "What's Your Number?", categoria: "chris-evans", subtipo: "2010", tipo: "Película", fichaTecnicaId: "whats-your-number-2011", poster: "https://image.tmdb.org/t/p/w500/eqn3UeXMY9W1Ow3jIZ6COqbjUWX.jpg" },
+    { titulo: "The Iceman", categoria: "chris-evans", subtipo: "2010", tipo: "Película", fichaTecnicaId: "the-iceman-2012", poster: "https://image.tmdb.org/t/p/w500/3edygPSm9XdISHza8zqHUVAQHAD.jpg" },
+    { titulo: "Snowpiercer", categoria: "chris-evans", subtipo: "2010", tipo: "Película", fichaTecnicaId: "snowpiercer-2013", poster: "https://image.tmdb.org/t/p/w500/kw6YQudA0TMcNmGUGy5XIw7zbnV.jpg" },
+    { titulo: "Playing It Cool", categoria: "chris-evans", subtipo: "2010", tipo: "Película", fichaTecnicaId: "playing-it-cool-2014", poster: "https://image.tmdb.org/t/p/w500/96htqghZlKctNJqDLo2DuC9PEap.jpg" },
+    { titulo: "Before We Go", categoria: "chris-evans", subtipo: "2010", tipo: "Película", fichaTecnicaId: "before-we-go-2014", poster: "https://image.tmdb.org/t/p/w500/qBnkNKjbJV0E8GvEPidBS1nIRWD.jpg" },
+    { titulo: "Gifted", categoria: "chris-evans", subtipo: "2010", tipo: "Película", fichaTecnicaId: "gifted-2017", poster: "https://image.tmdb.org/t/p/w500/9Ts7Vc4wLlpI9oox9mkVUE1tBHy.jpg" },
+    { titulo: "Knives Out", categoria: "chris-evans", subtipo: "2010", tipo: "Película", fichaTecnicaId: "knives-out-2019", poster: "https://image.tmdb.org/t/p/w500/pThyQovXQrw2m0s9x82twj48Jq4.jpg" },
+    { titulo: "The Red Sea Diving Resort", categoria: "chris-evans", subtipo: "2010", tipo: "Película", fichaTecnicaId: "the-red-sea-diving-resort-2019", poster: "https://image.tmdb.org/t/p/w500/bTgd1QQFTKdxESevtffAvIvCnz2.jpg" },
+    { titulo: "Defending Jacob", categoria: "chris-evans", subtipo: "2020", tipo: "Serie", fichaTecnicaId: "defending-jacob-2020-serie", poster: "https://image.tmdb.org/t/p/w500/JTmkzwSDRiS9nvSPwpDB9fmZj2.jpg" },
+    { titulo: "Scott Pilgrim Takes Off", categoria: "chris-evans", subtipo: "2020", tipo: "Serie", fichaTecnicaId: "scott-pilgrim-takes-off-2023-serie", poster: "https://image.tmdb.org/t/p/w500/nHROk2C6bv8LqtvyYd0tCMURbxC.jpg" },
+    { titulo: "Ghosted", categoria: "chris-evans", subtipo: "2020", tipo: "Película", fichaTecnicaId: "ghosted-2023", poster: "https://image.tmdb.org/t/p/w500/liLN69YgoovHVgmlHJ876PKi5Yi.jpg" },
+    { titulo: "Pain Hustlers", categoria: "chris-evans", subtipo: "2020", tipo: "Película", fichaTecnicaId: "pain-hustlers-2023", poster: "https://image.tmdb.org/t/p/w500/m0gM9jE1KmCkXZRqkeNYEQZdVsZ.jpg" },
+    { titulo: "Red One", categoria: "chris-evans", subtipo: "2020", tipo: "Película", fichaTecnicaId: "red-one-2024", poster: "https://image.tmdb.org/t/p/w500/cdqLnri3NEGcmfnqwk2TSIYtddg.jpg" },
     { titulo: "Fantastic Four", categoria: "chris-evans", subtipo: "2000", tipo: "Película", fichaTecnicaId: "fantastic-four-2005", poster: "https://m.media-amazon.com/images/I/71nlKnBmb4L.jpg" },
     { titulo: "Fantastic Four: Rise of the Silver Surfer", categoria: "chris-evans", subtipo: "2000", tipo: "Película", fichaTecnicaId: "fantastic-four-silver-surfer-2007", poster: "https://imaginus.ca/cdn/shop/products/A1432F_4e5006fc-9bff-4cc9-8ded-ec5b3c1ff9e4_1604x.jpg?v=1654713321" },
     { titulo: "Captain America: The First Avenger", categoria: "chris-evans", subtipo: "2010", tipo: "Película", fichaTecnicaId: "capitan-america-1", poster: "https://m.media-amazon.com/images/I/81U9EbWexxL.jpg" },
@@ -13336,6 +13367,7 @@ var ORDEN_LANZAMIENTO_CARTILLAS = {
     "seccion-zendaya": {"Shake It Up": "2010-11-07", "Frenemies": "2012-01-13", "Zapped": "2014-06-27", "K.C. Undercover": "2015-01-18", "Spider-Man: Homecoming": "2017-07-07", "The Greatest Showman": "2017-12-20", "Super Buddies": "2013-08-27", "Duck Duck Goose": "2018-07-20", "Smallfoot": "2018-09-28", "The OA": "2016-12-16", "Euphoria": "2019-06-16", "Spider-Man: Far From Home": "2019-07-02", "Malcolm & Marie": "2021-02-05", "Space Jam: A New Legacy": "2021-07-16", "Dune: Parte Uno": "2021-10-22", "Spider-Man: No Way Home": "2021-12-17", "Dune: Parte Dos": "2024-03-01", "Challengers": "2024-04-25", "The Drama": "2026-04-09", "The Odyssey": "2026-07-17", "Spider-Man: Brand New Day": "2026-07-31"},
     "seccion-elizabeth-taylor": {"Giant": "1956-01-01", "Father of the Bride": "1950-05-18", "The Big Hangover": "1950-05-26", "Father's Little Dividend": "1951-04-05", "A Place in the Sun": "1951-08-28", "Love Is Better Than Ever": "1952-02-23", "Ivanhoe": "1952-07-31", "The Girl Who Had Everything": "1953-03-27", "Rhapsody": "1954-04-16", "Elephant Walk": "1954-04-21", "Beau Brummell": "1954-11-16", "The Last Time I Saw Paris": "1954-11-18", "Raintree County": "1957-12-20", "Cat on a Hot Tin Roof": "1958-01-01", "Suddenly, Last Summer": "1959-01-01", "BUtterfield 8": "1960-11-04", "Cleopatra": "1963-01-01", "The V.I.P.s": "1963-09-19", "The Sandpiper": "1965-06-23", "Who's Afraid of Virginia Woolf?": "1966-06-22", "The Taming of the Shrew": "1967-03-23", "Reflections in a Golden Eye": "1967-10-13", "Doctor Faustus": "1967-10-10", "The Comedians": "1967-10-31", "Boom!": "1968-05-26", "Secret Ceremony": "1968-10-23", "The Only Game in Town": "1970-01-21", "Under Milk Wood": "1973-01-21", "X, Y & Zee": "1972-01-21", "Hammersmith Is Out": "1972-05-12", "Night Watch": "1973-11-08", "Ash Wednesday": "1973-11-01", "Identikit": "1974-09-26", "The Blue Bird": "1976-04-30", "Victory at Entebbe": "1976-12-13", "A Little Night Music": "1977-09-30", "The Mirror Crack'd": "1980-09-19", "Between Friends": "1983-09-11", "Malice in Wonderland": "1985-05-12", "There Must Be a Pony": "1986-10-05", "Poker Alice": "1987-05-22", "Young Toscanini": "1988-10-07", "Sweet Bird of Youth": "1989-10-01", "The Flintstones": "1994-05-27", "These Old Broads": "2001-02-12", "There's One Born Every Minute": "1942-06-26", "Lassie Come Home": "1943-12-01", "The White Cliffs of Dover": "1944-05-11", "National Velvet": "1945-01-26", "Courage of Lassie": "1946-11-08", "Life with Father": "1947-09-13", "Cynthia": "1947-08-29", "A Date with Judy": "1948-07-29", "Julia Misbehaves": "1948-08-08", "Little Women": "1949-03-10", "Conspirator": "1949-07-28", "North and South": "1985-01-01", "Divorce His, Divorce Hers": "1973-01-01"},
     "seccion-greta-gerwig-actriz": {"White Noise": "2022-01-01", "Greenberg": "2010-03-26", "Art House": "2010-01-01", "Northern Comfort": "2010-05-28", "The Dish & the Spoon": "2011-03-12", "No Strings Attached": "2011-01-21", "Damsels in Distress": "2012-04-06", "Arthur": "2011-04-08", "China, IL": "2011-01-01", "Lola Versus": "2012-04-24", "To Rome with Love": "2012-01-01", "Frances Ha": "2013-05-17", "Eden": "2014-11-19", "The Humbling": "2014-01-01", "Mistress America": "2015-08-14", "Maggie's Plan": "2016-05-20", "Wiener-Dog": "2016-06-24", "Jackie": "2016-01-01", "20th Century Women": "2016-12-28", "Isle of Dogs": "2018-01-01", "LOL": "2006-03-13", "Hannah Takes the Stairs": "2007-08-22", "Baghead": "2008-01-01", "Yeast": "2008-03-10", "Nights and Weekends": "2008-10-10", "You Wont Miss Me": "2009-01-16", "The House of the Devil": "2009-10-30", "A NY Thing": "2009-09-19"},
+    "seccion-chris-evans": {"Fantastic Four": "2005-07-08", "Fantastic Four: Rise of the Silver Surfer": "2007-06-15", "Captain America: The First Avenger": "2011-07-22", "The Avengers": "2012-05-04", "Captain America: The Winter Soldier": "2014-04-04", "Avengers: Age of Ultron": "2015-05-01", "Captain America: Civil War": "2016-05-06", "Spider-Man: Homecoming": "2017-07-07", "Avengers: Infinity War": "2018-04-27", "Avengers: Endgame": "2019-04-26", "Lightyear": "2022-06-17", "The Gray Man": "2022-07-22", "Deadpool & Wolverine": "2024-07-26", "Honey Don’t!": "2025-08-22", "Materialists": "2025-06-13", "Sacrifice": "2024-01-01", "Defending Jacob": "2020-01-01", "Scott Pilgrim Takes Off": "2023-01-01", "Ghosted": "2023-01-01", "Pain Hustlers": "2023-10-20", "Red One": "2024-11-15", "The Losers": "2010-04-23", "Scott Pilgrim vs. the World": "2010-08-13", "Puncture": "2011-09-23", "What's Your Number?": "2011-09-30", "The Iceman": "2012-01-01", "Snowpiercer": "2013-01-01", "Push": "2009-02-06", "The Loss of a Teardrop Diamond": "2008-01-01", "Street Kings": "2008-01-01", "Battle for Terra": "2009-05-01", "The Nanny Diaries": "2007-08-24", "Sunshine": "2007-01-01", "TMNT": "2007-03-23", "Fierce People": "2006-01-01", "London": "2006-02-10", "Cellular": "2004-09-10", "The Perfect Score": "2004-01-01", "Not Another Teen Movie": "2001-12-07", "Boston Public": "2000-01-01", "The Newcomers": "2000-10-01", "Opposite Sex": "2000-01-01", "Before We Go": "2015-09-04", "Playing It Cool": "2015-05-08", "Gifted": "2017-01-01", "The Red Sea Diving Resort": "2019-07-28", "Knives Out": "2019-01-01"},
     'seccion-isabela-merced': {
         'Spirit Untamed': '2021-06-04', 'Sweet Girl': '2021-08-20', 'Maya and the Three': '2021-10-22',
         'Spirit & Friends': '2022-02-12', 'Father of the Bride': '2022-06-16', 'Rosaline': '2022-10-14',
@@ -19169,6 +19201,18 @@ if (btnVolverFichaHawkeyeSerie) {
     }
 });
 
+["defending-jacob-2020-serie", "scott-pilgrim-takes-off-2023-serie", "ghosted-2023", "pain-hustlers-2023", "red-one-2024", "the-losers-2010", "scott-pilgrim-vs-the-world-2010", "puncture-2011", "whats-your-number-2011", "the-iceman-2012", "snowpiercer-2013", "push-2009", "the-loss-of-a-teardrop-diamond-2008", "street-kings-2008", "battle-for-terra-2007", "the-nanny-diaries-2007", "sunshine-2007", "tmnt-2007", "fierce-people-2006", "london-2005", "cellular-2004", "the-perfect-score-2004", "not-another-teen-movie-2001", "boston-public-2000-serie", "the-newcomers-2000", "opposite-sex-2000-serie", "before-we-go-2014", "playing-it-cool-2014", "gifted-2017", "the-red-sea-diving-resort-2019", "knives-out-2019"].forEach(id => {
+    const btn = document.getElementById('btn-volver-ficha-' + id);
+    if (btn) {
+        btn.addEventListener('click', () => {
+            const seccionFicha = document.getElementById('seccion-ficha-' + id);
+            const idOrigen = seccionFicha ? seccionFicha.dataset.origen : '';
+            const seccionOrigen = idOrigen ? document.getElementById(idOrigen) : null;
+            cambiarSeccion(seccionOrigen || document.getElementById('seccion-chris-evans'));
+        });
+    }
+});
+
 ["lightyear-2022", "the-gray-man-2022", "materialists-2025"].forEach(id => {
     const btn = document.getElementById('btn-volver-ficha-' + id);
     if (btn) {
@@ -19483,6 +19527,37 @@ const btnVolverFichaLegoJurassicWorld = document.getElementById('btn-volver-fich
 // nueva, mientras el juego ya esté agregado a alguna colección.
 // ==========================================
 const FICHAS_TECNICAS_TITULOS = {
+    "defending-jacob-2020-serie": "Defending Jacob",
+    "scott-pilgrim-takes-off-2023-serie": "Scott Pilgrim Takes Off",
+    "ghosted-2023": "Ghosted",
+    "pain-hustlers-2023": "Pain Hustlers",
+    "red-one-2024": "Red One",
+    "the-losers-2010": "The Losers",
+    "scott-pilgrim-vs-the-world-2010": "Scott Pilgrim vs. the World",
+    "puncture-2011": "Puncture",
+    "whats-your-number-2011": "What's Your Number?",
+    "the-iceman-2012": "The Iceman",
+    "snowpiercer-2013": "Snowpiercer",
+    "push-2009": "Push",
+    "the-loss-of-a-teardrop-diamond-2008": "The Loss of a Teardrop Diamond",
+    "street-kings-2008": "Street Kings",
+    "battle-for-terra-2007": "Battle for Terra",
+    "the-nanny-diaries-2007": "The Nanny Diaries",
+    "sunshine-2007": "Sunshine",
+    "tmnt-2007": "TMNT",
+    "fierce-people-2006": "Fierce People",
+    "london-2005": "London",
+    "cellular-2004": "Cellular",
+    "the-perfect-score-2004": "The Perfect Score",
+    "not-another-teen-movie-2001": "Not Another Teen Movie",
+    "boston-public-2000-serie": "Boston Public",
+    "the-newcomers-2000": "The Newcomers",
+    "opposite-sex-2000-serie": "Opposite Sex",
+    "before-we-go-2014": "Before We Go",
+    "playing-it-cool-2014": "Playing It Cool",
+    "gifted-2017": "Gifted",
+    "the-red-sea-diving-resort-2019": "The Red Sea Diving Resort",
+    "knives-out-2019": "Knives Out",
     "white-noise-2022": "White Noise",
     "greenberg-2010": "Greenberg",
     "art-house-2010": "Art House",
@@ -21182,6 +21257,343 @@ function inyectarReparto(seccionFichaId, elenco, director) {
 }
 
 const REPARTO_PELICULAS = {
+    "defending-jacob-2020-serie": {
+        elenco: [
+            { actor: "Chris Evans", personaje: "Andy Barber" },
+            { actor: "Jaeden Martell", personaje: "Jacob Barber" },
+            { actor: "Michelle Dockery", personaje: "Laurie Barber" },
+            { actor: "Cherry Jones", personaje: "Joanna Klein" },
+            { actor: "Pablo Schreiber", personaje: "Neal Logiudice" },
+            { actor: "J.K. Simmons", personaje: "Billy Barber" }
+        ]
+    },
+    "scott-pilgrim-takes-off-2023-serie": {
+        elenco: [
+            { actor: "Michael Cera", personaje: "Scott Pilgrim (voz)" },
+            { actor: "Mary Elizabeth Winstead", personaje: "Ramona Flowers (voz)" },
+            { actor: "Satya Bhabha", personaje: "Matthew Patel (voz)" },
+            { actor: "Kieran Culkin", personaje: "Wallace Wells (voz)" },
+            { actor: "Chris Evans", personaje: "Lucas Lee (voz)" },
+            { actor: "Anna Kendrick", personaje: "Stacey Pilgrim (voz)" }
+        ]
+    },
+    "ghosted-2023": {
+        director: "Dexter Fletcher",
+        elenco: [
+            { actor: "Chris Evans", personaje: "Cole Turner" },
+            { actor: "Ana de Armas", personaje: "Sadie Rhodes" },
+            { actor: "Adrien Brody", personaje: "Leveque" },
+            { actor: "Mike Moh", personaje: "Wagner" },
+            { actor: "Amy Sedaris", personaje: "Mamá" },
+            { actor: "Tate Donovan", personaje: "Papá" }
+        ]
+    },
+    "pain-hustlers-2023": {
+        director: "David Yates",
+        elenco: [
+            { actor: "Emily Blunt", personaje: "Liza Drake" },
+            { actor: "Chris Evans", personaje: "Pete Brenner" },
+            { actor: "Catherine O'Hara", personaje: "Jackie" },
+            { actor: "Andy Garcia", personaje: "Dr. Neel" },
+            { actor: "Jay Duplass", personaje: "Larkin" },
+            { actor: "Brian d'Arcy James", personaje: "Dr. Lydell" }
+        ]
+    },
+    "red-one-2024": {
+        director: "Jake Kasdan",
+        elenco: [
+            { actor: "Dwayne Johnson", personaje: "Callum Drift" },
+            { actor: "Chris Evans", personaje: "Jack O'Malley" },
+            { actor: "Lucy Liu", personaje: "Zoe" },
+            { actor: "J.K. Simmons", personaje: "Nick" },
+            { actor: "Bonnie Hunt", personaje: "Sra. Claus" },
+            { actor: "Kristofer Hivju", personaje: "Krampus" }
+        ]
+    },
+    "the-losers-2010": {
+        director: "Sylvain White",
+        elenco: [
+            { actor: "Jeffrey Dean Morgan", personaje: "Clay" },
+            { actor: "Zoe Saldaña", personaje: "Aisha" },
+            { actor: "Chris Evans", personaje: "Jensen" },
+            { actor: "Idris Elba", personaje: "Roque" },
+            { actor: "Columbus Short", personaje: "Pooch" },
+            { actor: "Óscar Jaenada", personaje: "Cougar" }
+        ]
+    },
+    "scott-pilgrim-vs-the-world-2010": {
+        director: "Edgar Wright",
+        elenco: [
+            { actor: "Michael Cera", personaje: "Scott Pilgrim" },
+            { actor: "Mary Elizabeth Winstead", personaje: "Ramona Flowers" },
+            { actor: "Ellen Wong", personaje: "Knives Chau" },
+            { actor: "Kieran Culkin", personaje: "Wallace Wells" },
+            { actor: "Alison Pill", personaje: "Kim Pine" },
+            { actor: "Mark Webber", personaje: "Stephen Stills" }
+        ]
+    },
+    "puncture-2011": {
+        director: "Adam Kassen, Mark Kassen",
+        elenco: [
+            { actor: "Chris Evans", personaje: "Mike Weiss" },
+            { actor: "Mark Kassen", personaje: "Paul Danziger" },
+            { actor: "Michael Biehn", personaje: "Red" },
+            { actor: "Vinessa Shaw", personaje: "Nurse Vicky Rogers" },
+            { actor: "Kate Burton", personaje: "Senator O'Reilly" },
+            { actor: "Brett Cullen", personaje: "Nathaniel Price" }
+        ]
+    },
+    "whats-your-number-2011": {
+        director: "Mark Mylod",
+        elenco: [
+            { actor: "Anna Faris", personaje: "Ally Darling" },
+            { actor: "Chris Evans", personaje: "Colin Shea" },
+            { actor: "Ari Graynor", personaje: "Daisy Darling" },
+            { actor: "Blythe Danner", personaje: "Ava Darling" },
+            { actor: "Ed Begley Jr.", personaje: "Mr. Darling" },
+            { actor: "Oliver Jackson-Cohen", personaje: "Eddie Vogel" }
+        ]
+    },
+    "the-iceman-2012": {
+        director: "Ariel Vromen",
+        elenco: [
+            { actor: "Michael Shannon", personaje: "Richard Kuklinski" },
+            { actor: "Winona Ryder", personaje: "Deborah Kuklinski" },
+            { actor: "Ray Liotta", personaje: "Roy Demeo" },
+            { actor: "Chris Evans", personaje: "Robert Pronge" },
+            { actor: "David Schwimmer", personaje: "Josh Rosenthal" },
+            { actor: "James Franco", personaje: "Marty Freeman" }
+        ]
+    },
+    "snowpiercer-2013": {
+        director: "Bong Joon Ho",
+        elenco: [
+            { actor: "Chris Evans", personaje: "Curtis" },
+            { actor: "Song Kang-ho", personaje: "Namgoong Minsu" },
+            { actor: "Ed Harris", personaje: "Wilford" },
+            { actor: "John Hurt", personaje: "Gilliam" },
+            { actor: "Tilda Swinton", personaje: "Mason" },
+            { actor: "Jamie Bell", personaje: "Edgar" }
+        ]
+    },
+    "push-2009": {
+        director: "Paul McGuigan",
+        elenco: [
+            { actor: "Chris Evans", personaje: "Nick Gant" },
+            { actor: "Dakota Fanning", personaje: "Cassie Holmes" },
+            { actor: "Camilla Belle", personaje: "Kira Hudson" },
+            { actor: "Djimon Hounsou", personaje: "Henry Carver" },
+            { actor: "Cliff Curtis", personaje: "Hook Waters" },
+            { actor: "Ming-Na Wen", personaje: "Emily Hu" }
+        ]
+    },
+    "the-loss-of-a-teardrop-diamond-2008": {
+        director: "Jodie Markell",
+        elenco: [
+            { actor: "Bryce Dallas Howard", personaje: "Fisher Willow" },
+            { actor: "Chris Evans", personaje: "Jimmy Dobyne" },
+            { actor: "Ellen Burstyn", personaje: "Miss Addie" },
+            { actor: "Ann-Margret", personaje: "Aunt Cornelia" },
+            { actor: "Jennifer Sipes", personaje: "Caroline" },
+            { actor: "Mamie Gummer", personaje: "Julie" }
+        ]
+    },
+    "street-kings-2008": {
+        director: "David Ayer",
+        elenco: [
+            { actor: "Keanu Reeves", personaje: "Detective Tom Ludlow" },
+            { actor: "Forest Whitaker", personaje: "Captain Jack Wander" },
+            { actor: "Hugh Laurie", personaje: "Captain James Biggs" },
+            { actor: "Chris Evans", personaje: "Detective Paul Diskant" },
+            { actor: "Terry Crews", personaje: "Detective Terrence Washington" },
+            { actor: "Naomie Harris", personaje: "Linda Washington" }
+        ]
+    },
+    "battle-for-terra-2007": {
+        director: "Aristomenis Tsirbas",
+        elenco: [
+            { actor: "Evan Rachel Wood", personaje: "Mala (voz)" },
+            { actor: "Brian Cox", personaje: "General Hemmer (voz)" },
+            { actor: "James Garner", personaje: "Doron (voz)" },
+            { actor: "Chris Evans", personaje: "Stewart Stanton (voz)" },
+            { actor: "Danny Glover", personaje: "Presidente Chen (voz)" },
+            { actor: "Amanda Peet", personaje: "Maria Montez (voz)" }
+        ]
+    },
+    "the-nanny-diaries-2007": {
+        director: "Shari Springer Berman, Robert Pulcini",
+        elenco: [
+            { actor: "Scarlett Johansson", personaje: "Annie Braddock" },
+            { actor: "Laura Linney", personaje: "Mrs. X" },
+            { actor: "Alicia Keys", personaje: "Lynette" },
+            { actor: "Chris Evans", personaje: "Hayden \"Harvard Hottie\"" },
+            { actor: "Donna Murphy", personaje: "Judy Braddock" },
+            { actor: "Nicholas Art", personaje: "Grayer" }
+        ]
+    },
+    "sunshine-2007": {
+        director: "Danny Boyle",
+        elenco: [
+            { actor: "Cillian Murphy", personaje: "Capa" },
+            { actor: "Rose Byrne", personaje: "Cassie" },
+            { actor: "Chris Evans", personaje: "Mace" },
+            { actor: "Michelle Yeoh", personaje: "Corazon" },
+            { actor: "Cliff Curtis", personaje: "Searle" },
+            { actor: "Hiroyuki Sanada", personaje: "Kaneda" }
+        ]
+    },
+    "tmnt-2007": {
+        director: "Kevin Munroe",
+        elenco: [
+            { actor: "Chris Evans", personaje: "Casey Jones (voz)" },
+            { actor: "Sarah Michelle Gellar", personaje: "April O'Neil (voz)" },
+            { actor: "Patrick Stewart", personaje: "Winters (voz)" },
+            { actor: "Mako", personaje: "Splinter (voz)" },
+            { actor: "Zhang Ziyi", personaje: "Karai (voz)" },
+            { actor: "James Arnold Taylor", personaje: "Leonardo (voz)" }
+        ]
+    },
+    "fierce-people-2006": {
+        director: "Griffin Dunne",
+        elenco: [
+            { actor: "Diane Lane", personaje: "Liz Earl" },
+            { actor: "Anton Yelchin", personaje: "Finn Earl" },
+            { actor: "Donald Sutherland", personaje: "Ogden C. Osborne" },
+            { actor: "Chris Evans", personaje: "Bryce" },
+            { actor: "Kristen Stewart", personaje: "Maya" },
+            { actor: "Paz de la Huerta", personaje: "Jilly" }
+        ]
+    },
+    "london-2005": {
+        director: "Hunter Richards",
+        elenco: [
+            { actor: "Jessica Biel", personaje: "London" },
+            { actor: "Chris Evans", personaje: "Syd" },
+            { actor: "Jason Statham", personaje: "Bateman" },
+            { actor: "Joy Bryant", personaje: "Mallory" },
+            { actor: "Kelli Garner", personaje: "Maya" },
+            { actor: "Isla Fisher", personaje: "Rebecca" }
+        ]
+    },
+    "cellular-2004": {
+        director: "David R. Ellis",
+        elenco: [
+            { actor: "Kim Basinger", personaje: "Jessica Martin" },
+            { actor: "Chris Evans", personaje: "Ryan Hewitt" },
+            { actor: "Jason Statham", personaje: "Ethan" },
+            { actor: "William H. Macy", personaje: "Sgt. Bob Mooney" },
+            { actor: "Noah Emmerich", personaje: "Jack Tanner" },
+            { actor: "Valerie Cruz", personaje: "Dana Bayback" }
+        ]
+    },
+    "the-perfect-score-2004": {
+        director: "Brian Robbins",
+        elenco: [
+            { actor: "Chris Evans", personaje: "Kyle" },
+            { actor: "Bryan Greenberg", personaje: "Matty Matthews" },
+            { actor: "Scarlett Johansson", personaje: "Francesca Curtis" },
+            { actor: "Erika Christensen", personaje: "Anna Ross" },
+            { actor: "Darius Miles", personaje: "Desmond" },
+            { actor: "Leonardo Nam", personaje: "Roy" }
+        ]
+    },
+    "not-another-teen-movie-2001": {
+        director: "Joel Gallen",
+        elenco: [
+            { actor: "Chyler Leigh", personaje: "Janey Briggs" },
+            { actor: "Chris Evans", personaje: "Jake Wyler" },
+            { actor: "Jaime Pressly", personaje: "Priscilla" },
+            { actor: "Eric Christian Olsen", personaje: "Austin" },
+            { actor: "Mia Kirshner", personaje: "Catherine Wyler" },
+            { actor: "Deon Richmond", personaje: "Malik" }
+        ]
+    },
+    "boston-public-2000-serie": {
+        elenco: [
+            { actor: "Chi McBride", personaje: "Steven Harper" },
+            { actor: "Anthony Heald", personaje: "Scott Guber" },
+            { actor: "Loretta Devine", personaje: "Marla Hendricks" },
+            { actor: "Sharon Leal", personaje: "Marilyn Sudor" },
+            { actor: "Fyvush Finkel", personaje: "Harvey Lipschultz" },
+            { actor: "Jeri Ryan", personaje: "Ronnie Cooke" }
+        ]
+    },
+    "the-newcomers-2000": {
+        director: "James Allen Bradley",
+        elenco: [
+            { actor: "Kate Bosworth", personaje: "Courtney Docherty" },
+            { actor: "Chris Evans", personaje: "Judd" },
+            { actor: "Paul Dano", personaje: "Joel" },
+            { actor: "Matt McCoy", personaje: "Gary Docherty" },
+            { actor: "Josh Peck", personaje: "Slim" },
+            { actor: "Billy Kay", personaje: "Gil Weatherton" }
+        ]
+    },
+    "opposite-sex-2000-serie": {
+        elenco: [
+            { actor: "Milo Ventimiglia", personaje: "Jed Perry" },
+            { actor: "Margot Finley", personaje: "Miranda Mills" },
+            { actor: "Kyle Howard", personaje: "Philip W. Steffan" },
+            { actor: "Chris Evans", personaje: "Cary Baston" },
+            { actor: "Allison Mack", personaje: "Kate Jacobs" },
+            { actor: "Lindsey McKeon", personaje: "Stella" }
+        ]
+    },
+    "before-we-go-2014": {
+        director: "Chris Evans",
+        elenco: [
+            { actor: "Chris Evans", personaje: "Nick Vaughan" },
+            { actor: "Alice Eve", personaje: "Brooke Dalton" },
+            { actor: "Emma Fitzpatrick", personaje: "Hannah Dempsey" },
+            { actor: "John Cullum", personaje: "Harry" },
+            { actor: "Mark Kassen", personaje: "Danny" },
+            { actor: "Elijah Moreland", personaje: "Cole" }
+        ]
+    },
+    "playing-it-cool-2014": {
+        director: "Justin Reardon",
+        elenco: [
+            { actor: "Chris Evans", personaje: "Narrador" },
+            { actor: "Michelle Monaghan", personaje: "Ella" },
+            { actor: "Topher Grace", personaje: "Scott" },
+            { actor: "Aubrey Plaza", personaje: "Mallory" },
+            { actor: "Luke Wilson", personaje: "Samson" },
+            { actor: "Martin Starr", personaje: "Lyle" }
+        ]
+    },
+    "gifted-2017": {
+        director: "Marc Webb",
+        elenco: [
+            { actor: "Chris Evans", personaje: "Frank Adler" },
+            { actor: "Mckenna Grace", personaje: "Mary Adler" },
+            { actor: "Lindsay Duncan", personaje: "Evelyn Adler" },
+            { actor: "Jenny Slate", personaje: "Bonnie Stevenson" },
+            { actor: "Octavia Spencer", personaje: "Roberta Taylor" },
+            { actor: "Glenn Plummer", personaje: "Greg Cullen" }
+        ]
+    },
+    "the-red-sea-diving-resort-2019": {
+        director: "Gideon Raff",
+        elenco: [
+            { actor: "Chris Evans", personaje: "Ari Levinson" },
+            { actor: "Haley Bennett", personaje: "Rachel Reiter" },
+            { actor: "Alessandro Nivola", personaje: "Sammy Navon" },
+            { actor: "Michael Kenneth Williams", personaje: "Kabede Bimro" },
+            { actor: "Michiel Huisman", personaje: "Jacob 'Jake' Wolf" },
+            { actor: "Alex Hassell", personaje: "Max Rose" }
+        ]
+    },
+    "knives-out-2019": {
+        director: "Rian Johnson",
+        elenco: [
+            { actor: "Daniel Craig", personaje: "Benoit Blanc" },
+            { actor: "Chris Evans", personaje: "Ransom Drysdale" },
+            { actor: "Ana de Armas", personaje: "Marta Cabrera" },
+            { actor: "Jamie Lee Curtis", personaje: "Linda Drysdale" },
+            { actor: "Michael Shannon", personaje: "Walt Thrombey" },
+            { actor: "Don Johnson", personaje: "Richard Drysdale" }
+        ]
+    },
     "white-noise-2022": {
         director: "Noah Baumbach",
         elenco: [
