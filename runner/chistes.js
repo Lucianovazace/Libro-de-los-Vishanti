@@ -8,6 +8,8 @@
 //   close   -> cuando el agente está por alcanzarlo
 //   escape  -> cuando Chuy se aleja
 //   jump / slide -> a veces al saltar o deslizarse
+//   random  -> cada tanto, al azar, mientras corren
+//   gun     -> aviso cuando el agente va a disparar
 //   caught  -> texto de la pantalla final (solo texto, sin quién)
 // Ojo: el texto va entre comillas simples; si quieres usar un apóstrofo, escríbelo como \'
 
@@ -48,6 +50,14 @@ export const LINES = {
   ],
   slide: [
     ['runner', 'Por abajo, como el sueldo.'],
+  ],
+  random: [
+    ['runner', '¡Me siento como Speedy Gonzalez!'],
+    ['runner', 'Estoy yendo a buscar los papeles, ese.'],
+    ['runner', 'Busco los frijoles de Mamá Coco.'],
+  ],
+  gun: [
+    ['runner', '¡Tiene un arma!'],
   ],
   caught: [
     'Johnson: "Ahora a llenar 40 formularios..." · Chuy: "Nos vemos la semana que viene, ya me sé el camino."',

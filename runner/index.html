@@ -12,10 +12,10 @@
   #chase { position: fixed; top: 48px; left: 50%; transform: translateX(-50%); width: min(260px, 60vw); height: 10px; background: rgba(0,0,0,.35); border-radius: 6px; overflow: hidden; pointer-events: none; }
   #chaseFill { height: 100%; width: 0; background: linear-gradient(90deg, #ffd23f, #e63946); transition: width .15s; }
   #chaseLabel { position: fixed; top: 62px; left: 50%; transform: translateX(-50%); color: #fff; font-size: 12px; font-weight: 700; text-shadow: 0 1px 3px rgba(0,0,0,.6); pointer-events: none; }
-  .bubble { position: fixed; max-width: min(320px, 70vw); padding: 10px 14px; border-radius: 14px; font-size: 16px; font-weight: 700; line-height: 1.25; pointer-events: none; opacity: 0; transition: opacity .2s, transform .2s; transform: translateY(8px); box-shadow: 0 4px 12px rgba(0,0,0,.25); }
+  .bubble { position: fixed; max-width: min(300px, 42vw); padding: 10px 14px; border-radius: 14px; font-size: 16px; font-weight: 700; line-height: 1.25; pointer-events: none; opacity: 0; transition: opacity .2s, transform .2s; transform: translateY(8px); box-shadow: 0 4px 12px rgba(0,0,0,.25); }
   .bubble.show { opacity: 1; transform: translateY(0); }
-  #bubbleRunner { left: 50%; bottom: 42%; background: #fff; color: #1d3557; }
-  #bubbleAgent { right: 4%; bottom: 18%; background: #1d3557; color: #fff; }
+  #bubbleRunner { left: 12px; top: 84px; background: #fff; color: #1d3557; }
+  #bubbleAgent { right: 12px; top: 84px; background: #1d3557; color: #fff; text-align: right; }
   .bubble small { display: block; font-size: 11px; opacity: .6; text-transform: uppercase; letter-spacing: .05em; }
   .screen { position: fixed; inset: 0; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 14px; background: rgba(20, 30, 50, .78); color: #fff; text-align: center; padding: 24px; }
   .screen h1 { margin: 0; font-size: clamp(32px, 8vw, 56px); letter-spacing: .02em; }
@@ -30,6 +30,8 @@
   .roles button.sel { outline: 4px solid #fff; }
   #countdown { position: fixed; inset: 0; display: flex; align-items: center; justify-content: center; font-size: 120px; font-weight: 900; color: #fff; text-shadow: 0 6px 20px rgba(0,0,0,.5); pointer-events: none; }
   #roleTag { position: fixed; bottom: 10px; right: 12px; color: #fff; font-size: 13px; font-weight: 700; opacity: .8; }
+  #shootBtn { position: fixed; right: 16px; bottom: 44px; width: 72px; height: 72px; border-radius: 50%; border: 0; font-size: 34px; background: rgba(29,53,87,.85); color: #fff; box-shadow: 0 4px 12px rgba(0,0,0,.35); }
+  #shootBtn:disabled { opacity: .4; }
   .hidden { display: none !important; }
   #back { position: fixed; bottom: 10px; left: 12px; color: #fff; font-size: 13px; opacity: .7; }
 </style>
@@ -99,6 +101,7 @@
 
 <div id="countdown" class="hidden"></div>
 <div id="roleTag"></div>
+<button id="shootBtn" class="hidden" title="Disparar (F)">🔫</button>
 
 <a id="back" href="../">← Volver al sitio</a>
 <script type="module" src="game.js"></script>
