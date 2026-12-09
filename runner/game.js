@@ -33,7 +33,8 @@ addEventListener('resize', () => {
   renderer.setSize(innerWidth, innerHeight);
 });
 
-scene.add(new THREE.HemisphereLight(0xffffff, 0x556677, 1.1));
+const hemi = new THREE.HemisphereLight(0xffffff, 0x556677, 1.1);
+scene.add(hemi);
 const sun = new THREE.DirectionalLight(0xffffff, 1.6);
 sun.position.set(-8, 18, 6);
 sun.castShadow = true;
@@ -86,6 +87,88 @@ for (let i = 0; i < 28; i++) {
   b.position.set(side * (LANE_W * 1.5 + 6), h / 2, -Math.floor(i / 2) * 10);
   scene.add(b);
   buildings.push(b);
+}
+
+// ---------- Túnel del comienzo ----------
+// Los primeros metros son un túnel; al salir aparece la ciudad.
+const TUNNEL_START_Z = 60;
+const TUNNEL_END_Z = -420;
+const SKY = new THREE.Color(0x87b8e8);
+const TUNNEL_DARK = new THREE.Color(0x1b1e26);
+function tileTexture() {
+  const c = document.createElement('canvas');
+  c.width = 128; c.height = 128;
+  const g = c.getContext('2d');
+  g.fillStyle = '#9aa3a8'; g.fillRect(0, 0, 128, 128);
+  g.fillStyle = '#c8cfd2';
+  for (let y = 0; y < 8; y++) for (let x = 0; x < 4; x++) g.fillRect(x * 32 + 1, y * 16 + 1, 30, 14);
+  g.fillStyle = '#5c6b73'; g.fillRect(0, 96, 128, 10);
+  const t = new THREE.CanvasTexture(c);
+  t.wrapS = t.wrapT = THREE.RepeatWrapping;
+  t.colorSpace = THREE.SRGBColorSpace;
+  return t;
+}
+const tunnel = new THREE.Group();
+{
+  const len = TUNNEL_START_Z - TUNNEL_END_Z;
+  const mid = (TUNNEL_START_Z + TUNNEL_END_Z) / 2;
+  const halfW = LANE_W * 1.5 + 0.9;
+  const H = 6.2;
+  const wallTex = tileTexture();
+  wallTex.repeat.set(len / 8, 1);
+  const wallMat = new THREE.MeshLambertMaterial({ map: wallTex });
+  for (const sgn of [-1, 1]) {
+    const w = new THREE.Mesh(new THREE.BoxGeometry(0.6, H, len), wallMat);
+    w.position.set(sgn * (halfW + 0.3), H / 2, mid);
+    w.receiveShadow = true;
+    tunnel.add(w);
+  }
+  const ceil = new THREE.Mesh(new THREE.BoxGeometry(halfW * 2 + 1.2, 0.5, len), mat(0x3a3f47));
+  ceil.position.set(0, H + 0.25, mid);
+  tunnel.add(ceil);
+  // Luces del techo y del costado
+  const lampMat = new THREE.MeshBasicMaterial({ color: 0xffe3a3 });
+  const sideMat = new THREE.MeshBasicMaterial({ color: 0xff9f43 });
+  for (let z = TUNNEL_START_Z - 5; z > TUNNEL_END_Z + 3; z -= 9) {
+    const l = new THREE.Mesh(new THREE.BoxGeometry(1.6, 0.08, 0.6), lampMat);
+    l.position.set(0, H - 0.02, z);
+    tunnel.add(l);
+    for (const sgn of [-1, 1]) {
+      const sl = new THREE.Mesh(new THREE.BoxGeometry(0.06, 0.25, 0.9), sideMat);
+      sl.position.set(sgn * (halfW - 0.02), 3.4, z + 4);
+      tunnel.add(sl);
+    }
+  }
+  // Boca del túnel (salida a la ciudad)
+  const mouthMat = mat(0x6b5b4b);
+  const top = new THREE.Mesh(new THREE.BoxGeometry(60, 14, 2), mouthMat);
+  top.position.set(0, H + 7, TUNNEL_END_Z - 1);
+  tunnel.add(top);
+  for (const sgn of [-1, 1]) {
+    const side = new THREE.Mesh(new THREE.BoxGeometry(30, H + 0.5, 2), mouthMat);
+    side.position.set(sgn * (halfW + 15), (H + 0.5) / 2, TUNNEL_END_Z - 1);
+    tunnel.add(side);
+  }
+  // Entrada (detrás de la cámara al empezar), para que no se vea el cielo para atrás
+  const back = new THREE.Mesh(new THREE.BoxGeometry(halfW * 2 + 2, H + 1, 1), mat(0x23272e));
+  back.position.set(0, (H + 1) / 2, TUNNEL_START_Z + 0.5);
+  tunnel.add(back);
+}
+scene.add(tunnel);
+
+// 1 = dentro del túnel, 0 = en la ciudad; con transición suave cerca de la salida.
+function tunnelFactor(z) {
+  const t = (z - (TUNNEL_END_Z - 12)) / 45;
+  const k = Math.max(0, Math.min(1, t));
+  return k * k * (3 - 2 * k);
+}
+function applyAmbience(z) {
+  const f = tunnelFactor(z);
+  scene.background.copy(SKY).lerp(TUNNEL_DARK, f);
+  scene.fog.color.copy(scene.background);
+  scene.fog.far = VIEW_AHEAD - f * 50;
+  sun.intensity = 1.6 - f * 1.25;
+  hemi.intensity = 1.1 - f * 0.45;
 }
 
 // ---------- Personajes ----------
@@ -155,12 +238,48 @@ function animateRun(ch, t, speed, airborne, sliding) {
   body.position.y = sliding ? 0.25 : airborne ? 0 : Math.abs(Math.sin(t * speed * 0.9)) * 0.08;
 }
 
-// Chuy: camisa roja, gorra
+// Chuy: camisa roja, sombrero y poncho
+function stripeTexture(colors, w = 128, h = 128, horizontal = true) {
+  const c = document.createElement('canvas');
+  c.width = w; c.height = h;
+  const g = c.getContext('2d');
+  const n = colors.length;
+  colors.forEach((col, i) => {
+    g.fillStyle = col;
+    if (horizontal) g.fillRect(0, (i * h) / n, w, h / n + 1);
+    else g.fillRect((i * w) / n, 0, w / n + 1, h);
+  });
+  const t = new THREE.CanvasTexture(c);
+  t.colorSpace = THREE.SRGBColorSpace;
+  return t;
+}
 const capRunner = new THREE.Group();
-const capTop = new THREE.Mesh(new THREE.SphereGeometry(0.3, 16, 8, 0, Math.PI * 2, 0, Math.PI / 2), mat(0x2a9d8f));
-const capBrim = box(0.36, 0.05, 0.3, mat(0x2a9d8f));
-capTop.position.y = 2.02; capBrim.position.set(0, 2.03, -0.3);
-capRunner.add(capTop, capBrim);
+const hatMat = mat(0xd9a441);
+const hatBand = mat(0xb5232f);
+const hatBrim = new THREE.Mesh(new THREE.CylinderGeometry(0.62, 0.66, 0.05, 28), hatMat);
+hatBrim.position.y = 2.12;
+const hatRim = new THREE.Mesh(new THREE.TorusGeometry(0.64, 0.035, 6, 28), hatMat);
+hatRim.rotation.x = Math.PI / 2;
+hatRim.position.y = 2.16;
+const hatCrown = new THREE.Mesh(new THREE.CylinderGeometry(0.13, 0.25, 0.42, 20), hatMat);
+hatCrown.position.y = 2.35;
+const hatStripe = new THREE.Mesh(new THREE.CylinderGeometry(0.235, 0.245, 0.07, 20), hatBand);
+hatStripe.position.y = 2.2;
+for (const m of [hatBrim, hatCrown]) m.castShadow = true;
+capRunner.add(hatBrim, hatRim, hatCrown, hatStripe);
+// Poncho: una pirámide truncada de tela a rayas sobre los hombros
+const ponchoTex = stripeTexture(['#b5232f', '#f2c14e', '#2a9d8f', '#f2c14e', '#b5232f', '#f4ede1', '#b5232f', '#2a9d8f', '#f2c14e', '#b5232f']);
+const poncho = new THREE.Mesh(
+  new THREE.CylinderGeometry(0.2, 0.68, 0.8, 4, 1, true),
+  new THREE.MeshLambertMaterial({ map: ponchoTex, side: THREE.DoubleSide }),
+);
+poncho.rotation.y = Math.PI / 4;
+poncho.position.y = 1.32;
+poncho.castShadow = true;
+const fringe = new THREE.Mesh(new THREE.CylinderGeometry(0.69, 0.72, 0.08, 4, 1, true), new THREE.MeshLambertMaterial({ color: 0xf4ede1, side: THREE.DoubleSide }));
+fringe.rotation.y = Math.PI / 4;
+fringe.position.y = 0.9;
+capRunner.add(poncho, fringe);
 const runner = makeCharacter({ shirt: 0xd62828, pants: 0x264653, skin: 0xb07650, hat: capRunner });
 
 scene.add(runner);
@@ -294,6 +413,8 @@ function reset(seed) {
   clearWorld();
   rng = seed == null ? Math.random : mulberry32(seed);
   roundTime = 0; tacoCount = 0;
+  clearShots();
+  nextShotT = 9 + Math.random() * 6; nextRandomTalk = 10 + Math.random() * 6; shotCooldown = 0;
   gap = 0.45;
   nextSpawnZ = -30; rowIndex = 0; tacoId = 0;
   lastCloseTalk = 0; wasClose = true;
@@ -417,6 +538,7 @@ addEventListener('keydown', (e) => {
   else if (['arrowright', 'd'].includes(k)) move(1);
   else if (['arrowup', 'w', ' '].includes(k)) jump();
   else if (['arrowdown', 's'].includes(k)) slide();
+  else if (k === 'f' || k === 'e') agentShoot();
   else if (k === 'enter' && state === 'menu' && !$('start').classList.contains('hidden')) startSolo();
   else return;
   e.preventDefault();
@@ -444,6 +566,7 @@ function show(id) {
 }
 
 $('playBtn').onclick = startSolo;
+$('shootBtn').onclick = (e) => { e.currentTarget.blur(); agentShoot(); };
 $('againBtn').onclick = () => (mode === 'mp' ? requestRematch() : startSolo());
 $('mpBtn').onclick = () => { $('mpError').textContent = ''; show('mpMenu'); };
 $('mpBack').onclick = () => show('start');
@@ -476,6 +599,7 @@ function beginRound(countdownSecs) {
   talkCooldown = 5;
   introT = mode === 'solo' ? 2.5 : 0;
   agentRel = 2.4;
+  $('shootBtn').classList.toggle('hidden', !(mode === 'mp' && myRole === 'agent'));
   ui.roleTag.textContent = mode === 'mp' ? (myRole === 'runner' ? 'Sos Chuy 🏃' : 'Sos el agente 👮') : '';
   ui.chaseLabel.textContent = mode === 'mp' ? 'Distancia entre los dos' : 'Distancia con el agente';
   ui.tacos.classList.toggle('hidden', mode === 'mp' && myRole === 'agent');
@@ -500,6 +624,80 @@ function goPlay() {
     say('agent', LINES.start[0][1], 2200);
     setTimeout(() => state === 'play' && say('runner', LINES.start[1][1], 2600), 900);
   }
+}
+
+// ---------- Disparos del agente ----------
+// Primero aparece el aviso "¡Tiene un arma!" y se marca en rojo el carril donde está Chuy.
+// Al segundo sale el disparo por ese carril: se esquiva cambiándose de carril, saltando o deslizándose.
+const SHOT_WARN = 1.0;
+const SHOT_SPEED = 14; // cuánto más rápido que el corredor
+let shots = [];
+let nextShotT = 12, nextRandomTalk = 12, shotCooldown = 0;
+const shotMat = new THREE.MeshBasicMaterial({ color: 0xffd23f });
+const trailMat = new THREE.MeshBasicMaterial({ color: 0xff6b35, transparent: true, opacity: 0.6 });
+function clearShots() {
+  if (marker) { scene.remove(marker); marker = null; }
+  for (const sh of shots) scene.remove(sh);
+  shots = [];
+}
+const markerMat = new THREE.MeshBasicMaterial({ color: 0xff2e3f, transparent: true, opacity: 0.5, depthWrite: false });
+let marker = null;
+function scheduleShot() {
+  const lane = runnerBody().lane;
+  if (marker) scene.remove(marker);
+  marker = new THREE.Mesh(new THREE.PlaneGeometry(LANE_W * 0.8, 30), markerMat);
+  marker.rotation.x = -Math.PI / 2;
+  marker.position.set(lane * LANE_W, 0.03, 0);
+  marker.userData.lane = lane;
+  scene.add(marker);
+  setTimeout(() => {
+    if (marker) { scene.remove(marker); marker = null; }
+    if (state === 'play') fireShot(lane);
+  }, SHOT_WARN * 1000);
+}
+function announceShot() {
+  const [who, text] = pick(LINES.gun);
+  say(who, text, 1600);
+  scheduleShot();
+}
+function fireShot(lane) {
+  const R = runnerBody();
+  const g = new THREE.Group();
+  const ball = new THREE.Mesh(new THREE.SphereGeometry(0.18, 10, 8), shotMat);
+  const trail = new THREE.Mesh(new THREE.CylinderGeometry(0.05, 0.13, 1.6, 8), trailMat);
+  trail.rotation.x = Math.PI / 2;
+  trail.position.z = 0.85;
+  g.add(ball, trail);
+  g.position.set(lane * LANE_W, 1.35, R.z + 12);
+  g.userData = { hit: false };
+  scene.add(g);
+  shots.push(g);
+}
+function updateShots(dt) {
+  const R = runnerBody();
+  const v = baseSpeed() + SHOT_SPEED;
+  shots = shots.filter((sh) => {
+    sh.position.z -= v * dt;
+    // Sólo la pantalla de Chuy decide si le pegó (en solo, siempre).
+    if (!sh.userData.hit && myRole === 'runner' && state === 'play' &&
+        Math.abs(sh.position.z - R.z) < 0.6 && Math.abs(sh.position.x - R.x) < 0.8) {
+      const top = R.y + (R.slide > 0 ? 0.9 : 2.0);
+      if (R.y < 1.5 && top > 1.2) {
+        sh.userData.hit = true;
+        sh.visible = false;
+        stumble(0.35);
+      }
+    }
+    if (sh.position.z < R.z - 40 || sh.userData.hit) { scene.remove(sh); return false; }
+    return true;
+  });
+}
+// En multijugador dispara el jugador que es agente (tecla F o el botón).
+function agentShoot() {
+  if (mode !== 'mp' || myRole !== 'agent' || state !== 'play' || shotCooldown > 0) return;
+  shotCooldown = 8;
+  send({ t: 'shot' });
+  announceShot();
 }
 
 function stumble(amount) {
@@ -604,6 +802,16 @@ function update(dt, t) {
     }
     collide(me);
     if (playing() && myRole === 'runner') collectTacos(me);
+    shotCooldown = Math.max(0, shotCooldown - dt);
+    $('shootBtn').disabled = shotCooldown > 0;
+    if (mode === 'solo' && roundTime > nextShotT) {
+      nextShotT = roundTime + 9 + Math.random() * 7;
+      announceShot();
+    }
+    if (myRole === 'runner' && roundTime > nextRandomTalk) {
+      nextRandomTalk = roundTime + 12 + Math.random() * 8;
+      if (talkCooldown <= 0) talk('random');
+    }
     ensureWorld(Math.min(me.z, mode === 'mp' ? other.z : me.z));
     cleanupWorld(Math.max(me.z, mode === 'mp' ? other.z : me.z));
     for (const b of buildings) if (b.position.z > Math.max(me.z, mode === 'mp' ? other.z : me.z) + 20) b.position.z -= 140;
@@ -634,12 +842,15 @@ function update(dt, t) {
     animateRun(agent, t, state === 'over' ? 2 : speedNow, A.y > 0.05, A.slide > 0);
   }
 
+  if (state === 'play' || state === 'over') updateShots(dt);
+  if (marker) marker.position.z = runnerBody().z - 12;
   for (const tc of tacos) tc.rotation.y = t * 3;
 
   road.position.z = me.z - 120;
   sidewalk.position.z = me.z - 120;
   roadTex.offset.y = me.z / 10;
 
+  applyAmbience(me.z);
   camera.position.set(me.x * 0.6, 4.2 + me.y * 0.3, me.z + 7.5);
   camera.lookAt(me.x * 0.7, 1.4, me.z - 6);
   sun.position.set(me.x - 8, 18, me.z + 6);
@@ -837,6 +1048,10 @@ function onData(m) {
     case 'say':
       say(m.who, m.text, m.ms, false);
       break;
+    case 'shot':
+      // El aviso llega como diálogo compartido; acá sólo programamos el disparo.
+      scheduleShot();
+      break;
     case 'taco': {
       const tc = tacos.find((x) => x.userData.id === m.id);
       if (tc) { tc.userData.taken = true; tc.visible = false; }
@@ -895,6 +1110,7 @@ function onDisconnect() {
   hideBubbles();
   mode = 'solo';
   ui.roleTag.textContent = '';
+  $('shootBtn').classList.add('hidden');
   $('mpError').textContent = 'Se cortó la conexión con tu amigo.';
   show('mpMenu');
 }
@@ -908,6 +1124,7 @@ function cleanupPeer() {
 }
 
 function leaveMp() {
+  $('shootBtn').classList.add('hidden');
   cleanupPeer();
   mode = 'solo';
   state = 'menu';
@@ -944,6 +1161,6 @@ window.__runner = {
   get state() { return state; }, get mode() { return mode; }, get role() { return myRole; },
   get distance() { return me.dist; }, get tacos() { return tacoCount; }, get gap() { return gap; },
   get bodies() { return { me: { ...me }, other: { ...other } }; }, get roundTime() { return roundTime; },
-  get obstacleCount() { return obstacles.length; }, get rowIndex() { return rowIndex; },
+  get obstacleCount() { return obstacles.length; }, get marker() { return marker && [marker.position.x, marker.position.z, marker.visible, marker.parent === scene]; }, get rowIndex() { return rowIndex; },
   start: startSolo, move, jump, slide,
 };
