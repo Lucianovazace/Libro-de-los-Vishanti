@@ -89,86 +89,213 @@ for (let i = 0; i < 28; i++) {
   buildings.push(b);
 }
 
-// ---------- Túnel del comienzo ----------
-// Los primeros metros son un túnel; al salir aparece la ciudad.
-const TUNNEL_START_Z = 60;
-const TUNNEL_END_Z = -420;
+// ---------- Escenarios: mina al comienzo, ciudad, túnel a mitad de camino, ciudad ----------
 const SKY = new THREE.Color(0x87b8e8);
+const MINE_START_Z = 60, MINE_END_Z = -420;          // ~0 a 240 m
+const TUNNEL_START_Z = -1400, TUNNEL_END_Z = -1900;  // ~700 a 950 m
+const MINE_DARK = new THREE.Color(0x1c140e);
 const TUNNEL_DARK = new THREE.Color(0x1b1e26);
-function tileTexture() {
+const HALF_W = LANE_W * 1.5 + 0.9;
+
+function canvasTex(draw, w = 128, h = 128) {
   const c = document.createElement('canvas');
-  c.width = 128; c.height = 128;
-  const g = c.getContext('2d');
-  g.fillStyle = '#9aa3a8'; g.fillRect(0, 0, 128, 128);
-  g.fillStyle = '#c8cfd2';
-  for (let y = 0; y < 8; y++) for (let x = 0; x < 4; x++) g.fillRect(x * 32 + 1, y * 16 + 1, 30, 14);
-  g.fillStyle = '#5c6b73'; g.fillRect(0, 96, 128, 10);
+  c.width = w; c.height = h;
+  draw(c.getContext('2d'), w, h);
   const t = new THREE.CanvasTexture(c);
   t.wrapS = t.wrapT = THREE.RepeatWrapping;
   t.colorSpace = THREE.SRGBColorSpace;
   return t;
 }
-const tunnel = new THREE.Group();
-{
-  const len = TUNNEL_START_Z - TUNNEL_END_Z;
-  const mid = (TUNNEL_START_Z + TUNNEL_END_Z) / 2;
-  const halfW = LANE_W * 1.5 + 0.9;
+const tileTex = () => canvasTex((g) => {
+  g.fillStyle = '#9aa3a8'; g.fillRect(0, 0, 128, 128);
+  g.fillStyle = '#c8cfd2';
+  for (let y = 0; y < 8; y++) for (let x = 0; x < 4; x++) g.fillRect(x * 32 + 1, y * 16 + 1, 30, 14);
+  g.fillStyle = '#5c6b73'; g.fillRect(0, 96, 128, 10);
+});
+// Roca: manchas al azar en tonos tierra
+const rockTex = () => canvasTex((g, w, h) => {
+  g.fillStyle = '#5a4332'; g.fillRect(0, 0, w, h);
+  const tones = ['#6e5440', '#4a3628', '#7b6048', '#3e2d21', '#86694f'];
+  for (let i = 0; i < 260; i++) {
+    g.fillStyle = tones[i % tones.length];
+    g.beginPath();
+    g.ellipse(Math.random() * w, Math.random() * h, 3 + Math.random() * 10, 2 + Math.random() * 6, Math.random() * 3, 0, Math.PI * 2);
+    g.fill();
+  }
+});
+const dirtTex = () => canvasTex((g, w, h) => {
+  g.fillStyle = '#5b4a3a'; g.fillRect(0, 0, w, h);
+  for (let i = 0; i < 500; i++) {
+    g.fillStyle = Math.random() < 0.5 ? '#4b3c2f' : '#6a5745';
+    g.fillRect(Math.random() * w, Math.random() * h, 2, 2);
+  }
+});
+
+function mouth(z, color, facing) {
+  // Pared con un hueco del ancho de la calle (boca del túnel). facing: +1 se ve desde +z.
   const H = 6.2;
-  const wallTex = tileTexture();
+  const g = new THREE.Group();
+  const m = mat(color);
+  const top = new THREE.Mesh(new THREE.BoxGeometry(60, 14, 2), m);
+  top.position.set(0, H + 7, z);
+  g.add(top);
+  for (const sgn of [-1, 1]) {
+    const side = new THREE.Mesh(new THREE.BoxGeometry(30, H + 0.5, 2), m);
+    side.position.set(sgn * (HALF_W + 15), (H + 0.5) / 2, z);
+    g.add(side);
+  }
+  return g;
+}
+
+// Túnel de ruta iluminado (a mitad de camino)
+function buildRoadTunnel(startZ, endZ) {
+  const g = new THREE.Group();
+  const len = startZ - endZ, mid = (startZ + endZ) / 2, H = 6.2;
+  const wallTex = tileTex();
   wallTex.repeat.set(len / 8, 1);
   const wallMat = new THREE.MeshLambertMaterial({ map: wallTex });
   for (const sgn of [-1, 1]) {
     const w = new THREE.Mesh(new THREE.BoxGeometry(0.6, H, len), wallMat);
-    w.position.set(sgn * (halfW + 0.3), H / 2, mid);
+    w.position.set(sgn * (HALF_W + 0.3), H / 2, mid);
     w.receiveShadow = true;
-    tunnel.add(w);
+    g.add(w);
   }
-  const ceil = new THREE.Mesh(new THREE.BoxGeometry(halfW * 2 + 1.2, 0.5, len), mat(0x3a3f47));
+  const ceil = new THREE.Mesh(new THREE.BoxGeometry(HALF_W * 2 + 1.2, 0.5, len), mat(0x3a3f47));
   ceil.position.set(0, H + 0.25, mid);
-  tunnel.add(ceil);
-  // Luces del techo y del costado
+  g.add(ceil);
   const lampMat = new THREE.MeshBasicMaterial({ color: 0xffe3a3 });
   const sideMat = new THREE.MeshBasicMaterial({ color: 0xff9f43 });
-  for (let z = TUNNEL_START_Z - 5; z > TUNNEL_END_Z + 3; z -= 9) {
+  for (let z = startZ - 5; z > endZ + 3; z -= 9) {
     const l = new THREE.Mesh(new THREE.BoxGeometry(1.6, 0.08, 0.6), lampMat);
     l.position.set(0, H - 0.02, z);
-    tunnel.add(l);
+    g.add(l);
     for (const sgn of [-1, 1]) {
       const sl = new THREE.Mesh(new THREE.BoxGeometry(0.06, 0.25, 0.9), sideMat);
-      sl.position.set(sgn * (halfW - 0.02), 3.4, z + 4);
-      tunnel.add(sl);
+      sl.position.set(sgn * (HALF_W - 0.02), 3.4, z + 4);
+      g.add(sl);
     }
   }
-  // Boca del túnel (salida a la ciudad)
-  const mouthMat = mat(0x6b5b4b);
-  const top = new THREE.Mesh(new THREE.BoxGeometry(60, 14, 2), mouthMat);
-  top.position.set(0, H + 7, TUNNEL_END_Z - 1);
-  tunnel.add(top);
-  for (const sgn of [-1, 1]) {
-    const side = new THREE.Mesh(new THREE.BoxGeometry(30, H + 0.5, 2), mouthMat);
-    side.position.set(sgn * (halfW + 15), (H + 0.5) / 2, TUNNEL_END_Z - 1);
-    tunnel.add(side);
-  }
-  // Entrada (detrás de la cámara al empezar), para que no se vea el cielo para atrás
-  const back = new THREE.Mesh(new THREE.BoxGeometry(halfW * 2 + 2, H + 1, 1), mat(0x23272e));
-  back.position.set(0, (H + 1) / 2, TUNNEL_START_Z + 0.5);
-  tunnel.add(back);
+  g.add(mouth(startZ + 1, 0x6b5b4b), mouth(endZ - 1, 0x6b5b4b));
+  scene.add(g);
 }
-scene.add(tunnel);
 
-// 1 = dentro del túnel, 0 = en la ciudad; con transición suave cerca de la salida.
-function tunnelFactor(z) {
-  const t = (z - (TUNNEL_END_Z - 12)) / 45;
+// Mina: roca, vigas de madera, rieles por carril y faroles
+function buildMine(startZ, endZ) {
+  const g = new THREE.Group();
+  const len = startZ - endZ, mid = (startZ + endZ) / 2, H = 5.6;
+  const rt = rockTex();
+  rt.repeat.set(len / 10, 1);
+  const rockMat = new THREE.MeshLambertMaterial({ map: rt });
+  for (const sgn of [-1, 1]) {
+    const w = new THREE.Mesh(new THREE.BoxGeometry(0.8, H + 1, len), rockMat);
+    w.position.set(sgn * (HALF_W + 0.4), (H + 1) / 2, mid);
+    w.receiveShadow = true;
+    g.add(w);
+  }
+  const ct = rockTex();
+  ct.repeat.set(1, len / 10);
+  const ceil = new THREE.Mesh(new THREE.BoxGeometry(HALF_W * 2 + 1.6, 0.6, len), new THREE.MeshLambertMaterial({ map: ct, color: 0x9a8a7a }));
+  ceil.position.set(0, H + 0.3, mid);
+  g.add(ceil);
+  // Piso de tierra sobre la calle
+  const dt = dirtTex();
+  dt.repeat.set(2, len / 6);
+  const floor = new THREE.Mesh(new THREE.PlaneGeometry(HALF_W * 2, len), new THREE.MeshLambertMaterial({ map: dt }));
+  floor.rotation.x = -Math.PI / 2;
+  floor.position.set(0, 0.01, mid);
+  floor.receiveShadow = true;
+  g.add(floor);
+  // Rieles y durmientes
+  const railMat = mat(0x8d99a6), sleeperMat = mat(0x4a3423);
+  for (const lane of LANES) {
+    for (const sgn of [-1, 1]) {
+      const r = new THREE.Mesh(new THREE.BoxGeometry(0.08, 0.08, len), railMat);
+      r.position.set(lane * LANE_W + sgn * 0.45, 0.06, mid);
+      g.add(r);
+    }
+  }
+  const sleeperGeo = new THREE.BoxGeometry(LANE_W * 0.55, 0.05, 0.25);
+  const sleepers = new THREE.InstancedMesh(sleeperGeo, sleeperMat, Math.ceil(len / 1.2) * 3);
+  const mtx = new THREE.Matrix4();
+  let i = 0;
+  for (let z = startZ; z > endZ && i < sleepers.count; z -= 1.2) {
+    for (const lane of LANES) mtx.makeTranslation(lane * LANE_W, 0.03, z), sleepers.setMatrixAt(i++, mtx);
+  }
+  sleepers.count = i;
+  g.add(sleepers);
+  // Marcos de madera y faroles
+  const woodMat = mat(0x7a5230);
+  const lampMat = new THREE.MeshBasicMaterial({ color: 0xffb347 });
+  const postGeo = new THREE.BoxGeometry(0.35, H, 0.35);
+  const beamGeo = new THREE.BoxGeometry(HALF_W * 2 + 0.6, 0.4, 0.4);
+  for (let z = startZ - 4; z > endZ + 2; z -= 8) {
+    for (const sgn of [-1, 1]) {
+      const p = new THREE.Mesh(postGeo, woodMat);
+      p.position.set(sgn * (HALF_W - 0.1), H / 2, z);
+      p.castShadow = false;
+      g.add(p);
+    }
+    const b = new THREE.Mesh(beamGeo, woodMat);
+    b.position.set(0, H - 0.2, z);
+    g.add(b);
+    if (Math.round(z / 8) % 2 === 0) {
+      const lamp = new THREE.Mesh(new THREE.BoxGeometry(0.22, 0.32, 0.22), lampMat);
+      lamp.position.set((Math.round(z / 16) % 2 ? 1 : -1) * (HALF_W - 0.45), 3.6, z);
+      g.add(lamp);
+    }
+  }
+  // Rocas sueltas a los costados
+  const rockGeo = new THREE.DodecahedronGeometry(0.6, 0);
+  const rocks = new THREE.InstancedMesh(rockGeo, mat(0x5e4634), Math.ceil(len / 3) * 2);
+  const q = new THREE.Quaternion(), sc = new THREE.Vector3(), pos = new THREE.Vector3();
+  i = 0;
+  for (let z = startZ; z > endZ && i < rocks.count; z -= 3) {
+    for (const sgn of [-1, 1]) {
+      const s = 0.5 + Math.random() * 0.9;
+      sc.set(s, s * (0.6 + Math.random() * 0.6), s);
+      q.setFromEuler(new THREE.Euler(Math.random() * 3, Math.random() * 3, 0));
+      pos.set(sgn * (HALF_W - 0.1), Math.random() * 1.2, z + Math.random() * 2);
+      rocks.setMatrixAt(i++, mtx.compose(pos, q, sc));
+    }
+  }
+  rocks.count = i;
+  g.add(rocks);
+  // Entrada tapada detrás de la cámara y boca de salida hacia la ciudad
+  const back = new THREE.Mesh(new THREE.BoxGeometry(HALF_W * 2 + 2, H + 1, 1), mat(0x24190f));
+  back.position.set(0, (H + 1) / 2, startZ + 0.5);
+  g.add(back);
+  g.add(mouth(endZ - 1, 0x5a4332));
+  scene.add(g);
+}
+
+buildMine(MINE_START_Z, MINE_END_Z);
+buildRoadTunnel(TUNNEL_START_Z, TUNNEL_END_Z);
+
+function smooth01(t) {
   const k = Math.max(0, Math.min(1, t));
   return k * k * (3 - 2 * k);
 }
+// 1 dentro del tramo, 0 afuera, con transición suave en las bocas.
+function zoneFactor(z, startZ, endZ, hasEntrance) {
+  const exit = smooth01((z - (endZ - 12)) / 45);
+  const enter = hasEntrance ? smooth01(((startZ + 12) - z) / 45) : 1;
+  return Math.min(exit, enter);
+}
+function zoneAt(z) {
+  if (z <= MINE_START_Z && z > MINE_END_Z) return 'mine';
+  if (z <= TUNNEL_START_Z && z > TUNNEL_END_Z) return 'tunnel';
+  return 'city';
+}
 function applyAmbience(z) {
-  const f = tunnelFactor(z);
-  scene.background.copy(SKY).lerp(TUNNEL_DARK, f);
+  const fm = zoneFactor(z, MINE_START_Z, MINE_END_Z, false);
+  const ft = zoneFactor(z, TUNNEL_START_Z, TUNNEL_END_Z, true);
+  scene.background.copy(SKY).lerp(MINE_DARK, fm).lerp(TUNNEL_DARK, ft);
   scene.fog.color.copy(scene.background);
-  scene.fog.far = VIEW_AHEAD - f * 50;
-  sun.intensity = 1.6 - f * 1.25;
-  hemi.intensity = 1.1 - f * 0.45;
+  const f = Math.max(fm, ft);
+  scene.fog.far = VIEW_AHEAD - fm * 65 - ft * 50;
+  sun.intensity = 1.6 - f * 1.3;
+  hemi.intensity = 1.1 - fm * 0.35 - ft * 0.45;
+  hemi.color.setHex(0xffffff).lerp(new THREE.Color(0xffc38a), fm);
 }
 
 // ---------- Personajes ----------
@@ -305,11 +432,59 @@ const obstacleMats = {
   window: mat(0x1d3557),
 };
 
-function makeObstacle(type, lane) {
+const mineMats = { wood: mat(0x8b5a2b), woodDark: mat(0x5c3a1e), cart: mat(0x6d7178), cartRim: mat(0x3f4348), ore: mat(0x4a3a2c), gold: mat(0xe9c46a) };
+// Obstáculos con aspecto de mina: misma caja de choque que los de la ciudad.
+function makeMineObstacle(g, type) {
+  if (type === 'low') {
+    for (const sx of [-0.55, 0.55]) {
+      const crate = box(1.05, 0.8, 0.8, mineMats.wood);
+      crate.position.set(sx, 0.4, 0);
+      const band = box(1.07, 0.1, 0.82, mineMats.woodDark);
+      band.position.set(sx, 0.55, 0);
+      g.add(crate, band);
+    }
+    return [0, 0.8, 0.25];
+  }
+  if (type === 'high') {
+    const beam = box(LANE_W * 0.95, 0.45, 0.4, mineMats.wood);
+    beam.position.y = 1.55;
+    g.add(beam);
+    for (const sx of [-1, 1]) {
+      const p = box(0.25, 1.8, 0.25, mineMats.woodDark);
+      p.position.set(sx * LANE_W * 0.42, 0.9, 0);
+      g.add(p);
+    }
+    return [1.1, 1.8, 0.2];
+  }
+  // Dos carritos mineros cargados de roca
+  for (const zz of [-1.8, 1.8]) {
+    const body = box(LANE_W * 0.78, 1.5, 3.2, mineMats.cart);
+    body.position.set(0, 1.15, zz);
+    const rim = box(LANE_W * 0.82, 0.15, 3.3, mineMats.cartRim);
+    rim.position.set(0, 1.95, zz);
+    const load = new THREE.Mesh(new THREE.SphereGeometry(1, 10, 6, 0, Math.PI * 2, 0, Math.PI / 2), mineMats.ore);
+    load.scale.set(LANE_W * 0.36, 0.55, 1.5);
+    load.position.set(0, 1.95, zz);
+    const nugget = new THREE.Mesh(new THREE.DodecahedronGeometry(0.18), mineMats.gold);
+    nugget.position.set(0.3, 2.35, zz - 0.4);
+    g.add(body, rim, load, nugget);
+    for (const wz of [-1, 1]) {
+      const wheel = new THREE.Mesh(new THREE.CylinderGeometry(0.3, 0.3, LANE_W * 0.85, 12), mineMats.cartRim);
+      wheel.rotation.z = Math.PI / 2;
+      wheel.position.set(0, 0.32, zz + wz * 1.05);
+      g.add(wheel);
+    }
+  }
+  return [0, 2.8, 3.5];
+}
+
+function makeObstacle(type, lane, zone = 'city') {
   const g = new THREE.Group();
   g.position.x = lane * LANE_W;
   let hit; // caja de colisión relativa: [minY, maxY, halfDepth]
-  if (type === 'low') {
+  if (zone === 'mine') {
+    hit = makeMineObstacle(g, type);
+  } else if (type === 'low') {
     const b = box(LANE_W * 0.85, 0.8, 0.4, obstacleMats.low);
     b.position.y = 0.4;
     const s = box(LANE_W * 0.86, 0.16, 0.42, obstacleMats.stripe);
@@ -450,7 +625,7 @@ function spawnRow(z) {
   }
 }
 function makeObstaclePush(type, lane, z) {
-  const o = makeObstacle(type, lane);
+  const o = makeObstacle(type, lane, zoneAt(z));
   o.position.z = z;
   obstacles.push(o);
 }
