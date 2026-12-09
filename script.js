@@ -2995,6 +2995,51 @@ const listaMedia = [
     { titulo: "The Cut", categoria: "orlando-bloom", subtipo: "2020", tipo: "Película", fichaTecnicaId: "the-cut-2025", poster: "https://image.tmdb.org/t/p/w500/hweGdlnkLYexvLuJVDpdYS83Crm.jpg" },
     { titulo: "Deep Cover", categoria: "orlando-bloom", subtipo: "2020", tipo: "Película", fichaTecnicaId: "deep-cover-2025", poster: "https://image.tmdb.org/t/p/w500/1vXTHTbSQJs9r2hp4Uk08XzKwPp.jpg" },
     { titulo: "Bucking Fastard", categoria: "orlando-bloom", subtipo: "2020", tipo: "Película", fichaTecnicaId: "bucking-fastard-2026", poster: "https://image.tmdb.org/t/p/w500/6NVZPz2tkFkIYYX1Ji26vesxhR5.jpg" },
+    { titulo: "Encino Man", categoria: "brendan-fraser", subtipo: "1990", tipo: "Película", fichaTecnicaId: "encino-man-1992", poster: "https://image.tmdb.org/t/p/w500/y8HtL6pyjfODdHOFgciFVFmt8Eq.jpg" },
+    { titulo: "Younger and Younger", categoria: "brendan-fraser", subtipo: "1990", tipo: "Película", fichaTecnicaId: "younger-and-younger-1993", poster: "https://image.tmdb.org/t/p/w500/gh24M7PMbY3mW0vWkgXwKV89Aca.jpg" },
+    { titulo: "Twenty Bucks", categoria: "brendan-fraser", subtipo: "1990", tipo: "Película", fichaTecnicaId: "twenty-bucks-1993", poster: "https://image.tmdb.org/t/p/w500/pAZxoG13a8nGTQ5jrs7xzz0t59b.jpg" },
+    { titulo: "With Honors", categoria: "brendan-fraser", subtipo: "1990", tipo: "Película", fichaTecnicaId: "with-honors-1994", poster: "https://image.tmdb.org/t/p/w500/eWJ2Y7CRvlv1KVfAJGRcH95i1pY.jpg" },
+    { titulo: "Airheads", categoria: "brendan-fraser", subtipo: "1990", tipo: "Película", fichaTecnicaId: "airheads-1994", poster: "https://image.tmdb.org/t/p/w500/4xPG8pPMyeoec48gKWbbC85EC8j.jpg" },
+    { titulo: "The Scout", categoria: "brendan-fraser", subtipo: "1990", tipo: "Película", fichaTecnicaId: "the-scout-1994", poster: "https://image.tmdb.org/t/p/w500/a5b1k4wmZShLu1Fo19SzcOJKRlD.jpg" },
+    { titulo: "The Passion of Darkly Noon", categoria: "brendan-fraser", subtipo: "1990", tipo: "Película", fichaTecnicaId: "the-passion-of-darkly-noon-1995", poster: "https://image.tmdb.org/t/p/w500/nx459fssgbvYTBcL5CC0lH1gbwq.jpg" },
+    { titulo: "Glory Daze", categoria: "brendan-fraser", subtipo: "1990", tipo: "Película", fichaTecnicaId: "glory-daze-1995", poster: "https://image.tmdb.org/t/p/w500/mosH3RnC5wjcThd0DZq4ZqWkTPQ.jpg" },
+    { titulo: "Mrs. Winterbourne", categoria: "brendan-fraser", subtipo: "1990", tipo: "Película", fichaTecnicaId: "mrs-winterbourne-1996", poster: "https://image.tmdb.org/t/p/w500/egeehOmWVnXj6ohtpqUOB7Eqxe5.jpg" },
+    { titulo: "The Twilight of the Golds", categoria: "brendan-fraser", subtipo: "1990", tipo: "Película", fichaTecnicaId: "the-twilight-of-the-golds-1996", poster: "https://image.tmdb.org/t/p/w500/5p0c5yZxFzWaClp7wrv38vtAm8Q.jpg" },
+    { titulo: "Still Breathing", categoria: "brendan-fraser", subtipo: "1990", tipo: "Película", fichaTecnicaId: "still-breathing-1997", poster: "https://image.tmdb.org/t/p/w500/xzddUnxNOs1DTyygqojRRYkPG6C.jpg" },
+    { titulo: "George of the Jungle", categoria: "brendan-fraser", subtipo: "1990", tipo: "Película", fichaTecnicaId: "george-of-the-jungle-1997", poster: "https://image.tmdb.org/t/p/w500/lWp8hUqE4oLPxsYgilXoYoVThfU.jpg" },
+    { titulo: "Gods and Monsters", categoria: "brendan-fraser", subtipo: "1990", tipo: "Película", fichaTecnicaId: "gods-and-monsters-1998", poster: "https://image.tmdb.org/t/p/w500/awvJH3NtXoStsjAtXKr99hfuVaG.jpg" },
+    { titulo: "The Mummy", categoria: "brendan-fraser", subtipo: "1990", tipo: "Película", fichaTecnicaId: "the-mummy-1999", poster: "https://image.tmdb.org/t/p/w500/yhIsVvcUm7QxzLfT6HW2wLf5ajY.jpg" },
+    { titulo: "Blast from the Past", categoria: "brendan-fraser", subtipo: "1990", tipo: "Película", fichaTecnicaId: "blast-from-the-past-1999", poster: "https://image.tmdb.org/t/p/w500/qVN4bbVX2tzaNbAdEJT5eOPq26c.jpg" },
+    { titulo: "Dudley Do-Right", categoria: "brendan-fraser", subtipo: "1990", tipo: "Película", fichaTecnicaId: "dudley-do-right-1999", poster: "https://image.tmdb.org/t/p/w500/4LP5BieqdFNlCFjxsvaA3d6hGGd.jpg" },
+    { titulo: "Bedazzled", categoria: "brendan-fraser", subtipo: "2000", tipo: "Película", fichaTecnicaId: "bedazzled-2000", poster: "https://image.tmdb.org/t/p/w500/sBV28EVvWsJRosMsEFCbVmpAZEl.jpg" },
+    { titulo: "The Mummy Returns", categoria: "brendan-fraser", subtipo: "2000", tipo: "Película", fichaTecnicaId: "the-mummy-returns-2001", poster: "https://image.tmdb.org/t/p/w500/kdJsW7hcy1lrj7tdMPycTAQPAiR.jpg" },
+    { titulo: "Monkeybone", categoria: "brendan-fraser", subtipo: "2000", tipo: "Película", fichaTecnicaId: "monkeybone-2001", poster: "https://image.tmdb.org/t/p/w500/lgH7Wej9922C1MQv0wciAfesKH8.jpg" },
+    { titulo: "The Quiet American", categoria: "brendan-fraser", subtipo: "2000", tipo: "Película", fichaTecnicaId: "the-quiet-american-2002", poster: "https://image.tmdb.org/t/p/w500/nLooNNrvzpf49G7HsB9siQT4036.jpg" },
+    { titulo: "Crash", categoria: "brendan-fraser", subtipo: "2000", tipo: "Película", fichaTecnicaId: "crash-2005", poster: "https://image.tmdb.org/t/p/w500/86BdPC6RDX88NC880pLidKn2LCj.jpg" },
+    { titulo: "The Last Time", categoria: "brendan-fraser", subtipo: "2000", tipo: "Película", fichaTecnicaId: "the-last-time-2006", poster: "https://image.tmdb.org/t/p/w500/vPz2CcAWin7X6QfruYj2hWMGvHd.jpg" },
+    { titulo: "Journey to the Center of the Earth", categoria: "brendan-fraser", subtipo: "2000", tipo: "Película", fichaTecnicaId: "journey-to-the-center-of-the-earth-2008", poster: "https://image.tmdb.org/t/p/w500/kL55wY0s2H9JdwfjoWIp9plvYnl.jpg" },
+    { titulo: "Inkheart", categoria: "brendan-fraser", subtipo: "2000", tipo: "Película", fichaTecnicaId: "inkheart-2008", poster: "https://image.tmdb.org/t/p/w500/eXFK5aBDzUPSynAhSKMJy7xLxqE.jpg" },
+    { titulo: "The Air I Breathe", categoria: "brendan-fraser", subtipo: "2000", tipo: "Película", fichaTecnicaId: "the-air-i-breathe-2007", poster: "https://image.tmdb.org/t/p/w500/hx89b5sinoXmkMNyK1PUgwjWQX4.jpg" },
+    { titulo: "The Mummy: Tomb of the Dragon Emperor", categoria: "brendan-fraser", subtipo: "2000", tipo: "Película", fichaTecnicaId: "the-mummy-tomb-of-the-dragon-emperor-2008", poster: "https://image.tmdb.org/t/p/w500/A3acM1lX5PNWQa6r5qeMAJOxbnT.jpg" },
+    { titulo: "Furry Vengeance", categoria: "brendan-fraser", subtipo: "2010", tipo: "Película", fichaTecnicaId: "furry-vengeance-2010", poster: "https://image.tmdb.org/t/p/w500/604qqquWBgFy34jLhHLtebFPQy6.jpg" },
+    { titulo: "Whole Lotta Sole", categoria: "brendan-fraser", subtipo: "2010", tipo: "Película", fichaTecnicaId: "whole-lotta-sole-2011", poster: "https://image.tmdb.org/t/p/w500/5YhkPG9R14UenoJMh4y37CLYqdm.jpg" },
+    { titulo: "Escape from Planet Earth", categoria: "brendan-fraser", subtipo: "2010", tipo: "Película", fichaTecnicaId: "escape-from-planet-earth-2013", poster: "https://image.tmdb.org/t/p/w500/9la0CSCJqwh6io3yk4Xv3aEZxEA.jpg" },
+    { titulo: "Pawn Shop Chronicles", categoria: "brendan-fraser", subtipo: "2010", tipo: "Película", fichaTecnicaId: "pawn-shop-chronicles-2013", poster: "https://image.tmdb.org/t/p/w500/1jQUcZ2uWUe2jIxa5efNuMhdhts.jpg" },
+    { titulo: "Gimme Shelter", categoria: "brendan-fraser", subtipo: "2010", tipo: "Película", fichaTecnicaId: "gimme-shelter-2013", poster: "https://image.tmdb.org/t/p/w500/eEvqFlmn7d8prqRVaFJ5pjJFHuB.jpg" },
+    { titulo: "A Case of You", categoria: "brendan-fraser", subtipo: "2010", tipo: "Película", fichaTecnicaId: "a-case-of-you-2013", poster: "https://image.tmdb.org/t/p/w500/qP6X7K5BWtQv28leIpxJNmq1deB.jpg" },
+    { titulo: "The Affair", categoria: "brendan-fraser", subtipo: "2010", tipo: "Serie", fichaTecnicaId: "the-affair-2014-serie", poster: "https://image.tmdb.org/t/p/w500/8scKJeu6GoxMqpt7UO5aMeU0TOn.jpg" },
+    { titulo: "The Nut Job", categoria: "brendan-fraser", subtipo: "2010", tipo: "Película", fichaTecnicaId: "the-nut-job-2014", poster: "https://image.tmdb.org/t/p/w500/4iHnGlmOjAj2k5zUftYDIzSITCf.jpg" },
+    { titulo: "Hairbrained", categoria: "brendan-fraser", subtipo: "2010", tipo: "Película", fichaTecnicaId: "hairbrained-2013", poster: "https://image.tmdb.org/t/p/w500/ifLjWZ40nf5urj5socB2OMOZglE.jpg" },
+    { titulo: "Texas Rising", categoria: "brendan-fraser", subtipo: "2010", tipo: "Serie", fichaTecnicaId: "texas-rising-2015-serie", poster: "https://image.tmdb.org/t/p/w500/lnJLfFEpXgmTGUGzKqgHCsjYtMJ.jpg" },
+    { titulo: "Condor", categoria: "brendan-fraser", subtipo: "2010", tipo: "Serie", fichaTecnicaId: "condor-2018-serie", poster: "https://image.tmdb.org/t/p/w500/xgmkmT4Uik4QpvRipYUxcqNx5yR.jpg" },
+    { titulo: "Trust", categoria: "brendan-fraser", subtipo: "2010", tipo: "Serie", fichaTecnicaId: "trust-2018-serie", poster: "https://image.tmdb.org/t/p/w500/5refQIjaOyBPuQqmrBp0C9TXPS6.jpg" },
+    { titulo: "Doom Patrol", categoria: "brendan-fraser", subtipo: "2010", tipo: "Serie", fichaTecnicaId: "doom-patrol-2019-serie", poster: "https://image.tmdb.org/t/p/w500/nVN7Dt0Xr78gnJepRsRLaLYklbY.jpg" },
+    { titulo: "The Poison Rose", categoria: "brendan-fraser", subtipo: "2010", tipo: "Película", fichaTecnicaId: "the-poison-rose-2019", poster: "https://image.tmdb.org/t/p/w500/gSzyUmg719TgAxarFZYWjLLMqvS.jpg" },
+    { titulo: "No Sudden Move", categoria: "brendan-fraser", subtipo: "2020", tipo: "Película", fichaTecnicaId: "no-sudden-move-2021", poster: "https://image.tmdb.org/t/p/w500/kARdPEc4b32GQlHmJXMhGOCplEA.jpg" },
+    { titulo: "Brothers", categoria: "brendan-fraser", subtipo: "2020", tipo: "Película", fichaTecnicaId: "brothers-2024", poster: "https://image.tmdb.org/t/p/w500/Akweo95FGyDpucYVT81h0SbX8Ky.jpg" },
+    { titulo: "Rental Family", categoria: "brendan-fraser", subtipo: "2020", tipo: "Película", fichaTecnicaId: "rental-family-2025", poster: "https://image.tmdb.org/t/p/w500/A5lswNlytTUrnMWsuD0NFfhZlf3.jpg" },
+    { titulo: "Pressure", categoria: "brendan-fraser", subtipo: "2020", tipo: "Película", fichaTecnicaId: "pressure-2026", poster: "https://image.tmdb.org/t/p/w500/gFjEggtrejCN79r6SXRjM269OtG.jpg" },
+    { titulo: "Diamond", categoria: "brendan-fraser", subtipo: "2020", tipo: "Película", fichaTecnicaId: "diamond-2026", poster: "https://image.tmdb.org/t/p/w500/uN8MnMQmitV7OTeux62BoW35X86.jpg" },
     { titulo: "School Ties", categoria: "brendan-fraser", subtipo: "1990", tipo: "Película", fichaTecnicaId: "school-ties-1992", poster: "https://image.tmdb.org/t/p/w500/A0JFDj7boz192meixPkaFV07JTY.jpg" },
     { titulo: "Extraordinary Measures", categoria: "brendan-fraser", subtipo: "2010", tipo: "Película", fichaTecnicaId: "extraordinary-measures-2010", poster: "https://image.tmdb.org/t/p/w500/3KoxLZ2yeGSIHgQdE0PUU8Z6J7w.jpg" },
     { titulo: "The Whale", categoria: "brendan-fraser", subtipo: "2020", tipo: "Película", fichaTecnicaId: "the-whale-2022", poster: "https://image.tmdb.org/t/p/original/bPlmqR1cgK8bYIo8aAVw69KkzxX.jpg" },
@@ -7078,7 +7123,7 @@ const colecciones = [
         id: "elizabeth-taylor",
         titulo: "Elizabeth Taylor",
         categoria: "actores",
-        poster: "https://image.tmdb.org/t/p/w500/bj7rUGUewofA9cpHt1h36gvDFfy.jpg",
+        poster: "https://i.pinimg.com/originals/42/f2/52/42f252bd381a0c0354f768b48410bfbb.png",
         esContenedor: true,
         etiqueta: "Actriz",
         progresoCategoria: "elizabeth-taylor",
@@ -7088,7 +7133,7 @@ const colecciones = [
         id: "greta-gerwig-actriz",
         titulo: "Greta Gerwig",
         categoria: "actores",
-        poster: "https://image.tmdb.org/t/p/w500/jrq1NoKvsxWCcffVOjegiYwloFN.jpg",
+        poster: "https://content.instyle.es/medio/2026/04/29/greta-gerwig_da124c8b_260429131033_1351x1920.webp",
         esContenedor: true,
         etiqueta: "Actriz",
         progresoCategoria: "greta-gerwig-actriz",
@@ -13398,6 +13443,7 @@ var ORDEN_LANZAMIENTO_CARTILLAS = {
     "seccion-greta-gerwig-actriz": {"White Noise": "2022-01-01", "Greenberg": "2010-03-26", "Art House": "2010-01-01", "Northern Comfort": "2010-05-28", "The Dish & the Spoon": "2011-03-12", "No Strings Attached": "2011-01-21", "Damsels in Distress": "2012-04-06", "Arthur": "2011-04-08", "China, IL": "2011-01-01", "Lola Versus": "2012-04-24", "To Rome with Love": "2012-01-01", "Frances Ha": "2013-05-17", "Eden": "2014-11-19", "The Humbling": "2014-01-01", "Mistress America": "2015-08-14", "Maggie's Plan": "2016-05-20", "Wiener-Dog": "2016-06-24", "Jackie": "2016-01-01", "20th Century Women": "2016-12-28", "Isle of Dogs": "2018-01-01", "LOL": "2006-03-13", "Hannah Takes the Stairs": "2007-08-22", "Baghead": "2008-01-01", "Yeast": "2008-03-10", "Nights and Weekends": "2008-10-10", "You Wont Miss Me": "2009-01-16", "The House of the Devil": "2009-10-30", "A NY Thing": "2009-09-19"},
     "seccion-chris-evans": {"Fantastic Four": "2005-07-08", "Fantastic Four: Rise of the Silver Surfer": "2007-06-15", "Captain America: The First Avenger": "2011-07-22", "The Avengers": "2012-05-04", "Captain America: The Winter Soldier": "2014-04-04", "Avengers: Age of Ultron": "2015-05-01", "Captain America: Civil War": "2016-05-06", "Spider-Man: Homecoming": "2017-07-07", "Avengers: Infinity War": "2018-04-27", "Avengers: Endgame": "2019-04-26", "Lightyear": "2022-06-17", "The Gray Man": "2022-07-22", "Deadpool & Wolverine": "2024-07-26", "Honey Don’t!": "2025-08-22", "Materialists": "2025-06-13", "Sacrifice": "2024-01-01", "Defending Jacob": "2020-01-01", "Scott Pilgrim Takes Off": "2023-01-01", "Ghosted": "2023-01-01", "Pain Hustlers": "2023-10-20", "Red One": "2024-11-15", "The Losers": "2010-04-23", "Scott Pilgrim vs. the World": "2010-08-13", "Puncture": "2011-09-23", "What's Your Number?": "2011-09-30", "The Iceman": "2012-01-01", "Snowpiercer": "2013-01-01", "Push": "2009-02-06", "The Loss of a Teardrop Diamond": "2008-01-01", "Street Kings": "2008-01-01", "Battle for Terra": "2009-05-01", "The Nanny Diaries": "2007-08-24", "Sunshine": "2007-01-01", "TMNT": "2007-03-23", "Fierce People": "2006-01-01", "London": "2006-02-10", "Cellular": "2004-09-10", "The Perfect Score": "2004-01-01", "Not Another Teen Movie": "2001-12-07", "Boston Public": "2000-01-01", "The Newcomers": "2000-10-01", "Opposite Sex": "2000-01-01", "Before We Go": "2015-09-04", "Playing It Cool": "2015-05-08", "Gifted": "2017-01-01", "The Red Sea Diving Resort": "2019-07-28", "Knives Out": "2019-01-01"},
     "seccion-chris-pratt": {"Bride Wars": "2009-01-09", "Parks and Recreation": "2009-04-09", "Moneyball": "2011-09-23", "Zero Dark Thirty": "2012-12-19", "Movie 43": "2013-01-25", "Her": "2013-12-18", "Guardians of the Galaxy": "2014-08-01", "Passengers": "2016-12-21", "Guardians of the Galaxy Vol. 2": "2017-05-05", "Avengers: Infinity War": "2018-04-27", "Avengers: Endgame": "2019-04-26", "Onward": "2020-03-06", "Thor: Love and Thunder": "2022-07-08", "The Super Mario Bros. Movie": "2023-04-05", "Guardians of the Galaxy Vol. 3": "2023-05-05", "The Super Mario Galaxy Movie": "2026-04-03", "What's Your Number?": "2011-09-30", "The Electric State": "2025-01-01", "The Garfield Movie": "2024-01-01", "The Terminal List": "2022-01-01", "Jurassic World Dominion": "2022-06-10", "The Tomorrow War": "2021-01-01", "The Guardians of the Galaxy Holiday Special": "2022-01-01", "The Lego Movie": "2014-01-01", "Jurassic World": "2015-01-01", "The Magnificent Seven": "2016-01-01", "Jurassic World: Fallen Kingdom": "2018-06-22", "The Kid": "2019-03-08", "The Lego Movie 2: The Second Part": "2019-01-01", "Delivery Man": "2013-01-01", "The Five-Year Engagement": "2012-04-27", "Take Me Home Tonight": "2011-01-01", "Jennifer's Body": "2009-01-01", "Wanted": "2008-06-19", "Deep in the Valley": "2009-09-30", "Wieners": "2008-06-03", "Walk the Talk": "2007-06-15", "Strangers with Candy": "2006-06-28", "Path of Destruction": "2005-09-24", "The Extreme Team": "2003-01-01", "The O.C.": "2003-01-01", "Everwood": "2002-01-01", "The Huntress": "2000-01-01", "Mercy": "2026-01-01", "10 Years": "2012-09-14"},
+    "seccion-brendan-fraser": {"School Ties": "1992-09-18", "Extraordinary Measures": "2010-01-22", "The Whale": "2022-12-09", "Killers of the Flower Moon": "2023-10-20", "Rental Family": "2025-01-01", "Pressure": "2026-01-01", "Brothers": "2024-10-10", "Diamond": "2026-01-01", "No Sudden Move": "2021-06-18", "Doom Patrol": "2019-01-01", "The Poison Rose": "2019-05-24", "Condor": "2018-01-01", "Trust": "2018-01-01", "The Affair": "2014-01-01", "Texas Rising": "2015-01-01", "The Nut Job": "2014-01-01", "Gimme Shelter": "2013-10-17", "Escape from Planet Earth": "2013-01-01", "Furry Vengeance": "2010-04-30", "Whole Lotta Sole": "2011-01-01", "Journey to the Center of the Earth": "2008-01-01", "Inkheart": "2008-01-01", "The Mummy: Tomb of the Dragon Emperor": "2008-07-31", "The Air I Breathe": "2008-01-25", "The Last Time": "2006-10-01", "Crash": "2005-01-01", "The Quiet American": "2002-01-01", "The Mummy Returns": "2001-01-01", "Monkeybone": "2001-02-23", "Bedazzled": "2000-01-01", "Dudley Do-Right": "1999-08-27", "The Mummy": "1999-01-01", "Blast from the Past": "1999-02-12", "Gods and Monsters": "1998-11-04", "George of the Jungle": "1997-07-15", "Still Breathing": "1997-01-01", "Mrs. Winterbourne": "1996-04-19", "The Passion of Darkly Noon": "1995-01-01", "The Scout": "1994-09-30", "Airheads": "1994-08-05", "With Honors": "1994-04-29", "Twenty Bucks": "1993-10-22", "Younger and Younger": "1993-01-01", "Encino Man": "1992-05-22", "The Twilight of the Golds": "1996-10-10", "Hairbrained": "2014-02-28", "A Case of You": "2013-11-06", "Pawn Shop Chronicles": "2013-07-12", "Glory Daze": "1995-01-01"},
     'seccion-isabela-merced': {
         'Spirit Untamed': '2021-06-04', 'Sweet Girl': '2021-08-20', 'Maya and the Three': '2021-10-22',
         'Spirit & Friends': '2022-02-12', 'Father of the Bride': '2022-06-16', 'Rosaline': '2022-10-14',
@@ -19231,6 +19277,18 @@ if (btnVolverFichaHawkeyeSerie) {
     }
 });
 
+["rental-family-2025", "pressure-2026", "brothers-2024", "diamond-2026", "no-sudden-move-2021", "doom-patrol-2019-serie", "the-poison-rose-2019", "condor-2018-serie", "trust-2018-serie", "the-affair-2014-serie", "texas-rising-2015-serie", "the-nut-job-2014", "gimme-shelter-2013", "escape-from-planet-earth-2013", "furry-vengeance-2010", "whole-lotta-sole-2011", "journey-to-the-center-of-the-earth-2008", "inkheart-2008", "the-mummy-tomb-of-the-dragon-emperor-2008", "the-air-i-breathe-2007", "the-last-time-2006", "crash-2005", "the-quiet-american-2002", "the-mummy-returns-2001", "monkeybone-2001", "bedazzled-2000", "dudley-do-right-1999", "the-mummy-1999", "blast-from-the-past-1999", "gods-and-monsters-1998", "george-of-the-jungle-1997", "still-breathing-1997", "mrs-winterbourne-1996", "the-passion-of-darkly-noon-1995", "the-scout-1994", "airheads-1994", "with-honors-1994", "twenty-bucks-1993", "younger-and-younger-1993", "encino-man-1992", "the-twilight-of-the-golds-1996", "hairbrained-2013", "a-case-of-you-2013", "pawn-shop-chronicles-2013"].forEach(id => {
+    const btn = document.getElementById('btn-volver-ficha-' + id);
+    if (btn) {
+        btn.addEventListener('click', () => {
+            const seccionFicha = document.getElementById('seccion-ficha-' + id);
+            const idOrigen = seccionFicha ? seccionFicha.dataset.origen : '';
+            const seccionOrigen = idOrigen ? document.getElementById(idOrigen) : null;
+            cambiarSeccion(seccionOrigen || document.getElementById('seccion-brendan-fraser'));
+        });
+    }
+});
+
 ["the-whale-2022"].forEach(id => {
     const btn = document.getElementById('btn-volver-ficha-' + id);
     if (btn) {
@@ -19569,6 +19627,50 @@ const btnVolverFichaLegoJurassicWorld = document.getElementById('btn-volver-fich
 // nueva, mientras el juego ya esté agregado a alguna colección.
 // ==========================================
 const FICHAS_TECNICAS_TITULOS = {
+    "rental-family-2025": "Rental Family",
+    "pressure-2026": "Pressure",
+    "brothers-2024": "Brothers",
+    "diamond-2026": "Diamond",
+    "no-sudden-move-2021": "No Sudden Move",
+    "doom-patrol-2019-serie": "Doom Patrol",
+    "the-poison-rose-2019": "The Poison Rose",
+    "condor-2018-serie": "Condor",
+    "trust-2018-serie": "Trust",
+    "the-affair-2014-serie": "The Affair",
+    "texas-rising-2015-serie": "Texas Rising",
+    "the-nut-job-2014": "The Nut Job",
+    "gimme-shelter-2013": "Gimme Shelter",
+    "escape-from-planet-earth-2013": "Escape from Planet Earth",
+    "furry-vengeance-2010": "Furry Vengeance",
+    "whole-lotta-sole-2011": "Whole Lotta Sole",
+    "journey-to-the-center-of-the-earth-2008": "Journey to the Center of the Earth",
+    "inkheart-2008": "Inkheart",
+    "the-mummy-tomb-of-the-dragon-emperor-2008": "The Mummy: Tomb of the Dragon Emperor",
+    "the-air-i-breathe-2007": "The Air I Breathe",
+    "the-last-time-2006": "The Last Time",
+    "crash-2005": "Crash",
+    "the-quiet-american-2002": "The Quiet American",
+    "the-mummy-returns-2001": "The Mummy Returns",
+    "monkeybone-2001": "Monkeybone",
+    "bedazzled-2000": "Bedazzled",
+    "dudley-do-right-1999": "Dudley Do-Right",
+    "the-mummy-1999": "The Mummy",
+    "blast-from-the-past-1999": "Blast from the Past",
+    "gods-and-monsters-1998": "Gods and Monsters",
+    "george-of-the-jungle-1997": "George of the Jungle",
+    "still-breathing-1997": "Still Breathing",
+    "mrs-winterbourne-1996": "Mrs. Winterbourne",
+    "the-passion-of-darkly-noon-1995": "The Passion of Darkly Noon",
+    "the-scout-1994": "The Scout",
+    "airheads-1994": "Airheads",
+    "with-honors-1994": "With Honors",
+    "twenty-bucks-1993": "Twenty Bucks",
+    "younger-and-younger-1993": "Younger and Younger",
+    "encino-man-1992": "Encino Man",
+    "the-twilight-of-the-golds-1996": "The Twilight of the Golds",
+    "hairbrained-2013": "Hairbrained",
+    "a-case-of-you-2013": "A Case of You",
+    "pawn-shop-chronicles-2013": "Pawn Shop Chronicles",
     "the-electric-state-2025": "The Electric State",
     "the-garfield-movie-2024": "The Garfield Movie",
     "the-terminal-list-2022-serie": "The Terminal List",
@@ -21325,6 +21427,482 @@ function inyectarReparto(seccionFichaId, elenco, director) {
 }
 
 const REPARTO_PELICULAS = {
+    "rental-family-2025": {
+        director: "Hikari",
+        elenco: [
+            { actor: "Brendan Fraser", personaje: "Phillip Vanderploeg" },
+            { actor: "Takehiro Hira", personaje: "Shinji Tada" },
+            { actor: "Mari Yamamoto", personaje: "Aiko Nakajima" },
+            { actor: "Shannon Mahina Gorman", personaje: "Mia Kawasaki" },
+            { actor: "Akira Emoto", personaje: "Kikuo Hasegawa" }
+        ]
+    },
+    "pressure-2026": {
+        director: "Anthony Maras",
+        elenco: [
+            { actor: "Andrew Scott", personaje: "James Stagg" },
+            { actor: "Brendan Fraser", personaje: "Dwight \"Ike\" Eisenhower" },
+            { actor: "Kerry Condon", personaje: "Kay Summersby" },
+            { actor: "Chris Messina", personaje: "Irving Krick" },
+            { actor: "Damian Lewis", personaje: "Bernard \"Monty\" Montgomery" },
+            { actor: "Tamsin Topolski", personaje: "Liz Stagg" }
+        ]
+    },
+    "brothers-2024": {
+        director: "Max Barbakow",
+        elenco: [
+            { actor: "Josh Brolin", personaje: "Moke Munger" },
+            { actor: "Peter Dinklage", personaje: "Jady Munger" },
+            { actor: "Glenn Close", personaje: "Cath Munger" },
+            { actor: "Brendan Fraser", personaje: "Farful" },
+            { actor: "Taylour Paige", personaje: "Abby Munger-Jacobson" },
+            { actor: "M. Emmet Walsh", personaje: "Juez Farful" }
+        ]
+    },
+    "diamond-2026": {
+        director: "Andy Garcia",
+        elenco: [
+            { actor: "Andy Garcia", personaje: "Joe Diamond" },
+            { actor: "Brendan Fraser", personaje: "'Danny Boy' McVicar" },
+            { actor: "Vicky Krieps", personaje: "Sharon Cobbs" },
+            { actor: "Bill Murray", personaje: "Jimbo" },
+            { actor: "Robert Patrick", personaje: "Main Power Broker" },
+            { actor: "Rosemarie DeWitt", personaje: "Angel" }
+        ]
+    },
+    "no-sudden-move-2021": {
+        director: "Steven Soderbergh",
+        elenco: [
+            { actor: "Don Cheadle", personaje: "Curtis 'Curt' Goynes" },
+            { actor: "Benicio del Toro", personaje: "Ronald Russo" },
+            { actor: "David Harbour", personaje: "Matt Wertz" },
+            { actor: "Jon Hamm", personaje: "Det. Joe Finney" },
+            { actor: "Ray Liotta", personaje: "Frank Capelli" },
+            { actor: "Brendan Fraser", personaje: "Douglas 'Doug' Jones" }
+        ]
+    },
+    "doom-patrol-2019-serie": {
+        elenco: [
+            { actor: "Diane Guerrero", personaje: "Crazy Jane" },
+            { actor: "April Bowlby", personaje: "Rita Farr / Elasti-Woman" },
+            { actor: "Joivan Wade", personaje: "Victor Stone / Cyborg" },
+            { actor: "Riley Shanahan", personaje: "Cliff Steele / Robotman" },
+            { actor: "Brendan Fraser", personaje: "Cliff Steele / Robotman (voz)" },
+            { actor: "Matt Bomer", personaje: "Larry Trainor / Negative Man (voz)" }
+        ]
+    },
+    "the-poison-rose-2019": {
+        director: "Francesco Cinquemani, George Gallo",
+        elenco: [
+            { actor: "John Travolta", personaje: "Carson Philips" },
+            { actor: "Morgan Freeman", personaje: "Doc" },
+            { actor: "Peter Stormare", personaje: "Slide" },
+            { actor: "Famke Janssen", personaje: "Jayne Hunt" },
+            { actor: "Robert Patrick", personaje: "Chief Walsh" },
+            { actor: "Brendan Fraser", personaje: "Dr. Miles Mitchell" }
+        ]
+    },
+    "condor-2018-serie": {
+        elenco: [
+            { actor: "Max Irons", personaje: "Joe Turner" },
+            { actor: "Kristen Hager", personaje: "Mae Barber" },
+            { actor: "Bob Balaban", personaje: "Reuel Abbott" },
+            { actor: "William Hurt", personaje: "Bob Partridge" },
+            { actor: "Constance Zimmer", personaje: "Robin Larkin" },
+            { actor: "Brendan Fraser", personaje: "Nathan Fowler" }
+        ]
+    },
+    "trust-2018-serie": {
+        elenco: [
+            { actor: "Donald Sutherland", personaje: "J. Paul Getty Sr." },
+            { actor: "Hilary Swank", personaje: "Gail Getty" },
+            { actor: "Harris Dickinson", personaje: "J. Paul Getty III" },
+            { actor: "Michael Esper", personaje: "J. Paul Getty Jr." },
+            { actor: "Brendan Fraser", personaje: "James Fletcher Chace" },
+            { actor: "Luca Marinelli", personaje: "Primo" }
+        ]
+    },
+    "the-affair-2014-serie": {
+        elenco: [
+            { actor: "Dominic West", personaje: "Noah Solloway" },
+            { actor: "Maura Tierney", personaje: "Helen Solloway" },
+            { actor: "Julia Goldani Telles", personaje: "Whitney Solloway" },
+            { actor: "Ruth Wilson", personaje: "Alison Bailey" },
+            { actor: "Brendan Fraser", personaje: "John Gunther" }
+        ]
+    },
+    "texas-rising-2015-serie": {
+        elenco: [
+            { actor: "Bill Paxton", personaje: "Sam Houston" },
+            { actor: "Jeffrey Dean Morgan", personaje: "Deaf Smith" },
+            { actor: "Olivier Martinez", personaje: "Antonio López de Santa Anna" },
+            { actor: "Thomas Jane", personaje: "James Wykoff" },
+            { actor: "Max Thieriot", personaje: "Jack Hays" },
+            { actor: "Brendan Fraser", personaje: "Billy Anderson" }
+        ]
+    },
+    "the-nut-job-2014": {
+        director: "Peter Lepeniotis",
+        elenco: [
+            { actor: "Will Arnett", personaje: "Surly (voz)" },
+            { actor: "Brendan Fraser", personaje: "Grayson (voz)" },
+            { actor: "Liam Neeson", personaje: "Mapache (voz)" },
+            { actor: "Katherine Heigl", personaje: "Andie (voz)" },
+            { actor: "Stephen Lang", personaje: "King (voz)" },
+            { actor: "Maya Rudolph", personaje: "Precious (voz)" }
+        ]
+    },
+    "gimme-shelter-2013": {
+        director: "Ron Krauss",
+        elenco: [
+            { actor: "Vanessa Hudgens", personaje: "Agnes 'Apple' Bailey" },
+            { actor: "Rosario Dawson", personaje: "June Bailey" },
+            { actor: "Brendan Fraser", personaje: "Tom Fitzpatrick" },
+            { actor: "Stephanie Szostak", personaje: "Joanna Fitzpatrick" },
+            { actor: "James Earl Jones", personaje: "Frank McCarthy" },
+            { actor: "Dascha Polanco", personaje: "Carmel" }
+        ]
+    },
+    "escape-from-planet-earth-2013": {
+        director: "Cal Brunker",
+        elenco: [
+            { actor: "Rob Corddry", personaje: "Gary Supernova (voz)" },
+            { actor: "Brendan Fraser", personaje: "Scorch Supernova (voz)" },
+            { actor: "Jessica Alba", personaje: "Lena (voz)" },
+            { actor: "Steve Zahn", personaje: "Hawk (voz)" },
+            { actor: "Sarah Jessica Parker", personaje: "Kira Supernova (voz)" },
+            { actor: "Ricky Gervais", personaje: "Mr. Bing (voz)" }
+        ]
+    },
+    "furry-vengeance-2010": {
+        director: "Roger Kumble",
+        elenco: [
+            { actor: "Brendan Fraser", personaje: "Dan Sanders" },
+            { actor: "Brooke Shields", personaje: "Tammy Sanders" },
+            { actor: "Ken Jeong", personaje: "Neal Lyman" },
+            { actor: "Matt Prokop", personaje: "Tyler Sanders" },
+            { actor: "Angela Kinsey", personaje: "Felder" },
+            { actor: "Skyler Samuels", personaje: "Amber" }
+        ]
+    },
+    "whole-lotta-sole-2011": {
+        director: "Terry George",
+        elenco: [
+            { actor: "Colm Meaney", personaje: "Detective Weller" },
+            { actor: "Brendan Fraser", personaje: "Maguire" },
+            { actor: "Martin McCann", personaje: "Jimbo" },
+            { actor: "Yaya DaCosta", personaje: "Sophie" },
+            { actor: "David O'Hara", personaje: "Mad Dog Flynn" },
+            { actor: "Michael Legge", personaje: "Randy Weller" }
+        ]
+    },
+    "journey-to-the-center-of-the-earth-2008": {
+        director: "Eric Brevig",
+        elenco: [
+            { actor: "Brendan Fraser", personaje: "Trevor Anderson" },
+            { actor: "Josh Hutcherson", personaje: "Sean Anderson" },
+            { actor: "Anita Briem", personaje: "Hannah Ásgeirsson" },
+            { actor: "Seth Meyers", personaje: "Profesor Alan Kitzens" },
+            { actor: "Jean Michel Paré", personaje: "Max Anderson" },
+            { actor: "Jane Wheeler", personaje: "Elizabeth Anderson" }
+        ]
+    },
+    "inkheart-2008": {
+        director: "Iain Softley",
+        elenco: [
+            { actor: "Brendan Fraser", personaje: "Mo" },
+            { actor: "Paul Bettany", personaje: "Dustfinger" },
+            { actor: "Helen Mirren", personaje: "Elinor" },
+            { actor: "Jim Broadbent", personaje: "Fenoglio" },
+            { actor: "Andy Serkis", personaje: "Capricorn" },
+            { actor: "Sienna Guillory", personaje: "Resa" }
+        ]
+    },
+    "the-mummy-tomb-of-the-dragon-emperor-2008": {
+        director: "Rob Cohen",
+        elenco: [
+            { actor: "Brendan Fraser", personaje: "Rick O'Connell" },
+            { actor: "Maria Bello", personaje: "Evelyn O'Connell" },
+            { actor: "John Hannah", personaje: "Jonathan Carnahan" },
+            { actor: "Luke Ford", personaje: "Alex O'Connell" },
+            { actor: "Isabella Leong", personaje: "Lin" },
+            { actor: "Jet Li", personaje: "Han" }
+        ]
+    },
+    "the-air-i-breathe-2007": {
+        director: "Jieho Lee",
+        elenco: [
+            { actor: "Brendan Fraser", personaje: "Pleasure" },
+            { actor: "Andy Garcia", personaje: "Fingers" },
+            { actor: "Kevin Bacon", personaje: "Love" },
+            { actor: "Sarah Michelle Gellar", personaje: "Sorrow" },
+            { actor: "Clark Gregg", personaje: "Henry" },
+            { actor: "Emile Hirsch", personaje: "Tony" }
+        ]
+    },
+    "the-last-time-2006": {
+        director: "Michael Caleo",
+        elenco: [
+            { actor: "Michael Keaton", personaje: "Ted" },
+            { actor: "Brendan Fraser", personaje: "Jamie Bashant" },
+            { actor: "Daniel Stern", personaje: "John" },
+            { actor: "Amber Valletta", personaje: "Belisa" },
+            { actor: "Richard Kuhlman", personaje: "Arthur" },
+            { actor: "Alexis Cruz", personaje: "Alvarez" }
+        ]
+    },
+    "crash-2005": {
+        director: "Paul Haggis",
+        elenco: [
+            { actor: "Don Cheadle", personaje: "Det. Graham Waters" },
+            { actor: "Sandra Bullock", personaje: "Jean Cabot" },
+            { actor: "Brendan Fraser", personaje: "Rick Cabot" },
+            { actor: "Matt Dillon", personaje: "Officer John Ryan" },
+            { actor: "Jennifer Esposito", personaje: "Ria" },
+            { actor: "Michael Peña", personaje: "Daniel Ruiz" }
+        ]
+    },
+    "the-quiet-american-2002": {
+        director: "Phillip Noyce",
+        elenco: [
+            { actor: "Michael Caine", personaje: "Thomas Fowler" },
+            { actor: "Brendan Fraser", personaje: "Alden Pyle" },
+            { actor: "Đỗ Thị Hải Yến", personaje: "Phuong" },
+            { actor: "Tzi Ma", personaje: "Hinh" },
+            { actor: "Rade Šerbedžija", personaje: "Inspector Vigot" },
+            { actor: "Robert Stanton", personaje: "Joe Tunney" }
+        ]
+    },
+    "the-mummy-returns-2001": {
+        director: "Stephen Sommers",
+        elenco: [
+            { actor: "Brendan Fraser", personaje: "Rick O'Connell" },
+            { actor: "Rachel Weisz", personaje: "Evelyn O'Connell / Nefertiri" },
+            { actor: "John Hannah", personaje: "Jonathan Carnahan" },
+            { actor: "Oded Fehr", personaje: "Ardeth Bay" },
+            { actor: "Arnold Vosloo", personaje: "Imhotep" },
+            { actor: "Patricia Velásquez", personaje: "Meela / Anck-Su-Namun" }
+        ]
+    },
+    "monkeybone-2001": {
+        director: "Henry Selick",
+        elenco: [
+            { actor: "Brendan Fraser", personaje: "Stu Miley" },
+            { actor: "Bridget Fonda", personaje: "Dra. Julie McElroy" },
+            { actor: "John Turturro", personaje: "Monkeybone (voz)" },
+            { actor: "Chris Kattan", personaje: "Organ Donor Stu" },
+            { actor: "Giancarlo Esposito", personaje: "Hypnos" },
+            { actor: "Rose McGowan", personaje: "Miss Kitty" }
+        ]
+    },
+    "bedazzled-2000": {
+        director: "Harold Ramis",
+        elenco: [
+            { actor: "Brendan Fraser", personaje: "Elliot" },
+            { actor: "Elizabeth Hurley", personaje: "El Diablo" },
+            { actor: "Frances O'Connor", personaje: "Alison / Nicole" },
+            { actor: "Miriam Shor", personaje: "Carol" },
+            { actor: "Orlando Jones", personaje: "Dan / Esteban" },
+            { actor: "Paul Adelstein", personaje: "Bob / Roberto" }
+        ]
+    },
+    "dudley-do-right-1999": {
+        director: "Hugh Wilson",
+        elenco: [
+            { actor: "Brendan Fraser", personaje: "Dudley Do-Right" },
+            { actor: "Sarah Jessica Parker", personaje: "Nell Fenwick" },
+            { actor: "Alfred Molina", personaje: "Snidely Whiplash" },
+            { actor: "Eric Idle", personaje: "Buscador de oro" },
+            { actor: "Robert Prosky", personaje: "Inspector Fenwick" },
+            { actor: "Alex Rocco", personaje: "Jefe" }
+        ]
+    },
+    "the-mummy-1999": {
+        director: "Stephen Sommers",
+        elenco: [
+            { actor: "Brendan Fraser", personaje: "Rick O'Connell" },
+            { actor: "Rachel Weisz", personaje: "Evelyn Carnahan" },
+            { actor: "John Hannah", personaje: "Jonathan Carnahan" },
+            { actor: "Arnold Vosloo", personaje: "Imhotep" },
+            { actor: "Patricia Velásquez", personaje: "Anck-Su-Namun" },
+            { actor: "Oded Fehr", personaje: "Ardeth Bay" }
+        ]
+    },
+    "blast-from-the-past-1999": {
+        director: "Hugh Wilson",
+        elenco: [
+            { actor: "Brendan Fraser", personaje: "Adam" },
+            { actor: "Alicia Silverstone", personaje: "Eve" },
+            { actor: "Christopher Walken", personaje: "Calvin" },
+            { actor: "Sissy Spacek", personaje: "Helen" },
+            { actor: "Dave Foley", personaje: "Troy" },
+            { actor: "Joey Slotnick", personaje: "Camarero" }
+        ]
+    },
+    "gods-and-monsters-1998": {
+        director: "Bill Condon",
+        elenco: [
+            { actor: "Ian McKellen", personaje: "James Whale" },
+            { actor: "Brendan Fraser", personaje: "Clayton Boone" },
+            { actor: "Lynn Redgrave", personaje: "Hanna" },
+            { actor: "Lolita Davidovich", personaje: "Betty" },
+            { actor: "David Dukes", personaje: "David Lewis" },
+            { actor: "Kevin J. O'Connor", personaje: "Harry" }
+        ]
+    },
+    "george-of-the-jungle-1997": {
+        director: "Sam Weisman",
+        elenco: [
+            { actor: "Brendan Fraser", personaje: "George of the Jungle" },
+            { actor: "Leslie Mann", personaje: "Ursula Stanhope" },
+            { actor: "Thomas Haden Church", personaje: "Lyle Van de Groot" },
+            { actor: "John Cleese", personaje: "Un simio llamado 'Ape' (voz)" },
+            { actor: "Richard Roundtree", personaje: "Kwame" },
+            { actor: "Abraham Benrubi", personaje: "Thor" }
+        ]
+    },
+    "still-breathing-1997": {
+        director: "James F. Robinson",
+        elenco: [
+            { actor: "Brendan Fraser", personaje: "Fletcher McBracken" },
+            { actor: "Joanna Going", personaje: "Rosalyn Willoughby" },
+            { actor: "Ann Magnuson", personaje: "Elaine" },
+            { actor: "Celeste Holm", personaje: "Ida" },
+            { actor: "Lou Rawls", personaje: "The Tree Man" }
+        ]
+    },
+    "mrs-winterbourne-1996": {
+        director: "Richard Benjamin",
+        elenco: [
+            { actor: "Shirley MacLaine", personaje: "Grace Winterbourne" },
+            { actor: "Ricki Lake", personaje: "Connie Doyle" },
+            { actor: "Brendan Fraser", personaje: "Bill / Hugh Winterbourne" },
+            { actor: "Miguel Sandoval", personaje: "Paco" },
+            { actor: "Loren Dean", personaje: "Steve DeCunzo" },
+            { actor: "Peter Gerety", personaje: "Padre Brian" }
+        ]
+    },
+    "the-passion-of-darkly-noon-1995": {
+        director: "Philip Ridley",
+        elenco: [
+            { actor: "Brendan Fraser", personaje: "Darkly Noon" },
+            { actor: "Ashley Judd", personaje: "Callie" },
+            { actor: "Viggo Mortensen", personaje: "Clay" },
+            { actor: "Lou Myers", personaje: "Quincy" },
+            { actor: "Loren Dean", personaje: "Jude" },
+            { actor: "Grace Zabriskie", personaje: "Roxy" }
+        ]
+    },
+    "the-scout-1994": {
+        director: "Michael Ritchie",
+        elenco: [
+            { actor: "Albert Brooks", personaje: "Al Percolo" },
+            { actor: "Brendan Fraser", personaje: "Steve Nebraska" },
+            { actor: "Dianne Wiest", personaje: "Doctora H. Aaron" },
+            { actor: "Anne Twomey", personaje: "Jennifer" },
+            { actor: "Lane Smith", personaje: "Ron Wilson" },
+            { actor: "Michael Rapaport", personaje: "Tommy Lacy" }
+        ]
+    },
+    "airheads-1994": {
+        director: "Michael Lehmann",
+        elenco: [
+            { actor: "Brendan Fraser", personaje: "Chester 'Chazz' Darvey" },
+            { actor: "Steve Buscemi", personaje: "Rex" },
+            { actor: "Adam Sandler", personaje: "Pip" },
+            { actor: "Joe Mantegna", personaje: "Ian" },
+            { actor: "Chris Farley", personaje: "Oficial Wilson" },
+            { actor: "Judd Nelson", personaje: "Jimmie Wing" }
+        ]
+    },
+    "with-honors-1994": {
+        director: "Alek Keshishian",
+        elenco: [
+            { actor: "Joe Pesci", personaje: "Simon Wilder" },
+            { actor: "Brendan Fraser", personaje: "Montgomery 'Monty' Kessler" },
+            { actor: "Moira Kelly", personaje: "Courtney Blumenthal" },
+            { actor: "Patrick Dempsey", personaje: "Everett Calloway" },
+            { actor: "Josh Hamilton", personaje: "Jeffrey Hawks" },
+            { actor: "Gore Vidal", personaje: "Prof. Pitkannan" }
+        ]
+    },
+    "twenty-bucks-1993": {
+        director: "Keva Rosenfeld",
+        elenco: [
+            { actor: "Linda Hunt", personaje: "Angeline" },
+            { actor: "Sam Sorbo", personaje: "Anna Holiday" },
+            { actor: "George Morfogen", personaje: "Jack Holiday" },
+            { actor: "Brendan Fraser", personaje: "Sam Mastrewski" },
+            { actor: "Concetta Tomei", personaje: "Madre de Sam" },
+            { actor: "Melora Walters", personaje: "Stripper / Directora funeraria" }
+        ]
+    },
+    "younger-and-younger-1993": {
+        director: "Percy Adlon",
+        elenco: [
+            { actor: "Donald Sutherland", personaje: "Jonathan Younger" },
+            { actor: "Lolita Davidovich", personaje: "Penny" },
+            { actor: "Brendan Fraser", personaje: "Winston Younger" },
+            { actor: "Sally Kellerman", personaje: "ZigZag Lilian" },
+            { actor: "Julie Delpy", personaje: "Melodie" },
+            { actor: "Linda Hunt", personaje: "Frances" }
+        ]
+    },
+    "encino-man-1992": {
+        director: "Les Mayfield",
+        elenco: [
+            { actor: "Sean Astin", personaje: "Dave Morgan" },
+            { actor: "Brendan Fraser", personaje: "Linkovich \"Link\" Chomovsky" },
+            { actor: "Pauly Shore", personaje: "Stanley \"Stoney\" Brown" },
+            { actor: "Megan Ward", personaje: "Robyn Sweeney" },
+            { actor: "Mariette Hartley", personaje: "Sra. Morgan" },
+            { actor: "Richard Masur", personaje: "Sr. Morgan" }
+        ]
+    },
+    "the-twilight-of-the-golds-1996": {
+        director: "Ross Kagan Marks",
+        elenco: [
+            { actor: "Garry Marshall", personaje: "Walter Gold" },
+            { actor: "Faye Dunaway", personaje: "Phyllis Gold" },
+            { actor: "Brendan Fraser", personaje: "David Gold" },
+            { actor: "Jennifer Beals", personaje: "Suzanne Stein" },
+            { actor: "Jon Tenney", personaje: "Rob Stein" },
+            { actor: "Rosie O'Donnell", personaje: "Jackie" }
+        ]
+    },
+    "hairbrained-2013": {
+        director: "Billy Kent",
+        elenco: [
+            { actor: "Brendan Fraser", personaje: "Leo Searly" },
+            { actor: "Alex Wolff", personaje: "Eli Pettifog" },
+            { actor: "Julia Garner", personaje: "Shauna" },
+            { actor: "Parker Posey", personaje: "Sheila Pettifog" },
+            { actor: "Michael Oberholtzer", personaje: "Laird" },
+            { actor: "Greta Lee", personaje: "Gertrude" }
+        ]
+    },
+    "a-case-of-you-2013": {
+        director: "Kat Coiro",
+        elenco: [
+            { actor: "Justin Long", personaje: "Sam Newman" },
+            { actor: "Evan Rachel Wood", personaje: "Birdie Hazel" },
+            { actor: "Keir O'Donnell", personaje: "Eliot" },
+            { actor: "Busy Philipps", personaje: "Ashley" },
+            { actor: "Sienna Miller", personaje: "Sarah Schipper" },
+            { actor: "Brendan Fraser", personaje: "Tony" }
+        ]
+    },
+    "pawn-shop-chronicles-2013": {
+        director: "Wayne Kramer",
+        elenco: [
+            { actor: "Paul Walker", personaje: "Raw Dog" },
+            { actor: "Elijah Wood", personaje: "Johnny Shaw" },
+            { actor: "Norman Reedus", personaje: "Stanley" },
+            { actor: "Brendan Fraser", personaje: "Ricky" },
+            { actor: "Vincent D'Onofrio", personaje: "Alton" },
+            { actor: "Pell James", personaje: "Cyndi" }
+        ]
+    },
     "the-electric-state-2025": {
         director: "Joe Russo, Anthony Russo",
         elenco: [
