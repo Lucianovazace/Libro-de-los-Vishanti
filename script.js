@@ -2055,6 +2055,10 @@ const listaMedia = [
     { titulo: "Drive-Away Dolls", categoria: "matt-damon", subtipo: "2020", tipo: "Película", fichaTecnicaId: "drive-away-dolls-2024", poster: "https://image.tmdb.org/t/p/original/mUcmJZliAwfZBhPH8IxcWudZU7f.jpg" },
     { titulo: "The Rip", categoria: "matt-damon", subtipo: "2020", tipo: "Película", fichaTecnicaId: "the-rip-2026", poster: "https://image.tmdb.org/t/p/w500/p4bW2sJKAwcHuLpfoZK7Zo63osA.jpg" },
     { titulo: "The Odyssey", categoria: "matt-damon", subtipo: "2020", tipo: "Película", fichaTecnicaId: "the-odyssey-2026", poster: "https://img.asmedia.epimg.net/resizer/v2/AP6RDKAGQVE4DEON7ETUS4UVM4.jpg?auth=5abec700c478bffaa862bc1e153efeb77076781fbd4dc9df918ddb11a11979ea&width=375" },
+    { titulo: "Ring of the Nibelungs", categoria: "robert-pattinson", subtipo: "2000", tipo: "Serie", fichaTecnicaId: "ring-of-the-nibelungs-2004-serie", poster: "https://image.tmdb.org/t/p/w500/9lMkN2KRSiRlgTF5x2TZMk4eD24.jpg" },
+    { titulo: "The Haunted Airman", categoria: "robert-pattinson", subtipo: "2000", tipo: "Película", fichaTecnicaId: "the-haunted-airman-2006", poster: "https://image.tmdb.org/t/p/w500/71PbHyrUdowV9HhW7fixWAPwH2l.jpg" },
+    { titulo: "The Bad Mother's Handbook", categoria: "robert-pattinson", subtipo: "2000", tipo: "Película", fichaTecnicaId: "the-bad-mothers-handbook-2007", poster: "https://image.tmdb.org/t/p/w500/4oWpuGqm2pVVw4enBHHF3ehw7v2.jpg" },
+    { titulo: "The Twilight Saga: Breaking Dawn - Part 2", categoria: "robert-pattinson", subtipo: "2010", tipo: "Película", fichaTecnicaId: "the-twilight-saga-breaking-dawn-part-2-2012", poster: "https://image.tmdb.org/t/p/w500/7IGdPaKujv0BjI0Zd0m0a4CzEjJ.jpg" },
     { titulo: "Harry Potter and the Goblet of Fire", categoria: "robert-pattinson", subtipo: "2000", tipo: "Película", fichaTecnicaId: "hp-caliz-de-fuego-2005", poster: "https://image.tmdb.org/t/p/w500/66hYnHiYsZDykIeCzHxLlTTmx1k.jpg" },
     { titulo: "The Lost City of Z", categoria: "robert-pattinson", subtipo: "2010", tipo: "Película", fichaTecnicaId: "the-lost-city-of-z-2016", poster: "https://image.tmdb.org/t/p/original/7sACk0B3txjHGFkR7e0pBXhwDyu.jpg" },
     { titulo: "The Devil All the Time", categoria: "robert-pattinson", subtipo: "2020", tipo: "Película", fichaTecnicaId: "the-devil-all-the-time-2020", poster: "https://i.pinimg.com/736x/3f/2b/1b/3f2b1ba88daef2d2226517b3e49688fa.jpg" },
@@ -19325,6 +19329,18 @@ if (btnVolverFichaHawkeyeSerie) {
     }
 });
 
+["the-twilight-saga-breaking-dawn-part-2-2012", "the-bad-mothers-handbook-2007", "the-haunted-airman-2006", "ring-of-the-nibelungs-2004-serie"].forEach(id => {
+    const btn = document.getElementById('btn-volver-ficha-' + id);
+    if (btn) {
+        btn.addEventListener('click', () => {
+            const seccionFicha = document.getElementById('seccion-ficha-' + id);
+            const idOrigen = seccionFicha ? seccionFicha.dataset.origen : '';
+            const seccionOrigen = idOrigen ? document.getElementById(idOrigen) : null;
+            cambiarSeccion(seccionOrigen || document.getElementById('seccion-robert-pattinson'));
+        });
+    }
+});
+
 ["the-king-2019", "primetime-2026", "die-my-love-2025", "mickey-17-2025", "the-lighthouse-2019", "waiting-for-the-barbarians-2019", "high-life-2018", "damsel-2018", "good-time-2017", "the-childhood-of-a-leader-2015", "life-2015", "queen-of-the-desert-2015", "the-rover-2014", "maps-to-the-stars-2014", "cosmopolis-2012", "bel-ami-2012", "water-for-elephants-2011", "remember-me-2010", "twilight-2008", "little-ashes-2008", "how-to-be-2008", "twilight-new-moon-2009", "twilight-eclipse-2010", "twilight-breaking-dawn-part-1-2011"].forEach(id => {
     const btn = document.getElementById('btn-volver-ficha-' + id);
     if (btn) {
@@ -19627,6 +19643,10 @@ const btnVolverFichaLegoJurassicWorld = document.getElementById('btn-volver-fich
 // nueva, mientras el juego ya esté agregado a alguna colección.
 // ==========================================
 const FICHAS_TECNICAS_TITULOS = {
+    "the-twilight-saga-breaking-dawn-part-2-2012": "The Twilight Saga: Breaking Dawn - Part 2",
+    "the-bad-mothers-handbook-2007": "The Bad Mother's Handbook",
+    "the-haunted-airman-2006": "The Haunted Airman",
+    "ring-of-the-nibelungs-2004-serie": "Ring of the Nibelungs",
     "rental-family-2025": "Rental Family",
     "pressure-2026": "Pressure",
     "brothers-2024": "Brothers",
@@ -21427,6 +21447,48 @@ function inyectarReparto(seccionFichaId, elenco, director) {
 }
 
 const REPARTO_PELICULAS = {
+    "the-twilight-saga-breaking-dawn-part-2-2012": {
+        director: "Bill Condon",
+        elenco: [
+            { actor: "Kristen Stewart", personaje: "Bella Swan" },
+            { actor: "Robert Pattinson", personaje: "Edward Cullen" },
+            { actor: "Taylor Lautner", personaje: "Jacob Black" },
+            { actor: "Peter Facinelli", personaje: "Dr. Carlisle Cullen" },
+            { actor: "Elizabeth Reaser", personaje: "Esme Cullen" },
+            { actor: "Ashley Greene", personaje: "Alice Cullen" }
+        ]
+    },
+    "the-bad-mothers-handbook-2007": {
+        director: "Robin Sheppard",
+        elenco: [
+            { actor: "Catherine Tate", personaje: "Karen Cooper" },
+            { actor: "Robert Pattinson", personaje: "Daniel Gale" },
+            { actor: "Anne Reid", personaje: "Nancy Hesketh" },
+            { actor: "Holliday Grainger", personaje: "Charlie Cooper" },
+            { actor: "Steve Pemberton", personaje: "Leo Fairbrother" },
+            { actor: "Maggie Ollerenshaw", personaje: "Jessie Pilkington" }
+        ]
+    },
+    "the-haunted-airman-2006": {
+        director: "Chris Durlacher",
+        elenco: [
+            { actor: "Robert Pattinson", personaje: "Toby Jugg" },
+            { actor: "Rachael Stirling", personaje: "Julia Jugg" },
+            { actor: "Julian Sands", personaje: "Dr. Hal Burns" },
+            { actor: "Scott Handy", personaje: "Sqdn Ldr Peter Enfield" },
+            { actor: "Melissa Lloyd", personaje: "Hermana Sally Grant" }
+        ]
+    },
+    "ring-of-the-nibelungs-2004-serie": {
+        elenco: [
+            { actor: "Benno Fürmann", personaje: "Siegfried" },
+            { actor: "Alicia Witt", personaje: "Kriemhild" },
+            { actor: "Julian Sands", personaje: "Hagen" },
+            { actor: "Samuel West", personaje: "Gunther" },
+            { actor: "Max von Sydow", personaje: "Eyvind" },
+            { actor: "Robert Pattinson", personaje: "Giselher" }
+        ]
+    },
     "rental-family-2025": {
         director: "Hikari",
         elenco: [
