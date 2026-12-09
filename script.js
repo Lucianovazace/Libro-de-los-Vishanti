@@ -2595,6 +2595,75 @@ const listaMedia = [
     { titulo: "Here", categoria: "tom-hanks", subtipo: "2020", tipo: "Película", fichaTecnicaId: "here-2024", poster: "https://image.tmdb.org/t/p/w500/79euHUJJtfgeGU63ef38KtNjXEn" },
     { titulo: "The Phoenician Scheme", categoria: "tom-hanks", subtipo: "2020", tipo: "Película", fichaTecnicaId: "the-phoenician-scheme-2025", poster: "https://image.tmdb.org/t/p/w500/iXxIUVqpQAlyy98UjUlzjkMYuj6" },
     { titulo: "Toy Story 5", categoria: "tom-hanks", subtipo: "2020", tipo: "Película", fichaTecnicaId: "toy-story-5-2026", poster: "https://image.tmdb.org/t/p/w500/sfQtVlIHljToOwYjhe21KPGzZWK" },
+    { titulo: "Julia", categoria: "meryl-streep", subtipo: "1970", tipo: "Película", fichaTecnicaId: "julia-1977", poster: "https://image.tmdb.org/t/p/w500/qHtPzs9eVCilp88c1arq73gH6xk" },
+    { titulo: "Holocaust", categoria: "meryl-streep", subtipo: "1970", tipo: "Serie", fichaTecnicaId: "holocaust-1978-serie", poster: "https://image.tmdb.org/t/p/w500/gK1gnzIOwZWuTqp4HGEPmjTMijg" },
+    { titulo: "The Deer Hunter", categoria: "meryl-streep", subtipo: "1970", tipo: "Película", fichaTecnicaId: "the-deer-hunter-1978", poster: "https://image.tmdb.org/t/p/w500/bbGtogDZOg09bm42KIpCXUXICkh" },
+    { titulo: "Kramer vs. Kramer", categoria: "meryl-streep", subtipo: "1970", tipo: "Película", fichaTecnicaId: "kramer-vs-kramer-1979", poster: "https://image.tmdb.org/t/p/w500/3CUP5V5SWfHSK4qvkZF7lMNyugY" },
+    { titulo: "Manhattan", categoria: "meryl-streep", subtipo: "1970", tipo: "Película", fichaTecnicaId: "manhattan-1979", poster: "https://image.tmdb.org/t/p/w500/k4eT3EvfxW1L9Wmt04UqJqCvCR6" },
+    { titulo: "The Seduction of Joe Tynan", categoria: "meryl-streep", subtipo: "1970", tipo: "Película", fichaTecnicaId: "the-seduction-of-joe-tynan-1979", poster: "https://image.tmdb.org/t/p/w500/xxBuqJPGP6sCuLa3QarRZSKh80x" },
+    { titulo: "The French Lieutenant's Woman", categoria: "meryl-streep", subtipo: "1980", tipo: "Película", fichaTecnicaId: "the-french-lieutenants-woman-1981", poster: "https://image.tmdb.org/t/p/w500/zqpeqPjziAH3VXMqwQ0Ds3Ffx9b" },
+    { titulo: "Still of the Night", categoria: "meryl-streep", subtipo: "1980", tipo: "Película", fichaTecnicaId: "still-of-the-night-1982", poster: "https://image.tmdb.org/t/p/w500/qRTOsV47tfFIWF5QUx5KJtDPQwV" },
+    { titulo: "Sophie's Choice", categoria: "meryl-streep", subtipo: "1980", tipo: "Película", fichaTecnicaId: "sophies-choice-1982", poster: "https://image.tmdb.org/t/p/w500/rZDPbPTFwuKgr5b9jixGFNYkGYt" },
+    { titulo: "Silkwood", categoria: "meryl-streep", subtipo: "1980", tipo: "Película", fichaTecnicaId: "silkwood-1983", poster: "https://image.tmdb.org/t/p/w500/sGB81v70nnZqPMKFasvCpOmPcfq" },
+    { titulo: "Falling in Love", categoria: "meryl-streep", subtipo: "1980", tipo: "Película", fichaTecnicaId: "falling-in-love-1984", poster: "https://image.tmdb.org/t/p/w500/c8Ti4tOwAmY6RhUxV9JsXl2W4l7" },
+    { titulo: "Plenty", categoria: "meryl-streep", subtipo: "1980", tipo: "Película", fichaTecnicaId: "plenty-1985", poster: "https://image.tmdb.org/t/p/w500/x45XteYF8kw1GvwHWgJ2Kizyfnq" },
+    { titulo: "Out of Africa", categoria: "meryl-streep", subtipo: "1980", tipo: "Película", fichaTecnicaId: "out-of-africa-1985", poster: "https://image.tmdb.org/t/p/w500/6oMKqh08TfxmvnoFR4mm1wZB67P" },
+    { titulo: "Heartburn", categoria: "meryl-streep", subtipo: "1980", tipo: "Película", fichaTecnicaId: "heartburn-1986", poster: "https://image.tmdb.org/t/p/w500/pF1uPAi9TWRSRLf9SHfIDQle2NK" },
+    { titulo: "Ironweed", categoria: "meryl-streep", subtipo: "1980", tipo: "Película", fichaTecnicaId: "ironweed-1987", poster: "https://image.tmdb.org/t/p/w500/rqVu5FREmvI83jyPpY4jxLTVRxd" },
+    { titulo: "Evil Angels", categoria: "meryl-streep", subtipo: "1980", tipo: "Película", fichaTecnicaId: "evil-angels-1988", poster: "https://image.tmdb.org/t/p/w500/auyoK8OZh1sZldjJfy9RGzS6crV" },
+    { titulo: "She-Devil", categoria: "meryl-streep", subtipo: "1980", tipo: "Película", fichaTecnicaId: "she-devil-1989", poster: "https://image.tmdb.org/t/p/w500/jWYAXtdYF804aT1muO0G6FuR2Fa" },
+    { titulo: "Postcards from the Edge", categoria: "meryl-streep", subtipo: "1990", tipo: "Película", fichaTecnicaId: "postcards-from-the-edge-1990", poster: "https://image.tmdb.org/t/p/w500/uF7bO5UcenRgag0jpbVvKsGyfBK" },
+    { titulo: "Defending Your Life", categoria: "meryl-streep", subtipo: "1990", tipo: "Película", fichaTecnicaId: "defending-your-life-1991", poster: "https://image.tmdb.org/t/p/w500/flXJ4AnKYq8DH1f1TmQ4QrqSwsB" },
+    { titulo: "Death Becomes Her", categoria: "meryl-streep", subtipo: "1990", tipo: "Película", fichaTecnicaId: "death-becomes-her-1992", poster: "https://image.tmdb.org/t/p/w500/kkWxyyyWFK5KNk9WVwQuGEC9H9H" },
+    { titulo: "The House of the Spirits", categoria: "meryl-streep", subtipo: "1990", tipo: "Película", fichaTecnicaId: "the-house-of-the-spirits-1993", poster: "https://image.tmdb.org/t/p/w500/pS5xqILNBxcjRqLZROIkO4wszrU" },
+    { titulo: "The River Wild", categoria: "meryl-streep", subtipo: "1990", tipo: "Película", fichaTecnicaId: "the-river-wild-1994", poster: "https://image.tmdb.org/t/p/w500/wVgQ2T63ThjIsY4R0qoHXjyllql" },
+    { titulo: "The Bridges of Madison County", categoria: "meryl-streep", subtipo: "1990", tipo: "Película", fichaTecnicaId: "the-bridges-of-madison-county-1995", poster: "https://image.tmdb.org/t/p/w500/aCBrhOQjhG397GLkEZ49zReQEKX" },
+    { titulo: "Before and After", categoria: "meryl-streep", subtipo: "1990", tipo: "Película", fichaTecnicaId: "before-and-after-1996", poster: "https://image.tmdb.org/t/p/w500/oK8UKDrjFS14OFoihaQPfmmMOyI" },
+    { titulo: "Marvin's Room", categoria: "meryl-streep", subtipo: "1990", tipo: "Película", fichaTecnicaId: "marvins-room-1996", poster: "https://image.tmdb.org/t/p/w500/lTHq1K5Y6EDRjxTBvReXHY6AKQ3" },
+    { titulo: "First Do No Harm", categoria: "meryl-streep", subtipo: "1990", tipo: "Película", fichaTecnicaId: "first-do-no-harm-1997", poster: "https://image.tmdb.org/t/p/w500/iHR3DgBK7rVI1cQZX1DEck33qPC" },
+    { titulo: "Dancing at Lughnasa", categoria: "meryl-streep", subtipo: "1990", tipo: "Película", fichaTecnicaId: "dancing-at-lughnasa-1998", poster: "https://image.tmdb.org/t/p/w500/6Rtf82SgyvN6QxtgHL3cmgIo1Lo" },
+    { titulo: "One True Thing", categoria: "meryl-streep", subtipo: "1990", tipo: "Película", fichaTecnicaId: "one-true-thing-1998", poster: "https://image.tmdb.org/t/p/w500/hOYQIMtrqVeHUBe999V1KIqO7Gf" },
+    { titulo: "Music of the Heart", categoria: "meryl-streep", subtipo: "1990", tipo: "Película", fichaTecnicaId: "music-of-the-heart-1999", poster: "https://image.tmdb.org/t/p/w500/knbONQ6d24XtWpRv9Q9D2DyHogo" },
+    { titulo: "A.I. Artificial Intelligence", categoria: "meryl-streep", subtipo: "2000", tipo: "Película", fichaTecnicaId: "a-i-artificial-intelligence-2001", poster: "https://image.tmdb.org/t/p/w500/wnUAcUrMRGPPZUDroLeZhSjLkuu" },
+    { titulo: "Adaptation.", categoria: "meryl-streep", subtipo: "2000", tipo: "Película", fichaTecnicaId: "adaptation-2002", poster: "https://image.tmdb.org/t/p/w500/ffEmHQAiD0m5dEQ6rlsuA9vlllW" },
+    { titulo: "The Hours", categoria: "meryl-streep", subtipo: "2000", tipo: "Película", fichaTecnicaId: "the-hours-2002", poster: "https://image.tmdb.org/t/p/w500/4myDtowDJQPQnkEDB1IWGtJR1Fo" },
+    { titulo: "Angels in America", categoria: "meryl-streep", subtipo: "2000", tipo: "Serie", fichaTecnicaId: "angels-in-america-2003-serie", poster: "https://image.tmdb.org/t/p/w500/rrV0kCmzcP8oB00gemSZDns90rb" },
+    { titulo: "Lemony Snicket's A Series of Unfortunate Events", categoria: "meryl-streep", subtipo: "2000", tipo: "Película", fichaTecnicaId: "lemony-snickets-a-series-of-unfortunate-events-2004", poster: "https://image.tmdb.org/t/p/w500/r7S57FpBsCljWc9fBUo2Iy5XGew" },
+    { titulo: "The Manchurian Candidate", categoria: "meryl-streep", subtipo: "2000", tipo: "Película", fichaTecnicaId: "the-manchurian-candidate-2004", poster: "https://image.tmdb.org/t/p/w500/4xEWtEbKK2EXMZ8UPff8hDCSiVW" },
+    { titulo: "Prime", categoria: "meryl-streep", subtipo: "2000", tipo: "Película", fichaTecnicaId: "prime-2005", poster: "https://image.tmdb.org/t/p/w500/gz17H1jiLI9OrTo8ruS31WkP9Am" },
+    { titulo: "The Ant Bully", categoria: "meryl-streep", subtipo: "2000", tipo: "Película", fichaTecnicaId: "the-ant-bully-2006", poster: "https://image.tmdb.org/t/p/w500/oFuqX0inTvbA1XAFv2x3CQnI65m" },
+    { titulo: "The Devil Wears Prada", categoria: "meryl-streep", subtipo: "2000", tipo: "Película", fichaTecnicaId: "the-devil-wears-prada-2006", poster: "https://image.tmdb.org/t/p/w500/8912AsVuS7Sj915apArUFbv6F9L" },
+    { titulo: "A Prairie Home Companion", categoria: "meryl-streep", subtipo: "2000", tipo: "Película", fichaTecnicaId: "a-prairie-home-companion-2006", poster: "https://image.tmdb.org/t/p/w500/jVdqvd8SgPTWLdG3qc9pSlXGxQi" },
+    { titulo: "Lions for Lambs", categoria: "meryl-streep", subtipo: "2000", tipo: "Película", fichaTecnicaId: "lions-for-lambs-2007", poster: "https://image.tmdb.org/t/p/w500/tpwq5AHgj13uBE06B07xWqWQV5i" },
+    { titulo: "Evening", categoria: "meryl-streep", subtipo: "2000", tipo: "Película", fichaTecnicaId: "evening-2007", poster: "https://image.tmdb.org/t/p/w500/A2UBh9Cw9jnUaXVcxuKWkwkk7D4" },
+    { titulo: "Rendition", categoria: "meryl-streep", subtipo: "2000", tipo: "Película", fichaTecnicaId: "rendition-2007", poster: "https://image.tmdb.org/t/p/w500/uW8gNhIJkNabd0AIafWqFRxB8Os" },
+    { titulo: "Mamma Mia!", categoria: "meryl-streep", subtipo: "2000", tipo: "Película", fichaTecnicaId: "mamma-mia-2008", poster: "https://image.tmdb.org/t/p/w500/xYLiCWmAMHJubx5jNZ7HuXKjAbV" },
+    { titulo: "Dark Matter", categoria: "meryl-streep", subtipo: "2000", tipo: "Película", fichaTecnicaId: "dark-matter-2008", poster: "https://image.tmdb.org/t/p/w500/zu5G3J4ITaGzwGu4z6FHa32XbkK" },
+    { titulo: "Doubt", categoria: "meryl-streep", subtipo: "2000", tipo: "Película", fichaTecnicaId: "doubt-2008", poster: "https://image.tmdb.org/t/p/w500/9lypT2ghNuUPYVJf66oe4fKvUqI" },
+    { titulo: "Julie & Julia", categoria: "meryl-streep", subtipo: "2000", tipo: "Película", fichaTecnicaId: "julie-julia-2009", poster: "https://image.tmdb.org/t/p/w500/1QZNWOOwfRi86ZApGvr2TtJZPBK" },
+    { titulo: "Fantastic Mr. Fox", categoria: "meryl-streep", subtipo: "2000", tipo: "Película", fichaTecnicaId: "fantastic-mr-fox-2009", poster: "https://image.tmdb.org/t/p/w500/bOVr292mwn3jxr1e0NmUPM1rcjo" },
+    { titulo: "It's Complicated", categoria: "meryl-streep", subtipo: "2000", tipo: "Película", fichaTecnicaId: "its-complicated-2009", poster: "https://image.tmdb.org/t/p/w500/bmjPrJgrGENFRrERP7lCJ9FGIVB" },
+    { titulo: "The Iron Lady", categoria: "meryl-streep", subtipo: "2010", tipo: "Película", fichaTecnicaId: "the-iron-lady-2011", poster: "https://image.tmdb.org/t/p/w500/fx7wpKXOht7WOkeOslvErbrf69Q" },
+    { titulo: "Hope Springs", categoria: "meryl-streep", subtipo: "2010", tipo: "Película", fichaTecnicaId: "hope-springs-2012", poster: "https://image.tmdb.org/t/p/w500/mHEca5NntVHtUPfBiQ3ZVFBRixe" },
+    { titulo: "August: Osage County", categoria: "meryl-streep", subtipo: "2010", tipo: "Película", fichaTecnicaId: "august-osage-county-2013", poster: "https://image.tmdb.org/t/p/w500/fvjxr77dfxdIOY3lvj0bHP4B5xT" },
+    { titulo: "The Giver", categoria: "meryl-streep", subtipo: "2010", tipo: "Película", fichaTecnicaId: "the-giver-2014", poster: "https://image.tmdb.org/t/p/w500/dul62Av4pgi5x8LP7ELHzNyka9Z" },
+    { titulo: "The Homesman", categoria: "meryl-streep", subtipo: "2010", tipo: "Película", fichaTecnicaId: "the-homesman-2014", poster: "https://image.tmdb.org/t/p/w500/eGpuOhkm1wG2AxEJShazH5NVGAO" },
+    { titulo: "Into the Woods", categoria: "meryl-streep", subtipo: "2010", tipo: "Película", fichaTecnicaId: "into-the-woods-2014", poster: "https://image.tmdb.org/t/p/w500/pf0TdnITu380Zp8DMQx0jcwDsAS" },
+    { titulo: "Suffragette", categoria: "meryl-streep", subtipo: "2010", tipo: "Película", fichaTecnicaId: "suffragette-2015", poster: "https://image.tmdb.org/t/p/w500/y706qec117bN2S7XgCs2Yz8jEfv" },
+    { titulo: "Ricki and the Flash", categoria: "meryl-streep", subtipo: "2010", tipo: "Película", fichaTecnicaId: "ricki-and-the-flash-2015", poster: "https://image.tmdb.org/t/p/w500/y9hw9XSk8uVgLRfq3cweiAEJtU" },
+    { titulo: "Florence Foster Jenkins", categoria: "meryl-streep", subtipo: "2010", tipo: "Película", fichaTecnicaId: "florence-foster-jenkins-2016", poster: "https://image.tmdb.org/t/p/w500/1HAdtUchzWEo0LMFHrgD2UBIBS3" },
+    { titulo: "Big Little Lies", categoria: "meryl-streep", subtipo: "2010", tipo: "Serie", fichaTecnicaId: "big-little-lies-2017-serie", poster: "https://image.tmdb.org/t/p/w500/zxGkno93ExrTMsJVllH6mzQ652z" },
+    { titulo: "The Post", categoria: "meryl-streep", subtipo: "2010", tipo: "Película", fichaTecnicaId: "the-post-2017", poster: "https://image.tmdb.org/t/p/w500/h4XG3g6uMMPIBPjAoQhC2QIMdkl" },
+    { titulo: "Mamma Mia! Here We Go Again", categoria: "meryl-streep", subtipo: "2010", tipo: "Película", fichaTecnicaId: "mamma-mia-here-we-go-again-2018", poster: "https://image.tmdb.org/t/p/w500/aWicerX4Y7n7tUwRAVHsVcBBpj2" },
+    { titulo: "Mary Poppins Returns", categoria: "meryl-streep", subtipo: "2010", tipo: "Película", fichaTecnicaId: "mary-poppins-returns-2018", poster: "https://image.tmdb.org/t/p/w500/uTVGku4LibMGyKgQvjBtv3OYfAX" },
+    { titulo: "The Laundromat", categoria: "meryl-streep", subtipo: "2010", tipo: "Película", fichaTecnicaId: "the-laundromat-2019", poster: "https://image.tmdb.org/t/p/w500/hwNMJgbiUUvPCxsnADjbV9ysM5j" },
+    { titulo: "Little Women", categoria: "meryl-streep", subtipo: "2010", tipo: "Película", fichaTecnicaId: "little-women-2019", poster: "https://image.tmdb.org/t/p/w500/yn5ihODtZ7ofn8pDYfxCmxh8AXI" },
+    { titulo: "Let Them All Talk", categoria: "meryl-streep", subtipo: "2020", tipo: "Película", fichaTecnicaId: "let-them-all-talk-2020", poster: "https://image.tmdb.org/t/p/w500/4mhZqZ7nXL6Dj6PKZSseJxv1qXZ" },
+    { titulo: "The Prom", categoria: "meryl-streep", subtipo: "2020", tipo: "Película", fichaTecnicaId: "the-prom-2020", poster: "https://image.tmdb.org/t/p/w500/i7An8UravfzqaU7SuumaWEVRqVU" },
+    { titulo: "Don't Look Up", categoria: "meryl-streep", subtipo: "2020", tipo: "Película", fichaTecnicaId: "dont-look-up-2021", poster: "https://image.tmdb.org/t/p/w500/th4E1yqsE8DGpAseLiUrI60Hf8V" },
+    { titulo: "Only Murders in the Building", categoria: "meryl-streep", subtipo: "2020", tipo: "Serie", fichaTecnicaId: "only-murders-in-the-building-2021-serie", poster: "https://image.tmdb.org/t/p/w500/tvdmO28R440JQVdThrNPrOl5vBm" },
+    { titulo: "The Devil Wears Prada 2", categoria: "meryl-streep", subtipo: "2020", tipo: "Película", fichaTecnicaId: "the-devil-wears-prada-2-2026", poster: "https://image.tmdb.org/t/p/w500/fCAURTUx3YfsJ8k9I0UamjSILiR" },
+    { titulo: "Hoppers", categoria: "meryl-streep", subtipo: "2020", tipo: "Película", fichaTecnicaId: "hoppers-2026", poster: "https://image.tmdb.org/t/p/w500/xjtWQ2CL1mpmMNwuU5HeS4Iuwuu" },
     { titulo: "Pennyworth", categoria: "emma-corrin", subtipo: "2010", tipo: "Serie", fichaTecnicaId: "pennyworth", poster: "https://image.tmdb.org/t/p/w500/sF14a0UUhdLmDMv5vQ3QudoM31w.jpg" },
     { titulo: "Misbehaviour", categoria: "emma-corrin", subtipo: "2020", tipo: "Película", fichaTecnicaId: "misbehaviour-2020", poster: "https://image.tmdb.org/t/p/w500/1whMBmSZgT6lQTuUooB9fAgOvR9.jpg" },
     { titulo: "The Crown", categoria: "emma-corrin", subtipo: "2020", tipo: "Serie", fichaTecnicaId: "the-crown-serie", poster: "https://image.tmdb.org/t/p/w500/7IbBxgYjpOp0i6BT1GRhrQ5EHBt.jpg" },
@@ -7215,6 +7284,16 @@ const colecciones = [
         peliculas: []
     },
     {
+        id: "meryl-streep",
+        titulo: "Meryl Streep",
+        categoria: "actores",
+        poster: "https://image.tmdb.org/t/p/w500/8912AsVuS7Sj915apArUFbv6F9L",
+        esContenedor: true,
+        etiqueta: "Actriz",
+        progresoCategoria: "meryl-streep",
+        peliculas: []
+    },
+    {
         id: "emma-corrin",
         titulo: "Emma Corrin",
         categoria: "actores",
@@ -11280,6 +11359,7 @@ function abrirColeccion(colId) {
         'elizabeth-taylor': '.btn-filtro-eliztaylor[data-tipo="2000"]',
         'greta-gerwig-actriz': '.btn-filtro-gretagerwig[data-tipo="2020"]',
         'tom-hanks': '.btn-filtro-tomhanks[data-tipo="2020"]',
+        'meryl-streep': '.btn-filtro-merylstreep[data-tipo="2020"]',
         'emma-corrin': '.btn-filtro-corrin[data-tipo="2020"]',
         'harrison-ford': '.btn-filtro-harrisonford[data-tipo="2020"]',
         'ewan-mcgregor': '.btn-filtro-mcgregor[data-tipo="2020"]',
@@ -11623,6 +11703,7 @@ function renderizarContenido() {
         "elizabeth-taylor": "seccion-elizabeth-taylor",
         "greta-gerwig-actriz": "seccion-greta-gerwig-actriz",
         "tom-hanks": "seccion-tom-hanks",
+        "meryl-streep": "seccion-meryl-streep",
         "emma-corrin": "seccion-emma-corrin",
         "harrison-ford": "seccion-harrison-ford",
         "ewan-mcgregor": "seccion-ewan-mcgregor",
@@ -13522,6 +13603,7 @@ var ORDEN_LANZAMIENTO_CARTILLAS = {
     "seccion-chris-pratt": {"Bride Wars": "2009-01-09", "Parks and Recreation": "2009-04-09", "Moneyball": "2011-09-23", "Zero Dark Thirty": "2012-12-19", "Movie 43": "2013-01-25", "Her": "2013-12-18", "Guardians of the Galaxy": "2014-08-01", "Passengers": "2016-12-21", "Guardians of the Galaxy Vol. 2": "2017-05-05", "Avengers: Infinity War": "2018-04-27", "Avengers: Endgame": "2019-04-26", "Onward": "2020-03-06", "Thor: Love and Thunder": "2022-07-08", "The Super Mario Bros. Movie": "2023-04-05", "Guardians of the Galaxy Vol. 3": "2023-05-05", "The Super Mario Galaxy Movie": "2026-04-03", "What's Your Number?": "2011-09-30", "The Electric State": "2025-01-01", "The Garfield Movie": "2024-01-01", "The Terminal List": "2022-01-01", "Jurassic World Dominion": "2022-06-10", "The Tomorrow War": "2021-01-01", "The Guardians of the Galaxy Holiday Special": "2022-01-01", "The Lego Movie": "2014-01-01", "Jurassic World": "2015-01-01", "The Magnificent Seven": "2016-01-01", "Jurassic World: Fallen Kingdom": "2018-06-22", "The Kid": "2019-03-08", "The Lego Movie 2: The Second Part": "2019-01-01", "Delivery Man": "2013-01-01", "The Five-Year Engagement": "2012-04-27", "Take Me Home Tonight": "2011-01-01", "Jennifer's Body": "2009-01-01", "Wanted": "2008-06-19", "Deep in the Valley": "2009-09-30", "Wieners": "2008-06-03", "Walk the Talk": "2007-06-15", "Strangers with Candy": "2006-06-28", "Path of Destruction": "2005-09-24", "The Extreme Team": "2003-01-01", "The O.C.": "2003-01-01", "Everwood": "2002-01-01", "The Huntress": "2000-01-01", "Mercy": "2026-01-01", "10 Years": "2012-09-14"},
     "seccion-brendan-fraser": {"School Ties": "1992-09-18", "Extraordinary Measures": "2010-01-22", "The Whale": "2022-12-09", "Killers of the Flower Moon": "2023-10-20", "Rental Family": "2025-01-01", "Pressure": "2026-01-01", "Brothers": "2024-10-10", "Diamond": "2026-01-01", "No Sudden Move": "2021-06-18", "Doom Patrol": "2019-01-01", "The Poison Rose": "2019-05-24", "Condor": "2018-01-01", "Trust": "2018-01-01", "The Affair": "2014-01-01", "Texas Rising": "2015-01-01", "The Nut Job": "2014-01-01", "Gimme Shelter": "2013-10-17", "Escape from Planet Earth": "2013-01-01", "Furry Vengeance": "2010-04-30", "Whole Lotta Sole": "2011-01-01", "Journey to the Center of the Earth": "2008-01-01", "Inkheart": "2008-01-01", "The Mummy: Tomb of the Dragon Emperor": "2008-07-31", "The Air I Breathe": "2008-01-25", "The Last Time": "2006-10-01", "Crash": "2005-01-01", "The Quiet American": "2002-01-01", "The Mummy Returns": "2001-01-01", "Monkeybone": "2001-02-23", "Bedazzled": "2000-01-01", "Dudley Do-Right": "1999-08-27", "The Mummy": "1999-01-01", "Blast from the Past": "1999-02-12", "Gods and Monsters": "1998-11-04", "George of the Jungle": "1997-07-15", "Still Breathing": "1997-01-01", "Mrs. Winterbourne": "1996-04-19", "The Passion of Darkly Noon": "1995-01-01", "The Scout": "1994-09-30", "Airheads": "1994-08-05", "With Honors": "1994-04-29", "Twenty Bucks": "1993-10-22", "Younger and Younger": "1993-01-01", "Encino Man": "1992-05-22", "The Twilight of the Golds": "1996-10-10", "Hairbrained": "2014-02-28", "A Case of You": "2013-11-06", "Pawn Shop Chronicles": "2013-07-12", "Glory Daze": "1995-01-01"},
     "seccion-tom-hanks": {"Here": "2024-01-01", "Asteroid City": "2023-01-01", "A Man Called Otto": "2022-12-30", "Pinocchio": "2022-01-01", "Elvis": "2022-01-01", "Finch": "2021-01-01", "News of the World": "2020-01-01", "Greyhound": "2020-01-01", "A Beautiful Day in the Neighborhood": "2019-11-22", "Toy Story 4": "2019-01-01", "The Post": "2017-12-22", "The Circle": "2017-01-01", "Inferno": "2016-10-28", "Sully": "2016-09-09", "A Hologram for the King": "2016-01-01", "Bridge of Spies": "2015-01-01", "Saving Mr. Banks": "2013-01-01", "Captain Phillips": "2013-01-01", "Cloud Atlas": "2012-01-01", "Extremely Loud & Incredibly Close": "2011-01-01", "Larry Crowne": "2011-06-30", "Toy Story 3": "2010-01-01", "Angels & Demons": "2009-01-01", "The Great Buck Howard": "2008-01-01", "Charlie Wilson's War": "2007-12-21", "The Da Vinci Code": "2006-01-01", "The Polar Express": "2004-01-01", "The Terminal": "2004-01-01", "The Ladykillers": "2004-03-26", "Catch Me If You Can": "2002-01-01", "Road to Perdition": "2002-01-01", "Cast Away": "2000-01-01", "The Green Mile": "1999-01-01", "Toy Story 2": "1999-11-24", "You've Got Mail": "1998-01-01", "Saving Private Ryan": "1998-01-01", "That Thing You Do!": "1996-10-04", "Toy Story": "1995-01-01", "Apollo 13": "1995-01-01", "Forrest Gump": "1994-01-01", "Philadelphia": "1993-12-22", "Sleepless in Seattle": "1993-01-01", "A League of Their Own": "1992-01-01", "The Bonfire of the Vanities": "1990-12-21", "Joe Versus the Volcano": "1990-03-09", "Turner & Hooch": "1989-07-28", "The 'Burbs": "1989-02-17", "Punchline": "1988-10-07", "Big": "1988-06-03", "Dragnet": "1987-06-26", "Nothing in Common": "1986-07-29", "The Money Pit": "1986-01-01", "Volunteers": "1985-08-16", "The Man with One Red Shoe": "1985-07-18", "Bachelor Party": "1984-06-29", "Splash": "1984-03-09", "Mazes and Monsters": "1982-12-28", "Every Time We Say Goodbye": "1986-11-14", "The Phoenician Scheme": "2025-01-01", "Toy Story 5": "2026-01-01", "Bosom Buddies": "1980-01-01"},
+    "seccion-meryl-streep": {"The Devil Wears Prada 2": "2026-01-01", "Hoppers": "2026-01-01", "Don't Look Up": "2021-01-01", "Let Them All Talk": "2020-01-01", "The Prom": "2020-12-04", "Little Women": "2019-12-25", "The Laundromat": "2019-01-01", "Mary Poppins Returns": "2018-12-19", "Mamma Mia! Here We Go Again": "2018-01-01", "The Post": "2017-12-22", "Florence Foster Jenkins": "2016-01-01", "Suffragette": "2015-01-01", "Ricki and the Flash": "2015-01-01", "Into the Woods": "2014-12-25", "The Giver": "2014-01-01", "The Homesman": "2014-11-14", "August: Osage County": "2013-01-01", "Hope Springs": "2012-01-01", "The Iron Lady": "2011-01-01", "It's Complicated": "2009-12-25", "Fantastic Mr. Fox": "2009-11-13", "Julie & Julia": "2009-08-07", "Doubt": "2008-12-12", "Mamma Mia!": "2008-01-01", "Dark Matter": "2008-04-24", "Lions for Lambs": "2007-01-01", "Rendition": "2007-09-07", "Evening": "2007-06-09", "The Ant Bully": "2006-01-01", "The Devil Wears Prada": "2006-01-01", "A Prairie Home Companion": "2006-06-09", "Prime": "2005-09-21", "Lemony Snicket's A Series of Unfortunate Events": "2004-01-01", "The Manchurian Candidate": "2004-01-01", "The Hours": "2002-12-27", "Adaptation.": "2002-12-06", "A.I. Artificial Intelligence": "2001-01-01", "Music of the Heart": "1999-10-29", "One True Thing": "1998-09-18", "Dancing at Lughnasa": "1998-09-04", "First Do No Harm": "1997-02-16", "Marvin's Room": "1996-12-18", "Before and After": "1996-02-23", "The Bridges of Madison County": "1995-06-02", "The River Wild": "1994-09-30", "The House of the Spirits": "1993-01-01", "Death Becomes Her": "1992-07-30", "Defending Your Life": "1991-03-22", "Postcards from the Edge": "1990-09-14", "She-Devil": "1989-12-08", "Evil Angels": "1988-01-01", "Ironweed": "1987-12-18", "Heartburn": "1986-07-25", "Out of Africa": "1985-12-20", "Plenty": "1985-09-20", "Falling in Love": "1984-01-01", "Silkwood": "1983-12-14", "Sophie's Choice": "1982-12-08", "Still of the Night": "1982-11-19", "The French Lieutenant's Woman": "1981-01-01", "Kramer vs. Kramer": "1979-01-01", "The Seduction of Joe Tynan": "1979-08-17", "Manhattan": "1979-04-25", "The Deer Hunter": "1978-12-08", "Julia": "1977-10-02", "Holocaust": "1978-01-01", "Angels in America": "2003-01-01", "Big Little Lies": "2017-01-01", "Only Murders in the Building": "2021-01-01"},
     'seccion-isabela-merced': {
         'Spirit Untamed': '2021-06-04', 'Sweet Girl': '2021-08-20', 'Maya and the Three': '2021-10-22',
         'Spirit & Friends': '2022-02-12', 'Father of the Bride': '2022-06-16', 'Rosaline': '2022-10-14',
@@ -14637,6 +14719,13 @@ if(btnVolverGretaGerwigActriz) {
 const btnVolverTomHanks = document.getElementById('btn-volver-tom-hanks');
 if(btnVolverTomHanks) {
     btnVolverTomHanks.addEventListener('click', () => {
+        cambiarSeccion(document.getElementById('seccion-actores'));
+    });
+}
+
+const btnVolverMerylStreep = document.getElementById('btn-volver-meryl-streep');
+if(btnVolverMerylStreep) {
+    btnVolverMerylStreep.addEventListener('click', () => {
         cambiarSeccion(document.getElementById('seccion-actores'));
     });
 }
@@ -19338,6 +19427,18 @@ if (btnVolverFichaHawkeyeSerie) {
     }
 });
 
+["hoppers-2026", "dont-look-up-2021", "let-them-all-talk-2020", "the-prom-2020", "the-laundromat-2019", "mamma-mia-here-we-go-again-2018", "suffragette-2015", "ricki-and-the-flash-2015", "the-giver-2014", "the-homesman-2014", "hope-springs-2012", "its-complicated-2009", "julie-julia-2009", "dark-matter-2008", "lions-for-lambs-2007", "rendition-2007", "evening-2007", "the-ant-bully-2006", "a-prairie-home-companion-2006", "prime-2005", "lemony-snickets-a-series-of-unfortunate-events-2004", "the-manchurian-candidate-2004", "the-hours-2002", "adaptation-2002", "a-i-artificial-intelligence-2001", "music-of-the-heart-1999", "one-true-thing-1998", "dancing-at-lughnasa-1998", "first-do-no-harm-1997", "before-and-after-1996", "the-bridges-of-madison-county-1995", "the-river-wild-1994", "the-house-of-the-spirits-1993", "death-becomes-her-1992", "defending-your-life-1991", "postcards-from-the-edge-1990", "she-devil-1989", "evil-angels-1988", "ironweed-1987", "heartburn-1986", "out-of-africa-1985", "plenty-1985", "silkwood-1983", "sophies-choice-1982", "still-of-the-night-1982", "the-french-lieutenants-woman-1981", "kramer-vs-kramer-1979", "the-seduction-of-joe-tynan-1979", "manhattan-1979", "julia-1977", "holocaust-1978-serie", "angels-in-america-2003-serie", "big-little-lies-2017-serie", "only-murders-in-the-building-2021-serie"].forEach(id => {
+    const btn = document.getElementById('btn-volver-ficha-' + id);
+    if (btn) {
+        btn.addEventListener('click', () => {
+            const seccionFicha = document.getElementById('seccion-ficha-' + id);
+            const idOrigen = seccionFicha ? seccionFicha.dataset.origen : '';
+            const seccionOrigen = idOrigen ? document.getElementById(idOrigen) : null;
+            cambiarSeccion(seccionOrigen || document.getElementById('seccion-meryl-streep'));
+        });
+    }
+});
+
 ["parks-and-recreation-serie", "moneyball-2011", "passengers-2016"].forEach(id => {
     const btn = document.getElementById('btn-volver-ficha-' + id);
     if (btn) {
@@ -19736,6 +19837,60 @@ const btnVolverFichaLegoJurassicWorld = document.getElementById('btn-volver-fich
 // nueva, mientras el juego ya esté agregado a alguna colección.
 // ==========================================
 const FICHAS_TECNICAS_TITULOS = {
+    "hoppers-2026": "Hoppers",
+    "dont-look-up-2021": "Don't Look Up",
+    "let-them-all-talk-2020": "Let Them All Talk",
+    "the-prom-2020": "The Prom",
+    "the-laundromat-2019": "The Laundromat",
+    "mamma-mia-here-we-go-again-2018": "Mamma Mia! Here We Go Again",
+    "suffragette-2015": "Suffragette",
+    "ricki-and-the-flash-2015": "Ricki and the Flash",
+    "the-giver-2014": "The Giver",
+    "the-homesman-2014": "The Homesman",
+    "hope-springs-2012": "Hope Springs",
+    "its-complicated-2009": "It's Complicated",
+    "julie-julia-2009": "Julie & Julia",
+    "dark-matter-2008": "Dark Matter",
+    "lions-for-lambs-2007": "Lions for Lambs",
+    "rendition-2007": "Rendition",
+    "evening-2007": "Evening",
+    "the-ant-bully-2006": "The Ant Bully",
+    "a-prairie-home-companion-2006": "A Prairie Home Companion",
+    "prime-2005": "Prime",
+    "lemony-snickets-a-series-of-unfortunate-events-2004": "Lemony Snicket's A Series of Unfortunate Events",
+    "the-manchurian-candidate-2004": "The Manchurian Candidate",
+    "the-hours-2002": "The Hours",
+    "adaptation-2002": "Adaptation.",
+    "a-i-artificial-intelligence-2001": "A.I. Artificial Intelligence",
+    "music-of-the-heart-1999": "Music of the Heart",
+    "one-true-thing-1998": "One True Thing",
+    "dancing-at-lughnasa-1998": "Dancing at Lughnasa",
+    "first-do-no-harm-1997": "First Do No Harm",
+    "before-and-after-1996": "Before and After",
+    "the-bridges-of-madison-county-1995": "The Bridges of Madison County",
+    "the-river-wild-1994": "The River Wild",
+    "the-house-of-the-spirits-1993": "The House of the Spirits",
+    "death-becomes-her-1992": "Death Becomes Her",
+    "defending-your-life-1991": "Defending Your Life",
+    "postcards-from-the-edge-1990": "Postcards from the Edge",
+    "she-devil-1989": "She-Devil",
+    "evil-angels-1988": "Evil Angels",
+    "ironweed-1987": "Ironweed",
+    "heartburn-1986": "Heartburn",
+    "out-of-africa-1985": "Out of Africa",
+    "plenty-1985": "Plenty",
+    "silkwood-1983": "Silkwood",
+    "sophies-choice-1982": "Sophie's Choice",
+    "still-of-the-night-1982": "Still of the Night",
+    "the-french-lieutenants-woman-1981": "The French Lieutenant's Woman",
+    "kramer-vs-kramer-1979": "Kramer vs. Kramer",
+    "the-seduction-of-joe-tynan-1979": "The Seduction of Joe Tynan",
+    "manhattan-1979": "Manhattan",
+    "julia-1977": "Julia",
+    "holocaust-1978-serie": "Holocaust",
+    "angels-in-america-2003-serie": "Angels in America",
+    "big-little-lies-2017-serie": "Big Little Lies",
+    "only-murders-in-the-building-2021-serie": "Only Murders in the Building",
     "here-2024": "Here",
     "asteroid-city-2023": "Asteroid City",
     "a-man-called-otto-2022": "A Man Called Otto",
@@ -21594,6 +21749,488 @@ function inyectarReparto(seccionFichaId, elenco, director) {
 }
 
 const REPARTO_PELICULAS = {
+    "hoppers-2026": {
+        director: "Daniel Chong",
+        elenco: [
+            { actor: "Piper Curda", personaje: "Mabel (voz)" },
+            { actor: "Bobby Moynihan", personaje: "Rey George (voz)" },
+            { actor: "Jon Hamm", personaje: "Alcalde Jerry Generazzo (voz)" },
+            { actor: "Meryl Streep", personaje: "Reina Insecto (voz)" }
+        ]
+    },
+    "dont-look-up-2021": {
+        director: "Adam McKay",
+        elenco: [
+            { actor: "Leonardo DiCaprio", personaje: "Dr. Randall Mindy" },
+            { actor: "Jennifer Lawrence", personaje: "Kate Dibiasky" },
+            { actor: "Meryl Streep", personaje: "Presidenta Orlean" },
+            { actor: "Cate Blanchett", personaje: "Brie Evantee" }
+        ]
+    },
+    "let-them-all-talk-2020": {
+        director: "Steven Soderbergh",
+        elenco: [
+            { actor: "Meryl Streep", personaje: "Alice Hughes" },
+            { actor: "Lucas Hedges", personaje: "Tyler Hughes" },
+            { actor: "Gemma Chan", personaje: "Karen" },
+            { actor: "Dianne Wiest", personaje: "Susan" }
+        ]
+    },
+    "the-prom-2020": {
+        director: "Ryan Murphy",
+        elenco: [
+            { actor: "Meryl Streep", personaje: "Dee Dee Allen" },
+            { actor: "James Corden", personaje: "Barry Glickman" },
+            { actor: "Nicole Kidman", personaje: "Angie Dickinson" },
+            { actor: "Keegan-Michael Key", personaje: "Director Hawkins" }
+        ]
+    },
+    "the-laundromat-2019": {
+        director: "Steven Soderbergh",
+        elenco: [
+            { actor: "Meryl Streep", personaje: "Ellen Martin / Elena" },
+            { actor: "Gary Oldman", personaje: "Jürgen Mossack" },
+            { actor: "Antonio Banderas", personaje: "Ramón Fonseca" },
+            { actor: "Jeffrey Wright", personaje: "Malchus Irvin Boncamper" }
+        ]
+    },
+    "mamma-mia-here-we-go-again-2018": {
+        director: "Ol Parker",
+        elenco: [
+            { actor: "Amanda Seyfried", personaje: "Sophie" },
+            { actor: "Lily James", personaje: "Donna joven" },
+            { actor: "Pierce Brosnan", personaje: "Sam" },
+            { actor: "Meryl Streep", personaje: "Donna" }
+        ]
+    },
+    "suffragette-2015": {
+        director: "Sarah Gavron",
+        elenco: [
+            { actor: "Carey Mulligan", personaje: "Maud Watts" },
+            { actor: "Helena Bonham Carter", personaje: "Edith Ellyn" },
+            { actor: "Brendan Gleeson", personaje: "Arthur Steed" },
+            { actor: "Meryl Streep", personaje: "Emmeline Pankhurst" }
+        ]
+    },
+    "ricki-and-the-flash-2015": {
+        director: "Jonathan Demme",
+        elenco: [
+            { actor: "Meryl Streep", personaje: "Ricki Rendazzo" },
+            { actor: "Kevin Kline", personaje: "Pete Brummel" },
+            { actor: "Mamie Gummer", personaje: "Julie Brummel" },
+            { actor: "Sebastian Stan", personaje: "Joshua Brummel" }
+        ]
+    },
+    "the-giver-2014": {
+        director: "Phillip Noyce",
+        elenco: [
+            { actor: "Jeff Bridges", personaje: "El Dador" },
+            { actor: "Meryl Streep", personaje: "Anciana Jefa" },
+            { actor: "Brenton Thwaites", personaje: "Jonas" },
+            { actor: "Alexander Skarsgård", personaje: "Padre" }
+        ]
+    },
+    "the-homesman-2014": {
+        director: "Tommy Lee Jones",
+        elenco: [
+            { actor: "Hilary Swank", personaje: "Mary Bee Cuddy" },
+            { actor: "Tommy Lee Jones", personaje: "George Briggs" },
+            { actor: "Grace Gummer", personaje: "Arabella Sours" },
+            { actor: "Meryl Streep", personaje: "Altha Carter" }
+        ]
+    },
+    "hope-springs-2012": {
+        director: "David Frankel",
+        elenco: [
+            { actor: "Meryl Streep", personaje: "Kay" },
+            { actor: "Tommy Lee Jones", personaje: "Arnold Soames" },
+            { actor: "Steve Carell", personaje: "Dr. Bernie Feld" },
+            { actor: "Jean Smart", personaje: "Eileen" }
+        ]
+    },
+    "its-complicated-2009": {
+        director: "Nancy Meyers",
+        elenco: [
+            { actor: "Meryl Streep", personaje: "Jane Adler" },
+            { actor: "Alec Baldwin", personaje: "Jake Adler" },
+            { actor: "Steve Martin", personaje: "Adam Schaffer" },
+            { actor: "John Krasinski", personaje: "Harley" }
+        ]
+    },
+    "julie-julia-2009": {
+        director: "Nora Ephron",
+        elenco: [
+            { actor: "Meryl Streep", personaje: "Julia Child" },
+            { actor: "Amy Adams", personaje: "Julie Powell" },
+            { actor: "Stanley Tucci", personaje: "Paul Child" },
+            { actor: "Chris Messina", personaje: "Eric Powell" }
+        ]
+    },
+    "dark-matter-2008": {
+        director: "Chen Shi-Zheng",
+        elenco: [
+            { actor: "Liu Ye", personaje: "Liu Xing" },
+            { actor: "Aidan Quinn", personaje: "Jacob Reiser" },
+            { actor: "Meryl Streep", personaje: "Joanna Silver" },
+            { actor: "Blair Brown", personaje: "Hildy" }
+        ]
+    },
+    "lions-for-lambs-2007": {
+        director: "Robert Redford",
+        elenco: [
+            { actor: "Meryl Streep", personaje: "Janine Roth" },
+            { actor: "Tom Cruise", personaje: "Senador Jasper Irving" },
+            { actor: "Robert Redford", personaje: "Dr. Stephen Malley" },
+            { actor: "Andrew Garfield", personaje: "Todd Hayes" }
+        ]
+    },
+    "rendition-2007": {
+        director: "Gavin Hood",
+        elenco: [
+            { actor: "Reese Witherspoon", personaje: "Isabella Fields El-Ibrahimi" },
+            { actor: "Jake Gyllenhaal", personaje: "Douglas Freeman" },
+            { actor: "Meryl Streep", personaje: "Corrine Whitman" },
+            { actor: "Alan Arkin", personaje: "Senador Hawkins" }
+        ]
+    },
+    "evening-2007": {
+        director: "Lajos Koltai",
+        elenco: [
+            { actor: "Claire Danes", personaje: "Ann Grant" },
+            { actor: "Toni Collette", personaje: "Nina Mars" },
+            { actor: "Vanessa Redgrave", personaje: "Ann Lord" },
+            { actor: "Meryl Streep", personaje: "Lila Ross" }
+        ]
+    },
+    "the-ant-bully-2006": {
+        director: "John A. Davis",
+        elenco: [
+            { actor: "Zach Tyler Eisen", personaje: "Lucas Nickle (voz)" },
+            { actor: "Julia Roberts", personaje: "Hova (voz)" },
+            { actor: "Meryl Streep", personaje: "La Reina (voz)" },
+            { actor: "Nicolas Cage", personaje: "Zoc (voz)" }
+        ]
+    },
+    "a-prairie-home-companion-2006": {
+        director: "Robert Altman",
+        elenco: [
+            { actor: "Meryl Streep", personaje: "Yolanda Johnson" },
+            { actor: "Lily Tomlin", personaje: "Rhonda Johnson" },
+            { actor: "Lindsay Lohan", personaje: "Lola Johnson" },
+            { actor: "Woody Harrelson", personaje: "Dusty" }
+        ]
+    },
+    "prime-2005": {
+        director: "Ben Younger",
+        elenco: [
+            { actor: "Uma Thurman", personaje: "Rafi Gardet" },
+            { actor: "Meryl Streep", personaje: "Lisa Metzger" },
+            { actor: "Bryan Greenberg", personaje: "David Bloomberg" },
+            { actor: "Jon Abrahams", personaje: "Morris" }
+        ]
+    },
+    "lemony-snickets-a-series-of-unfortunate-events-2004": {
+        director: "Brad Silberling",
+        elenco: [
+            { actor: "Emily Browning", personaje: "Violet Baudelaire" },
+            { actor: "Liam Aiken", personaje: "Klaus Baudelaire" },
+            { actor: "Jim Carrey", personaje: "Conde Olaf" },
+            { actor: "Meryl Streep", personaje: "Josephine Anwhistle" }
+        ]
+    },
+    "the-manchurian-candidate-2004": {
+        director: "Jonathan Demme",
+        elenco: [
+            { actor: "Denzel Washington", personaje: "Mayor Bennett Ezekiel Marco" },
+            { actor: "Meryl Streep", personaje: "Senadora Eleanor Prentiss Shaw" },
+            { actor: "Liev Schreiber", personaje: "Congresista Raymond Prentiss Shaw" },
+            { actor: "Kimberly Elise", personaje: "Rosie" }
+        ]
+    },
+    "the-hours-2002": {
+        director: "Stephen Daldry",
+        elenco: [
+            { actor: "Nicole Kidman", personaje: "Virginia Woolf" },
+            { actor: "Julianne Moore", personaje: "Laura Brown" },
+            { actor: "Meryl Streep", personaje: "Clarissa Vaughan" },
+            { actor: "Stephen Dillane", personaje: "Leonard Woolf" }
+        ]
+    },
+    "adaptation-2002": {
+        director: "Spike Jonze",
+        elenco: [
+            { actor: "Nicolas Cage", personaje: "Charlie Kaufman / Donald Kaufman" },
+            { actor: "Meryl Streep", personaje: "Susan Orlean" },
+            { actor: "Chris Cooper", personaje: "John Laroche" },
+            { actor: "Tilda Swinton", personaje: "Valerie Thomas" }
+        ]
+    },
+    "a-i-artificial-intelligence-2001": {
+        director: "Steven Spielberg",
+        elenco: [
+            { actor: "Haley Joel Osment", personaje: "David" },
+            { actor: "Jude Law", personaje: "Gigolo Joe" },
+            { actor: "Frances O'Connor", personaje: "Monica Swinton" },
+            { actor: "Meryl Streep", personaje: "Mecha Azul (voz)" }
+        ]
+    },
+    "music-of-the-heart-1999": {
+        director: "Wes Craven",
+        elenco: [
+            { actor: "Meryl Streep", personaje: "Roberta" },
+            { actor: "Aidan Quinn", personaje: "Brian" },
+            { actor: "Angela Bassett", personaje: "Janet" },
+            { actor: "Gloria Estefan", personaje: "Isabel" }
+        ]
+    },
+    "one-true-thing-1998": {
+        director: "Carl Franklin",
+        elenco: [
+            { actor: "Meryl Streep", personaje: "Kate Gulden" },
+            { actor: "Renée Zellweger", personaje: "Ellen Gulden" },
+            { actor: "William Hurt", personaje: "George Gulden" },
+            { actor: "Tom Everett Scott", personaje: "Brian Gulden" }
+        ]
+    },
+    "dancing-at-lughnasa-1998": {
+        director: "Pat O'Connor",
+        elenco: [
+            { actor: "Meryl Streep", personaje: "Kate Mundy" },
+            { actor: "Catherine McCormack", personaje: "Christina 'Chrissy' Mundy" },
+            { actor: "Brid Brennan", personaje: "Agnes 'Aggie' Mundy" },
+            { actor: "Kathy Burke", personaje: "Margaret 'Maggie' Mundy" }
+        ]
+    },
+    "first-do-no-harm-1997": {
+        director: "Jim Abrahams",
+        elenco: [
+            { actor: "Meryl Streep", personaje: "Lori Reimuller" },
+            { actor: "Fred Ward", personaje: "Dave Reimuller" },
+            { actor: "Allison Janney", personaje: "Dra. Melanie Abbasac" },
+            { actor: "Seth Adkins", personaje: "Robbie Reimuller" }
+        ]
+    },
+    "before-and-after-1996": {
+        director: "Barbet Schroeder",
+        elenco: [
+            { actor: "Meryl Streep", personaje: "Carolyn Ryan" },
+            { actor: "Liam Neeson", personaje: "Ben Ryan" },
+            { actor: "Edward Furlong", personaje: "Jacob Ryan" },
+            { actor: "Alfred Molina", personaje: "Panos Demeris" }
+        ]
+    },
+    "the-bridges-of-madison-county-1995": {
+        director: "Clint Eastwood",
+        elenco: [
+            { actor: "Meryl Streep", personaje: "Francesca Johnson" },
+            { actor: "Clint Eastwood", personaje: "Robert Kincaid" },
+            { actor: "Annie Corley", personaje: "Caroline Johnson" },
+            { actor: "Victor Slezak", personaje: "Michael Johnson" }
+        ]
+    },
+    "the-river-wild-1994": {
+        director: "Curtis Hanson",
+        elenco: [
+            { actor: "Meryl Streep", personaje: "Gail Hartman" },
+            { actor: "David Strathairn", personaje: "Tom Hartman" },
+            { actor: "Kevin Bacon", personaje: "Wade" },
+            { actor: "John C. Reilly", personaje: "Terry" }
+        ]
+    },
+    "the-house-of-the-spirits-1993": {
+        director: "Bille August",
+        elenco: [
+            { actor: "Meryl Streep", personaje: "Clara del Valle Trueba" },
+            { actor: "Glenn Close", personaje: "Ferula Trueba" },
+            { actor: "Jeremy Irons", personaje: "Esteban Trueba" },
+            { actor: "Winona Ryder", personaje: "Blanca Trueba" }
+        ]
+    },
+    "death-becomes-her-1992": {
+        director: "Robert Zemeckis",
+        elenco: [
+            { actor: "Meryl Streep", personaje: "Madeline Ashton Menville" },
+            { actor: "Goldie Hawn", personaje: "Helen Sharp" },
+            { actor: "Bruce Willis", personaje: "Dr. Ernest Menville" },
+            { actor: "Isabella Rossellini", personaje: "Lisle von Rhuman" }
+        ]
+    },
+    "defending-your-life-1991": {
+        director: "Albert Brooks",
+        elenco: [
+            { actor: "Albert Brooks", personaje: "Daniel Miller" },
+            { actor: "Meryl Streep", personaje: "Julia" },
+            { actor: "Rip Torn", personaje: "Bob Diamond" },
+            { actor: "Lee Grant", personaje: "Lena Foster" }
+        ]
+    },
+    "postcards-from-the-edge-1990": {
+        director: "Mike Nichols",
+        elenco: [
+            { actor: "Meryl Streep", personaje: "Suzanne Vale" },
+            { actor: "Shirley MacLaine", personaje: "Doris Mann" },
+            { actor: "Dennis Quaid", personaje: "Jack Faulkner" },
+            { actor: "Gene Hackman", personaje: "Lowell Kolchek" }
+        ]
+    },
+    "she-devil-1989": {
+        director: "Susan Seidelman",
+        elenco: [
+            { actor: "Meryl Streep", personaje: "Mary Fisher" },
+            { actor: "Roseanne Barr", personaje: "Ruth" },
+            { actor: "Ed Begley Jr.", personaje: "Bob" },
+            { actor: "Linda Hunt", personaje: "Hooper" }
+        ]
+    },
+    "evil-angels-1988": {
+        director: "Fred Schepisi",
+        elenco: [
+            { actor: "Meryl Streep", personaje: "Lindy Chamberlain" },
+            { actor: "Sam Neill", personaje: "Michael Chamberlain" },
+            { actor: "Bruce Myles", personaje: "Barker" },
+            { actor: "Charles Tingwell", personaje: "Muirhead" }
+        ]
+    },
+    "ironweed-1987": {
+        director: "Héctor Babenco",
+        elenco: [
+            { actor: "Jack Nicholson", personaje: "Francis Phelan" },
+            { actor: "Meryl Streep", personaje: "Helen Archer" },
+            { actor: "Carroll Baker", personaje: "Annie Phelan" },
+            { actor: "Michael O'Keefe", personaje: "Billy" }
+        ]
+    },
+    "heartburn-1986": {
+        director: "Mike Nichols",
+        elenco: [
+            { actor: "Meryl Streep", personaje: "Rachel" },
+            { actor: "Jack Nicholson", personaje: "Mark" },
+            { actor: "Jeff Daniels", personaje: "Richard" },
+            { actor: "Maureen Stapleton", personaje: "Vera" }
+        ]
+    },
+    "out-of-africa-1985": {
+        director: "Sydney Pollack",
+        elenco: [
+            { actor: "Robert Redford", personaje: "Denys Finch Hatton" },
+            { actor: "Meryl Streep", personaje: "Karen Blixen" },
+            { actor: "Klaus Maria Brandauer", personaje: "Bror von Blixen-Finecke" },
+            { actor: "Michael Kitchen", personaje: "Berkeley Cole" }
+        ]
+    },
+    "plenty-1985": {
+        director: "Fred Schepisi",
+        elenco: [
+            { actor: "Meryl Streep", personaje: "Susan Traherne" },
+            { actor: "Tracey Ullman", personaje: "Alice Park" },
+            { actor: "John Gielgud", personaje: "Sir Leonard Darwin" },
+            { actor: "Ian McKellen", personaje: "Sir Andrew Charleson" }
+        ]
+    },
+    "silkwood-1983": {
+        director: "Mike Nichols",
+        elenco: [
+            { actor: "Meryl Streep", personaje: "Karen Silkwood" },
+            { actor: "Kurt Russell", personaje: "Drew Stephens" },
+            { actor: "Cher", personaje: "Dolly Pelliker" },
+            { actor: "Craig T. Nelson", personaje: "Winston" }
+        ]
+    },
+    "sophies-choice-1982": {
+        director: "Alan J. Pakula",
+        elenco: [
+            { actor: "Meryl Streep", personaje: "Zofia \"Sophie\" Zawistowski" },
+            { actor: "Kevin Kline", personaje: "Nathan Landau" },
+            { actor: "Peter MacNicol", personaje: "Stingo" },
+            { actor: "Rita Karin", personaje: "Yetta" }
+        ]
+    },
+    "still-of-the-night-1982": {
+        director: "Robert Benton",
+        elenco: [
+            { actor: "Roy Scheider", personaje: "Dr. Sam Rice" },
+            { actor: "Meryl Streep", personaje: "Brooke Reynolds" },
+            { actor: "Jessica Tandy", personaje: "Grace Rice" },
+            { actor: "Joe Grifasi", personaje: "Joseph Vitucci" }
+        ]
+    },
+    "the-french-lieutenants-woman-1981": {
+        director: "Karel Reisz",
+        elenco: [
+            { actor: "Meryl Streep", personaje: "Sarah / Anna" },
+            { actor: "Jeremy Irons", personaje: "Charles Henry Smithson / Mike" },
+            { actor: "Hilton McRae", personaje: "Sam" },
+            { actor: "Lynsey Baxter", personaje: "Ernestina" }
+        ]
+    },
+    "kramer-vs-kramer-1979": {
+        director: "Robert Benton",
+        elenco: [
+            { actor: "Dustin Hoffman", personaje: "Ted Kramer" },
+            { actor: "Meryl Streep", personaje: "Joanna Kramer" },
+            { actor: "Jane Alexander", personaje: "Margaret Phelps" },
+            { actor: "Justin Henry", personaje: "Billy Kramer" }
+        ]
+    },
+    "the-seduction-of-joe-tynan-1979": {
+        director: "Jerry Schatzberg",
+        elenco: [
+            { actor: "Alan Alda", personaje: "Joe Tynan" },
+            { actor: "Barbara Harris", personaje: "Ellie" },
+            { actor: "Meryl Streep", personaje: "Karen Traynor" },
+            { actor: "Rip Torn", personaje: "Senador Kittner" }
+        ]
+    },
+    "manhattan-1979": {
+        director: "Woody Allen",
+        elenco: [
+            { actor: "Woody Allen", personaje: "Isaac Davis" },
+            { actor: "Diane Keaton", personaje: "Mary Wilkie" },
+            { actor: "Michael Murphy", personaje: "Yale" },
+            { actor: "Meryl Streep", personaje: "Jill" }
+        ]
+    },
+    "julia-1977": {
+        director: "Fred Zinnemann",
+        elenco: [
+            { actor: "Jane Fonda", personaje: "Lillian Hellman" },
+            { actor: "Vanessa Redgrave", personaje: "Julia" },
+            { actor: "Jason Robards", personaje: "Dashiell Hammett" },
+            { actor: "Meryl Streep", personaje: "Anne Marie" }
+        ]
+    },
+    "holocaust-1978-serie": {
+        elenco: [
+            { actor: "Meryl Streep", personaje: "Inga Helms Weiss" },
+            { actor: "Michael Moriarty", personaje: "Erik Dorf" },
+            { actor: "Joseph Bottoms", personaje: "Rudi Weiss" },
+            { actor: "Rosemary Harris", personaje: "Berta Palitz Weiss" }
+        ]
+    },
+    "angels-in-america-2003-serie": {
+        elenco: [
+            { actor: "Al Pacino", personaje: "Roy Cohn" },
+            { actor: "Justin Kirk", personaje: "Prior Walter" },
+            { actor: "Mary-Louise Parker", personaje: "Harper Pitt" },
+            { actor: "Meryl Streep", personaje: "Hannah Pitt / Ethel Rosenberg / El Rabino" }
+        ]
+    },
+    "big-little-lies-2017-serie": {
+        elenco: [
+            { actor: "Reese Witherspoon", personaje: "Madeline Mackenzie" },
+            { actor: "Nicole Kidman", personaje: "Celeste Wright" },
+            { actor: "Shailene Woodley", personaje: "Jane Chapman" },
+            { actor: "Meryl Streep", personaje: "Mary Louise Wright (2.ª temporada)" }
+        ]
+    },
+    "only-murders-in-the-building-2021-serie": {
+        elenco: [
+            { actor: "Steve Martin", personaje: "Charles-Haden Savage" },
+            { actor: "Martin Short", personaje: "Oliver Putnam" },
+            { actor: "Selena Gomez", personaje: "Mabel Mora" },
+            { actor: "Meryl Streep", personaje: "Loretta Durkin (3.ª temporada)" }
+        ]
+    },
     "here-2024": {
         director: "Robert Zemeckis",
         elenco: [
@@ -42494,6 +43131,16 @@ botonesFiltroTomHanks.forEach(boton => {
     });
 });
 inicializarFiltroTipoActor('seccion-tom-hanks', 'btn-filtro-tomhanks');
+
+const botonesFiltroMerylStreep = document.querySelectorAll('.btn-filtro-merylstreep');
+botonesFiltroMerylStreep.forEach(boton => {
+    boton.addEventListener('click', function() {
+        botonesFiltroMerylStreep.forEach(b => b.classList.remove('activo'));
+        this.classList.add('activo');
+        aplicarFiltroTipoYDecadaActor('seccion-meryl-streep', 'btn-filtro-merylstreep');
+    });
+});
+inicializarFiltroTipoActor('seccion-meryl-streep', 'btn-filtro-merylstreep');
 
 const botonesFiltroZendaya = document.querySelectorAll('.btn-filtro-zendaya');
 botonesFiltroZendaya.forEach(boton => {
