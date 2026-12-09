@@ -2718,6 +2718,68 @@ const listaMedia = [
     { titulo: "The Equalizer 3", categoria: "denzel-washington", subtipo: "2020", tipo: "Película", fichaTecnicaId: "the-equalizer-3-2023", poster: "https://image.tmdb.org/t/p/w500/b0Ej6fnXAP8fK75hlyi2jKqdhHz" },
     { titulo: "Gladiator II", categoria: "denzel-washington", subtipo: "2020", tipo: "Película", fichaTecnicaId: "gladiator-ii-2024", poster: "https://image.tmdb.org/t/p/w500/2cxhvwyEwRlysAmRH4iodkvo0z5" },
     { titulo: "Highest 2 Lowest", categoria: "denzel-washington", subtipo: "2020", tipo: "Película", fichaTecnicaId: "highest-2-lowest-2025", poster: "https://image.tmdb.org/t/p/w500/RFQtinuiHhOnbmJaCn3uzegCYF" },
+    { titulo: "Me, Natalie", categoria: "al-pacino", subtipo: "1960", tipo: "Película", fichaTecnicaId: "me-natalie-1969", poster: "https://image.tmdb.org/t/p/w500/6KAYtHlO618SmRqw10Q9QZSD8uf" },
+    { titulo: "The Panic in Needle Park", categoria: "al-pacino", subtipo: "1970", tipo: "Película", fichaTecnicaId: "the-panic-in-needle-park-1971", poster: "https://image.tmdb.org/t/p/w500/rhJ8Dnl6Z9KR9R2zskBKIfrFeFs" },
+    { titulo: "The Godfather", categoria: "al-pacino", subtipo: "1970", tipo: "Película", fichaTecnicaId: "the-godfather-1972", poster: "https://image.tmdb.org/t/p/w500/3bhkrj58Vtu7enYsRolD1fZdja1" },
+    { titulo: "Serpico", categoria: "al-pacino", subtipo: "1970", tipo: "Película", fichaTecnicaId: "serpico-1973", poster: "https://image.tmdb.org/t/p/w500/pRagfd10PPWryFRSzLPIivfAXHJ" },
+    { titulo: "Scarecrow", categoria: "al-pacino", subtipo: "1970", tipo: "Película", fichaTecnicaId: "scarecrow-1973", poster: "https://image.tmdb.org/t/p/w500/3sN7koMAYbqQgnd7OJY87v3fqCz" },
+    { titulo: "The Godfather Part II", categoria: "al-pacino", subtipo: "1970", tipo: "Película", fichaTecnicaId: "the-godfather-part-ii-1974", poster: "https://image.tmdb.org/t/p/w500/8a1lJs7mFyGhGhZZDT1azJUoQiZ" },
+    { titulo: "Dog Day Afternoon", categoria: "al-pacino", subtipo: "1970", tipo: "Película", fichaTecnicaId: "dog-day-afternoon-1975", poster: "https://image.tmdb.org/t/p/w500/mavrhr0ig2aCRR8d48yaxtD5aMQ" },
+    { titulo: "Bobby Deerfield", categoria: "al-pacino", subtipo: "1970", tipo: "Película", fichaTecnicaId: "bobby-deerfield-1977", poster: "https://image.tmdb.org/t/p/w500/99l4UONs9galDQSVJBlZTaMhudl" },
+    { titulo: "...And Justice for All", categoria: "al-pacino", subtipo: "1970", tipo: "Película", fichaTecnicaId: "and-justice-for-all-1979", poster: "https://image.tmdb.org/t/p/w500/f4ab88vU8RM7wguWEJfrc0DC0yr" },
+    { titulo: "Cruising", categoria: "al-pacino", subtipo: "1980", tipo: "Película", fichaTecnicaId: "cruising-1980", poster: "https://image.tmdb.org/t/p/w500/bb9CND0WyfwdHOZY5XmP4Qn8taz" },
+    { titulo: "Author! Author!", categoria: "al-pacino", subtipo: "1980", tipo: "Película", fichaTecnicaId: "author-author-1982", poster: "https://image.tmdb.org/t/p/w500/t23OHqoicdzDOlQcpHJkuKJcQKd" },
+    { titulo: "Scarface", categoria: "al-pacino", subtipo: "1980", tipo: "Película", fichaTecnicaId: "scarface-1983", poster: "https://image.tmdb.org/t/p/w500/iQ5ztdjvteGeboxtmRdXEChJOHh" },
+    { titulo: "Revolution", categoria: "al-pacino", subtipo: "1980", tipo: "Película", fichaTecnicaId: "revolution-1985", poster: "https://image.tmdb.org/t/p/w500/m4LPxSJ8G8KVtySaleJhlTJqKBF" },
+    { titulo: "Sea of Love", categoria: "al-pacino", subtipo: "1980", tipo: "Película", fichaTecnicaId: "sea-of-love-1989", poster: "https://image.tmdb.org/t/p/w500/vJ88WmJ12eAK9CRb3cggn9CJthH" },
+    { titulo: "The Godfather Part III", categoria: "al-pacino", subtipo: "1990", tipo: "Película", fichaTecnicaId: "the-godfather-part-iii-1990", poster: "https://image.tmdb.org/t/p/w500/lm3pQ2QoQ16pextRsmnUbG2onES" },
+    { titulo: "Dick Tracy", categoria: "al-pacino", subtipo: "1990", tipo: "Película", fichaTecnicaId: "dick-tracy-1990", poster: "https://image.tmdb.org/t/p/w500/sjeP4bpgsUvAGE8oFcICy2GaHxw" },
+    { titulo: "Frankie and Johnny", categoria: "al-pacino", subtipo: "1990", tipo: "Película", fichaTecnicaId: "frankie-and-johnny-1991", poster: "https://image.tmdb.org/t/p/w500/zSOh7hriX4mQNVxhCz1yVY4aykn" },
+    { titulo: "Glengarry Glen Ross", categoria: "al-pacino", subtipo: "1990", tipo: "Película", fichaTecnicaId: "glengarry-glen-ross-1992", poster: "https://image.tmdb.org/t/p/w500/zcaEDx8KlVfh4vKfMNLhiSi5Oz4" },
+    { titulo: "Scent of a Woman", categoria: "al-pacino", subtipo: "1990", tipo: "Película", fichaTecnicaId: "scent-of-a-woman-1992", poster: "https://image.tmdb.org/t/p/w500/4adI7IaveWb7EidYXfLb3MK3CgO" },
+    { titulo: "Carlito's Way", categoria: "al-pacino", subtipo: "1990", tipo: "Película", fichaTecnicaId: "carlitos-way-1993", poster: "https://image.tmdb.org/t/p/w500/g6D7mjQtndu768cusGmoEQY9fTB" },
+    { titulo: "Heat", categoria: "al-pacino", subtipo: "1990", tipo: "Película", fichaTecnicaId: "heat-1995", poster: "https://image.tmdb.org/t/p/w500/umSVjVdbVwtx5ryCA2QXL44Durm" },
+    { titulo: "Two Bits", categoria: "al-pacino", subtipo: "1990", tipo: "Película", fichaTecnicaId: "two-bits-1995", poster: "https://image.tmdb.org/t/p/w500/ianK4zwR5Vv4JSDm3sNDh3kH86I" },
+    { titulo: "City Hall", categoria: "al-pacino", subtipo: "1990", tipo: "Película", fichaTecnicaId: "city-hall-1996", poster: "https://image.tmdb.org/t/p/w500/w7EkAl4Oi8Lc6VQKaqRHrOV3CxR" },
+    { titulo: "Donnie Brasco", categoria: "al-pacino", subtipo: "1990", tipo: "Película", fichaTecnicaId: "donnie-brasco-1997", poster: "https://image.tmdb.org/t/p/w500/xtKLvpOfARi1XVm8u2FTdhY5Piq" },
+    { titulo: "The Devil's Advocate", categoria: "al-pacino", subtipo: "1990", tipo: "Película", fichaTecnicaId: "the-devils-advocate-1997", poster: "https://image.tmdb.org/t/p/w500/5ZzBGpxy55OQzHxKVY11IpY6a0o" },
+    { titulo: "Any Given Sunday", categoria: "al-pacino", subtipo: "1990", tipo: "Película", fichaTecnicaId: "any-given-sunday-1999", poster: "https://image.tmdb.org/t/p/w500/bysZeUvSPZPJnku4qkHF34CdgMG" },
+    { titulo: "The Insider", categoria: "al-pacino", subtipo: "1990", tipo: "Película", fichaTecnicaId: "the-insider-1999", poster: "https://image.tmdb.org/t/p/w500/3BYhikNhkWALAbpAdoL0rcBrl5A" },
+    { titulo: "Chinese Coffee", categoria: "al-pacino", subtipo: "2000", tipo: "Película", fichaTecnicaId: "chinese-coffee-2000", poster: "https://image.tmdb.org/t/p/w500/nZGWnSuf1FIuzyEuMRZHHZWViAp" },
+    { titulo: "Insomnia", categoria: "al-pacino", subtipo: "2000", tipo: "Película", fichaTecnicaId: "insomnia-2002", poster: "https://image.tmdb.org/t/p/w500/riVXh3EimGO0y5dgQxEWPRy5Itg" },
+    { titulo: "S1m0ne", categoria: "al-pacino", subtipo: "2000", tipo: "Película", fichaTecnicaId: "s1m0ne-2002", poster: "https://image.tmdb.org/t/p/w500/mdHEOCSGPvwa9pYiV1ZDZ1ihj42" },
+    { titulo: "People I Know", categoria: "al-pacino", subtipo: "2000", tipo: "Película", fichaTecnicaId: "people-i-know-2002", poster: "https://image.tmdb.org/t/p/w500/7FsbWJq43lQGCIPxe8z3zBwEIkh" },
+    { titulo: "Angels in America", categoria: "al-pacino", subtipo: "2000", tipo: "Serie", fichaTecnicaId: "angels-in-america-2003-serie", poster: "https://image.tmdb.org/t/p/w500/rrV0kCmzcP8oB00gemSZDns90rb" },
+    { titulo: "The Recruit", categoria: "al-pacino", subtipo: "2000", tipo: "Película", fichaTecnicaId: "the-recruit-2003", poster: "https://image.tmdb.org/t/p/w500/xInKytrHV3EJeCAulOpn5Q0bMxh" },
+    { titulo: "Gigli", categoria: "al-pacino", subtipo: "2000", tipo: "Película", fichaTecnicaId: "gigli-2003", poster: "https://image.tmdb.org/t/p/w500/qOhAK3WDqdeVTIE59loXvEGU7Lu" },
+    { titulo: "The Merchant of Venice", categoria: "al-pacino", subtipo: "2000", tipo: "Película", fichaTecnicaId: "the-merchant-of-venice-2004", poster: "https://image.tmdb.org/t/p/w500/bvpPg5oTD1qT7hjY3BOsoniYdHG" },
+    { titulo: "Two for the Money", categoria: "al-pacino", subtipo: "2000", tipo: "Película", fichaTecnicaId: "two-for-the-money-2005", poster: "https://image.tmdb.org/t/p/w500/5SedPYdGLrp6LX9C2cWXLx38w1D" },
+    { titulo: "Ocean's Thirteen", categoria: "al-pacino", subtipo: "2000", tipo: "Película", fichaTecnicaId: "oceans-thirteen-2007", poster: "https://image.tmdb.org/t/p/w500/pBsZs4zYUiUTemqbikTZ76iQRaU" },
+    { titulo: "88 Minutes", categoria: "al-pacino", subtipo: "2000", tipo: "Película", fichaTecnicaId: "88-minutes-2007", poster: "https://image.tmdb.org/t/p/w500/bSrmBJ2Png69Qnb5L1KHYZMsDP7" },
+    { titulo: "Righteous Kill", categoria: "al-pacino", subtipo: "2000", tipo: "Película", fichaTecnicaId: "righteous-kill-2008", poster: "https://image.tmdb.org/t/p/w500/wKL5pzUfGOqOFjf0VN47nXlZOAL" },
+    { titulo: "You Don't Know Jack", categoria: "al-pacino", subtipo: "2010", tipo: "Película", fichaTecnicaId: "you-dont-know-jack-2010", poster: "https://image.tmdb.org/t/p/w500/xl4x8aILt9v91TUOKXHIVDZwkXy" },
+    { titulo: "The Son of No One", categoria: "al-pacino", subtipo: "2010", tipo: "Película", fichaTecnicaId: "the-son-of-no-one-2011", poster: "https://image.tmdb.org/t/p/w500/koxJAJTPTKzMxKu3vVhPvoZc4w6" },
+    { titulo: "Jack and Jill", categoria: "al-pacino", subtipo: "2010", tipo: "Película", fichaTecnicaId: "jack-and-jill-2011", poster: "https://image.tmdb.org/t/p/w500/p6xV65iiz9agN2IAtf7cgbZC3YF" },
+    { titulo: "Stand Up Guys", categoria: "al-pacino", subtipo: "2010", tipo: "Película", fichaTecnicaId: "stand-up-guys-2012", poster: "https://image.tmdb.org/t/p/w500/pOXmX1rldFQv3rFkWwe4uqbPWPJ" },
+    { titulo: "Phil Spector", categoria: "al-pacino", subtipo: "2010", tipo: "Película", fichaTecnicaId: "phil-spector-2013", poster: "https://image.tmdb.org/t/p/w500/vGLqUtMmZPEes7q59GoNusNNtjY" },
+    { titulo: "Salomé", categoria: "al-pacino", subtipo: "2010", tipo: "Película", fichaTecnicaId: "salom-2013", poster: "https://image.tmdb.org/t/p/w500/funqENCFjduG3CGbiSYRl7VF3ud" },
+    { titulo: "The Humbling", categoria: "al-pacino", subtipo: "2010", tipo: "Película", fichaTecnicaId: "the-humbling-2014", poster: "https://image.tmdb.org/t/p/w500/8x8NUmtcuNqlIH1JDAoxUjoDX7P" },
+    { titulo: "Danny Collins", categoria: "al-pacino", subtipo: "2010", tipo: "Película", fichaTecnicaId: "danny-collins-2015", poster: "https://image.tmdb.org/t/p/w500/sf9ndc9l6alP9DhJF1ZpKz1PaXK" },
+    { titulo: "Manglehorn", categoria: "al-pacino", subtipo: "2010", tipo: "Película", fichaTecnicaId: "manglehorn-2015", poster: "https://image.tmdb.org/t/p/w500/ms27YhpvgE5b0JIwaNiWw6EDC8g" },
+    { titulo: "Misconduct", categoria: "al-pacino", subtipo: "2010", tipo: "Película", fichaTecnicaId: "misconduct-2016", poster: "https://image.tmdb.org/t/p/w500/agQHIsW5nLbKS5exd79NhUw9uY8" },
+    { titulo: "The Pirates of Somalia", categoria: "al-pacino", subtipo: "2010", tipo: "Película", fichaTecnicaId: "the-pirates-of-somalia-2017", poster: "https://image.tmdb.org/t/p/w500/a8dlDPwo9mnorurL6ukIpyHZZd7" },
+    { titulo: "Hangman", categoria: "al-pacino", subtipo: "2010", tipo: "Película", fichaTecnicaId: "hangman-2017", poster: "https://image.tmdb.org/t/p/w500/u7HwjTX9h4B8kuolyKiztYjtqna" },
+    { titulo: "Paterno", categoria: "al-pacino", subtipo: "2010", tipo: "Película", fichaTecnicaId: "paterno-2018", poster: "https://image.tmdb.org/t/p/w500/Ad4y2Cc2FcY1wOk3DH7HVWlrgEM" },
+    { titulo: "Once Upon a Time in... Hollywood", categoria: "al-pacino", subtipo: "2010", tipo: "Película", fichaTecnicaId: "once-upon-a-time-in-hollywood-2019", poster: "https://image.tmdb.org/t/p/w500/8j58iEBw9pOXFD2L0nt0ZXeHviB" },
+    { titulo: "The Irishman", categoria: "al-pacino", subtipo: "2010", tipo: "Película", fichaTecnicaId: "the-irishman-2019", poster: "https://image.tmdb.org/t/p/w500/mbm8k3GFhXS0ROd9AD1gqYbIFbM" },
+    { titulo: "Hunters", categoria: "al-pacino", subtipo: "2020", tipo: "Serie", fichaTecnicaId: "hunters-2020-serie", poster: "https://image.tmdb.org/t/p/w500/mjsz10d1abJXZwT9b8CTgniRJh9" },
+    { titulo: "American Traitor: The Trial of Axis Sally", categoria: "al-pacino", subtipo: "2020", tipo: "Película", fichaTecnicaId: "american-traitor-the-trial-of-axis-sally-2021", poster: "https://image.tmdb.org/t/p/w500/eB6IprCYs6EQE9I6EBScsa7Bmad" },
+    { titulo: "House of Gucci", categoria: "al-pacino", subtipo: "2020", tipo: "Película", fichaTecnicaId: "house-of-gucci-2021", poster: "https://image.tmdb.org/t/p/w500/2WFMS4v0oiDMtkeZQTdmiamjyaR" },
+    { titulo: "Modi, Three Days on the Wing of Madness", categoria: "al-pacino", subtipo: "2020", tipo: "Película", fichaTecnicaId: "modi-three-days-on-the-wing-of-madness-2024", poster: "https://image.tmdb.org/t/p/w500/AmZqMwCvdlqFTOWHObsDYxS06J0" },
+    { titulo: "Knox Goes Away", categoria: "al-pacino", subtipo: "2020", tipo: "Película", fichaTecnicaId: "knox-goes-away-2024", poster: "https://image.tmdb.org/t/p/w500/w39qKYjltCix18BwtoZ1e45usdb" },
+    { titulo: "The Ritual", categoria: "al-pacino", subtipo: "2020", tipo: "Película", fichaTecnicaId: "the-ritual-2025", poster: "https://image.tmdb.org/t/p/w500/uubL8yvtEBjz3V7DFQHjCuSQO8w" },
+    { titulo: "Dead Man's Wire", categoria: "al-pacino", subtipo: "2020", tipo: "Película", fichaTecnicaId: "dead-mans-wire-2026", poster: "https://image.tmdb.org/t/p/w500/dgSoeebklY0IGKWbp36r9FwRXlv" },
+    { titulo: "In the Hand of Dante", categoria: "al-pacino", subtipo: "2020", tipo: "Película", fichaTecnicaId: "in-the-hand-of-dante-2026", poster: "https://image.tmdb.org/t/p/w500/nPPIufTBnzEg0d7NoR5RLL1oPra" },
     { titulo: "Pennyworth", categoria: "emma-corrin", subtipo: "2010", tipo: "Serie", fichaTecnicaId: "pennyworth", poster: "https://image.tmdb.org/t/p/w500/sF14a0UUhdLmDMv5vQ3QudoM31w.jpg" },
     { titulo: "Misbehaviour", categoria: "emma-corrin", subtipo: "2020", tipo: "Película", fichaTecnicaId: "misbehaviour-2020", poster: "https://image.tmdb.org/t/p/w500/1whMBmSZgT6lQTuUooB9fAgOvR9.jpg" },
     { titulo: "The Crown", categoria: "emma-corrin", subtipo: "2020", tipo: "Serie", fichaTecnicaId: "the-crown-serie", poster: "https://image.tmdb.org/t/p/w500/7IbBxgYjpOp0i6BT1GRhrQ5EHBt.jpg" },
@@ -7358,6 +7420,16 @@ const colecciones = [
         peliculas: []
     },
     {
+        id: "al-pacino",
+        titulo: "Al Pacino",
+        categoria: "actores",
+        poster: "https://image.tmdb.org/t/p/w500/3bhkrj58Vtu7enYsRolD1fZdja1",
+        esContenedor: true,
+        etiqueta: "Actor",
+        progresoCategoria: "al-pacino",
+        peliculas: []
+    },
+    {
         id: "emma-corrin",
         titulo: "Emma Corrin",
         categoria: "actores",
@@ -11425,6 +11497,7 @@ function abrirColeccion(colId) {
         'tom-hanks': '.btn-filtro-tomhanks[data-tipo="2020"]',
         'meryl-streep': '.btn-filtro-merylstreep[data-tipo="2020"]',
         'denzel-washington': '.btn-filtro-denzelwashington[data-tipo="2020"]',
+        'al-pacino': '.btn-filtro-alpacino[data-tipo="2020"]',
         'emma-corrin': '.btn-filtro-corrin[data-tipo="2020"]',
         'harrison-ford': '.btn-filtro-harrisonford[data-tipo="2020"]',
         'ewan-mcgregor': '.btn-filtro-mcgregor[data-tipo="2020"]',
@@ -11770,6 +11843,7 @@ function renderizarContenido() {
         "tom-hanks": "seccion-tom-hanks",
         "meryl-streep": "seccion-meryl-streep",
         "denzel-washington": "seccion-denzel-washington",
+        "al-pacino": "seccion-al-pacino",
         "emma-corrin": "seccion-emma-corrin",
         "harrison-ford": "seccion-harrison-ford",
         "ewan-mcgregor": "seccion-ewan-mcgregor",
@@ -13671,6 +13745,7 @@ var ORDEN_LANZAMIENTO_CARTILLAS = {
     "seccion-tom-hanks": {"Here": "2024-01-01", "Asteroid City": "2023-01-01", "A Man Called Otto": "2022-12-30", "Pinocchio": "2022-01-01", "Elvis": "2022-01-01", "Finch": "2021-01-01", "News of the World": "2020-01-01", "Greyhound": "2020-01-01", "A Beautiful Day in the Neighborhood": "2019-11-22", "Toy Story 4": "2019-01-01", "The Post": "2017-12-22", "The Circle": "2017-01-01", "Inferno": "2016-10-28", "Sully": "2016-09-09", "A Hologram for the King": "2016-01-01", "Bridge of Spies": "2015-01-01", "Saving Mr. Banks": "2013-01-01", "Captain Phillips": "2013-01-01", "Cloud Atlas": "2012-01-01", "Extremely Loud & Incredibly Close": "2011-01-01", "Larry Crowne": "2011-06-30", "Toy Story 3": "2010-01-01", "Angels & Demons": "2009-01-01", "The Great Buck Howard": "2008-01-01", "Charlie Wilson's War": "2007-12-21", "The Da Vinci Code": "2006-01-01", "The Polar Express": "2004-01-01", "The Terminal": "2004-01-01", "The Ladykillers": "2004-03-26", "Catch Me If You Can": "2002-01-01", "Road to Perdition": "2002-01-01", "Cast Away": "2000-01-01", "The Green Mile": "1999-01-01", "Toy Story 2": "1999-11-24", "You've Got Mail": "1998-01-01", "Saving Private Ryan": "1998-01-01", "That Thing You Do!": "1996-10-04", "Toy Story": "1995-01-01", "Apollo 13": "1995-01-01", "Forrest Gump": "1994-01-01", "Philadelphia": "1993-12-22", "Sleepless in Seattle": "1993-01-01", "A League of Their Own": "1992-01-01", "The Bonfire of the Vanities": "1990-12-21", "Joe Versus the Volcano": "1990-03-09", "Turner & Hooch": "1989-07-28", "The 'Burbs": "1989-02-17", "Punchline": "1988-10-07", "Big": "1988-06-03", "Dragnet": "1987-06-26", "Nothing in Common": "1986-07-29", "The Money Pit": "1986-01-01", "Volunteers": "1985-08-16", "The Man with One Red Shoe": "1985-07-18", "Bachelor Party": "1984-06-29", "Splash": "1984-03-09", "Mazes and Monsters": "1982-12-28", "Every Time We Say Goodbye": "1986-11-14", "The Phoenician Scheme": "2025-01-01", "Toy Story 5": "2026-01-01", "Bosom Buddies": "1980-01-01"},
     "seccion-meryl-streep": {"The Devil Wears Prada 2": "2026-01-01", "Hoppers": "2026-01-01", "Don't Look Up": "2021-01-01", "Let Them All Talk": "2020-01-01", "The Prom": "2020-12-04", "Little Women": "2019-12-25", "The Laundromat": "2019-01-01", "Mary Poppins Returns": "2018-12-19", "Mamma Mia! Here We Go Again": "2018-01-01", "The Post": "2017-12-22", "Florence Foster Jenkins": "2016-01-01", "Suffragette": "2015-01-01", "Ricki and the Flash": "2015-01-01", "Into the Woods": "2014-12-25", "The Giver": "2014-01-01", "The Homesman": "2014-11-14", "August: Osage County": "2013-01-01", "Hope Springs": "2012-01-01", "The Iron Lady": "2011-01-01", "It's Complicated": "2009-12-25", "Fantastic Mr. Fox": "2009-11-13", "Julie & Julia": "2009-08-07", "Doubt": "2008-12-12", "Mamma Mia!": "2008-01-01", "Dark Matter": "2008-04-24", "Lions for Lambs": "2007-01-01", "Rendition": "2007-09-07", "Evening": "2007-06-09", "The Ant Bully": "2006-01-01", "The Devil Wears Prada": "2006-01-01", "A Prairie Home Companion": "2006-06-09", "Prime": "2005-09-21", "Lemony Snicket's A Series of Unfortunate Events": "2004-01-01", "The Manchurian Candidate": "2004-01-01", "The Hours": "2002-12-27", "Adaptation.": "2002-12-06", "A.I. Artificial Intelligence": "2001-01-01", "Music of the Heart": "1999-10-29", "One True Thing": "1998-09-18", "Dancing at Lughnasa": "1998-09-04", "First Do No Harm": "1997-02-16", "Marvin's Room": "1996-12-18", "Before and After": "1996-02-23", "The Bridges of Madison County": "1995-06-02", "The River Wild": "1994-09-30", "The House of the Spirits": "1993-01-01", "Death Becomes Her": "1992-07-30", "Defending Your Life": "1991-03-22", "Postcards from the Edge": "1990-09-14", "She-Devil": "1989-12-08", "Evil Angels": "1988-01-01", "Ironweed": "1987-12-18", "Heartburn": "1986-07-25", "Out of Africa": "1985-12-20", "Plenty": "1985-09-20", "Falling in Love": "1984-01-01", "Silkwood": "1983-12-14", "Sophie's Choice": "1982-12-08", "Still of the Night": "1982-11-19", "The French Lieutenant's Woman": "1981-01-01", "Kramer vs. Kramer": "1979-01-01", "The Seduction of Joe Tynan": "1979-08-17", "Manhattan": "1979-04-25", "The Deer Hunter": "1978-12-08", "Julia": "1977-10-02", "Holocaust": "1978-01-01", "Angels in America": "2003-01-01", "Big Little Lies": "2017-01-01", "Only Murders in the Building": "2021-01-01"},
     "seccion-denzel-washington": {"Highest 2 Lowest": "2025-01-01", "Gladiator II": "2024-01-01", "The Equalizer 3": "2023-09-01", "The Tragedy of Macbeth": "2021-01-01", "The Little Things": "2021-01-29", "The Equalizer 2": "2018-01-01", "Roman J. Israel, Esq.": "2017-01-01", "Fences": "2016-12-16", "The Magnificent Seven": "2016-01-01", "The Equalizer": "2014-01-01", "2 Guns": "2013-08-02", "Flight": "2012-01-01", "Safe House": "2012-01-01", "Unstoppable": "2010-11-12", "The Book of Eli": "2010-01-01", "The Taking of Pelham 1 2 3": "2009-01-01", "The Great Debaters": "2007-12-27", "American Gangster": "2007-01-01", "Déjà Vu": "2006-01-01", "Inside Man": "2006-01-01", "Man on Fire": "2004-01-01", "Out of Time": "2003-01-01", "Antwone Fisher": "2002-01-01", "John Q": "2002-01-01", "Training Day": "2001-10-05", "Remember the Titans": "2000-01-01", "The Bone Collector": "1999-01-01", "The Hurricane": "1999-12-29", "The Siege": "1998-01-01", "He Got Game": "1998-05-01", "Fallen": "1998-01-01", "The Preacher's Wife": "1996-12-13", "Courage Under Fire": "1996-07-04", "Devil in a Blue Dress": "1995-01-01", "Virtuosity": "1995-01-01", "Crimson Tide": "1995-01-01", "The Pelican Brief": "1993-01-01", "Much Ado About Nothing": "1993-05-07", "Malcolm X": "1992-01-01", "Ricochet": "1991-10-04", "Mississippi Masala": "1991-01-01", "Mo' Better Blues": "1990-08-03", "Heart Condition": "1990-02-02", "Glory": "1989-01-01", "The Mighty Quinn": "1989-02-17", "The George McKenna Story": "1986-11-11", "For Queen & Country": "1988-01-01", "Cry Freedom": "1987-01-01", "Power": "1986-01-31", "A Soldier's Story": "1984-09-14", "Carbon Copy": "1981-09-25", "The Manchurian Candidate": "2004-01-01", "Philadelphia": "1993-12-22", "St. Elsewhere": "1982-01-01"},
+    "seccion-al-pacino": {"The Godfather": "1972-01-01", "The Godfather Part II": "1974-12-20", "The Godfather Part III": "1990-01-01", "Scarface": "1983-01-01", "Dog Day Afternoon": "1975-01-01", "Serpico": "1973-01-01", "Scarecrow": "1973-04-11", "The Panic in Needle Park": "1971-07-13", "Me, Natalie": "1969-07-13", "...And Justice for All": "1979-10-19", "Bobby Deerfield": "1977-09-29", "Cruising": "1980-01-01", "Author! Author!": "1982-06-18", "Revolution": "1985-12-25", "Sea of Love": "1989-09-15", "Dick Tracy": "1990-06-15", "Frankie and Johnny": "1991-10-11", "Glengarry Glen Ross": "1992-01-01", "Scent of a Woman": "1992-01-01", "Carlito's Way": "1993-01-01", "Heat": "1995-01-01", "Two Bits": "1995-10-22", "City Hall": "1996-02-16", "Donnie Brasco": "1997-01-01", "The Devil's Advocate": "1997-01-01", "The Insider": "1999-11-05", "Any Given Sunday": "1999-01-01", "Chinese Coffee": "2000-09-02", "Insomnia": "2002-01-01", "S1m0ne": "2002-08-23", "People I Know": "2002-11-21", "The Recruit": "2003-01-31", "Gigli": "2003-08-01", "The Merchant of Venice": "2004-12-29", "Two for the Money": "2005-10-07", "88 Minutes": "2007-12-24", "Ocean's Thirteen": "2007-06-07", "Righteous Kill": "2008-09-12", "You Don't Know Jack": "2010-04-14", "The Son of No One": "2011-01-30", "Jack and Jill": "2011-11-11", "Stand Up Guys": "2012-01-01", "Phil Spector": "2013-03-24", "Salomé": "2013-08-10", "The Humbling": "2014-01-01", "Danny Collins": "2015-01-01", "Manglehorn": "2015-06-19", "Misconduct": "2016-02-05", "Hangman": "2017-12-22", "The Pirates of Somalia": "2017-12-08", "Paterno": "2018-04-07", "Once Upon a Time in... Hollywood": "2019-01-01", "The Irishman": "2019-01-01", "Hunters": "2020-01-01", "Angels in America": "2003-01-01", "House of Gucci": "2021-11-24", "American Traitor: The Trial of Axis Sally": "2021-05-28", "Knox Goes Away": "2024-03-15", "Modi, Three Days on the Wing of Madness": "2024-01-01", "The Ritual": "2025-01-01", "Dead Man's Wire": "2026-01-01", "In the Hand of Dante": "2026-06-12"},
     'seccion-isabela-merced': {
         'Spirit Untamed': '2021-06-04', 'Sweet Girl': '2021-08-20', 'Maya and the Three': '2021-10-22',
         'Spirit & Friends': '2022-02-12', 'Father of the Bride': '2022-06-16', 'Rosaline': '2022-10-14',
@@ -14800,6 +14875,13 @@ if(btnVolverMerylStreep) {
 const btnVolverDenzelWashington = document.getElementById('btn-volver-denzel-washington');
 if(btnVolverDenzelWashington) {
     btnVolverDenzelWashington.addEventListener('click', () => {
+        cambiarSeccion(document.getElementById('seccion-actores'));
+    });
+}
+
+const btnVolverAlPacino = document.getElementById('btn-volver-al-pacino');
+if(btnVolverAlPacino) {
+    btnVolverAlPacino.addEventListener('click', () => {
         cambiarSeccion(document.getElementById('seccion-actores'));
     });
 }
@@ -19525,6 +19607,18 @@ if (btnVolverFichaHawkeyeSerie) {
     }
 });
 
+["the-godfather-1972", "the-godfather-part-iii-1990", "scarface-1983", "dog-day-afternoon-1975", "serpico-1973", "scarecrow-1973", "the-panic-in-needle-park-1971", "me-natalie-1969", "and-justice-for-all-1979", "bobby-deerfield-1977", "cruising-1980", "author-author-1982", "revolution-1985", "sea-of-love-1989", "dick-tracy-1990", "frankie-and-johnny-1991", "glengarry-glen-ross-1992", "scent-of-a-woman-1992", "carlitos-way-1993", "two-bits-1995", "city-hall-1996", "donnie-brasco-1997", "the-devils-advocate-1997", "the-insider-1999", "any-given-sunday-1999", "chinese-coffee-2000", "s1m0ne-2002", "people-i-know-2002", "the-merchant-of-venice-2004", "two-for-the-money-2005", "88-minutes-2007", "you-dont-know-jack-2010", "the-son-of-no-one-2011", "jack-and-jill-2011", "stand-up-guys-2012", "phil-spector-2013", "salom-2013", "danny-collins-2015", "manglehorn-2015", "misconduct-2016", "hangman-2017", "the-pirates-of-somalia-2017", "paterno-2018", "hunters-2020-serie", "house-of-gucci-2021", "american-traitor-the-trial-of-axis-sally-2021", "knox-goes-away-2024", "modi-three-days-on-the-wing-of-madness-2024", "the-ritual-2025", "dead-mans-wire-2026"].forEach(id => {
+    const btn = document.getElementById('btn-volver-ficha-' + id);
+    if (btn) {
+        btn.addEventListener('click', () => {
+            const seccionFicha = document.getElementById('seccion-ficha-' + id);
+            const idOrigen = seccionFicha ? seccionFicha.dataset.origen : '';
+            const seccionOrigen = idOrigen ? document.getElementById(idOrigen) : null;
+            cambiarSeccion(seccionOrigen || document.getElementById('seccion-al-pacino'));
+        });
+    }
+});
+
 ["parks-and-recreation-serie", "moneyball-2011", "passengers-2016"].forEach(id => {
     const btn = document.getElementById('btn-volver-ficha-' + id);
     if (btn) {
@@ -19923,6 +20017,56 @@ const btnVolverFichaLegoJurassicWorld = document.getElementById('btn-volver-fich
 // nueva, mientras el juego ya esté agregado a alguna colección.
 // ==========================================
 const FICHAS_TECNICAS_TITULOS = {
+    "the-godfather-1972": "The Godfather",
+    "the-godfather-part-iii-1990": "The Godfather Part III",
+    "scarface-1983": "Scarface",
+    "dog-day-afternoon-1975": "Dog Day Afternoon",
+    "serpico-1973": "Serpico",
+    "scarecrow-1973": "Scarecrow",
+    "the-panic-in-needle-park-1971": "The Panic in Needle Park",
+    "me-natalie-1969": "Me, Natalie",
+    "and-justice-for-all-1979": "...And Justice for All",
+    "bobby-deerfield-1977": "Bobby Deerfield",
+    "cruising-1980": "Cruising",
+    "author-author-1982": "Author! Author!",
+    "revolution-1985": "Revolution",
+    "sea-of-love-1989": "Sea of Love",
+    "dick-tracy-1990": "Dick Tracy",
+    "frankie-and-johnny-1991": "Frankie and Johnny",
+    "glengarry-glen-ross-1992": "Glengarry Glen Ross",
+    "scent-of-a-woman-1992": "Scent of a Woman",
+    "carlitos-way-1993": "Carlito's Way",
+    "two-bits-1995": "Two Bits",
+    "city-hall-1996": "City Hall",
+    "donnie-brasco-1997": "Donnie Brasco",
+    "the-devils-advocate-1997": "The Devil's Advocate",
+    "the-insider-1999": "The Insider",
+    "any-given-sunday-1999": "Any Given Sunday",
+    "chinese-coffee-2000": "Chinese Coffee",
+    "s1m0ne-2002": "S1m0ne",
+    "people-i-know-2002": "People I Know",
+    "the-merchant-of-venice-2004": "The Merchant of Venice",
+    "two-for-the-money-2005": "Two for the Money",
+    "88-minutes-2007": "88 Minutes",
+    "you-dont-know-jack-2010": "You Don't Know Jack",
+    "the-son-of-no-one-2011": "The Son of No One",
+    "jack-and-jill-2011": "Jack and Jill",
+    "stand-up-guys-2012": "Stand Up Guys",
+    "phil-spector-2013": "Phil Spector",
+    "salom-2013": "Salomé",
+    "danny-collins-2015": "Danny Collins",
+    "manglehorn-2015": "Manglehorn",
+    "misconduct-2016": "Misconduct",
+    "hangman-2017": "Hangman",
+    "the-pirates-of-somalia-2017": "The Pirates of Somalia",
+    "paterno-2018": "Paterno",
+    "hunters-2020-serie": "Hunters",
+    "house-of-gucci-2021": "House of Gucci",
+    "american-traitor-the-trial-of-axis-sally-2021": "American Traitor: The Trial of Axis Sally",
+    "knox-goes-away-2024": "Knox Goes Away",
+    "modi-three-days-on-the-wing-of-madness-2024": "Modi, Three Days on the Wing of Madness",
+    "the-ritual-2025": "The Ritual",
+    "dead-mans-wire-2026": "Dead Man's Wire",
     "highest-2-lowest-2025": "Highest 2 Lowest",
     "gladiator-ii-2024": "Gladiator II",
     "the-equalizer-3-2023": "The Equalizer 3",
@@ -21884,6 +22028,460 @@ function inyectarReparto(seccionFichaId, elenco, director) {
 }
 
 const REPARTO_PELICULAS = {
+    "the-godfather-1972": {
+        director: "Francis Ford Coppola",
+        elenco: [
+            { actor: "Marlon Brando", personaje: "Don Vito Corleone" },
+            { actor: "Al Pacino", personaje: "Michael Corleone" },
+            { actor: "James Caan", personaje: "Sonny Corleone" },
+            { actor: "Robert Duvall", personaje: "Tom Hagen" },
+            { actor: "Diane Keaton", personaje: "Kay Adams" }
+        ]
+    },
+    "the-godfather-part-iii-1990": {
+        director: "Francis Ford Coppola",
+        elenco: [
+            { actor: "Al Pacino", personaje: "Michael Corleone" },
+            { actor: "Diane Keaton", personaje: "Kay Adams" },
+            { actor: "Talia Shire", personaje: "Connie Corleone Rizzi" },
+            { actor: "Andy Garcia", personaje: "Vincent Mancini" },
+            { actor: "Eli Wallach", personaje: "Don Altobello" }
+        ]
+    },
+    "scarface-1983": {
+        director: "Brian De Palma",
+        elenco: [
+            { actor: "Al Pacino", personaje: "Tony Montana" },
+            { actor: "Steven Bauer", personaje: "Manny Ray" },
+            { actor: "Michelle Pfeiffer", personaje: "Elvira" },
+            { actor: "Mary Elizabeth Mastrantonio", personaje: "Gina" },
+            { actor: "Robert Loggia", personaje: "Frank Lopez" }
+        ]
+    },
+    "dog-day-afternoon-1975": {
+        director: "Sidney Lumet",
+        elenco: [
+            { actor: "Al Pacino", personaje: "Sonny" },
+            { actor: "John Cazale", personaje: "Sal" },
+            { actor: "Charles Durning", personaje: "Moretti" },
+            { actor: "Chris Sarandon", personaje: "Leon" }
+        ]
+    },
+    "serpico-1973": {
+        director: "Sidney Lumet",
+        elenco: [
+            { actor: "Al Pacino", personaje: "Oficial Frank Serpico" },
+            { actor: "John Randolph", personaje: "Sidney Green" },
+            { actor: "Jack Kehoe", personaje: "Tom Keough" },
+            { actor: "Biff McGuire", personaje: "Capitán McClain" }
+        ]
+    },
+    "scarecrow-1973": {
+        director: "Jerry Schatzberg",
+        elenco: [
+            { actor: "Gene Hackman", personaje: "Max Millan" },
+            { actor: "Al Pacino", personaje: "Francis Lionel 'Lion' Delbuchi" },
+            { actor: "Dorothy Tristan", personaje: "Coley" },
+            { actor: "Ann Wedgeworth", personaje: "Frenchy" }
+        ]
+    },
+    "the-panic-in-needle-park-1971": {
+        director: "Jerry Schatzberg",
+        elenco: [
+            { actor: "Al Pacino", personaje: "Bobby" },
+            { actor: "Kitty Winn", personaje: "Helen" },
+            { actor: "Alan Vint", personaje: "Hotch" },
+            { actor: "Richard Bright", personaje: "Hank" }
+        ]
+    },
+    "me-natalie-1969": {
+        director: "Fred Coe",
+        elenco: [
+            { actor: "Patty Duke", personaje: "Natalie Miller" },
+            { actor: "James Farentino", personaje: "David Harris" },
+            { actor: "Martin Balsam", personaje: "Tío Harold" },
+            { actor: "Al Pacino", personaje: "Tony" }
+        ]
+    },
+    "and-justice-for-all-1979": {
+        director: "Norman Jewison",
+        elenco: [
+            { actor: "Al Pacino", personaje: "Arthur Kirkland" },
+            { actor: "Jack Warden", personaje: "Juez Francis Rayford" },
+            { actor: "John Forsythe", personaje: "Juez Henry T. Fleming" },
+            { actor: "Christine Lahti", personaje: "Gail Packer" }
+        ]
+    },
+    "bobby-deerfield-1977": {
+        director: "Sydney Pollack",
+        elenco: [
+            { actor: "Al Pacino", personaje: "Bobby" },
+            { actor: "Marthe Keller", personaje: "Lillian" },
+            { actor: "Anny Duperey", personaje: "Lydia" },
+            { actor: "Romolo Valli", personaje: "Tío Luigi" }
+        ]
+    },
+    "cruising-1980": {
+        director: "William Friedkin",
+        elenco: [
+            { actor: "Al Pacino", personaje: "Steve Burns" },
+            { actor: "Paul Sorvino", personaje: "Capitán Edelson" },
+            { actor: "Karen Allen", personaje: "Nancy Gates" },
+            { actor: "Richard Cox", personaje: "Stuart Richards" }
+        ]
+    },
+    "author-author-1982": {
+        director: "Arthur Hiller",
+        elenco: [
+            { actor: "Al Pacino", personaje: "Ivan Travalian" },
+            { actor: "Dyan Cannon", personaje: "Alice Detroit" },
+            { actor: "Tuesday Weld", personaje: "Gloria Travalian" },
+            { actor: "Bob Dishy", personaje: "Morris Finestein" }
+        ]
+    },
+    "revolution-1985": {
+        director: "Hugh Hudson",
+        elenco: [
+            { actor: "Al Pacino", personaje: "Tom Dobb" },
+            { actor: "Donald Sutherland", personaje: "Sgto. Mayor Peasy" },
+            { actor: "Nastassja Kinski", personaje: "Daisy McConnahay" },
+            { actor: "Joan Plowright", personaje: "Sra. McConnahay" }
+        ]
+    },
+    "sea-of-love-1989": {
+        director: "Harold Becker",
+        elenco: [
+            { actor: "Al Pacino", personaje: "Frank Keller" },
+            { actor: "Ellen Barkin", personaje: "Helen Cruger" },
+            { actor: "John Goodman", personaje: "Sherman" },
+            { actor: "Michael Rooker", personaje: "Terry" }
+        ]
+    },
+    "dick-tracy-1990": {
+        director: "Warren Beatty",
+        elenco: [
+            { actor: "Warren Beatty", personaje: "Dick Tracy" },
+            { actor: "Al Pacino", personaje: "Big Boy Caprice" },
+            { actor: "Madonna", personaje: "Breathless Mahoney" },
+            { actor: "Dustin Hoffman", personaje: "Mumbles" },
+            { actor: "James Caan", personaje: "Spaldoni" }
+        ]
+    },
+    "frankie-and-johnny-1991": {
+        director: "Garry Marshall",
+        elenco: [
+            { actor: "Al Pacino", personaje: "Johnny" },
+            { actor: "Michelle Pfeiffer", personaje: "Frankie" },
+            { actor: "Héctor Elizondo", personaje: "Nick" },
+            { actor: "Nathan Lane", personaje: "Tim" }
+        ]
+    },
+    "glengarry-glen-ross-1992": {
+        director: "James Foley",
+        elenco: [
+            { actor: "Al Pacino", personaje: "Ricky Roma" },
+            { actor: "Jack Lemmon", personaje: "Shelley Levene" },
+            { actor: "Alec Baldwin", personaje: "Blake" },
+            { actor: "Alan Arkin", personaje: "George Aaronow" },
+            { actor: "Ed Harris", personaje: "Dave Moss" }
+        ]
+    },
+    "scent-of-a-woman-1992": {
+        director: "Martin Brest",
+        elenco: [
+            { actor: "Al Pacino", personaje: "Tte. Coronel Frank Slade" },
+            { actor: "Chris O'Donnell", personaje: "Charlie Simms" },
+            { actor: "James Rebhorn", personaje: "Sr. Trask" },
+            { actor: "Gabrielle Anwar", personaje: "Donna" }
+        ]
+    },
+    "carlitos-way-1993": {
+        director: "Brian De Palma",
+        elenco: [
+            { actor: "Al Pacino", personaje: "Carlito Brigante" },
+            { actor: "Sean Penn", personaje: "David Kleinfeld" },
+            { actor: "Penelope Ann Miller", personaje: "Gail" },
+            { actor: "John Leguizamo", personaje: "Benny Blanco" }
+        ]
+    },
+    "two-bits-1995": {
+        director: "James Foley",
+        elenco: [
+            { actor: "Jerry Barone", personaje: "Gennaro Spirito" },
+            { actor: "Al Pacino", personaje: "Gitano Sabatoni" },
+            { actor: "Mary Elizabeth Mastrantonio", personaje: "Luisa Spirito" },
+            { actor: "Joe Grifasi", personaje: "Tío Joe" }
+        ]
+    },
+    "city-hall-1996": {
+        director: "Harold Becker",
+        elenco: [
+            { actor: "Al Pacino", personaje: "Alcalde John Pappas" },
+            { actor: "John Cusack", personaje: "Kevin Calhoun" },
+            { actor: "Bridget Fonda", personaje: "Marybeth Cogan" },
+            { actor: "Danny Aiello", personaje: "Frank Anselmo" }
+        ]
+    },
+    "donnie-brasco-1997": {
+        director: "Mike Newell",
+        elenco: [
+            { actor: "Johnny Depp", personaje: "Donnie Brasco / Joseph D. 'Joe' Pistone" },
+            { actor: "Al Pacino", personaje: "Benjamin 'Lefty' Ruggiero" },
+            { actor: "Michael Madsen", personaje: "Dominick 'Sonny Black' Napolitano" },
+            { actor: "Bruno Kirby", personaje: "Nicholas 'Nicky' Santora" }
+        ]
+    },
+    "the-devils-advocate-1997": {
+        director: "Taylor Hackford",
+        elenco: [
+            { actor: "Keanu Reeves", personaje: "Kevin Lomax" },
+            { actor: "Al Pacino", personaje: "John Milton" },
+            { actor: "Charlize Theron", personaje: "Mary Ann Lomax" },
+            { actor: "Jeffrey Jones", personaje: "Eddie Barzoon" }
+        ]
+    },
+    "the-insider-1999": {
+        director: "Michael Mann",
+        elenco: [
+            { actor: "Al Pacino", personaje: "Lowell Bergman" },
+            { actor: "Russell Crowe", personaje: "Jeffrey Wigand" },
+            { actor: "Christopher Plummer", personaje: "Mike Wallace" },
+            { actor: "Diane Venora", personaje: "Liane Wigand" }
+        ]
+    },
+    "any-given-sunday-1999": {
+        director: "Oliver Stone",
+        elenco: [
+            { actor: "Al Pacino", personaje: "Tony D'Amato" },
+            { actor: "Cameron Diaz", personaje: "Christina Pagniacci" },
+            { actor: "Dennis Quaid", personaje: "Jack 'Cap' Rooney" },
+            { actor: "Jamie Foxx", personaje: "Willie Beamen" }
+        ]
+    },
+    "chinese-coffee-2000": {
+        director: "Al Pacino",
+        elenco: [
+            { actor: "Al Pacino", personaje: "Harry Levine" },
+            { actor: "Jerry Orbach", personaje: "Jake Manheim" },
+            { actor: "Susan Floyd", personaje: "Joanna" },
+            { actor: "Ellen McElduff", personaje: "Mavis" }
+        ]
+    },
+    "s1m0ne-2002": {
+        director: "Andrew Niccol",
+        elenco: [
+            { actor: "Al Pacino", personaje: "Viktor Taransky" },
+            { actor: "Rachel Roberts", personaje: "S1m0ne" },
+            { actor: "Catherine Keener", personaje: "Elaine Christian" },
+            { actor: "Evan Rachel Wood", personaje: "Lainey Christian Taransky" }
+        ]
+    },
+    "people-i-know-2002": {
+        director: "Daniel Algrant",
+        elenco: [
+            { actor: "Al Pacino", personaje: "Eli Wurman" },
+            { actor: "Kim Basinger", personaje: "Victoria Gray" },
+            { actor: "Ryan O'Neal", personaje: "Cary Launer" },
+            { actor: "Téa Leoni", personaje: "Jilli Hopper" }
+        ]
+    },
+    "the-merchant-of-venice-2004": {
+        director: "Michael Radford",
+        elenco: [
+            { actor: "Al Pacino", personaje: "Shylock" },
+            { actor: "Jeremy Irons", personaje: "Antonio" },
+            { actor: "Joseph Fiennes", personaje: "Bassanio" },
+            { actor: "Lynn Collins", personaje: "Portia" }
+        ]
+    },
+    "two-for-the-money-2005": {
+        director: "D.J. Caruso",
+        elenco: [
+            { actor: "Al Pacino", personaje: "Walter Abrams" },
+            { actor: "Matthew McConaughey", personaje: "Brandon Lang" },
+            { actor: "Rene Russo", personaje: "Toni Morrow" },
+            { actor: "Armand Assante", personaje: "Novian" }
+        ]
+    },
+    "88-minutes-2007": {
+        director: "Jon Avnet",
+        elenco: [
+            { actor: "Al Pacino", personaje: "Dr. Jack Gramm" },
+            { actor: "Alicia Witt", personaje: "Kim Cummings" },
+            { actor: "Leelee Sobieski", personaje: "Lauren Douglas" },
+            { actor: "Amy Brenneman", personaje: "Shelly Barnes" }
+        ]
+    },
+    "you-dont-know-jack-2010": {
+        director: "Barry Levinson",
+        elenco: [
+            { actor: "Al Pacino", personaje: "Dr. Jack Kevorkian" },
+            { actor: "Danny Huston", personaje: "Geoffrey Fieger" },
+            { actor: "Susan Sarandon", personaje: "Janet Good" },
+            { actor: "John Goodman", personaje: "Neal Nicol" }
+        ]
+    },
+    "the-son-of-no-one-2011": {
+        director: "Dito Montiel",
+        elenco: [
+            { actor: "Channing Tatum", personaje: "Jonathan 'Milk' White" },
+            { actor: "Al Pacino", personaje: "Detective Charles Stanford" },
+            { actor: "Juliette Binoche", personaje: "Lauren Bridges" },
+            { actor: "Katie Holmes", personaje: "Kerry White" }
+        ]
+    },
+    "jack-and-jill-2011": {
+        director: "Dennis Dugan",
+        elenco: [
+            { actor: "Adam Sandler", personaje: "Jack / Jill" },
+            { actor: "Al Pacino", personaje: "Él mismo" },
+            { actor: "Katie Holmes", personaje: "Erin" },
+            { actor: "Eugenio Derbez", personaje: "Felipe / Abuela de Felipe" }
+        ]
+    },
+    "stand-up-guys-2012": {
+        director: "Fisher Stevens",
+        elenco: [
+            { actor: "Al Pacino", personaje: "Valentine \"Val\"" },
+            { actor: "Christopher Walken", personaje: "Doc" },
+            { actor: "Alan Arkin", personaje: "Richard Hirsch" },
+            { actor: "Julianna Margulies", personaje: "Nina Hirsch" }
+        ]
+    },
+    "phil-spector-2013": {
+        director: "David Mamet",
+        elenco: [
+            { actor: "Helen Mirren", personaje: "Linda Kenney Baden" },
+            { actor: "Al Pacino", personaje: "Phil Spector" },
+            { actor: "Jeffrey Tambor", personaje: "Bruce Cutler" },
+            { actor: "Chiwetel Ejiofor", personaje: "Fiscal simulado" }
+        ]
+    },
+    "salom-2013": {
+        director: "Al Pacino",
+        elenco: [
+            { actor: "Jessica Chastain", personaje: "Salomé" },
+            { actor: "Kevin Anderson", personaje: "Juan el Bautista" },
+            { actor: "Al Pacino", personaje: "Rey Herodes" },
+            { actor: "Roxanne Hart", personaje: "Herodías" }
+        ]
+    },
+    "danny-collins-2015": {
+        director: "Dan Fogelman",
+        elenco: [
+            { actor: "Al Pacino", personaje: "Danny Collins" },
+            { actor: "Annette Bening", personaje: "Mary Sinclair" },
+            { actor: "Christopher Plummer", personaje: "Frank Grubman" },
+            { actor: "Jennifer Garner", personaje: "Samantha Leigh Donnelly" }
+        ]
+    },
+    "manglehorn-2015": {
+        director: "David Gordon Green",
+        elenco: [
+            { actor: "Al Pacino", personaje: "A.J. Manglehorn" },
+            { actor: "Holly Hunter", personaje: "Dawn" },
+            { actor: "Harmony Korine", personaje: "Gary" },
+            { actor: "Chris Messina", personaje: "Jacob" }
+        ]
+    },
+    "misconduct-2016": {
+        director: "Shintaro Shimosawa",
+        elenco: [
+            { actor: "Josh Duhamel", personaje: "Ben Cahill" },
+            { actor: "Anthony Hopkins", personaje: "Arthur Denning" },
+            { actor: "Al Pacino", personaje: "Charles Abrams" },
+            { actor: "Glen Powell", personaje: "Doug Fields" }
+        ]
+    },
+    "hangman-2017": {
+        director: "Johnny Martin",
+        elenco: [
+            { actor: "Al Pacino", personaje: "Detective Archer" },
+            { actor: "Karl Urban", personaje: "Detective Ruiney" },
+            { actor: "Brittany Snow", personaje: "Christi Davies" },
+            { actor: "Sarah Shahi", personaje: "Capitana Lisa Watson" }
+        ]
+    },
+    "the-pirates-of-somalia-2017": {
+        director: "Bryan Buckley",
+        elenco: [
+            { actor: "Evan Peters", personaje: "Jay Bahadur" },
+            { actor: "Barkhad Abdi", personaje: "Abdi" },
+            { actor: "Melanie Griffith", personaje: "Maria Bahadur" },
+            { actor: "Al Pacino", personaje: "Seymour Tolbin" }
+        ]
+    },
+    "paterno-2018": {
+        director: "Barry Levinson",
+        elenco: [
+            { actor: "Al Pacino", personaje: "Joe Paterno" },
+            { actor: "Kathy Baker", personaje: "Sue Paterno" },
+            { actor: "Michael Mastro", personaje: "Guido D'Elia" }
+        ]
+    },
+    "house-of-gucci-2021": {
+        director: "Ridley Scott",
+        elenco: [
+            { actor: "Lady Gaga", personaje: "Patrizia Reggiani" },
+            { actor: "Adam Driver", personaje: "Maurizio Gucci" },
+            { actor: "Al Pacino", personaje: "Aldo Gucci" },
+            { actor: "Jeremy Irons", personaje: "Rodolfo Gucci" },
+            { actor: "Jared Leto", personaje: "Paolo Gucci" }
+        ]
+    },
+    "american-traitor-the-trial-of-axis-sally-2021": {
+        director: "Michael Polish",
+        elenco: [
+            { actor: "Meadow Williams", personaje: "Mildred Gillars" },
+            { actor: "Al Pacino", personaje: "James Laughlin" },
+            { actor: "Thomas Kretschmann", personaje: "Joseph Goebbels" },
+            { actor: "Mitch Pileggi", personaje: "John Kelly" }
+        ]
+    },
+    "knox-goes-away-2024": {
+        director: "Michael Keaton",
+        elenco: [
+            { actor: "Michael Keaton", personaje: "John Knox" },
+            { actor: "Al Pacino", personaje: "Xavier Crane" },
+            { actor: "Marcia Gay Harden", personaje: "Ruby Knox" },
+            { actor: "James Marsden", personaje: "Miles Knox" }
+        ]
+    },
+    "modi-three-days-on-the-wing-of-madness-2024": {
+        director: "Johnny Depp",
+        elenco: [
+            { actor: "Riccardo Scamarcio", personaje: "Amedeo Modigliani" },
+            { actor: "Antonia Desplat", personaje: "Beatrice Hastings" },
+            { actor: "Al Pacino", personaje: "Maurice Gangnat" },
+            { actor: "Stephen Graham", personaje: "Léopold Zborowski" }
+        ]
+    },
+    "the-ritual-2025": {
+        director: "David Midell",
+        elenco: [
+            { actor: "Dan Stevens", personaje: "Padre Joseph Steiger" },
+            { actor: "Abigail Cowen", personaje: "Emma Schmidt" },
+            { actor: "Al Pacino", personaje: "Padre Theophilus Riesinger" },
+            { actor: "Patricia Heaton", personaje: "Madre Superiora" }
+        ]
+    },
+    "dead-mans-wire-2026": {
+        director: "Gus Van Sant",
+        elenco: [
+            { actor: "Bill Skarsgård", personaje: "Tony Kiritsis" },
+            { actor: "Dacre Montgomery", personaje: "Richard Hall" },
+            { actor: "Al Pacino", personaje: "M.L. Hall" },
+            { actor: "Colman Domingo", personaje: "Fred Temple" }
+        ]
+    },
+    "hunters-2020-serie": {
+        elenco: [
+            { actor: "Logan Lerman", personaje: "Jonah Heidelbaum" },
+            { actor: "Al Pacino", personaje: "Meyer Offerman / Wilhelm Zuchs" },
+            { actor: "Lena Olin", personaje: "Eva Braun-Hitler / La Coronel" },
+            { actor: "Jerrika Hinton", personaje: "Millie Morris" }
+        ]
+    },
     "highest-2-lowest-2025": {
         director: "Spike Lee",
         elenco: [
@@ -43725,6 +44323,16 @@ botonesFiltroDenzelWashington.forEach(boton => {
     });
 });
 inicializarFiltroTipoActor('seccion-denzel-washington', 'btn-filtro-denzelwashington');
+
+const botonesFiltroAlPacino = document.querySelectorAll('.btn-filtro-alpacino');
+botonesFiltroAlPacino.forEach(boton => {
+    boton.addEventListener('click', function() {
+        botonesFiltroAlPacino.forEach(b => b.classList.remove('activo'));
+        this.classList.add('activo');
+        aplicarFiltroTipoYDecadaActor('seccion-al-pacino', 'btn-filtro-alpacino');
+    });
+});
+inicializarFiltroTipoActor('seccion-al-pacino', 'btn-filtro-alpacino');
 
 const botonesFiltroZendaya = document.querySelectorAll('.btn-filtro-zendaya');
 botonesFiltroZendaya.forEach(boton => {

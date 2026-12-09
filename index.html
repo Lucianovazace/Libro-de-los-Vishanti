@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Libro de los Vishanti</title>
 <script>if(new Date().getMonth()===10)document.documentElement.classList.add('musicales-activo');</script>
-<link rel="stylesheet" href="style.css?v=20261209dw">
+<link rel="stylesheet" href="style.css?v=20261209pa">
 <script src="https://www.gstatic.com/firebasejs/10.7.1/firebase-app-compat.js"></script>
 <script src="https://www.gstatic.com/firebasejs/10.7.1/firebase-auth-compat.js"></script>
 <script src="https://www.gstatic.com/firebasejs/10.7.1/firebase-firestore-compat.js"></script>
@@ -779,6 +779,27 @@
             <button class="btn-filtro-denzelwashington" data-tipo="2000">Década de 2000</button>
             <button class="btn-filtro-denzelwashington" data-tipo="1990">Década de 1990</button>
             <button class="btn-filtro-denzelwashington" data-tipo="1980">Década de 1980</button>
+        </div>
+        <div class="grilla-biblioteca"></div>
+    </section>
+
+    <!-- COLECCIÓN: AL PACINO (contenedor con filtros por década) -->
+    <section id="seccion-al-pacino" class="oculto">
+        <button class="btn-volver" id="btn-volver-al-pacino">← Volver a Actores</button>
+        <h2>Al Pacino</h2>
+        <div class="filtros-seccion">
+            <button class="btn-filtro-tipo-actor activo" data-tipo-medio="todo">Todo</button>
+            <button class="btn-filtro-tipo-actor" data-tipo-medio="pelis">Películas</button>
+            <button class="btn-filtro-tipo-actor" data-tipo-medio="series">Series</button>
+        </div>
+        <div class="filtros-seccion">
+            <button class="btn-filtro-alpacino activo" data-tipo="2020">Década de 2020</button>
+            <button class="btn-filtro-alpacino" data-tipo="2010">Década de 2010</button>
+            <button class="btn-filtro-alpacino" data-tipo="2000">Década de 2000</button>
+            <button class="btn-filtro-alpacino" data-tipo="1990">Década de 1990</button>
+            <button class="btn-filtro-alpacino" data-tipo="1980">Década de 1980</button>
+            <button class="btn-filtro-alpacino" data-tipo="1970">Década de 1970</button>
+            <button class="btn-filtro-alpacino" data-tipo="1960">Década de 1960</button>
         </div>
         <div class="grilla-biblioteca"></div>
     </section>
@@ -34218,6 +34239,756 @@
         <h3 class="subtitulo-ficha-tecnica">Fecha de Lanzamiento</h3>
         <p class="ficha-tecnica-sinopsis">1982</p>
     </section>
+    <section id="seccion-ficha-the-godfather-1972" class="oculto">
+        <button class="btn-volver" id="btn-volver-ficha-the-godfather-1972">← Volver</button>
+
+        <div class="ficha-tecnica-encabezado">
+            <img loading="lazy" src="https://image.tmdb.org/t/p/w500/3bhkrj58Vtu7enYsRolD1fZdja1" alt="The Godfather" class="ficha-tecnica-poster">
+        </div>
+
+        <h3 class="subtitulo-ficha-tecnica subtitulo-ficha-tecnica-centrado">Sinopsis</h3>
+        <p class="ficha-tecnica-sinopsis">La poderosa familia Corleone domina el crimen organizado de Nueva York. Cuando su patriarca es atacado, el hijo menor, ajeno al negocio familiar, se ve arrastrado a una guerra entre clanes.</p>
+
+        <p class="ficha-tecnica-nota">Falta tu puntuación personal — mandámela cuando quieras.</p>
+
+        <h3 class="subtitulo-ficha-tecnica">Fecha de Lanzamiento</h3>
+        <p class="ficha-tecnica-sinopsis">1972</p>
+    </section>
+    <section id="seccion-ficha-the-godfather-part-iii-1990" class="oculto">
+        <button class="btn-volver" id="btn-volver-ficha-the-godfather-part-iii-1990">← Volver</button>
+
+        <div class="ficha-tecnica-encabezado">
+            <img loading="lazy" src="https://image.tmdb.org/t/p/w500/lm3pQ2QoQ16pextRsmnUbG2onES" alt="The Godfather Part III" class="ficha-tecnica-poster">
+        </div>
+
+        <h3 class="subtitulo-ficha-tecnica subtitulo-ficha-tecnica-centrado">Sinopsis</h3>
+        <p class="ficha-tecnica-sinopsis">Ya mayor, Michael Corleone busca legitimar los negocios de su familia y redimirse. El mundo del Vaticano, las finanzas y viejos enemigos complican sus planes.</p>
+
+        <p class="ficha-tecnica-nota">Falta tu puntuación personal — mandámela cuando quieras.</p>
+
+        <h3 class="subtitulo-ficha-tecnica">Fecha de Lanzamiento</h3>
+        <p class="ficha-tecnica-sinopsis">1990</p>
+    </section>
+    <section id="seccion-ficha-scarface-1983" class="oculto">
+        <button class="btn-volver" id="btn-volver-ficha-scarface-1983">← Volver</button>
+
+        <div class="ficha-tecnica-encabezado">
+            <img loading="lazy" src="https://image.tmdb.org/t/p/w500/iQ5ztdjvteGeboxtmRdXEChJOHh" alt="Scarface" class="ficha-tecnica-poster">
+        </div>
+
+        <h3 class="subtitulo-ficha-tecnica subtitulo-ficha-tecnica-centrado">Sinopsis</h3>
+        <p class="ficha-tecnica-sinopsis">Un inmigrante cubano llega a Miami con ambición y pocos escrúpulos. Su ascenso en el tráfico de drogas lo lleva hacia el poder, el lujo y el exceso.</p>
+
+        <p class="ficha-tecnica-nota">Falta tu puntuación personal — mandámela cuando quieras.</p>
+
+        <h3 class="subtitulo-ficha-tecnica">Fecha de Lanzamiento</h3>
+        <p class="ficha-tecnica-sinopsis">1983</p>
+    </section>
+    <section id="seccion-ficha-dog-day-afternoon-1975" class="oculto">
+        <button class="btn-volver" id="btn-volver-ficha-dog-day-afternoon-1975">← Volver</button>
+
+        <div class="ficha-tecnica-encabezado">
+            <img loading="lazy" src="https://image.tmdb.org/t/p/w500/mavrhr0ig2aCRR8d48yaxtD5aMQ" alt="Dog Day Afternoon" class="ficha-tecnica-poster">
+        </div>
+
+        <h3 class="subtitulo-ficha-tecnica subtitulo-ficha-tecnica-centrado">Sinopsis</h3>
+        <p class="ficha-tecnica-sinopsis">Un hombre intenta robar un banco en Brooklyn un día de verano y el asalto se complica. La policía, la prensa y la multitud convierten el hecho en un espectáculo. Inspirada en hechos reales.</p>
+
+        <p class="ficha-tecnica-nota">Falta tu puntuación personal — mandámela cuando quieras.</p>
+
+        <h3 class="subtitulo-ficha-tecnica">Fecha de Lanzamiento</h3>
+        <p class="ficha-tecnica-sinopsis">1975</p>
+    </section>
+    <section id="seccion-ficha-serpico-1973" class="oculto">
+        <button class="btn-volver" id="btn-volver-ficha-serpico-1973">← Volver</button>
+
+        <div class="ficha-tecnica-encabezado">
+            <img loading="lazy" src="https://image.tmdb.org/t/p/w500/pRagfd10PPWryFRSzLPIivfAXHJ" alt="Serpico" class="ficha-tecnica-poster">
+        </div>
+
+        <h3 class="subtitulo-ficha-tecnica subtitulo-ficha-tecnica-centrado">Sinopsis</h3>
+        <p class="ficha-tecnica-sinopsis">Un joven policía de Nueva York se niega a participar en la corrupción generalizada de su departamento. Su honestidad lo aísla y lo pone en peligro. Basada en hechos reales.</p>
+
+        <p class="ficha-tecnica-nota">Falta tu puntuación personal — mandámela cuando quieras.</p>
+
+        <h3 class="subtitulo-ficha-tecnica">Fecha de Lanzamiento</h3>
+        <p class="ficha-tecnica-sinopsis">1973</p>
+    </section>
+    <section id="seccion-ficha-scarecrow-1973" class="oculto">
+        <button class="btn-volver" id="btn-volver-ficha-scarecrow-1973">← Volver</button>
+
+        <div class="ficha-tecnica-encabezado">
+            <img loading="lazy" src="https://image.tmdb.org/t/p/w500/3sN7koMAYbqQgnd7OJY87v3fqCz" alt="Scarecrow" class="ficha-tecnica-poster">
+        </div>
+
+        <h3 class="subtitulo-ficha-tecnica subtitulo-ficha-tecnica-centrado">Sinopsis</h3>
+        <p class="ficha-tecnica-sinopsis">Dos vagabundos que se cruzan en una ruta de Estados Unidos deciden asociarse para abrir un negocio. Un viaje por carreteras con tensiones, amistad y esperanzas.</p>
+
+        <p class="ficha-tecnica-nota">Falta tu puntuación personal — mandámela cuando quieras.</p>
+
+        <h3 class="subtitulo-ficha-tecnica">Fecha de Lanzamiento</h3>
+        <p class="ficha-tecnica-sinopsis">11 de abril de 1973 (EE.UU.)</p>
+    </section>
+    <section id="seccion-ficha-the-panic-in-needle-park-1971" class="oculto">
+        <button class="btn-volver" id="btn-volver-ficha-the-panic-in-needle-park-1971">← Volver</button>
+
+        <div class="ficha-tecnica-encabezado">
+            <img loading="lazy" src="https://image.tmdb.org/t/p/w500/rhJ8Dnl6Z9KR9R2zskBKIfrFeFs" alt="The Panic in Needle Park" class="ficha-tecnica-poster">
+        </div>
+
+        <h3 class="subtitulo-ficha-tecnica subtitulo-ficha-tecnica-centrado">Sinopsis</h3>
+        <p class="ficha-tecnica-sinopsis">Una pareja joven de Nueva York se ve atrapada en el mundo de la adicción a la heroína en un barrio céntrico. Un retrato crudo de la vida en los márgenes.</p>
+
+        <p class="ficha-tecnica-nota">Falta tu puntuación personal — mandámela cuando quieras.</p>
+
+        <h3 class="subtitulo-ficha-tecnica">Fecha de Lanzamiento</h3>
+        <p class="ficha-tecnica-sinopsis">13 de julio de 1971 (EE.UU.)</p>
+    </section>
+    <section id="seccion-ficha-me-natalie-1969" class="oculto">
+        <button class="btn-volver" id="btn-volver-ficha-me-natalie-1969">← Volver</button>
+
+        <div class="ficha-tecnica-encabezado">
+            <img loading="lazy" src="https://image.tmdb.org/t/p/w500/6KAYtHlO618SmRqw10Q9QZSD8uf" alt="Me, Natalie" class="ficha-tecnica-poster">
+        </div>
+
+        <h3 class="subtitulo-ficha-tecnica subtitulo-ficha-tecnica-centrado">Sinopsis</h3>
+        <p class="ficha-tecnica-sinopsis">Una joven de Nueva York busca su lugar mientras se enfrenta a su familia y a su propia imagen. Drama intimista sobre la identidad y el amor.</p>
+
+        <p class="ficha-tecnica-nota">Falta tu puntuación personal — mandámela cuando quieras.</p>
+
+        <h3 class="subtitulo-ficha-tecnica">Fecha de Lanzamiento</h3>
+        <p class="ficha-tecnica-sinopsis">13 de julio de 1969 (EE.UU.)</p>
+    </section>
+    <section id="seccion-ficha-and-justice-for-all-1979" class="oculto">
+        <button class="btn-volver" id="btn-volver-ficha-and-justice-for-all-1979">← Volver</button>
+
+        <div class="ficha-tecnica-encabezado">
+            <img loading="lazy" src="https://image.tmdb.org/t/p/w500/f4ab88vU8RM7wguWEJfrc0DC0yr" alt="...And Justice for All" class="ficha-tecnica-poster">
+        </div>
+
+        <h3 class="subtitulo-ficha-tecnica subtitulo-ficha-tecnica-centrado">Sinopsis</h3>
+        <p class="ficha-tecnica-sinopsis">Un abogado idealista de Baltimore se enfrenta a un sistema judicial lleno de absurdos y contradicciones. Un caso lo obliga a decidir hasta dónde llegan sus principios.</p>
+
+        <p class="ficha-tecnica-nota">Falta tu puntuación personal — mandámela cuando quieras.</p>
+
+        <h3 class="subtitulo-ficha-tecnica">Fecha de Lanzamiento</h3>
+        <p class="ficha-tecnica-sinopsis">19 de octubre de 1979 (EE.UU.)</p>
+    </section>
+    <section id="seccion-ficha-bobby-deerfield-1977" class="oculto">
+        <button class="btn-volver" id="btn-volver-ficha-bobby-deerfield-1977">← Volver</button>
+
+        <div class="ficha-tecnica-encabezado">
+            <img loading="lazy" src="https://image.tmdb.org/t/p/w500/99l4UONs9galDQSVJBlZTaMhudl" alt="Bobby Deerfield" class="ficha-tecnica-poster">
+        </div>
+
+        <h3 class="subtitulo-ficha-tecnica subtitulo-ficha-tecnica-centrado">Sinopsis</h3>
+        <p class="ficha-tecnica-sinopsis">Un piloto de carreras europeo, famoso y reservado, conoce a una mujer que cambia su relación con la velocidad y con la vida. Un viaje por Italia entre el riesgo y la fragilidad.</p>
+
+        <p class="ficha-tecnica-nota">Falta tu puntuación personal — mandámela cuando quieras.</p>
+
+        <h3 class="subtitulo-ficha-tecnica">Fecha de Lanzamiento</h3>
+        <p class="ficha-tecnica-sinopsis">29 de septiembre de 1977 (EE.UU.)</p>
+    </section>
+    <section id="seccion-ficha-cruising-1980" class="oculto">
+        <button class="btn-volver" id="btn-volver-ficha-cruising-1980">← Volver</button>
+
+        <div class="ficha-tecnica-encabezado">
+            <img loading="lazy" src="https://image.tmdb.org/t/p/w500/bb9CND0WyfwdHOZY5XmP4Qn8taz" alt="Cruising" class="ficha-tecnica-poster">
+        </div>
+
+        <h3 class="subtitulo-ficha-tecnica subtitulo-ficha-tecnica-centrado">Sinopsis</h3>
+        <p class="ficha-tecnica-sinopsis">Un policía de Nueva York se infiltra en el mundo nocturno gay de la ciudad para atrapar a un asesino en serie. La investigación lo lleva a cuestionarse a sí mismo.</p>
+
+        <p class="ficha-tecnica-nota">Falta tu puntuación personal — mandámela cuando quieras.</p>
+
+        <h3 class="subtitulo-ficha-tecnica">Fecha de Lanzamiento</h3>
+        <p class="ficha-tecnica-sinopsis">1980</p>
+    </section>
+    <section id="seccion-ficha-author-author-1982" class="oculto">
+        <button class="btn-volver" id="btn-volver-ficha-author-author-1982">← Volver</button>
+
+        <div class="ficha-tecnica-encabezado">
+            <img loading="lazy" src="https://image.tmdb.org/t/p/w500/t23OHqoicdzDOlQcpHJkuKJcQKd" alt="Author! Author!" class="ficha-tecnica-poster">
+        </div>
+
+        <h3 class="subtitulo-ficha-tecnica subtitulo-ficha-tecnica-centrado">Sinopsis</h3>
+        <p class="ficha-tecnica-sinopsis">Un dramaturgo de Broadway a punto de estrenar su obra ve cómo su vida personal se desmorona. Con varios hijos a su cargo, lucha por equilibrar el éxito y la familia.</p>
+
+        <p class="ficha-tecnica-nota">Falta tu puntuación personal — mandámela cuando quieras.</p>
+
+        <h3 class="subtitulo-ficha-tecnica">Fecha de Lanzamiento</h3>
+        <p class="ficha-tecnica-sinopsis">18 de junio de 1982 (EE.UU.)</p>
+    </section>
+    <section id="seccion-ficha-revolution-1985" class="oculto">
+        <button class="btn-volver" id="btn-volver-ficha-revolution-1985">← Volver</button>
+
+        <div class="ficha-tecnica-encabezado">
+            <img loading="lazy" src="https://image.tmdb.org/t/p/w500/m4LPxSJ8G8KVtySaleJhlTJqKBF" alt="Revolution" class="ficha-tecnica-poster">
+        </div>
+
+        <h3 class="subtitulo-ficha-tecnica subtitulo-ficha-tecnica-centrado">Sinopsis</h3>
+        <p class="ficha-tecnica-sinopsis">Un padre y su hijo se ven envueltos en la Guerra de Independencia de Estados Unidos, a pesar de sus intentos por mantenerse al margen. Drama histórico y bélico.</p>
+
+        <p class="ficha-tecnica-nota">Falta tu puntuación personal — mandámela cuando quieras.</p>
+
+        <h3 class="subtitulo-ficha-tecnica">Fecha de Lanzamiento</h3>
+        <p class="ficha-tecnica-sinopsis">25 de diciembre de 1985 (EE.UU.)</p>
+    </section>
+    <section id="seccion-ficha-sea-of-love-1989" class="oculto">
+        <button class="btn-volver" id="btn-volver-ficha-sea-of-love-1989">← Volver</button>
+
+        <div class="ficha-tecnica-encabezado">
+            <img loading="lazy" src="https://image.tmdb.org/t/p/w500/vJ88WmJ12eAK9CRb3cggn9CJthH" alt="Sea of Love" class="ficha-tecnica-poster">
+        </div>
+
+        <h3 class="subtitulo-ficha-tecnica subtitulo-ficha-tecnica-centrado">Sinopsis</h3>
+        <p class="ficha-tecnica-sinopsis">Un detective de Nueva York investiga una serie de asesinatos vinculados a anuncios de citas. Su relación con una sospechosa se vuelve complicada.</p>
+
+        <p class="ficha-tecnica-nota">Falta tu puntuación personal — mandámela cuando quieras.</p>
+
+        <h3 class="subtitulo-ficha-tecnica">Fecha de Lanzamiento</h3>
+        <p class="ficha-tecnica-sinopsis">15 de septiembre de 1989 (EE.UU.)</p>
+    </section>
+    <section id="seccion-ficha-dick-tracy-1990" class="oculto">
+        <button class="btn-volver" id="btn-volver-ficha-dick-tracy-1990">← Volver</button>
+
+        <div class="ficha-tecnica-encabezado">
+            <img loading="lazy" src="https://image.tmdb.org/t/p/w500/sjeP4bpgsUvAGE8oFcICy2GaHxw" alt="Dick Tracy" class="ficha-tecnica-poster">
+        </div>
+
+        <h3 class="subtitulo-ficha-tecnica subtitulo-ficha-tecnica-centrado">Sinopsis</h3>
+        <p class="ficha-tecnica-sinopsis">Adaptación del clásico detective de las tiras cómicas, con un estilo visual de colores primarios. El incorruptible Dick Tracy se enfrenta a un grupo de gánsteres liderado por un villano extravagante.</p>
+
+        <p class="ficha-tecnica-nota">Falta tu puntuación personal — mandámela cuando quieras.</p>
+
+        <h3 class="subtitulo-ficha-tecnica">Fecha de Lanzamiento</h3>
+        <p class="ficha-tecnica-sinopsis">15 de junio de 1990 (EE.UU.)</p>
+    </section>
+    <section id="seccion-ficha-frankie-and-johnny-1991" class="oculto">
+        <button class="btn-volver" id="btn-volver-ficha-frankie-and-johnny-1991">← Volver</button>
+
+        <div class="ficha-tecnica-encabezado">
+            <img loading="lazy" src="https://image.tmdb.org/t/p/w500/zSOh7hriX4mQNVxhCz1yVY4aykn" alt="Frankie and Johnny" class="ficha-tecnica-poster">
+        </div>
+
+        <h3 class="subtitulo-ficha-tecnica subtitulo-ficha-tecnica-centrado">Sinopsis</h3>
+        <p class="ficha-tecnica-sinopsis">Dos empleados de un restaurante de Nueva York, ya con la vida a cuestas, intentan abrirse a una posible relación. Comedia romántica sobre segundas oportunidades.</p>
+
+        <p class="ficha-tecnica-nota">Falta tu puntuación personal — mandámela cuando quieras.</p>
+
+        <h3 class="subtitulo-ficha-tecnica">Fecha de Lanzamiento</h3>
+        <p class="ficha-tecnica-sinopsis">11 de octubre de 1991 (EE.UU.)</p>
+    </section>
+    <section id="seccion-ficha-glengarry-glen-ross-1992" class="oculto">
+        <button class="btn-volver" id="btn-volver-ficha-glengarry-glen-ross-1992">← Volver</button>
+
+        <div class="ficha-tecnica-encabezado">
+            <img loading="lazy" src="https://image.tmdb.org/t/p/w500/zcaEDx8KlVfh4vKfMNLhiSi5Oz4" alt="Glengarry Glen Ross" class="ficha-tecnica-poster">
+        </div>
+
+        <h3 class="subtitulo-ficha-tecnica subtitulo-ficha-tecnica-centrado">Sinopsis</h3>
+        <p class="ficha-tecnica-sinopsis">Cuatro vendedores de una inmobiliaria compiten bajo presión por mantener su empleo durante una semana decisiva. Drama de intensos diálogos sobre ambición y desesperación.</p>
+
+        <p class="ficha-tecnica-nota">Falta tu puntuación personal — mandámela cuando quieras.</p>
+
+        <h3 class="subtitulo-ficha-tecnica">Fecha de Lanzamiento</h3>
+        <p class="ficha-tecnica-sinopsis">1992</p>
+    </section>
+    <section id="seccion-ficha-scent-of-a-woman-1992" class="oculto">
+        <button class="btn-volver" id="btn-volver-ficha-scent-of-a-woman-1992">← Volver</button>
+
+        <div class="ficha-tecnica-encabezado">
+            <img loading="lazy" src="https://image.tmdb.org/t/p/w500/4adI7IaveWb7EidYXfLb3MK3CgO" alt="Scent of a Woman" class="ficha-tecnica-poster">
+        </div>
+
+        <h3 class="subtitulo-ficha-tecnica subtitulo-ficha-tecnica-centrado">Sinopsis</h3>
+        <p class="ficha-tecnica-sinopsis">Un coronel retirado, ciego y amargo, contrata a un joven estudiante para acompañarlo durante un fin de semana en Nueva York. Entre ambos nace un vínculo inesperado.</p>
+
+        <p class="ficha-tecnica-nota">Falta tu puntuación personal — mandámela cuando quieras.</p>
+
+        <h3 class="subtitulo-ficha-tecnica">Fecha de Lanzamiento</h3>
+        <p class="ficha-tecnica-sinopsis">1992</p>
+    </section>
+    <section id="seccion-ficha-carlitos-way-1993" class="oculto">
+        <button class="btn-volver" id="btn-volver-ficha-carlitos-way-1993">← Volver</button>
+
+        <div class="ficha-tecnica-encabezado">
+            <img loading="lazy" src="https://image.tmdb.org/t/p/w500/g6D7mjQtndu768cusGmoEQY9fTB" alt="Carlito's Way" class="ficha-tecnica-poster">
+        </div>
+
+        <h3 class="subtitulo-ficha-tecnica subtitulo-ficha-tecnica-centrado">Sinopsis</h3>
+        <p class="ficha-tecnica-sinopsis">Un ex narcotraficante recién salido de prisión intenta dejar atrás el crimen y comenzar de nuevo. Su pasado y sus antiguos socios no se lo ponen fácil.</p>
+
+        <p class="ficha-tecnica-nota">Falta tu puntuación personal — mandámela cuando quieras.</p>
+
+        <h3 class="subtitulo-ficha-tecnica">Fecha de Lanzamiento</h3>
+        <p class="ficha-tecnica-sinopsis">1993</p>
+    </section>
+    <section id="seccion-ficha-two-bits-1995" class="oculto">
+        <button class="btn-volver" id="btn-volver-ficha-two-bits-1995">← Volver</button>
+
+        <div class="ficha-tecnica-encabezado">
+            <img loading="lazy" src="https://image.tmdb.org/t/p/w500/ianK4zwR5Vv4JSDm3sNDh3kH86I" alt="Two Bits" class="ficha-tecnica-poster">
+        </div>
+
+        <h3 class="subtitulo-ficha-tecnica subtitulo-ficha-tecnica-centrado">Sinopsis</h3>
+        <p class="ficha-tecnica-sinopsis">En la Filadelfia de los años treinta, un niño acompaña a su tío, un anciano que se arrastra por la vida, en la búsqueda de dos monedas para ir al cine. Una historia de sueños y sencillez.</p>
+
+        <p class="ficha-tecnica-nota">Falta tu puntuación personal — mandámela cuando quieras.</p>
+
+        <h3 class="subtitulo-ficha-tecnica">Fecha de Lanzamiento</h3>
+        <p class="ficha-tecnica-sinopsis">22 de octubre de 1995 (EE.UU.)</p>
+    </section>
+    <section id="seccion-ficha-city-hall-1996" class="oculto">
+        <button class="btn-volver" id="btn-volver-ficha-city-hall-1996">← Volver</button>
+
+        <div class="ficha-tecnica-encabezado">
+            <img loading="lazy" src="https://image.tmdb.org/t/p/w500/w7EkAl4Oi8Lc6VQKaqRHrOV3CxR" alt="City Hall" class="ficha-tecnica-poster">
+        </div>
+
+        <h3 class="subtitulo-ficha-tecnica subtitulo-ficha-tecnica-centrado">Sinopsis</h3>
+        <p class="ficha-tecnica-sinopsis">El alcalde carismático de Nueva York ve cómo un hecho trágico saca a la luz la corrupción de su administración. Un joven asesor es testigo de sus decisiones.</p>
+
+        <p class="ficha-tecnica-nota">Falta tu puntuación personal — mandámela cuando quieras.</p>
+
+        <h3 class="subtitulo-ficha-tecnica">Fecha de Lanzamiento</h3>
+        <p class="ficha-tecnica-sinopsis">16 de febrero de 1996 (EE.UU.)</p>
+    </section>
+    <section id="seccion-ficha-donnie-brasco-1997" class="oculto">
+        <button class="btn-volver" id="btn-volver-ficha-donnie-brasco-1997">← Volver</button>
+
+        <div class="ficha-tecnica-encabezado">
+            <img loading="lazy" src="https://image.tmdb.org/t/p/w500/xtKLvpOfARi1XVm8u2FTdhY5Piq" alt="Donnie Brasco" class="ficha-tecnica-poster">
+        </div>
+
+        <h3 class="subtitulo-ficha-tecnica subtitulo-ficha-tecnica-centrado">Sinopsis</h3>
+        <p class="ficha-tecnica-sinopsis">Un agente encubierto del FBI se infiltra en la mafia de Nueva York y se gana la confianza de un veterano de la organización. Basada en hechos reales.</p>
+
+        <p class="ficha-tecnica-nota">Falta tu puntuación personal — mandámela cuando quieras.</p>
+
+        <h3 class="subtitulo-ficha-tecnica">Fecha de Lanzamiento</h3>
+        <p class="ficha-tecnica-sinopsis">1997</p>
+    </section>
+    <section id="seccion-ficha-the-devils-advocate-1997" class="oculto">
+        <button class="btn-volver" id="btn-volver-ficha-the-devils-advocate-1997">← Volver</button>
+
+        <div class="ficha-tecnica-encabezado">
+            <img loading="lazy" src="https://image.tmdb.org/t/p/w500/5ZzBGpxy55OQzHxKVY11IpY6a0o" alt="The Devil's Advocate" class="ficha-tecnica-poster">
+        </div>
+
+        <h3 class="subtitulo-ficha-tecnica subtitulo-ficha-tecnica-centrado">Sinopsis</h3>
+        <p class="ficha-tecnica-sinopsis">Un joven abogado de provincias llega a un prestigioso estudio de Nueva York con su esposa. Su ascenso profesional lo acerca a un jefe magnético y a su círculo de poder.</p>
+
+        <p class="ficha-tecnica-nota">Falta tu puntuación personal — mandámela cuando quieras.</p>
+
+        <h3 class="subtitulo-ficha-tecnica">Fecha de Lanzamiento</h3>
+        <p class="ficha-tecnica-sinopsis">1997</p>
+    </section>
+    <section id="seccion-ficha-the-insider-1999" class="oculto">
+        <button class="btn-volver" id="btn-volver-ficha-the-insider-1999">← Volver</button>
+
+        <div class="ficha-tecnica-encabezado">
+            <img loading="lazy" src="https://image.tmdb.org/t/p/w500/3BYhikNhkWALAbpAdoL0rcBrl5A" alt="The Insider" class="ficha-tecnica-poster">
+        </div>
+
+        <h3 class="subtitulo-ficha-tecnica subtitulo-ficha-tecnica-centrado">Sinopsis</h3>
+        <p class="ficha-tecnica-sinopsis">Un productor de televisión convence a un ex ejecutivo de la industria del tabaco de denunciar las prácticas de su empresa. La presión corporativa pone a prueba a ambos. Basada en hechos reales.</p>
+
+        <p class="ficha-tecnica-nota">Falta tu puntuación personal — mandámela cuando quieras.</p>
+
+        <h3 class="subtitulo-ficha-tecnica">Fecha de Lanzamiento</h3>
+        <p class="ficha-tecnica-sinopsis">5 de noviembre de 1999 (EE.UU.)</p>
+    </section>
+    <section id="seccion-ficha-any-given-sunday-1999" class="oculto">
+        <button class="btn-volver" id="btn-volver-ficha-any-given-sunday-1999">← Volver</button>
+
+        <div class="ficha-tecnica-encabezado">
+            <img loading="lazy" src="https://image.tmdb.org/t/p/w500/bysZeUvSPZPJnku4qkHF34CdgMG" alt="Any Given Sunday" class="ficha-tecnica-poster">
+        </div>
+
+        <h3 class="subtitulo-ficha-tecnica subtitulo-ficha-tecnica-centrado">Sinopsis</h3>
+        <p class="ficha-tecnica-sinopsis">Un entrenador veterano de fútbol americano enfrenta la presión de un equipo en crisis, un nuevo quarterback estrella y los cambios del deporte moderno.</p>
+
+        <p class="ficha-tecnica-nota">Falta tu puntuación personal — mandámela cuando quieras.</p>
+
+        <h3 class="subtitulo-ficha-tecnica">Fecha de Lanzamiento</h3>
+        <p class="ficha-tecnica-sinopsis">1999</p>
+    </section>
+    <section id="seccion-ficha-chinese-coffee-2000" class="oculto">
+        <button class="btn-volver" id="btn-volver-ficha-chinese-coffee-2000">← Volver</button>
+
+        <div class="ficha-tecnica-encabezado">
+            <img loading="lazy" src="https://image.tmdb.org/t/p/w500/nZGWnSuf1FIuzyEuMRZHHZWViAp" alt="Chinese Coffee" class="ficha-tecnica-poster">
+        </div>
+
+        <h3 class="subtitulo-ficha-tecnica subtitulo-ficha-tecnica-centrado">Sinopsis</h3>
+        <p class="ficha-tecnica-sinopsis">Un escritor desesperado se encuentra una noche con un viejo amigo en una cafetería de Nueva York. La charla expone sus ambiciones, su orgullo y sus fracasos.</p>
+
+        <p class="ficha-tecnica-nota">Falta tu puntuación personal — mandámela cuando quieras.</p>
+
+        <h3 class="subtitulo-ficha-tecnica">Fecha de Lanzamiento</h3>
+        <p class="ficha-tecnica-sinopsis">2 de septiembre de 2000 (EE.UU.)</p>
+    </section>
+    <section id="seccion-ficha-s1m0ne-2002" class="oculto">
+        <button class="btn-volver" id="btn-volver-ficha-s1m0ne-2002">← Volver</button>
+
+        <div class="ficha-tecnica-encabezado">
+            <img loading="lazy" src="https://image.tmdb.org/t/p/w500/mdHEOCSGPvwa9pYiV1ZDZ1ihj42" alt="S1m0ne" class="ficha-tecnica-poster">
+        </div>
+
+        <h3 class="subtitulo-ficha-tecnica subtitulo-ficha-tecnica-centrado">Sinopsis</h3>
+        <p class="ficha-tecnica-sinopsis">Un director de cine en decadencia crea a una actriz virtual perfecta para salvar su carrera. El secreto se va saliendo de control mientras el mundo cree que es real.</p>
+
+        <p class="ficha-tecnica-nota">Falta tu puntuación personal — mandámela cuando quieras.</p>
+
+        <h3 class="subtitulo-ficha-tecnica">Fecha de Lanzamiento</h3>
+        <p class="ficha-tecnica-sinopsis">23 de agosto de 2002 (EE.UU.)</p>
+    </section>
+    <section id="seccion-ficha-people-i-know-2002" class="oculto">
+        <button class="btn-volver" id="btn-volver-ficha-people-i-know-2002">← Volver</button>
+
+        <div class="ficha-tecnica-encabezado">
+            <img loading="lazy" src="https://image.tmdb.org/t/p/w500/7FsbWJq43lQGCIPxe8z3zBwEIkh" alt="People I Know" class="ficha-tecnica-poster">
+        </div>
+
+        <h3 class="subtitulo-ficha-tecnica subtitulo-ficha-tecnica-centrado">Sinopsis</h3>
+        <p class="ficha-tecnica-sinopsis">Un publicista de Nueva York, cansado y atrapado en su trabajo, vive una noche de excesos junto a una actriz que lo arrastra a una cadena de problemas.</p>
+
+        <p class="ficha-tecnica-nota">Falta tu puntuación personal — mandámela cuando quieras.</p>
+
+        <h3 class="subtitulo-ficha-tecnica">Fecha de Lanzamiento</h3>
+        <p class="ficha-tecnica-sinopsis">21 de noviembre de 2002 (EE.UU.)</p>
+    </section>
+    <section id="seccion-ficha-the-merchant-of-venice-2004" class="oculto">
+        <button class="btn-volver" id="btn-volver-ficha-the-merchant-of-venice-2004">← Volver</button>
+
+        <div class="ficha-tecnica-encabezado">
+            <img loading="lazy" src="https://image.tmdb.org/t/p/w500/bvpPg5oTD1qT7hjY3BOsoniYdHG" alt="The Merchant of Venice" class="ficha-tecnica-poster">
+        </div>
+
+        <h3 class="subtitulo-ficha-tecnica subtitulo-ficha-tecnica-centrado">Sinopsis</h3>
+        <p class="ficha-tecnica-sinopsis">Adaptación de la obra de Shakespeare ambientada en la Venecia del siglo XVI. Un prestamista judío presta dinero a un comerciante a cambio de un contrato peligroso.</p>
+
+        <p class="ficha-tecnica-nota">Falta tu puntuación personal — mandámela cuando quieras.</p>
+
+        <h3 class="subtitulo-ficha-tecnica">Fecha de Lanzamiento</h3>
+        <p class="ficha-tecnica-sinopsis">29 de diciembre de 2004 (EE.UU.)</p>
+    </section>
+    <section id="seccion-ficha-two-for-the-money-2005" class="oculto">
+        <button class="btn-volver" id="btn-volver-ficha-two-for-the-money-2005">← Volver</button>
+
+        <div class="ficha-tecnica-encabezado">
+            <img loading="lazy" src="https://image.tmdb.org/t/p/w500/5SedPYdGLrp6LX9C2cWXLx38w1D" alt="Two for the Money" class="ficha-tecnica-poster">
+        </div>
+
+        <h3 class="subtitulo-ficha-tecnica subtitulo-ficha-tecnica-centrado">Sinopsis</h3>
+        <p class="ficha-tecnica-sinopsis">Un ex jugador de fútbol americano pasa a ser asesor de apuestas deportivas. Su talento lo acerca a un empresario que lo guía y a la vez lo controla.</p>
+
+        <p class="ficha-tecnica-nota">Falta tu puntuación personal — mandámela cuando quieras.</p>
+
+        <h3 class="subtitulo-ficha-tecnica">Fecha de Lanzamiento</h3>
+        <p class="ficha-tecnica-sinopsis">7 de octubre de 2005 (EE.UU.)</p>
+    </section>
+    <section id="seccion-ficha-88-minutes-2007" class="oculto">
+        <button class="btn-volver" id="btn-volver-ficha-88-minutes-2007">← Volver</button>
+
+        <div class="ficha-tecnica-encabezado">
+            <img loading="lazy" src="https://image.tmdb.org/t/p/w500/bSrmBJ2Png69Qnb5L1KHYZMsDP7" alt="88 Minutes" class="ficha-tecnica-poster">
+        </div>
+
+        <h3 class="subtitulo-ficha-tecnica subtitulo-ficha-tecnica-centrado">Sinopsis</h3>
+        <p class="ficha-tecnica-sinopsis">Un psiquiatra forense recibe un llamado que le anuncia que le quedan solo 88 minutos de vida. Debe descubrir quién quiere matarlo y por qué.</p>
+
+        <p class="ficha-tecnica-nota">Falta tu puntuación personal — mandámela cuando quieras.</p>
+
+        <h3 class="subtitulo-ficha-tecnica">Fecha de Lanzamiento</h3>
+        <p class="ficha-tecnica-sinopsis">24 de diciembre de 2007 (EE.UU.)</p>
+    </section>
+    <section id="seccion-ficha-you-dont-know-jack-2010" class="oculto">
+        <button class="btn-volver" id="btn-volver-ficha-you-dont-know-jack-2010">← Volver</button>
+
+        <div class="ficha-tecnica-encabezado">
+            <img loading="lazy" src="https://image.tmdb.org/t/p/w500/xl4x8aILt9v91TUOKXHIVDZwkXy" alt="You Don't Know Jack" class="ficha-tecnica-poster">
+        </div>
+
+        <h3 class="subtitulo-ficha-tecnica subtitulo-ficha-tecnica-centrado">Sinopsis</h3>
+        <p class="ficha-tecnica-sinopsis">Basada en la historia real del médico que defendió la eutanasia en Estados Unidos. Su lucha legal y pública lo convierte en una figura de debate nacional.</p>
+
+        <p class="ficha-tecnica-nota">Falta tu puntuación personal — mandámela cuando quieras.</p>
+
+        <h3 class="subtitulo-ficha-tecnica">Fecha de Lanzamiento</h3>
+        <p class="ficha-tecnica-sinopsis">14 de abril de 2010 (EE.UU.)</p>
+    </section>
+    <section id="seccion-ficha-the-son-of-no-one-2011" class="oculto">
+        <button class="btn-volver" id="btn-volver-ficha-the-son-of-no-one-2011">← Volver</button>
+
+        <div class="ficha-tecnica-encabezado">
+            <img loading="lazy" src="https://image.tmdb.org/t/p/w500/koxJAJTPTKzMxKu3vVhPvoZc4w6" alt="The Son of No One" class="ficha-tecnica-poster">
+        </div>
+
+        <h3 class="subtitulo-ficha-tecnica subtitulo-ficha-tecnica-centrado">Sinopsis</h3>
+        <p class="ficha-tecnica-sinopsis">Un joven policía de Queens recibe cartas anónimas que reabren un caso del pasado. Un veterano detective está involucrado en lo que se esconde.</p>
+
+        <p class="ficha-tecnica-nota">Falta tu puntuación personal — mandámela cuando quieras.</p>
+
+        <h3 class="subtitulo-ficha-tecnica">Fecha de Lanzamiento</h3>
+        <p class="ficha-tecnica-sinopsis">30 de enero de 2011 (EE.UU.)</p>
+    </section>
+    <section id="seccion-ficha-jack-and-jill-2011" class="oculto">
+        <button class="btn-volver" id="btn-volver-ficha-jack-and-jill-2011">← Volver</button>
+
+        <div class="ficha-tecnica-encabezado">
+            <img loading="lazy" src="https://image.tmdb.org/t/p/w500/p6xV65iiz9agN2IAtf7cgbZC3YF" alt="Jack and Jill" class="ficha-tecnica-poster">
+        </div>
+
+        <h3 class="subtitulo-ficha-tecnica subtitulo-ficha-tecnica-centrado">Sinopsis</h3>
+        <p class="ficha-tecnica-sinopsis">Un publicista de Los Ángeles recibe la visita insoportable de su hermana gemela durante las fiestas. Comedia familiar con un actor famoso persiguiendo un comercial.</p>
+
+        <p class="ficha-tecnica-nota">Falta tu puntuación personal — mandámela cuando quieras.</p>
+
+        <h3 class="subtitulo-ficha-tecnica">Fecha de Lanzamiento</h3>
+        <p class="ficha-tecnica-sinopsis">11 de noviembre de 2011 (EE.UU.)</p>
+    </section>
+    <section id="seccion-ficha-stand-up-guys-2012" class="oculto">
+        <button class="btn-volver" id="btn-volver-ficha-stand-up-guys-2012">← Volver</button>
+
+        <div class="ficha-tecnica-encabezado">
+            <img loading="lazy" src="https://image.tmdb.org/t/p/w500/pOXmX1rldFQv3rFkWwe4uqbPWPJ" alt="Stand Up Guys" class="ficha-tecnica-poster">
+        </div>
+
+        <h3 class="subtitulo-ficha-tecnica subtitulo-ficha-tecnica-centrado">Sinopsis</h3>
+        <p class="ficha-tecnica-sinopsis">Dos viejos amigos y delincuentes retirados se reencuentran tras años en prisión. Tienen una noche para ajustar cuentas con el pasado y vivir una última aventura.</p>
+
+        <p class="ficha-tecnica-nota">Falta tu puntuación personal — mandámela cuando quieras.</p>
+
+        <h3 class="subtitulo-ficha-tecnica">Fecha de Lanzamiento</h3>
+        <p class="ficha-tecnica-sinopsis">2012</p>
+    </section>
+    <section id="seccion-ficha-phil-spector-2013" class="oculto">
+        <button class="btn-volver" id="btn-volver-ficha-phil-spector-2013">← Volver</button>
+
+        <div class="ficha-tecnica-encabezado">
+            <img loading="lazy" src="https://image.tmdb.org/t/p/w500/vGLqUtMmZPEes7q59GoNusNNtjY" alt="Phil Spector" class="ficha-tecnica-poster">
+        </div>
+
+        <h3 class="subtitulo-ficha-tecnica subtitulo-ficha-tecnica-centrado">Sinopsis</h3>
+        <p class="ficha-tecnica-sinopsis">Telefilme sobre el juicio por asesinato del legendario productor musical Phil Spector. Su defensora intenta comprender al hombre detrás del mito.</p>
+
+        <p class="ficha-tecnica-nota">Falta tu puntuación personal — mandámela cuando quieras.</p>
+
+        <h3 class="subtitulo-ficha-tecnica">Fecha de Lanzamiento</h3>
+        <p class="ficha-tecnica-sinopsis">24 de marzo de 2013 (EE.UU.)</p>
+    </section>
+    <section id="seccion-ficha-salom-2013" class="oculto">
+        <button class="btn-volver" id="btn-volver-ficha-salom-2013">← Volver</button>
+
+        <div class="ficha-tecnica-encabezado">
+            <img loading="lazy" src="https://image.tmdb.org/t/p/w500/funqENCFjduG3CGbiSYRl7VF3ud" alt="Salomé" class="ficha-tecnica-poster">
+        </div>
+
+        <h3 class="subtitulo-ficha-tecnica subtitulo-ficha-tecnica-centrado">Sinopsis</h3>
+        <p class="ficha-tecnica-sinopsis">Adaptación de la obra de Oscar Wilde: el rey Herodes cae bajo el hechizo de su hijastra, que le exige un precio impensable por una danza.</p>
+
+        <p class="ficha-tecnica-nota">Falta tu puntuación personal — mandámela cuando quieras.</p>
+
+        <h3 class="subtitulo-ficha-tecnica">Fecha de Lanzamiento</h3>
+        <p class="ficha-tecnica-sinopsis">10 de agosto de 2013 (EE.UU.)</p>
+    </section>
+    <section id="seccion-ficha-danny-collins-2015" class="oculto">
+        <button class="btn-volver" id="btn-volver-ficha-danny-collins-2015">← Volver</button>
+
+        <div class="ficha-tecnica-encabezado">
+            <img loading="lazy" src="https://image.tmdb.org/t/p/w500/sf9ndc9l6alP9DhJF1ZpKz1PaXK" alt="Danny Collins" class="ficha-tecnica-poster">
+        </div>
+
+        <h3 class="subtitulo-ficha-tecnica subtitulo-ficha-tecnica-centrado">Sinopsis</h3>
+        <p class="ficha-tecnica-sinopsis">Un cantante veterano recibe una carta de John Lennon escrita décadas antes. Decide cambiar de rumbo y reencontrarse con su hijo, con quien nunca tuvo relación.</p>
+
+        <p class="ficha-tecnica-nota">Falta tu puntuación personal — mandámela cuando quieras.</p>
+
+        <h3 class="subtitulo-ficha-tecnica">Fecha de Lanzamiento</h3>
+        <p class="ficha-tecnica-sinopsis">2015</p>
+    </section>
+    <section id="seccion-ficha-manglehorn-2015" class="oculto">
+        <button class="btn-volver" id="btn-volver-ficha-manglehorn-2015">← Volver</button>
+
+        <div class="ficha-tecnica-encabezado">
+            <img loading="lazy" src="https://image.tmdb.org/t/p/w500/ms27YhpvgE5b0JIwaNiWw6EDC8g" alt="Manglehorn" class="ficha-tecnica-poster">
+        </div>
+
+        <h3 class="subtitulo-ficha-tecnica subtitulo-ficha-tecnica-centrado">Sinopsis</h3>
+        <p class="ficha-tecnica-sinopsis">Un cerrajero solitario, atormentado por el amor que perdió, vive entre rutinas y recuerdos. Su gato y una cajera de banco lo conectan con el mundo.</p>
+
+        <p class="ficha-tecnica-nota">Falta tu puntuación personal — mandámela cuando quieras.</p>
+
+        <h3 class="subtitulo-ficha-tecnica">Fecha de Lanzamiento</h3>
+        <p class="ficha-tecnica-sinopsis">19 de junio de 2015 (EE.UU.)</p>
+    </section>
+    <section id="seccion-ficha-misconduct-2016" class="oculto">
+        <button class="btn-volver" id="btn-volver-ficha-misconduct-2016">← Volver</button>
+
+        <div class="ficha-tecnica-encabezado">
+            <img loading="lazy" src="https://image.tmdb.org/t/p/w500/agQHIsW5nLbKS5exd79NhUw9uY8" alt="Misconduct" class="ficha-tecnica-poster">
+        </div>
+
+        <h3 class="subtitulo-ficha-tecnica subtitulo-ficha-tecnica-centrado">Sinopsis</h3>
+        <p class="ficha-tecnica-sinopsis">Un joven abogado que investiga a una poderosa farmacéutica se ve en un juego de poder con un empresario y su estudio jurídico. Todo lo que descubre pone en riesgo su vida.</p>
+
+        <p class="ficha-tecnica-nota">Falta tu puntuación personal — mandámela cuando quieras.</p>
+
+        <h3 class="subtitulo-ficha-tecnica">Fecha de Lanzamiento</h3>
+        <p class="ficha-tecnica-sinopsis">5 de febrero de 2016 (EE.UU.)</p>
+    </section>
+    <section id="seccion-ficha-hangman-2017" class="oculto">
+        <button class="btn-volver" id="btn-volver-ficha-hangman-2017">← Volver</button>
+
+        <div class="ficha-tecnica-encabezado">
+            <img loading="lazy" src="https://image.tmdb.org/t/p/w500/u7HwjTX9h4B8kuolyKiztYjtqna" alt="Hangman" class="ficha-tecnica-poster">
+        </div>
+
+        <h3 class="subtitulo-ficha-tecnica subtitulo-ficha-tecnica-centrado">Sinopsis</h3>
+        <p class="ficha-tecnica-sinopsis">Dos detectives, uno retirado y otro en activo, persiguen a un asesino que deja pistas en cada escena. Cada crimen se inspira en un clásico juego de palabras.</p>
+
+        <p class="ficha-tecnica-nota">Falta tu puntuación personal — mandámela cuando quieras.</p>
+
+        <h3 class="subtitulo-ficha-tecnica">Fecha de Lanzamiento</h3>
+        <p class="ficha-tecnica-sinopsis">22 de diciembre de 2017 (EE.UU.)</p>
+    </section>
+    <section id="seccion-ficha-the-pirates-of-somalia-2017" class="oculto">
+        <button class="btn-volver" id="btn-volver-ficha-the-pirates-of-somalia-2017">← Volver</button>
+
+        <div class="ficha-tecnica-encabezado">
+            <img loading="lazy" src="https://image.tmdb.org/t/p/w500/a8dlDPwo9mnorurL6ukIpyHZZd7" alt="The Pirates of Somalia" class="ficha-tecnica-poster">
+        </div>
+
+        <h3 class="subtitulo-ficha-tecnica subtitulo-ficha-tecnica-centrado">Sinopsis</h3>
+        <p class="ficha-tecnica-sinopsis">Un joven periodista de Toronto viaja a Somalia para contar la historia de los piratas del Cuerno de África. Un reportaje que lo pondrá en riesgo.</p>
+
+        <p class="ficha-tecnica-nota">Falta tu puntuación personal — mandámela cuando quieras.</p>
+
+        <h3 class="subtitulo-ficha-tecnica">Fecha de Lanzamiento</h3>
+        <p class="ficha-tecnica-sinopsis">8 de diciembre de 2017 (EE.UU.)</p>
+    </section>
+    <section id="seccion-ficha-paterno-2018" class="oculto">
+        <button class="btn-volver" id="btn-volver-ficha-paterno-2018">← Volver</button>
+
+        <div class="ficha-tecnica-encabezado">
+            <img loading="lazy" src="https://image.tmdb.org/t/p/w500/Ad4y2Cc2FcY1wOk3DH7HVWlrgEM" alt="Paterno" class="ficha-tecnica-poster">
+        </div>
+
+        <h3 class="subtitulo-ficha-tecnica subtitulo-ficha-tecnica-centrado">Sinopsis</h3>
+        <p class="ficha-tecnica-sinopsis">Telefilme sobre los últimos días del legendario entrenador Joe Paterno, en medio del escándalo que sacudió a su universidad. Una periodista investiga su papel.</p>
+
+        <p class="ficha-tecnica-nota">Falta tu puntuación personal — mandámela cuando quieras.</p>
+
+        <h3 class="subtitulo-ficha-tecnica">Fecha de Lanzamiento</h3>
+        <p class="ficha-tecnica-sinopsis">7 de abril de 2018 (EE.UU.)</p>
+    </section>
+    <section id="seccion-ficha-hunters-2020-serie" class="oculto">
+        <button class="btn-volver" id="btn-volver-ficha-hunters-2020-serie">← Volver</button>
+
+        <div class="ficha-tecnica-encabezado">
+            <img loading="lazy" src="https://image.tmdb.org/t/p/w500/mjsz10d1abJXZwT9b8CTgniRJh9" alt="Hunters" class="ficha-tecnica-poster">
+        </div>
+
+        <h3 class="subtitulo-ficha-tecnica subtitulo-ficha-tecnica-centrado">Sinopsis</h3>
+        <p class="ficha-tecnica-sinopsis">En Nueva York, en 1977, un joven descubre una red de cazadores de nazis que se esconden entre la sociedad estadounidense. Un misterio que lo lleva a una lucha personal.</p>
+
+        <p class="ficha-tecnica-nota">Falta tu puntuación personal — mandámela cuando quieras.</p>
+
+        <h3 class="subtitulo-ficha-tecnica">Fecha de Lanzamiento</h3>
+        <p class="ficha-tecnica-sinopsis">2020</p>
+    </section>
+    <section id="seccion-ficha-house-of-gucci-2021" class="oculto">
+        <button class="btn-volver" id="btn-volver-ficha-house-of-gucci-2021">← Volver</button>
+
+        <div class="ficha-tecnica-encabezado">
+            <img loading="lazy" src="https://image.tmdb.org/t/p/w500/2WFMS4v0oiDMtkeZQTdmiamjyaR" alt="House of Gucci" class="ficha-tecnica-poster">
+        </div>
+
+        <h3 class="subtitulo-ficha-tecnica subtitulo-ficha-tecnica-centrado">Sinopsis</h3>
+        <p class="ficha-tecnica-sinopsis">La historia de la caída de la famosa familia de moda Gucci. Una mujer ambiciosa se casa con un heredero y se mete en una trama de poder, traiciones y asesinato.</p>
+
+        <p class="ficha-tecnica-nota">Falta tu puntuación personal — mandámela cuando quieras.</p>
+
+        <h3 class="subtitulo-ficha-tecnica">Fecha de Lanzamiento</h3>
+        <p class="ficha-tecnica-sinopsis">24 de noviembre de 2021 (EE.UU.)</p>
+    </section>
+    <section id="seccion-ficha-american-traitor-the-trial-of-axis-sally-2021" class="oculto">
+        <button class="btn-volver" id="btn-volver-ficha-american-traitor-the-trial-of-axis-sally-2021">← Volver</button>
+
+        <div class="ficha-tecnica-encabezado">
+            <img loading="lazy" src="https://image.tmdb.org/t/p/w500/eB6IprCYs6EQE9I6EBScsa7Bmad" alt="American Traitor: The Trial of Axis Sally" class="ficha-tecnica-poster">
+        </div>
+
+        <h3 class="subtitulo-ficha-tecnica subtitulo-ficha-tecnica-centrado">Sinopsis</h3>
+        <p class="ficha-tecnica-sinopsis">La historia de una locutora estadounidense que trabajó para la propaganda nazi durante la Segunda Guerra Mundial. Tras la guerra, es juzgada por traición.</p>
+
+        <p class="ficha-tecnica-nota">Falta tu puntuación personal — mandámela cuando quieras.</p>
+
+        <h3 class="subtitulo-ficha-tecnica">Fecha de Lanzamiento</h3>
+        <p class="ficha-tecnica-sinopsis">28 de mayo de 2021 (EE.UU.)</p>
+    </section>
+    <section id="seccion-ficha-knox-goes-away-2024" class="oculto">
+        <button class="btn-volver" id="btn-volver-ficha-knox-goes-away-2024">← Volver</button>
+
+        <div class="ficha-tecnica-encabezado">
+            <img loading="lazy" src="https://image.tmdb.org/t/p/w500/w39qKYjltCix18BwtoZ1e45usdb" alt="Knox Goes Away" class="ficha-tecnica-poster">
+        </div>
+
+        <h3 class="subtitulo-ficha-tecnica subtitulo-ficha-tecnica-centrado">Sinopsis</h3>
+        <p class="ficha-tecnica-sinopsis">Un asesino a sueldo con un diagnóstico terminal intenta dejar un último asunto resuelto. Su plan se complica cuando un viejo conocido entra en juego.</p>
+
+        <p class="ficha-tecnica-nota">Falta tu puntuación personal — mandámela cuando quieras.</p>
+
+        <h3 class="subtitulo-ficha-tecnica">Fecha de Lanzamiento</h3>
+        <p class="ficha-tecnica-sinopsis">15 de marzo de 2024 (EE.UU.)</p>
+    </section>
+    <section id="seccion-ficha-modi-three-days-on-the-wing-of-madness-2024" class="oculto">
+        <button class="btn-volver" id="btn-volver-ficha-modi-three-days-on-the-wing-of-madness-2024">← Volver</button>
+
+        <div class="ficha-tecnica-encabezado">
+            <img loading="lazy" src="https://image.tmdb.org/t/p/w500/AmZqMwCvdlqFTOWHObsDYxS06J0" alt="Modi, Three Days on the Wing of Madness" class="ficha-tecnica-poster">
+        </div>
+
+        <h3 class="subtitulo-ficha-tecnica subtitulo-ficha-tecnica-centrado">Sinopsis</h3>
+        <p class="ficha-tecnica-sinopsis">Tres días de la vida del pintor Amedeo Modigliani en el París de 1916. Entre la pobreza, el arte y el exceso, busca vender una obra para salir adelante.</p>
+
+        <p class="ficha-tecnica-nota">Falta tu puntuación personal — mandámela cuando quieras.</p>
+
+        <h3 class="subtitulo-ficha-tecnica">Fecha de Lanzamiento</h3>
+        <p class="ficha-tecnica-sinopsis">2024</p>
+    </section>
+    <section id="seccion-ficha-the-ritual-2025" class="oculto">
+        <button class="btn-volver" id="btn-volver-ficha-the-ritual-2025">← Volver</button>
+
+        <div class="ficha-tecnica-encabezado">
+            <img loading="lazy" src="https://image.tmdb.org/t/p/w500/uubL8yvtEBjz3V7DFQHjCuSQO8w" alt="The Ritual" class="ficha-tecnica-poster">
+        </div>
+
+        <h3 class="subtitulo-ficha-tecnica subtitulo-ficha-tecnica-centrado">Sinopsis</h3>
+        <p class="ficha-tecnica-sinopsis">Dos sacerdotes se ven enfrentados a un caso de exorcismo en una joven de Iowa en 1928. Basada en hechos reales.</p>
+
+        <p class="ficha-tecnica-nota">Falta tu puntuación personal — mandámela cuando quieras.</p>
+
+        <h3 class="subtitulo-ficha-tecnica">Fecha de Lanzamiento</h3>
+        <p class="ficha-tecnica-sinopsis">2025</p>
+    </section>
+    <section id="seccion-ficha-dead-mans-wire-2026" class="oculto">
+        <button class="btn-volver" id="btn-volver-ficha-dead-mans-wire-2026">← Volver</button>
+
+        <div class="ficha-tecnica-encabezado">
+            <img loading="lazy" src="https://image.tmdb.org/t/p/w500/dgSoeebklY0IGKWbp36r9FwRXlv" alt="Dead Man's Wire" class="ficha-tecnica-poster">
+        </div>
+
+        <h3 class="subtitulo-ficha-tecnica subtitulo-ficha-tecnica-centrado">Sinopsis</h3>
+        <p class="ficha-tecnica-sinopsis">Basada en un hecho real de 1977 en Indianápolis: un hombre toma como rehén a un banquero con un dispositivo atado a su cuello y exige una reparación.</p>
+
+        <p class="ficha-tecnica-nota">Falta tu puntuación personal — mandámela cuando quieras.</p>
+
+        <h3 class="subtitulo-ficha-tecnica">Fecha de Lanzamiento</h3>
+        <p class="ficha-tecnica-sinopsis">2026</p>
+    </section>
     <section id="seccion-ficha-doctor-sleep-2019" class="oculto">
         <button class="btn-volver" id="btn-volver-ficha-doctor-sleep-2019">← Volver</button>
 
@@ -52532,6 +53303,6 @@
 <script src="suicide-squad-data.js?v=20261206jk"></script>
 <script src="deathstroke-data.js?v=20261206dh"></script>
 <script src="hawkman-data.js?v=20261206dh"></script>
-<script src="script.js?v=20261209dw"></script>
+<script src="script.js?v=20261209pa"></script>
 </body>
 </html>
