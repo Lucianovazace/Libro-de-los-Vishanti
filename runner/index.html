@@ -46,12 +46,18 @@
 <div id="hud"><span id="score">0 m</span><span id="tacos">🌮 0</span></div>
 <div id="chase"><div id="chaseFill"></div></div>
 <div id="chaseLabel">Distancia con el agente</div>
-<div id="bubbleRunner" class="bubble"><small>Chuy</small><span></span></div>
-<div id="bubbleAgent" class="bubble"><small>Agente Johnson</small><span></span></div>
+<div id="bubbleRunner" class="bubble"><small id="bubbleRunnerName">Chuy</small><span></span></div>
+<div id="bubbleAgent" class="bubble"><small id="bubbleAgentName">Agente Johnson</small><span></span></div>
 
 <div id="start" class="screen">
   <h1>La Gran Huida</h1>
-  <p>Chuy sale de trabajar y el agente Johnson anda con ganas de cumplir su cuota. Corre, esquiva y junta tacos.</p>
+  <p class="keys">Elegí el modo</p>
+  <div class="row roles">
+    <button data-cast="mexicano" class="sel">🌮 Mexicano</button>
+    <button data-cast="dinero" class="alt">💵 Dinero</button>
+    <button data-cast="pibe" class="alt">🧢 Pibe</button>
+  </div>
+  <p id="startIntro">Chuy sale de trabajar y el agente Johnson anda con ganas de cumplir su cuota. Corre, esquiva y junta tacos.</p>
   <div class="row">
     <button id="playBtn">Jugar solo</button>
     <button id="mpBtn" class="alt">Con un amigo</button>
@@ -61,7 +67,7 @@
 
 <div id="mpMenu" class="screen hidden">
   <h1>Con un amigo</h1>
-  <p>Uno es Chuy y el otro es el agente Johnson. Chuy gana si se aleja lo suficiente; el agente gana si lo alcanza.</p>
+  <p id="mpIntro">Uno es Chuy y el otro es el agente Johnson. Chuy gana si se aleja lo suficiente; el agente gana si lo alcanza.</p>
   <button id="hostBtn">Crear sala</button>
   <div class="row">
     <input id="joinCode" maxlength="5" placeholder="CÓDIGO" autocomplete="off">
