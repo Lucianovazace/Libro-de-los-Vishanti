@@ -931,6 +931,213 @@ function buildKansas(startZ, endZ) {
 }
 buildKansas(KS_START_Z, KS_END_Z);
 
+// ---------- Nebraska (entre ~4,2 y 4,8 km): maizales, Chimney Rock, Carhenge y trenes de carga ----------
+const NE_START_Z = -8400, NE_END_Z = -9600;
+const NE_SKY = new THREE.Color(0xc8dbe8);
+const neMats = {
+  soil: mat(0x6b4f33), stalk: mat(0x7fa83a), leaf: mat(0x6c9a32), tassel: mat(0xd9c46a),
+  rock: mat(0xb98b62), rockDark: mat(0x8e6a48), carGray: mat(0x9aa0a6), trough: mat(0x8d99a6), water: mat(0x3d7ea6),
+  red: mat(0xc8102e), white: mat(0xf4f4f4), truck: mat(0xf4ede1), trailer: mat(0x8d99a6), cob: mat(0xf2d14b), husk: mat(0x9cbf5a),
+  boxcar: [mat(0x8b2e1f), mat(0x2f4f6f), mat(0x6b5b3a), mat(0x7a2a2a), mat(0x3d5a3d)],
+};
+function makeCarhengeCar() {
+  const g = new THREE.Group();
+  const body = box(1.8, 4.2, 1.4, neMats.carGray);
+  body.position.y = 2.1;
+  const cabin = box(1.5, 1.8, 0.6, neMats.carGray);
+  cabin.position.set(0, 2.2, 0.95);
+  g.add(body, cabin);
+  return g;
+}
+function buildNebraska(startZ, endZ) {
+  const g = new THREE.Group();
+  const len = startZ - endZ, mid = (startZ + endZ) / 2;
+  const soil = new THREE.Mesh(new THREE.PlaneGeometry(400, len + 80), neMats.soil);
+  soil.rotation.x = -Math.PI / 2;
+  soil.position.set(0, -0.05, mid);
+  soil.receiveShadow = true;
+  g.add(soil);
+  // Maizales: hileras de plantas altas a los dos lados (instanciadas)
+  const n = 4400;
+  const stalks = new THREE.InstancedMesh(new THREE.CylinderGeometry(0.05, 0.07, 2.4, 5), neMats.stalk, n);
+  const leafGeo = new THREE.BoxGeometry(1.1, 0.03, 0.14);
+  leafGeo.translate(0.5, 0, 0);
+  const leaves = new THREE.InstancedMesh(leafGeo, neMats.leaf, n * 3);
+  const ears = new THREE.InstancedMesh(new THREE.CapsuleGeometry(0.07, 0.25, 3, 6), neMats.tassel, n);
+  let li = 0, ei = 0;
+  const lq = new THREE.Quaternion();
+  const tassels = new THREE.InstancedMesh(new THREE.ConeGeometry(0.08, 0.4, 4), neMats.tassel, n);
+  const m = new THREE.Matrix4(), q = new THREE.Quaternion(), p = new THREE.Vector3(), sc = new THREE.Vector3();
+  let i = 0;
+  for (let z = startZ - 5; z > endZ + 5 && i < n; z -= 1.6) {
+    for (const side of [-1, 1]) {
+      for (let row = 0; row < 5 && i < n; row++) {
+        if (z < startZ - 300 && z > startZ - 380 && side > 0) continue; // claro para Carhenge
+        const x = side * (HALF_W + 3 + row * 1.4 + Math.random() * 0.4);
+        const s = 0.85 + Math.random() * 0.35;
+        sc.set(s, s, s);
+        q.setFromEuler(new THREE.Euler(0, Math.random() * 3, 0));
+        stalks.setMatrixAt(i, m.compose(p.set(x, 1.2 * s, z), q, sc));
+        for (let k = 0; k < 3; k++) {
+          lq.setFromEuler(new THREE.Euler(0, Math.random() * 6.3, 0.35 + Math.random() * 0.4, 'YZX'));
+          leaves.setMatrixAt(li++, m.compose(p.set(x, (0.7 + k * 0.55) * s, z), lq, sc));
+        }
+        if (Math.random() < 0.5) ears.setMatrixAt(ei++, m.compose(p.set(x + 0.1, 1.3 * s, z), q, sc));
+        tassels.setMatrixAt(i, m.compose(p.set(x, 2.5 * s, z), q, sc));
+        i++;
+      }
+    }
+  }
+  stalks.count = tassels.count = i;
+  leaves.count = li; ears.count = ei;
+  g.add(stalks, leaves, tassels, ears);
+  // Chimney Rock a lo lejos
+  for (const [x, z] of [[-110, -250], [130, -900]]) {
+    const cr = new THREE.Group();
+    const baseCone = new THREE.Mesh(new THREE.ConeGeometry(26, 22, 10), neMats.rock);
+    baseCone.position.y = 11;
+    const spire = new THREE.Mesh(new THREE.CylinderGeometry(2.4, 4, 26, 8), neMats.rockDark);
+    spire.position.y = 33;
+    const tip = new THREE.Mesh(new THREE.ConeGeometry(2.4, 4, 8), neMats.rockDark);
+    tip.position.y = 48;
+    cr.add(baseCone, spire, tip);
+    cr.position.set(x, 0, startZ + z);
+    g.add(cr);
+  }
+  // Carhenge: autos parados en círculo, con algunos encima
+  const ch = new THREE.Group();
+  const R = 9;
+  for (let k = 0; k < 12; k++) {
+    const a = (k / 12) * Math.PI * 2;
+    const c = makeCarhengeCar();
+    c.position.set(Math.cos(a) * R, 0, Math.sin(a) * R);
+    c.rotation.y = -a + Math.PI / 2;
+    ch.add(c);
+    if (k % 2 === 0) {
+      const top = box(1.6, 1.4, 4.6, neMats.carGray);
+      const a2 = a + Math.PI / 12;
+      top.position.set(Math.cos(a2) * R, 4.9, Math.sin(a2) * R);
+      top.rotation.y = -a2;
+      ch.add(top);
+    }
+  }
+  ch.position.set(HALF_W + 18, 0, startZ - 340);
+  g.add(ch);
+  // Tren de carga que avanza paralelo a la ruta
+  const train = new THREE.Group();
+  const loco = box(3, 4, 10, mat(0xf2c14e));
+  loco.position.set(0, 2.6, 0);
+  const locoCab = box(3, 1.6, 3, mat(0xc8102e));
+  locoCab.position.set(0, 5.2, 2.5);
+  train.add(loco, locoCab);
+  for (let k = 1; k <= 14; k++) {
+    const car = box(3, 3.6, 12, neMats.boxcar[k % neMats.boxcar.length]);
+    car.position.set(0, 2.4, k * 13);
+    train.add(car);
+  }
+  const rail = new THREE.Mesh(new THREE.BoxGeometry(3.4, 0.2, len), desertMats.metal);
+  rail.position.set(-60, 0.1, mid);
+  g.add(rail);
+  train.position.set(-60, 0, startZ);
+  g.add(train);
+  animated.push((dt, t) => { train.position.z = startZ - ((t * 12) % (len - 200)); });
+  // Vacas, molinos y bandera
+  for (let k = 0; k < 10; k++) {
+    const c = makeCow();
+    c.position.set((k % 2 ? 1 : -1) * (22 + Math.random() * 25), 0, startZ - 40 - Math.random() * (len - 80));
+    c.rotation.y = Math.random() * Math.PI * 2;
+    g.add(c);
+  }
+  for (const [x, z] of [[30, -150], [-34, -620], [32, -1000]]) {
+    const w = makeWindmill(); w.position.set(x, 0, startZ + z); g.add(w);
+  }
+  const boards = [
+    [textTex([['WELCOME TO', 46, 70], ['NEBRASKA', 100, 155], ['The Cornhusker State', 34, 225]], { bg: '#c8102e', fg: '#fff', border: '#fff' }), -1, -25],
+    [textTex([['CARHENGE', 90, 95], ['← ¡a la derecha!', 44, 185]], { bg: '#2f4f6f', fg: '#fff', border: '#fff' }), 1, -260],
+    [textTex([['NEBRASKA:', 70, 85], ['honestamente, no es para todos', 32, 180]], { bg: '#fff', fg: '#c8102e', border: '#c8102e' }), -1, -520],
+    [textTex([['OMAHA', 90, 90], ['STEAKS', 90, 185]], { bg: '#111', fg: '#f2c14e', border: '#f2c14e' }), 1, -780],
+    [textTex([['GO BIG RED!', 110, 128]], { bg: '#c8102e', fg: '#fff', border: '#fff' }), -1, -1020],
+  ];
+  for (const [tex, side, z] of boards) {
+    const b = makeBillboard(tex, 10, 4);
+    b.position.set(side * (HALF_W + 9), 0, startZ + z);
+    b.rotation.y = -side * 0.25;
+    g.add(b);
+  }
+  const flagTex = textTex([['★', 90, 80], ['NEBRASKA', 46, 160]], { w: 300, h: 200, bg: '#1e3f8f', fg: '#d4af37' });
+  const flag = makeFlag(flagTex);
+  flag.position.set(-(HALF_W + 2.2), 0, startZ - 45);
+  g.add(flag);
+  scene.add(g);
+}
+buildNebraska(NE_START_Z, NE_END_Z);
+
+function makeNebraskaObstacle(g, type) {
+  if (type === 'low') {
+    // Bebedero de ganado: saltar
+    const tank = new THREE.Mesh(new THREE.CylinderGeometry(0.7, 0.7, LANE_W * 0.85, 16, 1, false, 0, Math.PI), neMats.trough);
+    tank.rotation.z = Math.PI / 2; tank.rotation.x = Math.PI;
+    tank.position.y = 0.72;
+    const water = box(LANE_W * 0.84, 0.05, 1.3, neMats.water);
+    water.position.y = 0.62;
+    g.add(tank, water);
+    return [0, 0.8, 0.5];
+  }
+  if (type === 'high') {
+    // Barrera de paso a nivel bajada: pasar por abajo
+    const stripes = canvasTex((x, w, h) => {
+      for (let k = 0; k < 8; k++) { x.fillStyle = k % 2 ? '#c8102e' : '#f4f4f4'; x.fillRect((k * w) / 8, 0, w / 8 + 1, h); }
+    });
+    const arm = new THREE.Mesh(new THREE.BoxGeometry(LANE_W * 1.0, 0.3, 0.2), new THREE.MeshLambertMaterial({ map: stripes }));
+    arm.position.y = 1.55;
+    const post = box(0.25, 2.6, 0.25, neMats.white);
+    post.position.set(LANE_W * 0.47, 1.3, 0.3);
+    const cross = box(1.4, 0.2, 0.05, neMats.white);
+    cross.position.set(LANE_W * 0.47, 2.45, 0.3); cross.rotation.z = 0.6;
+    const cross2 = cross.clone(); cross2.rotation.z = -0.6;
+    const lamp = new THREE.Mesh(new THREE.SphereGeometry(0.16, 8, 6), new THREE.MeshBasicMaterial({ color: 0xff2b2b }));
+    lamp.position.set(LANE_W * 0.47, 1.9, 0.1);
+    g.add(arm, post, cross, cross2, lamp);
+    animated.push((dt, t) => { lamp.visible = Math.floor(t * 3) % 2 === 0; });
+    return [1.1, 1.8, 0.2];
+  }
+  if (type === 'car') {
+    // Choclo gigante tirado en la ruta: se puede saltar
+    const cob = new THREE.Mesh(new THREE.CapsuleGeometry(0.55, 1.4, 6, 12), neMats.cob);
+    cob.rotation.z = Math.PI / 2;
+    cob.position.y = 0.6;
+    g.add(cob);
+    for (const sx of [-1, 1]) {
+      const husk = new THREE.Mesh(new THREE.ConeGeometry(0.6, 1.4, 6), neMats.husk);
+      husk.rotation.z = sx * Math.PI / 2;
+      husk.position.set(sx * 1.05, 0.6, 0);
+      g.add(husk);
+    }
+    return [0, 1.55, 0.7];
+  }
+  // Camión con acoplado de ganado: cambiarse de carril
+  const cab = box(LANE_W * 0.75, 2.4, 2.2, neMats.red);
+  cab.position.set(0, 1.5, -2.6);
+  const glass = box(LANE_W * 0.7, 0.8, 0.05, desertMats.dark);
+  glass.position.set(0, 2.1, -3.71);
+  const trailer = box(LANE_W * 0.8, 2.6, 5, neMats.trailer);
+  trailer.position.set(0, 1.7, 1.1);
+  g.add(cab, glass, trailer);
+  for (let k = 0; k < 6; k++) {
+    for (const sx of [-1, 1]) {
+      const slot = box(0.05, 0.25, 0.55, desertMats.dark);
+      slot.position.set(sx * LANE_W * 0.401, 2.3, -1 + k * 0.8);
+      g.add(slot);
+    }
+  }
+  for (const zz of [-2.6, 0, 2.6]) {
+    const wheel = new THREE.Mesh(new THREE.CylinderGeometry(0.45, 0.45, LANE_W * 0.82, 12), desertMats.dark);
+    wheel.rotation.z = Math.PI / 2; wheel.position.set(0, 0.45, zz);
+    g.add(wheel);
+  }
+  return [0, 2.8, 3.7];
+}
+
 function makeKansasObstacle(g, type) {
   if (type === 'low') {
     // Cajones de choclos: saltar
@@ -1067,7 +1274,7 @@ function makeOklahomaObstacle(g, type) {
 function updateScenery(dt, t) { for (const f of animated) f(dt, t); }
 function hideBuildingsInDesert(b) {
   const z = b.position.z;
-  b.visible = !((z < DESERT_START_Z + 25 && z > DESERT_END_Z - 25) || (z < OK_START_Z + 25 && z > OK_END_Z - 25) || (z < KS_START_Z + 25 && z > KS_END_Z - 25));
+  b.visible = !((z < DESERT_START_Z + 25 && z > DESERT_END_Z - 25) || (z < OK_START_Z + 25 && z > OK_END_Z - 25) || (z < KS_START_Z + 25 && z > KS_END_Z - 25) || (z < NE_START_Z + 25 && z > NE_END_Z - 25));
 }
 
 // Obstáculos del desierto (misma caja de choque que los de la ciudad)
@@ -1140,6 +1347,7 @@ function zoneAt(z) {
   if (z <= DESERT_START_Z && z > DESERT_END_Z) return 'desert';
   if (z <= OK_START_Z && z > OK_END_Z) return 'oklahoma';
   if (z <= KS_START_Z && z > KS_END_Z) return 'kansas';
+  if (z <= NE_START_Z && z > NE_END_Z) return 'nebraska';
   return 'city';
 }
 function applyAmbience(z) {
@@ -1148,12 +1356,13 @@ function applyAmbience(z) {
   const fd = zoneFactor(z, DESERT_START_Z, DESERT_END_Z, true);
   const fo = zoneFactor(z, OK_START_Z, OK_END_Z, true);
   const fk = zoneFactor(z, KS_START_Z, KS_END_Z, true);
-  scene.background.copy(SKY).lerp(DESERT_SKY, fd * 0.7).lerp(OK_SKY, fo * 0.8).lerp(KS_SKY, fk * 0.7).lerp(MINE_DARK, fm).lerp(TUNNEL_DARK, ft);
+  const fn = zoneFactor(z, NE_START_Z, NE_END_Z, true);
+  scene.background.copy(SKY).lerp(DESERT_SKY, fd * 0.7).lerp(OK_SKY, fo * 0.8).lerp(KS_SKY, fk * 0.7).lerp(NE_SKY, fn * 0.7).lerp(MINE_DARK, fm).lerp(TUNNEL_DARK, ft);
   scene.fog.color.copy(scene.background);
   const f = Math.max(fm, ft);
   scene.fog.far = VIEW_AHEAD - fm * 65 - ft * 50;
   sun.intensity = 1.6 - f * 1.3 + fd * 0.3;
-  sidewalk.material.color.setHex(0xb9b2a5).lerp(desertMats.sand.color, fd).lerp(okMats.wheat.color, fo).lerp(ksMats.grass.color, fk);
+  sidewalk.material.color.setHex(0xb9b2a5).lerp(desertMats.sand.color, fd).lerp(okMats.wheat.color, fo).lerp(ksMats.grass.color, fk).lerp(neMats.soil.color, fn);
   sun.intensity -= fo * 0.35;
   hemi.intensity = 1.1 - fm * 0.35 - ft * 0.45;
   hemi.color.setHex(0xffffff).lerp(new THREE.Color(0xffc38a), fm);
@@ -1387,6 +1596,8 @@ function makeObstacle(type, lane, zone = 'city') {
     hit = makeOklahomaObstacle(g, type);
   } else if (zone === 'kansas') {
     hit = makeKansasObstacle(g, type);
+  } else if (zone === 'nebraska') {
+    hit = makeNebraskaObstacle(g, type);
   } else if (type === 'low') {
     const b = box(LANE_W * 0.85, 0.8, 0.4, obstacleMats.low);
     b.position.y = 0.4;
