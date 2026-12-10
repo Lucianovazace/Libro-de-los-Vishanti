@@ -624,7 +624,7 @@ function makeBison() {
   return g;
 }
 // Tornado a lo lejos, con una vaca dando vueltas
-function makeTornado() {
+function makeTornado(passenger = makeCow) {
   const g = new THREE.Group();
   const funnel = new THREE.Group();
   for (let i = 0; i < 9; i++) {
@@ -636,7 +636,7 @@ function makeTornado() {
   const cloud = new THREE.Mesh(new THREE.SphereGeometry(22, 16, 8), new THREE.MeshLambertMaterial({ color: 0x5d636b }));
   cloud.scale.set(1.4, 0.25, 1);
   cloud.position.y = 38;
-  const cow = makeCow();
+  const cow = passenger();
   cow.scale.setScalar(1.3);
   const orbit = new THREE.Group();
   orbit.add(cow);
@@ -769,6 +769,238 @@ function buildOklahoma(startZ, endZ) {
 }
 buildOklahoma(OK_START_Z, OK_END_Z);
 
+// ---------- Kansas (entre ~3,2 y 3,8 km): girasoles, trigo y el camino de ladrillos amarillos ----------
+const KS_START_Z = -6400, KS_END_Z = -7600;
+const KS_SKY = new THREE.Color(0xb3dcff);
+const ksMats = {
+  grass: mat(0x8fb34a), stem: mat(0x4f7d2a), petal: mat(0xf7c600), center: mat(0x5a3a1a),
+  combine: mat(0xc62828), combineDark: mat(0x7f1d1d), concrete: mat(0xe6e2d8), twine: mat(0xc8a165), twineDark: mat(0x9c7a46),
+  corn: mat(0xf2d14b), crate: mat(0x9c6b3c), pipe: mat(0xb0bec5), house: mat(0xf4ede1), roofGray: mat(0x6d6d6d), straw: mat(0xe6c55a),
+};
+function brickTex() {
+  return canvasTex((x, w, h) => {
+    x.fillStyle = '#c9a227'; x.fillRect(0, 0, w, h);
+    for (let row = 0; row < 16; row++) {
+      const off = row % 2 ? 8 : 0;
+      for (let col = -1; col < 9; col++) {
+        x.fillStyle = ['#f2d14b', '#e8c53a', '#f5da62'][(row + col) % 3];
+        x.fillRect(col * 16 + off + 1, row * 8 + 1, 14, 6);
+      }
+    }
+    x.fillStyle = 'rgba(120,80,20,.55)';
+    x.fillRect(w / 3 - 1, 0, 2, h); x.fillRect((2 * w) / 3 - 1, 0, 2, h);
+  });
+}
+function makeFarmhouse() {
+  const g = new THREE.Group();
+  const body = box(3, 2.4, 3.4, ksMats.house);
+  body.position.y = 1.2;
+  const roof = new THREE.Mesh(new THREE.ConeGeometry(2.7, 1.6, 4), ksMats.roofGray);
+  roof.rotation.y = Math.PI / 4; roof.position.y = 3.2;
+  const door = box(0.7, 1.3, 0.05, mat(0x7a5230));
+  door.position.set(0, 0.65, -1.72);
+  g.add(body, roof, door);
+  return g;
+}
+function makeScarecrow() {
+  const g = new THREE.Group();
+  const post = box(0.15, 3, 0.15, desertMats.wood);
+  post.position.y = 1.5;
+  const arms = box(2, 0.12, 0.12, desertMats.wood);
+  arms.position.y = 2.3;
+  const shirt = box(0.8, 0.9, 0.35, mat(0x3b6ea8));
+  shirt.position.y = 2.1;
+  const head = new THREE.Mesh(new THREE.SphereGeometry(0.3, 10, 8), ksMats.straw);
+  head.position.y = 2.85;
+  const hat = new THREE.Mesh(new THREE.ConeGeometry(0.45, 0.6, 10), mat(0x5c3a1e));
+  hat.position.y = 3.25;
+  g.add(post, arms, shirt, head, hat);
+  return g;
+}
+function ksFlagTex() {
+  const c = document.createElement('canvas');
+  c.width = 300; c.height = 200;
+  const x = c.getContext('2d');
+  x.fillStyle = '#1e3f8f'; x.fillRect(0, 0, 300, 200);
+  x.fillStyle = '#f7c600';
+  for (let i = 0; i < 12; i++) { const a = (i / 12) * Math.PI * 2; x.beginPath(); x.ellipse(150 + Math.cos(a) * 22, 70 + Math.sin(a) * 22, 14, 6, a, 0, Math.PI * 2); x.fill(); }
+  x.fillStyle = '#5a3a1a'; x.beginPath(); x.arc(150, 70, 14, 0, Math.PI * 2); x.fill();
+  x.fillStyle = '#f7c600'; x.font = 'bold 40px sans-serif'; x.textAlign = 'center'; x.fillText('KANSAS', 150, 170);
+  const t = new THREE.CanvasTexture(c);
+  t.colorSpace = THREE.SRGBColorSpace;
+  return t;
+}
+function buildKansas(startZ, endZ) {
+  const g = new THREE.Group();
+  const len = startZ - endZ, mid = (startZ + endZ) / 2;
+  const field = new THREE.Mesh(new THREE.PlaneGeometry(400, len + 80), ksMats.grass);
+  field.rotation.x = -Math.PI / 2;
+  field.position.set(0, -0.01, mid);
+  field.receiveShadow = true;
+  g.add(field);
+  // Camino de ladrillos amarillos sobre la ruta
+  const bt = brickTex();
+  bt.repeat.set(1, len / 4);
+  const bricks = new THREE.Mesh(new THREE.PlaneGeometry(LANE_W * 3 + 0.6, len), new THREE.MeshLambertMaterial({ map: bt }));
+  bricks.rotation.x = -Math.PI / 2;
+  bricks.position.set(0, 0.006, mid);
+  bricks.receiveShadow = true;
+  g.add(bricks);
+  // Campos de girasoles (instanciados)
+  const n = 1400;
+  const stems = new THREE.InstancedMesh(new THREE.CylinderGeometry(0.05, 0.06, 1.6, 5), ksMats.stem, n);
+  const heads = new THREE.InstancedMesh(new THREE.CylinderGeometry(0.38, 0.38, 0.08, 10), ksMats.petal, n);
+  const centers = new THREE.InstancedMesh(new THREE.CylinderGeometry(0.18, 0.18, 0.1, 8), ksMats.center, n);
+  const m = new THREE.Matrix4(), q = new THREE.Quaternion(), p = new THREE.Vector3(), sc = new THREE.Vector3(1, 1, 1);
+  const face = new THREE.Quaternion().setFromEuler(new THREE.Euler(Math.PI / 2 - 0.25, 0, 0));
+  let i = 0;
+  for (const [x0, x1, z0, z1] of [[-34, -8, -20, -300], [8, 40, -380, -700], [-40, -9, -760, -1100], [9, 30, -60, -260]]) {
+    for (let k = 0; k < n / 4 && i < n; k++) {
+      const x = x0 + Math.random() * (x1 - x0), z = startZ + z0 + Math.random() * (z1 - z0);
+      const s = 0.8 + Math.random() * 0.5;
+      sc.set(s, s, s);
+      m.compose(p.set(x, 0.8 * s, z), q.identity(), sc); stems.setMatrixAt(i, m);
+      m.compose(p.set(x, 1.65 * s, z), face, sc); heads.setMatrixAt(i, m);
+      m.compose(p.set(x, 1.65 * s + 0.01, z - 0.04), face, sc); centers.setMatrixAt(i, m);
+      i++;
+    }
+  }
+  stems.count = heads.count = centers.count = i;
+  g.add(stems, heads, centers);
+  // Elevadores de grano
+  for (const [x, z] of [[-30, -150], [34, -560], [-36, -980]]) {
+    const el = new THREE.Group();
+    for (let k = 0; k < 4; k++) {
+      const c = new THREE.Mesh(new THREE.CylinderGeometry(1.6, 1.6, 16, 16), ksMats.concrete);
+      c.position.set(k * 3.2, 8, 0);
+      el.add(c);
+    }
+    const head = box(3, 4, 3, ksMats.concrete);
+    head.position.set(4.8, 18, 0);
+    const label = new THREE.Mesh(new THREE.PlaneGeometry(9, 1.6), new THREE.MeshBasicMaterial({ map: textTex([['KANSAS CO-OP', 90, 128]], { w: 1024, h: 256, bg: '#e6e2d8', fg: '#1e3f8f' }) }));
+    label.position.set(4.8, 13, 1.65);
+    el.add(head, label);
+    el.position.set(x, 0, startZ + z);
+    el.rotation.y = x < 0 ? 0.4 : -0.4;
+    g.add(el);
+  }
+  // Tornado llevándose una casa de granja
+  for (const [x, z] of [[-100, -350], [120, -850]]) {
+    const t = makeTornado(makeFarmhouse);
+    t.userData.x0 = x;
+    t.position.set(x, 0, startZ + z);
+    g.add(t);
+  }
+  // Espantapájaros, vacas, molinos y granjas
+  for (let k = 0; k < 10; k++) {
+    const s = makeScarecrow();
+    const side = k % 2 ? 1 : -1;
+    s.position.set(side * (12 + Math.random() * 20), 0, startZ - 30 - Math.random() * (len - 60));
+    s.rotation.y = Math.random() * 0.6 - 0.3;
+    g.add(s);
+  }
+  for (let k = 0; k < 8; k++) {
+    const c = makeCow();
+    c.position.set((k % 2 ? 1 : -1) * (20 + Math.random() * 25), 0, startZ - 50 - Math.random() * (len - 100));
+    c.rotation.y = Math.random() * Math.PI * 2;
+    g.add(c);
+  }
+  for (const [x, z] of [[30, -220], [-32, -640], [28, -1050]]) {
+    const w = makeWindmill(); w.position.set(x, 0, startZ + z); g.add(w);
+  }
+  for (const [x, z] of [[24, -460], [-26, -820]]) {
+    const h = makeFarmhouse(); h.scale.setScalar(1.6); h.position.set(x, 0, startZ + z); h.rotation.y = x < 0 ? 0.5 : -0.5; g.add(h);
+  }
+  // Carteles y bandera
+  const boards = [
+    [textTex([['WELCOME TO', 46, 70], ['KANSAS', 110, 155], ['The Sunflower State', 34, 225]], { bg: '#1e3f8f', fg: '#f7c600', border: '#f7c600' }), -1, -25, 10, 5],
+    [textTex([["WORLD'S LARGEST", 56, 80], ['BALL OF TWINE →', 62, 170]], { bg: '#fff', fg: '#5c3a1e', border: '#c8a165' }), 1, -280, 10, 4],
+    [textTex([['KANSAS CITY', 64, 90], ['BBQ & RIBS', 64, 185]], { bg: '#5c1a1a', fg: '#ffd23f', border: '#ffd23f' }), -1, -600, 10, 4],
+    [textTex([['KANSAS:', 70, 85], ['más plano que una tortilla', 40, 180]], { bg: '#f7c600', fg: '#1e3f8f', border: '#1e3f8f' }), 1, -900, 10, 4],
+  ];
+  for (const [tex, side, z, w, h] of boards) {
+    const b = makeBillboard(tex, w, h);
+    b.position.set(side * (HALF_W + 7), 0, startZ + z);
+    b.rotation.y = -side * 0.25;
+    g.add(b);
+  }
+  const flag = makeFlag(ksFlagTex());
+  flag.position.set(-(HALF_W + 4), 0, startZ - 45);
+  g.add(flag);
+  scene.add(g);
+}
+buildKansas(KS_START_Z, KS_END_Z);
+
+function makeKansasObstacle(g, type) {
+  if (type === 'low') {
+    // Cajones de choclos: saltar
+    for (const sx of [-0.6, 0.6]) {
+      const crate = box(1.1, 0.6, 0.8, ksMats.crate);
+      crate.position.set(sx, 0.3, 0);
+      g.add(crate);
+      for (let k = 0; k < 4; k++) {
+        const corn = new THREE.Mesh(new THREE.CapsuleGeometry(0.09, 0.35, 3, 6), ksMats.corn);
+        corn.rotation.z = Math.PI / 2;
+        corn.position.set(sx - 0.33 + k * 0.22, 0.68, (k % 2) * 0.15 - 0.07);
+        g.add(corn);
+      }
+    }
+    return [0, 0.8, 0.25];
+  }
+  if (type === 'high') {
+    // Brazo de un regador de pivote: pasar por abajo
+    const pipe = new THREE.Mesh(new THREE.CylinderGeometry(0.18, 0.18, LANE_W * 1.05, 10), ksMats.pipe);
+    pipe.rotation.z = Math.PI / 2;
+    pipe.position.y = 1.6;
+    g.add(pipe);
+    for (const sx of [-1, 1]) {
+      const legA = box(0.1, 1.9, 0.1, ksMats.pipe);
+      legA.position.set(sx * LANE_W * 0.45, 0.95, -0.2); legA.rotation.x = 0.15;
+      const legB = box(0.1, 1.9, 0.1, ksMats.pipe);
+      legB.position.set(sx * LANE_W * 0.45, 0.95, 0.2); legB.rotation.x = -0.15;
+      g.add(legA, legB);
+    }
+    for (let k = -2; k <= 2; k++) {
+      const drop = new THREE.Mesh(new THREE.CylinderGeometry(0.02, 0.02, 0.5, 4), ksMats.pipe);
+      drop.position.set(k * 0.5, 1.3, 0);
+      g.add(drop);
+    }
+    return [1.1, 1.8, 0.2];
+  }
+  if (type === 'car') {
+    // La bola de hilo más grande del mundo (versión de bolsillo): se puede saltar
+    const ball = new THREE.Mesh(new THREE.SphereGeometry(0.78, 18, 14), ksMats.twine);
+    ball.position.y = 0.78;
+    ball.castShadow = true;
+    g.add(ball);
+    for (let k = 0; k < 5; k++) {
+      const ring = new THREE.Mesh(new THREE.TorusGeometry(0.79, 0.025, 4, 28), ksMats.twineDark);
+      ring.position.y = 0.78;
+      ring.rotation.set(Math.random() * 3, Math.random() * 3, 0);
+      g.add(ring);
+    }
+    return [0, 1.55, 0.8];
+  }
+  // Cosechadora roja: cambiarse de carril
+  const body = box(LANE_W * 0.75, 2.2, 4.5, ksMats.combine);
+  body.position.set(0, 1.6, 0.6);
+  const cab = box(LANE_W * 0.55, 1.2, 1.3, desertMats.dark);
+  cab.position.set(0, 3.3, -0.8);
+  const header = box(LANE_W * 0.95, 0.7, 1, ksMats.combineDark);
+  header.position.set(0, 0.6, -2.2);
+  const reel = new THREE.Mesh(new THREE.CylinderGeometry(0.45, 0.45, LANE_W * 0.9, 10), ksMats.corn);
+  reel.rotation.z = Math.PI / 2; reel.position.set(0, 1.1, -2.3);
+  const spout = new THREE.Mesh(new THREE.CylinderGeometry(0.15, 0.15, 2.4, 8), ksMats.combine);
+  spout.rotation.z = Math.PI / 2.6; spout.position.set(0.9, 2.9, 1.4);
+  g.add(body, cab, header, reel, spout);
+  for (const sx of [-1, 1]) {
+    const wheel = new THREE.Mesh(new THREE.CylinderGeometry(0.85, 0.85, 0.5, 14), desertMats.dark);
+    wheel.rotation.z = Math.PI / 2; wheel.position.set(sx * LANE_W * 0.4, 0.85, -0.4);
+    g.add(wheel);
+  }
+  return [0, 2.8, 2.7];
+}
+
 function makeOklahomaObstacle(g, type) {
   if (type === 'low') {
     // Cerca de madera para saltar
@@ -835,7 +1067,7 @@ function makeOklahomaObstacle(g, type) {
 function updateScenery(dt, t) { for (const f of animated) f(dt, t); }
 function hideBuildingsInDesert(b) {
   const z = b.position.z;
-  b.visible = !((z < DESERT_START_Z + 25 && z > DESERT_END_Z - 25) || (z < OK_START_Z + 25 && z > OK_END_Z - 25));
+  b.visible = !((z < DESERT_START_Z + 25 && z > DESERT_END_Z - 25) || (z < OK_START_Z + 25 && z > OK_END_Z - 25) || (z < KS_START_Z + 25 && z > KS_END_Z - 25));
 }
 
 // Obstáculos del desierto (misma caja de choque que los de la ciudad)
@@ -907,6 +1139,7 @@ function zoneAt(z) {
   if (z <= TUNNEL_START_Z && z > TUNNEL_END_Z) return 'tunnel';
   if (z <= DESERT_START_Z && z > DESERT_END_Z) return 'desert';
   if (z <= OK_START_Z && z > OK_END_Z) return 'oklahoma';
+  if (z <= KS_START_Z && z > KS_END_Z) return 'kansas';
   return 'city';
 }
 function applyAmbience(z) {
@@ -914,12 +1147,13 @@ function applyAmbience(z) {
   const ft = zoneFactor(z, TUNNEL_START_Z, TUNNEL_END_Z, true);
   const fd = zoneFactor(z, DESERT_START_Z, DESERT_END_Z, true);
   const fo = zoneFactor(z, OK_START_Z, OK_END_Z, true);
-  scene.background.copy(SKY).lerp(DESERT_SKY, fd * 0.7).lerp(OK_SKY, fo * 0.8).lerp(MINE_DARK, fm).lerp(TUNNEL_DARK, ft);
+  const fk = zoneFactor(z, KS_START_Z, KS_END_Z, true);
+  scene.background.copy(SKY).lerp(DESERT_SKY, fd * 0.7).lerp(OK_SKY, fo * 0.8).lerp(KS_SKY, fk * 0.7).lerp(MINE_DARK, fm).lerp(TUNNEL_DARK, ft);
   scene.fog.color.copy(scene.background);
   const f = Math.max(fm, ft);
   scene.fog.far = VIEW_AHEAD - fm * 65 - ft * 50;
   sun.intensity = 1.6 - f * 1.3 + fd * 0.3;
-  sidewalk.material.color.setHex(0xb9b2a5).lerp(desertMats.sand.color, fd).lerp(okMats.wheat.color, fo);
+  sidewalk.material.color.setHex(0xb9b2a5).lerp(desertMats.sand.color, fd).lerp(okMats.wheat.color, fo).lerp(ksMats.grass.color, fk);
   sun.intensity -= fo * 0.35;
   hemi.intensity = 1.1 - fm * 0.35 - ft * 0.45;
   hemi.color.setHex(0xffffff).lerp(new THREE.Color(0xffc38a), fm);
@@ -1151,6 +1385,8 @@ function makeObstacle(type, lane, zone = 'city') {
     hit = makeDesertObstacle(g, type);
   } else if (zone === 'oklahoma') {
     hit = makeOklahomaObstacle(g, type);
+  } else if (zone === 'kansas') {
+    hit = makeKansasObstacle(g, type);
   } else if (type === 'low') {
     const b = box(LANE_W * 0.85, 0.8, 0.4, obstacleMats.low);
     b.position.y = 0.4;
