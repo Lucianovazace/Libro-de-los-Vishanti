@@ -10,7 +10,8 @@ const JUMP_V = 13.5;
 const SLIDE_TIME = 0.75;
 const VIEW_AHEAD = 140;
 
-import { LINES } from './chistes.js';
+import { LINES as LINES_MX, LINES_DINERO, LINES_PIBE } from './chistes.js';
+let LINES = LINES_MX;
 import { loadSkins, updateSkins, animateSkin } from './skins.js';
 
 const pick = (a) => a[Math.floor(Math.random() * a.length)];
@@ -1491,6 +1492,153 @@ const agent = makeCharacter({ shirt: 0x1d3557, pants: 0x10182a, skin: 0xf1c6a8, 
 // La etiqueta va en +z del cuerpo y el agente mira a -z sin rotar: así la cámara ve su espalda.
 scene.add(agent);
 
+// ---------- Modo Dinero: Don Billete (disfrazado de plata) y el Recaudador ----------
+const billTex = canvasTex((x, w, h) => {
+  x.fillStyle = '#7fb069'; x.fillRect(0, 0, w, h);
+  x.strokeStyle = '#2d6a4f'; x.lineWidth = 8; x.strokeRect(8, 8, w - 16, h - 16);
+  x.beginPath(); x.arc(w / 2, h / 2, w * 0.3, 0, Math.PI * 2); x.fillStyle = '#b7e4c7'; x.fill();
+  x.fillStyle = '#1b4332'; x.font = `bold ${w * 0.5}px sans-serif`; x.textAlign = 'center'; x.textBaseline = 'middle';
+  x.fillText('$', w / 2, h / 2 + 4);
+  x.font = `bold ${w * 0.14}px sans-serif`;
+  x.fillText('100', w * 0.18, h * 0.14); x.fillText('100', w * 0.82, h * 0.86);
+}, 256, 300);
+billTex.wrapS = billTex.wrapT = THREE.ClampToEdgeWrapping;
+const coinTex = canvasTex((x, w, h) => {
+  x.fillStyle = '#f2c14e'; x.fillRect(0, 0, w, h);
+  x.strokeStyle = '#b8860b'; x.lineWidth = 10; x.beginPath(); x.arc(w / 2, h / 2, w / 2 - 8, 0, Math.PI * 2); x.stroke();
+  x.fillStyle = '#8a6100'; x.font = `bold ${w * 0.62}px sans-serif`; x.textAlign = 'center'; x.textBaseline = 'middle';
+  x.fillText('$', w / 2, h / 2 + 4);
+});
+coinTex.wrapS = coinTex.wrapT = THREE.ClampToEdgeWrapping;
+const coinMats = [mat(0xd4a017), new THREE.MeshLambertMaterial({ map: coinTex }), new THREE.MeshLambertMaterial({ map: coinTex })];
+
+const moneyHat = new THREE.Group();
+// Galera verde con una moneda de oro gigante adelante
+const topHat = new THREE.Mesh(new THREE.CylinderGeometry(0.24, 0.24, 0.42, 18), mat(0x2d6a4f));
+topHat.position.y = 2.38;
+const topBrim = new THREE.Mesh(new THREE.CylinderGeometry(0.4, 0.4, 0.04, 18), mat(0x2d6a4f));
+topBrim.position.y = 2.18;
+const hatCoin = new THREE.Mesh(new THREE.CylinderGeometry(0.17, 0.17, 0.05, 20), coinMats);
+hatCoin.rotation.x = Math.PI / 2;
+hatCoin.position.set(0, 2.38, 0.26);
+moneyHat.add(topHat, topBrim, hatCoin);
+// El disfraz: un billete gigante tipo sándwich, con el $ adelante y atrás
+const billMats = [mat(0x2d6a4f), mat(0x2d6a4f), mat(0x2d6a4f), mat(0x2d6a4f),
+  new THREE.MeshLambertMaterial({ map: billTex }), new THREE.MeshLambertMaterial({ map: billTex })];
+const bill = new THREE.Mesh(new THREE.BoxGeometry(1.05, 1.25, 0.5), billMats);
+bill.position.y = 1.22;
+bill.castShadow = true;
+moneyHat.add(bill);
+const moneyRunner = makeCharacter({ shirt: 0x40916c, pants: 0x1b4332, skin: 0xe0ac69, hat: moneyHat });
+
+const taxHat = new THREE.Group();
+const hair = new THREE.Mesh(new THREE.SphereGeometry(0.295, 16, 8, 0, Math.PI * 2, 0, Math.PI / 2.3), mat(0x3a3a3a));
+hair.position.y = 1.96;
+taxHat.add(hair);
+for (const sx of [-1, 1]) {
+  const lens = new THREE.Mesh(new THREE.TorusGeometry(0.08, 0.02, 6, 14), mat(0x111111));
+  lens.position.set(sx * 0.11, 1.98, -0.27);
+  taxHat.add(lens);
+}
+const tie = box(0.12, 0.5, 0.03, mat(0xc1121f));
+tie.position.set(0, 1.4, -0.23);
+const collar = box(0.3, 0.12, 0.03, mat(0xffffff));
+collar.position.set(0, 1.64, -0.225);
+taxHat.add(tie, collar);
+const taxman = makeCharacter({ shirt: 0x6c717c, pants: 0x3a3d44, skin: 0xe8c4a0, hat: taxHat, backLabel: makeLabel('FISCO', '#6c717c', '#ffffff') });
+const briefcase = box(0.14, 0.4, 0.55, mat(0x5c3a1e));
+briefcase.position.set(0, -0.95, 0);
+taxman.userData.arms[1].add(briefcase);
+
+// ---------- Modo Pibe: Nico (gorra, mochila, zapatillas) y el Señor Naranja ----------
+const kidHat = new THREE.Group();
+const kidCap = new THREE.Mesh(new THREE.SphereGeometry(0.3, 16, 8, 0, Math.PI * 2, 0, Math.PI / 2), mat(0x2a9d8f));
+kidCap.position.y = 1.98;
+const kidVisor = box(0.36, 0.04, 0.3, mat(0x2a9d8f));
+kidVisor.position.set(0, 2.0, 0.36); // gorra para atrás
+const backpack = box(0.6, 0.7, 0.3, mat(0xf77f00));
+backpack.position.set(0, 1.3, 0.36);
+const packPocket = box(0.42, 0.3, 0.08, mat(0xd35400));
+packPocket.position.set(0, 1.15, 0.54);
+kidHat.add(kidCap, kidVisor, backpack, packPocket);
+const kid = makeCharacter({ shirt: 0xffd23f, pants: 0x3a6ea5, skin: 0xd8a47f, hat: kidHat });
+for (const leg of kid.userData.legs) {
+  const shoe = box(0.3, 0.16, 0.42, mat(0xffffff));
+  shoe.position.set(0, -0.82, -0.06);
+  const sole = box(0.31, 0.05, 0.43, mat(0xe63946));
+  sole.position.set(0, -0.9, -0.06);
+  leg.add(shoe, sole);
+}
+kid.userData.body.scale.setScalar(0.85);
+
+const orangeHat = new THREE.Group();
+const blond = new THREE.Mesh(new THREE.SphereGeometry(0.31, 16, 8, 0, Math.PI * 2, 0, Math.PI / 2.2), mat(0xf4d35e));
+blond.position.y = 1.97;
+const swoop = new THREE.Mesh(new THREE.CapsuleGeometry(0.12, 0.42, 4, 10), mat(0xf4d35e));
+swoop.rotation.z = Math.PI / 2;
+swoop.position.set(0.03, 2.2, -0.2);
+orangeHat.add(blond, swoop);
+const longTie = box(0.13, 0.75, 0.03, mat(0xc1121f));
+longTie.position.set(0, 1.27, -0.23);
+const whiteCollar = box(0.32, 0.14, 0.03, mat(0xffffff));
+whiteCollar.position.set(0, 1.64, -0.225);
+orangeHat.add(longTie, whiteCollar);
+const orangeMan = makeCharacter({ shirt: 0x1f3a93, pants: 0x1f3a93, skin: 0xf08a3c, hat: orangeHat });
+orangeMan.userData.body.scale.set(1.12, 1, 1.15); // más ancho
+
+// Cada "elenco" se monta dentro del mismo personaje (runner / agent), así el resto del juego no cambia.
+function adoptBody(target, donor) {
+  target.add(donor.userData.body);
+  return { body: donor.userData.body, legs: donor.userData.legs, arms: donor.userData.arms };
+}
+runner.userData.variants = { mexicano: { ...runner.userData }, dinero: adoptBody(runner, moneyRunner), pibe: adoptBody(runner, kid) };
+agent.userData.variants = { mexicano: { ...agent.userData }, dinero: adoptBody(agent, taxman), pibe: adoptBody(agent, orangeMan) };
+delete runner.userData.variants.mexicano.variants;
+delete agent.userData.variants.mexicano.variants;
+
+const CASTS = {
+  mexicano: {
+    runner: 'Chuy', agent: 'Agente Johnson', agentShort: 'el agente', runnerIcon: '🏃', agentIcon: '👮',
+    item: '🌮', shoot: '🔫', lines: LINES_MX,
+    intro: 'Chuy sale de trabajar y el agente Johnson anda con ganas de cumplir su cuota. Corre, esquiva y junta tacos.',
+    escaped: 'Johnson va a tener que explicarle a su jefe.',
+  },
+  dinero: {
+    runner: 'Don Billete', agent: 'El Recaudador', agentShort: 'el recaudador', runnerIcon: '💵', agentIcon: '💼',
+    item: '🪙', shoot: '📄', lines: LINES_DINERO,
+    intro: 'Don Billete salió disfrazado de plata y el recaudador de impuestos quiere cobrarle hasta el disfraz. Corre, esquiva y junta monedas.',
+    escaped: 'El recaudador va a tener que llenar el formulario de contribuyente prófugo.',
+  },
+  pibe: {
+    runner: 'Nico', agent: 'El Señor Naranja', agentShort: 'el Señor Naranja', runnerIcon: '🧢', agentIcon: '🍊',
+    item: '⭐', shoot: '📄', lines: LINES_PIBE,
+    intro: 'Nico le hizo un dibujo en la pared al Señor Naranja y no le gustó cómo quedó el pelo. Corre, esquiva y junta estrellas.',
+    escaped: 'El Señor Naranja dice que igual ganó él, por muchísimo.',
+  },
+};
+let castId = 'mexicano';
+let CAST = CASTS.mexicano;
+function applyCast(id) {
+  if (!CASTS[id]) id = 'mexicano';
+  castId = id; CAST = CASTS[id]; LINES = CAST.lines;
+  for (const ch of [runner, agent]) {
+    const v = ch.userData.variants;
+    for (const k in v) v[k].body.visible = false;
+    Object.assign(ch.userData, v[id]);
+    // Si hay un modelo propio cargado (skins.js), el cuerpo armado acá queda oculto.
+    v[id].body.visible = !ch.userData.skin;
+  }
+  const t = (id2, txt) => { const el = document.getElementById(id2); if (el) el.textContent = txt; };
+  t('bubbleRunnerName', CAST.runner); t('bubbleAgentName', CAST.agent);
+  t('startIntro', CAST.intro);
+  t('mpIntro', `Uno es ${CAST.runner} y el otro es ${CAST.agentShort}. ${CAST.runner} gana si se aleja lo suficiente; ${CAST.agentShort} gana si lo alcanza.`);
+  t('roleRunner', `${CAST.runner} ${CAST.runnerIcon}`);
+  t('roleAgent', `${CAST.agent.replace(/^El /, '')} ${CAST.agentIcon}`);
+  t('shootBtn', CAST.shoot);
+  for (const b of document.querySelectorAll('[data-cast]')) b.className = b.dataset.cast === id ? 'sel' : 'alt';
+  localStorage.setItem('runner-cast', id);
+}
+
 // ---------- Obstáculos y tacos ----------
 const obstacleMats = {
   low: mat(0xf77f00),
@@ -1644,8 +1792,34 @@ const tacoGeo = {
   fill: new THREE.CylinderGeometry(0.36, 0.36, 0.16, 16, 1, false, 0, Math.PI),
 };
 const tacoMats = { shell: mat(0xf4c95d), fill: mat(0x7cb518), meat: mat(0x9c4a1a) };
+const coinGeo = new THREE.CylinderGeometry(0.36, 0.36, 0.08, 22);
+const starShape = new THREE.Shape();
+for (let i = 0; i < 10; i++) {
+  const r = i % 2 ? 0.17 : 0.42, a = (i / 10) * Math.PI * 2 + Math.PI / 2;
+  i ? starShape.lineTo(Math.cos(a) * r, Math.sin(a) * r) : starShape.moveTo(Math.cos(a) * r, Math.sin(a) * r);
+}
+const starGeo = new THREE.ExtrudeGeometry(starShape, { depth: 0.1, bevelEnabled: false });
+starGeo.translate(0, 0, -0.05);
+const starMat = new THREE.MeshLambertMaterial({ color: 0xffd23f, emissive: 0x6b5200 });
 function makeTaco(lane, y, z) {
   const g = new THREE.Group();
+  if (castId === 'pibe') {
+    const star = new THREE.Mesh(starGeo, starMat);
+    g.add(star);
+    g.position.set(lane * LANE_W, y, z);
+    g.userData = { lane, taken: false };
+    scene.add(g);
+    return g;
+  }
+  if (castId === 'dinero') {
+    const coin = new THREE.Mesh(coinGeo, coinMats);
+    coin.rotation.x = Math.PI / 2;
+    g.add(coin);
+    g.position.set(lane * LANE_W, y, z);
+    g.userData = { lane, taken: false };
+    scene.add(g);
+    return g;
+  }
   const shell = new THREE.Mesh(tacoGeo.shell, tacoMats.shell);
   shell.rotation.x = Math.PI / 2;
   const fill = new THREE.Mesh(tacoGeo.fill, tacoMats.fill);
@@ -1863,6 +2037,8 @@ function show(id) {
 }
 
 $('playBtn').onclick = startSolo;
+for (const b of document.querySelectorAll('[data-cast]')) b.onclick = () => { applyCast(b.dataset.cast); reset(null); };
+applyCast(localStorage.getItem('runner-cast') || 'mexicano');
 $('shootBtn').onclick = (e) => { e.currentTarget.blur(); agentShoot(); };
 $('againBtn').onclick = () => (mode === 'mp' ? requestRematch() : startSolo());
 $('mpBtn').onclick = () => { $('mpError').textContent = ''; show('mpMenu'); };
@@ -1897,8 +2073,8 @@ function beginRound(countdownSecs) {
   introT = mode === 'solo' ? 2.5 : 0;
   agentRel = 2.4;
   $('shootBtn').classList.toggle('hidden', !(mode === 'mp' && myRole === 'agent'));
-  ui.roleTag.textContent = mode === 'mp' ? (myRole === 'runner' ? 'Sos Chuy 🏃' : 'Sos el agente 👮') : '';
-  ui.chaseLabel.textContent = mode === 'mp' ? 'Distancia entre los dos' : 'Distancia con el agente';
+  ui.roleTag.textContent = mode === 'mp' ? (myRole === 'runner' ? `Sos ${CAST.runner} ${CAST.runnerIcon}` : `Sos ${CAST.agentShort} ${CAST.agentIcon}`) : '';
+  ui.chaseLabel.textContent = mode === 'mp' ? 'Distancia entre los dos' : `Distancia con ${CAST.agentShort}`;
   ui.tacos.classList.toggle('hidden', mode === 'mp' && myRole === 'agent');
   ensureWorld(Math.min(me.z, other.z));
   if (countdownSecs > 0) {
@@ -1931,6 +2107,8 @@ const SHOT_SPEED = 14; // cuánto más rápido que el corredor
 let shots = [];
 let nextShotT = 12, nextRandomTalk = 12, shotCooldown = 0;
 const shotMat = new THREE.MeshBasicMaterial({ color: 0xffd23f });
+const tariffMat = new THREE.MeshBasicMaterial({ map: textTex([['ARANCEL', 52, 80], ['200 %', 70, 170]], { w: 256, h: 256, bg: '#fff', fg: '#1f3a93', border: '#f08a3c' }) });
+const ticketMat = new THREE.MeshBasicMaterial({ map: textTex([['MULTA', 70, 70], ['$$$', 80, 170]], { w: 256, h: 256, bg: '#fff', fg: '#c1121f', border: '#c1121f' }) });
 const trailMat = new THREE.MeshBasicMaterial({ color: 0xff6b35, transparent: true, opacity: 0.6 });
 function clearShots() {
   if (marker) { scene.remove(marker); marker = null; }
@@ -1960,7 +2138,9 @@ function announceShot() {
 function fireShot(lane) {
   const R = runnerBody();
   const g = new THREE.Group();
-  const ball = new THREE.Mesh(new THREE.SphereGeometry(0.18, 10, 8), shotMat);
+  const ball = castId !== 'mexicano'
+    ? new THREE.Mesh(new THREE.BoxGeometry(0.5, 0.65, 0.04), castId === 'pibe' ? tariffMat : ticketMat)
+    : new THREE.Mesh(new THREE.SphereGeometry(0.18, 10, 8), shotMat);
   const trail = new THREE.Mesh(new THREE.CylinderGeometry(0.05, 0.13, 1.6, 8), trailMat);
   trail.rotation.x = Math.PI / 2;
   trail.position.z = 0.85;
@@ -2019,7 +2199,7 @@ function endSolo() {
   const best = Math.max(+localStorage.getItem('runner-best') || 0, d);
   localStorage.setItem('runner-best', best);
   ui.overTitle.textContent = '¡Te agarraron!';
-  ui.overText.innerHTML = `${pick(LINES.caught)}<br><br><b>${d} m</b> · 🌮 ${tacoCount} · Récord: ${best} m`;
+  ui.overText.innerHTML = `${pick(LINES.caught)}<br><br><b>${d} m</b> · ${CAST.item} ${tacoCount} · Récord: ${best} m`;
   $('againBtn').textContent = 'Otra vez';
   $('againBtn').disabled = false;
   $('overLeave').classList.add('hidden');
@@ -2163,7 +2343,7 @@ function update(dt, t) {
     ui.score.textContent = `${Math.floor(roundTime || 0)} s · ${Math.floor(d)} m`;
     ui.chase.style.width = `${Math.round(Math.max(0, Math.min(1, 1 - d / MP_ESCAPE)) * 100)}%`;
   }
-  ui.tacos.textContent = `🌮 ${tacoCount}`;
+  ui.tacos.textContent = `${CAST.item} ${tacoCount}`;
 }
 
 // ================= MULTIJUGADOR =================
@@ -2260,7 +2440,7 @@ function setupConn(c) {
     if (isHost) {
       $('lobbyStatus').textContent = '¡Tu amigo entró! Elegí tu personaje y empezá.';
       $('goBtn').disabled = false;
-      send({ t: 'role', hostRole });
+      send({ t: 'role', hostRole, cast: castId });
     } else {
       $('lobbyStatus').textContent = 'Conectado. Esperando que el anfitrión empiece…';
     }
@@ -2274,12 +2454,12 @@ function setHostRole(r) {
   hostRole = r;
   $('roleRunner').className = r === 'runner' ? 'sel' : 'alt';
   $('roleAgent').className = r === 'agent' ? 'sel' : 'alt';
-  if (isHost) send({ t: 'role', hostRole });
+  if (isHost) send({ t: 'role', hostRole, cast: castId });
 }
 
 function hostStartRound() {
   mpSeed = Math.floor(Math.random() * 2 ** 31);
-  send({ t: 'start', seed: mpSeed, hostRole });
+  send({ t: 'start', seed: mpSeed, hostRole, cast: castId });
   startMpRound(mpSeed, hostRole === 'runner' ? 'runner' : 'agent');
 }
 
@@ -2331,9 +2511,11 @@ function onData(m) {
   switch (m.t) {
     case 'role':
       hostRole = m.hostRole;
-      if (!isHost) $('lobbyStatus').textContent = `Conectado. Vas a ser ${m.hostRole === 'runner' ? 'el agente 👮' : 'Chuy 🏃'}. Esperando que el anfitrión empiece…`;
+      if (m.cast && m.cast !== castId) applyCast(m.cast);
+      if (!isHost) $('lobbyStatus').textContent = `Conectado. Vas a ser ${m.hostRole === 'runner' ? `${CAST.agentShort} ${CAST.agentIcon}` : `${CAST.runner} ${CAST.runnerIcon}`}. Esperando que el anfitrión empiece…`;
       break;
     case 'start':
+      if (m.cast && m.cast !== castId) applyCast(m.cast);
       startMpRound(m.seed, m.hostRole === 'runner' ? 'agent' : 'runner');
       break;
     case 's': {
@@ -2392,9 +2574,9 @@ function endMp(winner, time, tacosFromHost) {
   const tacosShown = myRole === 'runner' ? tacoCount : tacosFromHost;
   ui.overTitle.textContent = iWon ? '¡Ganaste!' : '¡Perdiste!';
   const how = winner === 'agent'
-    ? `El agente alcanzó a Chuy a los ${Math.floor(time)} s.<br>${pick(LINES.caught)}`
-    : `Chuy se escapó a los ${Math.floor(time)} s. Johnson va a tener que explicarle a su jefe.`;
-  ui.overText.innerHTML = how + (tacosShown != null ? `<br><br>🌮 ${tacosShown}` : '');
+    ? `${CAST.agent} alcanzó a ${CAST.runner} a los ${Math.floor(time)} s.<br>${pick(LINES.caught)}`
+    : `${CAST.runner} se escapó a los ${Math.floor(time)} s. ${CAST.escaped}`;
+  ui.overText.innerHTML = how + (tacosShown != null ? `<br><br>${CAST.item} ${tacosShown}` : '');
   $('againBtn').textContent = isHost ? 'Revancha (cambian roles)' : 'Esperando revancha…';
   $('againBtn').disabled = !isHost;
   $('overLeave').classList.remove('hidden');
