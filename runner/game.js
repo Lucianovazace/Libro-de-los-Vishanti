@@ -1611,8 +1611,8 @@ const CASTS = {
   },
   pibe: {
     runner: 'Nico', agent: 'El Señor Naranja', agentShort: 'el Señor Naranja', runnerIcon: '🧢', agentIcon: '🍊',
-    item: '⭐', shoot: '📄', lines: LINES_PIBE,
-    intro: 'Nico le hizo un dibujo en la pared al Señor Naranja y no le gustó cómo quedó el pelo. Corre, esquiva y junta estrellas.',
+    item: '🍭', shoot: '📄', lines: LINES_PIBE,
+    intro: 'Nico le hizo un dibujo en la pared al Señor Naranja y no le gustó cómo quedó el pelo. Corre, esquiva y junta chupetines.',
     escaped: 'El Señor Naranja dice que igual ganó él, por muchísimo.',
   },
 };
@@ -1793,19 +1793,34 @@ const tacoGeo = {
 };
 const tacoMats = { shell: mat(0xf4c95d), fill: mat(0x7cb518), meat: mat(0x9c4a1a) };
 const coinGeo = new THREE.CylinderGeometry(0.36, 0.36, 0.08, 22);
-const starShape = new THREE.Shape();
-for (let i = 0; i < 10; i++) {
-  const r = i % 2 ? 0.17 : 0.42, a = (i / 10) * Math.PI * 2 + Math.PI / 2;
-  i ? starShape.lineTo(Math.cos(a) * r, Math.sin(a) * r) : starShape.moveTo(Math.cos(a) * r, Math.sin(a) * r);
-}
-const starGeo = new THREE.ExtrudeGeometry(starShape, { depth: 0.1, bevelEnabled: false });
-starGeo.translate(0, 0, -0.05);
-const starMat = new THREE.MeshLambertMaterial({ color: 0xffd23f, emissive: 0x6b5200 });
+// Chupetín: disco con espiral de colores y palito
+const lolliTex = canvasTex((x, w, h) => {
+  x.fillStyle = '#ffffff'; x.fillRect(0, 0, w, h);
+  x.lineWidth = 14; x.lineCap = 'round';
+  const cols = ['#ff4d8d', '#ffd23f', '#3ec1d3', '#7bd389'];
+  for (let k = 0; k < 4; k++) {
+    x.strokeStyle = cols[k]; x.beginPath();
+    for (let a = 0; a < Math.PI * 6; a += 0.1) {
+      const r = (a / (Math.PI * 6)) * (w / 2 - 6), aa = a + (k * Math.PI) / 2;
+      x.lineTo(w / 2 + Math.cos(aa) * r, h / 2 + Math.sin(aa) * r);
+    }
+    x.stroke();
+  }
+}, 256, 256);
+lolliTex.wrapS = lolliTex.wrapT = THREE.ClampToEdgeWrapping;
+const lolliGeo = new THREE.CylinderGeometry(0.34, 0.34, 0.1, 24);
+const lolliMats = [mat(0xff4d8d), new THREE.MeshLambertMaterial({ map: lolliTex }), new THREE.MeshLambertMaterial({ map: lolliTex })];
+const stickGeo = new THREE.CylinderGeometry(0.03, 0.03, 0.6, 6);
+const stickMat = mat(0xffffff);
 function makeTaco(lane, y, z) {
   const g = new THREE.Group();
   if (castId === 'pibe') {
-    const star = new THREE.Mesh(starGeo, starMat);
-    g.add(star);
+    const candy = new THREE.Mesh(lolliGeo, lolliMats);
+    candy.rotation.x = Math.PI / 2;
+    candy.position.y = 0.15;
+    const stick = new THREE.Mesh(stickGeo, stickMat);
+    stick.position.y = -0.32;
+    g.add(candy, stick);
     g.position.set(lane * LANE_W, y, z);
     g.userData = { lane, taken: false };
     scene.add(g);

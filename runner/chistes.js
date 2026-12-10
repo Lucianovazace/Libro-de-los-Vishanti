@@ -122,17 +122,17 @@ export const LINES_DINERO = {
 
 // ---------- Modo Pibe ----------
 // 'runner' es Nico (el pibe de la gorra y la mochila) y 'agent' es el Señor Naranja.
-// "taco" es cuando junta estrellas.
+// "taco" es cuando junta chupetines.
 export const LINES_PIBE = {
   start: [
     ['agent', '¡Esa pared la pintaste vos! ¡Tremendo crimen, el peor de la historia!'],
     ['runner', '¡Era un dibujo de usted, señor! ¡Le puse más pelo!'],
   ],
   taco: [
-    ['runner', '¡Estrellita! Ya tengo más que su hotel.'],
-    ['agent', '¡Esas estrellas son mías! ¡Todas! ¡Las mejores estrellas!'],
-    ['runner', 'Una más y me compro una gorra que no diga nada.'],
-    ['agent', '¡Le pongo un arancel del 200 % a cada estrella!'],
+    ['runner', '¡Chupetín! De frutilla, el mejor.'],
+    ['runner', 'Uno más y me alcanza para toda la semana.'],
+    ['runner', '¡Este es de los que cambian de color!'],
+    ['runner', 'Me duele la panza, pero sigo corriendo.'],
   ],
   stumble: [
     ['agent', '¡Ja! ¡Nadie tropieza mejor que vos, nadie!'],
