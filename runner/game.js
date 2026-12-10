@@ -350,6 +350,299 @@ function buildTijuana(exitZ) {
 }
 buildTijuana(MINE_END_Z);
 
+// ---------- Desierto de Texas (entre ~1,2 y 1,8 km) ----------
+const DESERT_START_Z = -2400, DESERT_END_Z = -3600;
+const DESERT_SKY = new THREE.Color(0xf3c98f);
+function textTex(lines, { w = 512, h = 256, bg = '#fff', fg = '#000', border = null } = {}) {
+  const c = document.createElement('canvas');
+  c.width = w; c.height = h;
+  const x = c.getContext('2d');
+  x.fillStyle = bg; x.fillRect(0, 0, w, h);
+  if (border) { x.strokeStyle = border; x.lineWidth = 10; x.strokeRect(12, 12, w - 24, h - 24); }
+  x.fillStyle = fg; x.textAlign = 'center'; x.textBaseline = 'middle';
+  for (const [text, size, y] of lines) { x.font = `bold ${size}px sans-serif`; x.fillText(text, w / 2, y); }
+  const t = new THREE.CanvasTexture(c);
+  t.colorSpace = THREE.SRGBColorSpace;
+  return t;
+}
+const desertMats = {
+  sand: mat(0xe2b67c), cactus: mat(0x3f8f3a), cactusDark: mat(0x2f6f2c), tumble: mat(0x9c7a4c),
+  hay: mat(0xe0c060), hayBand: mat(0xa0722e), wood: mat(0x8b5a2b), woodDark: mat(0x5c3a1e),
+  mesa: mat(0xc0643a), mesaTop: mat(0xa8532f), cow: mat(0xf4efe6), cowSpot: mat(0x2b2b2b), horn: mat(0xf0e2c0),
+  metal: mat(0x8d99a6), dark: mat(0x333333), blue: mat(0x2b5c9e), red: mat(0xc0392b),
+};
+// Cactus saguaro: tronco con dos brazos
+const cylGeo = new THREE.CylinderGeometry(0.35, 0.4, 1, 10);
+function makeCactus(h = 4) {
+  const g = new THREE.Group();
+  const trunk = new THREE.Mesh(cylGeo, desertMats.cactus);
+  trunk.scale.set(1, h, 1); trunk.position.y = h / 2; trunk.castShadow = true;
+  const top = new THREE.Mesh(new THREE.SphereGeometry(0.36, 10, 6), desertMats.cactus);
+  top.position.y = h;
+  g.add(trunk, top);
+  for (const [side, y, up] of [[-1, h * 0.45, h * 0.3], [1, h * 0.6, h * 0.25]]) {
+    const out = new THREE.Mesh(cylGeo, desertMats.cactusDark);
+    out.scale.set(0.6, 0.9, 0.6); out.rotation.z = Math.PI / 2;
+    out.position.set(side * 0.55, y, 0);
+    const arm = new THREE.Mesh(cylGeo, desertMats.cactus);
+    arm.scale.set(0.6, up, 0.6);
+    arm.position.set(side * 0.95, y + up / 2, 0);
+    const cap = new THREE.Mesh(new THREE.SphereGeometry(0.22, 8, 5), desertMats.cactus);
+    cap.position.set(side * 0.95, y + up, 0);
+    g.add(out, arm, cap);
+  }
+  return g;
+}
+function makeCow() {
+  const g = new THREE.Group();
+  const spotTex = canvasTex((x, w, h) => {
+    x.fillStyle = '#f4efe6'; x.fillRect(0, 0, w, h);
+    x.fillStyle = '#2b2b2b';
+    for (let i = 0; i < 7; i++) { x.beginPath(); x.ellipse(Math.random() * w, Math.random() * h, 10 + Math.random() * 18, 8 + Math.random() * 12, Math.random() * 3, 0, Math.PI * 2); x.fill(); }
+  });
+  const body = new THREE.Mesh(new THREE.BoxGeometry(1.1, 1, 2.2), new THREE.MeshLambertMaterial({ map: spotTex }));
+  body.position.y = 1.3;
+  const head = box(0.6, 0.6, 0.7, desertMats.cow);
+  head.position.set(0, 1.7, -1.3);
+  const snout = box(0.5, 0.3, 0.2, mat(0xe8a0a0));
+  snout.position.set(0, 1.55, -1.7);
+  g.add(body, head, snout);
+  // Cuernos largos (longhorn)
+  const horn = new THREE.Mesh(new THREE.CylinderGeometry(0.03, 0.08, 1.6, 6), desertMats.horn);
+  horn.rotation.z = Math.PI / 2; horn.position.set(0, 2.05, -1.25);
+  g.add(horn);
+  for (const sx of [-1, 1]) {
+    const tip = new THREE.Mesh(new THREE.ConeGeometry(0.04, 0.35, 6), desertMats.horn);
+    tip.position.set(sx * 0.85, 2.2, -1.25);
+    g.add(tip);
+    for (const zz of [-0.8, 0.8]) {
+      const leg = box(0.22, 0.85, 0.22, desertMats.cow);
+      leg.position.set(sx * 0.35, 0.42, zz);
+      g.add(leg);
+    }
+  }
+  return g;
+}
+const animated = []; // molinos y bombas de petróleo
+function makeWindmill() {
+  const g = new THREE.Group();
+  for (const [sx, sz] of [[-1, -1], [1, -1], [-1, 1], [1, 1]]) {
+    const leg = box(0.15, 9, 0.15, desertMats.wood);
+    leg.position.set(sx * 0.8, 4.5, sz * 0.8);
+    leg.rotation.set(sz * 0.08, 0, -sx * 0.08);
+    g.add(leg);
+  }
+  const rotor = new THREE.Group();
+  rotor.position.set(0, 9.3, 0.3);
+  for (let i = 0; i < 12; i++) {
+    const blade = box(0.25, 1.6, 0.04, desertMats.metal);
+    blade.position.y = 0.9;
+    const arm = new THREE.Group();
+    arm.rotation.z = (i / 12) * Math.PI * 2;
+    arm.add(blade);
+    rotor.add(arm);
+  }
+  const tail = box(0.05, 0.8, 1.8, desertMats.red);
+  tail.position.set(0, 9.3, -1.1);
+  g.add(rotor, tail);
+  animated.push((dt) => { rotor.rotation.z += dt * 2; });
+  return g;
+}
+function makePumpJack() {
+  const g = new THREE.Group();
+  const base = box(1.2, 0.3, 4, desertMats.dark);
+  base.position.y = 0.15;
+  const post = box(0.3, 2.6, 0.3, desertMats.dark);
+  post.position.set(0, 1.5, 0);
+  const beam = new THREE.Group();
+  beam.position.set(0, 2.8, 0);
+  const bar = box(0.3, 0.35, 4, desertMats.blue);
+  const headPiece = box(0.4, 1.1, 0.5, desertMats.blue);
+  headPiece.position.set(0, -0.3, -2.1);
+  beam.add(bar, headPiece);
+  g.add(base, post, beam);
+  const phase = Math.random() * 6;
+  animated.push((dt, t) => { beam.rotation.x = Math.sin(t * 1.6 + phase) * 0.35; });
+  return g;
+}
+function makeWaterTower() {
+  const g = new THREE.Group();
+  for (const [sx, sz] of [[-1, -1], [1, -1], [-1, 1], [1, 1]]) {
+    const leg = box(0.25, 10, 0.25, desertMats.metal);
+    leg.position.set(sx * 1.6, 5, sz * 1.6);
+    g.add(leg);
+  }
+  const tankTex = textTex([['TEXAS', 120, 128]], { w: 1024, h: 256, bg: '#d9dde0', fg: '#1d3557' });
+  tankTex.wrapS = THREE.RepeatWrapping; tankTex.repeat.set(2, 1);
+  const tank = new THREE.Mesh(new THREE.CylinderGeometry(3, 3, 3.5, 24), new THREE.MeshLambertMaterial({ map: tankTex }));
+  tank.position.y = 11.7;
+  const roof = new THREE.Mesh(new THREE.ConeGeometry(3.2, 1.4, 24), desertMats.metal);
+  roof.position.y = 14.1;
+  g.add(tank, roof);
+  return g;
+}
+function makeBillboard(tex, w = 10, h = 4) {
+  const g = new THREE.Group();
+  const panel = new THREE.Mesh(new THREE.BoxGeometry(w, h, 0.2), [
+    desertMats.woodDark, desertMats.woodDark, desertMats.woodDark, desertMats.woodDark,
+    new THREE.MeshBasicMaterial({ map: tex }), desertMats.woodDark,
+  ]);
+  panel.position.y = 3 + h / 2;
+  g.add(panel);
+  for (const sx of [-1, 1]) {
+    const p = box(0.3, 3 + h, 0.3, desertMats.wood);
+    p.position.set(sx * w * 0.35, (3 + h) / 2, 0.2);
+    g.add(p);
+  }
+  return g;
+}
+function makeFlag() {
+  const c = document.createElement('canvas');
+  c.width = 300; c.height = 200;
+  const x = c.getContext('2d');
+  x.fillStyle = '#fff'; x.fillRect(0, 0, 300, 100);
+  x.fillStyle = '#bf0a30'; x.fillRect(0, 100, 300, 100);
+  x.fillStyle = '#002868'; x.fillRect(0, 0, 100, 200);
+  x.fillStyle = '#fff'; x.beginPath();
+  for (let i = 0; i < 10; i++) {
+    const r = i % 2 ? 16 : 40, a = -Math.PI / 2 + (i * Math.PI) / 5;
+    x.lineTo(50 + Math.cos(a) * r, 100 + Math.sin(a) * r);
+  }
+  x.fill();
+  const t = new THREE.CanvasTexture(c);
+  t.colorSpace = THREE.SRGBColorSpace;
+  const g = new THREE.Group();
+  const pole = new THREE.Mesh(new THREE.CylinderGeometry(0.08, 0.1, 9, 8), desertMats.metal);
+  pole.position.y = 4.5;
+  const flag = new THREE.Mesh(new THREE.PlaneGeometry(3, 2), new THREE.MeshBasicMaterial({ map: t, side: THREE.DoubleSide }));
+  flag.position.set(1.5, 7.8, 0);
+  flag.rotation.y = Math.PI / 2 * 0; 
+  g.add(pole, flag);
+  animated.push((dt, tt) => { flag.rotation.y = Math.sin(tt * 2) * 0.15; });
+  return g;
+}
+
+function buildDesert(startZ, endZ) {
+  const g = new THREE.Group();
+  const len = startZ - endZ, mid = (startZ + endZ) / 2;
+  const sand = new THREE.Mesh(new THREE.PlaneGeometry(400, len + 80), desertMats.sand);
+  sand.rotation.x = -Math.PI / 2;
+  sand.position.set(0, -0.01, mid);
+  sand.receiveShadow = true;
+  g.add(sand);
+  // Mesetas a lo lejos
+  for (let i = 0; i < 16; i++) {
+    const side = i % 2 ? 1 : -1;
+    const w = 20 + Math.random() * 30, h = 10 + Math.random() * 18;
+    const m = new THREE.Mesh(new THREE.CylinderGeometry(w * 0.45, w * 0.6, h, 7), desertMats.mesa);
+    m.position.set(side * (70 + Math.random() * 80), h / 2, startZ - (i / 16) * len - Math.random() * 30);
+    const top = new THREE.Mesh(new THREE.CylinderGeometry(w * 0.47, w * 0.47, 1.2, 7), desertMats.mesaTop);
+    top.position.set(m.position.x, h + 0.3, m.position.z);
+    g.add(m, top);
+  }
+  // Cactus al costado de la ruta
+  for (let z = startZ - 10; z > endZ + 10; z -= 9 + Math.random() * 10) {
+    const side = Math.random() < 0.5 ? -1 : 1;
+    const c = makeCactus(3 + Math.random() * 3);
+    c.position.set(side * (HALF_W + 3 + Math.random() * 18), 0, z);
+    c.rotation.y = Math.random() * Math.PI;
+    g.add(c);
+  }
+  // Vacas pastando
+  for (let i = 0; i < 14; i++) {
+    const cow = makeCow();
+    const side = i % 2 ? 1 : -1;
+    cow.position.set(side * (14 + Math.random() * 25), 0, startZ - 40 - Math.random() * (len - 80));
+    cow.rotation.y = Math.random() * Math.PI * 2;
+    g.add(cow);
+  }
+  // Cartel de bienvenida, molinos, bombas de petróleo, tanque de agua, bandera, carteles
+  const welcome = makeBillboard(textTex([['WELCOME TO', 46, 70], ['★ TEXAS ★', 110, 160], ['The Lone Star State', 34, 225]], { bg: '#002868', fg: '#fff', border: '#bf0a30' }), 10, 5);
+  welcome.position.set(-(HALF_W + 7), 0, startZ - 25);
+  welcome.rotation.y = 0.25;
+  const mess = makeBillboard(textTex([["DON'T MESS", 80, 90], ['WITH TEXAS', 80, 180]], { bg: '#fff', fg: '#bf0a30', border: '#002868' }), 10, 4);
+  mess.position.set(HALF_W + 8, 0, startZ - 330);
+  mess.rotation.y = -0.25;
+  const bbq = makeBillboard(textTex([['BIG TEX BBQ', 76, 95], ['¡Todo es más grande en Texas!', 32, 190]], { bg: '#5c3a1e', fg: '#ffd23f', border: '#ffd23f' }), 10, 4);
+  bbq.position.set(-(HALF_W + 8), 0, startZ - 700);
+  bbq.rotation.y = 0.25;
+  g.add(welcome, mess, bbq);
+  const tower = makeWaterTower();
+  tower.position.set(HALF_W + 22, 0, startZ - 160);
+  const flag = makeFlag();
+  flag.position.set(-(HALF_W + 4), 0, startZ - 40);
+  g.add(tower, flag);
+  for (const [x, z] of [[-26, -120], [30, -480], [-34, -900]]) {
+    const w = makeWindmill();
+    w.position.set(x, 0, startZ + z);
+    g.add(w);
+  }
+  for (const [x, z] of [[24, -260], [36, -290], [-28, -600], [-40, -640], [26, -1000]]) {
+    const p = makePumpJack();
+    p.position.set(x, 0, startZ + z);
+    p.rotation.y = Math.random() * Math.PI;
+    g.add(p);
+  }
+  scene.add(g);
+}
+buildDesert(DESERT_START_Z, DESERT_END_Z);
+function updateScenery(dt, t) { for (const f of animated) f(dt, t); }
+function hideBuildingsInDesert(b) { b.visible = !(b.position.z < DESERT_START_Z + 25 && b.position.z > DESERT_END_Z - 25); }
+
+// Obstáculos del desierto (misma caja de choque que los de la ciudad)
+function makeDesertObstacle(g, type) {
+  if (type === 'low') {
+    // Arbusto rodante: gira mientras está en la ruta
+    const ball = new THREE.Group();
+    for (let i = 0; i < 3; i++) {
+      const s = new THREE.Mesh(new THREE.IcosahedronGeometry(0.5, 1), new THREE.MeshLambertMaterial({ color: 0x9c7a4c, wireframe: true }));
+      s.rotation.set(i, i * 2, i * 0.5);
+      ball.add(s);
+    }
+    const core = new THREE.Mesh(new THREE.IcosahedronGeometry(0.3, 0), desertMats.tumble);
+    ball.add(core);
+    ball.position.y = 0.5;
+    for (const sx of [-0.62, 0.62]) {
+      const b = ball.clone();
+      b.position.x = sx;
+      g.add(b);
+      g.userData.spin = g.userData.spin || [];
+      g.userData.spin.push(b);
+    }
+    return [0, 0.8, 0.25];
+  }
+  if (type === 'high') {
+    // Tranquera de rancho con cartel arriba
+    const sign = new THREE.Mesh(new THREE.BoxGeometry(LANE_W * 0.95, 0.55, 0.15), [
+      desertMats.wood, desertMats.wood, desertMats.wood, desertMats.wood,
+      new THREE.MeshBasicMaterial({ map: textTex([['RANCH', 150, 128]], { bg: '#8b5a2b', fg: '#f4ede1' }) }), desertMats.wood,
+    ]);
+    sign.position.y = 1.55;
+    g.add(sign);
+    for (const sx of [-1, 1]) {
+      const p = box(0.25, 2.2, 0.25, desertMats.woodDark);
+      p.position.set(sx * LANE_W * 0.44, 1.1, 0);
+      g.add(p);
+    }
+    return [1.1, 1.8, 0.2];
+  }
+  if (type === 'car') {
+    // Fardos de heno: se pueden saltar
+    for (const [x, y] of [[-0.55, 0.45], [0.55, 0.45], [0, 1.15]]) {
+      const bale = new THREE.Mesh(new THREE.CylinderGeometry(0.55, 0.55, 1.6, 14), desertMats.hay);
+      bale.rotation.x = Math.PI / 2;
+      bale.position.set(x, y, 0);
+      bale.castShadow = true;
+      g.add(bale);
+    }
+    return [0, 1.55, 0.9];
+  }
+  // Cactus gigante: hay que cambiarse de carril
+  const c = makeCactus(4.5);
+  g.add(c);
+  return [0, 2.8, 0.6];
+}
+
 function smooth01(t) {
   const k = Math.max(0, Math.min(1, t));
   return k * k * (3 - 2 * k);
@@ -363,16 +656,19 @@ function zoneFactor(z, startZ, endZ, hasEntrance) {
 function zoneAt(z) {
   if (z <= MINE_START_Z && z > MINE_END_Z) return 'mine';
   if (z <= TUNNEL_START_Z && z > TUNNEL_END_Z) return 'tunnel';
+  if (z <= DESERT_START_Z && z > DESERT_END_Z) return 'desert';
   return 'city';
 }
 function applyAmbience(z) {
   const fm = zoneFactor(z, MINE_START_Z, MINE_END_Z, false);
   const ft = zoneFactor(z, TUNNEL_START_Z, TUNNEL_END_Z, true);
-  scene.background.copy(SKY).lerp(MINE_DARK, fm).lerp(TUNNEL_DARK, ft);
+  const fd = zoneFactor(z, DESERT_START_Z, DESERT_END_Z, true);
+  scene.background.copy(SKY).lerp(DESERT_SKY, fd * 0.7).lerp(MINE_DARK, fm).lerp(TUNNEL_DARK, ft);
   scene.fog.color.copy(scene.background);
   const f = Math.max(fm, ft);
   scene.fog.far = VIEW_AHEAD - fm * 65 - ft * 50;
-  sun.intensity = 1.6 - f * 1.3;
+  sun.intensity = 1.6 - f * 1.3 + fd * 0.3;
+  sidewalk.material.color.setHex(0xb9b2a5).lerp(desertMats.sand.color, fd);
   hemi.intensity = 1.1 - fm * 0.35 - ft * 0.45;
   hemi.color.setHex(0xffffff).lerp(new THREE.Color(0xffc38a), fm);
 }
@@ -599,6 +895,8 @@ function makeObstacle(type, lane, zone = 'city') {
   let hit; // caja de colisión relativa: [minY, maxY, halfDepth]
   if (zone === 'mine') {
     hit = makeMineObstacle(g, type);
+  } else if (zone === 'desert') {
+    hit = makeDesertObstacle(g, type);
   } else if (type === 'low') {
     const b = box(LANE_W * 0.85, 0.8, 0.4, obstacleMats.low);
     b.position.y = 0.4;
@@ -718,7 +1016,7 @@ function reset(seed) {
   } else {
     me = newBody(0);
   }
-  buildings.forEach((b, i) => { b.position.z = me.z - Math.floor(i / 2) * 10; });
+  buildings.forEach((b, i) => { b.position.z = me.z - Math.floor(i / 2) * 10; hideBuildingsInDesert(b); });
 }
 
 // ---------- Generación ----------
@@ -1112,7 +1410,7 @@ function update(dt, t) {
     }
     ensureWorld(Math.min(me.z, mode === 'mp' ? other.z : me.z));
     cleanupWorld(Math.max(me.z, mode === 'mp' ? other.z : me.z));
-    for (const b of buildings) if (b.position.z > Math.max(me.z, mode === 'mp' ? other.z : me.z) + 20) b.position.z -= 140;
+    for (const b of buildings) if (b.position.z > Math.max(me.z, mode === 'mp' ? other.z : me.z) + 20) { b.position.z -= 140; hideBuildingsInDesert(b); }
   } else if (mode === 'mp' && state !== 'menu') {
     updateRemote(dt);
   }
@@ -1143,6 +1441,8 @@ function update(dt, t) {
   if (state === 'play' || state === 'over') updateShots(dt);
   if (marker) marker.position.z = runnerBody().z - 12;
   for (const tc of tacos) tc.rotation.y = t * 3;
+  updateScenery(dt, t);
+  for (const o of obstacles) if (o.userData.spin) for (const b of o.userData.spin) b.rotation.x -= dt * 6;
 
   road.position.z = me.z - 120;
   sidewalk.position.z = me.z - 120;
