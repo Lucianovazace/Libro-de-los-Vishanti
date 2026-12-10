@@ -557,6 +557,42 @@ function makeMineObstacle(g, type) {
   return [0, 2.8, 3.5];
 }
 
+// Autos: todos con el mismo diseño, cada uno de un color. Son más bajos que los
+// autobuses, así que se pueden saltar.
+const CAR_COLORS = [0xe63946, 0x1d6fb8, 0xf4a261, 0x2a9d8f, 0xf1c40f, 0x8e44ad, 0xecf0f1, 0x2d3436, 0x27ae60, 0xff7eb6];
+const carMats = { glass: mat(0x1d2b3a), tire: mat(0x222222), light: new THREE.MeshBasicMaterial({ color: 0xfff3c4 }), tail: new THREE.MeshBasicMaterial({ color: 0xff3b3b }), bumper: mat(0x9aa3a8) };
+let nextCarColor = 0;
+function makeCar(g) {
+  const paint = mat(CAR_COLORS[nextCarColor % CAR_COLORS.length]);
+  const len = 3.8, w = LANE_W * 0.72;
+  const body = box(w, 0.7, len, paint);
+  body.position.y = 0.6;
+  const cabin = box(w * 0.86, 0.6, len * 0.52, paint);
+  cabin.position.set(0, 1.25, 0.15);
+  const glass = box(w * 0.88, 0.42, len * 0.46, carMats.glass);
+  glass.position.set(0, 1.27, 0.15);
+  g.add(body, cabin, glass);
+  for (const zz of [-len / 2 + 0.02, len / 2 - 0.02]) {
+    const bumper = box(w * 1.02, 0.18, 0.12, carMats.bumper);
+    bumper.position.set(0, 0.35, zz);
+    g.add(bumper);
+  }
+  for (const sx of [-1, 1]) {
+    const head = box(0.35, 0.16, 0.05, carMats.light);
+    head.position.set(sx * w * 0.32, 0.72, -len / 2 - 0.01);
+    const tail = box(0.35, 0.16, 0.05, carMats.tail);
+    tail.position.set(sx * w * 0.32, 0.72, len / 2 + 0.01);
+    g.add(head, tail);
+    for (const zz of [-1.2, 1.2]) {
+      const wheel = new THREE.Mesh(new THREE.CylinderGeometry(0.33, 0.33, 0.3, 14), carMats.tire);
+      wheel.rotation.z = Math.PI / 2;
+      wheel.position.set(sx * w * 0.48, 0.33, zz);
+      g.add(wheel);
+    }
+  }
+  return [0, 1.55, len / 2];
+}
+
 function makeObstacle(type, lane, zone = 'city') {
   const g = new THREE.Group();
   g.position.x = lane * LANE_W;
@@ -580,6 +616,8 @@ function makeObstacle(type, lane, zone = 'city') {
       g.add(p);
     }
     hit = [1.1, 1.8, 0.2];
+  } else if (type === 'car') {
+    hit = makeCar(g);
   } else {
     const len = 7;
     const v = box(LANE_W * 0.82, 2.6, len, obstacleMats.van);
@@ -704,7 +742,13 @@ function spawnRow(z) {
   }
 }
 function makeObstaclePush(type, lane, z) {
-  const o = makeObstacle(type, lane, zoneAt(z));
+  const zone = zoneAt(z);
+  // En la ciudad, la mitad de los autobuses son autos de colores (con la semilla, igual para los dos jugadores).
+  if (type === 'van' && zone !== 'mine' && rng() < 0.5) {
+    type = 'car';
+    nextCarColor = Math.floor(rng() * CAR_COLORS.length);
+  }
+  const o = makeObstacle(type, lane, zone);
   o.position.z = z;
   obstacles.push(o);
 }
@@ -768,7 +812,7 @@ function move(dir) {
   if (target < -1 || target > 1) return;
   const blocked = obstacles.some((o) => {
     const d = o.userData;
-    return d.type === 'van' && d.lane === target && Math.abs(o.position.z - me.z) < d.hit[2] + 0.4;
+    return (d.type === 'van' || d.type === 'car') && d.lane === target && Math.abs(o.position.z - me.z) < d.hit[2] + 0.4;
   });
   if (blocked) { stumble(0.25); return; }
   me.lane = target;
@@ -1008,7 +1052,7 @@ function collide(b) {
     if (Math.abs(o.position.z - b.z) > d.hit[2] + 0.3) continue;
     if (b.y < d.hit[1] && top > d.hit[0]) {
       d.done = true; // en multijugador cada uno tiene su propia copia del mundo
-      stumble(d.type === 'van' ? 0.6 : 0.45);
+      stumble(d.type === 'van' ? 0.6 : d.type === 'car' ? 0.5 : 0.45);
       if (!playing()) return;
     }
   }
