@@ -50846,7 +50846,7 @@ function titulosRunMarvelCubiertos(tituloTomo) {
         const existentes = new Set(listaMedia.filter(m => RUNS_MARVEL_IDS.includes(m.categoria)).map(m => m.titulo));
         const porAlias = new Map();
         seriesDeRunsMarvel().forEach(s => {
-            const rec = { nombre: s.nombre, anios: _rangoAniosDeSerie(s), unico: !!s.unico };
+            const rec = { nombre: s.nombre, anios: _rangoAniosDeSerie(s), unico: !!s.unico, estricto: !!s.estricto };
             _aliasesDeSerie(s).forEach(al => {
                 if (!porAlias.has(al)) porAlias.set(al, []);
                 porAlias.get(al).push(rec);
@@ -50879,6 +50879,8 @@ function titulosRunMarvelCubiertos(tituloTomo) {
                     const elegidas = exactas.length ? exactas : dentro(1);
                     validas = elegidas.length === 1 ? elegidas : [];
                 }
+                // estricto: nombre que también usa una serie no cargada; exige que el año del Contiene coincida.
+                if (validas.length === 1 && validas[0].estricto && !anios.some(y => y >= validas[0].anios[0] - 1 && y <= validas[0].anios[1] + 1)) validas = [];
                 if (validas.length === 1) out.add(validas[0].nombre + ' ' + k);
             });
         }
