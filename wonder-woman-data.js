@@ -58,6 +58,10 @@ Object.assign(WONDER_WOMAN_PORTADAS, {
     "ww-future-state": {"#1":"0d/20/c1ecaa5af4ac41ffbc195fbd8653cb03","#2":"23/1c/a43a14ffcf484aa7b06c303033af94bc"},
     "ww-immortal": {"#1":"03/11/1d96b4766bff42489714e5a328766dad","#2":"10/03/814d3408d00e48f8b36c8c702821e313"}
 });
+// Portadas de Comic Vine (URL completa) para lo que Whakoom no tiene como edición USA.
+Object.entries({
+    "ww-especiales": {"The Hiketeia":"https://comicvine.gamespot.com/a/uploads/scale_large/6/67663/6640165-01.jpg"}
+}).forEach(([v, m]) => { WONDER_WOMAN_PORTADAS[v] = Object.assign(WONDER_WOMAN_PORTADAS[v] || {}, m); });
 WONDER_WOMAN_SERIES.forEach(s => { s.portadas = WONDER_WOMAN_PORTADAS[s.vol]; });
 const WONDER_WOMAN_ENTRADAS = construirEntradasRun(WONDER_WOMAN_SERIES, "wonder-woman-run-usa");
 poblarBotonesVolumenRun("wonder-woman-run-usa", WONDER_WOMAN_SERIES);
