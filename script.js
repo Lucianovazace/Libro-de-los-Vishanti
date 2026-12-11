@@ -64730,7 +64730,27 @@ const RECOPILA_MARVEL = {
     "Coleccionable Clarín Spider-Man #8: De Vuelta al Negro Parte 1": "Amazing Spider-Man #538-541 (2007)",
     "Coleccionable Clarín Spider-Man #9: De Vuelta al Negro Parte 2": "Amazing Spider-Man #542-543 y Sensational Spider-Man Vol. 2 #38-39 (2007)",
     "Colección Definitiva de Novelas Gráficas de Marvel: #41": "Marvel Zombies #1-5 (2006)",
-    "The Amazing Spider-Man #22": "Amazing Spider-Man Vol. 6 #29-30 y Amazing Spider-Man Vol. 6 Annual #1 (2023) (sin confirmar)"
+    "The Amazing Spider-Man #22": "Amazing Spider-Man Vol. 6 #29-30 y Amazing Spider-Man Vol. 6 Annual #1 (2023) (sin confirmar)",
+    "Capitan America: Especial 70 Aniversario": "Captain America #616 (2011) (sin confirmar)",
+    "Spider-Man: Primera temporada": "Spider-Man: Season One (2012)",
+    "Versus AvsX #2": "AvX: VS #2, Wolverine & The X-Men #9, Secret Avengers #27, Uncanny X-Men Vol. 2 #12 (2012)",
+    "Versus AvsX #3": "AvX: VS #3, Wolverine & The X-Men #10, Secret Avengers #28, X-Men Legacy #266-267 (2012)",
+    "Versus AvsX #4": "AvX: VS #4, Uncanny X-Men Vol. 2 #13, New Avengers Vol. 2 #25-27 (2012)",
+    "Versus AvsX #6": "Wolverine & The X-Men #12-13, Avengers Vol. 4 #29, Uncanny X-Men Vol. 2 #16, New Avengers Vol. 2 #29 (2012)",
+    "Versus AvsX #7": "Wolverine & The X-Men #14-16, Uncanny X-Men Vol. 2 #17-18 (2012)",
+    "Versus AvsX #8": "AvX: VS #6, Avengers Vol. 4 #30, New Avengers Vol. 2 #30, Wolverine & The X-Men #18, Uncanny X-Men Vol. 2 #19-20 (2012)",
+    "Avengers vs. X-Men: Consecuencias #1": "AvsX: Consequences #1 (2012) (sin confirmar)",
+    "Avengers vs. X-Men: Consecuencias #2": "AvsX: Consequences #2 (2012) (sin confirmar)",
+    "Avengers vs. X-Men: Consecuencias #3": "AvsX: Consequences #3 (2012) (sin confirmar)",
+    "Avengers vs. X-Men: Consecuencias #4": "AvsX: Consequences #4 (2012) (sin confirmar)",
+    "Avengers vs. X-Men: Consecuencias #5": "AvsX: Consequences #5 (2012) (sin confirmar)",
+    "Avengers: Guerra Eterna": "Avengers: Endless Wartime (2013)",
+    "Guardianes de la Galaxia #1: Avengers del mañana": "Guardians of the Galaxy: Tomorrow's Avengers #1, Guardians of the Galaxy Vol. 3 #0.1, #1-3 (2013)",
+    "Capitán América: La Leyenda Viviente": "Captain America: Living Legend #1-4 (2013-14)",
+    "X-Men: La batalla del Átomo #1": "X-Men: Battle of the Atom #1, All-New X-Men #16, X-Men Vol. 4 #5, Uncanny X-Men Vol. 3 #12, Wolverine & The X-Men #36 (2013)",
+    "X-Men: La batalla del Átomo #2": "All-New X-Men #17, X-Men Vol. 4 #6, Uncanny X-Men Vol. 3 #13, Wolverine & The X-Men #37, X-Men: Battle of the Atom #2 (2013)",
+    "Infinito #2": "Infinity #3, Avengers Vol. 5 #19-20, New Avengers Vol. 3 #10 (2013)",
+    "La Era de Ultron #2": "Age of Ultron #4-6, Avengers Assemble #14AU, Ultron #1AU (2013)"
 };
 
 // "Contiene" de DC (misma lógica y mismo formato que RECOPILA_MARVEL): título EXACTO del tomo del sitio -> números
