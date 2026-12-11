@@ -63212,7 +63212,7 @@ const RECOPILA_OVNI_EXTRA = {
 // Sirve para detectar el mismo material en colecciones distintas y confirmar el lugar
 // en la línea de tiempo. Solo se carga lo confirmado; lo deducido lleva "(sin confirmar)".
 const RECOPILA_MARVEL = {
-    "Spider-Man: ¡Batallas Espectaculares!": "Libro infantil "Mi primer cómic": seis aventuras cortas de Spider-Man contra seis villanos (sin numeración USA)",
+    "Spider-Man: ¡Batallas Espectaculares!": "Libro infantil «Mi primer cómic»: seis aventuras cortas de Spider-Man contra seis villanos (sin numeración USA)",
     "Deadpool: 30 Años de Locura": "Libro ilustrado, no es un cómic: origen, aliados, villanos y anécdotas de Deadpool (sin numeración USA)",
     // Ovni Press Marvel y Panini Comics Argentina: "Contiene" de las fichas de Whakoom (5/12/2026).
     "Colección Avengers #6: La bandera de nuestros padres": "Black Panther/Captain America: Flags of Our Fathers #1-4 (2010)",
