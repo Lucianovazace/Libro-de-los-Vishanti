@@ -64785,7 +64785,26 @@ const RECOPILA_MARVEL = {
     "Carnage Extremo": "Extreme Carnage: Alpha #1, Extreme Carnage: Scream #1, Extreme Carnage: Phage #1, Extreme Carnage: Lasher #1, Extreme Carnage: Riot #1, Extreme Carnage: Toxin #1, Extreme Carnage: Agony #1, Extreme Carnage: Omega #1 (2021)",
     "Ultimate Comics Los Ultimates #4: Divididos caemos": "Ultimate Comics X-Men #14-15, Ultimate Comics Ultimates #13-15 y Ultimate Comics Spider-Man #13-14 (2012)",
     "Ultimate Comics Los Ultimates #5: Unidos resistimos": "Ultimate Comics X-Men #16-18, Ultimate Comics Ultimates #16-18 y Ultimate Comics Spider-Man #15-17 (2012-13)",
-    "Ultimate Comics Cataclismo": "Cataclysm: The Ultimates' Last Stand #1-5, Cataclysm: Ultimate Spider-Man #1-3, Cataclysm: Ultimate X-Men #1-3, Cataclysm: Ultimates #1-3 (más Cataclysm #0.1) (2013-14)"
+    "Ultimate Comics Cataclismo": "Cataclysm: The Ultimates' Last Stand #1-5, Cataclysm: Ultimate Spider-Man #1-3, Cataclysm: Ultimate X-Men #1-3, Cataclysm: Ultimates #1-3 (más Cataclysm #0.1) (2013-14)",
+    "Deadpool: Reyes suicidas": "Deadpool: Suicide Kings #1-5 (más Deadpool: Games of Death #1) (2009) (sin confirmar)",
+    "Señores del Imperio": "Lords of Empyre: Emperor Hulkling #1, Lords of Empyre: Celestial Messiah #1, Lords of Empyre: Swordsman #1 (2020)",
+    "Marvel-Verse #6: Spider-Man & Madame Web": "Amazing Spider-Man #210, #229-230 y #678-679 (2024)",
+    "Marvel-Verse #8: Falcon & Winter Soldier": "Captain America #117, Captain America Vol. 5 #11, Captain America Vol. 7 #25, Sam Wilson: Captain America #7, Marvel Comics Presents Vol. 3 #7, Falcon & Winter Soldier #1 (2021) (sin confirmar)",
+    "Spider-Man: Black Suit & Blood": "Spider-Man: Black Suit & Blood #1-4 (2024)",
+    "Aventuras Marvel - Spider-Man #1": "Marvel Adventures Spider-Man #1-4 (2005)",
+    "Aventuras Marvel - Spider-Man #2": "Marvel Adventures Spider-Man #5-8 (2005) (sin confirmar)",
+    "Aventuras Marvel - Spider-Man #3": "Marvel Adventures Spider-Man #17-20 (2006) (sin confirmar)",
+    "Aventuras Marvel - Spider-Man #4": "Marvel Adventures Spider-Man #21-24 (2006-07) (sin confirmar)",
+    "Aventuras Marvel - Los Vengadores #1": "Marvel Adventures The Avengers #1-4 (2006)",
+    "Aventuras Marvel - Los Vengadores #2": "Marvel Adventures The Avengers #5-8 (2006-07) (sin confirmar)",
+    "Aventuras Marvel - Los Vengadores #3": "Marvel Adventures The Avengers #9-10, #13 y #15 (2007) (sin confirmar)",
+    "Aventuras Marvel - Iron Man #1": "Marvel Adventures Iron Man #1-4 (2007)",
+    "Aventuras Marvel - Iron Man #2": "Marvel Adventures Iron Man #5-8 (2007-08) (sin confirmar)",
+    "Aventuras Marvel - Superhéroes": "Marvel Adventures Super Heroes #1-4 (2008)",
+    "Aventuras Marvel - Capitán América": "Marvel Adventures Super Heroes #8, #12, Marvel Age Spider-Man Team-Up #2, Captain America #255 (2011) (sin confirmar)",
+    "Deadpool mata al universo Marvel": "Deadpool Kills the Marvel Universe #1-4 (2012)",
+    "Fortnite x Marvel: Conflicto Cero": "Fortnite X Marvel: Zero War #1-5 (más Fortnite X Marvel - Nexus War: Thor #1) (2022)",
+    "Spider-Man/Superman (Crossover Marvel DC)": "Spider-Man/Superman #1 (2026)"
 };
 
 // "Contiene" de DC (misma lógica y mismo formato que RECOPILA_MARVEL): título EXACTO del tomo del sitio -> números
