@@ -44,6 +44,10 @@ const HAWKMAN_SERIES = [
     // false: confirmado #1-29 por los tomos; falta el número final y anuales.
     { vol: "hk-v5", nombre: "Hawkman Vol. 5 (Rebirth)", anios: "2018-2021", era: "renacimiento", rangos: [[1, 29]], verificado: false },
 ];
+// Portadas de Comic Vine (URL completa) para lo que Whakoom no tiene como edición USA.
+Object.entries({
+    "hk-legend": {"#1":"https://comicvine.gamespot.com/a/uploads/scale_large/0/4/44355-7225-51461-1-legend-of-the-hawkma.jpg","#2":"https://comicvine.gamespot.com/a/uploads/scale_large/0/4/44357-7225-51462-1-legend-of-the-hawkma.jpg","#3":"https://comicvine.gamespot.com/a/uploads/scale_large/0/4/44359-7225-51463-1-legend-of-the-hawkma.jpg"}
+}).forEach(([v, m]) => { HAWKMAN_PORTADAS[v] = Object.assign(HAWKMAN_PORTADAS[v] || {}, m); });
 HAWKMAN_SERIES.forEach(s => { s.portadas = HAWKMAN_PORTADAS[s.vol]; });
 const HAWKMAN_ENTRADAS = construirEntradasRun(HAWKMAN_SERIES, "hawkman-run-usa");
 poblarBotonesVolumenRun("hawkman-run-usa", HAWKMAN_SERIES);
