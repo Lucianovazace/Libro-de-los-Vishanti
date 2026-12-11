@@ -317,6 +317,11 @@ Object.assign(SPIDERMAN_PORTADAS, {
     "sm-american-son": {"#1":"15/06/b0b405e64892431caa2af92bd496af4d","#2":"2d/0b/173b88e8ba8a45b2895c89a8d209d23e","#3":"33/0b/ea7e16f6b47549f4a76fc21dece550bb","#4":"18/32/3003b4660f384cf980c51c80b9ae379e"},
     "sm-2099-genesis": {"#1":"06/0e/f45b6e1124264994904ff3a4e9dcd5b0","#2":"2b/1a/970bb38610d4458ab3c580187de5eca8","#3":"35/1d/42fd2a669b3f4d65a12072b906e7eca3","#4":"2d/32/60e119de5a2c4956a65d2a77984a1ee2","#5":"14/27/42f2bd97303d4836830f976518d30f51"}
 });
+// Portadas de Comic Vine (URL completa) para lo que Whakoom no tiene como edición USA.
+Object.entries({
+    "sm-reign-2": {"#1":"https://comicvine.gamespot.com/a/uploads/scale_large/11/110017/9403561-wwww.jpg","#2":"https://comicvine.gamespot.com/a/uploads/scale_large/11/110017/9436379-wwww.jpg","#3":"https://comicvine.gamespot.com/a/uploads/scale_large/11/110017/9474838-wwww.jpg","#4":"https://comicvine.gamespot.com/a/uploads/scale_large/11/110017/9510287-wwww.jpg","#5":"https://comicvine.gamespot.com/a/uploads/scale_large/11/110017/9541308-wwww.jpg"}
+}).forEach(([v, m]) => { SPIDERMAN_PORTADAS[v] = Object.assign(SPIDERMAN_PORTADAS[v] || {}, m); });
+SPIDERMAN_PORTADAS["sm-soul-hunter"] = {"#1": "https://comicvine.gamespot.com/a/uploads/scale_large/4/47318/1013855-img2.jpg"}; // Comic Vine
 SPIDERMAN_SERIES.forEach(s => { s.portadas = SPIDERMAN_PORTADAS[s.vol]; });
 const SPIDERMAN_ENTRADAS = construirEntradasRun(SPIDERMAN_SERIES, "spiderman-run-usa");
 poblarBotonesVolumenRun("spiderman-run-usa", SPIDERMAN_SERIES);
