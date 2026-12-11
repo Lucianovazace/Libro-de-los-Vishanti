@@ -64771,7 +64771,21 @@ const RECOPILA_MARVEL = {
     "Capitán América #8": "Captain America: Steve Rogers #15-17 (2017)",
     "Deadpool #5: El imperio secreto de Deadpool": "Deadpool (Vol. 6) #30-36 (2017)",
     "Capitán América #9": "Captain America: Steve Rogers #18-19, Captain America Vol. 8 #25 (2017)",
-    "Deadpool vs El Viejo Logan": "Deadpool vs. Old Man Logan #1-5 (2017-18)"
+    "Deadpool vs El Viejo Logan": "Deadpool vs. Old Man Logan #1-5 (2017-18)",
+    "Marvel Teens: Ms. Marvel #1: Kamala Khan": "Ms. Marvel Vol. 3 #1-11 (más All-New Marvel Now! Point One #1) (2014-15)",
+    "Venom (2018) #3: Desencadenado": "Web of Venom: Ve'Nam #1, Web of Venom: Carnage Born #1, Web of Venom: Unleashed #1, Web of Venom: Cult of Carnage #1 (2018-19)",
+    "Spider-Man: Líneas de sangre": "Spider-Man Vol. 3 #1-5 (2019-20)",
+    "Carnage Absoluto: El Inmortal Hulk y otras historias": "Absolute Carnage: Immortal Hulk #1, Absolute Carnage: Symbiote Spider-Man #1, Absolute Carnage: Symbiote of Vengeance #1 (2019)",
+    "The Amazing Spider-Man: Círculo Completo": "Amazing Spider-Man: Full Circle #1 (2019)",
+    "Marvel-Verse #2: Spider-Man: Universo-Araña": "Generations: Miles Morales Spider-Man & Peter Parker Spider-Man #1, Edge of Spider-Verse #2, Spider-Man: Enter the Spider-Verse #1, Spider-Woman #1, Spider-Woman #20 (2019)",
+    "Marvel-Verse #3: Marvels": "Generations: Ms. Marvel & Ms. Marvel #1, Generations: Captain Marvel & Captain Mar-Vell #1, Amazing Spider-Man Annual #16 (más extractos de Ms. Marvel Vol. 4 #25 y Captain Marvel #125) (2019)",
+    "The Amazing Spider-Man (2018) #10: La Orden de la red": "Amazing Spider-Man Vol. 5 #50.LR-54.LR (2020-21)",
+    "The Amazing Spider-Man: Universo 2099": "2099 Alpha #1, Fantastic Four 2099 #1, Conan 2099 #1, Punisher 2099 #1, Ghost Rider 2099 #1, Venom 2099 #1, Doom 2099 #1, Spider-Man 2099 #1, 2099 Omega #1 (2019-20)",
+    "King in Black: Spider-Man y Avengers": "King in Black: Black Panther #1, King in Black: Captain America #1, King in Black: Iron Man/Doom #1, King in Black: Spider-Man #1 (2021)",
+    "Carnage Extremo": "Extreme Carnage: Alpha #1, Extreme Carnage: Scream #1, Extreme Carnage: Phage #1, Extreme Carnage: Lasher #1, Extreme Carnage: Riot #1, Extreme Carnage: Toxin #1, Extreme Carnage: Agony #1, Extreme Carnage: Omega #1 (2021)",
+    "Ultimate Comics Los Ultimates #4: Divididos caemos": "Ultimate Comics X-Men #14-15, Ultimate Comics Ultimates #13-15 y Ultimate Comics Spider-Man #13-14 (2012)",
+    "Ultimate Comics Los Ultimates #5: Unidos resistimos": "Ultimate Comics X-Men #16-18, Ultimate Comics Ultimates #16-18 y Ultimate Comics Spider-Man #15-17 (2012-13)",
+    "Ultimate Comics Cataclismo": "Cataclysm: The Ultimates' Last Stand #1-5, Cataclysm: Ultimate Spider-Man #1-3, Cataclysm: Ultimate X-Men #1-3, Cataclysm: Ultimates #1-3 (más Cataclysm #0.1) (2013-14)"
 };
 
 // "Contiene" de DC (misma lógica y mismo formato que RECOPILA_MARVEL): título EXACTO del tomo del sitio -> números
