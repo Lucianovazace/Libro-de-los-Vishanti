@@ -3119,6 +3119,44 @@ const listaMedia = [
     { titulo: "The Twits", categoria: "natalie-portman", subtipo: "2020", tipo: "Película", fichaTecnicaId: "the-twits-2025", poster: "https://image.tmdb.org/t/p/w500/zNP1nMRFqa9qAkpCkLeHa1V7kDR" },
     { titulo: "Fountain of Youth", categoria: "natalie-portman", subtipo: "2020", tipo: "Película", fichaTecnicaId: "fountain-of-youth-2025", poster: "https://image.tmdb.org/t/p/w500/4iWjGghUj2uyHo2Hyw8NFBvsNGm" },
     { titulo: "The Gallerist", categoria: "natalie-portman", subtipo: "2020", tipo: "Película", fichaTecnicaId: "the-gallerist-2026", poster: "https://image.tmdb.org/t/p/w500/i6UlG5u8BTsbsSnjFvcoqy68gDH" },
+    { titulo: "SpaceCamp", categoria: "joaquin-phoenix", subtipo: "1980", tipo: "Película", fichaTecnicaId: "spacecamp-1986", poster: "https://image.tmdb.org/t/p/w500/wWw2yJHQxqATtXw4roPDVuoE9Xs" },
+    { titulo: "Russkies", categoria: "joaquin-phoenix", subtipo: "1980", tipo: "Película", fichaTecnicaId: "russkies-1987", poster: "https://image.tmdb.org/t/p/w500/A7utYbyrvaKKIbGTH3tsPeSZA20" },
+    { titulo: "Parenthood", categoria: "joaquin-phoenix", subtipo: "1980", tipo: "Película", fichaTecnicaId: "parenthood-1989", poster: "https://image.tmdb.org/t/p/w500/29Y6yg0gSurkFYTh54yxDzLBmrT" },
+    { titulo: "To Die For", categoria: "joaquin-phoenix", subtipo: "1990", tipo: "Película", fichaTecnicaId: "to-die-for-1995", poster: "https://image.tmdb.org/t/p/w500/ji0F2HvO58iIrNfbo41lrnYybed" },
+    { titulo: "Inventing the Abbotts", categoria: "joaquin-phoenix", subtipo: "1990", tipo: "Película", fichaTecnicaId: "inventing-the-abbotts-1997", poster: "https://image.tmdb.org/t/p/w500/ysfD96fF56BEzpktyDWChC8Epgs" },
+    { titulo: "U Turn", categoria: "joaquin-phoenix", subtipo: "1990", tipo: "Película", fichaTecnicaId: "u-turn-1997", poster: "https://image.tmdb.org/t/p/w500/nBPTj1ApIDWo04M14rXFwLPdtr2" },
+    { titulo: "Return to Paradise", categoria: "joaquin-phoenix", subtipo: "1990", tipo: "Película", fichaTecnicaId: "return-to-paradise-1998", poster: "https://image.tmdb.org/t/p/w500/t4lmZtx1zLUijwO2oHHEbUQ7j41" },
+    { titulo: "Clay Pigeons", categoria: "joaquin-phoenix", subtipo: "1990", tipo: "Película", fichaTecnicaId: "clay-pigeons-1998", poster: "https://image.tmdb.org/t/p/w500/6cxoftMuiwcQ9xzXfvGWAQfWUmK" },
+    { titulo: "8MM", categoria: "joaquin-phoenix", subtipo: "1990", tipo: "Película", fichaTecnicaId: "8mm-1999", poster: "https://image.tmdb.org/t/p/w500/mhr9xRpjOBqlBjgDwtiOx6FsLvV" },
+    { titulo: "Gladiator", categoria: "joaquin-phoenix", subtipo: "2000", tipo: "Película", fichaTecnicaId: "gladiator-2000", poster: "https://image.tmdb.org/t/p/w500/aDb548BOkFfI4nFm0kx8A3Ezh7H" },
+    { titulo: "The Yards", categoria: "joaquin-phoenix", subtipo: "2000", tipo: "Película", fichaTecnicaId: "the-yards-2000", poster: "https://image.tmdb.org/t/p/w500/AtwXtU8CDWvVADgOwRkOSRZFPWI" },
+    { titulo: "Quills", categoria: "joaquin-phoenix", subtipo: "2000", tipo: "Película", fichaTecnicaId: "quills-2000", poster: "https://image.tmdb.org/t/p/w500/AvGdw3BpvJV2wHmK2qY0N7XHqET" },
+    { titulo: "Buffalo Soldiers", categoria: "joaquin-phoenix", subtipo: "2000", tipo: "Película", fichaTecnicaId: "buffalo-soldiers-2002", poster: "https://image.tmdb.org/t/p/w500/qNl4T8xxC0xDeX8JFJVCBzH4Kg8" },
+    { titulo: "Signs", categoria: "joaquin-phoenix", subtipo: "2000", tipo: "Película", fichaTecnicaId: "signs-2002", poster: "https://image.tmdb.org/t/p/w500/YtrIdrTxpRhvCnlw43dwOjfLqx" },
+    { titulo: "It's All About Love", categoria: "joaquin-phoenix", subtipo: "2000", tipo: "Película", fichaTecnicaId: "its-all-about-love-2003", poster: "https://image.tmdb.org/t/p/w500/3RDSIkHsVy6NAgD6PfQKDCNTcmR" },
+    { titulo: "Brother Bear", categoria: "joaquin-phoenix", subtipo: "2000", tipo: "Película", fichaTecnicaId: "brother-bear-2003", poster: "https://image.tmdb.org/t/p/w500/otptPbEY0vBostmo95xwiiumMJm" },
+    { titulo: "Hotel Rwanda", categoria: "joaquin-phoenix", subtipo: "2000", tipo: "Película", fichaTecnicaId: "hotel-rwanda-2004", poster: "https://image.tmdb.org/t/p/w500/p3pHw85UMZPegfMZBA6dZ06yarm" },
+    { titulo: "Ladder 49", categoria: "joaquin-phoenix", subtipo: "2000", tipo: "Película", fichaTecnicaId: "ladder-49-2004", poster: "https://image.tmdb.org/t/p/w500/aJWQNUUHVcI7kvlVdUzPS9J8XHt" },
+    { titulo: "The Village", categoria: "joaquin-phoenix", subtipo: "2000", tipo: "Película", fichaTecnicaId: "the-village-2004", poster: "https://image.tmdb.org/t/p/w500/3EkD16fPin2wG5OWhD1DAQvJRHg" },
+    { titulo: "Walk the Line", categoria: "joaquin-phoenix", subtipo: "2000", tipo: "Película", fichaTecnicaId: "walk-the-line-2005", poster: "https://image.tmdb.org/t/p/w500/zMkD6FVikyPNnigoupO7vD5ti9p" },
+    { titulo: "We Own the Night", categoria: "joaquin-phoenix", subtipo: "2000", tipo: "Película", fichaTecnicaId: "we-own-the-night-2007", poster: "https://image.tmdb.org/t/p/w500/rsKhSr3UNjG2DhVj2KPj0ARujez" },
+    { titulo: "Reservation Road", categoria: "joaquin-phoenix", subtipo: "2000", tipo: "Película", fichaTecnicaId: "reservation-road-2007", poster: "https://image.tmdb.org/t/p/w500/pZaYofgshgEkeW4Huo3o6tEX89C" },
+    { titulo: "Two Lovers", categoria: "joaquin-phoenix", subtipo: "2000", tipo: "Película", fichaTecnicaId: "two-lovers-2008", poster: "https://image.tmdb.org/t/p/w500/hdLO92ybJsReYOggh4q5NSDQuhr" },
+    { titulo: "The Master", categoria: "joaquin-phoenix", subtipo: "2010", tipo: "Película", fichaTecnicaId: "the-master-2012", poster: "https://image.tmdb.org/t/p/w500/jjVGdNt4fYb3T2hjISGZ2qnCuaV" },
+    { titulo: "Her", categoria: "joaquin-phoenix", subtipo: "2010", tipo: "Película", fichaTecnicaId: "her-2013", poster: "https://image.tmdb.org/t/p/w500/eCOtqtfvn7mxGl6nfmq4b1exJRc" },
+    { titulo: "Inherent Vice", categoria: "joaquin-phoenix", subtipo: "2010", tipo: "Película", fichaTecnicaId: "inherent-vice-2014", poster: "https://image.tmdb.org/t/p/w500/pfVua7TzzttOh3RTOuBqT7xN0oY" },
+    { titulo: "The Immigrant", categoria: "joaquin-phoenix", subtipo: "2010", tipo: "Película", fichaTecnicaId: "the-immigrant-2013", poster: "https://image.tmdb.org/t/p/w500/ArWRRQYeXL3nG4jYpMOPoBvgmy9" },
+    { titulo: "Irrational Man", categoria: "joaquin-phoenix", subtipo: "2010", tipo: "Película", fichaTecnicaId: "irrational-man-2015", poster: "https://image.tmdb.org/t/p/w500/ipAqhEWRzEuD6aXlAWIvEEF1KUe" },
+    { titulo: "You Were Never Really Here", categoria: "joaquin-phoenix", subtipo: "2010", tipo: "Película", fichaTecnicaId: "you-were-never-really-here-2017", poster: "https://image.tmdb.org/t/p/w500/nx4lUyQNEzJowcF55VAP0TQEaX0" },
+    { titulo: "The Sisters Brothers", categoria: "joaquin-phoenix", subtipo: "2010", tipo: "Película", fichaTecnicaId: "the-sisters-brothers-2018", poster: "https://image.tmdb.org/t/p/w500/wTgomqYRTXT3BXQScnIo8uHDyWC" },
+    { titulo: "Mary Magdalene", categoria: "joaquin-phoenix", subtipo: "2010", tipo: "Película", fichaTecnicaId: "mary-magdalene-2018", poster: "https://image.tmdb.org/t/p/w500/oLbqnVAmD8ISel1SLTY3Ek0TWz8" },
+    { titulo: "Don't Worry, He Won't Get Far on Foot", categoria: "joaquin-phoenix", subtipo: "2010", tipo: "Película", fichaTecnicaId: "dont-worry-he-wont-get-far-on-foot-2018", poster: "https://image.tmdb.org/t/p/w500/rKsiN37qMt8jad5GikZzSeevyI9" },
+    { titulo: "Joker", categoria: "joaquin-phoenix", subtipo: "2010", tipo: "Película", fichaTecnicaId: "joker-2019", poster: "https://image.tmdb.org/t/p/w500/udDclJoHjfjb8Ekgsd4FDteOkCU" },
+    { titulo: "C'mon C'mon", categoria: "joaquin-phoenix", subtipo: "2020", tipo: "Película", fichaTecnicaId: "cmon-cmon-2021", poster: "https://image.tmdb.org/t/p/w500/1oOyJsdcJnnE7cl9bZdUQvBjKNH" },
+    { titulo: "Napoleon", categoria: "joaquin-phoenix", subtipo: "2020", tipo: "Película", fichaTecnicaId: "napoleon-2023", poster: "https://image.tmdb.org/t/p/w500/ytFOXyghxLzAM4KZyazDdEkM66q" },
+    { titulo: "Beau Is Afraid", categoria: "joaquin-phoenix", subtipo: "2020", tipo: "Película", fichaTecnicaId: "beau-is-afraid-2023", poster: "https://image.tmdb.org/t/p/w500/wgVkkjigF31r1nZV80uV0xNIoun" },
+    { titulo: "Joker: Folie à Deux", categoria: "joaquin-phoenix", subtipo: "2020", tipo: "Película", fichaTecnicaId: "joker-folie-deux-2024", poster: "https://image.tmdb.org/t/p/w500/aciP8Km0waTLXEYf5ybFK5CSUxl" },
+    { titulo: "Eddington", categoria: "joaquin-phoenix", subtipo: "2020", tipo: "Película", fichaTecnicaId: "eddington-2025", poster: "https://image.tmdb.org/t/p/w500/4GIqZUgPZ146BhibsPHMHef2nXX" },
     { titulo: "Pennyworth", categoria: "emma-corrin", subtipo: "2010", tipo: "Serie", fichaTecnicaId: "pennyworth", poster: "https://image.tmdb.org/t/p/w500/sF14a0UUhdLmDMv5vQ3QudoM31w.jpg" },
     { titulo: "Misbehaviour", categoria: "emma-corrin", subtipo: "2020", tipo: "Película", fichaTecnicaId: "misbehaviour-2020", poster: "https://image.tmdb.org/t/p/w500/1whMBmSZgT6lQTuUooB9fAgOvR9.jpg" },
     { titulo: "The Crown", categoria: "emma-corrin", subtipo: "2020", tipo: "Serie", fichaTecnicaId: "the-crown-serie", poster: "https://image.tmdb.org/t/p/w500/7IbBxgYjpOp0i6BT1GRhrQ5EHBt.jpg" },
@@ -7829,6 +7867,16 @@ const colecciones = [
         peliculas: []
     },
     {
+        id: "joaquin-phoenix",
+        titulo: "Joaquin Phoenix",
+        categoria: "actores",
+        poster: "https://image.tmdb.org/t/p/w500/udDclJoHjfjb8Ekgsd4FDteOkCU",
+        esContenedor: true,
+        etiqueta: "Actor",
+        progresoCategoria: "joaquin-phoenix",
+        peliculas: []
+    },
+    {
         id: "emma-corrin",
         titulo: "Emma Corrin",
         categoria: "actores",
@@ -11903,6 +11951,7 @@ function abrirColeccion(colId) {
         'kate-winslet': '.btn-filtro-katewinslet[data-tipo="2020"]',
         'cate-blanchett': '.btn-filtro-cateblanchett[data-tipo="2020"]',
         'natalie-portman': '.btn-filtro-natalieportman[data-tipo="2020"]',
+        'joaquin-phoenix': '.btn-filtro-joaquinphoenix[data-tipo="2020"]',
         'emma-corrin': '.btn-filtro-corrin[data-tipo="2020"]',
         'harrison-ford': '.btn-filtro-harrisonford[data-tipo="2020"]',
         'ewan-mcgregor': '.btn-filtro-mcgregor[data-tipo="2020"]',
@@ -12255,6 +12304,7 @@ function renderizarContenido() {
         "kate-winslet": "seccion-kate-winslet",
         "cate-blanchett": "seccion-cate-blanchett",
         "natalie-portman": "seccion-natalie-portman",
+        "joaquin-phoenix": "seccion-joaquin-phoenix",
         "emma-corrin": "seccion-emma-corrin",
         "harrison-ford": "seccion-harrison-ford",
         "ewan-mcgregor": "seccion-ewan-mcgregor",
@@ -14163,6 +14213,7 @@ var ORDEN_LANZAMIENTO_CARTILLAS = {
     "seccion-kate-winslet": {"The Pelicot Trial": "2026-01-01", "Avatar: Fire and Ash": "2025-01-01", "Goodbye June": "2025-01-01", "Lee": "2024-01-01", "Avatar: The Way of Water": "2022-01-01", "Black Beauty": "2020-11-27", "Ammonite": "2020-01-01", "Blackbird": "2019-10-12", "Manou the Swift": "2019-01-01", "Wonder Wheel": "2017-12-01", "The Mountain Between Us": "2017-10-06", "Collateral Beauty": "2016-12-16", "Triple 9": "2016-02-26", "The Dressmaker": "2015-01-01", "Steve Jobs": "2015-01-01", "A Little Chaos": "2015-01-01", "Insurgent": "2015-01-01", "Divergent": "2014-03-21", "Labor Day": "2013-01-01", "Carnage": "2011-01-01", "Contagion": "2011-09-09", "Revolutionary Road": "2008-12-19", "The Reader": "2008-12-10", "The Holiday": "2006-12-08", "Flushed Away": "2006-01-01", "Little Children": "2006-10-06", "All the King's Men": "2006-09-10", "Romance & Cigarettes": "2006-01-01", "Eternal Sunshine of the Spotless Mind": "2004-03-19", "Finding Neverland": "2004-01-01", "The Life of David Gale": "2003-02-21", "Christmas Carol: The Movie": "2001-01-01", "Iris": "2001-12-14", "Enigma": "2001-01-22", "Quills": "2000-11-22", "Holy Smoke": "1999-01-01", "Hideous Kinky": "1999-01-01", "Titanic": "1997-01-01", "Hamlet": "1996-12-25", "Jude": "1996-10-18", "Sense and Sensibility": "1996-02-23", "A Kid in King Arthur's Court": "1995-08-11", "Heavenly Creatures": "1994-01-01", "Mare of Easttown": "2021-01-01", "The Regime": "2024-01-01", "Mildred Pierce": "2011-01-01", "Dark Season": "1991-01-01"},
     "seccion-cate-blanchett": {"Father Mother Sister Brother": "2025-12-24", "Black Bag": "2025-01-01", "Borderlands": "2024-01-01", "Rumours": "2024-01-01", "The New Boy": "2023-01-01", "TÁR": "2022-01-01", "Guillermo del Toro's Pinocchio": "2022-01-01", "The School for Good and Evil": "2022-10-19", "Don't Look Up": "2021-01-01", "Nightmare Alley": "2021-01-01", "Where'd You Go, Bernadette": "2019-08-16", "How to Train Your Dragon: The Hidden World": "2019-01-01", "Mowgli: Legend of the Jungle": "2018-11-29", "The House with a Clock in Its Walls": "2018-09-21", "Ocean's Eight": "2018-06-08", "Thor: Ragnarok": "2017-01-01", "Manifesto": "2017-01-01", "Song to Song": "2017-03-17", "Carol": "2015-11-20", "Truth": "2015-01-01", "Knight of Cups": "2016-03-04", "Cinderella": "2015-03-13", "The Hobbit: The Battle of the Five Armies": "2014-01-01", "How to Train Your Dragon 2": "2014-01-01", "The Monuments Men": "2014-01-01", "The Hobbit: The Desolation of Smaug": "2013-01-01", "Blue Jasmine": "2013-01-01", "The Hobbit: An Unexpected Journey": "2012-01-01", "Hanna": "2011-04-08", "Robin Hood": "2010-05-14", "The Curious Case of Benjamin Button": "2008-12-25", "Indiana Jones and the Kingdom of the Crystal Skull": "2008-05-22", "I'm Not There": "2007-12-07", "Elizabeth: The Golden Age": "2007-01-01", "Notes on a Scandal": "2006-01-01", "The Good German": "2006-12-15", "Babel": "2006-10-27", "Little Fish": "2005-01-01", "The Aviator": "2004-01-01", "The Life Aquatic with Steve Zissou": "2004-12-10", "Coffee and Cigarettes": "2004-05-14", "The Lord of the Rings: The Return of the King": "2003-01-01", "The Missing": "2003-11-26", "Veronica Guerin": "2003-01-01", "The Lord of the Rings: The Two Towers": "2002-12-18", "Heaven": "2002-01-01", "Charlotte Gray": "2001-01-01", "The Shipping News": "2001-12-18", "The Lord of the Rings: The Fellowship of the Ring": "2001-01-01", "Bandits": "2001-01-01", "The Gift": "2000-12-22", "The Man Who Cried": "2000-01-01", "The Talented Mr. Ripley": "1999-12-25", "Pushing Tin": "1999-04-23", "An Ideal Husband": "1999-04-15", "Elizabeth": "1998-01-01", "Oscar and Lucinda": "1997-01-01", "Thank God He Met Lizzie": "1997-01-01", "Paradise Road": "1997-01-01", "Police Rescue: The Movie": "1994-01-01", "Disclaimer": "2024-01-01", "Mrs. America": "2020-01-01", "Stateless": "2020-01-01", "Heartland": "1994-01-01"},
     "seccion-natalie-portman": {"The Gallerist": "2026-12-04", "The Twits": "2025-01-01", "Fountain of Youth": "2025-01-01", "Lady in the Lake": "2024-01-01", "May December": "2023-01-01", "Thor: Love and Thunder": "2022-01-01", "Lucy in the Sky": "2019-10-04", "Avengers: Endgame": "2019-01-01", "The Death & Life of John F. Donovan": "2019-01-01", "Vox Lux": "2018-12-07", "Annihilation": "2018-02-23", "Jackie": "2016-01-01", "Planetarium": "2016-01-01", "Jane Got a Gun": "2016-01-29", "A Tale of Love and Darkness": "2015-01-01", "Thor: The Dark World": "2013-01-01", "Thor": "2011-01-01", "Your Highness": "2011-04-08", "No Strings Attached": "2011-01-21", "Black Swan": "2010-01-01", "The Other Woman": "2011-02-04", "Hesher": "2010-01-22", "Brothers": "2009-01-01", "The Other Boleyn Girl": "2008-01-01", "My Blueberry Nights": "2007-01-01", "Mr. Magorium's Wonder Emporium": "2007-11-16", "The Darjeeling Limited": "2007-01-01", "Goya's Ghosts": "2007-06-09", "V for Vendetta": "2006-01-01", "Free Zone": "2005-01-01", "Star Wars: Episode III - Revenge of the Sith": "2005-01-01", "Closer": "2004-12-03", "Garden State": "2004-01-01", "Cold Mountain": "2003-01-01", "Star Wars: Episode II - Attack of the Clones": "2002-05-16", "Where the Heart Is": "2000-04-27", "Anywhere but Here": "1999-11-12", "Star Wars: Episode I - The Phantom Menace": "1999-05-19", "Mars Attacks!": "1996-12-13", "Everyone Says I Love You": "1996-12-06", "Beautiful Girls": "1996-02-09", "Heat": "1995-01-01", "Léon: The Professional": "1994-01-01", "Song to Song": "2017-03-17", "Knight of Cups": "2016-03-04"},
+    "seccion-joaquin-phoenix": {"Eddington": "2025-01-01", "Joker: Folie à Deux": "2024-01-01", "Napoleon": "2023-01-01", "Beau Is Afraid": "2023-01-01", "C'mon C'mon": "2021-11-19", "Joker": "2019-01-01", "The Sisters Brothers": "2018-01-01", "Don't Worry, He Won't Get Far on Foot": "2018-07-13", "Mary Magdalene": "2018-01-01", "You Were Never Really Here": "2017-01-01", "Irrational Man": "2015-07-17", "Inherent Vice": "2014-01-01", "Her": "2013-01-01", "The Immigrant": "2014-05-16", "The Master": "2012-01-01", "Two Lovers": "2009-02-13", "We Own the Night": "2007-01-01", "Reservation Road": "2007-01-01", "Walk the Line": "2005-11-18", "Hotel Rwanda": "2004-01-01", "Ladder 49": "2004-01-01", "The Village": "2004-01-01", "Brother Bear": "2003-10-23", "It's All About Love": "2003-01-01", "Buffalo Soldiers": "2002-01-01", "Signs": "2002-01-01", "Gladiator": "2000-01-01", "The Yards": "2000-10-20", "8MM": "1999-01-01", "Clay Pigeons": "1998-09-25", "Return to Paradise": "1998-08-10", "U Turn": "1997-10-03", "Inventing the Abbotts": "1997-04-04", "To Die For": "1995-09-29", "Parenthood": "1989-07-31", "Russkies": "1987-11-06", "SpaceCamp": "1986-06-06", "Quills": "2000-11-22"},
     'seccion-isabela-merced': {
         'Spirit Untamed': '2021-06-04', 'Sweet Girl': '2021-08-20', 'Maya and the Three': '2021-10-22',
         'Spirit & Friends': '2022-02-12', 'Father of the Bride': '2022-06-16', 'Rosaline': '2022-10-14',
@@ -15341,6 +15392,13 @@ if(btnVolverCateBlanchett) {
 const btnVolverNataliePortman = document.getElementById('btn-volver-natalie-portman');
 if(btnVolverNataliePortman) {
     btnVolverNataliePortman.addEventListener('click', () => {
+        cambiarSeccion(document.getElementById('seccion-actores'));
+    });
+}
+
+const btnVolverJoaquinPhoenix = document.getElementById('btn-volver-joaquin-phoenix');
+if(btnVolverJoaquinPhoenix) {
+    btnVolverJoaquinPhoenix.addEventListener('click', () => {
         cambiarSeccion(document.getElementById('seccion-actores'));
     });
 }
@@ -20150,6 +20208,18 @@ if (btnVolverFichaHawkeyeSerie) {
     }
 });
 
+["joker-folie-deux-2024", "napoleon-2023", "beau-is-afraid-2023", "cmon-cmon-2021", "the-sisters-brothers-2018", "dont-worry-he-wont-get-far-on-foot-2018", "mary-magdalene-2018", "you-were-never-really-here-2017", "inherent-vice-2014", "the-immigrant-2013", "two-lovers-2008", "we-own-the-night-2007", "reservation-road-2007", "walk-the-line-2005", "hotel-rwanda-2004", "ladder-49-2004", "the-village-2004", "brother-bear-2003", "its-all-about-love-2003", "buffalo-soldiers-2002", "signs-2002", "gladiator-2000", "the-yards-2000", "8mm-1999", "clay-pigeons-1998", "return-to-paradise-1998", "u-turn-1997", "inventing-the-abbotts-1997", "to-die-for-1995", "russkies-1987", "spacecamp-1986"].forEach(id => {
+    const btn = document.getElementById('btn-volver-ficha-' + id);
+    if (btn) {
+        btn.addEventListener('click', () => {
+            const seccionFicha = document.getElementById('seccion-ficha-' + id);
+            const idOrigen = seccionFicha ? seccionFicha.dataset.origen : '';
+            const seccionOrigen = idOrigen ? document.getElementById(idOrigen) : null;
+            cambiarSeccion(seccionOrigen || document.getElementById('seccion-joaquin-phoenix'));
+        });
+    }
+});
+
 ["parks-and-recreation-serie", "moneyball-2011", "passengers-2016"].forEach(id => {
     const btn = document.getElementById('btn-volver-ficha-' + id);
     if (btn) {
@@ -20548,6 +20618,37 @@ const btnVolverFichaLegoJurassicWorld = document.getElementById('btn-volver-fich
 // nueva, mientras el juego ya esté agregado a alguna colección.
 // ==========================================
 const FICHAS_TECNICAS_TITULOS = {
+    "joker-folie-deux-2024": "Joker: Folie à Deux",
+    "napoleon-2023": "Napoleon",
+    "beau-is-afraid-2023": "Beau Is Afraid",
+    "cmon-cmon-2021": "C'mon C'mon",
+    "the-sisters-brothers-2018": "The Sisters Brothers",
+    "dont-worry-he-wont-get-far-on-foot-2018": "Don't Worry, He Won't Get Far on Foot",
+    "mary-magdalene-2018": "Mary Magdalene",
+    "you-were-never-really-here-2017": "You Were Never Really Here",
+    "inherent-vice-2014": "Inherent Vice",
+    "the-immigrant-2013": "The Immigrant",
+    "two-lovers-2008": "Two Lovers",
+    "we-own-the-night-2007": "We Own the Night",
+    "reservation-road-2007": "Reservation Road",
+    "walk-the-line-2005": "Walk the Line",
+    "hotel-rwanda-2004": "Hotel Rwanda",
+    "ladder-49-2004": "Ladder 49",
+    "the-village-2004": "The Village",
+    "brother-bear-2003": "Brother Bear",
+    "its-all-about-love-2003": "It's All About Love",
+    "buffalo-soldiers-2002": "Buffalo Soldiers",
+    "signs-2002": "Signs",
+    "gladiator-2000": "Gladiator",
+    "the-yards-2000": "The Yards",
+    "8mm-1999": "8MM",
+    "clay-pigeons-1998": "Clay Pigeons",
+    "return-to-paradise-1998": "Return to Paradise",
+    "u-turn-1997": "U Turn",
+    "inventing-the-abbotts-1997": "Inventing the Abbotts",
+    "to-die-for-1995": "To Die For",
+    "russkies-1987": "Russkies",
+    "spacecamp-1986": "SpaceCamp",
     "the-gallerist-2026": "The Gallerist",
     "the-twits-2025": "The Twits",
     "fountain-of-youth-2025": "Fountain of Youth",
@@ -22859,6 +22960,342 @@ function inyectarReparto(seccionFichaId, elenco, director) {
 }
 
 const REPARTO_PELICULAS = {
+    "joker-folie-deux-2024": {
+        director: "Todd Phillips",
+        elenco: [
+            { actor: "Joaquin Phoenix", personaje: "Arthur Fleck" },
+            { actor: "Lady Gaga", personaje: "Lee Quinzel" },
+            { actor: "Brendan Gleeson", personaje: "Jackie Sullivan" },
+            { actor: "Catherine Keener", personaje: "Maryanne Stewart" },
+            { actor: "Zazie Beetz", personaje: "Sophie Dumond" },
+            { actor: "Steve Coogan", personaje: "Paddy Meyers" }
+        ]
+    },
+    "napoleon-2023": {
+        director: "Ridley Scott",
+        elenco: [
+            { actor: "Joaquin Phoenix", personaje: "Napoleón Bonaparte" },
+            { actor: "Vanessa Kirby", personaje: "Josefina Bonaparte" },
+            { actor: "Tahar Rahim", personaje: "Paul Barras" },
+            { actor: "Rupert Everett", personaje: "Duque de Wellington" },
+            { actor: "Mark Bonnar", personaje: "Junot" },
+            { actor: "Paul Rhys", personaje: "Talleyrand" }
+        ]
+    },
+    "beau-is-afraid-2023": {
+        director: "Ari Aster",
+        elenco: [
+            { actor: "Joaquin Phoenix", personaje: "Beau Wassermann" },
+            { actor: "Patti LuPone", personaje: "Mona Wassermann" },
+            { actor: "Amy Ryan", personaje: "Grace" },
+            { actor: "Nathan Lane", personaje: "Roger" },
+            { actor: "Kylie Rogers", personaje: "Toni" },
+            { actor: "Denis Ménochet", personaje: "Jeeves" }
+        ]
+    },
+    "cmon-cmon-2021": {
+        director: "Mike Mills",
+        elenco: [
+            { actor: "Joaquin Phoenix", personaje: "Johnny" },
+            { actor: "Gaby Hoffmann", personaje: "Viv" },
+            { actor: "Woody Norman", personaje: "Jesse" },
+            { actor: "Scoot McNairy", personaje: "Paul" },
+            { actor: "Molly Webster", personaje: "Roxanne" },
+            { actor: "Jaboukie Young-White", personaje: "Fern" }
+        ]
+    },
+    "the-sisters-brothers-2018": {
+        director: "Jacques Audiard",
+        elenco: [
+            { actor: "John C. Reilly", personaje: "Eli Sisters" },
+            { actor: "Joaquin Phoenix", personaje: "Charlie Sisters" },
+            { actor: "Jake Gyllenhaal", personaje: "John Morris" },
+            { actor: "Riz Ahmed", personaje: "Hermann Kermit Warm" }
+        ]
+    },
+    "dont-worry-he-wont-get-far-on-foot-2018": {
+        director: "Gus Van Sant",
+        elenco: [
+            { actor: "Joaquin Phoenix", personaje: "John Callahan" },
+            { actor: "Jonah Hill", personaje: "Donny" },
+            { actor: "Rooney Mara", personaje: "Annu" },
+            { actor: "Jack Black", personaje: "Dexter" },
+            { actor: "Tony Greenhand", personaje: "Tim" },
+            { actor: "Beth Ditto", personaje: "Reba" }
+        ]
+    },
+    "mary-magdalene-2018": {
+        director: "Garth Davis",
+        elenco: [
+            { actor: "Rooney Mara", personaje: "María Magdalena" },
+            { actor: "Joaquin Phoenix", personaje: "Jesús" },
+            { actor: "Chiwetel Ejiofor", personaje: "Pedro" },
+            { actor: "Ariane Labed", personaje: "Rachel" },
+            { actor: "Ryan Corr", personaje: "José" },
+            { actor: "Tahar Rahim", personaje: "Judas" }
+        ]
+    },
+    "you-were-never-really-here-2017": {
+        director: "Lynne Ramsay",
+        elenco: [
+            { actor: "Joaquin Phoenix", personaje: "Joe" },
+            { actor: "Judith Roberts", personaje: "Madre de Joe" },
+            { actor: "Ekaterina Samsonov", personaje: "Nina Votto" },
+            { actor: "John Doman", personaje: "John McCleary" },
+            { actor: "Alex Manette", personaje: "Senador Albert Votto" }
+        ]
+    },
+    "inherent-vice-2014": {
+        director: "Paul Thomas Anderson",
+        elenco: [
+            { actor: "Joaquin Phoenix", personaje: "Larry \"Doc\" Sportello" },
+            { actor: "Josh Brolin", personaje: "Teniente Detective Christian F. \"Bigfoot\" Bjornsen" },
+            { actor: "Owen Wilson", personaje: "Coy Harlingen" },
+            { actor: "Katherine Waterston", personaje: "Shasta Fay Hepworth" },
+            { actor: "Reese Witherspoon", personaje: "Fiscal adjunta Penny Kimball" },
+            { actor: "Benicio del Toro", personaje: "Sauncho Smilax" }
+        ]
+    },
+    "the-immigrant-2013": {
+        director: "James Gray",
+        elenco: [
+            { actor: "Marion Cotillard", personaje: "Ewa Cybulska" },
+            { actor: "Joaquin Phoenix", personaje: "Bruno Weiss" },
+            { actor: "Jeremy Renner", personaje: "Orlando el Mago / Emil" },
+            { actor: "Dagmara Dominczyk", personaje: "Belva" },
+            { actor: "Yelena Solovey", personaje: "Rosie Hertz" }
+        ]
+    },
+    "two-lovers-2008": {
+        director: "James Gray",
+        elenco: [
+            { actor: "Joaquin Phoenix", personaje: "Leonard Kraditor" },
+            { actor: "Gwyneth Paltrow", personaje: "Michelle Rausch" },
+            { actor: "Vinessa Shaw", personaje: "Sandra Cohen" },
+            { actor: "Isabella Rossellini", personaje: "Ruth Kraditor" },
+            { actor: "Elias Koteas", personaje: "Ronald Blatt" },
+            { actor: "Moni Moshonov", personaje: "Reuben Kraditor" }
+        ]
+    },
+    "we-own-the-night-2007": {
+        director: "James Gray",
+        elenco: [
+            { actor: "Joaquin Phoenix", personaje: "Bobby Green" },
+            { actor: "Mark Wahlberg", personaje: "Joseph Grusinsky" },
+            { actor: "Eva Mendes", personaje: "Amada Juarez" },
+            { actor: "Robert Duvall", personaje: "Burt Grusinsky" },
+            { actor: "Alex Veadov", personaje: "Vadim Nezhinski" },
+            { actor: "Paul Herman", personaje: "Spiro Giavannis" }
+        ]
+    },
+    "reservation-road-2007": {
+        director: "Terry George",
+        elenco: [
+            { actor: "Joaquin Phoenix", personaje: "Ethan Learner" },
+            { actor: "Jennifer Connelly", personaje: "Grace Learner" },
+            { actor: "Elle Fanning", personaje: "Emma Learner" },
+            { actor: "Sean Curley", personaje: "Josh Learner" },
+            { actor: "Mark Ruffalo", personaje: "Dwight Arno" },
+            { actor: "Mira Sorvino", personaje: "Ruth Wheldon" }
+        ]
+    },
+    "walk-the-line-2005": {
+        director: "James Mangold",
+        elenco: [
+            { actor: "Joaquin Phoenix", personaje: "Johnny Cash" },
+            { actor: "Reese Witherspoon", personaje: "June Carter" },
+            { actor: "Ginnifer Goodwin", personaje: "Vivian Cash" },
+            { actor: "Robert Patrick", personaje: "Ray Cash" },
+            { actor: "Dallas Roberts", personaje: "Sam Phillips" },
+            { actor: "Dan John Miller", personaje: "Luther Perkins" }
+        ]
+    },
+    "hotel-rwanda-2004": {
+        director: "Terry George",
+        elenco: [
+            { actor: "Don Cheadle", personaje: "Paul Rusesabagina" },
+            { actor: "Sophie Okonedo", personaje: "Tatiana Rusesabagina" },
+            { actor: "Nick Nolte", personaje: "Coronel Oliver" },
+            { actor: "Joaquin Phoenix", personaje: "Jack Daglish" },
+            { actor: "Fana Mokoena", personaje: "General Bizimungu" }
+        ]
+    },
+    "ladder-49-2004": {
+        director: "Jay Russell",
+        elenco: [
+            { actor: "Joaquin Phoenix", personaje: "Jack Morrison" },
+            { actor: "John Travolta", personaje: "Capitán Mike Kennedy" },
+            { actor: "Jacinda Barrett", personaje: "Linda Morrison" },
+            { actor: "Robert Patrick", personaje: "Lenny Richter" },
+            { actor: "Morris Chestnut", personaje: "Tommy Drake" },
+            { actor: "Billy Burke", personaje: "Dennis Gauquin" }
+        ]
+    },
+    "the-village-2004": {
+        director: "M. Night Shyamalan",
+        elenco: [
+            { actor: "Bryce Dallas Howard", personaje: "Ivy Walker" },
+            { actor: "Joaquin Phoenix", personaje: "Lucius Hunt" },
+            { actor: "Adrien Brody", personaje: "Noah Percy" },
+            { actor: "William Hurt", personaje: "Edward Walker" },
+            { actor: "Sigourney Weaver", personaje: "Alice Hunt" },
+            { actor: "Brendan Gleeson", personaje: "August Nicholson" }
+        ]
+    },
+    "brother-bear-2003": {
+        director: "Aaron Blaise, Robert Walker",
+        elenco: [
+            { actor: "Joaquin Phoenix", personaje: "Kenai (voz)" },
+            { actor: "Jeremy Suarez", personaje: "Koda (voz)" },
+            { actor: "Jason Raize", personaje: "Denahi (voz)" },
+            { actor: "Rick Moranis", personaje: "Rutt (voz)" },
+            { actor: "Dave Thomas", personaje: "Tuke (voz)" },
+            { actor: "D. B. Sweeney", personaje: "Sitka (voz)" }
+        ]
+    },
+    "its-all-about-love-2003": {
+        director: "Thomas Vinterberg",
+        elenco: [
+            { actor: "Joaquin Phoenix", personaje: "John" },
+            { actor: "Claire Danes", personaje: "Elena" },
+            { actor: "Sean Penn", personaje: "Marciello" },
+            { actor: "Douglas Henshall", personaje: "Michael" },
+            { actor: "Alun Armstrong", personaje: "David" },
+            { actor: "Margo Martindale", personaje: "Betsy" }
+        ]
+    },
+    "buffalo-soldiers-2002": {
+        director: "Gregor Jordan",
+        elenco: [
+            { actor: "Joaquin Phoenix", personaje: "Ray Elwood" },
+            { actor: "Ed Harris", personaje: "Coronel Berman" },
+            { actor: "Scott Glenn", personaje: "Sargento Lee" },
+            { actor: "Anna Paquin", personaje: "Robyn Lee" },
+            { actor: "Elizabeth McGovern", personaje: "Sra. Berman" },
+            { actor: "Michael Peña", personaje: "Garcia" }
+        ]
+    },
+    "signs-2002": {
+        director: "M. Night Shyamalan",
+        elenco: [
+            { actor: "Mel Gibson", personaje: "Graham Hess" },
+            { actor: "Joaquin Phoenix", personaje: "Merrill Hess" },
+            { actor: "Rory Culkin", personaje: "Morgan Hess" },
+            { actor: "Abigail Breslin", personaje: "Bo Hess" },
+            { actor: "Cherry Jones", personaje: "Oficial Paski" },
+            { actor: "M. Night Shyamalan", personaje: "Ray Reddy" }
+        ]
+    },
+    "gladiator-2000": {
+        director: "Ridley Scott",
+        elenco: [
+            { actor: "Russell Crowe", personaje: "Máximo" },
+            { actor: "Joaquin Phoenix", personaje: "Cómodo" },
+            { actor: "Connie Nielsen", personaje: "Lucilla" },
+            { actor: "Oliver Reed", personaje: "Próximo" },
+            { actor: "Richard Harris", personaje: "Marco Aurelio" },
+            { actor: "Derek Jacobi", personaje: "Graco" }
+        ]
+    },
+    "the-yards-2000": {
+        director: "James Gray",
+        elenco: [
+            { actor: "Mark Wahlberg", personaje: "Leo Handler" },
+            { actor: "Joaquin Phoenix", personaje: "Willie Gutierrez" },
+            { actor: "Charlize Theron", personaje: "Erica Soltz" },
+            { actor: "James Caan", personaje: "Frank Olchin" },
+            { actor: "Ellen Burstyn", personaje: "Val Handler" },
+            { actor: "Faye Dunaway", personaje: "Kitty Olchin" }
+        ]
+    },
+    "8mm-1999": {
+        director: "Joel Schumacher",
+        elenco: [
+            { actor: "Nicolas Cage", personaje: "Tom Welles" },
+            { actor: "Joaquin Phoenix", personaje: "Max California" },
+            { actor: "James Gandolfini", personaje: "Eddie Poole" },
+            { actor: "Peter Stormare", personaje: "Dino Velvet" },
+            { actor: "Anthony Heald", personaje: "Longdale" },
+            { actor: "Chris Bauer", personaje: "Machine" }
+        ]
+    },
+    "clay-pigeons-1998": {
+        director: "David Dobkin",
+        elenco: [
+            { actor: "Joaquin Phoenix", personaje: "Clay Bidwell" },
+            { actor: "Vince Vaughn", personaje: "Lester Long" },
+            { actor: "Janeane Garofalo", personaje: "Agente Dale Shelby" },
+            { actor: "Scott Wilson", personaje: "Sheriff Dan Mooney" },
+            { actor: "Gregory Sporleder", personaje: "Earl" },
+            { actor: "Georgina Cates", personaje: "Amanda" }
+        ]
+    },
+    "return-to-paradise-1998": {
+        director: "Joseph Ruben",
+        elenco: [
+            { actor: "Vince Vaughn", personaje: "John \"Sheriff\" Volgecherev" },
+            { actor: "Anne Heche", personaje: "Beth Eastern" },
+            { actor: "Joaquin Phoenix", personaje: "Lewis McBride" },
+            { actor: "David Conrad", personaje: "Tony Croft" },
+            { actor: "Jada Pinkett Smith", personaje: "M.J. Major" },
+            { actor: "Vera Farmiga", personaje: "Kerrie" }
+        ]
+    },
+    "u-turn-1997": {
+        director: "Oliver Stone",
+        elenco: [
+            { actor: "Sean Penn", personaje: "Bobby Cooper" },
+            { actor: "Nick Nolte", personaje: "Jake McKenna" },
+            { actor: "Jennifer Lopez", personaje: "Grace McKenna" },
+            { actor: "Joaquin Phoenix", personaje: "Toby N. Tucker" },
+            { actor: "Claire Danes", personaje: "Jenny" },
+            { actor: "Powers Boothe", personaje: "Sheriff Virgil Potter" }
+        ]
+    },
+    "inventing-the-abbotts-1997": {
+        director: "Pat O'Connor",
+        elenco: [
+            { actor: "Joaquin Phoenix", personaje: "Doug Holt" },
+            { actor: "Liv Tyler", personaje: "Pamela Abbott" },
+            { actor: "Jennifer Connelly", personaje: "Eleanor Abbott" },
+            { actor: "Billy Crudup", personaje: "Jacey Holt" },
+            { actor: "Joanna Going", personaje: "Alice Abbott" },
+            { actor: "Kathy Baker", personaje: "Helen Holt" }
+        ]
+    },
+    "to-die-for-1995": {
+        director: "Gus Van Sant",
+        elenco: [
+            { actor: "Nicole Kidman", personaje: "Suzanne Stone" },
+            { actor: "Matt Dillon", personaje: "Larry Maretto" },
+            { actor: "Joaquin Phoenix", personaje: "Jimmy Emmett" },
+            { actor: "Casey Affleck", personaje: "Russel Hines" },
+            { actor: "Illeana Douglas", personaje: "Janice Maretto" },
+            { actor: "Alison Folland", personaje: "Lydia Mertz" }
+        ]
+    },
+    "russkies-1987": {
+        director: "Rick Rosenthal",
+        elenco: [
+            { actor: "Joaquin Phoenix", personaje: "Danny" },
+            { actor: "Peter Billingsley", personaje: "Adam" },
+            { actor: "Whip Hubley", personaje: "Mischa" },
+            { actor: "Stefan DeSalle", personaje: "Jason" },
+            { actor: "Summer Phoenix", personaje: "Candi" },
+            { actor: "Susan Walters", personaje: "Diane" }
+        ]
+    },
+    "spacecamp-1986": {
+        director: "Harry Winer",
+        elenco: [
+            { actor: "Kate Capshaw", personaje: "Andie" },
+            { actor: "Lea Thompson", personaje: "Kathryn" },
+            { actor: "Kelly Preston", personaje: "Tish" },
+            { actor: "Larry B. Scott", personaje: "Rudy" },
+            { actor: "Joaquin Phoenix", personaje: "Max" },
+            { actor: "Tate Donovan", personaje: "Kevin" }
+        ]
+    },
     "the-gallerist-2026": {
         director: "Cathy Yan",
         elenco: [
@@ -48176,6 +48613,16 @@ botonesFiltroNataliePortman.forEach(boton => {
     });
 });
 inicializarFiltroTipoActor('seccion-natalie-portman', 'btn-filtro-natalieportman');
+
+const botonesFiltroJoaquinPhoenix = document.querySelectorAll('.btn-filtro-joaquinphoenix');
+botonesFiltroJoaquinPhoenix.forEach(boton => {
+    boton.addEventListener('click', function() {
+        botonesFiltroJoaquinPhoenix.forEach(b => b.classList.remove('activo'));
+        this.classList.add('activo');
+        aplicarFiltroTipoYDecadaActor('seccion-joaquin-phoenix', 'btn-filtro-joaquinphoenix');
+    });
+});
+inicializarFiltroTipoActor('seccion-joaquin-phoenix', 'btn-filtro-joaquinphoenix');
 
 const botonesFiltroZendaya = document.querySelectorAll('.btn-filtro-zendaya');
 botonesFiltroZendaya.forEach(boton => {
