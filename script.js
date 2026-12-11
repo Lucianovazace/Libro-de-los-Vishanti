@@ -6987,6 +6987,8 @@ if (typeof JOKER_ENTRADAS !== "undefined") listaMedia.push(...JOKER_ENTRADAS);
 if (typeof SUICIDE_SQUAD_ENTRADAS !== "undefined") listaMedia.push(...SUICIDE_SQUAD_ENTRADAS);
 if (typeof DEATHSTROKE_ENTRADAS !== "undefined") listaMedia.push(...DEATHSTROKE_ENTRADAS);
 if (typeof HAWKMAN_ENTRADAS !== "undefined") listaMedia.push(...HAWKMAN_ENTRADAS);
+// Runs USA de Marvel (ver RUNS_MARVEL_IDS)
+if (typeof SPIDERMAN_ENTRADAS !== "undefined") listaMedia.push(...SPIDERMAN_ENTRADAS);
 
 // ==========================================
 // COLECCIONES (fichas que se abren y muestran progreso)
@@ -7301,7 +7303,9 @@ function titulosFijosDe(colId) {
     return f ? f.titulos : null;
 }
 
-const RUNS_USA_IDS = ['flash-run-usa', 'green-arrow-run-usa', 'batman-run-usa', 'superman-run-usa', 'wonder-woman-run-usa', 'nightwing-run-usa', 'red-hood-run-usa', 'justice-league-run-usa', 'supergirl-run-usa', 'aquaman-run-usa', 'teen-titans-run-usa', 'batgirl-run-usa', 'martian-manhunter-run-usa', 'shazam-run-usa', 'green-lantern-run-usa', 'robin-run-usa', 'harley-quinn-run-usa', 'catwoman-run-usa', 'joker-run-usa', 'suicide-squad-run-usa', 'deathstroke-run-usa', 'hawkman-run-usa'];
+const RUNS_USA_IDS = ['flash-run-usa', 'green-arrow-run-usa', 'batman-run-usa', 'superman-run-usa', 'wonder-woman-run-usa', 'nightwing-run-usa', 'red-hood-run-usa', 'justice-league-run-usa', 'supergirl-run-usa', 'aquaman-run-usa', 'teen-titans-run-usa', 'batgirl-run-usa', 'martian-manhunter-run-usa', 'shazam-run-usa', 'green-lantern-run-usa', 'robin-run-usa', 'harley-quinn-run-usa', 'catwoman-run-usa', 'joker-run-usa', 'suicide-squad-run-usa', 'deathstroke-run-usa', 'hawkman-run-usa', 'spiderman-run-usa'];
+// Runs de Marvel (subconjunto de RUNS_USA_IDS): cambian el botón "Volver" y la sincronización con los tomos (RECOPILA_MARVEL).
+const RUNS_MARVEL_IDS = ['spiderman-run-usa'];
 const colecciones = [
     {
         id: "the-last-of-us-serie",
@@ -11022,6 +11026,16 @@ const colecciones = [
         peliculas: []
     },
     {
+        id: "spiderman-run-usa",
+        titulo: "Spider-Man - Run completo en USA",
+        categoria: "marvel-camino-heroe",
+        poster: "https://placehold.co/300x450?text=Spider-Man+Run+USA",
+        esContenedor: true,
+        etiqueta: "Cómic",
+        progresoCategoria: "spiderman-run-usa",
+        peliculas: []
+    },
+    {
         id: "marvel-argentina",
         titulo: "Marvel Argentina",
         categoria: "marvel-comics-hub",
@@ -11314,7 +11328,7 @@ const colecciones = [
     }
 ];
 // Los runs completos aparecen en El Camino del Héroe solo cuando tienen números cargados.
-['flash','green-arrow','batman','superman','wonder-woman','nightwing','red-hood','justice-league','supergirl','aquaman','teen-titans','batgirl','martian-manhunter','shazam','green-lantern','robin','harley-quinn','catwoman','joker','suicide-squad','deathstroke','hawkman'].forEach(r => {
+['flash','green-arrow','batman','superman','wonder-woman','nightwing','red-hood','justice-league','supergirl','aquaman','teen-titans','batgirl','martian-manhunter','shazam','green-lantern','robin','harley-quinn','catwoman','joker','suicide-squad','deathstroke','hawkman','spiderman'].forEach(r => {
     const id = r + '-run-usa';
     if (!listaMedia.some(m => m.categoria === id)) {
         const i = colecciones.findIndex(c => c.id === id);
@@ -11816,6 +11830,7 @@ function renderizarColecciones() {
         "elseworlds-otros-dc": "seccion-elseworlds-otros-dc",
         "los-nuevos-52-dc-argentina": "seccion-los-nuevos-52-dc-argentina",
         "marvel-comics-hub": "seccion-marvel-comics-hub",
+        "marvel-camino-heroe": "seccion-marvel-camino-heroe",
         "sw-animacion": "seccion-sw-animacion",
         "franquicias": "seccion-franquicias",
         "videojuegos-explorar": "seccion-videojuegos-explorar",
@@ -12151,6 +12166,7 @@ function abrirColeccion(colId) {
         'suicide-squad-run-usa': '.btn-filtro-run[data-tipo="todos"]',
         'deathstroke-run-usa': '.btn-filtro-run[data-tipo="todos"]',
         'hawkman-run-usa': '.btn-filtro-run[data-tipo="todos"]',
+        'spiderman-run-usa': '.btn-filtro-run[data-tipo="todos"]',
         'nuevos-52-orden-lectura': '.btn-filtro-nuevos52[data-tipo="lanzamiento"]',
         'camino-heroe-principal': '.btn-filtro-camino-principal[data-tipo="batman"]',
         'camino-heroe-elseworlds': '.btn-filtro-camino-elseworlds[data-tipo="batman"]',
@@ -12486,6 +12502,7 @@ function renderizarContenido() {
         "suicide-squad-run-usa": "seccion-suicide-squad-run-usa",
         "deathstroke-run-usa": "seccion-deathstroke-run-usa",
         "hawkman-run-usa": "seccion-hawkman-run-usa",
+        "spiderman-run-usa": "seccion-spiderman-run-usa",
         "nuevos-52-orden-lectura": "seccion-nuevos-52-orden-lectura",
         "post-crisis-dc": "seccion-post-crisis-dc",
         "pre-crisis-dc": "seccion-pre-crisis-dc",
@@ -17987,6 +18004,7 @@ const SECCIONES_COMICS_CON_MENU_FILTROS = {
     "suicide-squad-run-usa": ["grilla-suicide-squad-run-usa"],
     "deathstroke-run-usa": ["grilla-deathstroke-run-usa"],
     "hawkman-run-usa": ["grilla-hawkman-run-usa"],
+    "spiderman-run-usa": ["grilla-spiderman-run-usa"],
     "marvel-edad-plata": ["grilla-marvel-edad-plata"],
     "marvel-edad-bronce": ["grilla-marvel-edad-bronce"],
     "marvel-edad-moderna-1": ["grilla-marvel-edad-moderna-1"],
@@ -50689,9 +50707,14 @@ function _rangoAniosDeSerie(s) {
     const y1 = m[2] ? (m[2] === 'actualidad' ? 2100 : parseInt(m[2], 10)) : y0;
     return [y0, y1];
 }
-// Devuelve los títulos de los runs USA que cubre el "Contiene" de un tomo (RECOPILA_DC).
-// Acepta "The Flash Vol. 2 #1-14" (con volumen) y "Batman #608-619 (2002-03)" (sin volumen: desambigua por año).
+// Devuelve los títulos de los runs USA que cubre el "Contiene" de un tomo (DC y/o Marvel).
 function titulosRunCubiertosPorTomo(tituloTomo) {
+    const dc = titulosRunDcCubiertos(tituloTomo);
+    const marvel = titulosRunMarvelCubiertos(tituloTomo);
+    return marvel.length ? [...new Set([...dc, ...marvel])] : dc;
+}
+// DC (RECOPILA_DC). Acepta "The Flash Vol. 2 #1-14" (con volumen) y "Batman #608-619 (2002-03)" (sin volumen: desambigua por año).
+function titulosRunDcCubiertos(tituloTomo) {
     if (typeof RECOPILA_DC === 'undefined') return [];
     const texto = RECOPILA_DC[tituloTomo];
     if (!texto) return [];
@@ -50738,6 +50761,125 @@ function titulosRunCubiertosPorTomo(tituloTomo) {
                     const t = c.nombre + ' ' + pref + '#' + n;
                     if (existentes.has(t)) out.add(t);
                 }
+            });
+        }
+    });
+    return [...out];
+}
+// ------------------------------------------
+// TOMOS -> RUNS USA DE MARVEL (RECOPILA_MARVEL). Para sumar un personaje: agregar su prefijo a
+// seriesDeRunsMarvel() (const <PREFIJO>_SERIES de su *-data.js). Formato de las series: ver spiderman-data.js.
+// Entiende listas y rangos: "Amazing Spider-Man #88-92 y #121-122", "#652-656, 654.1", "#16.1-20.1",
+// "#50.LR-54.LR", "#658-660, 663 al 665", "Vol. 4 #12-15, Annual #1" y one-shots citados sin número (unico:true).
+// La serie debe estar al principio del texto o después de ", " / " y " / "más " / "(" para que
+// "Superior Spider-Man #1" no cuente como "Spider-Man #1".
+// ------------------------------------------
+function seriesDeRunsMarvel() {
+    const lista = [];
+    ['SPIDERMAN'].forEach(n => {
+        try { const s = eval(n + '_SERIES'); if (Array.isArray(s)) lista.push(...s); } catch (e) { /* run no cargado */ }
+    });
+    return lista;
+}
+let _cacheRunsMarvel = null;
+// "16.1" / "50.LR" / "88" -> expande un rango "a-b" del Contiene.
+function _expandirRangoMarvel(a, b) {
+    if (!b) return [a];
+    const [na, sa = ''] = a.split('.'), [nb, sb = ''] = b.split('.');
+    const out = [];
+    if (na === nb && /^\d+$/.test(sb) && (sa === '' || /^\d+$/.test(sa))) { // 1.1-1.5
+        out.push(a);
+        for (let i = (+sa || 0) + 1; i <= +sb && i < 50; i++) out.push(na + '.' + i);
+        return out;
+    }
+    if (sa === sb && +nb >= +na && +nb - +na <= 600) { // 96-102, 16.1-20.1, 50.LR-54.LR
+        for (let i = +na; i <= +nb; i++) out.push(i + (sa ? '.' + sa : ''));
+        return out;
+    }
+    return [a, b];
+}
+// Lee la lista de números que sigue al nombre de una serie. Devuelve { claves:["#96", "Annual #1"], fin }.
+function _leerNumerosMarvel(texto, desde) {
+    const NUM = '(\\d+(?:\\.(?:\\d+|[A-Z]+))?)';
+    const RANGO = NUM + '(?:\\s*(?:-|al )\\s*#?' + NUM + ')?(?!\\d|,\\d)';
+    let resto = texto.slice(desde);
+    let m = resto.match(new RegExp('^ (?:(Annual )#?|#)' + RANGO)) ;
+    if (!m) return null;
+    const claves = [];
+    let annual = !!m[1];
+    const agregar = (a, b) => _expandirRangoMarvel(a, b).forEach(n =>
+        claves.push(annual ? (/^(19|20)\d\d$/.test(n) ? 'Annual ' + n : 'Annual #' + n) : '#' + n));
+    agregar(m[2], m[3]);
+    let pos = m[0].length;
+    while (true) {
+        resto = texto.slice(desde + pos);
+        // ", #121-122" · " y #3" · ", Annual #1" · ", 654.1" (número suelto solo si lo sigue un separador)
+        m = resto.match(new RegExp('^(?:,| y)\\s*(?:(Annual )?#' + RANGO + '|' + RANGO + '(?=\\s*(?:,| y |\\(|$)))'));
+        if (!m) break;
+        if (m[1] && !annual) annual = true;
+        else if (!m[1] && annual && claves.length && m[0].includes('#') === false) break;
+        agregar(m[2] || m[4], m[2] ? m[3] : m[5]);
+        pos += m[0].length;
+    }
+    return { claves, fin: desde + pos };
+}
+// Años del primer paréntesis con años que sigue a la posición (expande "1962-64" y "2003-04, 1962-64").
+function _aniosDelContiene(texto, desde) {
+    const m = texto.slice(desde).match(/\(([^)]*(?:19|20)\d\d[^)]*)\)/);
+    const anios = [];
+    if (!m) return anios;
+    const re = /((?:19|20)\d\d)(?:-(\d{4}|\d{2}))?/g;
+    let r;
+    while ((r = re.exec(m[1])) !== null) {
+        const a = +r[1];
+        let b = a;
+        if (r[2]) b = r[2].length === 4 ? +r[2] : Math.floor(a / 100) * 100 + +r[2] + (+r[2] < a % 100 ? 100 : 0);
+        for (let y = a; y <= b && y - a < 80; y++) anios.push(y);
+    }
+    return anios;
+}
+function titulosRunMarvelCubiertos(tituloTomo) {
+    if (typeof RECOPILA_MARVEL === 'undefined') return [];
+    const texto = RECOPILA_MARVEL[tituloTomo];
+    if (!texto) return [];
+    if (!_cacheRunsMarvel) {
+        const existentes = new Set(listaMedia.filter(m => RUNS_MARVEL_IDS.includes(m.categoria)).map(m => m.titulo));
+        const porAlias = new Map();
+        seriesDeRunsMarvel().forEach(s => {
+            const rec = { nombre: s.nombre, anios: _rangoAniosDeSerie(s), unico: !!s.unico };
+            _aliasesDeSerie(s).forEach(al => {
+                if (!porAlias.has(al)) porAlias.set(al, []);
+                porAlias.get(al).push(rec);
+            });
+        });
+        _cacheRunsMarvel = { existentes, porAlias };
+    }
+    const { existentes, porAlias } = _cacheRunsMarvel;
+    const out = new Set();
+    porAlias.forEach((candidatas, alias) => {
+        const esc = alias.replace(/[.*+?^${}()|[\]\\]/g, '\\$&');
+        const re = new RegExp('(?<=(?:^|[,;+] | y |más |\\()(?:[Tt]he )?)' + esc + '(?![\\w:/&-])', 'g');
+        let m;
+        while ((m = re.exec(texto)) !== null) {
+            const fin = m.index + alias.length;
+            const lista = _leerNumerosMarvel(texto, fin);
+            let claves = lista ? lista.claves : null;
+            let posibles = candidatas;
+            if (!claves) { // one-shot citado sin número
+                if (!/^\s*(?:,| y |\(|$)/.test(texto.slice(fin))) continue;
+                posibles = candidatas.filter(c => c.unico);
+                claves = ['#1'];
+            }
+            const anios = _aniosDelContiene(texto, fin);
+            claves.forEach(k => { // número por número: una lista puede mezclar volúmenes ("#210 y #678-679")
+                let validas = posibles.filter(c => existentes.has(c.nombre + ' ' + k));
+                if (validas.length > 1) { // mismo número en varios volúmenes: decide el año
+                    const dentro = margen => validas.filter(c => c.anios && anios.some(y => y >= c.anios[0] - margen && y <= c.anios[1] + margen));
+                    const exactas = dentro(0);
+                    const elegidas = exactas.length ? exactas : dentro(1);
+                    validas = elegidas.length === 1 ? elegidas : [];
+                }
+                if (validas.length === 1) out.add(validas[0].nombre + ' ' + k);
             });
         }
     });
@@ -63010,7 +63152,7 @@ RUNS_USA_IDS.forEach(idRun => {
     const btnVolverRun = document.getElementById('btn-volver-' + idRun);
     if(btnVolverRun) {
         btnVolverRun.addEventListener('click', () => {
-            cambiarSeccion(document.getElementById('seccion-dc-camino-heroe'));
+            cambiarSeccion(document.getElementById(RUNS_MARVEL_IDS.includes(idRun) ? 'seccion-marvel-camino-heroe' : 'seccion-dc-camino-heroe'));
         });
     }
 });
