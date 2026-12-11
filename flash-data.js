@@ -85,6 +85,10 @@ const FLASH_SERIES = [
 Object.assign(FLASH_PORTADAS, {
     "flashpoint-grodd": {"#1":"01/2e/73ced80973394979a5215b1d63e212d9"}
 });
+// Portadas de Comic Vine (URL completa) para lo que Whakoom no tiene como edición USA.
+Object.entries({
+    "flash-especiales": {"TV Special #1":"https://comicvine.gamespot.com/a/uploads/scale_large/5/50638/1104387-cover.jpg","Time Flies":"https://comicvine.gamespot.com/a/uploads/scale_large/5/50638/1104337-cover.jpg"}
+}).forEach(([v, m]) => { FLASH_PORTADAS[v] = Object.assign(FLASH_PORTADAS[v] || {}, m); });
 FLASH_SERIES.forEach(s => { s.portadas = FLASH_PORTADAS[s.vol]; });
 const FLASH_ENTRADAS = construirEntradasRun(FLASH_SERIES, "flash-run-usa");
 
