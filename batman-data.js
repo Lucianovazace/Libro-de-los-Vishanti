@@ -159,6 +159,9 @@ Object.assign(BATMAN_PORTADAS, {
     "bm-inc-v3": {"#1":"1e/3c/221ae64b7f604840903da11d16bffa77","#2":"12/3e/359395b0a7e0471badf8812487d277e0","#3":"2a/03/856ef5a924d34565879e364b90fb4e0a","#4":"05/2f/a37babf0a43a465f8bb298c366479a7e","#5":"08/15/914174408f0d4fdf86ec4cf0b0bea6df","#6":"06/0e/3f2b3bd1a35c4469aeb3cc3eadbd5b80","#7":"31/10/3e5ef2cb0dbd4adf9c02864b5acaf260","#8":"34/3a/1a772da27bd9430da8e9e23adcc34910","#9":"31/30/1af46b83f0f14b7391b8cd805868041c","#10":"11/2b/93396a8f80fa44f5b62ace4264416a84","#11":"35/28/51a850cee7ea403c9467dc51e0d26b1c","#12":"3e/38/f497ed37f4fc4838bc4588d81f296730"},
     "bm-dynamic-duos": {"#1":"10/15/3ce767dc11674d81824a94701457d434","#2":"28/26/c195b9c6d71c47ae98083e44e05c72c3","#3":"06/38/f5a464f50c70477d90c4b79a514e472a","#4":"21/37/b6dd7459c3e9481aa28abacc0073735e","#5":"3e/2f/11061d0409574226a3fce25ad6975387","#6":"2e/12/4a6033a55dae49baa72e57f1d86af239"}
 });
+Object.assign(BATMAN_PORTADAS, {
+    "bm-vs-robin": {"#1":"39/00/53fe16c76fd246128f03cf3ed3722ee5","#2":"0a/2d/11de6620afa745a29fdfb54eaa1023e5","#3":"23/27/970b302745814fc0b923b5fd03a7123a","#4":"2f/03/9120809f7b82472e820123f15560baa7","#5":"1d/0e/16555e4ace4245feb638f429c8f1daa0"}
+});
 BATMAN_SERIES.forEach(s => { s.portadas = BATMAN_PORTADAS[s.vol]; });
 const BATMAN_ENTRADAS = construirEntradasRun(BATMAN_SERIES, "batman-run-usa");
 poblarBotonesVolumenRun("batman-run-usa", BATMAN_SERIES);
