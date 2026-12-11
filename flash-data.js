@@ -15,7 +15,7 @@ function construirEntradasRun(series, categoria, etiquetaPoster) {
     const urlPortada = p => !p ? null : (p.startsWith("http") ? p : "https://i1.whakoom.com/large/" + p + ".jpg");
     series.forEach(s => {
         const items = [];
-        (s.numeros || []).forEach(n => items.push({ t: "#" + n, era: s.era }));
+        (s.numeros || []).forEach(n => Array.isArray(n) ? items.push({ t: "#" + n[0], era: n[1] }) : items.push({ t: "#" + n, era: s.era })); // numero: n o [n, era]
         (s.rangos || []).forEach(([a, b, e]) => { for (let i = a; i <= b; i++) items.push({ t: "#" + i, era: e || s.era }); });
         (s.extras || []).forEach(x => Array.isArray(x) ? items.push({ t: x[0], era: x[1] }) : items.push({ t: x, era: s.era }));
         const mapa = s.portadas || {};
