@@ -46,6 +46,10 @@ const SUPERGIRL_SERIES = [
     { vol: "sg-v8", nombre: "Supergirl Vol. 8", anios: "2025-actualidad", era: "dawn-of-dc", rangos: [[1,19]], verificado: true },
     { vol: "sg-especiales", nombre: "Supergirl:", anios: "1997-2016", era: "post-crisis", extras: ["Plus #1",["Rebirth #1","renacimiento"]], verificado: true },
 ];
+Object.assign(SUPERGIRL_PORTADAS, {
+    "sg-team-luthor": {"#1":"0f/36/ba91afa3e7a64d79acfe47a114ea8313"},
+    "sg-future-state": {"#1":"03/3c/11dc21ef78f94e4d83b42a2d67a00e64","#2":"0d/0a/30faf7c082af4ede837fc781f2838c43"}
+});
 SUPERGIRL_SERIES.forEach(s => { s.portadas = SUPERGIRL_PORTADAS[s.vol]; });
 const SUPERGIRL_ENTRADAS = construirEntradasRun(SUPERGIRL_SERIES, "supergirl-run-usa");
 poblarBotonesVolumenRun("supergirl-run-usa", SUPERGIRL_SERIES);
