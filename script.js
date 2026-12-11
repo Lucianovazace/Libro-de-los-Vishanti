@@ -6989,6 +6989,7 @@ if (typeof DEATHSTROKE_ENTRADAS !== "undefined") listaMedia.push(...DEATHSTROKE_
 if (typeof HAWKMAN_ENTRADAS !== "undefined") listaMedia.push(...HAWKMAN_ENTRADAS);
 // Runs USA de Marvel (ver RUNS_MARVEL_IDS)
 if (typeof SPIDERMAN_ENTRADAS !== "undefined") listaMedia.push(...SPIDERMAN_ENTRADAS);
+if (typeof SPIDER_WOMAN_ENTRADAS !== "undefined") listaMedia.push(...SPIDER_WOMAN_ENTRADAS);
 if (typeof SCARLET_SPIDER_ENTRADAS !== "undefined") listaMedia.push(...SCARLET_SPIDER_ENTRADAS);
 if (typeof SPIDER_VERSE_ENTRADAS !== "undefined") listaMedia.push(...SPIDER_VERSE_ENTRADAS);
 if (typeof ULTIMATE_SPIDER_MAN_ENTRADAS !== "undefined") listaMedia.push(...ULTIMATE_SPIDER_MAN_ENTRADAS);
@@ -7310,9 +7311,9 @@ function titulosFijosDe(colId) {
     return f ? f.titulos : null;
 }
 
-const RUNS_USA_IDS = ['flash-run-usa', 'green-arrow-run-usa', 'batman-run-usa', 'superman-run-usa', 'wonder-woman-run-usa', 'nightwing-run-usa', 'red-hood-run-usa', 'justice-league-run-usa', 'supergirl-run-usa', 'aquaman-run-usa', 'teen-titans-run-usa', 'batgirl-run-usa', 'martian-manhunter-run-usa', 'shazam-run-usa', 'green-lantern-run-usa', 'robin-run-usa', 'harley-quinn-run-usa', 'catwoman-run-usa', 'joker-run-usa', 'suicide-squad-run-usa', 'deathstroke-run-usa', 'hawkman-run-usa', 'spiderman-run-usa', 'venom-run-usa', 'carnage-run-usa', 'spider-gwen-run-usa', 'miles-morales-run-usa', 'ultimate-spider-man-run-usa', 'spider-verse-run-usa', 'scarlet-spider-run-usa'];
+const RUNS_USA_IDS = ['flash-run-usa', 'green-arrow-run-usa', 'batman-run-usa', 'superman-run-usa', 'wonder-woman-run-usa', 'nightwing-run-usa', 'red-hood-run-usa', 'justice-league-run-usa', 'supergirl-run-usa', 'aquaman-run-usa', 'teen-titans-run-usa', 'batgirl-run-usa', 'martian-manhunter-run-usa', 'shazam-run-usa', 'green-lantern-run-usa', 'robin-run-usa', 'harley-quinn-run-usa', 'catwoman-run-usa', 'joker-run-usa', 'suicide-squad-run-usa', 'deathstroke-run-usa', 'hawkman-run-usa', 'spiderman-run-usa', 'venom-run-usa', 'carnage-run-usa', 'spider-gwen-run-usa', 'miles-morales-run-usa', 'ultimate-spider-man-run-usa', 'spider-verse-run-usa', 'scarlet-spider-run-usa', 'spider-woman-run-usa'];
 // Runs de Marvel (subconjunto de RUNS_USA_IDS): cambian el botón "Volver" y la sincronización con los tomos (RECOPILA_MARVEL).
-const RUNS_MARVEL_IDS = ['spiderman-run-usa', 'venom-run-usa', 'carnage-run-usa', 'spider-gwen-run-usa', 'miles-morales-run-usa', 'ultimate-spider-man-run-usa', 'spider-verse-run-usa', 'scarlet-spider-run-usa'];
+const RUNS_MARVEL_IDS = ['spiderman-run-usa', 'venom-run-usa', 'carnage-run-usa', 'spider-gwen-run-usa', 'miles-morales-run-usa', 'ultimate-spider-man-run-usa', 'spider-verse-run-usa', 'scarlet-spider-run-usa', 'spider-woman-run-usa'];
 const colecciones = [
     {
         id: "the-last-of-us-serie",
@@ -11043,6 +11044,16 @@ const colecciones = [
         peliculas: []
     },
     {
+        id: "spider-woman-run-usa",
+        titulo: "Spider-Woman - Run completo en USA",
+        categoria: "marvel-camino-heroe",
+        poster: "https://placehold.co/300x450?text=Spider-Woman+Run+USA",
+        esContenedor: true,
+        etiqueta: "Cómic",
+        progresoCategoria: "spider-woman-run-usa",
+        peliculas: []
+    },
+    {
         id: "scarlet-spider-run-usa",
         titulo: "Scarlet Spider - Run completo en USA",
         categoria: "marvel-camino-heroe",
@@ -12244,6 +12255,7 @@ function abrirColeccion(colId) {
         'deathstroke-run-usa': '.btn-filtro-run[data-tipo="todos"]',
         'hawkman-run-usa': '.btn-filtro-run[data-tipo="todos"]',
         'spiderman-run-usa': '.btn-filtro-run[data-tipo="todos"]',
+        'spider-woman-run-usa': '.btn-filtro-run[data-tipo="todos"]',
         'scarlet-spider-run-usa': '.btn-filtro-run[data-tipo="todos"]',
         'spider-verse-run-usa': '.btn-filtro-run[data-tipo="todos"]',
         'ultimate-spider-man-run-usa': '.btn-filtro-run[data-tipo="todos"]',
@@ -12587,6 +12599,7 @@ function renderizarContenido() {
         "deathstroke-run-usa": "seccion-deathstroke-run-usa",
         "hawkman-run-usa": "seccion-hawkman-run-usa",
         "spiderman-run-usa": "seccion-spiderman-run-usa",
+        "spider-woman-run-usa": "seccion-spider-woman-run-usa",
         "scarlet-spider-run-usa": "seccion-scarlet-spider-run-usa",
         "spider-verse-run-usa": "seccion-spider-verse-run-usa",
         "ultimate-spider-man-run-usa": "seccion-ultimate-spider-man-run-usa",
@@ -18096,6 +18109,7 @@ const SECCIONES_COMICS_CON_MENU_FILTROS = {
     "deathstroke-run-usa": ["grilla-deathstroke-run-usa"],
     "hawkman-run-usa": ["grilla-hawkman-run-usa"],
     "spiderman-run-usa": ["grilla-spiderman-run-usa"],
+    "spider-woman-run-usa": ["grilla-spider-woman-run-usa"],
     "scarlet-spider-run-usa": ["grilla-scarlet-spider-run-usa"],
     "spider-verse-run-usa": ["grilla-spider-verse-run-usa"],
     "ultimate-spider-man-run-usa": ["grilla-ultimate-spider-man-run-usa"],
@@ -50874,7 +50888,7 @@ function titulosRunDcCubiertos(tituloTomo) {
 // ------------------------------------------
 function seriesDeRunsMarvel() {
     const lista = [];
-    ['SPIDERMAN', 'VENOM', 'CARNAGE', 'SPIDER_GWEN', 'MILES_MORALES', 'ULTIMATE_SPIDER_MAN', 'SPIDER_VERSE', 'SCARLET_SPIDER'].forEach(n => {
+    ['SPIDERMAN', 'VENOM', 'CARNAGE', 'SPIDER_GWEN', 'MILES_MORALES', 'ULTIMATE_SPIDER_MAN', 'SPIDER_VERSE', 'SCARLET_SPIDER', 'SPIDER_WOMAN'].forEach(n => {
         try { const s = eval(n + '_SERIES'); if (Array.isArray(s)) lista.push(...s); } catch (e) { /* run no cargado */ }
     });
     return lista;
