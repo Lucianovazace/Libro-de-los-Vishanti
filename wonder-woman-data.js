@@ -51,6 +51,9 @@ const WONDER_WOMAN_SERIES = [
     // The Hiketeia (novela gráfica, 2002): portada USA no hallada.
     { vol: "ww-especiales", nombre: "Wonder Woman:", anios: "2002-2016", era: "post-crisis", extras: ["The Hiketeia",["Rebirth #1","renacimiento"]], verificado: true },
 ];
+Object.assign(WONDER_WOMAN_PORTADAS, {
+    "ww-come-back": {"#1":"2e/3f/c82dee649beb40dfb1a1b0f96a1b2e20","#2":"18/30/c1b09b7e282e457c95619be6d680b736","#3":"37/02/a9df6beded374696b9f80b6372d7a5eb","#4":"19/36/c17e494146f347368e6bfec1ac02ab18","#5":"0b/1d/39562ef0c67b4f5c96575b4d58c90fe2","#6":"30/1a/3080ec473ad448e4978f569dce07b29b"}
+});
 WONDER_WOMAN_SERIES.forEach(s => { s.portadas = WONDER_WOMAN_PORTADAS[s.vol]; });
 const WONDER_WOMAN_ENTRADAS = construirEntradasRun(WONDER_WOMAN_SERIES, "wonder-woman-run-usa");
 poblarBotonesVolumenRun("wonder-woman-run-usa", WONDER_WOMAN_SERIES);
