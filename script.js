@@ -64750,7 +64750,28 @@ const RECOPILA_MARVEL = {
     "X-Men: La batalla del Átomo #1": "X-Men: Battle of the Atom #1, All-New X-Men #16, X-Men Vol. 4 #5, Uncanny X-Men Vol. 3 #12, Wolverine & The X-Men #36 (2013)",
     "X-Men: La batalla del Átomo #2": "All-New X-Men #17, X-Men Vol. 4 #6, Uncanny X-Men Vol. 3 #13, Wolverine & The X-Men #37, X-Men: Battle of the Atom #2 (2013)",
     "Infinito #2": "Infinity #3, Avengers Vol. 5 #19-20, New Avengers Vol. 3 #10 (2013)",
-    "La Era de Ultron #2": "Age of Ultron #4-6, Avengers Assemble #14AU, Ultron #1AU (2013)"
+    "La Era de Ultron #2": "Age of Ultron #4-6, Avengers Assemble #14AU, Ultron #1AU (2013)",
+    "La Noche de los Deadpool Vivos": "Night of the Living Deadpool #1-4 (2014)",
+    "Iron Man: Marvel Now! #4: Iron Metropolitan": "Iron Man Vol. 5 #18-22 (2013-14)",
+    "Deadpool: Marvel Now! #10: Deadpool vs. S.H.I.E.L.D. [Parte 2 de 2]": "Deadpool Vol. 5 #23-26 (2014)",
+    "Iron Man: Marvel Now! #5: Anillos del Mandarín": "Iron Man Vol. 5 #23-28 (2014)",
+    "Deadpool: Marvel Now! #12: Pecado original [Parte 1 de 2]": "Deadpool Vol. 5 #28-29, Annual #2 (2014)",
+    "Asombroso Spider-Man: Negocios de familia": "Spider-Man: Family Business (2014)",
+    "Deadpool: Marvel Now! #13: Pecado original [Parte 2 de 2]": "Deadpool Vol. 5 #30-33 (2014)",
+    "Deadpool: Marvel Now! #14: El de la portada 3-D súper rara": "Deadpool Vol. 5 #34-35, Deadpool Bi-Annual #1 (2014)",
+    "Hawkeye vs. Deadpool": "Hawkeye vs. Deadpool #0-4 (2014-15)",
+    "Deadpool vs Thanos": "Deadpool vs. Thanos #1-4 (2015)",
+    "Deadpool: Marvel Now! #15: En su Axis": "Deadpool Vol. 5 #36-40 (2014-15)",
+    "Avengers: Ultrón por siempre": "Avengers: Ultron Forever #1, New Avengers: Ultron Forever #1, Uncanny Avengers: Ultron Forever #1 (2015) (sin confirmar)",
+    "Uncanny Avengers (2015) #4: Misión: Cráneo Rojo": "Uncanny Avengers (Vol. 3) #18-23 (2017)",
+    "Deadpool: Mala sangre": "Deadpool: Bad Blood (2017)",
+    "Doctor Strange #4: Señor Miseria": "Doctor Strange (Vol. 4) #17-20, Doctor Strange Annual #1 (2016-17)",
+    "Viejo Logan #6: Días de furia": "Old Man Logan (Vol. 2) #25-30 (2017)",
+    "Spider-Men II": "Spider-Men II #1-5 (2017-18)",
+    "Capitán América #8": "Captain America: Steve Rogers #15-17 (2017)",
+    "Deadpool #5: El imperio secreto de Deadpool": "Deadpool (Vol. 6) #30-36 (2017)",
+    "Capitán América #9": "Captain America: Steve Rogers #18-19, Captain America Vol. 8 #25 (2017)",
+    "Deadpool vs El Viejo Logan": "Deadpool vs. Old Man Logan #1-5 (2017-18)"
 };
 
 // "Contiene" de DC (misma lógica y mismo formato que RECOPILA_MARVEL): título EXACTO del tomo del sitio -> números
