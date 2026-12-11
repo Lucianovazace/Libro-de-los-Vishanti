@@ -6989,6 +6989,7 @@ if (typeof DEATHSTROKE_ENTRADAS !== "undefined") listaMedia.push(...DEATHSTROKE_
 if (typeof HAWKMAN_ENTRADAS !== "undefined") listaMedia.push(...HAWKMAN_ENTRADAS);
 // Runs USA de Marvel (ver RUNS_MARVEL_IDS)
 if (typeof SPIDERMAN_ENTRADAS !== "undefined") listaMedia.push(...SPIDERMAN_ENTRADAS);
+if (typeof VENOM_ENTRADAS !== "undefined") listaMedia.push(...VENOM_ENTRADAS);
 
 // ==========================================
 // COLECCIONES (fichas que se abren y muestran progreso)
@@ -7303,9 +7304,9 @@ function titulosFijosDe(colId) {
     return f ? f.titulos : null;
 }
 
-const RUNS_USA_IDS = ['flash-run-usa', 'green-arrow-run-usa', 'batman-run-usa', 'superman-run-usa', 'wonder-woman-run-usa', 'nightwing-run-usa', 'red-hood-run-usa', 'justice-league-run-usa', 'supergirl-run-usa', 'aquaman-run-usa', 'teen-titans-run-usa', 'batgirl-run-usa', 'martian-manhunter-run-usa', 'shazam-run-usa', 'green-lantern-run-usa', 'robin-run-usa', 'harley-quinn-run-usa', 'catwoman-run-usa', 'joker-run-usa', 'suicide-squad-run-usa', 'deathstroke-run-usa', 'hawkman-run-usa', 'spiderman-run-usa'];
+const RUNS_USA_IDS = ['flash-run-usa', 'green-arrow-run-usa', 'batman-run-usa', 'superman-run-usa', 'wonder-woman-run-usa', 'nightwing-run-usa', 'red-hood-run-usa', 'justice-league-run-usa', 'supergirl-run-usa', 'aquaman-run-usa', 'teen-titans-run-usa', 'batgirl-run-usa', 'martian-manhunter-run-usa', 'shazam-run-usa', 'green-lantern-run-usa', 'robin-run-usa', 'harley-quinn-run-usa', 'catwoman-run-usa', 'joker-run-usa', 'suicide-squad-run-usa', 'deathstroke-run-usa', 'hawkman-run-usa', 'spiderman-run-usa', 'venom-run-usa'];
 // Runs de Marvel (subconjunto de RUNS_USA_IDS): cambian el botón "Volver" y la sincronización con los tomos (RECOPILA_MARVEL).
-const RUNS_MARVEL_IDS = ['spiderman-run-usa'];
+const RUNS_MARVEL_IDS = ['spiderman-run-usa', 'venom-run-usa'];
 const colecciones = [
     {
         id: "the-last-of-us-serie",
@@ -11036,6 +11037,16 @@ const colecciones = [
         peliculas: []
     },
     {
+        id: "venom-run-usa",
+        titulo: "Venom - Run completo en USA",
+        categoria: "marvel-camino-heroe",
+        poster: "https://placehold.co/300x450?text=Venom+Run+USA",
+        esContenedor: true,
+        etiqueta: "Cómic",
+        progresoCategoria: "venom-run-usa",
+        peliculas: []
+    },
+    {
         id: "marvel-argentina",
         titulo: "Marvel Argentina",
         categoria: "marvel-comics-hub",
@@ -12167,6 +12178,7 @@ function abrirColeccion(colId) {
         'deathstroke-run-usa': '.btn-filtro-run[data-tipo="todos"]',
         'hawkman-run-usa': '.btn-filtro-run[data-tipo="todos"]',
         'spiderman-run-usa': '.btn-filtro-run[data-tipo="todos"]',
+        'venom-run-usa': '.btn-filtro-run[data-tipo="todos"]',
         'nuevos-52-orden-lectura': '.btn-filtro-nuevos52[data-tipo="lanzamiento"]',
         'camino-heroe-principal': '.btn-filtro-camino-principal[data-tipo="batman"]',
         'camino-heroe-elseworlds': '.btn-filtro-camino-elseworlds[data-tipo="batman"]',
@@ -12503,6 +12515,7 @@ function renderizarContenido() {
         "deathstroke-run-usa": "seccion-deathstroke-run-usa",
         "hawkman-run-usa": "seccion-hawkman-run-usa",
         "spiderman-run-usa": "seccion-spiderman-run-usa",
+        "venom-run-usa": "seccion-venom-run-usa",
         "nuevos-52-orden-lectura": "seccion-nuevos-52-orden-lectura",
         "post-crisis-dc": "seccion-post-crisis-dc",
         "pre-crisis-dc": "seccion-pre-crisis-dc",
@@ -18005,6 +18018,7 @@ const SECCIONES_COMICS_CON_MENU_FILTROS = {
     "deathstroke-run-usa": ["grilla-deathstroke-run-usa"],
     "hawkman-run-usa": ["grilla-hawkman-run-usa"],
     "spiderman-run-usa": ["grilla-spiderman-run-usa"],
+    "venom-run-usa": ["grilla-venom-run-usa"],
     "marvel-edad-plata": ["grilla-marvel-edad-plata"],
     "marvel-edad-bronce": ["grilla-marvel-edad-bronce"],
     "marvel-edad-moderna-1": ["grilla-marvel-edad-moderna-1"],
@@ -50776,7 +50790,7 @@ function titulosRunDcCubiertos(tituloTomo) {
 // ------------------------------------------
 function seriesDeRunsMarvel() {
     const lista = [];
-    ['SPIDERMAN'].forEach(n => {
+    ['SPIDERMAN', 'VENOM'].forEach(n => {
         try { const s = eval(n + '_SERIES'); if (Array.isArray(s)) lista.push(...s); } catch (e) { /* run no cargado */ }
     });
     return lista;
