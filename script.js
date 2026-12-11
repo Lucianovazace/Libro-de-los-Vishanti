@@ -3215,6 +3215,69 @@ const listaMedia = [
     { titulo: "Jurassic World Rebirth", categoria: "scarlett-johansson", subtipo: "2020", tipo: "Película", fichaTecnicaId: "jurassic-world-rebirth-2025", poster: "https://image.tmdb.org/t/p/w500/1RICxzeoNCAO5NpcRMIgg1XT6fm" },
     { titulo: "The Phoenician Scheme", categoria: "scarlett-johansson", subtipo: "2020", tipo: "Película", fichaTecnicaId: "the-phoenician-scheme-2025", poster: "https://image.tmdb.org/t/p/w500/iXxIUVqpQAlyy98UjUlzjkMYuj6" },
     { titulo: "My Mother's Wedding", categoria: "scarlett-johansson", subtipo: "2020", tipo: "Película", fichaTecnicaId: "my-mothers-wedding-2025", poster: "https://image.tmdb.org/t/p/w500/feHTwv3BplNlLW3o9LtW2kqZLJg" },
+    { titulo: "Hillside", categoria: "ryan-reynolds", subtipo: "1990", tipo: "Serie", fichaTecnicaId: "hillside-1991-serie", poster: "https://image.tmdb.org/t/p/w500/lqkp0FYhXbQUSNT0bTvio21AjK7.jpg" },
+    { titulo: "Ordinary Magic", categoria: "ryan-reynolds", subtipo: "1990", tipo: "Película", fichaTecnicaId: "ordinary-magic-1993", poster: "https://image.tmdb.org/t/p/w500/umqadMupNCiH5ma4clG1WbtIOpc" },
+    { titulo: "My Name Is Kate", categoria: "ryan-reynolds", subtipo: "1990", tipo: "Película", fichaTecnicaId: "my-name-is-kate-1994", poster: "https://image.tmdb.org/t/p/w500/oGnAbngQGMZa9wlFEPNJ79OkoWM" },
+    { titulo: "Serving in Silence: The Margarethe Cammermeyer Story", categoria: "ryan-reynolds", subtipo: "1990", tipo: "Película", fichaTecnicaId: "serving-in-silence-the-margarethe-cammermeyer-story-1995", poster: "https://image.tmdb.org/t/p/w500/mHkVybbJ77ZNzEvsISQZypBSmE4" },
+    { titulo: "When Friendship Kills", categoria: "ryan-reynolds", subtipo: "1990", tipo: "Película", fichaTecnicaId: "when-friendship-kills-1996", poster: "https://image.tmdb.org/t/p/w500/9k86hz9Ux4YEfE9lnUmfysezDDf" },
+    { titulo: "Sabrina the Teenage Witch", categoria: "ryan-reynolds", subtipo: "1990", tipo: "Película", fichaTecnicaId: "sabrina-the-teenage-witch-1996", poster: "https://image.tmdb.org/t/p/w500/esmArJK1cb9xsWphfPWNREN6Gg6" },
+    { titulo: "Two Guys and a Girl", categoria: "ryan-reynolds", subtipo: "1990", tipo: "Serie", fichaTecnicaId: "two-guys-and-a-girl-1998-serie", poster: "https://image.tmdb.org/t/p/w500/ulm7wLxyxDNO8kEe12oTM5efWfb.jpg" },
+    { titulo: "Tourist Trap", categoria: "ryan-reynolds", subtipo: "1990", tipo: "Película", fichaTecnicaId: "tourist-trap-1998", poster: "https://image.tmdb.org/t/p/w500/gnaCLtOsLPXYUcatp33kKV6vyrb" },
+    { titulo: "The Alarmist", categoria: "ryan-reynolds", subtipo: "1990", tipo: "Película", fichaTecnicaId: "the-alarmist-1998", poster: "https://image.tmdb.org/t/p/w500/nbuzeIoIF7QuALZ6WnmTzaE7HO9" },
+    { titulo: "We All Fall Down", categoria: "ryan-reynolds", subtipo: "1990", tipo: "Película", fichaTecnicaId: "we-all-fall-down-1999", poster: "https://image.tmdb.org/t/p/w500/sUwV0qNyPJ5ujtHNYJfEd6lFPLD" },
+    { titulo: "Coming Soon", categoria: "ryan-reynolds", subtipo: "1990", tipo: "Película", fichaTecnicaId: "coming-soon-1999", poster: "https://image.tmdb.org/t/p/w500/nd3sDcYh7pn7FNaOPvearItL2Yr" },
+    { titulo: "Dick", categoria: "ryan-reynolds", subtipo: "1990", tipo: "Película", fichaTecnicaId: "dick-1999", poster: "https://image.tmdb.org/t/p/w500/kiPDHHSQbAh8hrwuOan0rlWnz2T" },
+    { titulo: "Big Monster on Campus", categoria: "ryan-reynolds", subtipo: "2000", tipo: "Película", fichaTecnicaId: "big-monster-on-campus-2000", poster: "https://image.tmdb.org/t/p/w500/4Pnsi9DX4zOdV0Sqj87yYyctrYm" },
+    { titulo: "Finder's Fee", categoria: "ryan-reynolds", subtipo: "2000", tipo: "Película", fichaTecnicaId: "finders-fee-2001", poster: "https://image.tmdb.org/t/p/w500/czm0PdRjPCNpVkG7WMO9GhHCqKg" },
+    { titulo: "Buying the Cow", categoria: "ryan-reynolds", subtipo: "2000", tipo: "Película", fichaTecnicaId: "buying-the-cow-2002", poster: "https://image.tmdb.org/t/p/w500/ovpV10dDSJJofemJtxrqJwcRtwH" },
+    { titulo: "National Lampoon's Van Wilder", categoria: "ryan-reynolds", subtipo: "2000", tipo: "Película", fichaTecnicaId: "national-lampoons-van-wilder-2002", poster: "https://image.tmdb.org/t/p/w500/4IvM4qnzlo62oLmS54FtyRt54ze" },
+    { titulo: "Foolproof", categoria: "ryan-reynolds", subtipo: "2000", tipo: "Película", fichaTecnicaId: "foolproof-2003", poster: "https://image.tmdb.org/t/p/w500/gudhSz8sDzRXxHY5XchllQKxw77" },
+    { titulo: "The In-Laws", categoria: "ryan-reynolds", subtipo: "2000", tipo: "Película", fichaTecnicaId: "the-in-laws-2003", poster: "https://image.tmdb.org/t/p/w500/15TNyg00AMSDff6u77AR9JeaEzR" },
+    { titulo: "Blade: Trinity", categoria: "ryan-reynolds", subtipo: "2000", tipo: "Película", fichaTecnicaId: "blade-trinity-2004", poster: "https://image.tmdb.org/t/p/w500/6f7iXvPOnf83MaLB1JmPzUor1rr" },
+    { titulo: "Harold & Kumar Go to White Castle", categoria: "ryan-reynolds", subtipo: "2000", tipo: "Película", fichaTecnicaId: "harold-kumar-go-to-white-castle-2004", poster: "https://image.tmdb.org/t/p/w500/5vO7R4xYlDipTp8gzfRbWegO8eb" },
+    { titulo: "The Amityville Horror", categoria: "ryan-reynolds", subtipo: "2000", tipo: "Película", fichaTecnicaId: "the-amityville-horror-2005", poster: "https://image.tmdb.org/t/p/w500/4D246dpe7yy2GvHI2IbpeqkUXry" },
+    { titulo: "School of Life", categoria: "ryan-reynolds", subtipo: "2000", tipo: "Película", fichaTecnicaId: "school-of-life-2005", poster: "https://image.tmdb.org/t/p/w500/6v3lhMJLKQEsIpQRM56pU0FMwzW" },
+    { titulo: "Waiting...", categoria: "ryan-reynolds", subtipo: "2000", tipo: "Película", fichaTecnicaId: "waiting-2005", poster: "https://image.tmdb.org/t/p/w500/h3NJDiaaliUH35ApXPu8PFKZwWz" },
+    { titulo: "Just Friends", categoria: "ryan-reynolds", subtipo: "2000", tipo: "Película", fichaTecnicaId: "just-friends-2005", poster: "https://image.tmdb.org/t/p/w500/lh2EUTVOcESkdEOcsjYEW6qS1U0" },
+    { titulo: "Smokin' Aces", categoria: "ryan-reynolds", subtipo: "2000", tipo: "Película", fichaTecnicaId: "smokin-aces-2006", poster: "https://image.tmdb.org/t/p/w500/nrdnN8WqvyOt8Bnl3hgWcZD6ZyM" },
+    { titulo: "The Nines", categoria: "ryan-reynolds", subtipo: "2000", tipo: "Película", fichaTecnicaId: "the-nines-2007", poster: "https://image.tmdb.org/t/p/w500/AkIyPzbxBnR815XNCKH5D9T4RaE" },
+    { titulo: "Definitely, Maybe", categoria: "ryan-reynolds", subtipo: "2000", tipo: "Película", fichaTecnicaId: "definitely-maybe-2008", poster: "https://image.tmdb.org/t/p/w500/7eS5RurcMyi8eVUDenaCjPGAzJ2" },
+    { titulo: "Chaos Theory", categoria: "ryan-reynolds", subtipo: "2000", tipo: "Película", fichaTecnicaId: "chaos-theory-2008", poster: "https://image.tmdb.org/t/p/w500/iP4DJqTeMMQJ3J0eyt2RjRH6NZH" },
+    { titulo: "Adventureland", categoria: "ryan-reynolds", subtipo: "2000", tipo: "Película", fichaTecnicaId: "adventureland-2009", poster: "https://image.tmdb.org/t/p/w500/eeSJNAR1aWcgANq26KWIHm3cbyB" },
+    { titulo: "X-Men Origins: Wolverine", categoria: "ryan-reynolds", subtipo: "2000", tipo: "Película", fichaTecnicaId: "x-men-origins-wolverine-2009", poster: "https://image.tmdb.org/t/p/w500/yj8LbTju1p7CUJg7US2unSBk33s" },
+    { titulo: "Paper Man", categoria: "ryan-reynolds", subtipo: "2000", tipo: "Película", fichaTecnicaId: "paper-man-2009", poster: "https://image.tmdb.org/t/p/w500/wneK8G9E26FUqYo4KjPlsD0TIII" },
+    { titulo: "The Proposal", categoria: "ryan-reynolds", subtipo: "2000", tipo: "Película", fichaTecnicaId: "the-proposal-2009", poster: "https://image.tmdb.org/t/p/w500/6stnAm1wSek8ZrislwK4xGTyCnt" },
+    { titulo: "Fireflies in the Garden", categoria: "ryan-reynolds", subtipo: "2000", tipo: "Película", fichaTecnicaId: "fireflies-in-the-garden-2008", poster: "https://image.tmdb.org/t/p/w500/ozRz07oyk4ZKu5fbYHE33DnnuM9" },
+    { titulo: "Buried", categoria: "ryan-reynolds", subtipo: "2010", tipo: "Película", fichaTecnicaId: "buried-2010", poster: "https://image.tmdb.org/t/p/w500/lQP2sZngXzjh3NDIWzo9OVK5YVh" },
+    { titulo: "The Change-Up", categoria: "ryan-reynolds", subtipo: "2010", tipo: "Película", fichaTecnicaId: "the-change-up-2011", poster: "https://image.tmdb.org/t/p/w500/iV6ARQZyGpjygtzFMdWH9U1Lj9x" },
+    { titulo: "Green Lantern", categoria: "ryan-reynolds", subtipo: "2010", tipo: "Película", fichaTecnicaId: "green-lantern-2011", poster: "https://image.tmdb.org/t/p/w500/fj21HwUprqjjwTdkKC1XZurRSpV" },
+    { titulo: "Safe House", categoria: "ryan-reynolds", subtipo: "2010", tipo: "Película", fichaTecnicaId: "safe-house-2012", poster: "https://image.tmdb.org/t/p/w500/7SYBPjv5ywF6cI4BSFFtlDyChT2" },
+    { titulo: "R.I.P.D.", categoria: "ryan-reynolds", subtipo: "2010", tipo: "Película", fichaTecnicaId: "r-i-p-d-2013", poster: "https://image.tmdb.org/t/p/w500/rS0kByPD4YF8pQ85KjzMdGiu7Xf" },
+    { titulo: "Turbo", categoria: "ryan-reynolds", subtipo: "2010", tipo: "Película", fichaTecnicaId: "turbo-2013", poster: "https://image.tmdb.org/t/p/w500/inTKQni4YW8syrfgnXHwzmNeSo4" },
+    { titulo: "The Croods", categoria: "ryan-reynolds", subtipo: "2010", tipo: "Película", fichaTecnicaId: "the-croods-2013", poster: "https://image.tmdb.org/t/p/w500/27zvjVOtOi5ped1HSlJKNsKXkFH" },
+    { titulo: "The Captive", categoria: "ryan-reynolds", subtipo: "2010", tipo: "Película", fichaTecnicaId: "the-captive-2014", poster: "https://image.tmdb.org/t/p/w500/wLoFxTZFEfAzFLk2qSoPbcz58Jb" },
+    { titulo: "The Voices", categoria: "ryan-reynolds", subtipo: "2010", tipo: "Película", fichaTecnicaId: "the-voices-2014", poster: "https://image.tmdb.org/t/p/w500/weY5OVSFmxvA3D4lfyhgvugklEh" },
+    { titulo: "Woman in Gold", categoria: "ryan-reynolds", subtipo: "2010", tipo: "Película", fichaTecnicaId: "woman-in-gold-2015", poster: "https://image.tmdb.org/t/p/w500/6eoj6bozvgwNuDV3vOrqlvrCrX" },
+    { titulo: "Self/less", categoria: "ryan-reynolds", subtipo: "2010", tipo: "Película", fichaTecnicaId: "self-less-2015", poster: "https://image.tmdb.org/t/p/w500/hCqXcAMeBiPVnLUU8PNsKUYi6Gn" },
+    { titulo: "Mississippi Grind", categoria: "ryan-reynolds", subtipo: "2010", tipo: "Película", fichaTecnicaId: "mississippi-grind-2015", poster: "https://image.tmdb.org/t/p/w500/vS3Bc6BiuZtAbSQpKhhRzPa7c2d" },
+    { titulo: "Deadpool", categoria: "ryan-reynolds", subtipo: "2010", tipo: "Película", fichaTecnicaId: "deadpool-2016", poster: "https://image.tmdb.org/t/p/w500/3E53WEZJqP6aM84D8CckXx4pIHw" },
+    { titulo: "Criminal", categoria: "ryan-reynolds", subtipo: "2010", tipo: "Película", fichaTecnicaId: "criminal-2016", poster: "https://image.tmdb.org/t/p/w500/hn6HmGTopbbxv4Myy2IwGWxViFP" },
+    { titulo: "The Hitman's Bodyguard", categoria: "ryan-reynolds", subtipo: "2010", tipo: "Película", fichaTecnicaId: "the-hitmans-bodyguard-2017", poster: "https://image.tmdb.org/t/p/w500/5CGjlz2vyBhW5xHW4eNOZIdgzYq" },
+    { titulo: "Life", categoria: "ryan-reynolds", subtipo: "2010", tipo: "Película", fichaTecnicaId: "life-2017", poster: "https://image.tmdb.org/t/p/w500/wztfli5NgYDgurVgShNflvnyA3Z" },
+    { titulo: "Deadpool 2", categoria: "ryan-reynolds", subtipo: "2010", tipo: "Película", fichaTecnicaId: "deadpool-2-2018", poster: "https://image.tmdb.org/t/p/w500/gyfPKfFYcVW54MoqhYlwwDDIfJR" },
+    { titulo: "6 Underground", categoria: "ryan-reynolds", subtipo: "2010", tipo: "Película", fichaTecnicaId: "6-underground-2019", poster: "https://image.tmdb.org/t/p/w500/lnWkyG3LLgbbrIEeyl5mK5VRFe4" },
+    { titulo: "Fast & Furious Presents: Hobbs & Shaw", categoria: "ryan-reynolds", subtipo: "2010", tipo: "Película", fichaTecnicaId: "fast-furious-presents-hobbs-shaw-2019", poster: "https://image.tmdb.org/t/p/w500/qRyy2UmjC5ur9bDi3kpNNRCc5nc" },
+    { titulo: "Pokémon Detective Pikachu", categoria: "ryan-reynolds", subtipo: "2010", tipo: "Película", fichaTecnicaId: "pok-mon-detective-pikachu-2019", poster: "https://image.tmdb.org/t/p/w500/uhWvnFgg3BNlcUz0Re1HfQqIcCD" },
+    { titulo: "The Croods: A New Age", categoria: "ryan-reynolds", subtipo: "2020", tipo: "Película", fichaTecnicaId: "the-croods-a-new-age-2020", poster: "https://image.tmdb.org/t/p/w500/tbVZ3Sq88dZaCANlUcewQuHQOaE" },
+    { titulo: "Hitman's Wife's Bodyguard", categoria: "ryan-reynolds", subtipo: "2020", tipo: "Película", fichaTecnicaId: "hitmans-wifes-bodyguard-2021", poster: "https://image.tmdb.org/t/p/w500/6zwGWDpY8Zu0L6W4SYWERBR8Msw" },
+    { titulo: "Free Guy", categoria: "ryan-reynolds", subtipo: "2020", tipo: "Película", fichaTecnicaId: "free-guy-2021", poster: "https://image.tmdb.org/t/p/w500/dxraF0qPr1OEgJk17ltQTO84kQF" },
+    { titulo: "Red Notice", categoria: "ryan-reynolds", subtipo: "2020", tipo: "Película", fichaTecnicaId: "red-notice-2021", poster: "https://image.tmdb.org/t/p/w500/lAXONuqg41NwUMuzMiFvicDET9Y" },
+    { titulo: "Spirited", categoria: "ryan-reynolds", subtipo: "2020", tipo: "Película", fichaTecnicaId: "spirited-2022", poster: "https://image.tmdb.org/t/p/w500/h3zAzTMs5EP3cKusOxFNGSFE1WI" },
+    { titulo: "The Adam Project", categoria: "ryan-reynolds", subtipo: "2020", tipo: "Película", fichaTecnicaId: "the-adam-project-2022", poster: "https://image.tmdb.org/t/p/w500/wFjboE0aFZNbVOF05fzrka9Fqyx" },
+    { titulo: "Ghosted", categoria: "ryan-reynolds", subtipo: "2020", tipo: "Película", fichaTecnicaId: "ghosted-2023", poster: "https://image.tmdb.org/t/p/w500/liLN69YgoovHVgmlHJ876PKi5Yi" },
+    { titulo: "Deadpool & Wolverine", categoria: "ryan-reynolds", subtipo: "2020", tipo: "Película", fichaTecnicaId: "deadpool-wolverine-2024", poster: "https://image.tmdb.org/t/p/w500/8cdWjvZQUExUUTzyp4t6EDMubfO" },
+    { titulo: "IF", categoria: "ryan-reynolds", subtipo: "2020", tipo: "Película", fichaTecnicaId: "if-2024", poster: "https://image.tmdb.org/t/p/w500/xbKFv4KF3sVYuWKllLlwWDmuZP7" },
+    { titulo: "Mayday", categoria: "ryan-reynolds", subtipo: "2020", tipo: "Película", fichaTecnicaId: "mayday-2026", poster: "https://image.tmdb.org/t/p/w500/hVXjX1jLZ1ljFSNGXpjJfbTUOa7" },
     { titulo: "Pennyworth", categoria: "emma-corrin", subtipo: "2010", tipo: "Serie", fichaTecnicaId: "pennyworth", poster: "https://image.tmdb.org/t/p/w500/sF14a0UUhdLmDMv5vQ3QudoM31w.jpg" },
     { titulo: "Misbehaviour", categoria: "emma-corrin", subtipo: "2020", tipo: "Película", fichaTecnicaId: "misbehaviour-2020", poster: "https://image.tmdb.org/t/p/w500/1whMBmSZgT6lQTuUooB9fAgOvR9.jpg" },
     { titulo: "The Crown", categoria: "emma-corrin", subtipo: "2020", tipo: "Serie", fichaTecnicaId: "the-crown-serie", poster: "https://image.tmdb.org/t/p/w500/7IbBxgYjpOp0i6BT1GRhrQ5EHBt.jpg" },
@@ -7944,6 +8007,16 @@ const colecciones = [
         peliculas: []
     },
     {
+        id: "ryan-reynolds",
+        titulo: "Ryan Reynolds",
+        categoria: "actores",
+        poster: "https://image.tmdb.org/t/p/w500/dxraF0qPr1OEgJk17ltQTO84kQF",
+        esContenedor: true,
+        etiqueta: "Actor",
+        progresoCategoria: "ryan-reynolds",
+        peliculas: []
+    },
+    {
         id: "emma-corrin",
         titulo: "Emma Corrin",
         categoria: "actores",
@@ -12020,6 +12093,7 @@ function abrirColeccion(colId) {
         'natalie-portman': '.btn-filtro-natalieportman[data-tipo="2020"]',
         'joaquin-phoenix': '.btn-filtro-joaquinphoenix[data-tipo="2020"]',
         'scarlett-johansson': '.btn-filtro-scarlettjohansson[data-tipo="2020"]',
+        'ryan-reynolds': '.btn-filtro-ryanreynolds[data-tipo="2020"]',
         'emma-corrin': '.btn-filtro-corrin[data-tipo="2020"]',
         'harrison-ford': '.btn-filtro-harrisonford[data-tipo="2020"]',
         'ewan-mcgregor': '.btn-filtro-mcgregor[data-tipo="2020"]',
@@ -12374,6 +12448,7 @@ function renderizarContenido() {
         "natalie-portman": "seccion-natalie-portman",
         "joaquin-phoenix": "seccion-joaquin-phoenix",
         "scarlett-johansson": "seccion-scarlett-johansson",
+        "ryan-reynolds": "seccion-ryan-reynolds",
         "emma-corrin": "seccion-emma-corrin",
         "harrison-ford": "seccion-harrison-ford",
         "ewan-mcgregor": "seccion-ewan-mcgregor",
@@ -14284,6 +14359,7 @@ var ORDEN_LANZAMIENTO_CARTILLAS = {
     "seccion-natalie-portman": {"The Gallerist": "2026-12-04", "The Twits": "2025-01-01", "Fountain of Youth": "2025-01-01", "Lady in the Lake": "2024-01-01", "May December": "2023-01-01", "Thor: Love and Thunder": "2022-01-01", "Lucy in the Sky": "2019-10-04", "Avengers: Endgame": "2019-01-01", "The Death & Life of John F. Donovan": "2019-01-01", "Vox Lux": "2018-12-07", "Annihilation": "2018-02-23", "Jackie": "2016-01-01", "Planetarium": "2016-01-01", "Jane Got a Gun": "2016-01-29", "A Tale of Love and Darkness": "2015-01-01", "Thor: The Dark World": "2013-01-01", "Thor": "2011-01-01", "Your Highness": "2011-04-08", "No Strings Attached": "2011-01-21", "Black Swan": "2010-01-01", "The Other Woman": "2011-02-04", "Hesher": "2010-01-22", "Brothers": "2009-01-01", "The Other Boleyn Girl": "2008-01-01", "My Blueberry Nights": "2007-01-01", "Mr. Magorium's Wonder Emporium": "2007-11-16", "The Darjeeling Limited": "2007-01-01", "Goya's Ghosts": "2007-06-09", "V for Vendetta": "2006-01-01", "Free Zone": "2005-01-01", "Star Wars: Episode III - Revenge of the Sith": "2005-01-01", "Closer": "2004-12-03", "Garden State": "2004-01-01", "Cold Mountain": "2003-01-01", "Star Wars: Episode II - Attack of the Clones": "2002-05-16", "Where the Heart Is": "2000-04-27", "Anywhere but Here": "1999-11-12", "Star Wars: Episode I - The Phantom Menace": "1999-05-19", "Mars Attacks!": "1996-12-13", "Everyone Says I Love You": "1996-12-06", "Beautiful Girls": "1996-02-09", "Heat": "1995-01-01", "Léon: The Professional": "1994-01-01", "Song to Song": "2017-03-17", "Knight of Cups": "2016-03-04"},
     "seccion-joaquin-phoenix": {"Eddington": "2025-01-01", "Joker: Folie à Deux": "2024-01-01", "Napoleon": "2023-01-01", "Beau Is Afraid": "2023-01-01", "C'mon C'mon": "2021-11-19", "Joker": "2019-01-01", "The Sisters Brothers": "2018-01-01", "Don't Worry, He Won't Get Far on Foot": "2018-07-13", "Mary Magdalene": "2018-01-01", "You Were Never Really Here": "2017-01-01", "Irrational Man": "2015-07-17", "Inherent Vice": "2014-01-01", "Her": "2013-01-01", "The Immigrant": "2014-05-16", "The Master": "2012-01-01", "Two Lovers": "2009-02-13", "We Own the Night": "2007-01-01", "Reservation Road": "2007-01-01", "Walk the Line": "2005-11-18", "Hotel Rwanda": "2004-01-01", "Ladder 49": "2004-01-01", "The Village": "2004-01-01", "Brother Bear": "2003-10-23", "It's All About Love": "2003-01-01", "Buffalo Soldiers": "2002-01-01", "Signs": "2002-01-01", "Gladiator": "2000-01-01", "The Yards": "2000-10-20", "8MM": "1999-01-01", "Clay Pigeons": "1998-09-25", "Return to Paradise": "1998-08-10", "U Turn": "1997-10-03", "Inventing the Abbotts": "1997-04-04", "To Die For": "1995-09-29", "Parenthood": "1989-07-31", "Russkies": "1987-11-06", "SpaceCamp": "1986-06-06", "Quills": "2000-11-22"},
     "seccion-scarlett-johansson": {"My Mother's Wedding": "2025-08-08", "Jurassic World Rebirth": "2025-01-01", "The Phoenician Scheme": "2025-01-01", "Transformers One": "2024-01-01", "Fly Me to the Moon": "2024-01-01", "Asteroid City": "2023-01-01", "Sing 2": "2021-12-22", "Black Widow": "2021-01-01", "Jojo Rabbit": "2019-01-01", "Marriage Story": "2019-01-01", "Avengers: Infinity War": "2018-01-01", "Isle of Dogs": "2018-01-01", "Rough Night": "2017-06-16", "Ghost in the Shell": "2017-01-01", "Sing": "2016-12-21", "Captain America: Civil War": "2016-01-01", "The Jungle Book": "2016-01-01", "Hail, Caesar!": "2016-01-01", "Avengers: Age of Ultron": "2015-01-01", "Lucy": "2014-01-01", "Chef": "2014-01-01", "Captain America: The Winter Soldier": "2014-01-01", "Under the Skin": "2014-01-01", "Don Jon": "2013-01-01", "Hitchcock": "2012-01-01", "The Avengers": "2012-01-01", "We Bought a Zoo": "2011-01-01", "Iron Man 2": "2010-01-01", "Avengers: Endgame": "2019-01-01", "The Other Boleyn Girl": "2008-01-01", "Her": "2013-01-01", "He's Just Not That Into You": "2009-02-06", "The Spirit": "2008-12-25", "Vicky Cristina Barcelona": "2008-08-15", "The Nanny Diaries": "2007-08-24", "The Prestige": "2006-01-01", "The Black Dahlia": "2006-09-15", "Scoop": "2006-07-27", "Match Point": "2005-11-02", "The Island": "2005-01-01", "In Good Company": "2004-12-29", "The SpongeBob SquarePants Movie": "2004-01-01", "A Good Woman": "2004-01-01", "A Love Song for Bobby Long": "2004-09-02", "The Perfect Score": "2004-01-01", "Girl with a Pearl Earring": "2003-01-01", "Lost in Translation": "2003-01-01", "Eight Legged Freaks": "2002-01-01", "The Man Who Wasn't There": "2001-11-02", "Ghost World": "2001-07-20", "An American Rhapsody": "2001-06-22", "My Brother the Pig": "1999-09-10", "The Horse Whisperer": "1998-01-01", "Home Alone 3": "1997-12-12", "Manny & Lo": "1996-07-26", "If Lucy Fell": "1996-01-01", "Just Cause": "1995-01-01", "North": "1994-07-22"},
+    "seccion-ryan-reynolds": {"Mayday": "2026-01-01", "Deadpool & Wolverine": "2024-01-01", "IF": "2024-05-17", "Ghosted": "2023-01-01", "Spirited": "2022-01-01", "The Adam Project": "2022-03-11", "Red Notice": "2021-11-05", "Free Guy": "2021-08-13", "Hitman's Wife's Bodyguard": "2021-06-16", "The Croods: A New Age": "2020-11-25", "6 Underground": "2019-01-01", "Fast & Furious Presents: Hobbs & Shaw": "2019-01-01", "Pokémon Detective Pikachu": "2019-01-01", "Deadpool 2": "2018-05-18", "Deadpool": "2016-01-01", "The Hitman's Bodyguard": "2017-01-01", "Life": "2017-01-01", "Criminal": "2016-04-15", "Self/less": "2015-07-10", "Mississippi Grind": "2015-09-25", "Woman in Gold": "2015-01-01", "The Captive": "2014-01-01", "The Voices": "2014-01-19", "R.I.P.D.": "2013-01-01", "Turbo": "2013-01-01", "The Croods": "2013-01-01", "Safe House": "2012-01-01", "The Change-Up": "2011-01-01", "Green Lantern": "2011-01-01", "Buried": "2010-09-24", "Paper Man": "2009-06-15", "The Proposal": "2009-06-19", "X-Men Origins: Wolverine": "2009-05-01", "Adventureland": "2009-04-03", "Fireflies in the Garden": "2011-10-11", "Chaos Theory": "2008-04-11", "Definitely, Maybe": "2008-02-14", "The Nines": "2007-01-21", "Smokin' Aces": "2006-01-01", "Just Friends": "2005-11-23", "Waiting...": "2005-10-07", "The Amityville Horror": "2005-01-01", "School of Life": "2005-02-19", "Blade: Trinity": "2004-01-01", "Harold & Kumar Go to White Castle": "2004-07-30", "Foolproof": "2003-01-01", "The In-Laws": "2003-05-23", "Buying the Cow": "2002-01-01", "National Lampoon's Van Wilder": "2002-03-29", "Finder's Fee": "2001-06-19", "Big Monster on Campus": "2000-10-17", "Dick": "1999-08-04", "Coming Soon": "1999-06-08", "The Alarmist": "1998-10-23", "Tourist Trap": "1998-04-05", "We All Fall Down": "1999-01-01", "Sabrina the Teenage Witch": "1996-04-07", "When Friendship Kills": "1996-02-19", "Serving in Silence: The Margarethe Cammermeyer Story": "1995-01-23", "My Name Is Kate": "1994-01-24", "Ordinary Magic": "1993-10-20", "Two Guys and a Girl": "1998-01-01", "Hillside": "1991-01-01"},
     'seccion-isabela-merced': {
         'Spirit Untamed': '2021-06-04', 'Sweet Girl': '2021-08-20', 'Maya and the Three': '2021-10-22',
         'Spirit & Friends': '2022-02-12', 'Father of the Bride': '2022-06-16', 'Rosaline': '2022-10-14',
@@ -15476,6 +15552,13 @@ if(btnVolverJoaquinPhoenix) {
 const btnVolverScarlettJohansson = document.getElementById('btn-volver-scarlett-johansson');
 if(btnVolverScarlettJohansson) {
     btnVolverScarlettJohansson.addEventListener('click', () => {
+        cambiarSeccion(document.getElementById('seccion-actores'));
+    });
+}
+
+const btnVolverRyanReynolds = document.getElementById('btn-volver-ryan-reynolds');
+if(btnVolverRyanReynolds) {
+    btnVolverRyanReynolds.addEventListener('click', () => {
         cambiarSeccion(document.getElementById('seccion-actores'));
     });
 }
@@ -20309,6 +20392,18 @@ if (btnVolverFichaHawkeyeSerie) {
     }
 });
 
+["mayday-2026", "spirited-2022", "the-adam-project-2022", "red-notice-2021", "free-guy-2021", "hitmans-wifes-bodyguard-2021", "6-underground-2019", "fast-furious-presents-hobbs-shaw-2019", "pok-mon-detective-pikachu-2019", "deadpool-2-2018", "deadpool-2016", "the-hitmans-bodyguard-2017", "criminal-2016", "self-less-2015", "mississippi-grind-2015", "woman-in-gold-2015", "the-captive-2014", "the-voices-2014", "r-i-p-d-2013", "turbo-2013", "the-change-up-2011", "green-lantern-2011", "buried-2010", "the-proposal-2009", "x-men-origins-wolverine-2009", "adventureland-2009", "fireflies-in-the-garden-2008", "chaos-theory-2008", "definitely-maybe-2008", "the-nines-2007", "just-friends-2005", "waiting-2005", "the-amityville-horror-2005", "school-of-life-2005", "blade-trinity-2004", "harold-kumar-go-to-white-castle-2004", "foolproof-2003", "the-in-laws-2003", "buying-the-cow-2002", "national-lampoons-van-wilder-2002", "finders-fee-2001", "big-monster-on-campus-2000", "dick-1999", "coming-soon-1999", "the-alarmist-1998", "tourist-trap-1998", "we-all-fall-down-1999", "sabrina-the-teenage-witch-1996", "when-friendship-kills-1996", "serving-in-silence-the-margarethe-cammermeyer-story-1995", "my-name-is-kate-1994", "ordinary-magic-1993", "two-guys-and-a-girl-1998-serie", "hillside-1991-serie"].forEach(id => {
+    const btn = document.getElementById('btn-volver-ficha-' + id);
+    if (btn) {
+        btn.addEventListener('click', () => {
+            const seccionFicha = document.getElementById('seccion-ficha-' + id);
+            const idOrigen = seccionFicha ? seccionFicha.dataset.origen : '';
+            const seccionOrigen = idOrigen ? document.getElementById(idOrigen) : null;
+            cambiarSeccion(seccionOrigen || document.getElementById('seccion-ryan-reynolds'));
+        });
+    }
+});
+
 ["parks-and-recreation-serie", "moneyball-2011", "passengers-2016"].forEach(id => {
     const btn = document.getElementById('btn-volver-ficha-' + id);
     if (btn) {
@@ -20707,6 +20802,60 @@ const btnVolverFichaLegoJurassicWorld = document.getElementById('btn-volver-fich
 // nueva, mientras el juego ya esté agregado a alguna colección.
 // ==========================================
 const FICHAS_TECNICAS_TITULOS = {
+    "mayday-2026": "Mayday",
+    "spirited-2022": "Spirited",
+    "the-adam-project-2022": "The Adam Project",
+    "red-notice-2021": "Red Notice",
+    "free-guy-2021": "Free Guy",
+    "hitmans-wifes-bodyguard-2021": "Hitman's Wife's Bodyguard",
+    "6-underground-2019": "6 Underground",
+    "fast-furious-presents-hobbs-shaw-2019": "Fast & Furious Presents: Hobbs & Shaw",
+    "pok-mon-detective-pikachu-2019": "Pokémon Detective Pikachu",
+    "deadpool-2-2018": "Deadpool 2",
+    "deadpool-2016": "Deadpool",
+    "the-hitmans-bodyguard-2017": "The Hitman's Bodyguard",
+    "criminal-2016": "Criminal",
+    "self-less-2015": "Self/less",
+    "mississippi-grind-2015": "Mississippi Grind",
+    "woman-in-gold-2015": "Woman in Gold",
+    "the-captive-2014": "The Captive",
+    "the-voices-2014": "The Voices",
+    "r-i-p-d-2013": "R.I.P.D.",
+    "turbo-2013": "Turbo",
+    "the-change-up-2011": "The Change-Up",
+    "green-lantern-2011": "Green Lantern",
+    "buried-2010": "Buried",
+    "the-proposal-2009": "The Proposal",
+    "x-men-origins-wolverine-2009": "X-Men Origins: Wolverine",
+    "adventureland-2009": "Adventureland",
+    "fireflies-in-the-garden-2008": "Fireflies in the Garden",
+    "chaos-theory-2008": "Chaos Theory",
+    "definitely-maybe-2008": "Definitely, Maybe",
+    "the-nines-2007": "The Nines",
+    "just-friends-2005": "Just Friends",
+    "waiting-2005": "Waiting...",
+    "the-amityville-horror-2005": "The Amityville Horror",
+    "school-of-life-2005": "School of Life",
+    "blade-trinity-2004": "Blade: Trinity",
+    "harold-kumar-go-to-white-castle-2004": "Harold & Kumar Go to White Castle",
+    "foolproof-2003": "Foolproof",
+    "the-in-laws-2003": "The In-Laws",
+    "buying-the-cow-2002": "Buying the Cow",
+    "national-lampoons-van-wilder-2002": "National Lampoon's Van Wilder",
+    "finders-fee-2001": "Finder's Fee",
+    "big-monster-on-campus-2000": "Big Monster on Campus",
+    "dick-1999": "Dick",
+    "coming-soon-1999": "Coming Soon",
+    "the-alarmist-1998": "The Alarmist",
+    "tourist-trap-1998": "Tourist Trap",
+    "we-all-fall-down-1999": "We All Fall Down",
+    "sabrina-the-teenage-witch-1996": "Sabrina the Teenage Witch",
+    "when-friendship-kills-1996": "When Friendship Kills",
+    "serving-in-silence-the-margarethe-cammermeyer-story-1995": "Serving in Silence: The Margarethe Cammermeyer Story",
+    "my-name-is-kate-1994": "My Name Is Kate",
+    "ordinary-magic-1993": "Ordinary Magic",
+    "two-guys-and-a-girl-1998-serie": "Two Guys and a Girl",
+    "hillside-1991-serie": "Hillside",
     "my-mothers-wedding-2025": "My Mother's Wedding",
     "jurassic-world-rebirth-2025": "Jurassic World Rebirth",
     "fly-me-to-the-moon-2024": "Fly Me to the Moon",
@@ -23089,6 +23238,598 @@ function inyectarReparto(seccionFichaId, elenco, director) {
 }
 
 const REPARTO_PELICULAS = {
+    "mayday-2026": {
+        director: "Jonathan Goldstein, John Francis Daley",
+        elenco: [
+            { actor: "Ryan Reynolds", personaje: "Troy Kelly" },
+            { actor: "Kenneth Branagh", personaje: "Nikolai Ustinov" },
+            { actor: "Marcin Dorociński", personaje: "Alexander Volkov" },
+            { actor: "Maria Bakalova", personaje: "Anna Ustinov" },
+            { actor: "David Morse", personaje: "Harold Kelly" },
+            { actor: "Clark Johnson", personaje: "Cdte. Keith Hardwick" }
+        ]
+    },
+    "spirited-2022": {
+        director: "Sean Anders",
+        elenco: [
+            { actor: "Will Ferrell", personaje: "Presente" },
+            { actor: "Ryan Reynolds", personaje: "Clint Briggs" },
+            { actor: "Octavia Spencer", personaje: "Kimberly" },
+            { actor: "Patrick Page", personaje: "Marley" },
+            { actor: "Sunita Mani", personaje: "Pasado" },
+            { actor: "Loren G. Woods", personaje: "Futuro" }
+        ]
+    },
+    "the-adam-project-2022": {
+        director: "Shawn Levy",
+        elenco: [
+            { actor: "Ryan Reynolds", personaje: "Adam adulto" },
+            { actor: "Walker Scobell", personaje: "Adam joven" },
+            { actor: "Mark Ruffalo", personaje: "Louis Reed" },
+            { actor: "Jennifer Garner", personaje: "Ellie Reed" },
+            { actor: "Zoe Saldaña", personaje: "Laura" },
+            { actor: "Catherine Keener", personaje: "Maya Sorian" }
+        ]
+    },
+    "red-notice-2021": {
+        director: "Rawson Marshall Thurber",
+        elenco: [
+            { actor: "Dwayne Johnson", personaje: "John Hartley" },
+            { actor: "Ryan Reynolds", personaje: "Nolan Booth" },
+            { actor: "Gal Gadot", personaje: "Sarah Black / La Obispo" },
+            { actor: "Ritu Arya", personaje: "Inspectora Urvashi Das" },
+            { actor: "Chris Diamantopoulos", personaje: "Sotto Voce" },
+            { actor: "Ivan Mbakop", personaje: "Tambwe" }
+        ]
+    },
+    "free-guy-2021": {
+        director: "Shawn Levy",
+        elenco: [
+            { actor: "Ryan Reynolds", personaje: "Guy" },
+            { actor: "Jodie Comer", personaje: "Millie Rusk / Molotovgirl" },
+            { actor: "Lil Rel Howery", personaje: "Buddy" },
+            { actor: "Joe Keery", personaje: "Keys" },
+            { actor: "Utkarsh Ambudkar", personaje: "Mouser" },
+            { actor: "Taika Waititi", personaje: "Antwan" }
+        ]
+    },
+    "hitmans-wifes-bodyguard-2021": {
+        director: "Patrick Hughes",
+        elenco: [
+            { actor: "Ryan Reynolds", personaje: "Michael Bryce" },
+            { actor: "Samuel L. Jackson", personaje: "Darius Kincaid" },
+            { actor: "Salma Hayek Pinault", personaje: "Sonia Kincaid" },
+            { actor: "Antonio Banderas", personaje: "Aristóteles Papadopoulos" },
+            { actor: "Morgan Freeman", personaje: "Senior" },
+            { actor: "Frank Grillo", personaje: "Bobby O'Neill" }
+        ]
+    },
+    "6-underground-2019": {
+        director: "Michael Bay",
+        elenco: [
+            { actor: "Ryan Reynolds", personaje: "Uno" },
+            { actor: "Mélanie Laurent", personaje: "Dos" },
+            { actor: "Manuel Garcia-Rulfo", personaje: "Tres" },
+            { actor: "Ben Hardy", personaje: "Cuatro" },
+            { actor: "Adria Arjona", personaje: "Cinco" },
+            { actor: "Dave Franco", personaje: "Seis" }
+        ]
+    },
+    "fast-furious-presents-hobbs-shaw-2019": {
+        director: "David Leitch",
+        elenco: [
+            { actor: "Dwayne Johnson", personaje: "Luke Hobbs" },
+            { actor: "Jason Statham", personaje: "Deckard Shaw" },
+            { actor: "Idris Elba", personaje: "Brixton" },
+            { actor: "Vanessa Kirby", personaje: "Hattie Shaw" },
+            { actor: "Helen Mirren", personaje: "Queenie Shaw" },
+            { actor: "Ryan Reynolds", personaje: "Director de Eteon / Victor Locke" }
+        ]
+    },
+    "pok-mon-detective-pikachu-2019": {
+        director: "Rob Letterman",
+        elenco: [
+            { actor: "Ryan Reynolds", personaje: "Detective Pikachu (voz)" },
+            { actor: "Justice Smith", personaje: "Tim Goodman" },
+            { actor: "Kathryn Newton", personaje: "Lucy Stevens" },
+            { actor: "Bill Nighy", personaje: "Howard Clifford" },
+            { actor: "Ken Watanabe", personaje: "Teniente Hide Yoshida" },
+            { actor: "Chris Geere", personaje: "Roger Clifford" }
+        ]
+    },
+    "deadpool-2-2018": {
+        director: "David Leitch",
+        elenco: [
+            { actor: "Ryan Reynolds", personaje: "Wade Wilson / Deadpool / Juggernaut (voz)" },
+            { actor: "Josh Brolin", personaje: "Cable" },
+            { actor: "Morena Baccarin", personaje: "Vanessa" },
+            { actor: "Julian Dennison", personaje: "Firefist" },
+            { actor: "Zazie Beetz", personaje: "Domino" },
+            { actor: "T.J. Miller", personaje: "Weasel" }
+        ]
+    },
+    "deadpool-2016": {
+        director: "Tim Miller",
+        elenco: [
+            { actor: "Ryan Reynolds", personaje: "Wade / Deadpool" },
+            { actor: "Morena Baccarin", personaje: "Vanessa" },
+            { actor: "Ed Skrein", personaje: "Ajax" },
+            { actor: "T.J. Miller", personaje: "Weasel" },
+            { actor: "Gina Carano", personaje: "Ángel Dust" },
+            { actor: "Leslie Uggams", personaje: "Ciega Al" }
+        ]
+    },
+    "the-hitmans-bodyguard-2017": {
+        director: "Patrick Hughes",
+        elenco: [
+            { actor: "Ryan Reynolds", personaje: "Michael Bryce" },
+            { actor: "Samuel L. Jackson", personaje: "Darius Kincaid" },
+            { actor: "Gary Oldman", personaje: "Vladislav Dukhovich" },
+            { actor: "Salma Hayek Pinault", personaje: "Sonia Kincaid" },
+            { actor: "Élodie Yung", personaje: "Amelia Roussel" },
+            { actor: "Richard E. Grant", personaje: "Seifert" }
+        ]
+    },
+    "criminal-2016": {
+        director: "Ariel Vromen",
+        elenco: [
+            { actor: "Kevin Costner", personaje: "Jerico Stewart" },
+            { actor: "Gary Oldman", personaje: "Quaker Wells" },
+            { actor: "Tommy Lee Jones", personaje: "Dr. Franks" },
+            { actor: "Gal Gadot", personaje: "Jill Pope" },
+            { actor: "Alice Eve", personaje: "Marta Lynch" },
+            { actor: "Ryan Reynolds", personaje: "Bill Pope" }
+        ]
+    },
+    "self-less-2015": {
+        director: "Tarsem Singh",
+        elenco: [
+            { actor: "Ryan Reynolds", personaje: "Damian joven" },
+            { actor: "Ben Kingsley", personaje: "Damian" },
+            { actor: "Natalie Martinez", personaje: "Madeline" },
+            { actor: "Matthew Goode", personaje: "Albright" },
+            { actor: "Michelle Dockery", personaje: "Claire" },
+            { actor: "Melora Hardin", personaje: "Judy" }
+        ]
+    },
+    "mississippi-grind-2015": {
+        director: "Ryan Fleck, Anna Boden",
+        elenco: [
+            { actor: "Ben Mendelsohn", personaje: "Gerry" },
+            { actor: "Ryan Reynolds", personaje: "Curtis" },
+            { actor: "Sienna Miller", personaje: "Simone" },
+            { actor: "Lio Tipton", personaje: "Vanessa" },
+            { actor: "Alfre Woodard", personaje: "Sam" },
+            { actor: "James Toback", personaje: "Tony Roundtree" }
+        ]
+    },
+    "woman-in-gold-2015": {
+        director: "Simon Curtis",
+        elenco: [
+            { actor: "Helen Mirren", personaje: "Maria Altmann" },
+            { actor: "Ryan Reynolds", personaje: "Randol Schoenberg" },
+            { actor: "Tatiana Maslany", personaje: "Maria Altmann joven" },
+            { actor: "Katie Holmes", personaje: "Pam Schoenberg" },
+            { actor: "Max Irons", personaje: "Fritz Altmann" },
+            { actor: "Charles Dance", personaje: "Sherman" }
+        ]
+    },
+    "the-captive-2014": {
+        director: "Atom Egoyan",
+        elenco: [
+            { actor: "Ryan Reynolds", personaje: "Matthew" },
+            { actor: "Mireille Enos", personaje: "Tina" },
+            { actor: "Rosario Dawson", personaje: "Nicole" },
+            { actor: "Scott Speedman", personaje: "Jeffrey" },
+            { actor: "Kevin Durand", personaje: "Mika" },
+            { actor: "Alexia Fast", personaje: "Cass" }
+        ]
+    },
+    "the-voices-2014": {
+        director: "Marjane Satrapi",
+        elenco: [
+            { actor: "Ryan Reynolds", personaje: "Jerry Hickfang / Sr. Whiskers (voz)" },
+            { actor: "Gemma Arterton", personaje: "Fiona" },
+            { actor: "Anna Kendrick", personaje: "Lisa" },
+            { actor: "Jacki Weaver", personaje: "Dra. Warren" },
+            { actor: "Ella Smith", personaje: "Alison" },
+            { actor: "Paul Chahidi", personaje: "Dennis Kowalski" }
+        ]
+    },
+    "r-i-p-d-2013": {
+        director: "Robert Schwentke",
+        elenco: [
+            { actor: "Jeff Bridges", personaje: "Roy Pulsipher" },
+            { actor: "Ryan Reynolds", personaje: "Nick Walker" },
+            { actor: "Kevin Bacon", personaje: "Bobby Hayes" },
+            { actor: "Mary-Louise Parker", personaje: "Proctor" },
+            { actor: "Stephanie Szostak", personaje: "Julia" },
+            { actor: "Robert Knepper", personaje: "Nawlicki" }
+        ]
+    },
+    "turbo-2013": {
+        director: "David Soren",
+        elenco: [
+            { actor: "Ryan Reynolds", personaje: "Turbo (voz)" },
+            { actor: "Paul Giamatti", personaje: "Chet (voz)" },
+            { actor: "Michael Peña", personaje: "Tito (voz)" },
+            { actor: "Samuel L. Jackson", personaje: "Whiplash (voz)" },
+            { actor: "Luis Guzmán", personaje: "Angelo (voz)" },
+            { actor: "Bill Hader", personaje: "Guy Gagné (voz)" }
+        ]
+    },
+    "the-change-up-2011": {
+        director: "David Dobkin",
+        elenco: [
+            { actor: "Jason Bateman", personaje: "Dave Lockwood" },
+            { actor: "Ryan Reynolds", personaje: "Mitch Planko" },
+            { actor: "Leslie Mann", personaje: "Jamie Lockwood" },
+            { actor: "Olivia Wilde", personaje: "Sabrina McArdle" },
+            { actor: "Alan Arkin", personaje: "Padre de Mitch" },
+            { actor: "Gregory Itzin", personaje: "Flemming Steel" }
+        ]
+    },
+    "green-lantern-2011": {
+        director: "Martin Campbell",
+        elenco: [
+            { actor: "Ryan Reynolds", personaje: "Hal Jordan / Linterna Verde" },
+            { actor: "Blake Lively", personaje: "Carol Ferris" },
+            { actor: "Peter Sarsgaard", personaje: "Hector Hammond" },
+            { actor: "Mark Strong", personaje: "Sinestro" },
+            { actor: "Tim Robbins", personaje: "Senador Hammond" },
+            { actor: "Jay O. Sanders", personaje: "Carl Ferris" }
+        ]
+    },
+    "buried-2010": {
+        director: "Rodrigo Cortés",
+        elenco: [
+            { actor: "Ryan Reynolds", personaje: "Paul Conroy" },
+            { actor: "José Luis García Pérez", personaje: "Jabir (voz)" },
+            { actor: "Robert Paterson", personaje: "Dan Brenner (voz)" },
+            { actor: "Stephen Tobolowsky", personaje: "Alan Davenport (voz)" },
+            { actor: "Samantha Mathis", personaje: "Linda Conroy (voz)" },
+            { actor: "Ivana Miño", personaje: "Pamela Lutti (voz)" }
+        ]
+    },
+    "the-proposal-2009": {
+        director: "Anne Fletcher",
+        elenco: [
+            { actor: "Sandra Bullock", personaje: "Margaret Tate" },
+            { actor: "Ryan Reynolds", personaje: "Andrew Paxton" },
+            { actor: "Malin Akerman", personaje: "Gertrude" },
+            { actor: "Craig T. Nelson", personaje: "Joe Paxton" },
+            { actor: "Mary Steenburgen", personaje: "Grace Paxton" },
+            { actor: "Betty White", personaje: "Abuela Annie" }
+        ]
+    },
+    "x-men-origins-wolverine-2009": {
+        director: "Gavin Hood",
+        elenco: [
+            { actor: "Hugh Jackman", personaje: "Logan / Wolverine" },
+            { actor: "Liev Schreiber", personaje: "Victor Creed" },
+            { actor: "Danny Huston", personaje: "Stryker" },
+            { actor: "Lynn Collins", personaje: "Kayla Silverfox" },
+            { actor: "Kevin Durand", personaje: "Fred Dukes" },
+            { actor: "Ryan Reynolds", personaje: "Wade Wilson / Deadpool" }
+        ]
+    },
+    "adventureland-2009": {
+        director: "Greg Mottola",
+        elenco: [
+            { actor: "Jesse Eisenberg", personaje: "James Brennan" },
+            { actor: "Kristen Stewart", personaje: "Em Lewin" },
+            { actor: "Martin Starr", personaje: "Joel" },
+            { actor: "Kristen Wiig", personaje: "Paulette" },
+            { actor: "Bill Hader", personaje: "Bobby" },
+            { actor: "Ryan Reynolds", personaje: "Mike Connell" }
+        ]
+    },
+    "fireflies-in-the-garden-2008": {
+        director: "Dennis Lee",
+        elenco: [
+            { actor: "Ryan Reynolds", personaje: "Michael Waechter" },
+            { actor: "Willem Dafoe", personaje: "Charles Waechter" },
+            { actor: "Emily Watson", personaje: "Jane Lawrence" },
+            { actor: "Julia Roberts", personaje: "Lisa Waechter" },
+            { actor: "Hayden Panettiere", personaje: "Jane joven" },
+            { actor: "Carrie-Anne Moss", personaje: "Kelly Hanson" }
+        ]
+    },
+    "chaos-theory-2008": {
+        director: "Marcos Siega",
+        elenco: [
+            { actor: "Ryan Reynolds", personaje: "Frank Allen" },
+            { actor: "Emily Mortimer", personaje: "Susan Allen" },
+            { actor: "Stuart Townsend", personaje: "Buddy Endrow" },
+            { actor: "Matreya Fedor", personaje: "Jesse Allen (7 años)" },
+            { actor: "Sarah Chalke", personaje: "Paula Crowe" },
+            { actor: "Mike Erwin", personaje: "Ed" }
+        ]
+    },
+    "definitely-maybe-2008": {
+        director: "Adam Brooks",
+        elenco: [
+            { actor: "Ryan Reynolds", personaje: "Will Hayes" },
+            { actor: "Abigail Breslin", personaje: "Maya Hayes" },
+            { actor: "Elizabeth Banks", personaje: "Emily" },
+            { actor: "Isla Fisher", personaje: "April" },
+            { actor: "Rachel Weisz", personaje: "Summer Hartley" },
+            { actor: "Kevin Kline", personaje: "Hampton Roth" }
+        ]
+    },
+    "the-nines-2007": {
+        director: "John August",
+        elenco: [
+            { actor: "Ryan Reynolds", personaje: "Gary / Gavin / Gabriel" },
+            { actor: "Melissa McCarthy", personaje: "Margaret / Melissa / Mary" },
+            { actor: "Hope Davis", personaje: "Sarah / Susan / Sierra" },
+            { actor: "Elle Fanning", personaje: "Noelle" },
+            { actor: "David Denman", personaje: "Oficial de libertad condicional" },
+            { actor: "Octavia Spencer", personaje: "Prostituta" }
+        ]
+    },
+    "just-friends-2005": {
+        director: "Roger Kumble",
+        elenco: [
+            { actor: "Ryan Reynolds", personaje: "Chris Brander" },
+            { actor: "Amy Smart", personaje: "Jamie Palamino" },
+            { actor: "Anna Faris", personaje: "Samantha James" },
+            { actor: "Chris Klein", personaje: "Dusty Dinkleman" },
+            { actor: "Christopher Rodriguez Marquette", personaje: "Mike Brander" },
+            { actor: "Julie Hagerty", personaje: "Carol Brander" }
+        ]
+    },
+    "waiting-2005": {
+        director: "Rob McKittrick",
+        elenco: [
+            { actor: "Ryan Reynolds", personaje: "Monty" },
+            { actor: "Anna Faris", personaje: "Serena" },
+            { actor: "Justin Long", personaje: "Dean" },
+            { actor: "David Koechner", personaje: "Dan" },
+            { actor: "Luis Guzmán", personaje: "Raddimus" },
+            { actor: "Chi McBride", personaje: "Bishop" }
+        ]
+    },
+    "the-amityville-horror-2005": {
+        director: "Andrew Douglas",
+        elenco: [
+            { actor: "Ryan Reynolds", personaje: "George Lutz" },
+            { actor: "Melissa George", personaje: "Kathy Lutz" },
+            { actor: "Jesse James", personaje: "Billy Lutz" },
+            { actor: "Jimmy Bennett", personaje: "Michael Lutz" },
+            { actor: "Chloë Grace Moretz", personaje: "Chelsea Lutz" },
+            { actor: "Rachel Nichols", personaje: "Lisa" }
+        ]
+    },
+    "school-of-life-2005": {
+        director: "William Dear",
+        elenco: [
+            { actor: "David Paymer", personaje: "Matt Warner" },
+            { actor: "Ryan Reynolds", personaje: "Sr. D" },
+            { actor: "Kate Vernon", personaje: "Elli Warner" },
+            { actor: "Andrew Robb", personaje: "Dylan Warner" },
+            { actor: "John Astin", personaje: "Norman Warner" },
+            { actor: "Don MacKay", personaje: "Director Bass" }
+        ]
+    },
+    "blade-trinity-2004": {
+        director: "David S. Goyer",
+        elenco: [
+            { actor: "Wesley Snipes", personaje: "Blade" },
+            { actor: "Jessica Biel", personaje: "Abigail Whistler" },
+            { actor: "Ryan Reynolds", personaje: "Hannibal King" },
+            { actor: "Kris Kristofferson", personaje: "Whistler" },
+            { actor: "Dominic Purcell", personaje: "Drake" },
+            { actor: "Parker Posey", personaje: "Danica Talos" }
+        ]
+    },
+    "harold-kumar-go-to-white-castle-2004": {
+        director: "Danny Leiner",
+        elenco: [
+            { actor: "John Cho", personaje: "Harold Lee" },
+            { actor: "Kal Penn", personaje: "Kumar Patel" },
+            { actor: "Paula Garcés", personaje: "Maria" },
+            { actor: "Neil Patrick Harris", personaje: "Neil Patrick Harris" },
+            { actor: "David Krumholtz", personaje: "Seth Goldstein" },
+            { actor: "Ryan Reynolds", personaje: "Enfermero" }
+        ]
+    },
+    "foolproof-2003": {
+        director: "William Phillips",
+        elenco: [
+            { actor: "Ryan Reynolds", personaje: "Kevin" },
+            { actor: "Kristin Booth", personaje: "Sam" },
+            { actor: "Joris Jarsky", personaje: "Rob" },
+            { actor: "David Suchet", personaje: "Leo Gillette" },
+            { actor: "David Hewlett", personaje: "Lawrence Yeager" },
+            { actor: "James Allodi", personaje: "Detective Mason" }
+        ]
+    },
+    "the-in-laws-2003": {
+        director: "Andrew Fleming",
+        elenco: [
+            { actor: "Michael Douglas", personaje: "Steve Tobias" },
+            { actor: "Albert Brooks", personaje: "Jerry Peyser" },
+            { actor: "Ryan Reynolds", personaje: "Mark Tobias" },
+            { actor: "Candice Bergen", personaje: "Judy Tobias" },
+            { actor: "Lindsay Sloane", personaje: "Melissa Peyser" },
+            { actor: "Maria Ricossa", personaje: "Katherine Peyser" }
+        ]
+    },
+    "buying-the-cow-2002": {
+        director: "Walt Becker",
+        elenco: [
+            { actor: "Jerry O'Connell", personaje: "David Collins" },
+            { actor: "Bridgette Wilson", personaje: "Sarah" },
+            { actor: "Ryan Reynolds", personaje: "Mike Hanson" },
+            { actor: "Bill Bellamy", personaje: "Jonesy" },
+            { actor: "Alyssa Milano", personaje: "Amy" },
+            { actor: "Jon Tenney", personaje: "Andrew Hahn" }
+        ]
+    },
+    "national-lampoons-van-wilder-2002": {
+        director: "Walt Becker",
+        elenco: [
+            { actor: "Ryan Reynolds", personaje: "Van Wilder" },
+            { actor: "Tara Reid", personaje: "Gwen Pearson" },
+            { actor: "Tim Matheson", personaje: "Vance Wilder Sr." },
+            { actor: "Kal Penn", personaje: "Taj Mahal Badalandabad" },
+            { actor: "Teck Holmes", personaje: "Hutch" },
+            { actor: "Daniel Cosgrove", personaje: "Richard Bagg" }
+        ]
+    },
+    "finders-fee-2001": {
+        director: "Jeff Probst",
+        elenco: [
+            { actor: "Erik Palladino", personaje: "Tepper" },
+            { actor: "Matthew Lillard", personaje: "Fishman" },
+            { actor: "Ryan Reynolds", personaje: "Quigley" },
+            { actor: "Dash Mihok", personaje: "Bolan" },
+            { actor: "James Earl Jones", personaje: "Avery Phillips" },
+            { actor: "Carly Pope", personaje: "Carla" }
+        ]
+    },
+    "big-monster-on-campus-2000": {
+        director: "Mitch Marcus",
+        elenco: [
+            { actor: "Matthew Lawrence", personaje: "Frank Stein" },
+            { actor: "Ryan Reynolds", personaje: "Karl O'Reilly" },
+            { actor: "Justin Walker", personaje: "Lance Kipple" },
+            { actor: "Christine Lakin", personaje: "Macy" },
+            { actor: "Shelley Duvall", personaje: "Sra. Stein" },
+            { actor: "Judge Reinhold", personaje: "Sr. Stein" }
+        ]
+    },
+    "dick-1999": {
+        director: "Andrew Fleming",
+        elenco: [
+            { actor: "Kirsten Dunst", personaje: "Betsy Jobs" },
+            { actor: "Michelle Williams", personaje: "Arlene Lorenzo" },
+            { actor: "Dan Hedaya", personaje: "Presidente Richard M. Nixon" },
+            { actor: "Will Ferrell", personaje: "Bob Woodward" },
+            { actor: "Bruce McCulloch", personaje: "Carl Bernstein" },
+            { actor: "Ryan Reynolds", personaje: "Chip" }
+        ]
+    },
+    "coming-soon-1999": {
+        director: "Colette Burson",
+        elenco: [
+            { actor: "Bonnie Root", personaje: "Stream Hodsell" },
+            { actor: "Gaby Hoffmann", personaje: "Jenny Simon" },
+            { actor: "Ryan Reynolds", personaje: "Henry Lipschitz" },
+            { actor: "Mia Farrow", personaje: "Judy Hodsell" },
+            { actor: "Tricia Vessey", personaje: "Nell Kellner" },
+            { actor: "Yasmine Bleeth", personaje: "Mimi" }
+        ]
+    },
+    "the-alarmist-1998": {
+        director: "Evan Dunsky",
+        elenco: [
+            { actor: "David Arquette", personaje: "Tommy Hudler" },
+            { actor: "Stanley Tucci", personaje: "Heinrich Grigoris" },
+            { actor: "Kate Capshaw", personaje: "Gale Ancona" },
+            { actor: "Mary McCormack", personaje: "Sally" },
+            { actor: "Ryan Reynolds", personaje: "Howard Ancona" },
+            { actor: "Tricia Vessey", personaje: "April Brody" }
+        ]
+    },
+    "tourist-trap-1998": {
+        director: "Richard Benjamin",
+        elenco: [
+            { actor: "Daniel Stern", personaje: "George W. Piper" },
+            { actor: "Julie Hagerty", personaje: "Bess Piper" },
+            { actor: "David Rasche", personaje: "Derek Early" },
+            { actor: "Paul Giamatti", personaje: "Jeremiah Piper" },
+            { actor: "Margot Finley", personaje: "Rachel Piper" },
+            { actor: "Ryan Reynolds", personaje: "Wade Early" }
+        ]
+    },
+    "we-all-fall-down-1999": {
+        director: "Martin Cummins",
+        elenco: [
+            { actor: "Darcy Belsher", personaje: "Michael" },
+            { actor: "Martin Cummins", personaje: "Kris" },
+            { actor: "Françoise Robertson", personaje: "Ryan" },
+            { actor: "Helen Shaver", personaje: "Sherry" },
+            { actor: "Nicholas Campbell", personaje: "Bruce" },
+            { actor: "Ryan Reynolds", personaje: "Zapatos Rojos" }
+        ]
+    },
+    "sabrina-the-teenage-witch-1996": {
+        director: "Tibor Takács",
+        elenco: [
+            { actor: "Melissa Joan Hart", personaje: "Sabrina Sawyer" },
+            { actor: "Sherry Miller", personaje: "Tía Hilda" },
+            { actor: "Charlene Fernetz", personaje: "Tía Zelda" },
+            { actor: "Michelle Beaudoin", personaje: "Marnie Littlefield" },
+            { actor: "Ryan Reynolds", personaje: "Seth" },
+            { actor: "Tobias Mehler", personaje: "Harvey" }
+        ]
+    },
+    "when-friendship-kills-1996": {
+        director: "James A. Contner",
+        elenco: [
+            { actor: "Katie Wright", personaje: "Lexi Archer" },
+            { actor: "Marley Shelton", personaje: "Jennifer Harnsberger" },
+            { actor: "Lynda Carter", personaje: "Kathryn Archer" },
+            { actor: "Josh Taylor", personaje: "Peter Archer" },
+            { actor: "Colleen Winton", personaje: "Pamela Harnsberger" },
+            { actor: "Ryan Reynolds", personaje: "Ben Colson" }
+        ]
+    },
+    "serving-in-silence-the-margarethe-cammermeyer-story-1995": {
+        director: "Jeff Bleckner",
+        elenco: [
+            { actor: "Glenn Close", personaje: "Cnel. Margarethe Cammermeyer" },
+            { actor: "Judy Davis", personaje: "Diane" },
+            { actor: "Jan Rubeš", personaje: "Far" },
+            { actor: "Wendy Makkena", personaje: "Mary Newcombe" },
+            { actor: "Susan Barnes", personaje: "Cap. Kern" },
+            { actor: "Ryan Reynolds", personaje: "Andy" }
+        ]
+    },
+    "my-name-is-kate-1994": {
+        director: "Rod Hardy",
+        elenco: [
+            { actor: "Donna Mills", personaje: "Kate" },
+            { actor: "Daniel J. Travanti", personaje: "Hal Bannister" },
+            { actor: "Nia Peeples", personaje: "Annie" },
+            { actor: "Ryan Reynolds", personaje: "Kevin Bannister" },
+            { actor: "Deanna Milligan", personaje: "Carrie" },
+            { actor: "Babs Chula", personaje: "Nora" }
+        ]
+    },
+    "ordinary-magic-1993": {
+        director: "Giles Walker",
+        elenco: [
+            { actor: "Ryan Reynolds", personaje: "Ganesh / Jeffrey" },
+            { actor: "Glenne Headly", personaje: "Charlotte" },
+            { actor: "David Fox", personaje: "Padre / Warren" },
+            { actor: "Anver Jameel", personaje: "Niño corredor" },
+            { actor: "Kamalini Selvarajan", personaje: "Maestra india" },
+            { actor: "Denavaka Hamine", personaje: "Vani" }
+        ]
+    },
+    "two-guys-and-a-girl-1998-serie": {
+        elenco: [
+            { actor: "Traylor Howard", personaje: "Sharon Carter" },
+            { actor: "Ryan Reynolds", personaje: "Michael 'Berg' Bergen" },
+            { actor: "Richard Ruccolo", personaje: "Peter Dunville" },
+            { actor: "Suzanne Cryer", personaje: "Ashley Walker" },
+            { actor: "Nathan Fillion", personaje: "Johnny Donnelly" },
+            { actor: "Jillian Bach", personaje: "Irene" }
+        ]
+    },
+    "hillside-1991-serie": {
+        elenco: [
+            { actor: "Ryan Reynolds", personaje: "Billy Simpson" },
+            { actor: "Enuka Okuma", personaje: "Kelly" },
+            { actor: "Pepper Binkley", personaje: "Pepper O'Brien" },
+            { actor: "Chris William Martin", personaje: "Dylan Blackwell" },
+            { actor: "Laura Harris", personaje: "Ashley Frasier" },
+            { actor: "Robyn Ross", personaje: "Brooke Morgan" }
+        ]
+    },
     "my-mothers-wedding-2025": {
         director: "Kristin Scott Thomas",
         elenco: [
@@ -49202,6 +49943,16 @@ botonesFiltroScarlettJohansson.forEach(boton => {
     });
 });
 inicializarFiltroTipoActor('seccion-scarlett-johansson', 'btn-filtro-scarlettjohansson');
+
+const botonesFiltroRyanReynolds = document.querySelectorAll('.btn-filtro-ryanreynolds');
+botonesFiltroRyanReynolds.forEach(boton => {
+    boton.addEventListener('click', function() {
+        botonesFiltroRyanReynolds.forEach(b => b.classList.remove('activo'));
+        this.classList.add('activo');
+        aplicarFiltroTipoYDecadaActor('seccion-ryan-reynolds', 'btn-filtro-ryanreynolds');
+    });
+});
+inicializarFiltroTipoActor('seccion-ryan-reynolds', 'btn-filtro-ryanreynolds');
 
 const botonesFiltroZendaya = document.querySelectorAll('.btn-filtro-zendaya');
 botonesFiltroZendaya.forEach(boton => {
