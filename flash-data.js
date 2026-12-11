@@ -82,6 +82,9 @@ const FLASH_SERIES = [
     // #39 a la venta el 25/11/2026; #40 en adelante solo solicitados al 05/12/2026.
     { vol: "flash-v6", nombre: "The Flash Vol. 6 (Dawn of DC)", anios: "2023-actualidad", era: "dawn-of-dc", rangos: [[1, 39]], extras: ["Bad Moon Rising Special #1", "2024 Annual #1"], verificado: true },
 ];
+Object.assign(FLASH_PORTADAS, {
+    "flashpoint-grodd": {"#1":"01/2e/73ced80973394979a5215b1d63e212d9"}
+});
 FLASH_SERIES.forEach(s => { s.portadas = FLASH_PORTADAS[s.vol]; });
 const FLASH_ENTRADAS = construirEntradasRun(FLASH_SERIES, "flash-run-usa");
 
