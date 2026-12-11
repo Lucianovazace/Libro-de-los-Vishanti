@@ -72,6 +72,12 @@ const SUPERMAN_SERIES = [
     // Continúa la numeración de Superman's Pal Jimmy Olsen.
     { vol: "sm-family", nombre: "The Superman Family", anios: "1974-1982", era: "pre-crisis", alias: ["The Superman Family", "Superman Family"], rangos: [[164, 222]], verificado: true },
 ];
+Object.assign(SUPERMAN_PORTADAS, {
+    "sm-rebirth": {"#1":"30/30/96500e1728fd4f9897db4f3e36cd5ad7"},
+    "sm-action-special": {"#1":"04/16/eee1c352cd564462b3903d88a9e4d83a"},
+    "sm-superman-special": {"#1":"04/00/9f6b31d766db4374b6f1449563ef83a7"},
+    "sm-house-brainiac": {"#1":"12/13/42f0395846cf47d3a96baa088003574f"}
+});
 SUPERMAN_SERIES.forEach(s => { s.portadas = SUPERMAN_PORTADAS[s.vol]; });
 const SUPERMAN_ENTRADAS = construirEntradasRun(SUPERMAN_SERIES, "superman-run-usa");
 poblarBotonesVolumenRun("superman-run-usa", SUPERMAN_SERIES);
