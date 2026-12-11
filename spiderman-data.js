@@ -310,7 +310,7 @@ const SPIDERMAN_SERIES = [
     { vol: "sm-spine-tingling", nombre: "Spine-Tingling Spider-Man", anios: "2023", era: _AC, rangos: [[0,4]], verificado: true },
     { vol: "sm-shadow-goblin", nombre: "Spider-Man: Shadow of the Green Goblin", anios: "2024", era: _AC, rangos: [[1,4]], verificado: true },
     { vol: "sm-black-suit-blood", nombre: "Spider-Man: Black Suit & Blood", anios: "2024", era: _AC, rangos: [[1,4]], verificado: true },
-    // false: sin ficha en Whakoom (sin portadas); 5 números según Marvel.com.
+    // Sin ficha en Whakoom (sin portadas); 5 números según Marvel.com.
     { vol: "sm-reign-2", nombre: "Spider-Man: Reign 2", anios: "2024", era: _RA, rangos: [[1,5]], verificado: true },
 ];
 SPIDERMAN_SERIES.forEach(s => { s.portadas = SPIDERMAN_PORTADAS[s.vol]; });
