@@ -3157,6 +3157,64 @@ const listaMedia = [
     { titulo: "Beau Is Afraid", categoria: "joaquin-phoenix", subtipo: "2020", tipo: "Película", fichaTecnicaId: "beau-is-afraid-2023", poster: "https://image.tmdb.org/t/p/w500/wgVkkjigF31r1nZV80uV0xNIoun" },
     { titulo: "Joker: Folie à Deux", categoria: "joaquin-phoenix", subtipo: "2020", tipo: "Película", fichaTecnicaId: "joker-folie-deux-2024", poster: "https://image.tmdb.org/t/p/w500/aciP8Km0waTLXEYf5ybFK5CSUxl" },
     { titulo: "Eddington", categoria: "joaquin-phoenix", subtipo: "2020", tipo: "Película", fichaTecnicaId: "eddington-2025", poster: "https://image.tmdb.org/t/p/w500/4GIqZUgPZ146BhibsPHMHef2nXX" },
+    { titulo: "North", categoria: "scarlett-johansson", subtipo: "1990", tipo: "Película", fichaTecnicaId: "north-1994", poster: "https://image.tmdb.org/t/p/w500/e4JEG7dstmurXMUPOW9Jy6UDR9F" },
+    { titulo: "Just Cause", categoria: "scarlett-johansson", subtipo: "1990", tipo: "Película", fichaTecnicaId: "just-cause-1995", poster: "https://image.tmdb.org/t/p/w500/hbkS4UpgHcGhLlGy9YCX4WIJ4lu" },
+    { titulo: "If Lucy Fell", categoria: "scarlett-johansson", subtipo: "1990", tipo: "Película", fichaTecnicaId: "if-lucy-fell-1996", poster: "https://image.tmdb.org/t/p/w500/l3Bwmjdon6JBDzJUA3ZSdMZZ7lI" },
+    { titulo: "Manny & Lo", categoria: "scarlett-johansson", subtipo: "1990", tipo: "Película", fichaTecnicaId: "manny-lo-1996", poster: "https://image.tmdb.org/t/p/w500/1aaykv8QSg5iXOVXcaIy1mm0qd4" },
+    { titulo: "Home Alone 3", categoria: "scarlett-johansson", subtipo: "1990", tipo: "Película", fichaTecnicaId: "home-alone-3-1997", poster: "https://image.tmdb.org/t/p/w500/6uOadrCfle0n2LOOxHbgWEdnrm2" },
+    { titulo: "The Horse Whisperer", categoria: "scarlett-johansson", subtipo: "1990", tipo: "Película", fichaTecnicaId: "the-horse-whisperer-1998", poster: "https://image.tmdb.org/t/p/w500/ptkDeHY2mRJVyNRyxb9TgyAjTYs" },
+    { titulo: "My Brother the Pig", categoria: "scarlett-johansson", subtipo: "1990", tipo: "Película", fichaTecnicaId: "my-brother-the-pig-1999", poster: "https://image.tmdb.org/t/p/w500/v21boSM424AT1J5dC5ugWr7zwqq" },
+    { titulo: "An American Rhapsody", categoria: "scarlett-johansson", subtipo: "2000", tipo: "Película", fichaTecnicaId: "an-american-rhapsody-2001", poster: "https://image.tmdb.org/t/p/w500/ixiDtKZ30uZmXiQg7G9mL2uDT60" },
+    { titulo: "Ghost World", categoria: "scarlett-johansson", subtipo: "2000", tipo: "Película", fichaTecnicaId: "ghost-world-2001", poster: "https://image.tmdb.org/t/p/w500/uwKqnUPE4dSM0kKuMW0vXpURh2T" },
+    { titulo: "The Man Who Wasn't There", categoria: "scarlett-johansson", subtipo: "2000", tipo: "Película", fichaTecnicaId: "the-man-who-wasnt-there-2001", poster: "https://image.tmdb.org/t/p/w500/lrCgt8NNMyFsfmXyXiSSCRXNH4u" },
+    { titulo: "Eight Legged Freaks", categoria: "scarlett-johansson", subtipo: "2000", tipo: "Película", fichaTecnicaId: "eight-legged-freaks-2002", poster: "https://image.tmdb.org/t/p/w500/5blAumPPS6vX6zcUlt9oIhOEheK" },
+    { titulo: "Girl with a Pearl Earring", categoria: "scarlett-johansson", subtipo: "2000", tipo: "Película", fichaTecnicaId: "girl-with-a-pearl-earring-2003", poster: "https://image.tmdb.org/t/p/w500/41DkOi1MvTgTQXt5BevVSzo94kk" },
+    { titulo: "Lost in Translation", categoria: "scarlett-johansson", subtipo: "2000", tipo: "Película", fichaTecnicaId: "lost-in-translation-2003", poster: "https://image.tmdb.org/t/p/w500/3jCLmYDIIiSMPujbwygNpqdpM8N" },
+    { titulo: "The SpongeBob SquarePants Movie", categoria: "scarlett-johansson", subtipo: "2000", tipo: "Película", fichaTecnicaId: "the-spongebob-squarepants-movie-2004", poster: "https://image.tmdb.org/t/p/w500/1rvzKV1d18EbDVaEd4VDzK3cgnY" },
+    { titulo: "A Good Woman", categoria: "scarlett-johansson", subtipo: "2000", tipo: "Película", fichaTecnicaId: "a-good-woman-2004", poster: "https://image.tmdb.org/t/p/w500/C6D8RHgGtGsGnpMTpRIiVwhFAu" },
+    { titulo: "The Perfect Score", categoria: "scarlett-johansson", subtipo: "2000", tipo: "Película", fichaTecnicaId: "the-perfect-score-2004", poster: "https://image.tmdb.org/t/p/w500/xflTliVBvCztaLzTJx9luHnSqwD" },
+    { titulo: "A Love Song for Bobby Long", categoria: "scarlett-johansson", subtipo: "2000", tipo: "Película", fichaTecnicaId: "a-love-song-for-bobby-long-2004", poster: "https://image.tmdb.org/t/p/w500/7HoqdnUpIcK1CnFDNNONPZ9PBoi" },
+    { titulo: "In Good Company", categoria: "scarlett-johansson", subtipo: "2000", tipo: "Película", fichaTecnicaId: "in-good-company-2004", poster: "https://image.tmdb.org/t/p/w500/5H3fbU4NlHPbLf3MUFZwPdmD3nS" },
+    { titulo: "The Island", categoria: "scarlett-johansson", subtipo: "2000", tipo: "Película", fichaTecnicaId: "the-island-2005", poster: "https://image.tmdb.org/t/p/w500/9MaZYEyFmQwNeDTxZGQEN8E0e4p" },
+    { titulo: "Match Point", categoria: "scarlett-johansson", subtipo: "2000", tipo: "Película", fichaTecnicaId: "match-point-2005", poster: "https://image.tmdb.org/t/p/w500/vHjEVTD8ucuwKSFOZJeyAnTZYli" },
+    { titulo: "The Prestige", categoria: "scarlett-johansson", subtipo: "2000", tipo: "Película", fichaTecnicaId: "the-prestige-2006", poster: "https://image.tmdb.org/t/p/w500/Ag2B2KHKQPukjH7WutmgnnSNurZ" },
+    { titulo: "Scoop", categoria: "scarlett-johansson", subtipo: "2000", tipo: "Película", fichaTecnicaId: "scoop-2006", poster: "https://image.tmdb.org/t/p/w500/1nF290EoEn2rs4W9VVercKa4S5o" },
+    { titulo: "The Black Dahlia", categoria: "scarlett-johansson", subtipo: "2000", tipo: "Película", fichaTecnicaId: "the-black-dahlia-2006", poster: "https://image.tmdb.org/t/p/w500/su7yuXqGUHICfoijtcSaxWLE34Y" },
+    { titulo: "The Nanny Diaries", categoria: "scarlett-johansson", subtipo: "2000", tipo: "Película", fichaTecnicaId: "the-nanny-diaries-2007", poster: "https://image.tmdb.org/t/p/w500/8hX6rcxnCidaqegPCyeFm9PODBn" },
+    { titulo: "The Other Boleyn Girl", categoria: "scarlett-johansson", subtipo: "2000", tipo: "Película", fichaTecnicaId: "the-other-boleyn-girl-2008", poster: "https://image.tmdb.org/t/p/w500/q2lgC8mmAltWTkbqPM8n5EYF4XL" },
+    { titulo: "Vicky Cristina Barcelona", categoria: "scarlett-johansson", subtipo: "2000", tipo: "Película", fichaTecnicaId: "vicky-cristina-barcelona-2008", poster: "https://image.tmdb.org/t/p/w500/ekAIg0GSbbHTH7y1GPgWj0brLTW" },
+    { titulo: "The Spirit", categoria: "scarlett-johansson", subtipo: "2000", tipo: "Película", fichaTecnicaId: "the-spirit-2008", poster: "https://image.tmdb.org/t/p/w500/rZovzd9Oz3fQChXdKo3aT7EUVkj" },
+    { titulo: "He's Just Not That Into You", categoria: "scarlett-johansson", subtipo: "2000", tipo: "Película", fichaTecnicaId: "hes-just-not-that-into-you-2009", poster: "https://image.tmdb.org/t/p/w500/jip2ap24Y6JxEgzVRyNqyYssnyR" },
+    { titulo: "Iron Man 2", categoria: "scarlett-johansson", subtipo: "2010", tipo: "Película", fichaTecnicaId: "iron-man-2-2010", poster: "https://image.tmdb.org/t/p/w500/6WBeq4fCfn7AN0o21W9qNcRF2l9" },
+    { titulo: "We Bought a Zoo", categoria: "scarlett-johansson", subtipo: "2010", tipo: "Película", fichaTecnicaId: "we-bought-a-zoo-2011", poster: "https://image.tmdb.org/t/p/w500/dcOvIqdsojUdAtWt1nPT9xS76Su" },
+    { titulo: "Hitchcock", categoria: "scarlett-johansson", subtipo: "2010", tipo: "Película", fichaTecnicaId: "hitchcock-2012", poster: "https://image.tmdb.org/t/p/w500/zlG4QzB00VM6QHUmRkKaboCOgat" },
+    { titulo: "The Avengers", categoria: "scarlett-johansson", subtipo: "2010", tipo: "Película", fichaTecnicaId: "the-avengers-2012", poster: "https://image.tmdb.org/t/p/w500/RYMX2wcKCBAr24UyPD7xwmjaTn" },
+    { titulo: "Don Jon", categoria: "scarlett-johansson", subtipo: "2010", tipo: "Película", fichaTecnicaId: "don-jon-2013", poster: "https://image.tmdb.org/t/p/w500/uh8bwvgGXeUKzdL4oSul9zxyTcd" },
+    { titulo: "Her", categoria: "scarlett-johansson", subtipo: "2010", tipo: "Película", fichaTecnicaId: "her-2013", poster: "https://image.tmdb.org/t/p/w500/eCOtqtfvn7mxGl6nfmq4b1exJRc" },
+    { titulo: "Lucy", categoria: "scarlett-johansson", subtipo: "2010", tipo: "Película", fichaTecnicaId: "lucy-2014", poster: "https://image.tmdb.org/t/p/w500/kRbpUTRNm6QbLQFPFWUcNC4czEm" },
+    { titulo: "Chef", categoria: "scarlett-johansson", subtipo: "2010", tipo: "Película", fichaTecnicaId: "chef-2014", poster: "https://image.tmdb.org/t/p/w500/hyp8EXDmO4dSC8V6Q5jU7gD1kcg" },
+    { titulo: "Captain America: The Winter Soldier", categoria: "scarlett-johansson", subtipo: "2010", tipo: "Película", fichaTecnicaId: "captain-america-the-winter-soldier-2014", poster: "https://image.tmdb.org/t/p/w500/tVFRpFw3xTedgPGqxW0AOI8Qhh0" },
+    { titulo: "Under the Skin", categoria: "scarlett-johansson", subtipo: "2010", tipo: "Película", fichaTecnicaId: "under-the-skin-2014", poster: "https://image.tmdb.org/t/p/w500/55wmcXJIDYITr7JDijJTdvwSaAv" },
+    { titulo: "Avengers: Age of Ultron", categoria: "scarlett-johansson", subtipo: "2010", tipo: "Película", fichaTecnicaId: "avengers-age-of-ultron-2015", poster: "https://image.tmdb.org/t/p/w500/4ssDuvEDkSArWEdyBl2X5EHvYKU" },
+    { titulo: "Captain America: Civil War", categoria: "scarlett-johansson", subtipo: "2010", tipo: "Película", fichaTecnicaId: "captain-america-civil-war-2016", poster: "https://image.tmdb.org/t/p/w500/rAGiXaUfPzY7CDEyNKUofk3Kw2e" },
+    { titulo: "The Jungle Book", categoria: "scarlett-johansson", subtipo: "2010", tipo: "Película", fichaTecnicaId: "the-jungle-book-2016", poster: "https://image.tmdb.org/t/p/w500/2Epx7F9X7DrFptn4seqn4mzBVks" },
+    { titulo: "Hail, Caesar!", categoria: "scarlett-johansson", subtipo: "2010", tipo: "Película", fichaTecnicaId: "hail-caesar-2016", poster: "https://image.tmdb.org/t/p/w500/qvecZ7WyemhGW8fuJ8190p472jQ" },
+    { titulo: "Sing", categoria: "scarlett-johansson", subtipo: "2010", tipo: "Película", fichaTecnicaId: "sing-2016", poster: "https://image.tmdb.org/t/p/w500/rwopfpHqPCYBSgBuZwkaXXqHp14" },
+    { titulo: "Ghost in the Shell", categoria: "scarlett-johansson", subtipo: "2010", tipo: "Película", fichaTecnicaId: "ghost-in-the-shell-2017", poster: "https://image.tmdb.org/t/p/w500/zCtL3UBgCoZzd7XTVGhvl6XY75E" },
+    { titulo: "Rough Night", categoria: "scarlett-johansson", subtipo: "2010", tipo: "Película", fichaTecnicaId: "rough-night-2017", poster: "https://image.tmdb.org/t/p/w500/i66xbL1C6FEWDm2KoX11DHmP4Rz" },
+    { titulo: "Avengers: Infinity War", categoria: "scarlett-johansson", subtipo: "2010", tipo: "Película", fichaTecnicaId: "avengers-infinity-war-2018", poster: "https://image.tmdb.org/t/p/w500/7WsyChQLEftFiDOVTGkv3hFpyyt" },
+    { titulo: "Isle of Dogs", categoria: "scarlett-johansson", subtipo: "2010", tipo: "Película", fichaTecnicaId: "isle-of-dogs-2018", poster: "https://image.tmdb.org/t/p/w500/4C7ZHv5LUPq7XzxC3nq8mBr77sP" },
+    { titulo: "Jojo Rabbit", categoria: "scarlett-johansson", subtipo: "2010", tipo: "Película", fichaTecnicaId: "jojo-rabbit-2019", poster: "https://image.tmdb.org/t/p/w500/1mqL7VG4Ix8wmxwypmCA1HTHBky" },
+    { titulo: "Marriage Story", categoria: "scarlett-johansson", subtipo: "2010", tipo: "Película", fichaTecnicaId: "marriage-story-2019", poster: "https://image.tmdb.org/t/p/w500/2JRyCKaRKyJAVpsIHeLvPw5nHmw" },
+    { titulo: "Avengers: Endgame", categoria: "scarlett-johansson", subtipo: "2010", tipo: "Película", fichaTecnicaId: "avengers-endgame-2019", poster: "https://image.tmdb.org/t/p/w500/jtDv3lCnST0fZRvdYFwR5CVwK2x" },
+    { titulo: "Black Widow", categoria: "scarlett-johansson", subtipo: "2020", tipo: "Película", fichaTecnicaId: "black-widow-2021", poster: "https://image.tmdb.org/t/p/w500/qAZ0pzat24kLdO3o8ejmbLxyOac" },
+    { titulo: "Sing 2", categoria: "scarlett-johansson", subtipo: "2020", tipo: "Película", fichaTecnicaId: "sing-2-2021", poster: "https://image.tmdb.org/t/p/w500/aWeKITRFbbwY8txG5uCj4rMCfSP" },
+    { titulo: "Asteroid City", categoria: "scarlett-johansson", subtipo: "2020", tipo: "Película", fichaTecnicaId: "asteroid-city-2023", poster: "https://image.tmdb.org/t/p/w500/hfo7pvL9Fys7rocfL4VOzw9qDEQ" },
+    { titulo: "Transformers One", categoria: "scarlett-johansson", subtipo: "2020", tipo: "Película", fichaTecnicaId: "transformers-one-2024", poster: "https://image.tmdb.org/t/p/w500/iRCgqpdVE4wyLQvGYU3ZP7pAtUc" },
+    { titulo: "Fly Me to the Moon", categoria: "scarlett-johansson", subtipo: "2020", tipo: "Película", fichaTecnicaId: "fly-me-to-the-moon-2024", poster: "https://image.tmdb.org/t/p/w500/gjk8YdXpItoC1in53FCrZMFIuBx" },
+    { titulo: "Jurassic World Rebirth", categoria: "scarlett-johansson", subtipo: "2020", tipo: "Película", fichaTecnicaId: "jurassic-world-rebirth-2025", poster: "https://image.tmdb.org/t/p/w500/1RICxzeoNCAO5NpcRMIgg1XT6fm" },
+    { titulo: "The Phoenician Scheme", categoria: "scarlett-johansson", subtipo: "2020", tipo: "Película", fichaTecnicaId: "the-phoenician-scheme-2025", poster: "https://image.tmdb.org/t/p/w500/iXxIUVqpQAlyy98UjUlzjkMYuj6" },
+    { titulo: "My Mother's Wedding", categoria: "scarlett-johansson", subtipo: "2020", tipo: "Película", fichaTecnicaId: "my-mothers-wedding-2025", poster: "https://image.tmdb.org/t/p/w500/feHTwv3BplNlLW3o9LtW2kqZLJg" },
     { titulo: "Pennyworth", categoria: "emma-corrin", subtipo: "2010", tipo: "Serie", fichaTecnicaId: "pennyworth", poster: "https://image.tmdb.org/t/p/w500/sF14a0UUhdLmDMv5vQ3QudoM31w.jpg" },
     { titulo: "Misbehaviour", categoria: "emma-corrin", subtipo: "2020", tipo: "Película", fichaTecnicaId: "misbehaviour-2020", poster: "https://image.tmdb.org/t/p/w500/1whMBmSZgT6lQTuUooB9fAgOvR9.jpg" },
     { titulo: "The Crown", categoria: "emma-corrin", subtipo: "2020", tipo: "Serie", fichaTecnicaId: "the-crown-serie", poster: "https://image.tmdb.org/t/p/w500/7IbBxgYjpOp0i6BT1GRhrQ5EHBt.jpg" },
@@ -7877,6 +7935,16 @@ const colecciones = [
         peliculas: []
     },
     {
+        id: "scarlett-johansson",
+        titulo: "Scarlett Johansson",
+        categoria: "actores",
+        poster: "https://image.tmdb.org/t/p/w500/3jCLmYDIIiSMPujbwygNpqdpM8N",
+        esContenedor: true,
+        etiqueta: "Actor",
+        progresoCategoria: "scarlett-johansson",
+        peliculas: []
+    },
+    {
         id: "emma-corrin",
         titulo: "Emma Corrin",
         categoria: "actores",
@@ -11952,6 +12020,7 @@ function abrirColeccion(colId) {
         'cate-blanchett': '.btn-filtro-cateblanchett[data-tipo="2020"]',
         'natalie-portman': '.btn-filtro-natalieportman[data-tipo="2020"]',
         'joaquin-phoenix': '.btn-filtro-joaquinphoenix[data-tipo="2020"]',
+        'scarlett-johansson': '.btn-filtro-scarlettjohansson[data-tipo="2020"]',
         'emma-corrin': '.btn-filtro-corrin[data-tipo="2020"]',
         'harrison-ford': '.btn-filtro-harrisonford[data-tipo="2020"]',
         'ewan-mcgregor': '.btn-filtro-mcgregor[data-tipo="2020"]',
@@ -12305,6 +12374,7 @@ function renderizarContenido() {
         "cate-blanchett": "seccion-cate-blanchett",
         "natalie-portman": "seccion-natalie-portman",
         "joaquin-phoenix": "seccion-joaquin-phoenix",
+        "scarlett-johansson": "seccion-scarlett-johansson",
         "emma-corrin": "seccion-emma-corrin",
         "harrison-ford": "seccion-harrison-ford",
         "ewan-mcgregor": "seccion-ewan-mcgregor",
@@ -14214,6 +14284,7 @@ var ORDEN_LANZAMIENTO_CARTILLAS = {
     "seccion-cate-blanchett": {"Father Mother Sister Brother": "2025-12-24", "Black Bag": "2025-01-01", "Borderlands": "2024-01-01", "Rumours": "2024-01-01", "The New Boy": "2023-01-01", "TÁR": "2022-01-01", "Guillermo del Toro's Pinocchio": "2022-01-01", "The School for Good and Evil": "2022-10-19", "Don't Look Up": "2021-01-01", "Nightmare Alley": "2021-01-01", "Where'd You Go, Bernadette": "2019-08-16", "How to Train Your Dragon: The Hidden World": "2019-01-01", "Mowgli: Legend of the Jungle": "2018-11-29", "The House with a Clock in Its Walls": "2018-09-21", "Ocean's Eight": "2018-06-08", "Thor: Ragnarok": "2017-01-01", "Manifesto": "2017-01-01", "Song to Song": "2017-03-17", "Carol": "2015-11-20", "Truth": "2015-01-01", "Knight of Cups": "2016-03-04", "Cinderella": "2015-03-13", "The Hobbit: The Battle of the Five Armies": "2014-01-01", "How to Train Your Dragon 2": "2014-01-01", "The Monuments Men": "2014-01-01", "The Hobbit: The Desolation of Smaug": "2013-01-01", "Blue Jasmine": "2013-01-01", "The Hobbit: An Unexpected Journey": "2012-01-01", "Hanna": "2011-04-08", "Robin Hood": "2010-05-14", "The Curious Case of Benjamin Button": "2008-12-25", "Indiana Jones and the Kingdom of the Crystal Skull": "2008-05-22", "I'm Not There": "2007-12-07", "Elizabeth: The Golden Age": "2007-01-01", "Notes on a Scandal": "2006-01-01", "The Good German": "2006-12-15", "Babel": "2006-10-27", "Little Fish": "2005-01-01", "The Aviator": "2004-01-01", "The Life Aquatic with Steve Zissou": "2004-12-10", "Coffee and Cigarettes": "2004-05-14", "The Lord of the Rings: The Return of the King": "2003-01-01", "The Missing": "2003-11-26", "Veronica Guerin": "2003-01-01", "The Lord of the Rings: The Two Towers": "2002-12-18", "Heaven": "2002-01-01", "Charlotte Gray": "2001-01-01", "The Shipping News": "2001-12-18", "The Lord of the Rings: The Fellowship of the Ring": "2001-01-01", "Bandits": "2001-01-01", "The Gift": "2000-12-22", "The Man Who Cried": "2000-01-01", "The Talented Mr. Ripley": "1999-12-25", "Pushing Tin": "1999-04-23", "An Ideal Husband": "1999-04-15", "Elizabeth": "1998-01-01", "Oscar and Lucinda": "1997-01-01", "Thank God He Met Lizzie": "1997-01-01", "Paradise Road": "1997-01-01", "Police Rescue: The Movie": "1994-01-01", "Disclaimer": "2024-01-01", "Mrs. America": "2020-01-01", "Stateless": "2020-01-01", "Heartland": "1994-01-01"},
     "seccion-natalie-portman": {"The Gallerist": "2026-12-04", "The Twits": "2025-01-01", "Fountain of Youth": "2025-01-01", "Lady in the Lake": "2024-01-01", "May December": "2023-01-01", "Thor: Love and Thunder": "2022-01-01", "Lucy in the Sky": "2019-10-04", "Avengers: Endgame": "2019-01-01", "The Death & Life of John F. Donovan": "2019-01-01", "Vox Lux": "2018-12-07", "Annihilation": "2018-02-23", "Jackie": "2016-01-01", "Planetarium": "2016-01-01", "Jane Got a Gun": "2016-01-29", "A Tale of Love and Darkness": "2015-01-01", "Thor: The Dark World": "2013-01-01", "Thor": "2011-01-01", "Your Highness": "2011-04-08", "No Strings Attached": "2011-01-21", "Black Swan": "2010-01-01", "The Other Woman": "2011-02-04", "Hesher": "2010-01-22", "Brothers": "2009-01-01", "The Other Boleyn Girl": "2008-01-01", "My Blueberry Nights": "2007-01-01", "Mr. Magorium's Wonder Emporium": "2007-11-16", "The Darjeeling Limited": "2007-01-01", "Goya's Ghosts": "2007-06-09", "V for Vendetta": "2006-01-01", "Free Zone": "2005-01-01", "Star Wars: Episode III - Revenge of the Sith": "2005-01-01", "Closer": "2004-12-03", "Garden State": "2004-01-01", "Cold Mountain": "2003-01-01", "Star Wars: Episode II - Attack of the Clones": "2002-05-16", "Where the Heart Is": "2000-04-27", "Anywhere but Here": "1999-11-12", "Star Wars: Episode I - The Phantom Menace": "1999-05-19", "Mars Attacks!": "1996-12-13", "Everyone Says I Love You": "1996-12-06", "Beautiful Girls": "1996-02-09", "Heat": "1995-01-01", "Léon: The Professional": "1994-01-01", "Song to Song": "2017-03-17", "Knight of Cups": "2016-03-04"},
     "seccion-joaquin-phoenix": {"Eddington": "2025-01-01", "Joker: Folie à Deux": "2024-01-01", "Napoleon": "2023-01-01", "Beau Is Afraid": "2023-01-01", "C'mon C'mon": "2021-11-19", "Joker": "2019-01-01", "The Sisters Brothers": "2018-01-01", "Don't Worry, He Won't Get Far on Foot": "2018-07-13", "Mary Magdalene": "2018-01-01", "You Were Never Really Here": "2017-01-01", "Irrational Man": "2015-07-17", "Inherent Vice": "2014-01-01", "Her": "2013-01-01", "The Immigrant": "2014-05-16", "The Master": "2012-01-01", "Two Lovers": "2009-02-13", "We Own the Night": "2007-01-01", "Reservation Road": "2007-01-01", "Walk the Line": "2005-11-18", "Hotel Rwanda": "2004-01-01", "Ladder 49": "2004-01-01", "The Village": "2004-01-01", "Brother Bear": "2003-10-23", "It's All About Love": "2003-01-01", "Buffalo Soldiers": "2002-01-01", "Signs": "2002-01-01", "Gladiator": "2000-01-01", "The Yards": "2000-10-20", "8MM": "1999-01-01", "Clay Pigeons": "1998-09-25", "Return to Paradise": "1998-08-10", "U Turn": "1997-10-03", "Inventing the Abbotts": "1997-04-04", "To Die For": "1995-09-29", "Parenthood": "1989-07-31", "Russkies": "1987-11-06", "SpaceCamp": "1986-06-06", "Quills": "2000-11-22"},
+    "seccion-scarlett-johansson": {"My Mother's Wedding": "2025-08-08", "Jurassic World Rebirth": "2025-01-01", "The Phoenician Scheme": "2025-01-01", "Transformers One": "2024-01-01", "Fly Me to the Moon": "2024-01-01", "Asteroid City": "2023-01-01", "Sing 2": "2021-12-22", "Black Widow": "2021-01-01", "Jojo Rabbit": "2019-01-01", "Marriage Story": "2019-01-01", "Avengers: Infinity War": "2018-01-01", "Isle of Dogs": "2018-01-01", "Rough Night": "2017-06-16", "Ghost in the Shell": "2017-01-01", "Sing": "2016-12-21", "Captain America: Civil War": "2016-01-01", "The Jungle Book": "2016-01-01", "Hail, Caesar!": "2016-01-01", "Avengers: Age of Ultron": "2015-01-01", "Lucy": "2014-01-01", "Chef": "2014-01-01", "Captain America: The Winter Soldier": "2014-01-01", "Under the Skin": "2014-01-01", "Don Jon": "2013-01-01", "Hitchcock": "2012-01-01", "The Avengers": "2012-01-01", "We Bought a Zoo": "2011-01-01", "Iron Man 2": "2010-01-01", "Avengers: Endgame": "2019-01-01", "The Other Boleyn Girl": "2008-01-01", "Her": "2013-01-01", "He's Just Not That Into You": "2009-02-06", "The Spirit": "2008-12-25", "Vicky Cristina Barcelona": "2008-08-15", "The Nanny Diaries": "2007-08-24", "The Prestige": "2006-01-01", "The Black Dahlia": "2006-09-15", "Scoop": "2006-07-27", "Match Point": "2005-11-02", "The Island": "2005-01-01", "In Good Company": "2004-12-29", "The SpongeBob SquarePants Movie": "2004-01-01", "A Good Woman": "2004-01-01", "A Love Song for Bobby Long": "2004-09-02", "The Perfect Score": "2004-01-01", "Girl with a Pearl Earring": "2003-01-01", "Lost in Translation": "2003-01-01", "Eight Legged Freaks": "2002-01-01", "The Man Who Wasn't There": "2001-11-02", "Ghost World": "2001-07-20", "An American Rhapsody": "2001-06-22", "My Brother the Pig": "1999-09-10", "The Horse Whisperer": "1998-01-01", "Home Alone 3": "1997-12-12", "Manny & Lo": "1996-07-26", "If Lucy Fell": "1996-01-01", "Just Cause": "1995-01-01", "North": "1994-07-22"},
     'seccion-isabela-merced': {
         'Spirit Untamed': '2021-06-04', 'Sweet Girl': '2021-08-20', 'Maya and the Three': '2021-10-22',
         'Spirit & Friends': '2022-02-12', 'Father of the Bride': '2022-06-16', 'Rosaline': '2022-10-14',
@@ -15399,6 +15470,13 @@ if(btnVolverNataliePortman) {
 const btnVolverJoaquinPhoenix = document.getElementById('btn-volver-joaquin-phoenix');
 if(btnVolverJoaquinPhoenix) {
     btnVolverJoaquinPhoenix.addEventListener('click', () => {
+        cambiarSeccion(document.getElementById('seccion-actores'));
+    });
+}
+
+const btnVolverScarlettJohansson = document.getElementById('btn-volver-scarlett-johansson');
+if(btnVolverScarlettJohansson) {
+    btnVolverScarlettJohansson.addEventListener('click', () => {
         cambiarSeccion(document.getElementById('seccion-actores'));
     });
 }
@@ -20220,6 +20298,18 @@ if (btnVolverFichaHawkeyeSerie) {
     }
 });
 
+["my-mothers-wedding-2025", "jurassic-world-rebirth-2025", "fly-me-to-the-moon-2024", "sing-2-2021", "jojo-rabbit-2019", "marriage-story-2019", "avengers-infinity-war-2018", "rough-night-2017", "ghost-in-the-shell-2017", "captain-america-civil-war-2016", "the-jungle-book-2016", "avengers-age-of-ultron-2015", "lucy-2014", "chef-2014", "captain-america-the-winter-soldier-2014", "under-the-skin-2014", "hitchcock-2012", "the-avengers-2012", "iron-man-2-2010", "the-spirit-2008", "vicky-cristina-barcelona-2008", "the-black-dahlia-2006", "match-point-2005", "in-good-company-2004", "the-spongebob-squarepants-movie-2004", "a-good-woman-2004", "a-love-song-for-bobby-long-2004", "girl-with-a-pearl-earring-2003", "lost-in-translation-2003", "eight-legged-freaks-2002", "the-man-who-wasnt-there-2001", "ghost-world-2001", "an-american-rhapsody-2001", "my-brother-the-pig-1999", "the-horse-whisperer-1998", "home-alone-3-1997", "manny-lo-1996", "if-lucy-fell-1996", "just-cause-1995", "north-1994"].forEach(id => {
+    const btn = document.getElementById('btn-volver-ficha-' + id);
+    if (btn) {
+        btn.addEventListener('click', () => {
+            const seccionFicha = document.getElementById('seccion-ficha-' + id);
+            const idOrigen = seccionFicha ? seccionFicha.dataset.origen : '';
+            const seccionOrigen = idOrigen ? document.getElementById(idOrigen) : null;
+            cambiarSeccion(seccionOrigen || document.getElementById('seccion-scarlett-johansson'));
+        });
+    }
+});
+
 ["parks-and-recreation-serie", "moneyball-2011", "passengers-2016"].forEach(id => {
     const btn = document.getElementById('btn-volver-ficha-' + id);
     if (btn) {
@@ -20618,6 +20708,46 @@ const btnVolverFichaLegoJurassicWorld = document.getElementById('btn-volver-fich
 // nueva, mientras el juego ya esté agregado a alguna colección.
 // ==========================================
 const FICHAS_TECNICAS_TITULOS = {
+    "my-mothers-wedding-2025": "My Mother's Wedding",
+    "jurassic-world-rebirth-2025": "Jurassic World Rebirth",
+    "fly-me-to-the-moon-2024": "Fly Me to the Moon",
+    "sing-2-2021": "Sing 2",
+    "jojo-rabbit-2019": "Jojo Rabbit",
+    "marriage-story-2019": "Marriage Story",
+    "avengers-infinity-war-2018": "Avengers: Infinity War",
+    "rough-night-2017": "Rough Night",
+    "ghost-in-the-shell-2017": "Ghost in the Shell",
+    "captain-america-civil-war-2016": "Captain America: Civil War",
+    "the-jungle-book-2016": "The Jungle Book",
+    "avengers-age-of-ultron-2015": "Avengers: Age of Ultron",
+    "lucy-2014": "Lucy",
+    "chef-2014": "Chef",
+    "captain-america-the-winter-soldier-2014": "Captain America: The Winter Soldier",
+    "under-the-skin-2014": "Under the Skin",
+    "hitchcock-2012": "Hitchcock",
+    "the-avengers-2012": "The Avengers",
+    "iron-man-2-2010": "Iron Man 2",
+    "the-spirit-2008": "The Spirit",
+    "vicky-cristina-barcelona-2008": "Vicky Cristina Barcelona",
+    "the-black-dahlia-2006": "The Black Dahlia",
+    "match-point-2005": "Match Point",
+    "in-good-company-2004": "In Good Company",
+    "the-spongebob-squarepants-movie-2004": "The SpongeBob SquarePants Movie",
+    "a-good-woman-2004": "A Good Woman",
+    "a-love-song-for-bobby-long-2004": "A Love Song for Bobby Long",
+    "girl-with-a-pearl-earring-2003": "Girl with a Pearl Earring",
+    "lost-in-translation-2003": "Lost in Translation",
+    "eight-legged-freaks-2002": "Eight Legged Freaks",
+    "the-man-who-wasnt-there-2001": "The Man Who Wasn't There",
+    "ghost-world-2001": "Ghost World",
+    "an-american-rhapsody-2001": "An American Rhapsody",
+    "my-brother-the-pig-1999": "My Brother the Pig",
+    "the-horse-whisperer-1998": "The Horse Whisperer",
+    "home-alone-3-1997": "Home Alone 3",
+    "manny-lo-1996": "Manny & Lo",
+    "if-lucy-fell-1996": "If Lucy Fell",
+    "just-cause-1995": "Just Cause",
+    "north-1994": "North",
     "joker-folie-deux-2024": "Joker: Folie à Deux",
     "napoleon-2023": "Napoleon",
     "beau-is-afraid-2023": "Beau Is Afraid",
@@ -22960,6 +23090,446 @@ function inyectarReparto(seccionFichaId, elenco, director) {
 }
 
 const REPARTO_PELICULAS = {
+    "my-mothers-wedding-2025": {
+        director: "Kristin Scott Thomas",
+        elenco: [
+            { actor: "Scarlett Johansson", personaje: "Katherine" },
+            { actor: "Sienna Miller", personaje: "Victoria" },
+            { actor: "Emily Beecham", personaje: "Georgina" },
+            { actor: "Kristin Scott Thomas", personaje: "Diana" },
+            { actor: "Freida Pinto", personaje: "Jack" },
+            { actor: "James Fleet", personaje: "Geoff" }
+        ]
+    },
+    "jurassic-world-rebirth-2025": {
+        director: "Gareth Edwards",
+        elenco: [
+            { actor: "Scarlett Johansson", personaje: "Zora Bennett" },
+            { actor: "Mahershala Ali", personaje: "Duncan Kincaid" },
+            { actor: "Jonathan Bailey", personaje: "Dr. Henry Loomis" },
+            { actor: "Rupert Friend", personaje: "Martin Krebs" },
+            { actor: "Manuel Garcia-Rulfo", personaje: "Reuben Delgado" },
+            { actor: "Luna Blaise", personaje: "Teresa Delgado" }
+        ]
+    },
+    "fly-me-to-the-moon-2024": {
+        director: "Greg Berlanti",
+        elenco: [
+            { actor: "Scarlett Johansson", personaje: "Kelly Jones" },
+            { actor: "Channing Tatum", personaje: "Cole Davis" },
+            { actor: "Woody Harrelson", personaje: "Moe Berkus" },
+            { actor: "Ray Romano", personaje: "Henry Smalls" },
+            { actor: "Jim Rash", personaje: "Lance Vespertine" },
+            { actor: "Anna Garcia", personaje: "Ruby Martin" }
+        ]
+    },
+    "sing-2-2021": {
+        director: "Garth Jennings",
+        elenco: [
+            { actor: "Matthew McConaughey", personaje: "Buster Moon (voz)" },
+            { actor: "Reese Witherspoon", personaje: "Rosita (voz)" },
+            { actor: "Scarlett Johansson", personaje: "Ash (voz)" },
+            { actor: "Taron Egerton", personaje: "Johnny (voz)" },
+            { actor: "Bobby Cannavale", personaje: "Sr. Crystal (voz)" },
+            { actor: "Tori Kelly", personaje: "Meena (voz)" }
+        ]
+    },
+    "jojo-rabbit-2019": {
+        director: "Taika Waititi",
+        elenco: [
+            { actor: "Roman Griffin Davis", personaje: "Jojo" },
+            { actor: "Thomasin McKenzie", personaje: "Elsa" },
+            { actor: "Scarlett Johansson", personaje: "Rosie" },
+            { actor: "Taika Waititi", personaje: "Adolf" },
+            { actor: "Sam Rockwell", personaje: "Capitán Klenzendorf" },
+            { actor: "Rebel Wilson", personaje: "Fräulein Rahm" }
+        ]
+    },
+    "marriage-story-2019": {
+        director: "Noah Baumbach",
+        elenco: [
+            { actor: "Adam Driver", personaje: "Charlie Barber" },
+            { actor: "Scarlett Johansson", personaje: "Nicole Barber" },
+            { actor: "Laura Dern", personaje: "Nora Fanshaw" },
+            { actor: "Alan Alda", personaje: "Bert Spitz" },
+            { actor: "Ray Liotta", personaje: "Jay Marotta" },
+            { actor: "Julie Hagerty", personaje: "Sandra" }
+        ]
+    },
+    "avengers-infinity-war-2018": {
+        director: "Anthony Russo, Joe Russo",
+        elenco: [
+            { actor: "Robert Downey Jr.", personaje: "Tony Stark / Iron Man" },
+            { actor: "Chris Evans", personaje: "Steve Rogers / Capitán América" },
+            { actor: "Chris Hemsworth", personaje: "Thor" },
+            { actor: "Josh Brolin", personaje: "Thanos" },
+            { actor: "Mark Ruffalo", personaje: "Bruce Banner / Hulk" },
+            { actor: "Scarlett Johansson", personaje: "Natasha Romanoff / Viuda Negra" }
+        ]
+    },
+    "rough-night-2017": {
+        director: "Lucia Aniello",
+        elenco: [
+            { actor: "Scarlett Johansson", personaje: "Jess" },
+            { actor: "Jillian Bell", personaje: "Alice" },
+            { actor: "Zoë Kravitz", personaje: "Blair" },
+            { actor: "Ilana Glazer", personaje: "Frankie" },
+            { actor: "Kate McKinnon", personaje: "Pippa" },
+            { actor: "Paul W. Downs", personaje: "Peter" }
+        ]
+    },
+    "ghost-in-the-shell-2017": {
+        director: "Rupert Sanders",
+        elenco: [
+            { actor: "Scarlett Johansson", personaje: "Mayor Mira Killian / Motoko Kusanagi" },
+            { actor: "Takeshi Kitano", personaje: "Aramaki" },
+            { actor: "Pilou Asbæk", personaje: "Batou" },
+            { actor: "Michael Pitt", personaje: "Kuze" },
+            { actor: "Chin Han", personaje: "Togusa" },
+            { actor: "Juliette Binoche", personaje: "Dra. Ouelet" }
+        ]
+    },
+    "captain-america-civil-war-2016": {
+        director: "Joe Russo, Anthony Russo",
+        elenco: [
+            { actor: "Chris Evans", personaje: "Steve Rogers / Capitán América" },
+            { actor: "Robert Downey Jr.", personaje: "Tony Stark / Iron Man" },
+            { actor: "Scarlett Johansson", personaje: "Natasha Romanoff / Viuda Negra" },
+            { actor: "Sebastian Stan", personaje: "Bucky Barnes / Soldado del Invierno" },
+            { actor: "Anthony Mackie", personaje: "Sam Wilson / Falcon" },
+            { actor: "Don Cheadle", personaje: "Teniente James Rhodes / War Machine" }
+        ]
+    },
+    "the-jungle-book-2016": {
+        director: "Jon Favreau",
+        elenco: [
+            { actor: "Neel Sethi", personaje: "Mowgli" },
+            { actor: "Bill Murray", personaje: "Baloo (voz)" },
+            { actor: "Ben Kingsley", personaje: "Bagheera (voz)" },
+            { actor: "Idris Elba", personaje: "Shere Khan (voz)" },
+            { actor: "Scarlett Johansson", personaje: "Kaa (voz)" },
+            { actor: "Christopher Walken", personaje: "Rey Louie (voz)" }
+        ]
+    },
+    "avengers-age-of-ultron-2015": {
+        director: "Joss Whedon",
+        elenco: [
+            { actor: "Robert Downey Jr.", personaje: "Tony Stark / Iron Man" },
+            { actor: "Chris Hemsworth", personaje: "Thor" },
+            { actor: "Mark Ruffalo", personaje: "Bruce Banner / Hulk" },
+            { actor: "Chris Evans", personaje: "Steve Rogers / Capitán América" },
+            { actor: "Scarlett Johansson", personaje: "Natasha Romanoff / Viuda Negra" },
+            { actor: "Jeremy Renner", personaje: "Clint Barton / Ojo de Halcón" }
+        ]
+    },
+    "lucy-2014": {
+        director: "Luc Besson",
+        elenco: [
+            { actor: "Scarlett Johansson", personaje: "Lucy" },
+            { actor: "Morgan Freeman", personaje: "Profesor Norman" },
+            { actor: "Choi Min-sik", personaje: "Sr. Jang" },
+            { actor: "Amr Waked", personaje: "Pierre Del Rio" },
+            { actor: "Julian Rhind-Tutt", personaje: "El Limey" },
+            { actor: "Pilou Asbæk", personaje: "Richard" }
+        ]
+    },
+    "chef-2014": {
+        director: "Jon Favreau",
+        elenco: [
+            { actor: "Jon Favreau", personaje: "Carl Casper" },
+            { actor: "John Leguizamo", personaje: "Martin" },
+            { actor: "Bobby Cannavale", personaje: "Tony" },
+            { actor: "Emjay Anthony", personaje: "Percy" },
+            { actor: "Scarlett Johansson", personaje: "Molly" },
+            { actor: "Dustin Hoffman", personaje: "Riva" }
+        ]
+    },
+    "captain-america-the-winter-soldier-2014": {
+        director: "Joe Russo, Anthony Russo",
+        elenco: [
+            { actor: "Chris Evans", personaje: "Steve Rogers / Capitán América" },
+            { actor: "Samuel L. Jackson", personaje: "Nick Fury" },
+            { actor: "Scarlett Johansson", personaje: "Natasha Romanoff / Viuda Negra" },
+            { actor: "Robert Redford", personaje: "Alexander Pierce" },
+            { actor: "Sebastian Stan", personaje: "Bucky Barnes / Soldado del Invierno" },
+            { actor: "Anthony Mackie", personaje: "Sam Wilson / Falcon" }
+        ]
+    },
+    "under-the-skin-2014": {
+        director: "Jonathan Glazer",
+        elenco: [
+            { actor: "Scarlett Johansson", personaje: "Laura" },
+            { actor: "Jeremy McWilliams", personaje: "El Motociclista" },
+            { actor: "Lynsey Taylor Mackay", personaje: "Mujer solitaria" },
+            { actor: "Dougie McConnell", personaje: "Hombre" },
+            { actor: "Kevin McAlinden", personaje: "Hombre" },
+            { actor: "D. Meade", personaje: "Hombre" }
+        ]
+    },
+    "hitchcock-2012": {
+        director: "Sacha Gervasi",
+        elenco: [
+            { actor: "Anthony Hopkins", personaje: "Alfred Hitchcock" },
+            { actor: "Helen Mirren", personaje: "Alma Reville" },
+            { actor: "Scarlett Johansson", personaje: "Janet Leigh" },
+            { actor: "Danny Huston", personaje: "Whitfield Cook" },
+            { actor: "Toni Collette", personaje: "Peggy Robertson" },
+            { actor: "Michael Stuhlbarg", personaje: "Lew Wasserman" }
+        ]
+    },
+    "the-avengers-2012": {
+        director: "Joss Whedon",
+        elenco: [
+            { actor: "Robert Downey Jr.", personaje: "Tony Stark / Iron Man" },
+            { actor: "Chris Evans", personaje: "Steve Rogers / Capitán América" },
+            { actor: "Mark Ruffalo", personaje: "Bruce Banner / Hulk" },
+            { actor: "Chris Hemsworth", personaje: "Thor" },
+            { actor: "Scarlett Johansson", personaje: "Natasha Romanoff / Viuda Negra" },
+            { actor: "Jeremy Renner", personaje: "Clint Barton / Ojo de Halcón" }
+        ]
+    },
+    "iron-man-2-2010": {
+        director: "Jon Favreau",
+        elenco: [
+            { actor: "Robert Downey Jr.", personaje: "Tony Stark" },
+            { actor: "Gwyneth Paltrow", personaje: "Pepper Potts" },
+            { actor: "Don Cheadle", personaje: "Tte. Cnel. James 'Rhodey' Rhodes" },
+            { actor: "Scarlett Johansson", personaje: "Natalie Rushman / Natasha Romanoff" },
+            { actor: "Sam Rockwell", personaje: "Justin Hammer" },
+            { actor: "Mickey Rourke", personaje: "Ivan Vanko" }
+        ]
+    },
+    "the-spirit-2008": {
+        director: "Frank Miller",
+        elenco: [
+            { actor: "Gabriel Macht", personaje: "The Spirit / Denny Colt" },
+            { actor: "Eva Mendes", personaje: "Sand Saref" },
+            { actor: "Samuel L. Jackson", personaje: "El Pulpo" },
+            { actor: "Scarlett Johansson", personaje: "Silken Floss" },
+            { actor: "Sarah Paulson", personaje: "Ellen Dolan" },
+            { actor: "Dan Lauria", personaje: "Dolan" }
+        ]
+    },
+    "vicky-cristina-barcelona-2008": {
+        director: "Woody Allen",
+        elenco: [
+            { actor: "Scarlett Johansson", personaje: "Cristina" },
+            { actor: "Rebecca Hall", personaje: "Vicky" },
+            { actor: "Javier Bardem", personaje: "Juan Antonio Gonzalo" },
+            { actor: "Penélope Cruz", personaje: "María Elena" },
+            { actor: "Christopher Evan Welch", personaje: "Narrador (voz)" },
+            { actor: "Chris Messina", personaje: "Doug" }
+        ]
+    },
+    "the-black-dahlia-2006": {
+        director: "Brian De Palma",
+        elenco: [
+            { actor: "Josh Hartnett", personaje: "Bucky Bleichert" },
+            { actor: "Scarlett Johansson", personaje: "Kay Lake" },
+            { actor: "Aaron Eckhart", personaje: "Lee Blanchard" },
+            { actor: "Hilary Swank", personaje: "Madeleine Linscott" },
+            { actor: "Mia Kirshner", personaje: "Elizabeth Short" },
+            { actor: "Mike Starr", personaje: "Russ Millard" }
+        ]
+    },
+    "match-point-2005": {
+        director: "Woody Allen",
+        elenco: [
+            { actor: "Jonathan Rhys Meyers", personaje: "Chris Wilton" },
+            { actor: "Scarlett Johansson", personaje: "Nola Rice" },
+            { actor: "Emily Mortimer", personaje: "Chloe Hewett Wilton" },
+            { actor: "Matthew Goode", personaje: "Tom Hewett" },
+            { actor: "Brian Cox", personaje: "Alec Hewett" },
+            { actor: "Penelope Wilton", personaje: "Eleanor Hewett" }
+        ]
+    },
+    "in-good-company-2004": {
+        director: "Paul Weitz",
+        elenco: [
+            { actor: "Dennis Quaid", personaje: "Dan" },
+            { actor: "Topher Grace", personaje: "Carter" },
+            { actor: "Scarlett Johansson", personaje: "Alex" },
+            { actor: "Marg Helgenberger", personaje: "Ann" },
+            { actor: "David Paymer", personaje: "Morty" },
+            { actor: "Clark Gregg", personaje: "Steckle" }
+        ]
+    },
+    "the-spongebob-squarepants-movie-2004": {
+        director: "Stephen Hillenburg",
+        elenco: [
+            { actor: "Tom Kenny", personaje: "Bob Esponja / Gary / Narrador (voz)" },
+            { actor: "Clancy Brown", personaje: "Sr. Cangrejo (voz)" },
+            { actor: "Rodger Bumpass", personaje: "Calamardo (voz)" },
+            { actor: "Bill Fagerbakke", personaje: "Patricio Estrella (voz)" },
+            { actor: "Mr. Lawrence", personaje: "Plankton (voz)" },
+            { actor: "Scarlett Johansson", personaje: "Mindy (voz)" }
+        ]
+    },
+    "a-good-woman-2004": {
+        director: "Mike Barker",
+        elenco: [
+            { actor: "Helen Hunt", personaje: "Sra. Stella Erlynne" },
+            { actor: "Scarlett Johansson", personaje: "Meg Windermere" },
+            { actor: "Tom Wilkinson", personaje: "Tuppy" },
+            { actor: "Stephen Campbell Moore", personaje: "Lord Darlington" },
+            { actor: "Mark Umbers", personaje: "Robert Windermere" },
+            { actor: "Milena Vukotić", personaje: "Condesa Lucchino" }
+        ]
+    },
+    "a-love-song-for-bobby-long-2004": {
+        director: "Shainee Gabel",
+        elenco: [
+            { actor: "John Travolta", personaje: "Bobby Long" },
+            { actor: "Scarlett Johansson", personaje: "Pursy Will" },
+            { actor: "Gabriel Macht", personaje: "Lawson Pines" },
+            { actor: "Deborah Kara Unger", personaje: "Georgianna" },
+            { actor: "Dane Rhodes", personaje: "Cecil" },
+            { actor: "David Jensen", personaje: "Junior" }
+        ]
+    },
+    "girl-with-a-pearl-earring-2003": {
+        director: "Peter Webber",
+        elenco: [
+            { actor: "Scarlett Johansson", personaje: "Griet" },
+            { actor: "Colin Firth", personaje: "Johannes Vermeer" },
+            { actor: "Tom Wilkinson", personaje: "Pieter Van Ruijven" },
+            { actor: "Cillian Murphy", personaje: "Pieter" },
+            { actor: "Judy Parfitt", personaje: "Maria Thins" },
+            { actor: "Essie Davis", personaje: "Catharina Bolnes Vermeer" }
+        ]
+    },
+    "lost-in-translation-2003": {
+        director: "Sofia Coppola",
+        elenco: [
+            { actor: "Bill Murray", personaje: "Bob Harris" },
+            { actor: "Scarlett Johansson", personaje: "Charlotte" },
+            { actor: "Giovanni Ribisi", personaje: "John" },
+            { actor: "Anna Faris", personaje: "Kelly" },
+            { actor: "Akiko Takeshita", personaje: "Sra. Kawasaki" },
+            { actor: "Kazuyoshi Minamimagoe", personaje: "Agente de prensa" }
+        ]
+    },
+    "eight-legged-freaks-2002": {
+        director: "Ellory Elkayem",
+        elenco: [
+            { actor: "David Arquette", personaje: "Chris McCormick" },
+            { actor: "Kari Wührer", personaje: "Samantha Parker" },
+            { actor: "Doug E. Doug", personaje: "Harlan Griffith" },
+            { actor: "Scarlett Johansson", personaje: "Ashley Parker" },
+            { actor: "Rick Overton", personaje: "Pete Willis" },
+            { actor: "Matt Czuchry", personaje: "Bret" }
+        ]
+    },
+    "the-man-who-wasnt-there-2001": {
+        director: "Joel Coen, Ethan Coen",
+        elenco: [
+            { actor: "Billy Bob Thornton", personaje: "Ed Crane" },
+            { actor: "Frances McDormand", personaje: "Doris Crane" },
+            { actor: "Michael Badalucco", personaje: "Frank" },
+            { actor: "James Gandolfini", personaje: "Big Dave Brewster" },
+            { actor: "Scarlett Johansson", personaje: "Birdy Abundas" },
+            { actor: "Jon Polito", personaje: "Creighton Tolliver" }
+        ]
+    },
+    "ghost-world-2001": {
+        director: "Terry Zwigoff",
+        elenco: [
+            { actor: "Thora Birch", personaje: "Enid" },
+            { actor: "Scarlett Johansson", personaje: "Rebecca" },
+            { actor: "Steve Buscemi", personaje: "Seymour" },
+            { actor: "Brad Renfro", personaje: "Josh" },
+            { actor: "Illeana Douglas", personaje: "Roberta Allsworth" },
+            { actor: "Bob Balaban", personaje: "El padre de Enid" }
+        ]
+    },
+    "an-american-rhapsody-2001": {
+        director: "Éva Gárdos",
+        elenco: [
+            { actor: "Scarlett Johansson", personaje: "Suzanne Sandor" },
+            { actor: "Nastassja Kinski", personaje: "Margit" },
+            { actor: "Tony Goldwyn", personaje: "Peter" },
+            { actor: "Ágnes Bánfalvy", personaje: "Helen" },
+            { actor: "Zoltán Seress", personaje: "George" },
+            { actor: "András Szöke", personaje: "István" }
+        ]
+    },
+    "my-brother-the-pig-1999": {
+        director: "Erik Fleming",
+        elenco: [
+            { actor: "Scarlett Johansson", personaje: "Kathy Caldwell" },
+            { actor: "Eva Mendes", personaje: "Matilda" },
+            { actor: "Judge Reinhold", personaje: "Richard Caldwell" },
+            { actor: "Alex D. Linz", personaje: "Freud" },
+            { actor: "Romy Walthall", personaje: "Dee Dee Caldwell" },
+            { actor: "Renée Victor", personaje: "Abuela Berta" }
+        ]
+    },
+    "the-horse-whisperer-1998": {
+        director: "Robert Redford",
+        elenco: [
+            { actor: "Robert Redford", personaje: "Tom Booker" },
+            { actor: "Kristin Scott Thomas", personaje: "Annie MacLean" },
+            { actor: "Sam Neill", personaje: "Robert MacLean" },
+            { actor: "Scarlett Johansson", personaje: "Grace MacLean" },
+            { actor: "Dianne Wiest", personaje: "Diane Booker" },
+            { actor: "Chris Cooper", personaje: "Frank Booker" }
+        ]
+    },
+    "home-alone-3-1997": {
+        director: "Raja Gosnell",
+        elenco: [
+            { actor: "Alex D. Linz", personaje: "Alex Pruitt" },
+            { actor: "Olek Krupa", personaje: "Peter Beaupre" },
+            { actor: "Rya Kihlstedt", personaje: "Alice Ribbons" },
+            { actor: "Lenny Von Dohlen", personaje: "Burton Jernigan" },
+            { actor: "David Thornton", personaje: "Earl Unger" },
+            { actor: "Scarlett Johansson", personaje: "Molly Pruitt" }
+        ]
+    },
+    "manny-lo-1996": {
+        director: "Lisa Krueger",
+        elenco: [
+            { actor: "Scarlett Johansson", personaje: "Amanda" },
+            { actor: "Aleksa Palladino", personaje: "Laurel" },
+            { actor: "Mary Kay Place", personaje: "Elaine" },
+            { actor: "Paul Guilfoyle", personaje: "Dueño de la casa de campo" },
+            { actor: "Glenn Fitzgerald", personaje: "Joey" },
+            { actor: "Cameron Boyd", personaje: "Chuck" }
+        ]
+    },
+    "if-lucy-fell-1996": {
+        director: "Eric Schaeffer",
+        elenco: [
+            { actor: "Sarah Jessica Parker", personaje: "Lucy Ackerman" },
+            { actor: "Eric Schaeffer", personaje: "Joe MacGonaughgill" },
+            { actor: "Ben Stiller", personaje: "Bwick Elias" },
+            { actor: "Elle Macpherson", personaje: "Jane Lindquist" },
+            { actor: "James Rebhorn", personaje: "Simon Ackerman" },
+            { actor: "Scarlett Johansson", personaje: "Emily" }
+        ]
+    },
+    "just-cause-1995": {
+        director: "Arne Glimcher",
+        elenco: [
+            { actor: "Sean Connery", personaje: "Paul Armstrong" },
+            { actor: "Laurence Fishburne", personaje: "Sheriff Tanny Brown" },
+            { actor: "Blair Underwood", personaje: "Bobby Earl Ferguson" },
+            { actor: "Kate Capshaw", personaje: "Laurie Armstrong" },
+            { actor: "Ruby Dee", personaje: "Evangeline Ferguson" },
+            { actor: "Scarlett Johansson", personaje: "Kate Armstrong" }
+        ]
+    },
+    "north-1994": {
+        director: "Rob Reiner",
+        elenco: [
+            { actor: "Elijah Wood", personaje: "North" },
+            { actor: "Bruce Willis", personaje: "Consejeros benevolentes / Narrador" },
+            { actor: "Jason Alexander", personaje: "El papá de North" },
+            { actor: "Julia Louis-Dreyfus", personaje: "La mamá de North" },
+            { actor: "Jon Lovitz", personaje: "Arthur Belt" },
+            { actor: "Scarlett Johansson", personaje: "Laura Nelson" }
+        ]
+    },
     "joker-folie-deux-2024": {
         director: "Todd Phillips",
         elenco: [
@@ -48623,6 +49193,16 @@ botonesFiltroJoaquinPhoenix.forEach(boton => {
     });
 });
 inicializarFiltroTipoActor('seccion-joaquin-phoenix', 'btn-filtro-joaquinphoenix');
+
+const botonesFiltroScarlettJohansson = document.querySelectorAll('.btn-filtro-scarlettjohansson');
+botonesFiltroScarlettJohansson.forEach(boton => {
+    boton.addEventListener('click', function() {
+        botonesFiltroScarlettJohansson.forEach(b => b.classList.remove('activo'));
+        this.classList.add('activo');
+        aplicarFiltroTipoYDecadaActor('seccion-scarlett-johansson', 'btn-filtro-scarlettjohansson');
+    });
+});
+inicializarFiltroTipoActor('seccion-scarlett-johansson', 'btn-filtro-scarlettjohansson');
 
 const botonesFiltroZendaya = document.querySelectorAll('.btn-filtro-zendaya');
 botonesFiltroZendaya.forEach(boton => {
