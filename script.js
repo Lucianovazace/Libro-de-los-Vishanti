@@ -63212,6 +63212,8 @@ const RECOPILA_OVNI_EXTRA = {
 // Sirve para detectar el mismo material en colecciones distintas y confirmar el lugar
 // en la línea de tiempo. Solo se carga lo confirmado; lo deducido lleva "(sin confirmar)".
 const RECOPILA_MARVEL = {
+    "Spider-Man: ¡Batallas Espectaculares!": "Libro infantil "Mi primer cómic": seis aventuras cortas de Spider-Man contra seis villanos (sin numeración USA)",
+    "Deadpool: 30 Años de Locura": "Libro ilustrado, no es un cómic: origen, aliados, villanos y anécdotas de Deadpool (sin numeración USA)",
     // Ovni Press Marvel y Panini Comics Argentina: "Contiene" de las fichas de Whakoom (5/12/2026).
     "Colección Avengers #6: La bandera de nuestros padres": "Black Panther/Captain America: Flags of Our Fathers #1-4 (2010)",
     "Colección Imprescindibles Marvel #6: Daredevil: El hombre sin miedo": "Daredevil: The Man Without Fear #1-5 (1993-94)",
@@ -64830,6 +64832,20 @@ const RECOPILA_MARVEL = {
 // Lo que el parser no lee (#0.1, "Annual 1999", etc.) va dentro de "(más ...)". Marcas "(sin confirmar)"/"(deducido)"
 // cuentan para el orden pero no generan equivalencias. Se cargan los mismos tomos que el índice de RECOPILA_MARVEL.
 const RECOPILA_DC = {
+    "Flashpoint: Resistencia (ECC)": "Flashpoint: The Canterbury Cricket, Flashpoint: Lois Lane and the Resistance #1-3 y Action Comics #900 (historia corta) (2011)",
+    "JLA va al Infierno (ECC) #1": "JLA 80-Page Giant 2011 (parte 1) (2011)",
+    "JLA va al Infierno (ECC) #2": "JLA 80-Page Giant 2011 (parte 2) (2011)",
+    "Batman de Dos Mundos (Ovni)": "Batman Day 2026: Batman of Two Worlds #1 (2026) (deducido de la edición de Panini España, sin confirmar)",
+    "Ronin (ECC) #1": "Ronin #1-2 (1983-84) (reparto por tomo deducido, sin confirmar)",
+    "Ronin (ECC) #2": "Ronin #3-4 (1984) (reparto por tomo deducido, sin confirmar)",
+    "Ronin (ECC) #3": "Ronin #5-6 (1984) (reparto por tomo deducido, sin confirmar)",
+    "Superman Beyond (ECC)": "Superman Beyond #0 (2011) (deducido por autores, sin confirmar)",
+    "Diana: Princesa de las Amazonas (Ovni)": "Diana: Princess of the Amazons (novela gráfica, 2020)",
+    "DC Super Hero Girls: En Metrópolis High (Ovni)": "DC Super Hero Girls: At Metropolis High (novela gráfica, 2019)",
+    "Harley Quinn: Cristales Rotos (Ovni)": "Harley Quinn: Breaking Glass (novela gráfica, 2019)",
+    "El Cuadernillo Secreto de Swamp Kid (Ovni)": "The Secret Spiral of Swamp Kid (novela gráfica original, 2019)",
+    "Leyendas del Caballero Oscuro: Antología (Ovni)": "Legends of the Dark Knight Vol. 2 #1-8 (2021)",
+    "Liga de la Justicia vs. Godzilla vs. Kong (Ovni)": "Justice League vs. Godzilla vs. Kong #1-7 (2023-24)",
     // Renacimiento 1-55
     "Superman: Lois & Clark — La Llegada": "Superman: Lois and Clark #1-8 (2015-16)",
     "Los Últimos Días de Superman": "Superman Vol. 3 #51-52, Batman/Superman #31-32, Action Comics Vol. 2 #51-52 y Superman/Wonder Woman #28-29 (2016)",
