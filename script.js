@@ -3278,6 +3278,126 @@ const listaMedia = [
     { titulo: "Deadpool & Wolverine", categoria: "ryan-reynolds", subtipo: "2020", tipo: "Película", fichaTecnicaId: "deadpool-wolverine-2024", poster: "https://image.tmdb.org/t/p/w500/8cdWjvZQUExUUTzyp4t6EDMubfO" },
     { titulo: "IF", categoria: "ryan-reynolds", subtipo: "2020", tipo: "Película", fichaTecnicaId: "if-2024", poster: "https://image.tmdb.org/t/p/w500/xbKFv4KF3sVYuWKllLlwWDmuZP7" },
     { titulo: "Mayday", categoria: "ryan-reynolds", subtipo: "2020", tipo: "Película", fichaTecnicaId: "mayday-2026", poster: "https://image.tmdb.org/t/p/w500/hVXjX1jLZ1ljFSNGXpjJfbTUOa7" },
+    { titulo: "School Daze", categoria: "samuel-l-jackson", subtipo: "1980", tipo: "Película", fichaTecnicaId: "school-daze-1988", poster: "https://image.tmdb.org/t/p/w500/vnfjKHcmah7ReMxLNF18JMXFgSZ" },
+    { titulo: "Do the Right Thing", categoria: "samuel-l-jackson", subtipo: "1980", tipo: "Película", fichaTecnicaId: "do-the-right-thing-1989", poster: "https://image.tmdb.org/t/p/w500/63rmSDPahrH7C1gEFYzRuIBAN9W" },
+    { titulo: "GoodFellas", categoria: "samuel-l-jackson", subtipo: "1990", tipo: "Película", fichaTecnicaId: "goodfellas-1990", poster: "https://image.tmdb.org/t/p/w500/9OkCLM73MIU2CrKZbqiT8Ln1wY2" },
+    { titulo: "Def by Temptation", categoria: "samuel-l-jackson", subtipo: "1990", tipo: "Película", fichaTecnicaId: "def-by-temptation-1990", poster: "https://image.tmdb.org/t/p/w500/cC96OjOeYXmBF6RuePlxA709tkz" },
+    { titulo: "Mo' Better Blues", categoria: "samuel-l-jackson", subtipo: "1990", tipo: "Película", fichaTecnicaId: "mo-better-blues-1990", poster: "https://image.tmdb.org/t/p/w500/sEa6m5RjfrqfTzY1eHkC85shiUF" },
+    { titulo: "The Return of Superfly", categoria: "samuel-l-jackson", subtipo: "1990", tipo: "Película", fichaTecnicaId: "the-return-of-superfly-1990", poster: "https://image.tmdb.org/t/p/w500/5qh511iOJJ36TgDA7yUN3iRBtN0" },
+    { titulo: "Jungle Fever", categoria: "samuel-l-jackson", subtipo: "1990", tipo: "Película", fichaTecnicaId: "jungle-fever-1991", poster: "https://image.tmdb.org/t/p/w500/pw7cOdwCylBuiv6rvosBSkcgKEe" },
+    { titulo: "Strictly Business", categoria: "samuel-l-jackson", subtipo: "1990", tipo: "Película", fichaTecnicaId: "strictly-business-1991", poster: "https://image.tmdb.org/t/p/w500/aH8NjAzgxQckbt1oY4YBpCYLrDd" },
+    { titulo: "Patriot Games", categoria: "samuel-l-jackson", subtipo: "1990", tipo: "Película", fichaTecnicaId: "patriot-games-1992", poster: "https://image.tmdb.org/t/p/w500/9IT7gnszrRthduYxCLqaIkM55Un" },
+    { titulo: "Juice", categoria: "samuel-l-jackson", subtipo: "1990", tipo: "Película", fichaTecnicaId: "juice-1992", poster: "https://image.tmdb.org/t/p/w500/hfXFPMhNjLnCugBHMN0nrtKW7Ra" },
+    { titulo: "White Sands", categoria: "samuel-l-jackson", subtipo: "1990", tipo: "Película", fichaTecnicaId: "white-sands-1992", poster: "https://image.tmdb.org/t/p/w500/jeOkfby3MMawUbZqBj7el4UePno" },
+    { titulo: "True Romance", categoria: "samuel-l-jackson", subtipo: "1990", tipo: "Película", fichaTecnicaId: "true-romance-1993", poster: "https://image.tmdb.org/t/p/w500/39lXk6ud6KiJgGbbWI2PUKS7y2" },
+    { titulo: "Jurassic Park", categoria: "samuel-l-jackson", subtipo: "1990", tipo: "Película", fichaTecnicaId: "jurassic-park-1993", poster: "https://image.tmdb.org/t/p/w500/oU7Oq2kFAAlGqbU4VoAE36g4hoI" },
+    { titulo: "Menace II Society", categoria: "samuel-l-jackson", subtipo: "1990", tipo: "Película", fichaTecnicaId: "menace-ii-society-1993", poster: "https://image.tmdb.org/t/p/w500/guvPiEOeXwROpfCb2LkHkVEvOck" },
+    { titulo: "National Lampoon's Loaded Weapon 1", categoria: "samuel-l-jackson", subtipo: "1990", tipo: "Película", fichaTecnicaId: "national-lampoons-loaded-weapon-1-1993", poster: "https://image.tmdb.org/t/p/w500/7aSFOMD3RqrkIwkpFaU4FfGJq9N" },
+    { titulo: "Amos & Andrew", categoria: "samuel-l-jackson", subtipo: "1990", tipo: "Película", fichaTecnicaId: "amos-andrew-1993", poster: "https://image.tmdb.org/t/p/w500/zD2fem9pVsODpUQUgWgoEfdNZyD" },
+    { titulo: "Pulp Fiction", categoria: "samuel-l-jackson", subtipo: "1990", tipo: "Película", fichaTecnicaId: "pulp-fiction-1994", poster: "https://image.tmdb.org/t/p/w500/vQWk5YBFWF4bZaofAbv0tShwBvQ" },
+    { titulo: "Fresh", categoria: "samuel-l-jackson", subtipo: "1990", tipo: "Película", fichaTecnicaId: "fresh-1994", poster: "https://image.tmdb.org/t/p/w500/uXRIIUzjDZZdWR2cUzPJ9eAqaHv" },
+    { titulo: "Die Hard: With a Vengeance", categoria: "samuel-l-jackson", subtipo: "1990", tipo: "Película", fichaTecnicaId: "die-hard-with-a-vengeance-1995", poster: "https://image.tmdb.org/t/p/w500/buqmCdFQEWwEpL3agGgg2GVjN2d" },
+    { titulo: "Losing Isaiah", categoria: "samuel-l-jackson", subtipo: "1990", tipo: "Película", fichaTecnicaId: "losing-isaiah-1995", poster: "https://image.tmdb.org/t/p/w500/oHALKuPewtqIn2BcluZsGvcEG1P" },
+    { titulo: "Kiss of Death", categoria: "samuel-l-jackson", subtipo: "1990", tipo: "Película", fichaTecnicaId: "kiss-of-death-1995", poster: "https://image.tmdb.org/t/p/w500/2cCxEqeIy6Q8HgVjfT7obOnF5Zi" },
+    { titulo: "The Long Kiss Goodnight", categoria: "samuel-l-jackson", subtipo: "1990", tipo: "Película", fichaTecnicaId: "the-long-kiss-goodnight-1996", poster: "https://image.tmdb.org/t/p/w500/yREdXX5lMFUKhTvb0ofI7mzUHlR" },
+    { titulo: "A Time to Kill", categoria: "samuel-l-jackson", subtipo: "1990", tipo: "Película", fichaTecnicaId: "a-time-to-kill-1996", poster: "https://image.tmdb.org/t/p/w500/w8UCke112E9jrhjKcwG32kyhTx5" },
+    { titulo: "The Great White Hype", categoria: "samuel-l-jackson", subtipo: "1990", tipo: "Película", fichaTecnicaId: "the-great-white-hype-1996", poster: "https://image.tmdb.org/t/p/w500/yEPiu0mC4NqMHOoFLsC6CxQW34d" },
+    { titulo: "Jackie Brown", categoria: "samuel-l-jackson", subtipo: "1990", tipo: "Película", fichaTecnicaId: "jackie-brown-1997", poster: "https://image.tmdb.org/t/p/w500/rOUx7qg4KmEh1juEDwqzbDSL1Nr" },
+    { titulo: "Hard Eight", categoria: "samuel-l-jackson", subtipo: "1990", tipo: "Película", fichaTecnicaId: "hard-eight-1997", poster: "https://image.tmdb.org/t/p/w500/1l5UaoP25Ak8PWCKIULQz70yF03" },
+    { titulo: "One Eight Seven", categoria: "samuel-l-jackson", subtipo: "1990", tipo: "Película", fichaTecnicaId: "one-eight-seven-1997", poster: "https://image.tmdb.org/t/p/w500/rPmmyspi1MZBItSvfx40qwep8ow" },
+    { titulo: "Eve's Bayou", categoria: "samuel-l-jackson", subtipo: "1990", tipo: "Película", fichaTecnicaId: "eves-bayou-1997", poster: "https://image.tmdb.org/t/p/w500/33yTPcGSv7eo3FVlb7XKACHl1M8" },
+    { titulo: "The Red Violin", categoria: "samuel-l-jackson", subtipo: "1990", tipo: "Película", fichaTecnicaId: "the-red-violin-1998", poster: "https://image.tmdb.org/t/p/w500/uPjq8PaNDhFQTzOu4Ce91f6BFgZ" },
+    { titulo: "The Negotiator", categoria: "samuel-l-jackson", subtipo: "1990", tipo: "Película", fichaTecnicaId: "the-negotiator-1998", poster: "https://image.tmdb.org/t/p/w500/dUMHEymATOGbs2K3E4dmNSVBgFQ" },
+    { titulo: "Sphere", categoria: "samuel-l-jackson", subtipo: "1990", tipo: "Película", fichaTecnicaId: "sphere-1998", poster: "https://image.tmdb.org/t/p/w500/reR7C7EYe3DiHm5OYpA0ACUMDld" },
+    { titulo: "Deep Blue Sea", categoria: "samuel-l-jackson", subtipo: "1990", tipo: "Película", fichaTecnicaId: "deep-blue-sea-1999", poster: "https://image.tmdb.org/t/p/w500/fyn0zyCI4kIlbDoHH0Hzv09hDC5" },
+    { titulo: "Star Wars: Episode I - The Phantom Menace", categoria: "samuel-l-jackson", subtipo: "1990", tipo: "Película", fichaTecnicaId: "star-wars-episode-i-the-phantom-menace-1999", poster: "https://image.tmdb.org/t/p/w500/6wkfovpn7Eq8dYNKaG5PY3q2oq6" },
+    { titulo: "Unbreakable", categoria: "samuel-l-jackson", subtipo: "2000", tipo: "Película", fichaTecnicaId: "unbreakable-2000", poster: "https://image.tmdb.org/t/p/w500/mLuehrGLiK5zFCyRmDDOH6gbfPf" },
+    { titulo: "Rules of Engagement", categoria: "samuel-l-jackson", subtipo: "2000", tipo: "Película", fichaTecnicaId: "rules-of-engagement-2000", poster: "https://image.tmdb.org/t/p/w500/38iMM0sHOqNz315ApF9bEjT4rFA" },
+    { titulo: "Shaft", categoria: "samuel-l-jackson", subtipo: "2000", tipo: "Película", fichaTecnicaId: "shaft-2000", poster: "https://image.tmdb.org/t/p/w500/pn7AE658mAHDS5xOinIeIOF7zBE" },
+    { titulo: "The 51st State", categoria: "samuel-l-jackson", subtipo: "2000", tipo: "Película", fichaTecnicaId: "the-51st-state-2001", poster: "https://image.tmdb.org/t/p/w500/aYlrGirWrRCTU1PF6Svghn1EMAc" },
+    { titulo: "The Caveman's Valentine", categoria: "samuel-l-jackson", subtipo: "2000", tipo: "Película", fichaTecnicaId: "the-cavemans-valentine-2001", poster: "https://image.tmdb.org/t/p/w500/xWjoiGvFZPXuBi93reGblvDHIax" },
+    { titulo: "xXx", categoria: "samuel-l-jackson", subtipo: "2000", tipo: "Película", fichaTecnicaId: "xxx-2002", poster: "https://image.tmdb.org/t/p/w500/xeEw3eLeSFmJgXZzmF2Efww0q3s" },
+    { titulo: "No Good Deed", categoria: "samuel-l-jackson", subtipo: "2000", tipo: "Película", fichaTecnicaId: "no-good-deed-2002", poster: "https://image.tmdb.org/t/p/w500/lrQU72BcSfzJx71X1ko2K4LTtlE" },
+    { titulo: "Changing Lanes", categoria: "samuel-l-jackson", subtipo: "2000", tipo: "Película", fichaTecnicaId: "changing-lanes-2002", poster: "https://image.tmdb.org/t/p/w500/8wh9WzTKo5pJw3EgHYWA60W7Kbl" },
+    { titulo: "Star Wars: Episode II - Attack of the Clones", categoria: "samuel-l-jackson", subtipo: "2000", tipo: "Película", fichaTecnicaId: "star-wars-episode-ii-attack-of-the-clones-2002", poster: "https://image.tmdb.org/t/p/w500/oZNPzxqM2s5DyVWab09NTQScDQt" },
+    { titulo: "S.W.A.T.", categoria: "samuel-l-jackson", subtipo: "2000", tipo: "Película", fichaTecnicaId: "s-w-a-t-2003", poster: "https://image.tmdb.org/t/p/w500/bf1tgM4V6NoMjOhejwaRMBKThTT" },
+    { titulo: "Basic", categoria: "samuel-l-jackson", subtipo: "2000", tipo: "Película", fichaTecnicaId: "basic-2003", poster: "https://image.tmdb.org/t/p/w500/jtyF4NF9fQlyGP8cgU1mK3DLUTB" },
+    { titulo: "The Incredibles", categoria: "samuel-l-jackson", subtipo: "2000", tipo: "Película", fichaTecnicaId: "the-incredibles-2004", poster: "https://image.tmdb.org/t/p/w500/2LqaLgk4Z226KkgPJuiOQ58wvrm" },
+    { titulo: "In My Country", categoria: "samuel-l-jackson", subtipo: "2000", tipo: "Película", fichaTecnicaId: "in-my-country-2004", poster: "https://image.tmdb.org/t/p/w500/2GQSR8kSy2GWq6cYHlfPsD10Yri" },
+    { titulo: "Kill Bill: Vol. 2", categoria: "samuel-l-jackson", subtipo: "2000", tipo: "Película", fichaTecnicaId: "kill-bill-vol-2-2004", poster: "https://image.tmdb.org/t/p/w500/2yhg0mZQMhDyvUQ4rG1IZ4oIA8L" },
+    { titulo: "Twisted", categoria: "samuel-l-jackson", subtipo: "2000", tipo: "Película", fichaTecnicaId: "twisted-2004", poster: "https://image.tmdb.org/t/p/w500/nfdfU9tYsEnjlFGoY2HabFMdHLi" },
+    { titulo: "Star Wars: Episode III - Revenge of the Sith", categoria: "samuel-l-jackson", subtipo: "2000", tipo: "Película", fichaTecnicaId: "star-wars-episode-iii-revenge-of-the-sith-2005", poster: "https://image.tmdb.org/t/p/w500/xfSAoBEm9MNBjmlNcDYLvLSMlnq" },
+    { titulo: "xXx: State of the Union", categoria: "samuel-l-jackson", subtipo: "2000", tipo: "Película", fichaTecnicaId: "xxx-state-of-the-union-2005", poster: "https://image.tmdb.org/t/p/w500/nL9J0N3HJSdZTKRsd5xcE6IzL5s" },
+    { titulo: "Coach Carter", categoria: "samuel-l-jackson", subtipo: "2000", tipo: "Película", fichaTecnicaId: "coach-carter-2005", poster: "https://image.tmdb.org/t/p/w500/y3HOTTyM5nLsdUzXFtFCohG28qj" },
+    { titulo: "The Man", categoria: "samuel-l-jackson", subtipo: "2000", tipo: "Película", fichaTecnicaId: "the-man-2005", poster: "https://image.tmdb.org/t/p/w500/bnofwLKvg2g7Ky9sSpyTHaan37n" },
+    { titulo: "Snakes on a Plane", categoria: "samuel-l-jackson", subtipo: "2000", tipo: "Película", fichaTecnicaId: "snakes-on-a-plane-2006", poster: "https://image.tmdb.org/t/p/w500/i0ynvZ89tV1t8MAL9FmeQELfXH0" },
+    { titulo: "Freedomland", categoria: "samuel-l-jackson", subtipo: "2000", tipo: "Película", fichaTecnicaId: "freedomland-2006", poster: "https://image.tmdb.org/t/p/w500/fM9MYcI7BHJ2YqEtcr8JKPE8nDB" },
+    { titulo: "Home of the Brave", categoria: "samuel-l-jackson", subtipo: "2000", tipo: "Película", fichaTecnicaId: "home-of-the-brave-2006", poster: "https://image.tmdb.org/t/p/w500/eQokFEJYba9PUhJ99W0TsxzOynp" },
+    { titulo: "1408", categoria: "samuel-l-jackson", subtipo: "2000", tipo: "Película", fichaTecnicaId: "1408-2007", poster: "https://image.tmdb.org/t/p/w500/yE9MCW7ZNxSw5SC1TMqm51pMBIV" },
+    { titulo: "Afro Samurai", categoria: "samuel-l-jackson", subtipo: "2000", tipo: "Serie", fichaTecnicaId: "afro-samurai-2007-serie", poster: "https://image.tmdb.org/t/p/w500/1wif9a57obZA5N1UujiluoUahkI.jpg" },
+    { titulo: "Black Snake Moan", categoria: "samuel-l-jackson", subtipo: "2000", tipo: "Película", fichaTecnicaId: "black-snake-moan-2006", poster: "https://image.tmdb.org/t/p/w500/s0ZvqiZNO4H1nT6t20HWAqw7SlH" },
+    { titulo: "Resurrecting the Champ", categoria: "samuel-l-jackson", subtipo: "2000", tipo: "Película", fichaTecnicaId: "resurrecting-the-champ-2007", poster: "https://image.tmdb.org/t/p/w500/rJKTZf2QIhUwvqsfkher1JlLCdZ" },
+    { titulo: "Cleaner", categoria: "samuel-l-jackson", subtipo: "2000", tipo: "Película", fichaTecnicaId: "cleaner-2007", poster: "https://image.tmdb.org/t/p/w500/8KhDbFg9STRlvrOLvaQ7PjOo7XT" },
+    { titulo: "Jumper", categoria: "samuel-l-jackson", subtipo: "2000", tipo: "Película", fichaTecnicaId: "jumper-2008", poster: "https://image.tmdb.org/t/p/w500/3pPZ9JhNz3VMmASVir5SMHvTDUU" },
+    { titulo: "Lakeview Terrace", categoria: "samuel-l-jackson", subtipo: "2000", tipo: "Película", fichaTecnicaId: "lakeview-terrace-2008", poster: "https://image.tmdb.org/t/p/w500/A1kqp2hALf8Gd03vDACnR0EtFWo" },
+    { titulo: "Soul Men", categoria: "samuel-l-jackson", subtipo: "2000", tipo: "Película", fichaTecnicaId: "soul-men-2008", poster: "https://image.tmdb.org/t/p/w500/ewU8w8IPlAkauFutzSwYYFILiU8" },
+    { titulo: "The Spirit", categoria: "samuel-l-jackson", subtipo: "2000", tipo: "Película", fichaTecnicaId: "the-spirit-2008", poster: "https://image.tmdb.org/t/p/w500/rZovzd9Oz3fQChXdKo3aT7EUVkj" },
+    { titulo: "Astro Boy", categoria: "samuel-l-jackson", subtipo: "2000", tipo: "Película", fichaTecnicaId: "astro-boy-2009", poster: "https://image.tmdb.org/t/p/w500/6AK3uOHaIbl6EDaytHYe4FinZMu" },
+    { titulo: "Mother and Child", categoria: "samuel-l-jackson", subtipo: "2000", tipo: "Película", fichaTecnicaId: "mother-and-child-2009", poster: "https://image.tmdb.org/t/p/w500/k5CjH4scjbBlGWLdZyUS7NEZf16" },
+    { titulo: "Unthinkable", categoria: "samuel-l-jackson", subtipo: "2010", tipo: "Película", fichaTecnicaId: "unthinkable-2010", poster: "https://image.tmdb.org/t/p/w500/6yQqguytl10FhImngDHV90Aqewa" },
+    { titulo: "Iron Man 2", categoria: "samuel-l-jackson", subtipo: "2010", tipo: "Película", fichaTecnicaId: "iron-man-2-2010", poster: "https://image.tmdb.org/t/p/w500/6WBeq4fCfn7AN0o21W9qNcRF2l9" },
+    { titulo: "The Other Guys", categoria: "samuel-l-jackson", subtipo: "2010", tipo: "Película", fichaTecnicaId: "the-other-guys-2010", poster: "https://image.tmdb.org/t/p/w500/wNEHNqo3MgHmj3BUiPSqqq5czcm" },
+    { titulo: "Captain America: The First Avenger", categoria: "samuel-l-jackson", subtipo: "2010", tipo: "Película", fichaTecnicaId: "captain-america-the-first-avenger-2011", poster: "https://image.tmdb.org/t/p/w500/vSNxAJTlD0r02V9sPYpOjqDZXUK" },
+    { titulo: "Arena", categoria: "samuel-l-jackson", subtipo: "2010", tipo: "Película", fichaTecnicaId: "arena-2011", poster: "https://image.tmdb.org/t/p/w500/fjudEycIJS3IOnYkI09u2tACms9" },
+    { titulo: "Django Unchained", categoria: "samuel-l-jackson", subtipo: "2010", tipo: "Película", fichaTecnicaId: "django-unchained-2012", poster: "https://image.tmdb.org/t/p/w500/7oWY8VDWW7thTzWh3OKYRkWUlD5" },
+    { titulo: "The Samaritan", categoria: "samuel-l-jackson", subtipo: "2010", tipo: "Película", fichaTecnicaId: "the-samaritan-2012", poster: "https://image.tmdb.org/t/p/w500/oimc19nfcUTPveC85EhPyQUQ3CE" },
+    { titulo: "The Avengers", categoria: "samuel-l-jackson", subtipo: "2010", tipo: "Película", fichaTecnicaId: "the-avengers-2012", poster: "https://image.tmdb.org/t/p/w500/RYMX2wcKCBAr24UyPD7xwmjaTn" },
+    { titulo: "Meeting Evil", categoria: "samuel-l-jackson", subtipo: "2010", tipo: "Película", fichaTecnicaId: "meeting-evil-2012", poster: "https://image.tmdb.org/t/p/w500/aGbgCFTN7zUFF6NddoQC8L883HP" },
+    { titulo: "Zambezia", categoria: "samuel-l-jackson", subtipo: "2010", tipo: "Película", fichaTecnicaId: "zambezia-2012", poster: "https://image.tmdb.org/t/p/w500/7aJl440TlbyqthklVrvCnSbjKYe" },
+    { titulo: "Turbo", categoria: "samuel-l-jackson", subtipo: "2010", tipo: "Película", fichaTecnicaId: "turbo-2013", poster: "https://image.tmdb.org/t/p/w500/inTKQni4YW8syrfgnXHwzmNeSo4" },
+    { titulo: "Oldboy", categoria: "samuel-l-jackson", subtipo: "2010", tipo: "Película", fichaTecnicaId: "oldboy-2013", poster: "https://image.tmdb.org/t/p/w500/iX93YdBrZA1EpGbphmjf4ARj1Za" },
+    { titulo: "Big Game", categoria: "samuel-l-jackson", subtipo: "2010", tipo: "Película", fichaTecnicaId: "big-game-2014", poster: "https://image.tmdb.org/t/p/w500/eWFH7P8A9t8Bg6MkLPYmvS4t6di" },
+    { titulo: "Reasonable Doubt", categoria: "samuel-l-jackson", subtipo: "2010", tipo: "Película", fichaTecnicaId: "reasonable-doubt-2014", poster: "https://image.tmdb.org/t/p/w500/n0BUpxa6E8PYoZWbx5g6CxbdalX" },
+    { titulo: "Captain America: The Winter Soldier", categoria: "samuel-l-jackson", subtipo: "2010", tipo: "Película", fichaTecnicaId: "captain-america-the-winter-soldier-2014", poster: "https://image.tmdb.org/t/p/w500/tVFRpFw3xTedgPGqxW0AOI8Qhh0" },
+    { titulo: "RoboCop", categoria: "samuel-l-jackson", subtipo: "2010", tipo: "Película", fichaTecnicaId: "robocop-2014", poster: "https://image.tmdb.org/t/p/w500/gM5ql3BKYmHG3WtZ0buKXN7xY8O" },
+    { titulo: "Kite", categoria: "samuel-l-jackson", subtipo: "2010", tipo: "Película", fichaTecnicaId: "kite-2014", poster: "https://image.tmdb.org/t/p/w500/twNC3WumNZvTk5TGvLY8okhXDaB" },
+    { titulo: "The Hateful Eight", categoria: "samuel-l-jackson", subtipo: "2010", tipo: "Película", fichaTecnicaId: "the-hateful-eight-2015", poster: "https://image.tmdb.org/t/p/w500/jIywvdPjia2t3eKYbjVTcwBQlG8" },
+    { titulo: "Kingsman: The Secret Service", categoria: "samuel-l-jackson", subtipo: "2010", tipo: "Película", fichaTecnicaId: "kingsman-the-secret-service-2015", poster: "https://image.tmdb.org/t/p/w500/r6q9wZK5a2K51KFj4LWVID6Ja1r" },
+    { titulo: "Avengers: Age of Ultron", categoria: "samuel-l-jackson", subtipo: "2010", tipo: "Película", fichaTecnicaId: "avengers-age-of-ultron-2015", poster: "https://image.tmdb.org/t/p/w500/4ssDuvEDkSArWEdyBl2X5EHvYKU" },
+    { titulo: "Barely Lethal", categoria: "samuel-l-jackson", subtipo: "2010", tipo: "Película", fichaTecnicaId: "barely-lethal-2015", poster: "https://image.tmdb.org/t/p/w500/8emz9dKW8KKIqG8WcFG1lJbr2ub" },
+    { titulo: "Chi-Raq", categoria: "samuel-l-jackson", subtipo: "2010", tipo: "Película", fichaTecnicaId: "chi-raq-2015", poster: "https://image.tmdb.org/t/p/w500/goT9g4Lem6mwkwmehR3mOGJXLBQ" },
+    { titulo: "The Legend of Tarzan", categoria: "samuel-l-jackson", subtipo: "2010", tipo: "Película", fichaTecnicaId: "the-legend-of-tarzan-2016", poster: "https://image.tmdb.org/t/p/w500/eJrfz178xBGlxjDGxnBXTzWWa4w" },
+    { titulo: "Cell", categoria: "samuel-l-jackson", subtipo: "2010", tipo: "Película", fichaTecnicaId: "cell-2016", poster: "https://image.tmdb.org/t/p/w500/c5N6Pw3P6TqQnGcqiVkhO9u85KB" },
+    { titulo: "Miss Peregrine's Home for Peculiar Children", categoria: "samuel-l-jackson", subtipo: "2010", tipo: "Película", fichaTecnicaId: "miss-peregrines-home-for-peculiar-children-2016", poster: "https://image.tmdb.org/t/p/w500/CIlbMFOfYDj0MP23hsIYhFGrL6" },
+    { titulo: "xXx: Return of Xander Cage", categoria: "samuel-l-jackson", subtipo: "2010", tipo: "Película", fichaTecnicaId: "xxx-return-of-xander-cage-2017", poster: "https://image.tmdb.org/t/p/w500/hba8zREJpP1AYhaXgb2oJLQeO0K" },
+    { titulo: "The Hitman's Bodyguard", categoria: "samuel-l-jackson", subtipo: "2010", tipo: "Película", fichaTecnicaId: "the-hitmans-bodyguard-2017", poster: "https://image.tmdb.org/t/p/w500/5CGjlz2vyBhW5xHW4eNOZIdgzYq" },
+    { titulo: "Kong: Skull Island", categoria: "samuel-l-jackson", subtipo: "2010", tipo: "Película", fichaTecnicaId: "kong-skull-island-2017", poster: "https://image.tmdb.org/t/p/w500/r2517Vz9EhDhj88qwbDVj8DCRZN" },
+    { titulo: "Incredibles 2", categoria: "samuel-l-jackson", subtipo: "2010", tipo: "Película", fichaTecnicaId: "incredibles-2-2018", poster: "https://image.tmdb.org/t/p/w500/9lFKBtaVIhP7E2Pk0IY1CwTKTMZ" },
+    { titulo: "Star Wars: The Rise of Skywalker", categoria: "samuel-l-jackson", subtipo: "2010", tipo: "Película", fichaTecnicaId: "star-wars-the-rise-of-skywalker-2019", poster: "https://image.tmdb.org/t/p/w500/db32LaOibwEliAmSL2jjDF6oDdj" },
+    { titulo: "Spider-Man: Far From Home", categoria: "samuel-l-jackson", subtipo: "2010", tipo: "Película", fichaTecnicaId: "spider-man-far-from-home-2019", poster: "https://image.tmdb.org/t/p/w500/4q2NNj4S5dG2RLF9CpXsej7yXl" },
+    { titulo: "Avengers: Endgame", categoria: "samuel-l-jackson", subtipo: "2010", tipo: "Película", fichaTecnicaId: "avengers-endgame-2019", poster: "https://image.tmdb.org/t/p/w500/jtDv3lCnST0fZRvdYFwR5CVwK2x" },
+    { titulo: "Glass", categoria: "samuel-l-jackson", subtipo: "2010", tipo: "Película", fichaTecnicaId: "glass-2019", poster: "https://image.tmdb.org/t/p/w500/svIDTNUoajS8dLEo7EosxvyAsgJ" },
+    { titulo: "Captain Marvel", categoria: "samuel-l-jackson", subtipo: "2010", tipo: "Película", fichaTecnicaId: "captain-marvel-2019", poster: "https://image.tmdb.org/t/p/w500/AtsgWhDnHTq68L0lLsUrCnM7TjG" },
+    { titulo: "Unicorn Store", categoria: "samuel-l-jackson", subtipo: "2010", tipo: "Película", fichaTecnicaId: "unicorn-store-2017", poster: "https://image.tmdb.org/t/p/w500/rGe3eWy3F3qggDZMc86bASN4I7C" },
+    { titulo: "Shaft", categoria: "samuel-l-jackson", subtipo: "2010", tipo: "Película", fichaTecnicaId: "shaft-2019", poster: "https://image.tmdb.org/t/p/w500/kfZqwGuvEBAysAbCsa0QLKoSYR" },
+    { titulo: "The Banker", categoria: "samuel-l-jackson", subtipo: "2020", tipo: "Película", fichaTecnicaId: "the-banker-2020", poster: "https://image.tmdb.org/t/p/w500/biXzsw22U6vSd0XktmZwAOc4uik" },
+    { titulo: "What If...?", categoria: "samuel-l-jackson", subtipo: "2020", tipo: "Serie", fichaTecnicaId: "what-if-2021-serie", poster: "https://image.tmdb.org/t/p/w500/lztz5XBMG1x6Y5ubz7CxfPFsAcW.jpg" },
+    { titulo: "Spiral: From the Book of Saw", categoria: "samuel-l-jackson", subtipo: "2020", tipo: "Película", fichaTecnicaId: "spiral-from-the-book-of-saw-2021", poster: "https://image.tmdb.org/t/p/w500/cTvSDfBuXTZTdRCNduGMANd7VEP" },
+    { titulo: "Hitman's Wife's Bodyguard", categoria: "samuel-l-jackson", subtipo: "2020", tipo: "Película", fichaTecnicaId: "hitmans-wifes-bodyguard-2021", poster: "https://image.tmdb.org/t/p/w500/6zwGWDpY8Zu0L6W4SYWERBR8Msw" },
+    { titulo: "The Protégé", categoria: "samuel-l-jackson", subtipo: "2020", tipo: "Película", fichaTecnicaId: "the-prot-g-2021", poster: "https://image.tmdb.org/t/p/w500/iQUj7MptHUlcXpaMLrqRNZRxGA9" },
+    { titulo: "Paws of Fury: The Legend of Hank", categoria: "samuel-l-jackson", subtipo: "2020", tipo: "Película", fichaTecnicaId: "paws-of-fury-the-legend-of-hank-2022", poster: "https://image.tmdb.org/t/p/w500/wMDUDwAArpfGdtTTZ25SfwngGwt" },
+    { titulo: "The Last Days of Ptolemy Grey", categoria: "samuel-l-jackson", subtipo: "2020", tipo: "Serie", fichaTecnicaId: "the-last-days-of-ptolemy-grey-2022-serie", poster: "https://image.tmdb.org/t/p/w500/r82gsvG8sAX6V3gWZL5hgVvu8un.jpg" },
+    { titulo: "The Marvels", categoria: "samuel-l-jackson", subtipo: "2020", tipo: "Película", fichaTecnicaId: "the-marvels-2023", poster: "https://image.tmdb.org/t/p/w500/9GBhzXMFjgcZ3FdR9w3bUMMTps5" },
+    { titulo: "Secret Invasion", categoria: "samuel-l-jackson", subtipo: "2020", tipo: "Serie", fichaTecnicaId: "secret-invasion-2023-serie", poster: "https://image.tmdb.org/t/p/w500/3rINdUPSy9AklJg74jWHOyUXuZd.jpg" },
+    { titulo: "The Kill Room", categoria: "samuel-l-jackson", subtipo: "2020", tipo: "Película", fichaTecnicaId: "the-kill-room-2023", poster: "https://image.tmdb.org/t/p/w500/ciEZWh4fkq394ToQBr91UDUK45O" },
+    { titulo: "The Piano Lesson", categoria: "samuel-l-jackson", subtipo: "2020", tipo: "Película", fichaTecnicaId: "the-piano-lesson-2024", poster: "https://image.tmdb.org/t/p/w500/cgampq63AqCrza6bnvmWqCcvCzY" },
+    { titulo: "The Garfield Movie", categoria: "samuel-l-jackson", subtipo: "2020", tipo: "Película", fichaTecnicaId: "the-garfield-movie-2024", poster: "https://image.tmdb.org/t/p/w500/xYduFGuch9OwbCOEUiamml18ZoB" },
+    { titulo: "Argylle", categoria: "samuel-l-jackson", subtipo: "2020", tipo: "Película", fichaTecnicaId: "argylle-2024", poster: "https://image.tmdb.org/t/p/w500/siduVKgOnABO4WH4lOwPQwaGwJp" },
+    { titulo: "Damaged", categoria: "samuel-l-jackson", subtipo: "2020", tipo: "Película", fichaTecnicaId: "damaged-2024", poster: "https://image.tmdb.org/t/p/w500/tMO0YLXgJZBnIAjoTSz26zE33YN" },
+    { titulo: "Afterburn", categoria: "samuel-l-jackson", subtipo: "2020", tipo: "Película", fichaTecnicaId: "afterburn-2025", poster: "https://image.tmdb.org/t/p/w500/fSXZFZVfJmC2v0TkW711QD5o76N" },
+    { titulo: "The Unholy Trinity", categoria: "samuel-l-jackson", subtipo: "2020", tipo: "Película", fichaTecnicaId: "the-unholy-trinity-2025", poster: "https://image.tmdb.org/t/p/w500/gXYYIX5VesrDtR1iYJfvUnJBPLB" },
+    { titulo: "The Beast", categoria: "samuel-l-jackson", subtipo: "2020", tipo: "Película", fichaTecnicaId: "the-beast-2026", poster: "https://image.tmdb.org/t/p/w500/ocg5JfJP19fodcv5uQUApkmZMdI" },
+    { titulo: "Just Play Dead", categoria: "samuel-l-jackson", subtipo: "2020", tipo: "Película", fichaTecnicaId: "just-play-dead-2026", poster: "https://image.tmdb.org/t/p/w500/e0WaDBrrBAMcq2stAXCR7rXEsiw" },
     { titulo: "Pennyworth", categoria: "emma-corrin", subtipo: "2010", tipo: "Serie", fichaTecnicaId: "pennyworth", poster: "https://image.tmdb.org/t/p/w500/sF14a0UUhdLmDMv5vQ3QudoM31w.jpg" },
     { titulo: "Misbehaviour", categoria: "emma-corrin", subtipo: "2020", tipo: "Película", fichaTecnicaId: "misbehaviour-2020", poster: "https://image.tmdb.org/t/p/w500/1whMBmSZgT6lQTuUooB9fAgOvR9.jpg" },
     { titulo: "The Crown", categoria: "emma-corrin", subtipo: "2020", tipo: "Serie", fichaTecnicaId: "the-crown-serie", poster: "https://image.tmdb.org/t/p/w500/7IbBxgYjpOp0i6BT1GRhrQ5EHBt.jpg" },
@@ -8030,6 +8150,16 @@ const colecciones = [
         peliculas: []
     },
     {
+        id: "samuel-l-jackson",
+        titulo: "Samuel L. Jackson",
+        categoria: "actores",
+        poster: "https://image.tmdb.org/t/p/w500/vQWk5YBFWF4bZaofAbv0tShwBvQ",
+        esContenedor: true,
+        etiqueta: "Actor",
+        progresoCategoria: "samuel-l-jackson",
+        peliculas: []
+    },
+    {
         id: "emma-corrin",
         titulo: "Emma Corrin",
         categoria: "actores",
@@ -12208,6 +12338,7 @@ function abrirColeccion(colId) {
         'joaquin-phoenix': '.btn-filtro-joaquinphoenix[data-tipo="2020"]',
         'scarlett-johansson': '.btn-filtro-scarlettjohansson[data-tipo="2020"]',
         'ryan-reynolds': '.btn-filtro-ryanreynolds[data-tipo="2020"]',
+        'samuel-l-jackson': '.btn-filtro-samuelljackson[data-tipo="2020"]',
         'emma-corrin': '.btn-filtro-corrin[data-tipo="2020"]',
         'harrison-ford': '.btn-filtro-harrisonford[data-tipo="2020"]',
         'ewan-mcgregor': '.btn-filtro-mcgregor[data-tipo="2020"]',
@@ -12573,6 +12704,7 @@ function renderizarContenido() {
         "joaquin-phoenix": "seccion-joaquin-phoenix",
         "scarlett-johansson": "seccion-scarlett-johansson",
         "ryan-reynolds": "seccion-ryan-reynolds",
+        "samuel-l-jackson": "seccion-samuel-l-jackson",
         "emma-corrin": "seccion-emma-corrin",
         "harrison-ford": "seccion-harrison-ford",
         "ewan-mcgregor": "seccion-ewan-mcgregor",
@@ -14494,6 +14626,7 @@ var ORDEN_LANZAMIENTO_CARTILLAS = {
     "seccion-joaquin-phoenix": {"Eddington": "2025-01-01", "Joker: Folie à Deux": "2024-01-01", "Napoleon": "2023-01-01", "Beau Is Afraid": "2023-01-01", "C'mon C'mon": "2021-11-19", "Joker": "2019-01-01", "The Sisters Brothers": "2018-01-01", "Don't Worry, He Won't Get Far on Foot": "2018-07-13", "Mary Magdalene": "2018-01-01", "You Were Never Really Here": "2017-01-01", "Irrational Man": "2015-07-17", "Inherent Vice": "2014-01-01", "Her": "2013-01-01", "The Immigrant": "2014-05-16", "The Master": "2012-01-01", "Two Lovers": "2009-02-13", "We Own the Night": "2007-01-01", "Reservation Road": "2007-01-01", "Walk the Line": "2005-11-18", "Hotel Rwanda": "2004-01-01", "Ladder 49": "2004-01-01", "The Village": "2004-01-01", "Brother Bear": "2003-10-23", "It's All About Love": "2003-01-01", "Buffalo Soldiers": "2002-01-01", "Signs": "2002-01-01", "Gladiator": "2000-01-01", "The Yards": "2000-10-20", "8MM": "1999-01-01", "Clay Pigeons": "1998-09-25", "Return to Paradise": "1998-08-10", "U Turn": "1997-10-03", "Inventing the Abbotts": "1997-04-04", "To Die For": "1995-09-29", "Parenthood": "1989-07-31", "Russkies": "1987-11-06", "SpaceCamp": "1986-06-06", "Quills": "2000-11-22"},
     "seccion-scarlett-johansson": {"My Mother's Wedding": "2025-08-08", "Jurassic World Rebirth": "2025-01-01", "The Phoenician Scheme": "2025-01-01", "Transformers One": "2024-01-01", "Fly Me to the Moon": "2024-01-01", "Asteroid City": "2023-01-01", "Sing 2": "2021-12-22", "Black Widow": "2021-01-01", "Jojo Rabbit": "2019-01-01", "Marriage Story": "2019-01-01", "Avengers: Infinity War": "2018-01-01", "Isle of Dogs": "2018-01-01", "Rough Night": "2017-06-16", "Ghost in the Shell": "2017-01-01", "Sing": "2016-12-21", "Captain America: Civil War": "2016-01-01", "The Jungle Book": "2016-01-01", "Hail, Caesar!": "2016-01-01", "Avengers: Age of Ultron": "2015-01-01", "Lucy": "2014-01-01", "Chef": "2014-01-01", "Captain America: The Winter Soldier": "2014-01-01", "Under the Skin": "2014-01-01", "Don Jon": "2013-01-01", "Hitchcock": "2012-01-01", "The Avengers": "2012-01-01", "We Bought a Zoo": "2011-01-01", "Iron Man 2": "2010-01-01", "Avengers: Endgame": "2019-01-01", "The Other Boleyn Girl": "2008-01-01", "Her": "2013-01-01", "He's Just Not That Into You": "2009-02-06", "The Spirit": "2008-12-25", "Vicky Cristina Barcelona": "2008-08-15", "The Nanny Diaries": "2007-08-24", "The Prestige": "2006-01-01", "The Black Dahlia": "2006-09-15", "Scoop": "2006-07-27", "Match Point": "2005-11-02", "The Island": "2005-01-01", "In Good Company": "2004-12-29", "The SpongeBob SquarePants Movie": "2004-01-01", "A Good Woman": "2004-01-01", "A Love Song for Bobby Long": "2004-09-02", "The Perfect Score": "2004-01-01", "Girl with a Pearl Earring": "2003-01-01", "Lost in Translation": "2003-01-01", "Eight Legged Freaks": "2002-01-01", "The Man Who Wasn't There": "2001-11-02", "Ghost World": "2001-07-20", "An American Rhapsody": "2001-06-22", "My Brother the Pig": "1999-09-10", "The Horse Whisperer": "1998-01-01", "Home Alone 3": "1997-12-12", "Manny & Lo": "1996-07-26", "If Lucy Fell": "1996-01-01", "Just Cause": "1995-01-01", "North": "1994-07-22"},
     "seccion-ryan-reynolds": {"Mayday": "2026-01-01", "Deadpool & Wolverine": "2024-01-01", "IF": "2024-05-17", "Ghosted": "2023-01-01", "Spirited": "2022-01-01", "The Adam Project": "2022-03-11", "Red Notice": "2021-11-05", "Free Guy": "2021-08-13", "Hitman's Wife's Bodyguard": "2021-06-16", "The Croods: A New Age": "2020-11-25", "6 Underground": "2019-01-01", "Fast & Furious Presents: Hobbs & Shaw": "2019-01-01", "Pokémon Detective Pikachu": "2019-01-01", "Deadpool 2": "2018-05-18", "Deadpool": "2016-01-01", "The Hitman's Bodyguard": "2017-01-01", "Life": "2017-01-01", "Criminal": "2016-04-15", "Self/less": "2015-07-10", "Mississippi Grind": "2015-09-25", "Woman in Gold": "2015-01-01", "The Captive": "2014-01-01", "The Voices": "2014-01-19", "R.I.P.D.": "2013-01-01", "Turbo": "2013-01-01", "The Croods": "2013-01-01", "Safe House": "2012-01-01", "The Change-Up": "2011-01-01", "Green Lantern": "2011-01-01", "Buried": "2010-09-24", "Paper Man": "2009-06-15", "The Proposal": "2009-06-19", "X-Men Origins: Wolverine": "2009-05-01", "Adventureland": "2009-04-03", "Fireflies in the Garden": "2011-10-11", "Chaos Theory": "2008-04-11", "Definitely, Maybe": "2008-02-14", "The Nines": "2007-01-21", "Smokin' Aces": "2006-01-01", "Just Friends": "2005-11-23", "Waiting...": "2005-10-07", "The Amityville Horror": "2005-01-01", "School of Life": "2005-02-19", "Blade: Trinity": "2004-01-01", "Harold & Kumar Go to White Castle": "2004-07-30", "Foolproof": "2003-01-01", "The In-Laws": "2003-05-23", "Buying the Cow": "2002-01-01", "National Lampoon's Van Wilder": "2002-03-29", "Finder's Fee": "2001-06-19", "Big Monster on Campus": "2000-10-17", "Dick": "1999-08-04", "Coming Soon": "1999-06-08", "The Alarmist": "1998-10-23", "Tourist Trap": "1998-04-05", "We All Fall Down": "1999-01-01", "Sabrina the Teenage Witch": "1996-04-07", "When Friendship Kills": "1996-02-19", "Serving in Silence: The Margarethe Cammermeyer Story": "1995-01-23", "My Name Is Kate": "1994-01-24", "Ordinary Magic": "1993-10-20", "Two Guys and a Girl": "1998-01-01", "Hillside": "1991-01-01"},
+    "seccion-samuel-l-jackson": {"The Beast": "2026-01-01", "Just Play Dead": "2026-01-01", "Afterburn": "2025-01-01", "The Unholy Trinity": "2025-06-13", "The Piano Lesson": "2024-01-01", "The Garfield Movie": "2024-01-01", "Damaged": "2024-04-12", "Argylle": "2024-01-01", "The Marvels": "2023-01-01", "The Kill Room": "2023-09-28", "Paws of Fury: The Legend of Hank": "2022-01-01", "The Protégé": "2021-08-20", "Spiral: From the Book of Saw": "2021-05-14", "The Banker": "2020-01-01", "Star Wars: The Rise of Skywalker": "2019-01-01", "Captain Marvel": "2019-03-08", "Shaft": "2019-06-14", "Spider-Man: Far From Home": "2019-01-01", "Glass": "2019-01-18", "Incredibles 2": "2018-01-01", "Unicorn Store": "2019-04-05", "Kong: Skull Island": "2017-03-10", "xXx: Return of Xander Cage": "2017-01-01", "Miss Peregrine's Home for Peculiar Children": "2016-09-30", "Cell": "2016-07-08", "The Legend of Tarzan": "2016-01-01", "The Hateful Eight": "2015-01-01", "Chi-Raq": "2015-12-04", "Barely Lethal": "2015-05-29", "Kingsman: The Secret Service": "2015-01-01", "Big Game": "2014-01-01", "Kite": "2014-08-28", "RoboCop": "2014-02-12", "Reasonable Doubt": "2014-01-01", "Oldboy": "2013-11-27", "Django Unchained": "2012-01-01", "Zambezia": "2012-07-07", "The Samaritan": "2012-01-01", "Meeting Evil": "2012-05-03", "Arena": "2011-10-11", "Captain America: The First Avenger": "2011-07-22", "The Other Guys": "2010-08-06", "Unthinkable": "2010-01-01", "Mother and Child": "2009-11-07", "Astro Boy": "2009-10-23", "Soul Men": "2008-11-07", "Lakeview Terrace": "2008-09-19", "Jumper": "2008-02-14", "Cleaner": "2007-09-11", "1408": "2007-01-01", "Resurrecting the Champ": "2007-06-14", "Black Snake Moan": "2007-03-02", "Home of the Brave": "2006-12-15", "Snakes on a Plane": "2006-01-01", "Freedomland": "2006-01-01", "The Man": "2005-09-08", "Star Wars: Episode III - Revenge of the Sith": "2005-01-01", "xXx: State of the Union": "2005-01-01", "Coach Carter": "2005-01-01", "The Incredibles": "2004-01-01", "In My Country": "2004-01-01", "Kill Bill: Vol. 2": "2004-01-01", "Twisted": "2004-01-01", "S.W.A.T.": "2003-01-01", "Basic": "2003-04-18", "xXx": "2002-01-01", "No Good Deed": "2002-01-01", "Star Wars: Episode II - Attack of the Clones": "2002-05-16", "Changing Lanes": "2002-04-07", "The 51st State": "2001-01-01", "The Caveman's Valentine": "2001-01-19", "Unbreakable": "2000-01-01", "Shaft": "2000-06-15", "Rules of Engagement": "2000-01-01", "Deep Blue Sea": "1999-01-01", "Star Wars: Episode I - The Phantom Menace": "1999-05-19", "The Red Violin": "1998-01-01", "The Negotiator": "1998-01-01", "Sphere": "1998-01-01", "Jackie Brown": "1997-01-01", "Eve's Bayou": "1997-11-07", "One Eight Seven": "1997-07-29", "Hard Eight": "1997-02-28", "The Long Kiss Goodnight": "1996-01-01", "A Time to Kill": "1996-01-01", "The Great White Hype": "1996-05-03", "Die Hard: With a Vengeance": "1995-01-01", "Kiss of Death": "1995-04-21", "Losing Isaiah": "1995-03-17", "Pulp Fiction": "1994-01-01", "Fresh": "1994-08-24", "True Romance": "1993-01-01", "Jurassic Park": "1993-01-01", "Menace II Society": "1993-01-01", "Amos & Andrew": "1993-03-05", "National Lampoon's Loaded Weapon 1": "1993-02-04", "Patriot Games": "1992-01-01", "White Sands": "1992-04-24", "Juice": "1992-01-17", "Strictly Business": "1991-11-08", "Jungle Fever": "1991-06-07", "The Return of Superfly": "1990-11-09", "GoodFellas": "1990-01-01", "Mo' Better Blues": "1990-08-03", "Def by Temptation": "1990-03-23", "Do the Right Thing": "1989-01-01", "School Daze": "1988-02-12", "Avengers: Endgame": "2019-01-01", "The Hitman's Bodyguard": "2017-01-01", "Hitman's Wife's Bodyguard": "2021-06-16", "Turbo": "2013-01-01", "The Avengers": "2012-01-01", "Avengers: Age of Ultron": "2015-01-01", "Captain America: The Winter Soldier": "2014-01-01", "Iron Man 2": "2010-01-01", "The Spirit": "2008-12-25", "Secret Invasion": "2023-01-01", "The Last Days of Ptolemy Grey": "2022-01-01", "What If...?": "2021-01-01", "Afro Samurai": "2007-01-01"},
     'seccion-isabela-merced': {
         'Spirit Untamed': '2021-06-04', 'Sweet Girl': '2021-08-20', 'Maya and the Three': '2021-10-22',
         'Spirit & Friends': '2022-02-12', 'Father of the Bride': '2022-06-16', 'Rosaline': '2022-10-14',
@@ -15693,6 +15826,13 @@ if(btnVolverScarlettJohansson) {
 const btnVolverRyanReynolds = document.getElementById('btn-volver-ryan-reynolds');
 if(btnVolverRyanReynolds) {
     btnVolverRyanReynolds.addEventListener('click', () => {
+        cambiarSeccion(document.getElementById('seccion-actores'));
+    });
+}
+
+const btnVolverSamuelLJackson = document.getElementById('btn-volver-samuel-l-jackson');
+if(btnVolverSamuelLJackson) {
+    btnVolverSamuelLJackson.addEventListener('click', () => {
         cambiarSeccion(document.getElementById('seccion-actores'));
     });
 }
@@ -20548,6 +20688,18 @@ if (btnVolverFichaHawkeyeSerie) {
     }
 });
 
+["the-beast-2026", "just-play-dead-2026", "afterburn-2025", "the-unholy-trinity-2025", "the-piano-lesson-2024", "damaged-2024", "argylle-2024", "the-marvels-2023", "the-kill-room-2023", "paws-of-fury-the-legend-of-hank-2022", "the-prot-g-2021", "spiral-from-the-book-of-saw-2021", "the-banker-2020", "star-wars-the-rise-of-skywalker-2019", "captain-marvel-2019", "shaft-2019", "spider-man-far-from-home-2019", "incredibles-2-2018", "unicorn-store-2017", "kong-skull-island-2017", "xxx-return-of-xander-cage-2017", "miss-peregrines-home-for-peculiar-children-2016", "cell-2016", "the-legend-of-tarzan-2016", "the-hateful-eight-2015", "chi-raq-2015", "barely-lethal-2015", "kingsman-the-secret-service-2015", "big-game-2014", "kite-2014", "robocop-2014", "reasonable-doubt-2014", "oldboy-2013", "django-unchained-2012", "zambezia-2012", "the-samaritan-2012", "meeting-evil-2012", "arena-2011", "captain-america-the-first-avenger-2011", "the-other-guys-2010", "unthinkable-2010", "mother-and-child-2009", "astro-boy-2009", "soul-men-2008", "lakeview-terrace-2008", "jumper-2008", "cleaner-2007", "1408-2007", "resurrecting-the-champ-2007", "black-snake-moan-2006", "home-of-the-brave-2006", "snakes-on-a-plane-2006", "freedomland-2006", "the-man-2005", "xxx-state-of-the-union-2005", "coach-carter-2005", "the-incredibles-2004", "in-my-country-2004", "kill-bill-vol-2-2004", "twisted-2004", "s-w-a-t-2003", "basic-2003", "xxx-2002", "no-good-deed-2002", "the-51st-state-2001", "the-cavemans-valentine-2001", "unbreakable-2000", "rules-of-engagement-2000", "deep-blue-sea-1999", "the-red-violin-1998", "the-negotiator-1998", "sphere-1998", "eves-bayou-1997", "one-eight-seven-1997", "hard-eight-1997", "the-long-kiss-goodnight-1996", "a-time-to-kill-1996", "the-great-white-hype-1996", "die-hard-with-a-vengeance-1995", "kiss-of-death-1995", "losing-isaiah-1995", "pulp-fiction-1994", "fresh-1994", "true-romance-1993", "jurassic-park-1993", "menace-ii-society-1993", "amos-andrew-1993", "national-lampoons-loaded-weapon-1-1993", "white-sands-1992", "juice-1992", "strictly-business-1991", "jungle-fever-1991", "the-return-of-superfly-1990", "def-by-temptation-1990", "do-the-right-thing-1989", "school-daze-1988", "secret-invasion-2023-serie", "the-last-days-of-ptolemy-grey-2022-serie", "what-if-2021-serie", "afro-samurai-2007-serie"].forEach(id => {
+    const btn = document.getElementById('btn-volver-ficha-' + id);
+    if (btn) {
+        btn.addEventListener('click', () => {
+            const seccionFicha = document.getElementById('seccion-ficha-' + id);
+            const idOrigen = seccionFicha ? seccionFicha.dataset.origen : '';
+            const seccionOrigen = idOrigen ? document.getElementById(idOrigen) : null;
+            cambiarSeccion(seccionOrigen || document.getElementById('seccion-samuel-l-jackson'));
+        });
+    }
+});
+
 ["parks-and-recreation-serie", "moneyball-2011", "passengers-2016"].forEach(id => {
     const btn = document.getElementById('btn-volver-ficha-' + id);
     if (btn) {
@@ -20946,6 +21098,106 @@ const btnVolverFichaLegoJurassicWorld = document.getElementById('btn-volver-fich
 // nueva, mientras el juego ya esté agregado a alguna colección.
 // ==========================================
 const FICHAS_TECNICAS_TITULOS = {
+    "the-beast-2026": "The Beast",
+    "just-play-dead-2026": "Just Play Dead",
+    "afterburn-2025": "Afterburn",
+    "the-unholy-trinity-2025": "The Unholy Trinity",
+    "the-piano-lesson-2024": "The Piano Lesson",
+    "damaged-2024": "Damaged",
+    "argylle-2024": "Argylle",
+    "the-marvels-2023": "The Marvels",
+    "the-kill-room-2023": "The Kill Room",
+    "paws-of-fury-the-legend-of-hank-2022": "Paws of Fury: The Legend of Hank",
+    "the-prot-g-2021": "The Protégé",
+    "spiral-from-the-book-of-saw-2021": "Spiral: From the Book of Saw",
+    "the-banker-2020": "The Banker",
+    "star-wars-the-rise-of-skywalker-2019": "Star Wars: The Rise of Skywalker",
+    "captain-marvel-2019": "Captain Marvel",
+    "shaft-2019": "Shaft",
+    "spider-man-far-from-home-2019": "Spider-Man: Far From Home",
+    "incredibles-2-2018": "Incredibles 2",
+    "unicorn-store-2017": "Unicorn Store",
+    "kong-skull-island-2017": "Kong: Skull Island",
+    "xxx-return-of-xander-cage-2017": "xXx: Return of Xander Cage",
+    "miss-peregrines-home-for-peculiar-children-2016": "Miss Peregrine's Home for Peculiar Children",
+    "cell-2016": "Cell",
+    "the-legend-of-tarzan-2016": "The Legend of Tarzan",
+    "the-hateful-eight-2015": "The Hateful Eight",
+    "chi-raq-2015": "Chi-Raq",
+    "barely-lethal-2015": "Barely Lethal",
+    "kingsman-the-secret-service-2015": "Kingsman: The Secret Service",
+    "big-game-2014": "Big Game",
+    "kite-2014": "Kite",
+    "robocop-2014": "RoboCop",
+    "reasonable-doubt-2014": "Reasonable Doubt",
+    "oldboy-2013": "Oldboy",
+    "django-unchained-2012": "Django Unchained",
+    "zambezia-2012": "Zambezia",
+    "the-samaritan-2012": "The Samaritan",
+    "meeting-evil-2012": "Meeting Evil",
+    "arena-2011": "Arena",
+    "captain-america-the-first-avenger-2011": "Captain America: The First Avenger",
+    "the-other-guys-2010": "The Other Guys",
+    "unthinkable-2010": "Unthinkable",
+    "mother-and-child-2009": "Mother and Child",
+    "astro-boy-2009": "Astro Boy",
+    "soul-men-2008": "Soul Men",
+    "lakeview-terrace-2008": "Lakeview Terrace",
+    "jumper-2008": "Jumper",
+    "cleaner-2007": "Cleaner",
+    "1408-2007": "1408",
+    "resurrecting-the-champ-2007": "Resurrecting the Champ",
+    "black-snake-moan-2006": "Black Snake Moan",
+    "home-of-the-brave-2006": "Home of the Brave",
+    "snakes-on-a-plane-2006": "Snakes on a Plane",
+    "freedomland-2006": "Freedomland",
+    "the-man-2005": "The Man",
+    "xxx-state-of-the-union-2005": "xXx: State of the Union",
+    "coach-carter-2005": "Coach Carter",
+    "the-incredibles-2004": "The Incredibles",
+    "in-my-country-2004": "In My Country",
+    "kill-bill-vol-2-2004": "Kill Bill: Vol. 2",
+    "twisted-2004": "Twisted",
+    "s-w-a-t-2003": "S.W.A.T.",
+    "basic-2003": "Basic",
+    "xxx-2002": "xXx",
+    "no-good-deed-2002": "No Good Deed",
+    "the-51st-state-2001": "The 51st State",
+    "the-cavemans-valentine-2001": "The Caveman's Valentine",
+    "unbreakable-2000": "Unbreakable",
+    "rules-of-engagement-2000": "Rules of Engagement",
+    "deep-blue-sea-1999": "Deep Blue Sea",
+    "the-red-violin-1998": "The Red Violin",
+    "the-negotiator-1998": "The Negotiator",
+    "sphere-1998": "Sphere",
+    "eves-bayou-1997": "Eve's Bayou",
+    "one-eight-seven-1997": "One Eight Seven",
+    "hard-eight-1997": "Hard Eight",
+    "the-long-kiss-goodnight-1996": "The Long Kiss Goodnight",
+    "a-time-to-kill-1996": "A Time to Kill",
+    "the-great-white-hype-1996": "The Great White Hype",
+    "die-hard-with-a-vengeance-1995": "Die Hard: With a Vengeance",
+    "kiss-of-death-1995": "Kiss of Death",
+    "losing-isaiah-1995": "Losing Isaiah",
+    "pulp-fiction-1994": "Pulp Fiction",
+    "fresh-1994": "Fresh",
+    "true-romance-1993": "True Romance",
+    "jurassic-park-1993": "Jurassic Park",
+    "menace-ii-society-1993": "Menace II Society",
+    "amos-andrew-1993": "Amos & Andrew",
+    "national-lampoons-loaded-weapon-1-1993": "National Lampoon's Loaded Weapon 1",
+    "white-sands-1992": "White Sands",
+    "juice-1992": "Juice",
+    "strictly-business-1991": "Strictly Business",
+    "jungle-fever-1991": "Jungle Fever",
+    "the-return-of-superfly-1990": "The Return of Superfly",
+    "def-by-temptation-1990": "Def by Temptation",
+    "do-the-right-thing-1989": "Do the Right Thing",
+    "school-daze-1988": "School Daze",
+    "secret-invasion-2023-serie": "Secret Invasion",
+    "the-last-days-of-ptolemy-grey-2022-serie": "The Last Days of Ptolemy Grey",
+    "what-if-2021-serie": "What If...?",
+    "afro-samurai-2007-serie": "Afro Samurai",
     "mayday-2026": "Mayday",
     "spirited-2022": "Spirited",
     "the-adam-project-2022": "The Adam Project",
@@ -23382,6 +23634,1099 @@ function inyectarReparto(seccionFichaId, elenco, director) {
 }
 
 const REPARTO_PELICULAS = {
+    "the-beast-2026": {
+        director: "Renny Harlin",
+        elenco: [
+            { actor: "Samuel L. Jackson", personaje: "Presidente de los Estados Unidos" },
+            { actor: "Joel Kinnaman", personaje: "Agente Taft" },
+            { actor: "Guy Burnet", personaje: "El Profesional" },
+            { actor: "Eoin Macken", personaje: "Comando (voz)" },
+            { actor: "LaTanya Richardson Jackson", personaje: "Rosa" },
+            { actor: "Ken Myles", personaje: "Tacamo (voz)" }
+        ]
+    },
+    "just-play-dead-2026": {
+        director: "Martin Campbell",
+        elenco: [
+            { actor: "Samuel L. Jackson", personaje: "Jack Wolfe" },
+            { actor: "Eva Green", personaje: "Nora Wolfe" },
+            { actor: "María Pedraza", personaje: "Bianca" },
+            { actor: "Eoin Macken", personaje: "Dani" },
+            { actor: "Jason Fernández", personaje: "Chad" },
+            { actor: "Paulo Rivera", personaje: "Dr. Castro" }
+        ]
+    },
+    "afterburn-2025": {
+        director: "J.J. Perry",
+        elenco: [
+            { actor: "Dave Bautista", personaje: "Jake" },
+            { actor: "Olga Kurylenko", personaje: "Drea" },
+            { actor: "Kristofer Hivju", personaje: "General Volkov" },
+            { actor: "Samuel L. Jackson", personaje: "Valentine" },
+            { actor: "Daniel Bernhardt", personaje: "Gorynych" },
+            { actor: "Simon Merrells", personaje: "Comandante de tanque" }
+        ]
+    },
+    "the-unholy-trinity-2025": {
+        director: "Richard Gray",
+        elenco: [
+            { actor: "Pierce Brosnan", personaje: "Gabriel Dove" },
+            { actor: "Samuel L. Jackson", personaje: "San Cristóbal" },
+            { actor: "Brandon Lessard", personaje: "Henry Broadway" },
+            { actor: "Veronica Ferres", personaje: "Sarah Dove" },
+            { actor: "Gianni Capaldi", personaje: "Gideon" },
+            { actor: "Q'orianka Kilcher", personaje: "Cub Corredor" }
+        ]
+    },
+    "the-piano-lesson-2024": {
+        director: "Malcolm Washington",
+        elenco: [
+            { actor: "John David Washington", personaje: "Boy Willie" },
+            { actor: "Danielle Deadwyler", personaje: "Berniece Charles" },
+            { actor: "Samuel L. Jackson", personaje: "Doaker Charles" },
+            { actor: "Ray Fisher", personaje: "Lymon" },
+            { actor: "Michael Potts", personaje: "Wining Boy" },
+            { actor: "Corey Hawkins", personaje: "Avery" }
+        ]
+    },
+    "damaged-2024": {
+        director: "Terry McDonough",
+        elenco: [
+            { actor: "Samuel L. Jackson", personaje: "Dan Lawson" },
+            { actor: "Vincent Cassel", personaje: "Walker Bravo" },
+            { actor: "Gianni Capaldi", personaje: "Glen Boyd" },
+            { actor: "Kate Dickie", personaje: "Laura Kessler" },
+            { actor: "John Hannah", personaje: "Colin McGregor" },
+            { actor: "Laura Haddock", personaje: "Marie Boyd" }
+        ]
+    },
+    "argylle-2024": {
+        director: "Matthew Vaughn",
+        elenco: [
+            { actor: "Bryce Dallas Howard", personaje: "Elly Conway" },
+            { actor: "Sam Rockwell", personaje: "Aidan Wilde" },
+            { actor: "Henry Cavill", personaje: "Argylle" },
+            { actor: "Bryan Cranston", personaje: "Director Ritter" },
+            { actor: "Catherine O'Hara", personaje: "Ruth" },
+            { actor: "Samuel L. Jackson", personaje: "Alfie" }
+        ]
+    },
+    "the-marvels-2023": {
+        director: "Nia DaCosta",
+        elenco: [
+            { actor: "Brie Larson", personaje: "Carol Danvers / Capitana Marvel" },
+            { actor: "Teyonah Parris", personaje: "Monica Rambeau" },
+            { actor: "Iman Vellani", personaje: "Kamala Khan / Ms. Marvel" },
+            { actor: "Samuel L. Jackson", personaje: "Nick Fury" },
+            { actor: "Zawe Ashton", personaje: "Dar-Benn" },
+            { actor: "Gary Lewis", personaje: "Emperador Dro'ge" }
+        ]
+    },
+    "the-kill-room-2023": {
+        director: "Nicol Paone",
+        elenco: [
+            { actor: "Uma Thurman", personaje: "Patrice" },
+            { actor: "Joe Manganiello", personaje: "Reggie" },
+            { actor: "Samuel L. Jackson", personaje: "Gordon" },
+            { actor: "Maya Hawke", personaje: "Grace" },
+            { actor: "Debi Mazar", personaje: "La Kimono" },
+            { actor: "Dree Hemingway", personaje: "Anika" }
+        ]
+    },
+    "paws-of-fury-the-legend-of-hank-2022": {
+        director: "Mark Koetsier, Rob Minkoff, Chris Bailey",
+        elenco: [
+            { actor: "Michael Cera", personaje: "Hank (voz)" },
+            { actor: "Samuel L. Jackson", personaje: "Jimbo (voz)" },
+            { actor: "Ricky Gervais", personaje: "Ika Chu (voz)" },
+            { actor: "Kylie Kuioka", personaje: "Emiko (voz)" },
+            { actor: "Mel Brooks", personaje: "Shogun (voz)" },
+            { actor: "George Takei", personaje: "Ohga (voz)" }
+        ]
+    },
+    "the-prot-g-2021": {
+        director: "Martin Campbell",
+        elenco: [
+            { actor: "Maggie Q", personaje: "Anna" },
+            { actor: "Samuel L. Jackson", personaje: "Moody" },
+            { actor: "Michael Keaton", personaje: "Michael Rembrandt" },
+            { actor: "David Rintoul", personaje: "Edward Hayes" },
+            { actor: "Patrick Malahide", personaje: "Vohl" },
+            { actor: "Ray Fearon", personaje: "Duquet" }
+        ]
+    },
+    "spiral-from-the-book-of-saw-2021": {
+        director: "Darren Lynn Bousman",
+        elenco: [
+            { actor: "Chris Rock", personaje: "Zeke Banks" },
+            { actor: "Max Minghella", personaje: "William Schenk" },
+            { actor: "Samuel L. Jackson", personaje: "Marcus Banks" },
+            { actor: "Marisol Nichols", personaje: "Angie Garza" },
+            { actor: "Dan Petronijevic", personaje: "Marv Bozwick" },
+            { actor: "Richard Zeppieri", personaje: "Detective Fitch" }
+        ]
+    },
+    "the-banker-2020": {
+        director: "George Nolfi",
+        elenco: [
+            { actor: "Anthony Mackie", personaje: "Bernard Garrett" },
+            { actor: "Samuel L. Jackson", personaje: "Joe Morris" },
+            { actor: "Nicholas Hoult", personaje: "Matt Steiner" },
+            { actor: "Nia Long", personaje: "Eunice Garrett" },
+            { actor: "Scott Daniel Johnson", personaje: "Robert Florance Jr." },
+            { actor: "Jessie T. Usher", personaje: "Tony Jackson" }
+        ]
+    },
+    "star-wars-the-rise-of-skywalker-2019": {
+        director: "J.J. Abrams",
+        elenco: [
+            { actor: "Carrie Fisher", personaje: "General Leia Organa" },
+            { actor: "Mark Hamill", personaje: "Luke Skywalker" },
+            { actor: "Daisy Ridley", personaje: "Rey" },
+            { actor: "Adam Driver", personaje: "Kylo Ren / Ben Solo" },
+            { actor: "John Boyega", personaje: "Finn" },
+            { actor: "Samuel L. Jackson", personaje: "Mace Windu (voz)" }
+        ]
+    },
+    "captain-marvel-2019": {
+        director: "Ryan Fleck, Anna Boden",
+        elenco: [
+            { actor: "Brie Larson", personaje: "Carol Danvers / Vers / Capitana Marvel" },
+            { actor: "Samuel L. Jackson", personaje: "Nick Fury" },
+            { actor: "Ben Mendelsohn", personaje: "Talos / Keller" },
+            { actor: "Jude Law", personaje: "Yon-Rogg" },
+            { actor: "Annette Bening", personaje: "Inteligencia Suprema / Dra. Wendy Lawson" },
+            { actor: "Djimon Hounsou", personaje: "Korath" }
+        ]
+    },
+    "shaft-2019": {
+        director: "Tim Story",
+        elenco: [
+            { actor: "Samuel L. Jackson", personaje: "John Shaft" },
+            { actor: "Jessie T. Usher", personaje: "JJ Shaft" },
+            { actor: "Regina Hall", personaje: "Maya Babanikos" },
+            { actor: "Alexandra Shipp", personaje: "Sasha Arias" },
+            { actor: "Method Man", personaje: "Freddie P." },
+            { actor: "Richard Roundtree", personaje: "John Shaft Sr." }
+        ]
+    },
+    "spider-man-far-from-home-2019": {
+        director: "Jon Watts",
+        elenco: [
+            { actor: "Tom Holland", personaje: "Peter Parker / Spider-Man" },
+            { actor: "Jake Gyllenhaal", personaje: "Quentin Beck / Mysterio" },
+            { actor: "Samuel L. Jackson", personaje: "Nick Fury" },
+            { actor: "Marisa Tomei", personaje: "May Parker" },
+            { actor: "Jon Favreau", personaje: "Happy Hogan" },
+            { actor: "Zendaya", personaje: "MJ" }
+        ]
+    },
+    "incredibles-2-2018": {
+        director: "Brad Bird",
+        elenco: [
+            { actor: "Craig T. Nelson", personaje: "Bob Parr / Mr. Increíble (voz)" },
+            { actor: "Holly Hunter", personaje: "Helen Parr / Elastigirl (voz)" },
+            { actor: "Sarah Vowell", personaje: "Violeta Parr (voz)" },
+            { actor: "Huck Milner", personaje: "Dashiell 'Dash' Parr (voz)" },
+            { actor: "Catherine Keener", personaje: "Evelyn Deavor (voz)" },
+            { actor: "Samuel L. Jackson", personaje: "Lucius Best / Frozone (voz)" }
+        ]
+    },
+    "unicorn-store-2017": {
+        director: "Brie Larson",
+        elenco: [
+            { actor: "Brie Larson", personaje: "Kit" },
+            { actor: "Samuel L. Jackson", personaje: "El Vendedor" },
+            { actor: "Joan Cusack", personaje: "Gladys" },
+            { actor: "Bradley Whitford", personaje: "Gene" },
+            { actor: "Mamoudou Athie", personaje: "Virgil" },
+            { actor: "Hamish Linklater", personaje: "Gary" }
+        ]
+    },
+    "kong-skull-island-2017": {
+        director: "Jordan Vogt-Roberts",
+        elenco: [
+            { actor: "Tom Hiddleston", personaje: "Capitán James Conrad" },
+            { actor: "Samuel L. Jackson", personaje: "Teniente Coronel Preston Packard" },
+            { actor: "John Goodman", personaje: "Bill Randa" },
+            { actor: "Brie Larson", personaje: "Mason Weaver" },
+            { actor: "Jing Tian", personaje: "San Lin" },
+            { actor: "Toby Kebbell", personaje: "Mayor Jack Chapman / Kong (captura de movimiento)" }
+        ]
+    },
+    "xxx-return-of-xander-cage-2017": {
+        director: "D.J. Caruso",
+        elenco: [
+            { actor: "Vin Diesel", personaje: "Xander Cage" },
+            { actor: "Donnie Yen", personaje: "Xiang" },
+            { actor: "Ruby Rose", personaje: "Adele Wolff" },
+            { actor: "Deepika Padukone", personaje: "Serena Unger" },
+            { actor: "Toni Collette", personaje: "Jane Marke" },
+            { actor: "Samuel L. Jackson", personaje: "Agente Augustus Gibbons" }
+        ]
+    },
+    "miss-peregrines-home-for-peculiar-children-2016": {
+        director: "Tim Burton",
+        elenco: [
+            { actor: "Eva Green", personaje: "Miss Peregrine" },
+            { actor: "Asa Butterfield", personaje: "Jacob" },
+            { actor: "Samuel L. Jackson", personaje: "Barron" },
+            { actor: "Judi Dench", personaje: "Miss Avocet" },
+            { actor: "Rupert Everett", personaje: "Ornitólogo" },
+            { actor: "Chris O'Dowd", personaje: "Frank" }
+        ]
+    },
+    "cell-2016": {
+        director: "Tod Williams",
+        elenco: [
+            { actor: "John Cusack", personaje: "Clayton 'Clay' Riddell" },
+            { actor: "Samuel L. Jackson", personaje: "Thomas 'Tom' McCourt" },
+            { actor: "Isabelle Fuhrman", personaje: "Alice Maxwell" },
+            { actor: "Owen Teague", personaje: "Jordan" },
+            { actor: "Clark Sarullo", personaje: "Sharon Riddell" },
+            { actor: "Anthony Reynolds", personaje: "Ray" }
+        ]
+    },
+    "the-legend-of-tarzan-2016": {
+        director: "David Yates",
+        elenco: [
+            { actor: "Alexander Skarsgård", personaje: "John Clayton / Tarzán" },
+            { actor: "Christoph Waltz", personaje: "Capitán Leon Rom" },
+            { actor: "Samuel L. Jackson", personaje: "George Washington Williams" },
+            { actor: "Margot Robbie", personaje: "Jane Porter" },
+            { actor: "Djimon Hounsou", personaje: "Jefe Mbonga" },
+            { actor: "Jim Broadbent", personaje: "Primer Ministro" }
+        ]
+    },
+    "the-hateful-eight-2015": {
+        director: "Quentin Tarantino",
+        elenco: [
+            { actor: "Samuel L. Jackson", personaje: "Mayor Marquis Warren" },
+            { actor: "Kurt Russell", personaje: "John 'El Verdugo' Ruth" },
+            { actor: "Jennifer Jason Leigh", personaje: "Daisy Domergue" },
+            { actor: "Walton Goggins", personaje: "Sheriff Chris Mannix" },
+            { actor: "Demián Bichir", personaje: "Bob" },
+            { actor: "Tim Roth", personaje: "Oswaldo Mobray" }
+        ]
+    },
+    "chi-raq-2015": {
+        director: "Spike Lee",
+        elenco: [
+            { actor: "Teyonah Parris", personaje: "Lisístrata" },
+            { actor: "Nick Cannon", personaje: "Demetrius 'Chi-Raq' Dupree" },
+            { actor: "Wesley Snipes", personaje: "Sean 'Cyclops' Andrews" },
+            { actor: "Angela Bassett", personaje: "Srta. Helen Worthy" },
+            { actor: "Samuel L. Jackson", personaje: "Dolmedes" },
+            { actor: "John Cusack", personaje: "Padre Mike Corridan" }
+        ]
+    },
+    "barely-lethal-2015": {
+        director: "Kyle Newman",
+        elenco: [
+            { actor: "Hailee Steinfeld", personaje: "83 / Megan Walsh" },
+            { actor: "Sophie Turner", personaje: "84 / Heather" },
+            { actor: "Jessica Alba", personaje: "Victoria Knox" },
+            { actor: "Samuel L. Jackson", personaje: "Hardman" },
+            { actor: "Dove Cameron", personaje: "Liz Larson" },
+            { actor: "Thomas Mann", personaje: "Roger Marcus" }
+        ]
+    },
+    "kingsman-the-secret-service-2015": {
+        director: "Matthew Vaughn",
+        elenco: [
+            { actor: "Taron Egerton", personaje: "Gary 'Eggsy' Unwin" },
+            { actor: "Colin Firth", personaje: "Harry Hart / Galahad" },
+            { actor: "Samuel L. Jackson", personaje: "Valentine" },
+            { actor: "Mark Strong", personaje: "Merlin" },
+            { actor: "Sophie Cookson", personaje: "Roxy" },
+            { actor: "Sofia Boutella", personaje: "Gazelle" }
+        ]
+    },
+    "big-game-2014": {
+        director: "Jalmari Helander",
+        elenco: [
+            { actor: "Samuel L. Jackson", personaje: "Presidente William Alan Moore" },
+            { actor: "Onni Tommila", personaje: "Oskari" },
+            { actor: "Ray Stevenson", personaje: "Morris" },
+            { actor: "Victor Garber", personaje: "Vicepresidente" },
+            { actor: "Mehmet Kurtuluş", personaje: "Hazar" },
+            { actor: "Ted Levine", personaje: "General Underwood" }
+        ]
+    },
+    "kite-2014": {
+        director: "Ralph Ziman",
+        elenco: [
+            { actor: "Samuel L. Jackson", personaje: "Teniente Karl Aker" },
+            { actor: "Callan McAuliffe", personaje: "Oburi" },
+            { actor: "India Eisley", personaje: "Sawa" },
+            { actor: "Carl Beukes", personaje: "Vic Thornhill" },
+            { actor: "Jaco Muller", personaje: "Mikhal Kratsov" },
+            { actor: "Terence Bridgett", personaje: "Staggie / Sascha Steyns" }
+        ]
+    },
+    "robocop-2014": {
+        director: "José Padilha",
+        elenco: [
+            { actor: "Joel Kinnaman", personaje: "Alex Murphy / RoboCop" },
+            { actor: "Gary Oldman", personaje: "Dr. Dennett Norton" },
+            { actor: "Michael Keaton", personaje: "Raymond Sellars" },
+            { actor: "Abbie Cornish", personaje: "Clara Murphy" },
+            { actor: "Jackie Earle Haley", personaje: "Rick Mattox" },
+            { actor: "Samuel L. Jackson", personaje: "Pat Novak" }
+        ]
+    },
+    "reasonable-doubt-2014": {
+        director: "Peter Howitt",
+        elenco: [
+            { actor: "Samuel L. Jackson", personaje: "Clinton Davis" },
+            { actor: "Dominic Cooper", personaje: "Mitch Brockden" },
+            { actor: "Erin Karpluk", personaje: "Rachel Brockden" },
+            { actor: "Gloria Reuben", personaje: "Detective Blake Kanon" },
+            { actor: "Ryan Robbins", personaje: "Jimmy Logan" },
+            { actor: "Philippe Brenninkmeyer", personaje: "Fiscal Jones" }
+        ]
+    },
+    "oldboy-2013": {
+        director: "Spike Lee",
+        elenco: [
+            { actor: "Josh Brolin", personaje: "Joe Doucett" },
+            { actor: "Elizabeth Olsen", personaje: "Marie Sebastian" },
+            { actor: "Sharlto Copley", personaje: "Adrian Pryce" },
+            { actor: "Samuel L. Jackson", personaje: "Chaney" },
+            { actor: "Michael Imperioli", personaje: "Chucky" },
+            { actor: "Pom Klementieff", personaje: "Haeng-Bok" }
+        ]
+    },
+    "django-unchained-2012": {
+        director: "Quentin Tarantino",
+        elenco: [
+            { actor: "Jamie Foxx", personaje: "Django Freeman" },
+            { actor: "Christoph Waltz", personaje: "Dr. King Schultz" },
+            { actor: "Leonardo DiCaprio", personaje: "Calvin J. Candie" },
+            { actor: "Kerry Washington", personaje: "Broomhilda von Shaft" },
+            { actor: "Samuel L. Jackson", personaje: "Stephen" },
+            { actor: "Walton Goggins", personaje: "Billy Crash" }
+        ]
+    },
+    "zambezia-2012": {
+        director: "Wayne Thornley",
+        elenco: [
+            { actor: "Samuel L. Jackson", personaje: "Tendai (voz)" },
+            { actor: "Abigail Breslin", personaje: "Zoe (voz)" },
+            { actor: "Leonard Nimoy", personaje: "Sekhuru (voz)" },
+            { actor: "Jeremy Suarez", personaje: "Kai (voz)" },
+            { actor: "Jeff Goldblum", personaje: "Ajax (voz)" },
+            { actor: "Jenifer Lewis", personaje: "Gogo (voz)" }
+        ]
+    },
+    "the-samaritan-2012": {
+        director: "David Weaver",
+        elenco: [
+            { actor: "Samuel L. Jackson", personaje: "Foley" },
+            { actor: "Luke Kirby", personaje: "Ethan" },
+            { actor: "Ruth Negga", personaje: "Iris" },
+            { actor: "Tom Wilkinson", personaje: "Xavier" },
+            { actor: "A.C. Peterson", personaje: "Miro" },
+            { actor: "Gil Bellows", personaje: "Bill el cantinero" }
+        ]
+    },
+    "meeting-evil-2012": {
+        director: "Chris Fisher",
+        elenco: [
+            { actor: "Luke Wilson", personaje: "John" },
+            { actor: "Samuel L. Jackson", personaje: "Richie" },
+            { actor: "Leslie Bibb", personaje: "Joanie" },
+            { actor: "Peyton List", personaje: "Tammy Strate" },
+            { actor: "Muse Watson", personaje: "Frank" },
+            { actor: "Tracie Thoms", personaje: "Latisha Rogers" }
+        ]
+    },
+    "arena-2011": {
+        director: "Jonah Loop",
+        elenco: [
+            { actor: "Kellan Lutz", personaje: "David Lord" },
+            { actor: "Katia Winter", personaje: "Milla" },
+            { actor: "Johnny Messner", personaje: "Kaden" },
+            { actor: "Samuel L. Jackson", personaje: "Logan" },
+            { actor: "James Remar", personaje: "El Hombre Alto" },
+            { actor: "Daniel Dae Kim", personaje: "Taiga" }
+        ]
+    },
+    "captain-america-the-first-avenger-2011": {
+        director: "Joe Johnston",
+        elenco: [
+            { actor: "Chris Evans", personaje: "Capitán América / Steve Rogers" },
+            { actor: "Hayley Atwell", personaje: "Peggy Carter" },
+            { actor: "Sebastian Stan", personaje: "James Buchanan 'Bucky' Barnes" },
+            { actor: "Tommy Lee Jones", personaje: "Coronel Chester Phillips" },
+            { actor: "Hugo Weaving", personaje: "Johann Schmidt / Cráneo Rojo" },
+            { actor: "Samuel L. Jackson", personaje: "Nick Fury" }
+        ]
+    },
+    "the-other-guys-2010": {
+        director: "Adam McKay",
+        elenco: [
+            { actor: "Will Ferrell", personaje: "Detective Allen Gamble" },
+            { actor: "Mark Wahlberg", personaje: "Detective Terry Hoitz" },
+            { actor: "Eva Mendes", personaje: "Sheila Gamble" },
+            { actor: "Michael Keaton", personaje: "Capitán Gene Mauch" },
+            { actor: "Steve Coogan", personaje: "David Ershon" },
+            { actor: "Samuel L. Jackson", personaje: "P.K. Highsmith" }
+        ]
+    },
+    "unthinkable-2010": {
+        director: "Gregor Jordan",
+        elenco: [
+            { actor: "Samuel L. Jackson", personaje: "Henry Harold 'H' Humphries" },
+            { actor: "Carrie-Anne Moss", personaje: "Agente Helen Brody" },
+            { actor: "Michael Sheen", personaje: "Steven Arthur Younger" },
+            { actor: "Stephen Root", personaje: "Charles Thompson" },
+            { actor: "Lora Kojovic", personaje: "Rina Humphries" },
+            { actor: "Martin Donovan", personaje: "Jack Saunders" }
+        ]
+    },
+    "mother-and-child-2009": {
+        director: "Rodrigo García",
+        elenco: [
+            { actor: "Naomi Watts", personaje: "Elizabeth" },
+            { actor: "Annette Bening", personaje: "Karen" },
+            { actor: "Kerry Washington", personaje: "Lucy" },
+            { actor: "Jimmy Smits", personaje: "Paco" },
+            { actor: "Samuel L. Jackson", personaje: "Paul" },
+            { actor: "S. Epatha Merkerson", personaje: "Ada" }
+        ]
+    },
+    "astro-boy-2009": {
+        director: "David Bowers",
+        elenco: [
+            { actor: "Freddie Highmore", personaje: "Astro / Toby (voz)" },
+            { actor: "Kristen Bell", personaje: "Cora (voz)" },
+            { actor: "Nathan Lane", personaje: "Hamegg (voz)" },
+            { actor: "Eugene Levy", personaje: "Orrin (voz)" },
+            { actor: "Matt Lucas", personaje: "Sparx (voz)" },
+            { actor: "Bill Nighy", personaje: "Dr. Elefun / Robotsky (voz)" },
+            { actor: "Samuel L. Jackson", personaje: "Robot Líder (voz)" }
+        ]
+    },
+    "soul-men-2008": {
+        director: "Malcolm D. Lee",
+        elenco: [
+            { actor: "Samuel L. Jackson", personaje: "Louis Hinds" },
+            { actor: "Bernie Mac", personaje: "Floyd Henderson" },
+            { actor: "Sharon Leal", personaje: "Cleo" },
+            { actor: "Adam Herschman", personaje: "Phillip" },
+            { actor: "Sean Hayes", personaje: "Danny Epstein" },
+            { actor: "Affion Crockett", personaje: "Lester" }
+        ]
+    },
+    "lakeview-terrace-2008": {
+        director: "Neil LaBute",
+        elenco: [
+            { actor: "Samuel L. Jackson", personaje: "Abel Turner" },
+            { actor: "Patrick Wilson", personaje: "Chris Mattson" },
+            { actor: "Kerry Washington", personaje: "Lisa Mattson" },
+            { actor: "Ron Glass", personaje: "Harold Perreau" },
+            { actor: "Justin Chambers", personaje: "Donnie Eaton" },
+            { actor: "Jay Hernandez", personaje: "Javier Villareal" }
+        ]
+    },
+    "jumper-2008": {
+        director: "Doug Liman",
+        elenco: [
+            { actor: "Hayden Christensen", personaje: "David Rice" },
+            { actor: "Jamie Bell", personaje: "Griffin" },
+            { actor: "Samuel L. Jackson", personaje: "Roland" },
+            { actor: "Rachel Bilson", personaje: "Millie Harris" },
+            { actor: "Michael Rooker", personaje: "William Rice" },
+            { actor: "Diane Lane", personaje: "Mary Rice" }
+        ]
+    },
+    "cleaner-2007": {
+        director: "Renny Harlin",
+        elenco: [
+            { actor: "Samuel L. Jackson", personaje: "Tom Cutler" },
+            { actor: "Ed Harris", personaje: "Eddie Lorenzo" },
+            { actor: "Eva Mendes", personaje: "Ann Norcut" },
+            { actor: "Luis Guzmán", personaje: "Det. Jim Vargas" },
+            { actor: "Keke Palmer", personaje: "Rose Cutler" },
+            { actor: "Maggie Lawson", personaje: "Cherie" }
+        ]
+    },
+    "1408-2007": {
+        director: "Mikael Håfström",
+        elenco: [
+            { actor: "John Cusack", personaje: "Mike Enslin" },
+            { actor: "Samuel L. Jackson", personaje: "Olin" },
+            { actor: "Mary McCormack", personaje: "Lilly Enslin" },
+            { actor: "Jasmine Jessica Anthony", personaje: "Katie" },
+            { actor: "Tony Shalhoub", personaje: "Sam Farrell" },
+            { actor: "Len Cariou", personaje: "Padre de Mike" }
+        ]
+    },
+    "resurrecting-the-champ-2007": {
+        director: "Rod Lurie",
+        elenco: [
+            { actor: "Samuel L. Jackson", personaje: "Champ" },
+            { actor: "Josh Hartnett", personaje: "Erik Kenman Jr." },
+            { actor: "Alan Alda", personaje: "Ralph Metz" },
+            { actor: "Teri Hatcher", personaje: "Andrea Flak" },
+            { actor: "Kathryn Morris", personaje: "Joyce Kernan" },
+            { actor: "Dakota Goyo", personaje: "Teddy Kernan" }
+        ]
+    },
+    "black-snake-moan-2006": {
+        director: "Craig Brewer",
+        elenco: [
+            { actor: "Christina Ricci", personaje: "Rae" },
+            { actor: "Samuel L. Jackson", personaje: "Lazarus" },
+            { actor: "Justin Timberlake", personaje: "Ronnie Morgan" },
+            { actor: "S. Epatha Merkerson", personaje: "Angela" },
+            { actor: "John Cothran", personaje: "Reverendo R. L." },
+            { actor: "David Banner", personaje: "Tehronne" }
+        ]
+    },
+    "home-of-the-brave-2006": {
+        director: "Irwin Winkler",
+        elenco: [
+            { actor: "Samuel L. Jackson", personaje: "William Marsh" },
+            { actor: "Jessica Biel", personaje: "Vanessa Price" },
+            { actor: "Christina Ricci", personaje: "Sarah Schivino" },
+            { actor: "Victoria Rowell", personaje: "Penelope Marsh" },
+            { actor: "50 Cent", personaje: "Jamal Aiken" },
+            { actor: "Sam Jones", personaje: "Billy Marsh" }
+        ]
+    },
+    "snakes-on-a-plane-2006": {
+        director: "David R. Ellis",
+        elenco: [
+            { actor: "Samuel L. Jackson", personaje: "Neville Flynn" },
+            { actor: "Julianna Margulies", personaje: "Claire Miller" },
+            { actor: "Nathan Phillips", personaje: "Sean Jones" },
+            { actor: "Kenan Thompson", personaje: "Troy" },
+            { actor: "Rachel Blanchard", personaje: "Mercedes" },
+            { actor: "Flex Alexander", personaje: "Three G's" }
+        ]
+    },
+    "freedomland-2006": {
+        director: "Joe Roth",
+        elenco: [
+            { actor: "Samuel L. Jackson", personaje: "Lorenzo Council" },
+            { actor: "Julianne Moore", personaje: "Brenda Martin" },
+            { actor: "Edie Falco", personaje: "Karen Collucci" },
+            { actor: "Aunjanue Ellis-Taylor", personaje: "Felicia" },
+            { actor: "William Forsythe", personaje: "Boyle" },
+            { actor: "Anthony Mackie", personaje: "Billy Williams" }
+        ]
+    },
+    "the-man-2005": {
+        director: "Les Mayfield",
+        elenco: [
+            { actor: "Samuel L. Jackson", personaje: "Derrick Vann" },
+            { actor: "Eugene Levy", personaje: "Andy Fiddler" },
+            { actor: "Miguel Ferrer", personaje: "Agente Peters" },
+            { actor: "Luke Goss", personaje: "Joey Kane" },
+            { actor: "Susie Essman", personaje: "Teniente Rita Carbone" },
+            { actor: "Anthony Mackie", personaje: "Booty" }
+        ]
+    },
+    "xxx-state-of-the-union-2005": {
+        director: "Lee Tamahori",
+        elenco: [
+            { actor: "Ice Cube", personaje: "Darius Stone / xXx" },
+            { actor: "Samuel L. Jackson", personaje: "Agente Augustus Gibbons" },
+            { actor: "Willem Dafoe", personaje: "Gral. George Octavius Deckert" },
+            { actor: "Scott Speedman", personaje: "Agente Kyle Steele" },
+            { actor: "Peter Strauss", personaje: "Presidente James Sandford" },
+            { actor: "Xzibit", personaje: "Zeke" }
+        ]
+    },
+    "coach-carter-2005": {
+        director: "Thomas Carter",
+        elenco: [
+            { actor: "Samuel L. Jackson", personaje: "Ken Carter" },
+            { actor: "Rob Brown", personaje: "Kenyon Stone" },
+            { actor: "Robert Ri'chard", personaje: "Damien Carter" },
+            { actor: "Rick Gonzalez", personaje: "Timo Cruz" },
+            { actor: "Nana Gbewonyo", personaje: "Junior Battle" },
+            { actor: "Antwon Tanner", personaje: "Worm" }
+        ]
+    },
+    "the-incredibles-2004": {
+        director: "Brad Bird",
+        elenco: [
+            { actor: "Craig T. Nelson", personaje: "Bob Parr / Mr. Increíble (voz)" },
+            { actor: "Holly Hunter", personaje: "Helen Parr / Elastigirl (voz)" },
+            { actor: "Sarah Vowell", personaje: "Violeta Parr (voz)" },
+            { actor: "Spencer Fox", personaje: "Dashiell 'Dash' Parr (voz)" },
+            { actor: "Jason Lee", personaje: "Buddy Pine / Síndrome (voz)" },
+            { actor: "Samuel L. Jackson", personaje: "Lucius Best / Frozone (voz)" }
+        ]
+    },
+    "in-my-country-2004": {
+        director: "John Boorman",
+        elenco: [
+            { actor: "Samuel L. Jackson", personaje: "Langston Whitfield" },
+            { actor: "Juliette Binoche", personaje: "Anna Malan" },
+            { actor: "Brendan Gleeson", personaje: "De Jagar" },
+            { actor: "Langley Kirkwood", personaje: "Boetie" },
+            { actor: "Harriet Manamela", personaje: "Albertina Sobandla" },
+            { actor: "Warona Seane", personaje: "Traductora" }
+        ]
+    },
+    "kill-bill-vol-2-2004": {
+        director: "Quentin Tarantino",
+        elenco: [
+            { actor: "Uma Thurman", personaje: "Beatrix Kiddo / La Novia" },
+            { actor: "David Carradine", personaje: "Bill" },
+            { actor: "Daryl Hannah", personaje: "Elle Driver" },
+            { actor: "Michael Madsen", personaje: "Budd" },
+            { actor: "Gordon Liu", personaje: "Johnny Mo / Pai Mei" },
+            { actor: "Michael Parks", personaje: "Earl McGraw / Esteban Vihaio" },
+            { actor: "Samuel L. Jackson", personaje: "Rufus" }
+        ]
+    },
+    "twisted-2004": {
+        director: "Philip Kaufman",
+        elenco: [
+            { actor: "Ashley Judd", personaje: "Jessica Shepard" },
+            { actor: "Samuel L. Jackson", personaje: "John Mills" },
+            { actor: "Andy Garcia", personaje: "Mike Delmarco" },
+            { actor: "David Strathairn", personaje: "Dr. Melvin Frank" },
+            { actor: "Russell Wong", personaje: "Teniente Tong" },
+            { actor: "Mark Pellegrino", personaje: "Jimmy Schmidt" }
+        ]
+    },
+    "s-w-a-t-2003": {
+        director: "Clark Johnson",
+        elenco: [
+            { actor: "Samuel L. Jackson", personaje: "Sgto. Dan 'Hondo' Harrelson" },
+            { actor: "Colin Farrell", personaje: "Jim Street" },
+            { actor: "Michelle Rodriguez", personaje: "Chris Sanchez" },
+            { actor: "LL Cool J", personaje: "Deacon 'Deke' Kaye" },
+            { actor: "Josh Charles", personaje: "T.J. McCabe" },
+            { actor: "Jeremy Renner", personaje: "Brian Gamble" }
+        ]
+    },
+    "basic-2003": {
+        director: "John McTiernan",
+        elenco: [
+            { actor: "John Travolta", personaje: "Agente DEA Tom Hardy" },
+            { actor: "Connie Nielsen", personaje: "Cap. Julie Osborne" },
+            { actor: "Samuel L. Jackson", personaje: "Sgto. instructor Nathan West" },
+            { actor: "Tim Daly", personaje: "Coronel Bill Styles" },
+            { actor: "Giovanni Ribisi", personaje: "Teniente Levi Kendall" },
+            { actor: "Brian Van Holt", personaje: "Sgto. Ray Dunbar" }
+        ]
+    },
+    "xxx-2002": {
+        director: "Rob Cohen",
+        elenco: [
+            { actor: "Vin Diesel", personaje: "Xander Cage" },
+            { actor: "Asia Argento", personaje: "Yelena" },
+            { actor: "Marton Csokas", personaje: "Yorgi" },
+            { actor: "Samuel L. Jackson", personaje: "Agente Augustus Gibbons" },
+            { actor: "Michael Roof", personaje: "Agente Toby Lee Shavers" },
+            { actor: "Richy Müller", personaje: "Milan Sova" }
+        ]
+    },
+    "no-good-deed-2002": {
+        director: "Bob Rafelson",
+        elenco: [
+            { actor: "Samuel L. Jackson", personaje: "Jack Friar" },
+            { actor: "Milla Jovovich", personaje: "Erin" },
+            { actor: "Stellan Skarsgård", personaje: "Tyrone" },
+            { actor: "Doug Hutchison", personaje: "Hoop" },
+            { actor: "Joss Ackland", personaje: "Sr. Quarre" },
+            { actor: "Grace Zabriskie", personaje: "Sra. Quarre" }
+        ]
+    },
+    "the-51st-state-2001": {
+        director: "Ronny Yu",
+        elenco: [
+            { actor: "Samuel L. Jackson", personaje: "Elmo McElroy" },
+            { actor: "Robert Carlyle", personaje: "Felix DeSouza" },
+            { actor: "Emily Mortimer", personaje: "Dakota Parker" },
+            { actor: "Meat Loaf", personaje: "El Lagarto" },
+            { actor: "Rhys Ifans", personaje: "Iki" },
+            { actor: "Sean Pertwee", personaje: "Detective Virgil Kane" }
+        ]
+    },
+    "the-cavemans-valentine-2001": {
+        director: "Kasi Lemmons",
+        elenco: [
+            { actor: "Samuel L. Jackson", personaje: "Romulus" },
+            { actor: "Colm Feore", personaje: "Leppenraub" },
+            { actor: "Ann Magnuson", personaje: "Moira" },
+            { actor: "Aunjanue Ellis-Taylor", personaje: "Lulu" },
+            { actor: "Tamara Tunie", personaje: "Sheila" },
+            { actor: "Anthony Michael Hall", personaje: "Bob" }
+        ]
+    },
+    "unbreakable-2000": {
+        director: "M. Night Shyamalan",
+        elenco: [
+            { actor: "Bruce Willis", personaje: "David Dunn" },
+            { actor: "Samuel L. Jackson", personaje: "Elijah Price" },
+            { actor: "Robin Wright", personaje: "Audrey Dunn" },
+            { actor: "Spencer Treat Clark", personaje: "Joseph Dunn" },
+            { actor: "Charlayne Woodard", personaje: "Madre de Elijah" },
+            { actor: "Eamonn Walker", personaje: "Dr. Mathison" }
+        ]
+    },
+    "rules-of-engagement-2000": {
+        director: "William Friedkin",
+        elenco: [
+            { actor: "Tommy Lee Jones", personaje: "Coronel Hayes Lawrence 'Hodge' Hodges" },
+            { actor: "Samuel L. Jackson", personaje: "Coronel Terry L. Childers" },
+            { actor: "Guy Pearce", personaje: "Mayor Mark Biggs" },
+            { actor: "Ben Kingsley", personaje: "Embajador Mourain" },
+            { actor: "Bruce Greenwood", personaje: "Asesor de Seguridad Nacional Bill Sokal" },
+            { actor: "Anne Archer", personaje: "Sra. Mourain" }
+        ]
+    },
+    "deep-blue-sea-1999": {
+        director: "Renny Harlin",
+        elenco: [
+            { actor: "Saffron Burrows", personaje: "Dra. Susan McAlester" },
+            { actor: "Thomas Jane", personaje: "Carter Blake" },
+            { actor: "LL Cool J", personaje: "Preacher" },
+            { actor: "Samuel L. Jackson", personaje: "Russell Franklin" },
+            { actor: "Jacqueline McKenzie", personaje: "Janice Higgins" },
+            { actor: "Michael Rapaport", personaje: "Tom Scoggins" }
+        ]
+    },
+    "the-red-violin-1998": {
+        director: "François Girard",
+        elenco: [
+            { actor: "Samuel L. Jackson", personaje: "Charles Morritz" },
+            { actor: "Carlo Cecchi", personaje: "Nicolo Bussotti" },
+            { actor: "Irene Grazioli", personaje: "Anna Bussotti" },
+            { actor: "Anita Laurenzi", personaje: "Cesca" },
+            { actor: "Jean-Luc Bideau", personaje: "Georges Poussin" },
+            { actor: "Jason Flemyng", personaje: "Frederick Pope" }
+        ]
+    },
+    "the-negotiator-1998": {
+        director: "F. Gary Gray",
+        elenco: [
+            { actor: "Samuel L. Jackson", personaje: "Teniente Danny Roman" },
+            { actor: "Kevin Spacey", personaje: "Teniente Chris Sabian" },
+            { actor: "David Morse", personaje: "Comandante Adam Beck" },
+            { actor: "Ron Rifkin", personaje: "Comandante Grant Frost" },
+            { actor: "John Spencer", personaje: "Jefe Al Travis" },
+            { actor: "J.T. Walsh", personaje: "Inspector Terence Niebaum" }
+        ]
+    },
+    "sphere-1998": {
+        director: "Barry Levinson",
+        elenco: [
+            { actor: "Dustin Hoffman", personaje: "Dr. Norman Goodman" },
+            { actor: "Sharon Stone", personaje: "Dra. Elizabeth 'Beth' Halperin" },
+            { actor: "Samuel L. Jackson", personaje: "Dr. Harry Adams" },
+            { actor: "Peter Coyote", personaje: "Capitán Harold C. Barnes" },
+            { actor: "Liev Schreiber", personaje: "Dr. Ted Fielding" },
+            { actor: "Queen Latifah", personaje: "Alice 'Teeny' Fletcher" }
+        ]
+    },
+    "eves-bayou-1997": {
+        director: "Kasi Lemmons",
+        elenco: [
+            { actor: "Jurnee Smollett", personaje: "Eve Batiste" },
+            { actor: "Meagan Good", personaje: "Cisely Batiste" },
+            { actor: "Samuel L. Jackson", personaje: "Louis Batiste" },
+            { actor: "Lynn Whitfield", personaje: "Roz Batiste" },
+            { actor: "Debbi Morgan", personaje: "Mozelle Batiste Delacroix" },
+            { actor: "Jake Smollett", personaje: "Poe Batiste" }
+        ]
+    },
+    "one-eight-seven-1997": {
+        director: "Kevin Reynolds",
+        elenco: [
+            { actor: "Samuel L. Jackson", personaje: "Trevor" },
+            { actor: "John Heard", personaje: "Childress" },
+            { actor: "Kelly Rowan", personaje: "Ellen" },
+            { actor: "Clifton Collins Jr.", personaje: "Cesar" },
+            { actor: "Tony Plana", personaje: "Garcia" },
+            { actor: "Karina Arroyave", personaje: "Rita" }
+        ]
+    },
+    "hard-eight-1997": {
+        director: "Paul Thomas Anderson",
+        elenco: [
+            { actor: "Philip Baker Hall", personaje: "Sydney" },
+            { actor: "John C. Reilly", personaje: "John" },
+            { actor: "Gwyneth Paltrow", personaje: "Clementine" },
+            { actor: "Samuel L. Jackson", personaje: "Jimmy" },
+            { actor: "F. William Parker", personaje: "Rehén" },
+            { actor: "Philip Seymour Hoffman", personaje: "Joven jugador de dados" }
+        ]
+    },
+    "the-long-kiss-goodnight-1996": {
+        director: "Renny Harlin",
+        elenco: [
+            { actor: "Geena Davis", personaje: "Samantha Caine / Charly Baltimore" },
+            { actor: "Samuel L. Jackson", personaje: "Mitch Henessey" },
+            { actor: "Patrick Malahide", personaje: "Leland Perkins" },
+            { actor: "Craig Bierko", personaje: "Timothy" },
+            { actor: "Brian Cox", personaje: "Dr. Nathan Waldman" },
+            { actor: "Sharon Washington", personaje: "Fran Henessey" }
+        ]
+    },
+    "a-time-to-kill-1996": {
+        director: "Joel Schumacher",
+        elenco: [
+            { actor: "Matthew McConaughey", personaje: "Jake Brigance" },
+            { actor: "Sandra Bullock", personaje: "Ellen Roark" },
+            { actor: "Samuel L. Jackson", personaje: "Carl Lee Hailey" },
+            { actor: "Kevin Spacey", personaje: "Rufus Buckley" },
+            { actor: "Ashley Judd", personaje: "Carla Brigance" },
+            { actor: "Donald Sutherland", personaje: "Lucien Wilbanks" }
+        ]
+    },
+    "the-great-white-hype-1996": {
+        director: "Reginald Hudlin",
+        elenco: [
+            { actor: "Samuel L. Jackson", personaje: "Rev. Fred Sultan" },
+            { actor: "Jeff Goldblum", personaje: "Mitchell Kane" },
+            { actor: "Peter Berg", personaje: "Terry Conklin" },
+            { actor: "Corbin Bernsen", personaje: "Peter Prince" },
+            { actor: "Jon Lovitz", personaje: "Sol" },
+            { actor: "Cheech Marin", personaje: "Julio Escobar" }
+        ]
+    },
+    "die-hard-with-a-vengeance-1995": {
+        director: "John McTiernan",
+        elenco: [
+            { actor: "Bruce Willis", personaje: "John McClane" },
+            { actor: "Jeremy Irons", personaje: "Simon" },
+            { actor: "Samuel L. Jackson", personaje: "Zeus Carver" },
+            { actor: "Larry Bryggman", personaje: "Jefe Walter Cobb" },
+            { actor: "Graham Greene", personaje: "Joe Lambert" },
+            { actor: "Anthony Peck", personaje: "Ricky Walsh" }
+        ]
+    },
+    "kiss-of-death-1995": {
+        director: "Barbet Schroeder",
+        elenco: [
+            { actor: "David Caruso", personaje: "Jimmy Kilmartin" },
+            { actor: "Nicolas Cage", personaje: "Little Junior Brown" },
+            { actor: "Samuel L. Jackson", personaje: "Calvin Hart" },
+            { actor: "Helen Hunt", personaje: "Bev Kilmartin" },
+            { actor: "Kathryn Erbe", personaje: "Rosie Kilmartin" },
+            { actor: "Stanley Tucci", personaje: "Frank Zioli" }
+        ]
+    },
+    "losing-isaiah-1995": {
+        director: "Stephen Gyllenhaal",
+        elenco: [
+            { actor: "Jessica Lange", personaje: "Margaret Lewin" },
+            { actor: "Halle Berry", personaje: "Khaila Richards" },
+            { actor: "David Strathairn", personaje: "Charles Lewin" },
+            { actor: "Cuba Gooding Jr.", personaje: "Eddie Hughes" },
+            { actor: "Daisy Eagan", personaje: "Hannah Lewin" },
+            { actor: "Samuel L. Jackson", personaje: "Kadar Lewis" }
+        ]
+    },
+    "pulp-fiction-1994": {
+        director: "Quentin Tarantino",
+        elenco: [
+            { actor: "John Travolta", personaje: "Vincent Vega" },
+            { actor: "Samuel L. Jackson", personaje: "Jules Winnfield" },
+            { actor: "Uma Thurman", personaje: "Mia Wallace" },
+            { actor: "Bruce Willis", personaje: "Butch Coolidge" },
+            { actor: "Ving Rhames", personaje: "Marsellus Wallace" },
+            { actor: "Harvey Keitel", personaje: "El Lobo" }
+        ]
+    },
+    "fresh-1994": {
+        director: "Boaz Yakin",
+        elenco: [
+            { actor: "Sean Nelson", personaje: "Michael (Fresh)" },
+            { actor: "Giancarlo Esposito", personaje: "Esteban" },
+            { actor: "Samuel L. Jackson", personaje: "Sam" },
+            { actor: "N'Bushe Wright", personaje: "Nichole" },
+            { actor: "Ron Brice", personaje: "Corky" },
+            { actor: "Jean-Claude La Marre", personaje: "Jake" }
+        ]
+    },
+    "true-romance-1993": {
+        director: "Tony Scott",
+        elenco: [
+            { actor: "Christian Slater", personaje: "Clarence Worley" },
+            { actor: "Patricia Arquette", personaje: "Alabama Whitman" },
+            { actor: "Dennis Hopper", personaje: "Clifford Worley" },
+            { actor: "Val Kilmer", personaje: "Mentor" },
+            { actor: "Gary Oldman", personaje: "Drexl Spivey" },
+            { actor: "Samuel L. Jackson", personaje: "Big Don" }
+        ]
+    },
+    "jurassic-park-1993": {
+        director: "Steven Spielberg",
+        elenco: [
+            { actor: "Sam Neill", personaje: "Dr. Alan Grant" },
+            { actor: "Laura Dern", personaje: "Dra. Ellie Sattler" },
+            { actor: "Jeff Goldblum", personaje: "Dr. Ian Malcolm" },
+            { actor: "Richard Attenborough", personaje: "John Hammond" },
+            { actor: "Bob Peck", personaje: "Muldoon" },
+            { actor: "Samuel L. Jackson", personaje: "Ray Arnold" }
+        ]
+    },
+    "menace-ii-society-1993": {
+        director: "Albert Hughes, Allen Hughes",
+        elenco: [
+            { actor: "Tyrin Turner", personaje: "Caine 'Kaydee' Lawson" },
+            { actor: "Larenz Tate", personaje: "Kevin 'O-Dog'" },
+            { actor: "Glenn Plummer", personaje: "Pernell" },
+            { actor: "Jada Pinkett Smith", personaje: "Ronnie" },
+            { actor: "Samuel L. Jackson", personaje: "Tat Lawson" }
+        ]
+    },
+    "amos-andrew-1993": {
+        director: "E. Max Frye",
+        elenco: [
+            { actor: "Samuel L. Jackson", personaje: "Andrew Sterling" },
+            { actor: "Nicolas Cage", personaje: "Amos Odell" },
+            { actor: "Michael Lerner", personaje: "Phil Gillman" },
+            { actor: "Margaret Colin", personaje: "Judy Gillman" },
+            { actor: "Dabney Coleman", personaje: "Jefe de Policía Cecil Tolliver" },
+            { actor: "Brad Dourif", personaje: "Oficial Donnie Donaldson" }
+        ]
+    },
+    "national-lampoons-loaded-weapon-1-1993": {
+        director: "Gene Quintano",
+        elenco: [
+            { actor: "Emilio Estevez", personaje: "Jack Colt" },
+            { actor: "Samuel L. Jackson", personaje: "Wes Luger" },
+            { actor: "Jon Lovitz", personaje: "Becker" },
+            { actor: "Tim Curry", personaje: "Jigsaw" },
+            { actor: "Kathy Ireland", personaje: "Destiny Demeanor" },
+            { actor: "Frank McRae", personaje: "Capitán Doyle" }
+        ]
+    },
+    "white-sands-1992": {
+        director: "Roger Donaldson",
+        elenco: [
+            { actor: "Willem Dafoe", personaje: "Sheriff adjunto Ray Dolezal" },
+            { actor: "Mary Elizabeth Mastrantonio", personaje: "Lane Bodine" },
+            { actor: "Mickey Rourke", personaje: "Gorman Lennox" },
+            { actor: "Samuel L. Jackson", personaje: "Greg Meeker" },
+            { actor: "M. Emmet Walsh", personaje: "Bert Gibson" },
+            { actor: "James Rebhorn", personaje: "Agente del FBI Flynn" }
+        ]
+    },
+    "juice-1992": {
+        director: "Ernest R. Dickerson",
+        elenco: [
+            { actor: "Omar Epps", personaje: "Quincy 'Q' Powell" },
+            { actor: "Tupac Shakur", personaje: "Roland Bishop" },
+            { actor: "Khalil Kain", personaje: "Raheem Porter" },
+            { actor: "Jermaine Hopkins", personaje: "Steel" },
+            { actor: "Cindy Herron", personaje: "Yolanda" },
+            { actor: "Samuel L. Jackson", personaje: "Trip" }
+        ]
+    },
+    "strictly-business-1991": {
+        director: "Kevin Hooks",
+        elenco: [
+            { actor: "Joseph C. Phillips", personaje: "Waymon" },
+            { actor: "Halle Berry", personaje: "Natalie" },
+            { actor: "Tommy Davidson", personaje: "Bobby" },
+            { actor: "Anne-Marie Johnson", personaje: "Diedre" },
+            { actor: "Samuel L. Jackson", personaje: "Monroe" },
+            { actor: "Kim Coles", personaje: "Millicent" }
+        ]
+    },
+    "jungle-fever-1991": {
+        director: "Spike Lee",
+        elenco: [
+            { actor: "Wesley Snipes", personaje: "Flipper Purify" },
+            { actor: "Annabella Sciorra", personaje: "Angie Tucci" },
+            { actor: "Spike Lee", personaje: "Cyrus" },
+            { actor: "Ossie Davis", personaje: "Reverendo Purify" },
+            { actor: "Ruby Dee", personaje: "Lucinda Purify" },
+            { actor: "Samuel L. Jackson", personaje: "Gator Purify" }
+        ]
+    },
+    "the-return-of-superfly-1990": {
+        director: "Sig Shore",
+        elenco: [
+            { actor: "Nathan Purdee", personaje: "Priest / Superfly" },
+            { actor: "Margaret Avery", personaje: "Francine" },
+            { actor: "Leonard L. Thomas", personaje: "Joey Maxwell" },
+            { actor: "Christopher Curry", personaje: "Tom Perkins" },
+            { actor: "Carlos Carrasco", personaje: "Hector Estrada" },
+            { actor: "Samuel L. Jackson", personaje: "Nate Cabot" }
+        ]
+    },
+    "def-by-temptation-1990": {
+        director: "James Bond III",
+        elenco: [
+            { actor: "James Bond III", personaje: "Joel" },
+            { actor: "Kadeem Hardison", personaje: "K" },
+            { actor: "Bill Nunn", personaje: "Dougy" },
+            { actor: "Samuel L. Jackson", personaje: "Ministro Garth" },
+            { actor: "Minnie Gentry", personaje: "Abuela" },
+            { actor: "Rony Clanton", personaje: "Hombre casado" }
+        ]
+    },
+    "do-the-right-thing-1989": {
+        director: "Spike Lee",
+        elenco: [
+            { actor: "Danny Aiello", personaje: "Sal" },
+            { actor: "Ossie Davis", personaje: "Da Mayor" },
+            { actor: "Ruby Dee", personaje: "Mother Sister" },
+            { actor: "Richard Edson", personaje: "Vito" },
+            { actor: "Spike Lee", personaje: "Mookie" },
+            { actor: "Samuel L. Jackson", personaje: "Mister Señor Love Daddy" }
+        ]
+    },
+    "school-daze-1988": {
+        director: "Spike Lee",
+        elenco: [
+            { actor: "Laurence Fishburne", personaje: "Vaughn 'Dap' Dunlap" },
+            { actor: "Giancarlo Esposito", personaje: "Julian 'Dean Big Brother Almighty'" },
+            { actor: "Tisha Campbell", personaje: "Jane Toussaint" },
+            { actor: "Ossie Davis", personaje: "Entrenador Odom" },
+            { actor: "Joe Seneca", personaje: "Presidente Harold McPherson" },
+            { actor: "Samuel L. Jackson", personaje: "Leeds" }
+        ]
+    },
+    "secret-invasion-2023-serie": {
+        elenco: [
+            { actor: "Samuel L. Jackson", personaje: "Nick Fury" },
+            { actor: "Ben Mendelsohn", personaje: "Talos" },
+            { actor: "Kingsley Ben-Adir", personaje: "Gravik" },
+            { actor: "Killian Scott", personaje: "Pagon" },
+            { actor: "Samuel Adewunmi", personaje: "Beto" },
+            { actor: "Dermot Mulroney", personaje: "Presidente Ritson" }
+        ]
+    },
+    "the-last-days-of-ptolemy-grey-2022-serie": {
+        elenco: [
+            { actor: "Samuel L. Jackson", personaje: "Ptolemy Grey" },
+            { actor: "Dominique Fishback", personaje: "Robyn" },
+            { actor: "Cynthia Kaye McWilliams", personaje: "Sensia" },
+            { actor: "Damon Gupton", personaje: "Coydog" },
+            { actor: "Marsha Stephanie Blake", personaje: "Niecie" },
+            { actor: "Walton Goggins", personaje: "Dr. Rubin" }
+        ]
+    },
+    "what-if-2021-serie": {
+        elenco: [
+            { actor: "Jeffrey Wright", personaje: "El Vigilante (voz)" },
+            { actor: "Samuel L. Jackson", personaje: "Nick Fury (voz)" }
+        ]
+    },
+    "afro-samurai-2007-serie": {
+        elenco: [
+            { actor: "Samuel L. Jackson", personaje: "Afro Samurai / Ninja Ninja (voz)" },
+            { actor: "Phil LaMarr", personaje: "Hermano 1 / 3 / 5 (voz)" },
+            { actor: "Yuri Lowenthal", personaje: "Kuma / Jinno (voz)" },
+            { actor: "John DiMaggio", personaje: "Hermano 2 (voz)" },
+            { actor: "Terrence 'T.C.' Carson", personaje: "Maestro de la espada (voz)" },
+            { actor: "Ron Perlman", personaje: "Justice (voz)" }
+        ]
+    },
     "mayday-2026": {
         director: "Jonathan Goldstein, John Francis Daley",
         elenco: [
@@ -50097,6 +51442,16 @@ botonesFiltroRyanReynolds.forEach(boton => {
     });
 });
 inicializarFiltroTipoActor('seccion-ryan-reynolds', 'btn-filtro-ryanreynolds');
+
+const botonesFiltroSamuelLJackson = document.querySelectorAll('.btn-filtro-samuelljackson');
+botonesFiltroSamuelLJackson.forEach(boton => {
+    boton.addEventListener('click', function() {
+        botonesFiltroSamuelLJackson.forEach(b => b.classList.remove('activo'));
+        this.classList.add('activo');
+        aplicarFiltroTipoYDecadaActor('seccion-samuel-l-jackson', 'btn-filtro-samuelljackson');
+    });
+});
+inicializarFiltroTipoActor('seccion-samuel-l-jackson', 'btn-filtro-samuelljackson');
 
 const botonesFiltroZendaya = document.querySelectorAll('.btn-filtro-zendaya');
 botonesFiltroZendaya.forEach(boton => {
