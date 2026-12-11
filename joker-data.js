@@ -35,6 +35,11 @@ const JOKER_SERIES = [
     // false: cantidad de números (12) no figura en las fuentes consultadas; confirmar contra GCD. Debut oct. 2022 (límite Infinite Frontier / Dawn of DC).
     { vol: "jk-mwsl", nombre: "Joker: The Man Who Stopped Laughing", anios: "2022-2023", era: "infinite-frontier", rangos: [[1, 12]], verificado: false },
 ];
+// Portadas de Comic Vine (URL completa) para lo que Whakoom no tiene como edición USA.
+Object.entries({
+    "jk-devils-advocate": {"#1":"https://comicvine.gamespot.com/a/uploads/scale_large/8/84205/2888441-joker___devil_s_advocate_vol_1_1.jpg"},
+    "jk-last-laugh-sf": {"#1":"https://comicvine.gamespot.com/a/uploads/scale_large/5/50638/1331877-39930_20060909225609_large.jpg"}
+}).forEach(([v, m]) => { JOKER_PORTADAS[v] = Object.assign(JOKER_PORTADAS[v] || {}, m); });
 JOKER_SERIES.forEach(s => { s.portadas = JOKER_PORTADAS[s.vol]; });
 const JOKER_ENTRADAS = construirEntradasRun(JOKER_SERIES, "joker-run-usa");
 poblarBotonesVolumenRun("joker-run-usa", JOKER_SERIES);
