@@ -3010,6 +3010,70 @@ const listaMedia = [
     { titulo: "Avatar: Fire and Ash", categoria: "kate-winslet", subtipo: "2020", tipo: "Película", fichaTecnicaId: "avatar-fire-and-ash-2025", poster: "https://image.tmdb.org/t/p/w500/bRBeSHfGHwkEpImlhxPmOcUsaeg" },
     { titulo: "Goodbye June", categoria: "kate-winslet", subtipo: "2020", tipo: "Película", fichaTecnicaId: "goodbye-june-2025", poster: "https://image.tmdb.org/t/p/w500/ygsMOnttVCekvJZgvmnvaemxPHA" },
     { titulo: "The Pelicot Trial", categoria: "kate-winslet", subtipo: "2020", tipo: "Película", fichaTecnicaId: "the-pelicot-trial-2026", poster: "https://image.tmdb.org/t/p/w500/xUIx9A8nVQPSBUCH0Q7rZ34K7eC" },
+    { titulo: "Police Rescue: The Movie", categoria: "cate-blanchett", subtipo: "1990", tipo: "Película", fichaTecnicaId: "police-rescue-the-movie-1994", poster: "https://image.tmdb.org/t/p/w500/wf4yTVnQPvwyAztrNvPcvi4HBmQ" },
+    { titulo: "Heartland", categoria: "cate-blanchett", subtipo: "1990", tipo: "Serie", fichaTecnicaId: "heartland-1994-serie", poster: "https://image.tmdb.org/t/p/w500/2pQlHXvkaP27XbibNd6ylAyHre.jpg" },
+    { titulo: "Oscar and Lucinda", categoria: "cate-blanchett", subtipo: "1990", tipo: "Película", fichaTecnicaId: "oscar-and-lucinda-1997", poster: "https://image.tmdb.org/t/p/w500/9naDX3u4hsRM8jZ0Y7k5e2HAKmY" },
+    { titulo: "Thank God He Met Lizzie", categoria: "cate-blanchett", subtipo: "1990", tipo: "Película", fichaTecnicaId: "thank-god-he-met-lizzie-1997", poster: "https://image.tmdb.org/t/p/w500/2o4ohVahbI9B3At3TUt9cSrZhx2" },
+    { titulo: "Paradise Road", categoria: "cate-blanchett", subtipo: "1990", tipo: "Película", fichaTecnicaId: "paradise-road-1997", poster: "https://image.tmdb.org/t/p/w500/fArurZ0BPrxOKYYcjF6BZ4oXm0G" },
+    { titulo: "Elizabeth", categoria: "cate-blanchett", subtipo: "1990", tipo: "Película", fichaTecnicaId: "elizabeth-1998", poster: "https://image.tmdb.org/t/p/w500/qEk48VLOdibXFVIEzE9ETZUBcCs" },
+    { titulo: "An Ideal Husband", categoria: "cate-blanchett", subtipo: "1990", tipo: "Película", fichaTecnicaId: "an-ideal-husband-1999", poster: "https://image.tmdb.org/t/p/w500/Aac3Kw7qAszSotkTNle4bvu3uuH" },
+    { titulo: "Pushing Tin", categoria: "cate-blanchett", subtipo: "1990", tipo: "Película", fichaTecnicaId: "pushing-tin-1999", poster: "https://image.tmdb.org/t/p/w500/61FWajJNKeS27DO4KgvS5LUgcHh" },
+    { titulo: "The Talented Mr. Ripley", categoria: "cate-blanchett", subtipo: "1990", tipo: "Película", fichaTecnicaId: "the-talented-mr-ripley-1999", poster: "https://image.tmdb.org/t/p/w500/6ojHgqtIR41O2qLKa7LFUVj0cZa" },
+    { titulo: "The Man Who Cried", categoria: "cate-blanchett", subtipo: "2000", tipo: "Película", fichaTecnicaId: "the-man-who-cried-2000", poster: "https://image.tmdb.org/t/p/w500/CDX8xSVzufb32GGWdVH2H5eUGW" },
+    { titulo: "The Gift", categoria: "cate-blanchett", subtipo: "2000", tipo: "Película", fichaTecnicaId: "the-gift-2000", poster: "https://image.tmdb.org/t/p/w500/nQdBE1P0r4ZrgGqy5EX8sL2kXG6" },
+    { titulo: "Charlotte Gray", categoria: "cate-blanchett", subtipo: "2000", tipo: "Película", fichaTecnicaId: "charlotte-gray-2001", poster: "https://image.tmdb.org/t/p/w500/t1EZZr9dtIBYqobsX6SNpK736aP" },
+    { titulo: "The Lord of the Rings: The Fellowship of the Ring", categoria: "cate-blanchett", subtipo: "2000", tipo: "Película", fichaTecnicaId: "the-lord-of-the-rings-the-fellowship-of-the-ring-2001", poster: "https://image.tmdb.org/t/p/w500/6oom5QYQ2yQTMJIbnvbkBL9cHo6" },
+    { titulo: "Bandits", categoria: "cate-blanchett", subtipo: "2000", tipo: "Película", fichaTecnicaId: "bandits-2001", poster: "https://image.tmdb.org/t/p/w500/67AUAkiT4rbgqN7SNlIJn0zWZqU" },
+    { titulo: "The Shipping News", categoria: "cate-blanchett", subtipo: "2000", tipo: "Película", fichaTecnicaId: "the-shipping-news-2001", poster: "https://image.tmdb.org/t/p/w500/3IdEZw4YN4NfvjLRyZVWpI0z2IH" },
+    { titulo: "Heaven", categoria: "cate-blanchett", subtipo: "2000", tipo: "Película", fichaTecnicaId: "heaven-2002", poster: "https://image.tmdb.org/t/p/w500/xPdtOuGtcQt655uRrmIdBkSRmVx" },
+    { titulo: "The Lord of the Rings: The Two Towers", categoria: "cate-blanchett", subtipo: "2000", tipo: "Película", fichaTecnicaId: "the-lord-of-the-rings-the-two-towers-2002", poster: "https://image.tmdb.org/t/p/w500/5VTN0pR8gcqV3EPUHHfMGnJYN9L" },
+    { titulo: "The Lord of the Rings: The Return of the King", categoria: "cate-blanchett", subtipo: "2000", tipo: "Película", fichaTecnicaId: "the-lord-of-the-rings-the-return-of-the-king-2003", poster: "https://image.tmdb.org/t/p/w500/rCzpDGLbOoPwLjy3OAm5NUPOTrC" },
+    { titulo: "Veronica Guerin", categoria: "cate-blanchett", subtipo: "2000", tipo: "Película", fichaTecnicaId: "veronica-guerin-2003", poster: "https://image.tmdb.org/t/p/w500/1aJYz1YjcZggKsTJhCcYJ3adtcm" },
+    { titulo: "The Missing", categoria: "cate-blanchett", subtipo: "2000", tipo: "Película", fichaTecnicaId: "the-missing-2003", poster: "https://image.tmdb.org/t/p/w500/86s5nw5F1G8lJtEowO0LBB4hoBW" },
+    { titulo: "The Aviator", categoria: "cate-blanchett", subtipo: "2000", tipo: "Película", fichaTecnicaId: "the-aviator-2004", poster: "https://image.tmdb.org/t/p/w500/lx4kWcZc3o9PaNxlQpEJZM17XUI" },
+    { titulo: "Coffee and Cigarettes", categoria: "cate-blanchett", subtipo: "2000", tipo: "Película", fichaTecnicaId: "coffee-and-cigarettes-2004", poster: "https://image.tmdb.org/t/p/w500/pfG02QCsutx3PIxFS8UY4iM9AsS" },
+    { titulo: "The Life Aquatic with Steve Zissou", categoria: "cate-blanchett", subtipo: "2000", tipo: "Película", fichaTecnicaId: "the-life-aquatic-with-steve-zissou-2004", poster: "https://image.tmdb.org/t/p/w500/qZoFLNBC78jzboWeDH6Ha0qavF2" },
+    { titulo: "Little Fish", categoria: "cate-blanchett", subtipo: "2000", tipo: "Película", fichaTecnicaId: "little-fish-2005", poster: "https://image.tmdb.org/t/p/w500/d3ohsAq0DO5z5nTWVkEkzVg48DK" },
+    { titulo: "Notes on a Scandal", categoria: "cate-blanchett", subtipo: "2000", tipo: "Película", fichaTecnicaId: "notes-on-a-scandal-2006", poster: "https://image.tmdb.org/t/p/w500/ymFybaA0r7MpwWnmUCFHYAT6Djb" },
+    { titulo: "Babel", categoria: "cate-blanchett", subtipo: "2000", tipo: "Película", fichaTecnicaId: "babel-2006", poster: "https://image.tmdb.org/t/p/w500/fCHqcBl1LFDIGurUDEdFCpkYTnH" },
+    { titulo: "The Good German", categoria: "cate-blanchett", subtipo: "2000", tipo: "Película", fichaTecnicaId: "the-good-german-2006", poster: "https://image.tmdb.org/t/p/w500/3LjHC2CWDkzoiPehf3GViujws0" },
+    { titulo: "Elizabeth: The Golden Age", categoria: "cate-blanchett", subtipo: "2000", tipo: "Película", fichaTecnicaId: "elizabeth-the-golden-age-2007", poster: "https://image.tmdb.org/t/p/w500/s32iOwjUdeGDxQuGGqWcOMk0irP" },
+    { titulo: "I'm Not There", categoria: "cate-blanchett", subtipo: "2000", tipo: "Película", fichaTecnicaId: "im-not-there-2007", poster: "https://image.tmdb.org/t/p/w500/bucgvB7gQqcl1m71efHkenfIMTj" },
+    { titulo: "Indiana Jones and the Kingdom of the Crystal Skull", categoria: "cate-blanchett", subtipo: "2000", tipo: "Película", fichaTecnicaId: "indiana-jones-and-the-kingdom-of-the-crystal-skull-2008", poster: "https://image.tmdb.org/t/p/w500/56As6XEM1flWvprX4LgkPl8ii4K" },
+    { titulo: "The Curious Case of Benjamin Button", categoria: "cate-blanchett", subtipo: "2000", tipo: "Película", fichaTecnicaId: "the-curious-case-of-benjamin-button-2008", poster: "https://image.tmdb.org/t/p/w500/26wEWZYt6yJkwRVkjcbwJEFh9IS" },
+    { titulo: "Robin Hood", categoria: "cate-blanchett", subtipo: "2010", tipo: "Película", fichaTecnicaId: "robin-hood-2010", poster: "https://image.tmdb.org/t/p/w500/9NS5QGOfck24yL3bZqWeW06PgPC" },
+    { titulo: "Hanna", categoria: "cate-blanchett", subtipo: "2010", tipo: "Película", fichaTecnicaId: "hanna-2011", poster: "https://image.tmdb.org/t/p/w500/6QDeHwBXDHbCbuzStgUpuUAqnap" },
+    { titulo: "The Hobbit: An Unexpected Journey", categoria: "cate-blanchett", subtipo: "2010", tipo: "Película", fichaTecnicaId: "the-hobbit-an-unexpected-journey-2012", poster: "https://image.tmdb.org/t/p/w500/yHA9Fc37VmpUA5UncTxxo3rTGVA" },
+    { titulo: "The Hobbit: The Desolation of Smaug", categoria: "cate-blanchett", subtipo: "2010", tipo: "Película", fichaTecnicaId: "the-hobbit-the-desolation-of-smaug-2013", poster: "https://image.tmdb.org/t/p/w500/xQYiXsheRCDBA39DOrmaw1aSpbk" },
+    { titulo: "Blue Jasmine", categoria: "cate-blanchett", subtipo: "2010", tipo: "Película", fichaTecnicaId: "blue-jasmine-2013", poster: "https://image.tmdb.org/t/p/w500/kh0q3HD0WQhfbdPx0zG0a0nb9gH" },
+    { titulo: "The Hobbit: The Battle of the Five Armies", categoria: "cate-blanchett", subtipo: "2010", tipo: "Película", fichaTecnicaId: "the-hobbit-the-battle-of-the-five-armies-2014", poster: "https://image.tmdb.org/t/p/w500/xT98tLqatZPQApyRmlPL12LtiWp" },
+    { titulo: "How to Train Your Dragon 2", categoria: "cate-blanchett", subtipo: "2010", tipo: "Película", fichaTecnicaId: "how-to-train-your-dragon-2-2014", poster: "https://image.tmdb.org/t/p/w500/d13Uj86LdbDLrfDoHR5aDOFYyJC" },
+    { titulo: "The Monuments Men", categoria: "cate-blanchett", subtipo: "2010", tipo: "Película", fichaTecnicaId: "the-monuments-men-2014", poster: "https://image.tmdb.org/t/p/w500/wiWAg4mKV2S4vImPxsPRIdj2R2B" },
+    { titulo: "Truth", categoria: "cate-blanchett", subtipo: "2010", tipo: "Película", fichaTecnicaId: "truth-2015", poster: "https://image.tmdb.org/t/p/w500/qmpMRABYbQjgtxwJ6xMPc8KskzA" },
+    { titulo: "Cinderella", categoria: "cate-blanchett", subtipo: "2010", tipo: "Película", fichaTecnicaId: "cinderella-2015", poster: "https://image.tmdb.org/t/p/w500/j91LJmcWo16CArFOoapsz84bwxb" },
+    { titulo: "Carol", categoria: "cate-blanchett", subtipo: "2010", tipo: "Película", fichaTecnicaId: "carol-2015", poster: "https://image.tmdb.org/t/p/w500/cJeled7EyPdur6TnCA5GYg0UVna" },
+    { titulo: "Knight of Cups", categoria: "cate-blanchett", subtipo: "2010", tipo: "Película", fichaTecnicaId: "knight-of-cups-2015", poster: "https://image.tmdb.org/t/p/w500/xejFBC19Nc7Xi1MiIvcf84ZCy2g" },
+    { titulo: "Thor: Ragnarok", categoria: "cate-blanchett", subtipo: "2010", tipo: "Película", fichaTecnicaId: "thor-ragnarok-2017", poster: "https://image.tmdb.org/t/p/w500/rzRwTcFvttcN1ZpX2xv4j3tSdJu" },
+    { titulo: "Manifesto", categoria: "cate-blanchett", subtipo: "2010", tipo: "Película", fichaTecnicaId: "manifesto-2017", poster: "https://image.tmdb.org/t/p/w500/eszm6c7GxD0ztbRQpqkG04P8iui" },
+    { titulo: "Song to Song", categoria: "cate-blanchett", subtipo: "2010", tipo: "Película", fichaTecnicaId: "song-to-song-2017", poster: "https://image.tmdb.org/t/p/w500/itmaNi14GyWguTOywZ0mMzyScW9" },
+    { titulo: "Ocean's Eight", categoria: "cate-blanchett", subtipo: "2010", tipo: "Película", fichaTecnicaId: "oceans-eight-2018", poster: "https://image.tmdb.org/t/p/w500/MvYpKlpFukTivnlBhizGbkAe3v" },
+    { titulo: "The House with a Clock in Its Walls", categoria: "cate-blanchett", subtipo: "2010", tipo: "Película", fichaTecnicaId: "the-house-with-a-clock-in-its-walls-2018", poster: "https://image.tmdb.org/t/p/w500/qM66Hv4ByAxnilr0jaqCA9uOD4Y" },
+    { titulo: "Mowgli: Legend of the Jungle", categoria: "cate-blanchett", subtipo: "2010", tipo: "Película", fichaTecnicaId: "mowgli-legend-of-the-jungle-2018", poster: "https://image.tmdb.org/t/p/w500/clRnzMsFoMIdC7I5JsG6dnnHH8l" },
+    { titulo: "How to Train Your Dragon: The Hidden World", categoria: "cate-blanchett", subtipo: "2010", tipo: "Película", fichaTecnicaId: "how-to-train-your-dragon-the-hidden-world-2019", poster: "https://image.tmdb.org/t/p/w500/xvx4Yhf0DVH8G4LzNISpMfFBDy2" },
+    { titulo: "Where'd You Go, Bernadette", categoria: "cate-blanchett", subtipo: "2010", tipo: "Película", fichaTecnicaId: "whered-you-go-bernadette-2019", poster: "https://image.tmdb.org/t/p/w500/BziuuZULnGmTRLthEty1QdKSEo" },
+    { titulo: "Mrs. America", categoria: "cate-blanchett", subtipo: "2020", tipo: "Serie", fichaTecnicaId: "mrs-america-2020-serie", poster: "https://image.tmdb.org/t/p/w500/82OxxE93DG0ArPj7JvOeNEBW8iT.jpg" },
+    { titulo: "Stateless", categoria: "cate-blanchett", subtipo: "2020", tipo: "Serie", fichaTecnicaId: "stateless-2020-serie", poster: "https://image.tmdb.org/t/p/w500/i3GrdpvcYEIS3INh1Pj9sikcRIA.jpg" },
+    { titulo: "Don't Look Up", categoria: "cate-blanchett", subtipo: "2020", tipo: "Película", fichaTecnicaId: "dont-look-up-2021", poster: "https://image.tmdb.org/t/p/w500/th4E1yqsE8DGpAseLiUrI60Hf8V" },
+    { titulo: "Nightmare Alley", categoria: "cate-blanchett", subtipo: "2020", tipo: "Película", fichaTecnicaId: "nightmare-alley-2021", poster: "https://image.tmdb.org/t/p/w500/vfn1feL0V9HNSXuLLpaxAW8O6LO" },
+    { titulo: "TÁR", categoria: "cate-blanchett", subtipo: "2020", tipo: "Película", fichaTecnicaId: "t-r-2022", poster: "https://image.tmdb.org/t/p/w500/dRVAlaU0vbG6hMf2K45NSiIyoUe" },
+    { titulo: "Guillermo del Toro's Pinocchio", categoria: "cate-blanchett", subtipo: "2020", tipo: "Película", fichaTecnicaId: "guillermo-del-toros-pinocchio-2022", poster: "https://image.tmdb.org/t/p/w500/vx1u0uwxdlhV2MUzj4VlcMB0N6m" },
+    { titulo: "The School for Good and Evil", categoria: "cate-blanchett", subtipo: "2020", tipo: "Película", fichaTecnicaId: "the-school-for-good-and-evil-2022", poster: "https://image.tmdb.org/t/p/w500/6oZeEu1GDILdwezmZ5e2xWISf1C" },
+    { titulo: "The New Boy", categoria: "cate-blanchett", subtipo: "2020", tipo: "Película", fichaTecnicaId: "the-new-boy-2023", poster: "https://image.tmdb.org/t/p/w500/r0hNRXZtGaON1wBPqPI4oe1V4CU" },
+    { titulo: "Borderlands", categoria: "cate-blanchett", subtipo: "2020", tipo: "Película", fichaTecnicaId: "borderlands-2024", poster: "https://image.tmdb.org/t/p/w500/4JGoZu1ZKFpMJTWAP35PCfkMgu8" },
+    { titulo: "Rumours", categoria: "cate-blanchett", subtipo: "2020", tipo: "Película", fichaTecnicaId: "rumours-2024", poster: "https://image.tmdb.org/t/p/w500/lAjLzQDyUXxCH4tOBxkRYDbBpY" },
+    { titulo: "Disclaimer", categoria: "cate-blanchett", subtipo: "2020", tipo: "Serie", fichaTecnicaId: "disclaimer-2024-serie", poster: "https://image.tmdb.org/t/p/w500/6TdW4T2EsnhXrPQccB8szK93UhF.jpg" },
+    { titulo: "Black Bag", categoria: "cate-blanchett", subtipo: "2020", tipo: "Película", fichaTecnicaId: "black-bag-2025", poster: "https://image.tmdb.org/t/p/w500/hHPovtU4b96LHcoeEwRkGHI5btw" },
+    { titulo: "Father Mother Sister Brother", categoria: "cate-blanchett", subtipo: "2020", tipo: "Película", fichaTecnicaId: "father-mother-sister-brother-2025", poster: "https://image.tmdb.org/t/p/w500/96O3Ol3f2veMxAxYqsML8rOumB9" },
     { titulo: "Pennyworth", categoria: "emma-corrin", subtipo: "2010", tipo: "Serie", fichaTecnicaId: "pennyworth", poster: "https://image.tmdb.org/t/p/w500/sF14a0UUhdLmDMv5vQ3QudoM31w.jpg" },
     { titulo: "Misbehaviour", categoria: "emma-corrin", subtipo: "2020", tipo: "Película", fichaTecnicaId: "misbehaviour-2020", poster: "https://image.tmdb.org/t/p/w500/1whMBmSZgT6lQTuUooB9fAgOvR9.jpg" },
     { titulo: "The Crown", categoria: "emma-corrin", subtipo: "2020", tipo: "Serie", fichaTecnicaId: "the-crown-serie", poster: "https://image.tmdb.org/t/p/w500/7IbBxgYjpOp0i6BT1GRhrQ5EHBt.jpg" },
@@ -7700,6 +7764,16 @@ const colecciones = [
         peliculas: []
     },
     {
+        id: "cate-blanchett",
+        titulo: "Cate Blanchett",
+        categoria: "actores",
+        poster: "https://image.tmdb.org/t/p/w500/cJeled7EyPdur6TnCA5GYg0UVna",
+        esContenedor: true,
+        etiqueta: "Actor",
+        progresoCategoria: "cate-blanchett",
+        peliculas: []
+    },
+    {
         id: "emma-corrin",
         titulo: "Emma Corrin",
         categoria: "actores",
@@ -11772,6 +11846,7 @@ function abrirColeccion(colId) {
         'keanu-reeves': '.btn-filtro-keanureeves[data-tipo="2020"]',
         'johnny-depp': '.btn-filtro-johnnydepp[data-tipo="2020"]',
         'kate-winslet': '.btn-filtro-katewinslet[data-tipo="2020"]',
+        'cate-blanchett': '.btn-filtro-cateblanchett[data-tipo="2020"]',
         'emma-corrin': '.btn-filtro-corrin[data-tipo="2020"]',
         'harrison-ford': '.btn-filtro-harrisonford[data-tipo="2020"]',
         'ewan-mcgregor': '.btn-filtro-mcgregor[data-tipo="2020"]',
@@ -12122,6 +12197,7 @@ function renderizarContenido() {
         "keanu-reeves": "seccion-keanu-reeves",
         "johnny-depp": "seccion-johnny-depp",
         "kate-winslet": "seccion-kate-winslet",
+        "cate-blanchett": "seccion-cate-blanchett",
         "emma-corrin": "seccion-emma-corrin",
         "harrison-ford": "seccion-harrison-ford",
         "ewan-mcgregor": "seccion-ewan-mcgregor",
@@ -14028,6 +14104,7 @@ var ORDEN_LANZAMIENTO_CARTILLAS = {
     "seccion-keanu-reeves": {"Toy Story 5": "2026-01-01", "Outcome": "2026-01-01", "Good Fortune": "2025-01-01", "Ballerina": "2025-01-01", "Sonic the Hedgehog 3": "2024-01-01", "John Wick: Chapter 4": "2023-01-01", "DC League of Super-Pets": "2022-07-29", "The Matrix Resurrections": "2021-01-01", "Bill & Ted Face the Music": "2020-08-28", "The SpongeBob Movie: Sponge on the Run": "2021-02-27", "Toy Story 4": "2019-01-01", "Always Be My Maybe": "2019-05-31", "John Wick: Chapter 3 - Parabellum": "2019-01-01", "Replicas": "2019-01-11", "Destination Wedding": "2018-08-24", "Siberia": "2018-07-13", "The Bad Batch": "2017-06-23", "A Happening of Monumental Proportions": "2017-05-05", "John Wick: Chapter 2": "2017-01-01", "To the Bone": "2017-01-22", "Keanu": "2016-04-29", "The Neon Demon": "2016-06-24", "The Whole Truth": "2016-10-21", "Exposed": "2016-01-22", "Knock Knock": "2015-01-01", "John Wick": "2014-01-01", "47 Ronin": "2013-01-01", "Man of Tai Chi": "2013-01-01", "Generation Um...": "2013-05-02", "Henry's Crime": "2011-04-08", "The Private Lives of Pippa Lee": "2009-07-07", "The Day the Earth Stood Still": "2008-12-12", "Street Kings": "2008-01-01", "A Scanner Darkly": "2006-01-01", "The Lake House": "2006-01-01", "Thumbsucker": "2005-09-16", "Constantine": "2005-01-01", "Something's Gotta Give": "2003-12-12", "The Matrix Revolutions": "2003-11-05", "The Matrix Reloaded": "2003-05-15", "Hardball": "2001-09-14", "Sweet November": "2001-02-16", "The Gift": "2000-12-22", "The Watcher": "2000-09-08", "The Replacements": "2000-08-11", "The Matrix": "1999-01-01", "The Last Time I Committed Suicide": "1997-06-20", "Feeling Minnesota": "1996-09-13", "Chain Reaction": "1996-01-01", "A Walk in the Clouds": "1995-08-11", "Johnny Mnemonic": "1995-05-26", "Speed": "1994-06-09", "Even Cowgirls Get the Blues": "1994-05-13", "Little Buddha": "1994-05-27", "Bram Stoker's Dracula": "1992-01-01", "Bill & Ted's Bogus Journey": "1991-07-19", "Point Break": "1991-07-12", "My Own Private Idaho": "1991-01-01", "Tune in Tomorrow...": "1990-10-26", "I Love You to Death": "1990-04-06", "Parenthood": "1989-07-31", "Bill & Ted's Excellent Adventure": "1989-02-17", "Dangerous Liaisons": "1988-12-21", "The Prince of Pennsylvania": "1988-10-10", "Permanent Record": "1988-04-22", "The Night Before": "1988-04-15", "River's Edge": "1987-05-08", "Youngblood": "1986-01-31", "Babes in Toyland": "1986-12-19", "The Brotherhood of Justice": "1986-05-18", "Under the Influence": "1986-09-28", "Act of Vengeance": "1986-04-20", "The Devil's Advocate": "1997-01-01", "Much Ado About Nothing": "1993-05-07"},
     "seccion-johnny-depp": {"Ebenezer": "2026-01-01", "Jeanne du Barry": "2023-01-01", "Waiting for the Barbarians": "2020-01-01", "Minamata": "2020-01-01", "The Professor": "2019-05-17", "Fantastic Beasts: The Crimes of Grindelwald": "2018-11-16", "London Fields": "2018-01-01", "City of Lies": "2021-03-19", "Sherlock Gnomes": "2018-03-23", "Murder on the Orient Express": "2017-11-10", "Pirates of the Caribbean: Dead Men Tell No Tales": "2017-05-26", "Fantastic Beasts and Where to Find Them": "2016-01-01", "Yoga Hosers": "2016-09-02", "Alice Through the Looking Glass": "2016-01-01", "Black Mass": "2015-01-01", "Mortdecai": "2015-01-01", "Into the Woods": "2014-12-25", "Tusk": "2014-01-01", "Transcendence": "2014-04-17", "Lucky Them": "2014-05-30", "The Lone Ranger": "2013-01-01", "Dark Shadows": "2012-01-01", "The Rum Diary": "2011-10-27", "Pirates of the Caribbean: On Stranger Tides": "2011-01-01", "Rango": "2011-03-03", "The Tourist": "2010-01-01", "Alice in Wonderland": "2010-03-05", "The Imaginarium of Doctor Parnassus": "2009-01-01", "Public Enemies": "2009-01-01", "Sweeney Todd: The Demon Barber of Fleet Street": "2007-12-21", "Pirates of the Caribbean: At World's End": "2007-05-25", "Pirates of the Caribbean: Dead Man's Chest": "2006-01-01", "Corpse Bride": "2005-01-01", "Charlie and the Chocolate Factory": "2005-01-01", "Finding Neverland": "2004-01-01", "The Libertine": "2004-09-16", "Secret Window": "2004-01-01", "Once Upon a Time in Mexico": "2003-09-11", "Pirates of the Caribbean: The Curse of the Black Pearl": "2003-01-01", "Blow": "2001-01-01", "From Hell": "2001-10-19", "Chocolat": "2000-01-01", "Before Night Falls": "2000-12-22", "The Man Who Cried": "2000-01-01", "Sleepy Hollow": "1999-01-01", "The Astronaut's Wife": "1999-01-01", "The Ninth Gate": "1999-01-01", "Fear and Loathing in Las Vegas": "1998-01-01", "The Brave": "1997-01-01", "Donnie Brasco": "1997-01-01", "Dead Man": "1996-05-05", "Nick of Time": "1995-11-22", "Don Juan DeMarco": "1994-10-12", "Ed Wood": "1994-01-01", "What's Eating Gilbert Grape": "1993-12-17", "Benny & Joon": "1993-04-16", "Arizona Dream": "1993-01-01", "Edward Scissorhands": "1990-12-07", "Cry-Baby": "1990-01-01", "Platoon": "1986-01-01", "A Nightmare on Elm Street": "1984-01-01", "Slow Burn": "1986-06-29", "R.P.G.": "1986-04-04"},
     "seccion-kate-winslet": {"The Pelicot Trial": "2026-01-01", "Avatar: Fire and Ash": "2025-01-01", "Goodbye June": "2025-01-01", "Lee": "2024-01-01", "Avatar: The Way of Water": "2022-01-01", "Black Beauty": "2020-11-27", "Ammonite": "2020-01-01", "Blackbird": "2019-10-12", "Manou the Swift": "2019-01-01", "Wonder Wheel": "2017-12-01", "The Mountain Between Us": "2017-10-06", "Collateral Beauty": "2016-12-16", "Triple 9": "2016-02-26", "The Dressmaker": "2015-01-01", "Steve Jobs": "2015-01-01", "A Little Chaos": "2015-01-01", "Insurgent": "2015-01-01", "Divergent": "2014-03-21", "Labor Day": "2013-01-01", "Carnage": "2011-01-01", "Contagion": "2011-09-09", "Revolutionary Road": "2008-12-19", "The Reader": "2008-12-10", "The Holiday": "2006-12-08", "Flushed Away": "2006-01-01", "Little Children": "2006-10-06", "All the King's Men": "2006-09-10", "Romance & Cigarettes": "2006-01-01", "Eternal Sunshine of the Spotless Mind": "2004-03-19", "Finding Neverland": "2004-01-01", "The Life of David Gale": "2003-02-21", "Christmas Carol: The Movie": "2001-01-01", "Iris": "2001-12-14", "Enigma": "2001-01-22", "Quills": "2000-11-22", "Holy Smoke": "1999-01-01", "Hideous Kinky": "1999-01-01", "Titanic": "1997-01-01", "Hamlet": "1996-12-25", "Jude": "1996-10-18", "Sense and Sensibility": "1996-02-23", "A Kid in King Arthur's Court": "1995-08-11", "Heavenly Creatures": "1994-01-01", "Mare of Easttown": "2021-01-01", "The Regime": "2024-01-01", "Mildred Pierce": "2011-01-01", "Dark Season": "1991-01-01"},
+    "seccion-cate-blanchett": {"Father Mother Sister Brother": "2025-12-24", "Black Bag": "2025-01-01", "Borderlands": "2024-01-01", "Rumours": "2024-01-01", "The New Boy": "2023-01-01", "TÁR": "2022-01-01", "Guillermo del Toro's Pinocchio": "2022-01-01", "The School for Good and Evil": "2022-10-19", "Don't Look Up": "2021-01-01", "Nightmare Alley": "2021-01-01", "Where'd You Go, Bernadette": "2019-08-16", "How to Train Your Dragon: The Hidden World": "2019-01-01", "Mowgli: Legend of the Jungle": "2018-11-29", "The House with a Clock in Its Walls": "2018-09-21", "Ocean's Eight": "2018-06-08", "Thor: Ragnarok": "2017-01-01", "Manifesto": "2017-01-01", "Song to Song": "2017-03-17", "Carol": "2015-11-20", "Truth": "2015-01-01", "Knight of Cups": "2016-03-04", "Cinderella": "2015-03-13", "The Hobbit: The Battle of the Five Armies": "2014-01-01", "How to Train Your Dragon 2": "2014-01-01", "The Monuments Men": "2014-01-01", "The Hobbit: The Desolation of Smaug": "2013-01-01", "Blue Jasmine": "2013-01-01", "The Hobbit: An Unexpected Journey": "2012-01-01", "Hanna": "2011-04-08", "Robin Hood": "2010-05-14", "The Curious Case of Benjamin Button": "2008-12-25", "Indiana Jones and the Kingdom of the Crystal Skull": "2008-05-22", "I'm Not There": "2007-12-07", "Elizabeth: The Golden Age": "2007-01-01", "Notes on a Scandal": "2006-01-01", "The Good German": "2006-12-15", "Babel": "2006-10-27", "Little Fish": "2005-01-01", "The Aviator": "2004-01-01", "The Life Aquatic with Steve Zissou": "2004-12-10", "Coffee and Cigarettes": "2004-05-14", "The Lord of the Rings: The Return of the King": "2003-01-01", "The Missing": "2003-11-26", "Veronica Guerin": "2003-01-01", "The Lord of the Rings: The Two Towers": "2002-12-18", "Heaven": "2002-01-01", "Charlotte Gray": "2001-01-01", "The Shipping News": "2001-12-18", "The Lord of the Rings: The Fellowship of the Ring": "2001-01-01", "Bandits": "2001-01-01", "The Gift": "2000-12-22", "The Man Who Cried": "2000-01-01", "The Talented Mr. Ripley": "1999-12-25", "Pushing Tin": "1999-04-23", "An Ideal Husband": "1999-04-15", "Elizabeth": "1998-01-01", "Oscar and Lucinda": "1997-01-01", "Thank God He Met Lizzie": "1997-01-01", "Paradise Road": "1997-01-01", "Police Rescue: The Movie": "1994-01-01", "Disclaimer": "2024-01-01", "Mrs. America": "2020-01-01", "Stateless": "2020-01-01", "Heartland": "1994-01-01"},
     'seccion-isabela-merced': {
         'Spirit Untamed': '2021-06-04', 'Sweet Girl': '2021-08-20', 'Maya and the Three': '2021-10-22',
         'Spirit & Friends': '2022-02-12', 'Father of the Bride': '2022-06-16', 'Rosaline': '2022-10-14',
@@ -15192,6 +15269,13 @@ if(btnVolverJohnnyDepp) {
 const btnVolverKateWinslet = document.getElementById('btn-volver-kate-winslet');
 if(btnVolverKateWinslet) {
     btnVolverKateWinslet.addEventListener('click', () => {
+        cambiarSeccion(document.getElementById('seccion-actores'));
+    });
+}
+
+const btnVolverCateBlanchett = document.getElementById('btn-volver-cate-blanchett');
+if(btnVolverCateBlanchett) {
+    btnVolverCateBlanchett.addEventListener('click', () => {
         cambiarSeccion(document.getElementById('seccion-actores'));
     });
 }
@@ -19977,6 +20061,18 @@ if (btnVolverFichaHawkeyeSerie) {
     }
 });
 
+["father-mother-sister-brother-2025", "black-bag-2025", "borderlands-2024", "rumours-2024", "the-new-boy-2023", "t-r-2022", "guillermo-del-toros-pinocchio-2022", "the-school-for-good-and-evil-2022", "nightmare-alley-2021", "whered-you-go-bernadette-2019", "how-to-train-your-dragon-the-hidden-world-2019", "the-house-with-a-clock-in-its-walls-2018", "oceans-eight-2018", "thor-ragnarok-2017", "manifesto-2017", "song-to-song-2017", "carol-2015", "truth-2015", "cinderella-2015", "the-hobbit-the-battle-of-the-five-armies-2014", "how-to-train-your-dragon-2-2014", "the-hobbit-the-desolation-of-smaug-2013", "blue-jasmine-2013", "the-hobbit-an-unexpected-journey-2012", "hanna-2011", "the-curious-case-of-benjamin-button-2008", "indiana-jones-and-the-kingdom-of-the-crystal-skull-2008", "elizabeth-the-golden-age-2007", "notes-on-a-scandal-2006", "babel-2006", "little-fish-2005", "the-aviator-2004", "the-life-aquatic-with-steve-zissou-2004", "coffee-and-cigarettes-2004", "the-lord-of-the-rings-the-return-of-the-king-2003", "the-missing-2003", "veronica-guerin-2003", "the-lord-of-the-rings-the-two-towers-2002", "heaven-2002", "charlotte-gray-2001", "the-shipping-news-2001", "the-lord-of-the-rings-the-fellowship-of-the-ring-2001", "bandits-2001", "pushing-tin-1999", "an-ideal-husband-1999", "elizabeth-1998", "oscar-and-lucinda-1997", "thank-god-he-met-lizzie-1997", "paradise-road-1997", "police-rescue-the-movie-1994", "disclaimer-2024-serie", "mrs-america-2020-serie", "stateless-2020-serie", "heartland-1994-serie"].forEach(id => {
+    const btn = document.getElementById('btn-volver-ficha-' + id);
+    if (btn) {
+        btn.addEventListener('click', () => {
+            const seccionFicha = document.getElementById('seccion-ficha-' + id);
+            const idOrigen = seccionFicha ? seccionFicha.dataset.origen : '';
+            const seccionOrigen = idOrigen ? document.getElementById(idOrigen) : null;
+            cambiarSeccion(seccionOrigen || document.getElementById('seccion-cate-blanchett'));
+        });
+    }
+});
+
 ["parks-and-recreation-serie", "moneyball-2011", "passengers-2016"].forEach(id => {
     const btn = document.getElementById('btn-volver-ficha-' + id);
     if (btn) {
@@ -20375,6 +20471,60 @@ const btnVolverFichaLegoJurassicWorld = document.getElementById('btn-volver-fich
 // nueva, mientras el juego ya esté agregado a alguna colección.
 // ==========================================
 const FICHAS_TECNICAS_TITULOS = {
+    "father-mother-sister-brother-2025": "Father Mother Sister Brother",
+    "black-bag-2025": "Black Bag",
+    "borderlands-2024": "Borderlands",
+    "rumours-2024": "Rumours",
+    "the-new-boy-2023": "The New Boy",
+    "t-r-2022": "TÁR",
+    "guillermo-del-toros-pinocchio-2022": "Guillermo del Toro's Pinocchio",
+    "the-school-for-good-and-evil-2022": "The School for Good and Evil",
+    "nightmare-alley-2021": "Nightmare Alley",
+    "whered-you-go-bernadette-2019": "Where'd You Go, Bernadette",
+    "how-to-train-your-dragon-the-hidden-world-2019": "How to Train Your Dragon: The Hidden World",
+    "the-house-with-a-clock-in-its-walls-2018": "The House with a Clock in Its Walls",
+    "oceans-eight-2018": "Ocean's Eight",
+    "thor-ragnarok-2017": "Thor: Ragnarok",
+    "manifesto-2017": "Manifesto",
+    "song-to-song-2017": "Song to Song",
+    "carol-2015": "Carol",
+    "truth-2015": "Truth",
+    "cinderella-2015": "Cinderella",
+    "the-hobbit-the-battle-of-the-five-armies-2014": "The Hobbit: The Battle of the Five Armies",
+    "how-to-train-your-dragon-2-2014": "How to Train Your Dragon 2",
+    "the-hobbit-the-desolation-of-smaug-2013": "The Hobbit: The Desolation of Smaug",
+    "blue-jasmine-2013": "Blue Jasmine",
+    "the-hobbit-an-unexpected-journey-2012": "The Hobbit: An Unexpected Journey",
+    "hanna-2011": "Hanna",
+    "the-curious-case-of-benjamin-button-2008": "The Curious Case of Benjamin Button",
+    "indiana-jones-and-the-kingdom-of-the-crystal-skull-2008": "Indiana Jones and the Kingdom of the Crystal Skull",
+    "elizabeth-the-golden-age-2007": "Elizabeth: The Golden Age",
+    "notes-on-a-scandal-2006": "Notes on a Scandal",
+    "babel-2006": "Babel",
+    "little-fish-2005": "Little Fish",
+    "the-aviator-2004": "The Aviator",
+    "the-life-aquatic-with-steve-zissou-2004": "The Life Aquatic with Steve Zissou",
+    "coffee-and-cigarettes-2004": "Coffee and Cigarettes",
+    "the-lord-of-the-rings-the-return-of-the-king-2003": "The Lord of the Rings: The Return of the King",
+    "the-missing-2003": "The Missing",
+    "veronica-guerin-2003": "Veronica Guerin",
+    "the-lord-of-the-rings-the-two-towers-2002": "The Lord of the Rings: The Two Towers",
+    "heaven-2002": "Heaven",
+    "charlotte-gray-2001": "Charlotte Gray",
+    "the-shipping-news-2001": "The Shipping News",
+    "the-lord-of-the-rings-the-fellowship-of-the-ring-2001": "The Lord of the Rings: The Fellowship of the Ring",
+    "bandits-2001": "Bandits",
+    "pushing-tin-1999": "Pushing Tin",
+    "an-ideal-husband-1999": "An Ideal Husband",
+    "elizabeth-1998": "Elizabeth",
+    "oscar-and-lucinda-1997": "Oscar and Lucinda",
+    "thank-god-he-met-lizzie-1997": "Thank God He Met Lizzie",
+    "paradise-road-1997": "Paradise Road",
+    "police-rescue-the-movie-1994": "Police Rescue: The Movie",
+    "disclaimer-2024-serie": "Disclaimer",
+    "mrs-america-2020-serie": "Mrs. America",
+    "stateless-2020-serie": "Stateless",
+    "heartland-1994-serie": "Heartland",
     "the-pelicot-trial-2026": "The Pelicot Trial",
     "avatar-fire-and-ash-2025": "Avatar: Fire and Ash",
     "goodbye-june-2025": "Goodbye June",
@@ -22593,6 +22743,553 @@ function inyectarReparto(seccionFichaId, elenco, director) {
 }
 
 const REPARTO_PELICULAS = {
+    "father-mother-sister-brother-2025": {
+        director: "Jim Jarmusch",
+        elenco: [
+            { actor: "Tom Waits", personaje: "Padre" },
+            { actor: "Adam Driver", personaje: "Jeff" },
+            { actor: "Mayim Bialik", personaje: "Emily" },
+            { actor: "Charlotte Rampling", personaje: "Madre" },
+            { actor: "Cate Blanchett", personaje: "Timothea" }
+        ]
+    },
+    "black-bag-2025": {
+        director: "Steven Soderbergh",
+        elenco: [
+            { actor: "Cate Blanchett", personaje: "Kathryn St. Jean" },
+            { actor: "Michael Fassbender", personaje: "George Woodhouse" },
+            { actor: "Tom Burke", personaje: "Freddie Smalls" },
+            { actor: "Marisa Abela", personaje: "Clarissa Dubose" },
+            { actor: "Regé-Jean Page", personaje: "Coronel James Stokes" }
+        ]
+    },
+    "borderlands-2024": {
+        director: "Eli Roth",
+        elenco: [
+            { actor: "Cate Blanchett", personaje: "Lilith" },
+            { actor: "Kevin Hart", personaje: "Roland" },
+            { actor: "Edgar Ramírez", personaje: "Atlas" },
+            { actor: "Jamie Lee Curtis", personaje: "Tannis" },
+            { actor: "Ariana Greenblatt", personaje: "Tiny Tina" }
+        ]
+    },
+    "rumours-2024": {
+        director: "Evan Johnson, Guy Maddin, Galen Johnson",
+        elenco: [
+            { actor: "Cate Blanchett", personaje: "Hilda Orlmann" },
+            { actor: "Roy Dupuis", personaje: "Maxime Laplace" },
+            { actor: "Nikki Amuka-Bird", personaje: "Cardosa Dewindt" },
+            { actor: "Charles Dance", personaje: "Edison Wolcott" },
+            { actor: "Takehiro Hira", personaje: "Tatsuro Iwasaki" }
+        ]
+    },
+    "the-new-boy-2023": {
+        director: "Warwick Thornton",
+        elenco: [
+            { actor: "Cate Blanchett", personaje: "Hermana Eileen" },
+            { actor: "Deborah Mailman", personaje: "Hermana Mum" },
+            { actor: "Wayne Blair", personaje: "George" },
+            { actor: "Aswan Reid", personaje: "El niño nuevo" },
+            { actor: "Kenneth Radley", personaje: "Policía" }
+        ]
+    },
+    "t-r-2022": {
+        director: "Todd Field",
+        elenco: [
+            { actor: "Cate Blanchett", personaje: "Lydia Tár" },
+            { actor: "Nina Hoss", personaje: "Sharon Goodnow" },
+            { actor: "Noémie Merlant", personaje: "Francesca Lentini" },
+            { actor: "Sophie Kauer", personaje: "Olga Metkina" },
+            { actor: "Julian Glover", personaje: "Andris Davis" }
+        ]
+    },
+    "guillermo-del-toros-pinocchio-2022": {
+        director: "Guillermo del Toro, Mark Gustafson",
+        elenco: [
+            { actor: "Ewan McGregor", personaje: "Grillo (voz)" },
+            { actor: "David Bradley", personaje: "Geppetto (voz)" },
+            { actor: "Gregory Mann", personaje: "Pinocho / Carlo (voz)" },
+            { actor: "Ron Perlman", personaje: "Podestá (voz)" },
+            { actor: "Cate Blanchett", personaje: "Spazzatura (voz)" }
+        ]
+    },
+    "the-school-for-good-and-evil-2022": {
+        director: "Paul Feig",
+        elenco: [
+            { actor: "Sofia Wylie", personaje: "Agatha" },
+            { actor: "Sophia Anne Caruso", personaje: "Sophie" },
+            { actor: "Kerry Washington", personaje: "Profesora Dovey" },
+            { actor: "Charlize Theron", personaje: "Lady Lesso" },
+            { actor: "Cate Blanchett", personaje: "El Storian (voz)" }
+        ]
+    },
+    "nightmare-alley-2021": {
+        director: "Guillermo del Toro",
+        elenco: [
+            { actor: "Bradley Cooper", personaje: "Stanton Carlisle" },
+            { actor: "Cate Blanchett", personaje: "Dra. Lilith Ritter" },
+            { actor: "Toni Collette", personaje: "Zeena la vidente" },
+            { actor: "Willem Dafoe", personaje: "Clem Hoatley" },
+            { actor: "Richard Jenkins", personaje: "Ezra Grindle" }
+        ]
+    },
+    "whered-you-go-bernadette-2019": {
+        director: "Richard Linklater",
+        elenco: [
+            { actor: "Cate Blanchett", personaje: "Bernadette" },
+            { actor: "Billy Crudup", personaje: "Elgie" },
+            { actor: "Kristen Wiig", personaje: "Audrey" },
+            { actor: "Judy Greer", personaje: "Dra. Kurtz" },
+            { actor: "Laurence Fishburne", personaje: "Paul Jellinek" }
+        ]
+    },
+    "how-to-train-your-dragon-the-hidden-world-2019": {
+        director: "Dean DeBlois",
+        elenco: [
+            { actor: "Jay Baruchel", personaje: "Hipo (voz)" },
+            { actor: "America Ferrera", personaje: "Astrid (voz)" },
+            { actor: "F. Murray Abraham", personaje: "Grimmel (voz)" },
+            { actor: "Cate Blanchett", personaje: "Valka (voz)" },
+            { actor: "Gerard Butler", personaje: "Estoico (voz)" }
+        ]
+    },
+    "the-house-with-a-clock-in-its-walls-2018": {
+        director: "Eli Roth",
+        elenco: [
+            { actor: "Jack Black", personaje: "Jonathan Barnavelt" },
+            { actor: "Cate Blanchett", personaje: "Florence Zimmerman" },
+            { actor: "Owen Vaccaro", personaje: "Lewis Barnavelt" },
+            { actor: "Kyle MacLachlan", personaje: "Isaac Izard" },
+            { actor: "Renée Elise Goldsberry", personaje: "Selena Izard" }
+        ]
+    },
+    "oceans-eight-2018": {
+        director: "Gary Ross",
+        elenco: [
+            { actor: "Sandra Bullock", personaje: "Debbie Ocean" },
+            { actor: "Cate Blanchett", personaje: "Lou" },
+            { actor: "Anne Hathaway", personaje: "Daphne Kluger" },
+            { actor: "Mindy Kaling", personaje: "Amita" },
+            { actor: "Sarah Paulson", personaje: "Tammy" },
+            { actor: "Awkwafina", personaje: "Constance" }
+        ]
+    },
+    "thor-ragnarok-2017": {
+        director: "Taika Waititi",
+        elenco: [
+            { actor: "Chris Hemsworth", personaje: "Thor" },
+            { actor: "Mark Ruffalo", personaje: "Bruce Banner / Hulk" },
+            { actor: "Tom Hiddleston", personaje: "Loki" },
+            { actor: "Cate Blanchett", personaje: "Hela" },
+            { actor: "Idris Elba", personaje: "Heimdall" },
+            { actor: "Jeff Goldblum", personaje: "El Gran Maestro" }
+        ]
+    },
+    "manifesto-2017": {
+        director: "Julian Rosefeldt",
+        elenco: [
+            { actor: "Cate Blanchett", personaje: "Varios personajes" }
+        ]
+    },
+    "song-to-song-2017": {
+        director: "Terrence Malick",
+        elenco: [
+            { actor: "Michael Fassbender", personaje: "Cook" },
+            { actor: "Ryan Gosling", personaje: "BV" },
+            { actor: "Rooney Mara", personaje: "Faye" },
+            { actor: "Natalie Portman", personaje: "Rhonda" },
+            { actor: "Cate Blanchett", personaje: "Amanda" },
+            { actor: "Holly Hunter", personaje: "Miranda" }
+        ]
+    },
+    "carol-2015": {
+        director: "Todd Haynes",
+        elenco: [
+            { actor: "Cate Blanchett", personaje: "Carol Aird" },
+            { actor: "Rooney Mara", personaje: "Therese Belivet" },
+            { actor: "Kyle Chandler", personaje: "Harge Aird" },
+            { actor: "Jake Lacy", personaje: "Richard Semco" },
+            { actor: "Sarah Paulson", personaje: "Abby Gerhard" }
+        ]
+    },
+    "truth-2015": {
+        director: "James Vanderbilt",
+        elenco: [
+            { actor: "Cate Blanchett", personaje: "Mary Mapes" },
+            { actor: "Robert Redford", personaje: "Dan Rather" },
+            { actor: "Dennis Quaid", personaje: "Teniente Coronel Roger Charles" },
+            { actor: "Elisabeth Moss", personaje: "Lucy Scott" },
+            { actor: "Bruce Greenwood", personaje: "Andrew Heyward" }
+        ]
+    },
+    "cinderella-2015": {
+        director: "Kenneth Branagh",
+        elenco: [
+            { actor: "Lily James", personaje: "Cenicienta" },
+            { actor: "Cate Blanchett", personaje: "Madrastra, Lady Tremaine" },
+            { actor: "Richard Madden", personaje: "El Príncipe" },
+            { actor: "Stellan Skarsgård", personaje: "Gran Duque" },
+            { actor: "Holliday Grainger", personaje: "Anastasia Tremaine" }
+        ]
+    },
+    "the-hobbit-the-battle-of-the-five-armies-2014": {
+        director: "Peter Jackson",
+        elenco: [
+            { actor: "Ian McKellen", personaje: "Gandalf el Gris" },
+            { actor: "Martin Freeman", personaje: "Bilbo Bolsón" },
+            { actor: "Richard Armitage", personaje: "Thorin Escudo de Roble" },
+            { actor: "Orlando Bloom", personaje: "Legolas" },
+            { actor: "Cate Blanchett", personaje: "Galadriel" }
+        ]
+    },
+    "how-to-train-your-dragon-2-2014": {
+        director: "Dean DeBlois",
+        elenco: [
+            { actor: "Jay Baruchel", personaje: "Hipo (voz)" },
+            { actor: "Cate Blanchett", personaje: "Valka (voz)" },
+            { actor: "Gerard Butler", personaje: "Estoico (voz)" },
+            { actor: "Craig Ferguson", personaje: "Bocón (voz)" },
+            { actor: "America Ferrera", personaje: "Astrid (voz)" },
+            { actor: "Jonah Hill", personaje: "Patán (voz)" }
+        ]
+    },
+    "the-hobbit-the-desolation-of-smaug-2013": {
+        director: "Peter Jackson",
+        elenco: [
+            { actor: "Ian McKellen", personaje: "Gandalf el Gris" },
+            { actor: "Martin Freeman", personaje: "Bilbo Bolsón" },
+            { actor: "Richard Armitage", personaje: "Thorin Escudo de Roble" },
+            { actor: "Benedict Cumberbatch", personaje: "Smaug / Sauron" },
+            { actor: "Cate Blanchett", personaje: "Galadriel" }
+        ]
+    },
+    "blue-jasmine-2013": {
+        director: "Woody Allen",
+        elenco: [
+            { actor: "Cate Blanchett", personaje: "Jasmine" },
+            { actor: "Sally Hawkins", personaje: "Ginger" },
+            { actor: "Alec Baldwin", personaje: "Hal" },
+            { actor: "Peter Sarsgaard", personaje: "Dwight" },
+            { actor: "Bobby Cannavale", personaje: "Chili" },
+            { actor: "Andrew Dice Clay", personaje: "Augie" }
+        ]
+    },
+    "the-hobbit-an-unexpected-journey-2012": {
+        director: "Peter Jackson",
+        elenco: [
+            { actor: "Martin Freeman", personaje: "Bilbo Bolsón" },
+            { actor: "Ian McKellen", personaje: "Gandalf el Gris" },
+            { actor: "Richard Armitage", personaje: "Thorin Escudo de Roble" },
+            { actor: "Cate Blanchett", personaje: "Galadriel" }
+        ]
+    },
+    "hanna-2011": {
+        director: "Joe Wright",
+        elenco: [
+            { actor: "Saoirse Ronan", personaje: "Hanna" },
+            { actor: "Eric Bana", personaje: "Erik" },
+            { actor: "Cate Blanchett", personaje: "Marissa" },
+            { actor: "Tom Hollander", personaje: "Isaacs" },
+            { actor: "Jessica Barden", personaje: "Sophie" },
+            { actor: "Olivia Williams", personaje: "Rachel" }
+        ]
+    },
+    "the-curious-case-of-benjamin-button-2008": {
+        director: "David Fincher",
+        elenco: [
+            { actor: "Brad Pitt", personaje: "Benjamin Button" },
+            { actor: "Cate Blanchett", personaje: "Daisy Fuller" },
+            { actor: "Taraji P. Henson", personaje: "Queenie" },
+            { actor: "Julia Ormond", personaje: "Caroline Fuller" },
+            { actor: "Jason Flemyng", personaje: "Thomas Button" },
+            { actor: "Tilda Swinton", personaje: "Elizabeth Abbott" }
+        ]
+    },
+    "indiana-jones-and-the-kingdom-of-the-crystal-skull-2008": {
+        director: "Steven Spielberg",
+        elenco: [
+            { actor: "Harrison Ford", personaje: "Indiana Jones" },
+            { actor: "Cate Blanchett", personaje: "Irina Spalko" },
+            { actor: "Karen Allen", personaje: "Marion Ravenwood" },
+            { actor: "Shia LaBeouf", personaje: "Mutt Williams" },
+            { actor: "Ray Winstone", personaje: "George \"Mac\" McHale" },
+            { actor: "John Hurt", personaje: "Profesor Harold Oxley" }
+        ]
+    },
+    "elizabeth-the-golden-age-2007": {
+        director: "Shekhar Kapur",
+        elenco: [
+            { actor: "Cate Blanchett", personaje: "Isabel I, reina de Inglaterra" },
+            { actor: "Laurence Fox", personaje: "Sir Christopher Hatton" },
+            { actor: "Clive Owen", personaje: "Sir Walter Raleigh" },
+            { actor: "Geoffrey Rush", personaje: "Sir Francis Walsingham" },
+            { actor: "Abbie Cornish", personaje: "Elizabeth Throckmorton" }
+        ]
+    },
+    "notes-on-a-scandal-2006": {
+        director: "Richard Eyre",
+        elenco: [
+            { actor: "Judi Dench", personaje: "Barbara Covett" },
+            { actor: "Cate Blanchett", personaje: "Sheba Hart" },
+            { actor: "Bill Nighy", personaje: "Richard Hart" },
+            { actor: "Andrew Simpson", personaje: "Steven Connolly" },
+            { actor: "Phil Davis", personaje: "Brian Bangs" }
+        ]
+    },
+    "babel-2006": {
+        director: "Alejandro G. Iñárritu",
+        elenco: [
+            { actor: "Brad Pitt", personaje: "Richard" },
+            { actor: "Cate Blanchett", personaje: "Susan" },
+            { actor: "Gael García Bernal", personaje: "Santiago" },
+            { actor: "Koji Yakusho", personaje: "Yasujiro" },
+            { actor: "Adriana Barraza", personaje: "Amelia" },
+            { actor: "Rinko Kikuchi", personaje: "Chieko" }
+        ]
+    },
+    "little-fish-2005": {
+        director: "Rowan Woods",
+        elenco: [
+            { actor: "Cate Blanchett", personaje: "Tracy" },
+            { actor: "Sam Neill", personaje: "El Jockey" },
+            { actor: "Hugo Weaving", personaje: "Lionel" },
+            { actor: "Martin Henderson", personaje: "Ray" },
+            { actor: "Noni Hazlehurst", personaje: "Janelle" },
+            { actor: "Joel Tobeck", personaje: "Moss" }
+        ]
+    },
+    "the-aviator-2004": {
+        director: "Martin Scorsese",
+        elenco: [
+            { actor: "Leonardo DiCaprio", personaje: "Howard Hughes" },
+            { actor: "Cate Blanchett", personaje: "Katharine Hepburn" },
+            { actor: "Kate Beckinsale", personaje: "Ava Gardner" },
+            { actor: "John C. Reilly", personaje: "Noah Dietrich" },
+            { actor: "Alec Baldwin", personaje: "Juan Trippe" },
+            { actor: "Alan Alda", personaje: "Senador Ralph Owen Brewster" }
+        ]
+    },
+    "the-life-aquatic-with-steve-zissou-2004": {
+        director: "Wes Anderson",
+        elenco: [
+            { actor: "Bill Murray", personaje: "Steve Zissou" },
+            { actor: "Owen Wilson", personaje: "Ned Plimpton" },
+            { actor: "Cate Blanchett", personaje: "Jane Winslett-Richardson" },
+            { actor: "Anjelica Huston", personaje: "Eleanor Zissou" },
+            { actor: "Willem Dafoe", personaje: "Klaus Daimler" },
+            { actor: "Jeff Goldblum", personaje: "Alistair Hennessey" }
+        ]
+    },
+    "coffee-and-cigarettes-2004": {
+        director: "Jim Jarmusch",
+        elenco: [
+            { actor: "Roberto Benigni", personaje: "Roberto" },
+            { actor: "Steve Buscemi", personaje: "Danny" },
+            { actor: "Iggy Pop", personaje: "Iggy" },
+            { actor: "Tom Waits", personaje: "Tom" },
+            { actor: "Bill Murray", personaje: "Bill" },
+            { actor: "Cate Blanchett", personaje: "Cate / Shelly" }
+        ]
+    },
+    "the-lord-of-the-rings-the-return-of-the-king-2003": {
+        director: "Peter Jackson",
+        elenco: [
+            { actor: "Elijah Wood", personaje: "Frodo" },
+            { actor: "Ian McKellen", personaje: "Gandalf" },
+            { actor: "Viggo Mortensen", personaje: "Aragorn" },
+            { actor: "Sean Astin", personaje: "Sam" },
+            { actor: "Andy Serkis", personaje: "Gollum / Sméagol" },
+            { actor: "Cate Blanchett", personaje: "Galadriel" }
+        ]
+    },
+    "the-missing-2003": {
+        director: "Ron Howard",
+        elenco: [
+            { actor: "Cate Blanchett", personaje: "Maggie Gilkeson" },
+            { actor: "Tommy Lee Jones", personaje: "Samuel Jones" },
+            { actor: "Evan Rachel Wood", personaje: "Lilly Gilkeson" },
+            { actor: "Jenna Boyd", personaje: "Dot Gilkeson" },
+            { actor: "Aaron Eckhart", personaje: "Brake Baldwin" }
+        ]
+    },
+    "veronica-guerin-2003": {
+        director: "Joel Schumacher",
+        elenco: [
+            { actor: "Cate Blanchett", personaje: "Veronica Guerin" },
+            { actor: "Gerard McSorley", personaje: "John Gilligan" },
+            { actor: "Ciarán Hinds", personaje: "John Traynor" },
+            { actor: "Brenda Fricker", personaje: "Bernie Guerin" },
+            { actor: "Don Wycherley", personaje: "Chris Mulligan" }
+        ]
+    },
+    "the-lord-of-the-rings-the-two-towers-2002": {
+        director: "Peter Jackson",
+        elenco: [
+            { actor: "Elijah Wood", personaje: "Frodo" },
+            { actor: "Ian McKellen", personaje: "Gandalf" },
+            { actor: "Viggo Mortensen", personaje: "Aragorn" },
+            { actor: "Sean Astin", personaje: "Sam" },
+            { actor: "Andy Serkis", personaje: "Gollum" },
+            { actor: "Cate Blanchett", personaje: "Galadriel" }
+        ]
+    },
+    "heaven-2002": {
+        director: "Tom Tykwer",
+        elenco: [
+            { actor: "Cate Blanchett", personaje: "Philippa" },
+            { actor: "Giovanni Ribisi", personaje: "Filippo" },
+            { actor: "Remo Girone", personaje: "Padre de Filippo" },
+            { actor: "Stefania Rocca", personaje: "Regina" },
+            { actor: "Alessandro Sperduti", personaje: "Ariel" }
+        ]
+    },
+    "charlotte-gray-2001": {
+        director: "Gillian Armstrong",
+        elenco: [
+            { actor: "Cate Blanchett", personaje: "Charlotte Gray" },
+            { actor: "Billy Crudup", personaje: "Julien Levade" },
+            { actor: "Michael Gambon", personaje: "Levade" },
+            { actor: "Rupert Penry-Jones", personaje: "Peter Gregory" },
+            { actor: "Anton Lesser", personaje: "Renech" }
+        ]
+    },
+    "the-shipping-news-2001": {
+        director: "Lasse Hallström",
+        elenco: [
+            { actor: "Kevin Spacey", personaje: "Quoyle" },
+            { actor: "Julianne Moore", personaje: "Wavey Prowse" },
+            { actor: "Cate Blanchett", personaje: "Petal" },
+            { actor: "Judi Dench", personaje: "Agnis Hamm" },
+            { actor: "Pete Postlethwaite", personaje: "Tert Card" },
+            { actor: "Scott Glenn", personaje: "Jack Buggit" }
+        ]
+    },
+    "the-lord-of-the-rings-the-fellowship-of-the-ring-2001": {
+        director: "Peter Jackson",
+        elenco: [
+            { actor: "Elijah Wood", personaje: "Frodo" },
+            { actor: "Ian McKellen", personaje: "Gandalf" },
+            { actor: "Viggo Mortensen", personaje: "Aragorn" },
+            { actor: "Sean Astin", personaje: "Sam" },
+            { actor: "Ian Holm", personaje: "Bilbo" },
+            { actor: "Cate Blanchett", personaje: "Galadriel" }
+        ]
+    },
+    "bandits-2001": {
+        director: "Barry Levinson",
+        elenco: [
+            { actor: "Bruce Willis", personaje: "Joseph Blake" },
+            { actor: "Billy Bob Thornton", personaje: "Terry Lee Collins" },
+            { actor: "Cate Blanchett", personaje: "Kate Wheeler" },
+            { actor: "Troy Garity", personaje: "Harvey Pollard" }
+        ]
+    },
+    "pushing-tin-1999": {
+        director: "Mike Newell",
+        elenco: [
+            { actor: "John Cusack", personaje: "Nick Falzone" },
+            { actor: "Billy Bob Thornton", personaje: "Russell Bell" },
+            { actor: "Cate Blanchett", personaje: "Connie Falzone" },
+            { actor: "Angelina Jolie", personaje: "Mary Bell" },
+            { actor: "Jake Weber", personaje: "Barry Plotkin" }
+        ]
+    },
+    "an-ideal-husband-1999": {
+        director: "Oliver Parker",
+        elenco: [
+            { actor: "Cate Blanchett", personaje: "Lady Gertrude Chiltern" },
+            { actor: "Minnie Driver", personaje: "Mabel Chiltern" },
+            { actor: "Rupert Everett", personaje: "Lord Arthur Goring" },
+            { actor: "Julianne Moore", personaje: "Sra. Laura Cheveley" },
+            { actor: "Jeremy Northam", personaje: "Sir Robert Chiltern" }
+        ]
+    },
+    "elizabeth-1998": {
+        director: "Shekhar Kapur",
+        elenco: [
+            { actor: "Cate Blanchett", personaje: "Isabel I" },
+            { actor: "Joseph Fiennes", personaje: "Robert Dudley, conde de Leicester" },
+            { actor: "Geoffrey Rush", personaje: "Sir Francis Walsingham" },
+            { actor: "Christopher Eccleston", personaje: "Duque de Norfolk" },
+            { actor: "John Gielgud", personaje: "El Papa" },
+            { actor: "Richard Attenborough", personaje: "Sir William Cecil" }
+        ]
+    },
+    "oscar-and-lucinda-1997": {
+        director: "Gillian Armstrong",
+        elenco: [
+            { actor: "Ralph Fiennes", personaje: "Oscar Hopkins" },
+            { actor: "Cate Blanchett", personaje: "Lucinda Leplastrier" },
+            { actor: "Ciarán Hinds", personaje: "Reverendo Dennis Hasset" },
+            { actor: "Tom Wilkinson", personaje: "Hugh Stratton" },
+            { actor: "Richard Roxburgh", personaje: "Sr. Jeffries" }
+        ]
+    },
+    "thank-god-he-met-lizzie-1997": {
+        director: "Cherie Nowlan",
+        elenco: [
+            { actor: "Richard Roxburgh", personaje: "Guy Jamieson" },
+            { actor: "Cate Blanchett", personaje: "Lizzie" },
+            { actor: "Frances O'Connor", personaje: "Jenny" },
+            { actor: "Jeanette Cronin", personaje: "Yvette" },
+            { actor: "Celia Ireland", personaje: "Cheryl" }
+        ]
+    },
+    "paradise-road-1997": {
+        director: "Bruce Beresford",
+        elenco: [
+            { actor: "Glenn Close", personaje: "Adrienne Pargiter" },
+            { actor: "Frances McDormand", personaje: "Dra. Verstak" },
+            { actor: "Pauline Collins", personaje: "Daisy \"Margaret\" Drummond" },
+            { actor: "Cate Blanchett", personaje: "Susan Macarthy" },
+            { actor: "Julianna Margulies", personaje: "Topsy Merritt" },
+            { actor: "Jennifer Ehle", personaje: "Rosemary Leighton-Jones" }
+        ]
+    },
+    "police-rescue-the-movie-1994": {
+        director: "Michael Carson",
+        elenco: [
+            { actor: "Gary Sweet", personaje: "Sargento Steve \"Mickey\" McClintock" },
+            { actor: "Zoe Carides", personaje: "Agente Lorrie \"Flash\" Gordon" },
+            { actor: "Steve Bastoni", personaje: "Agente Yianns \"Angel\" Angeloupulos" },
+            { actor: "Jeremy Sims", personaje: "Terry" },
+            { actor: "Cate Blanchett", personaje: "Vivian" }
+        ]
+    },
+    "disclaimer-2024-serie": {
+        elenco: [
+            { actor: "Cate Blanchett", personaje: "Catherine Ravenscroft" },
+            { actor: "Kevin Kline", personaje: "Stephen Brigstocke" },
+            { actor: "Sacha Baron Cohen", personaje: "Robert Ravenscroft" },
+            { actor: "Lesley Manville", personaje: "Nancy Brigstocke" },
+            { actor: "Louis Partridge", personaje: "Jonathan Brigstocke" }
+        ]
+    },
+    "mrs-america-2020-serie": {
+        elenco: [
+            { actor: "Cate Blanchett", personaje: "Phyllis Schlafly" },
+            { actor: "Rose Byrne", personaje: "Gloria Steinem" },
+            { actor: "Uzo Aduba", personaje: "Shirley Chisholm" },
+            { actor: "Margo Martindale", personaje: "Bella Abzug" },
+            { actor: "Tracey Ullman", personaje: "Betty Friedan" },
+            { actor: "Elizabeth Banks", personaje: "Jill Ruckelshaus" }
+        ]
+    },
+    "stateless-2020-serie": {
+        elenco: [
+            { actor: "Yvonne Strahovski", personaje: "Sofie Werner" },
+            { actor: "Asher Keddie", personaje: "Clare Kowitz" },
+            { actor: "Jai Courtney", personaje: "Cam Sandford" },
+            { actor: "Fayssal Bazzi", personaje: "Ameer" },
+            { actor: "Marta Dusseldorp", personaje: "Margot" },
+            { actor: "Cate Blanchett", personaje: "Pat Masters" }
+        ]
+    },
+    "heartland-1994-serie": {
+        elenco: [
+            { actor: "Cate Blanchett", personaje: "Elizabeth Ashton" }
+        ]
+    },
     "the-pelicot-trial-2026": {
         director: "Servane Dècle, Milo Rau",
         elenco: [
@@ -46930,6 +47627,16 @@ botonesFiltroKateWinslet.forEach(boton => {
     });
 });
 inicializarFiltroTipoActor('seccion-kate-winslet', 'btn-filtro-katewinslet');
+
+const botonesFiltroCateBlanchett = document.querySelectorAll('.btn-filtro-cateblanchett');
+botonesFiltroCateBlanchett.forEach(boton => {
+    boton.addEventListener('click', function() {
+        botonesFiltroCateBlanchett.forEach(b => b.classList.remove('activo'));
+        this.classList.add('activo');
+        aplicarFiltroTipoYDecadaActor('seccion-cate-blanchett', 'btn-filtro-cateblanchett');
+    });
+});
+inicializarFiltroTipoActor('seccion-cate-blanchett', 'btn-filtro-cateblanchett');
 
 const botonesFiltroZendaya = document.querySelectorAll('.btn-filtro-zendaya');
 botonesFiltroZendaya.forEach(boton => {
