@@ -3074,6 +3074,51 @@ const listaMedia = [
     { titulo: "Disclaimer", categoria: "cate-blanchett", subtipo: "2020", tipo: "Serie", fichaTecnicaId: "disclaimer-2024-serie", poster: "https://image.tmdb.org/t/p/w500/6TdW4T2EsnhXrPQccB8szK93UhF.jpg" },
     { titulo: "Black Bag", categoria: "cate-blanchett", subtipo: "2020", tipo: "Película", fichaTecnicaId: "black-bag-2025", poster: "https://image.tmdb.org/t/p/w500/hHPovtU4b96LHcoeEwRkGHI5btw" },
     { titulo: "Father Mother Sister Brother", categoria: "cate-blanchett", subtipo: "2020", tipo: "Película", fichaTecnicaId: "father-mother-sister-brother-2025", poster: "https://image.tmdb.org/t/p/w500/96O3Ol3f2veMxAxYqsML8rOumB9" },
+    { titulo: "Léon: The Professional", categoria: "natalie-portman", subtipo: "1990", tipo: "Película", fichaTecnicaId: "l-on-the-professional-1994", poster: "https://image.tmdb.org/t/p/w500/bxB2q91nKYp8JNzqE7t7TWBVupB" },
+    { titulo: "Heat", categoria: "natalie-portman", subtipo: "1990", tipo: "Película", fichaTecnicaId: "heat-1995", poster: "https://image.tmdb.org/t/p/w500/umSVjVdbVwtx5ryCA2QXL44Durm" },
+    { titulo: "Beautiful Girls", categoria: "natalie-portman", subtipo: "1990", tipo: "Película", fichaTecnicaId: "beautiful-girls-1996", poster: "https://image.tmdb.org/t/p/w500/sHcx1fBmrtZYvFmUywU0d5cvIFd" },
+    { titulo: "Everyone Says I Love You", categoria: "natalie-portman", subtipo: "1990", tipo: "Película", fichaTecnicaId: "everyone-says-i-love-you-1996", poster: "https://image.tmdb.org/t/p/w500/aYAD5CN7KVnNIrLp178LL9qy1m2" },
+    { titulo: "Mars Attacks!", categoria: "natalie-portman", subtipo: "1990", tipo: "Película", fichaTecnicaId: "mars-attacks-1996", poster: "https://image.tmdb.org/t/p/w500/m6BxrwE9RL6ly1B7841n7UTSCQE" },
+    { titulo: "Star Wars: Episode I - The Phantom Menace", categoria: "natalie-portman", subtipo: "1990", tipo: "Película", fichaTecnicaId: "star-wars-episode-i-the-phantom-menace-1999", poster: "https://image.tmdb.org/t/p/w500/6wkfovpn7Eq8dYNKaG5PY3q2oq6" },
+    { titulo: "Anywhere but Here", categoria: "natalie-portman", subtipo: "1990", tipo: "Película", fichaTecnicaId: "anywhere-but-here-1999", poster: "https://image.tmdb.org/t/p/w500/2DNtxmXkotuaJexU57geTLIPnQf" },
+    { titulo: "Where the Heart Is", categoria: "natalie-portman", subtipo: "2000", tipo: "Película", fichaTecnicaId: "where-the-heart-is-2000", poster: "https://image.tmdb.org/t/p/w500/rFzsuA5i1Cysth1gJQb3SBd4KMU" },
+    { titulo: "Star Wars: Episode II - Attack of the Clones", categoria: "natalie-portman", subtipo: "2000", tipo: "Película", fichaTecnicaId: "star-wars-episode-ii-attack-of-the-clones-2002", poster: "https://image.tmdb.org/t/p/w500/oZNPzxqM2s5DyVWab09NTQScDQt" },
+    { titulo: "Cold Mountain", categoria: "natalie-portman", subtipo: "2000", tipo: "Película", fichaTecnicaId: "cold-mountain-2003", poster: "https://image.tmdb.org/t/p/w500/j0AJeeR5CQPDFh0otyWyCWREHO8" },
+    { titulo: "Garden State", categoria: "natalie-portman", subtipo: "2000", tipo: "Película", fichaTecnicaId: "garden-state-2004", poster: "https://image.tmdb.org/t/p/w500/h3iqYiGS6F3y7GxaS4AT8nFxZ2i" },
+    { titulo: "Closer", categoria: "natalie-portman", subtipo: "2000", tipo: "Película", fichaTecnicaId: "closer-2004", poster: "https://image.tmdb.org/t/p/w500/fGGaokx4k00S0J603VG53Qlr9jz" },
+    { titulo: "Free Zone", categoria: "natalie-portman", subtipo: "2000", tipo: "Película", fichaTecnicaId: "free-zone-2005", poster: "https://image.tmdb.org/t/p/w500/ud4A2xRAa6j92dTuOy2B2Glv5xY" },
+    { titulo: "Star Wars: Episode III - Revenge of the Sith", categoria: "natalie-portman", subtipo: "2000", tipo: "Película", fichaTecnicaId: "star-wars-episode-iii-revenge-of-the-sith-2005", poster: "https://image.tmdb.org/t/p/w500/xfSAoBEm9MNBjmlNcDYLvLSMlnq" },
+    { titulo: "V for Vendetta", categoria: "natalie-portman", subtipo: "2000", tipo: "Película", fichaTecnicaId: "v-for-vendetta-2006", poster: "https://image.tmdb.org/t/p/w500/1avD1JeaRiJX5M4ahPdZPypGoGN" },
+    { titulo: "My Blueberry Nights", categoria: "natalie-portman", subtipo: "2000", tipo: "Película", fichaTecnicaId: "my-blueberry-nights-2007", poster: "https://image.tmdb.org/t/p/w500/w9w3m2IB9QRZXxi6R51ZamKv3HS" },
+    { titulo: "The Darjeeling Limited", categoria: "natalie-portman", subtipo: "2000", tipo: "Película", fichaTecnicaId: "the-darjeeling-limited-2007", poster: "https://image.tmdb.org/t/p/w500/oSW5OVXTulaIXcoNwJAp5YEKpbP" },
+    { titulo: "Goya's Ghosts", categoria: "natalie-portman", subtipo: "2000", tipo: "Película", fichaTecnicaId: "goyas-ghosts-2006", poster: "https://image.tmdb.org/t/p/w500/tyZhS8kA07oU5fO3ruamJkgAC0M" },
+    { titulo: "Mr. Magorium's Wonder Emporium", categoria: "natalie-portman", subtipo: "2000", tipo: "Película", fichaTecnicaId: "mr-magoriums-wonder-emporium-2007", poster: "https://image.tmdb.org/t/p/w500/rdFgWATSVhhFtNYZUFsGcHzltcG" },
+    { titulo: "The Other Boleyn Girl", categoria: "natalie-portman", subtipo: "2000", tipo: "Película", fichaTecnicaId: "the-other-boleyn-girl-2008", poster: "https://image.tmdb.org/t/p/w500/q2lgC8mmAltWTkbqPM8n5EYF4XL" },
+    { titulo: "Brothers", categoria: "natalie-portman", subtipo: "2000", tipo: "Película", fichaTecnicaId: "brothers-2009", poster: "https://image.tmdb.org/t/p/w500/skHqceAFYee0JZuYd9MVk2IQggi" },
+    { titulo: "Black Swan", categoria: "natalie-portman", subtipo: "2010", tipo: "Película", fichaTecnicaId: "black-swan-2010", poster: "https://image.tmdb.org/t/p/w500/viWheBd44bouiLCHgNMvahLThqx" },
+    { titulo: "Hesher", categoria: "natalie-portman", subtipo: "2010", tipo: "Película", fichaTecnicaId: "hesher-2010", poster: "https://image.tmdb.org/t/p/w500/dD03azf3h1hUHVzVkkqJs96Kkay" },
+    { titulo: "Thor", categoria: "natalie-portman", subtipo: "2010", tipo: "Película", fichaTecnicaId: "thor-2011", poster: "https://image.tmdb.org/t/p/w500/prSfAi1xGrhLQNxVSUFh61xQ4Qy" },
+    { titulo: "No Strings Attached", categoria: "natalie-portman", subtipo: "2010", tipo: "Película", fichaTecnicaId: "no-strings-attached-2011", poster: "https://image.tmdb.org/t/p/w500/9C09L1U9S13J4Ut029Qhu0oLcTQ" },
+    { titulo: "The Other Woman", categoria: "natalie-portman", subtipo: "2010", tipo: "Película", fichaTecnicaId: "the-other-woman-2010", poster: "https://image.tmdb.org/t/p/w500/pqbRrPwSpOUgMG8tyjwdT4enfHs" },
+    { titulo: "Your Highness", categoria: "natalie-portman", subtipo: "2010", tipo: "Película", fichaTecnicaId: "your-highness-2011", poster: "https://image.tmdb.org/t/p/w500/bq3gU60TkgBjLUbxSSZVhDhlhmH" },
+    { titulo: "Thor: The Dark World", categoria: "natalie-portman", subtipo: "2010", tipo: "Película", fichaTecnicaId: "thor-the-dark-world-2013", poster: "https://image.tmdb.org/t/p/w500/wp6OxE4poJ4G7c0U2ZIXasTSMR7" },
+    { titulo: "A Tale of Love and Darkness", categoria: "natalie-portman", subtipo: "2010", tipo: "Película", fichaTecnicaId: "a-tale-of-love-and-darkness-2015", poster: "https://image.tmdb.org/t/p/w500/1wvj1fegZmEeFpNFMKgc0DjL6Zc" },
+    { titulo: "Jackie", categoria: "natalie-portman", subtipo: "2010", tipo: "Película", fichaTecnicaId: "jackie-2016", poster: "https://image.tmdb.org/t/p/w500/nF9N33PfhizMEzbfxHoxXBo2vx9" },
+    { titulo: "Planetarium", categoria: "natalie-portman", subtipo: "2010", tipo: "Película", fichaTecnicaId: "planetarium-2016", poster: "https://image.tmdb.org/t/p/w500/znEuFcJJAiSEhBlt1gPeD28OdTA" },
+    { titulo: "Jane Got a Gun", categoria: "natalie-portman", subtipo: "2010", tipo: "Película", fichaTecnicaId: "jane-got-a-gun-2015", poster: "https://image.tmdb.org/t/p/w500/hmfZZ7QeD2RTqkCQX09OC2ehawz" },
+    { titulo: "Knight of Cups", categoria: "natalie-portman", subtipo: "2010", tipo: "Película", fichaTecnicaId: "knight-of-cups-2015", poster: "https://image.tmdb.org/t/p/w500/xejFBC19Nc7Xi1MiIvcf84ZCy2g" },
+    { titulo: "Song to Song", categoria: "natalie-portman", subtipo: "2010", tipo: "Película", fichaTecnicaId: "song-to-song-2017", poster: "https://image.tmdb.org/t/p/w500/itmaNi14GyWguTOywZ0mMzyScW9" },
+    { titulo: "Annihilation", categoria: "natalie-portman", subtipo: "2010", tipo: "Película", fichaTecnicaId: "annihilation-2018", poster: "https://image.tmdb.org/t/p/w500/4YRplSk6BhH6PRuE9gfyw9byUJ6" },
+    { titulo: "Vox Lux", categoria: "natalie-portman", subtipo: "2010", tipo: "Película", fichaTecnicaId: "vox-lux-2018", poster: "https://image.tmdb.org/t/p/w500/xmFOjB5bGvFqNzsX5TbIWzdvpGd" },
+    { titulo: "Avengers: Endgame", categoria: "natalie-portman", subtipo: "2010", tipo: "Película", fichaTecnicaId: "avengers-endgame-2019", poster: "https://image.tmdb.org/t/p/w500/jtDv3lCnST0fZRvdYFwR5CVwK2x" },
+    { titulo: "The Death & Life of John F. Donovan", categoria: "natalie-portman", subtipo: "2010", tipo: "Película", fichaTecnicaId: "the-death-life-of-john-f-donovan-2019", poster: "https://image.tmdb.org/t/p/w500/2bhI7Ivk7VmvUaJaDTxJUgOXp1E" },
+    { titulo: "Lucy in the Sky", categoria: "natalie-portman", subtipo: "2010", tipo: "Película", fichaTecnicaId: "lucy-in-the-sky-2019", poster: "https://image.tmdb.org/t/p/w500/ofhOB6EGSBqzGHA0MStMx9zWnML" },
+    { titulo: "Thor: Love and Thunder", categoria: "natalie-portman", subtipo: "2020", tipo: "Película", fichaTecnicaId: "thor-love-and-thunder-2022", poster: "https://image.tmdb.org/t/p/w500/pIkRyD18kl4FhoCNQuWxWu5cBLM" },
+    { titulo: "May December", categoria: "natalie-portman", subtipo: "2020", tipo: "Película", fichaTecnicaId: "may-december-2023", poster: "https://image.tmdb.org/t/p/w500/zhV7B610l7hjlri4ywikJ18ONuq" },
+    { titulo: "Lady in the Lake", categoria: "natalie-portman", subtipo: "2020", tipo: "Serie", fichaTecnicaId: "lady-in-the-lake-2024-serie", poster: "https://image.tmdb.org/t/p/w500/ydA20m966HriSYiSfgnXxhQx995.jpg" },
+    { titulo: "The Twits", categoria: "natalie-portman", subtipo: "2020", tipo: "Película", fichaTecnicaId: "the-twits-2025", poster: "https://image.tmdb.org/t/p/w500/zNP1nMRFqa9qAkpCkLeHa1V7kDR" },
+    { titulo: "Fountain of Youth", categoria: "natalie-portman", subtipo: "2020", tipo: "Película", fichaTecnicaId: "fountain-of-youth-2025", poster: "https://image.tmdb.org/t/p/w500/4iWjGghUj2uyHo2Hyw8NFBvsNGm" },
+    { titulo: "The Gallerist", categoria: "natalie-portman", subtipo: "2020", tipo: "Película", fichaTecnicaId: "the-gallerist-2026", poster: "https://image.tmdb.org/t/p/w500/i6UlG5u8BTsbsSnjFvcoqy68gDH" },
     { titulo: "Pennyworth", categoria: "emma-corrin", subtipo: "2010", tipo: "Serie", fichaTecnicaId: "pennyworth", poster: "https://image.tmdb.org/t/p/w500/sF14a0UUhdLmDMv5vQ3QudoM31w.jpg" },
     { titulo: "Misbehaviour", categoria: "emma-corrin", subtipo: "2020", tipo: "Película", fichaTecnicaId: "misbehaviour-2020", poster: "https://image.tmdb.org/t/p/w500/1whMBmSZgT6lQTuUooB9fAgOvR9.jpg" },
     { titulo: "The Crown", categoria: "emma-corrin", subtipo: "2020", tipo: "Serie", fichaTecnicaId: "the-crown-serie", poster: "https://image.tmdb.org/t/p/w500/7IbBxgYjpOp0i6BT1GRhrQ5EHBt.jpg" },
@@ -7774,6 +7819,16 @@ const colecciones = [
         peliculas: []
     },
     {
+        id: "natalie-portman",
+        titulo: "Natalie Portman",
+        categoria: "actores",
+        poster: "https://image.tmdb.org/t/p/w500/viWheBd44bouiLCHgNMvahLThqx",
+        esContenedor: true,
+        etiqueta: "Actor",
+        progresoCategoria: "natalie-portman",
+        peliculas: []
+    },
+    {
         id: "emma-corrin",
         titulo: "Emma Corrin",
         categoria: "actores",
@@ -11847,6 +11902,7 @@ function abrirColeccion(colId) {
         'johnny-depp': '.btn-filtro-johnnydepp[data-tipo="2020"]',
         'kate-winslet': '.btn-filtro-katewinslet[data-tipo="2020"]',
         'cate-blanchett': '.btn-filtro-cateblanchett[data-tipo="2020"]',
+        'natalie-portman': '.btn-filtro-natalieportman[data-tipo="2020"]',
         'emma-corrin': '.btn-filtro-corrin[data-tipo="2020"]',
         'harrison-ford': '.btn-filtro-harrisonford[data-tipo="2020"]',
         'ewan-mcgregor': '.btn-filtro-mcgregor[data-tipo="2020"]',
@@ -12198,6 +12254,7 @@ function renderizarContenido() {
         "johnny-depp": "seccion-johnny-depp",
         "kate-winslet": "seccion-kate-winslet",
         "cate-blanchett": "seccion-cate-blanchett",
+        "natalie-portman": "seccion-natalie-portman",
         "emma-corrin": "seccion-emma-corrin",
         "harrison-ford": "seccion-harrison-ford",
         "ewan-mcgregor": "seccion-ewan-mcgregor",
@@ -14105,6 +14162,7 @@ var ORDEN_LANZAMIENTO_CARTILLAS = {
     "seccion-johnny-depp": {"Ebenezer": "2026-01-01", "Jeanne du Barry": "2023-01-01", "Waiting for the Barbarians": "2020-01-01", "Minamata": "2020-01-01", "The Professor": "2019-05-17", "Fantastic Beasts: The Crimes of Grindelwald": "2018-11-16", "London Fields": "2018-01-01", "City of Lies": "2021-03-19", "Sherlock Gnomes": "2018-03-23", "Murder on the Orient Express": "2017-11-10", "Pirates of the Caribbean: Dead Men Tell No Tales": "2017-05-26", "Fantastic Beasts and Where to Find Them": "2016-01-01", "Yoga Hosers": "2016-09-02", "Alice Through the Looking Glass": "2016-01-01", "Black Mass": "2015-01-01", "Mortdecai": "2015-01-01", "Into the Woods": "2014-12-25", "Tusk": "2014-01-01", "Transcendence": "2014-04-17", "Lucky Them": "2014-05-30", "The Lone Ranger": "2013-01-01", "Dark Shadows": "2012-01-01", "The Rum Diary": "2011-10-27", "Pirates of the Caribbean: On Stranger Tides": "2011-01-01", "Rango": "2011-03-03", "The Tourist": "2010-01-01", "Alice in Wonderland": "2010-03-05", "The Imaginarium of Doctor Parnassus": "2009-01-01", "Public Enemies": "2009-01-01", "Sweeney Todd: The Demon Barber of Fleet Street": "2007-12-21", "Pirates of the Caribbean: At World's End": "2007-05-25", "Pirates of the Caribbean: Dead Man's Chest": "2006-01-01", "Corpse Bride": "2005-01-01", "Charlie and the Chocolate Factory": "2005-01-01", "Finding Neverland": "2004-01-01", "The Libertine": "2004-09-16", "Secret Window": "2004-01-01", "Once Upon a Time in Mexico": "2003-09-11", "Pirates of the Caribbean: The Curse of the Black Pearl": "2003-01-01", "Blow": "2001-01-01", "From Hell": "2001-10-19", "Chocolat": "2000-01-01", "Before Night Falls": "2000-12-22", "The Man Who Cried": "2000-01-01", "Sleepy Hollow": "1999-01-01", "The Astronaut's Wife": "1999-01-01", "The Ninth Gate": "1999-01-01", "Fear and Loathing in Las Vegas": "1998-01-01", "The Brave": "1997-01-01", "Donnie Brasco": "1997-01-01", "Dead Man": "1996-05-05", "Nick of Time": "1995-11-22", "Don Juan DeMarco": "1994-10-12", "Ed Wood": "1994-01-01", "What's Eating Gilbert Grape": "1993-12-17", "Benny & Joon": "1993-04-16", "Arizona Dream": "1993-01-01", "Edward Scissorhands": "1990-12-07", "Cry-Baby": "1990-01-01", "Platoon": "1986-01-01", "A Nightmare on Elm Street": "1984-01-01", "Slow Burn": "1986-06-29", "R.P.G.": "1986-04-04"},
     "seccion-kate-winslet": {"The Pelicot Trial": "2026-01-01", "Avatar: Fire and Ash": "2025-01-01", "Goodbye June": "2025-01-01", "Lee": "2024-01-01", "Avatar: The Way of Water": "2022-01-01", "Black Beauty": "2020-11-27", "Ammonite": "2020-01-01", "Blackbird": "2019-10-12", "Manou the Swift": "2019-01-01", "Wonder Wheel": "2017-12-01", "The Mountain Between Us": "2017-10-06", "Collateral Beauty": "2016-12-16", "Triple 9": "2016-02-26", "The Dressmaker": "2015-01-01", "Steve Jobs": "2015-01-01", "A Little Chaos": "2015-01-01", "Insurgent": "2015-01-01", "Divergent": "2014-03-21", "Labor Day": "2013-01-01", "Carnage": "2011-01-01", "Contagion": "2011-09-09", "Revolutionary Road": "2008-12-19", "The Reader": "2008-12-10", "The Holiday": "2006-12-08", "Flushed Away": "2006-01-01", "Little Children": "2006-10-06", "All the King's Men": "2006-09-10", "Romance & Cigarettes": "2006-01-01", "Eternal Sunshine of the Spotless Mind": "2004-03-19", "Finding Neverland": "2004-01-01", "The Life of David Gale": "2003-02-21", "Christmas Carol: The Movie": "2001-01-01", "Iris": "2001-12-14", "Enigma": "2001-01-22", "Quills": "2000-11-22", "Holy Smoke": "1999-01-01", "Hideous Kinky": "1999-01-01", "Titanic": "1997-01-01", "Hamlet": "1996-12-25", "Jude": "1996-10-18", "Sense and Sensibility": "1996-02-23", "A Kid in King Arthur's Court": "1995-08-11", "Heavenly Creatures": "1994-01-01", "Mare of Easttown": "2021-01-01", "The Regime": "2024-01-01", "Mildred Pierce": "2011-01-01", "Dark Season": "1991-01-01"},
     "seccion-cate-blanchett": {"Father Mother Sister Brother": "2025-12-24", "Black Bag": "2025-01-01", "Borderlands": "2024-01-01", "Rumours": "2024-01-01", "The New Boy": "2023-01-01", "TÁR": "2022-01-01", "Guillermo del Toro's Pinocchio": "2022-01-01", "The School for Good and Evil": "2022-10-19", "Don't Look Up": "2021-01-01", "Nightmare Alley": "2021-01-01", "Where'd You Go, Bernadette": "2019-08-16", "How to Train Your Dragon: The Hidden World": "2019-01-01", "Mowgli: Legend of the Jungle": "2018-11-29", "The House with a Clock in Its Walls": "2018-09-21", "Ocean's Eight": "2018-06-08", "Thor: Ragnarok": "2017-01-01", "Manifesto": "2017-01-01", "Song to Song": "2017-03-17", "Carol": "2015-11-20", "Truth": "2015-01-01", "Knight of Cups": "2016-03-04", "Cinderella": "2015-03-13", "The Hobbit: The Battle of the Five Armies": "2014-01-01", "How to Train Your Dragon 2": "2014-01-01", "The Monuments Men": "2014-01-01", "The Hobbit: The Desolation of Smaug": "2013-01-01", "Blue Jasmine": "2013-01-01", "The Hobbit: An Unexpected Journey": "2012-01-01", "Hanna": "2011-04-08", "Robin Hood": "2010-05-14", "The Curious Case of Benjamin Button": "2008-12-25", "Indiana Jones and the Kingdom of the Crystal Skull": "2008-05-22", "I'm Not There": "2007-12-07", "Elizabeth: The Golden Age": "2007-01-01", "Notes on a Scandal": "2006-01-01", "The Good German": "2006-12-15", "Babel": "2006-10-27", "Little Fish": "2005-01-01", "The Aviator": "2004-01-01", "The Life Aquatic with Steve Zissou": "2004-12-10", "Coffee and Cigarettes": "2004-05-14", "The Lord of the Rings: The Return of the King": "2003-01-01", "The Missing": "2003-11-26", "Veronica Guerin": "2003-01-01", "The Lord of the Rings: The Two Towers": "2002-12-18", "Heaven": "2002-01-01", "Charlotte Gray": "2001-01-01", "The Shipping News": "2001-12-18", "The Lord of the Rings: The Fellowship of the Ring": "2001-01-01", "Bandits": "2001-01-01", "The Gift": "2000-12-22", "The Man Who Cried": "2000-01-01", "The Talented Mr. Ripley": "1999-12-25", "Pushing Tin": "1999-04-23", "An Ideal Husband": "1999-04-15", "Elizabeth": "1998-01-01", "Oscar and Lucinda": "1997-01-01", "Thank God He Met Lizzie": "1997-01-01", "Paradise Road": "1997-01-01", "Police Rescue: The Movie": "1994-01-01", "Disclaimer": "2024-01-01", "Mrs. America": "2020-01-01", "Stateless": "2020-01-01", "Heartland": "1994-01-01"},
+    "seccion-natalie-portman": {"The Gallerist": "2026-12-04", "The Twits": "2025-01-01", "Fountain of Youth": "2025-01-01", "Lady in the Lake": "2024-01-01", "May December": "2023-01-01", "Thor: Love and Thunder": "2022-01-01", "Lucy in the Sky": "2019-10-04", "Avengers: Endgame": "2019-01-01", "The Death & Life of John F. Donovan": "2019-01-01", "Vox Lux": "2018-12-07", "Annihilation": "2018-02-23", "Jackie": "2016-01-01", "Planetarium": "2016-01-01", "Jane Got a Gun": "2016-01-29", "A Tale of Love and Darkness": "2015-01-01", "Thor: The Dark World": "2013-01-01", "Thor": "2011-01-01", "Your Highness": "2011-04-08", "No Strings Attached": "2011-01-21", "Black Swan": "2010-01-01", "The Other Woman": "2011-02-04", "Hesher": "2010-01-22", "Brothers": "2009-01-01", "The Other Boleyn Girl": "2008-01-01", "My Blueberry Nights": "2007-01-01", "Mr. Magorium's Wonder Emporium": "2007-11-16", "The Darjeeling Limited": "2007-01-01", "Goya's Ghosts": "2007-06-09", "V for Vendetta": "2006-01-01", "Free Zone": "2005-01-01", "Star Wars: Episode III - Revenge of the Sith": "2005-01-01", "Closer": "2004-12-03", "Garden State": "2004-01-01", "Cold Mountain": "2003-01-01", "Star Wars: Episode II - Attack of the Clones": "2002-05-16", "Where the Heart Is": "2000-04-27", "Anywhere but Here": "1999-11-12", "Star Wars: Episode I - The Phantom Menace": "1999-05-19", "Mars Attacks!": "1996-12-13", "Everyone Says I Love You": "1996-12-06", "Beautiful Girls": "1996-02-09", "Heat": "1995-01-01", "Léon: The Professional": "1994-01-01", "Song to Song": "2017-03-17", "Knight of Cups": "2016-03-04"},
     'seccion-isabela-merced': {
         'Spirit Untamed': '2021-06-04', 'Sweet Girl': '2021-08-20', 'Maya and the Three': '2021-10-22',
         'Spirit & Friends': '2022-02-12', 'Father of the Bride': '2022-06-16', 'Rosaline': '2022-10-14',
@@ -15276,6 +15334,13 @@ if(btnVolverKateWinslet) {
 const btnVolverCateBlanchett = document.getElementById('btn-volver-cate-blanchett');
 if(btnVolverCateBlanchett) {
     btnVolverCateBlanchett.addEventListener('click', () => {
+        cambiarSeccion(document.getElementById('seccion-actores'));
+    });
+}
+
+const btnVolverNataliePortman = document.getElementById('btn-volver-natalie-portman');
+if(btnVolverNataliePortman) {
+    btnVolverNataliePortman.addEventListener('click', () => {
         cambiarSeccion(document.getElementById('seccion-actores'));
     });
 }
@@ -20073,6 +20138,18 @@ if (btnVolverFichaHawkeyeSerie) {
     }
 });
 
+["the-gallerist-2026", "the-twits-2025", "fountain-of-youth-2025", "lady-in-the-lake-2024-serie", "may-december-2023", "thor-love-and-thunder-2022", "lucy-in-the-sky-2019", "avengers-endgame-2019", "the-death-life-of-john-f-donovan-2019", "vox-lux-2018", "planetarium-2016", "jane-got-a-gun-2015", "a-tale-of-love-and-darkness-2015", "thor-the-dark-world-2013", "thor-2011", "your-highness-2011", "black-swan-2010", "the-other-woman-2010", "hesher-2010", "brothers-2009", "the-other-boleyn-girl-2008", "my-blueberry-nights-2007", "mr-magoriums-wonder-emporium-2007", "the-darjeeling-limited-2007", "goyas-ghosts-2006", "v-for-vendetta-2006", "free-zone-2005", "star-wars-episode-iii-revenge-of-the-sith-2005", "closer-2004", "garden-state-2004", "cold-mountain-2003", "star-wars-episode-ii-attack-of-the-clones-2002", "where-the-heart-is-2000", "anywhere-but-here-1999", "star-wars-episode-i-the-phantom-menace-1999", "mars-attacks-1996", "everyone-says-i-love-you-1996", "beautiful-girls-1996", "l-on-the-professional-1994"].forEach(id => {
+    const btn = document.getElementById('btn-volver-ficha-' + id);
+    if (btn) {
+        btn.addEventListener('click', () => {
+            const seccionFicha = document.getElementById('seccion-ficha-' + id);
+            const idOrigen = seccionFicha ? seccionFicha.dataset.origen : '';
+            const seccionOrigen = idOrigen ? document.getElementById(idOrigen) : null;
+            cambiarSeccion(seccionOrigen || document.getElementById('seccion-natalie-portman'));
+        });
+    }
+});
+
 ["parks-and-recreation-serie", "moneyball-2011", "passengers-2016"].forEach(id => {
     const btn = document.getElementById('btn-volver-ficha-' + id);
     if (btn) {
@@ -20471,6 +20548,45 @@ const btnVolverFichaLegoJurassicWorld = document.getElementById('btn-volver-fich
 // nueva, mientras el juego ya esté agregado a alguna colección.
 // ==========================================
 const FICHAS_TECNICAS_TITULOS = {
+    "the-gallerist-2026": "The Gallerist",
+    "the-twits-2025": "The Twits",
+    "fountain-of-youth-2025": "Fountain of Youth",
+    "lady-in-the-lake-2024-serie": "Lady in the Lake",
+    "may-december-2023": "May December",
+    "thor-love-and-thunder-2022": "Thor: Love and Thunder",
+    "lucy-in-the-sky-2019": "Lucy in the Sky",
+    "avengers-endgame-2019": "Avengers: Endgame",
+    "the-death-life-of-john-f-donovan-2019": "The Death & Life of John F. Donovan",
+    "vox-lux-2018": "Vox Lux",
+    "planetarium-2016": "Planetarium",
+    "jane-got-a-gun-2015": "Jane Got a Gun",
+    "a-tale-of-love-and-darkness-2015": "A Tale of Love and Darkness",
+    "thor-the-dark-world-2013": "Thor: The Dark World",
+    "thor-2011": "Thor",
+    "your-highness-2011": "Your Highness",
+    "black-swan-2010": "Black Swan",
+    "the-other-woman-2010": "The Other Woman",
+    "hesher-2010": "Hesher",
+    "brothers-2009": "Brothers",
+    "the-other-boleyn-girl-2008": "The Other Boleyn Girl",
+    "my-blueberry-nights-2007": "My Blueberry Nights",
+    "mr-magoriums-wonder-emporium-2007": "Mr. Magorium's Wonder Emporium",
+    "the-darjeeling-limited-2007": "The Darjeeling Limited",
+    "goyas-ghosts-2006": "Goya's Ghosts",
+    "v-for-vendetta-2006": "V for Vendetta",
+    "free-zone-2005": "Free Zone",
+    "star-wars-episode-iii-revenge-of-the-sith-2005": "Star Wars: Episode III - Revenge of the Sith",
+    "closer-2004": "Closer",
+    "garden-state-2004": "Garden State",
+    "cold-mountain-2003": "Cold Mountain",
+    "star-wars-episode-ii-attack-of-the-clones-2002": "Star Wars: Episode II - Attack of the Clones",
+    "where-the-heart-is-2000": "Where the Heart Is",
+    "anywhere-but-here-1999": "Anywhere but Here",
+    "star-wars-episode-i-the-phantom-menace-1999": "Star Wars: Episode I - The Phantom Menace",
+    "mars-attacks-1996": "Mars Attacks!",
+    "everyone-says-i-love-you-1996": "Everyone Says I Love You",
+    "beautiful-girls-1996": "Beautiful Girls",
+    "l-on-the-professional-1994": "Léon: The Professional",
     "father-mother-sister-brother-2025": "Father Mother Sister Brother",
     "black-bag-2025": "Black Bag",
     "borderlands-2024": "Borderlands",
@@ -22743,6 +22859,419 @@ function inyectarReparto(seccionFichaId, elenco, director) {
 }
 
 const REPARTO_PELICULAS = {
+    "the-gallerist-2026": {
+        director: "Cathy Yan",
+        elenco: [
+            { actor: "Natalie Portman", personaje: "Polina Polinski" },
+            { actor: "Jenna Ortega", personaje: "Kiki Gorman" },
+            { actor: "Catherine Zeta-Jones", personaje: "Marianne Gorman" },
+            { actor: "Da'Vine Joy Randolph", personaje: "Stella Burgess" },
+            { actor: "Zach Galifianakis", personaje: "Dalton Hardberry" },
+            { actor: "Sterling K. Brown", personaje: "Tom Mayer" }
+        ]
+    },
+    "the-twits-2025": {
+        director: "Phil Johnston",
+        elenco: [
+            { actor: "Margo Martindale", personaje: "Credenza Twit (voz)" },
+            { actor: "Johnny Vegas", personaje: "Jim Twit (voz)" },
+            { actor: "Maitreyi Ramakrishnan", personaje: "Beesha Balti (voz)" },
+            { actor: "Emilia Clarke", personaje: "Pippa (voz)" },
+            { actor: "Natalie Portman", personaje: "Mary Muggle-Wump (voz)" }
+        ]
+    },
+    "fountain-of-youth-2025": {
+        director: "Guy Ritchie",
+        elenco: [
+            { actor: "John Krasinski", personaje: "Luke Purdue" },
+            { actor: "Natalie Portman", personaje: "Charlotte Purdue" },
+            { actor: "Eiza González", personaje: "Esme" },
+            { actor: "Domhnall Gleeson", personaje: "Owen Carver" },
+            { actor: "Arian Moayed", personaje: "Inspector Jamal Abbas" },
+            { actor: "Laz Alonso", personaje: "Patrick Murphy" }
+        ]
+    },
+    "may-december-2023": {
+        director: "Todd Haynes",
+        elenco: [
+            { actor: "Natalie Portman", personaje: "Elizabeth" },
+            { actor: "Julianne Moore", personaje: "Gracie" },
+            { actor: "Charles Melton", personaje: "Joe Yoo" },
+            { actor: "Cory Michael Smith", personaje: "Georgie" },
+            { actor: "Elizabeth Yu", personaje: "Mary Atherton-Yoo" }
+        ]
+    },
+    "thor-love-and-thunder-2022": {
+        director: "Taika Waititi",
+        elenco: [
+            { actor: "Chris Hemsworth", personaje: "Thor" },
+            { actor: "Natalie Portman", personaje: "Jane Foster / La Poderosa Thor" },
+            { actor: "Christian Bale", personaje: "Gorr" },
+            { actor: "Tessa Thompson", personaje: "Rey Valquiria" },
+            { actor: "Russell Crowe", personaje: "Zeus" }
+        ]
+    },
+    "lucy-in-the-sky-2019": {
+        director: "Noah Hawley",
+        elenco: [
+            { actor: "Natalie Portman", personaje: "Lucy Cola" },
+            { actor: "Jon Hamm", personaje: "Mark Goodwin" },
+            { actor: "Zazie Beetz", personaje: "Erin Eccles" },
+            { actor: "Dan Stevens", personaje: "Drew Cola" },
+            { actor: "Ellen Burstyn", personaje: "Nana Holbrook" },
+            { actor: "Colman Domingo", personaje: "Frank Paxton" }
+        ]
+    },
+    "avengers-endgame-2019": {
+        director: "Anthony Russo, Joe Russo",
+        elenco: [
+            { actor: "Robert Downey Jr.", personaje: "Tony Stark / Iron Man" },
+            { actor: "Chris Evans", personaje: "Steve Rogers / Capitán América" },
+            { actor: "Mark Ruffalo", personaje: "Bruce Banner / Hulk" },
+            { actor: "Chris Hemsworth", personaje: "Thor" },
+            { actor: "Scarlett Johansson", personaje: "Natasha Romanoff / Viuda Negra" },
+            { actor: "Natalie Portman", personaje: "Jane Foster" }
+        ]
+    },
+    "the-death-life-of-john-f-donovan-2019": {
+        director: "Xavier Dolan",
+        elenco: [
+            { actor: "Kit Harington", personaje: "John F. Donovan" },
+            { actor: "Natalie Portman", personaje: "Sam Turner" },
+            { actor: "Jacob Tremblay", personaje: "Rupert Turner" },
+            { actor: "Susan Sarandon", personaje: "Grace Donovan" },
+            { actor: "Kathy Bates", personaje: "Barbara Haggermaker" }
+        ]
+    },
+    "vox-lux-2018": {
+        director: "Brady Corbet",
+        elenco: [
+            { actor: "Natalie Portman", personaje: "Celeste Montgomery" },
+            { actor: "Raffey Cassidy", personaje: "Celeste joven / Albertine" },
+            { actor: "Jude Law", personaje: "Manager" },
+            { actor: "Stacy Martin", personaje: "Eleanor \"Ellie\" Montgomery" },
+            { actor: "Jennifer Ehle", personaje: "Josie" }
+        ]
+    },
+    "planetarium-2016": {
+        director: "Rebecca Zlotowski",
+        elenco: [
+            { actor: "Natalie Portman", personaje: "Laura Barlow" },
+            { actor: "Lily-Rose Depp", personaje: "Kate Barlow" },
+            { actor: "Emmanuel Salinger", personaje: "André Korben" },
+            { actor: "Amira Casar", personaje: "Eva Said" },
+            { actor: "Louis Garrel", personaje: "Fernand Prouvé" }
+        ]
+    },
+    "jane-got-a-gun-2015": {
+        director: "Gavin O'Connor",
+        elenco: [
+            { actor: "Natalie Portman", personaje: "Jane Hammond" },
+            { actor: "Joel Edgerton", personaje: "Dan Frost" },
+            { actor: "Ewan McGregor", personaje: "John Bishop" },
+            { actor: "Noah Emmerich", personaje: "Bill Hammond" },
+            { actor: "Boyd Holbrook", personaje: "Vic Owen" },
+            { actor: "Rodrigo Santoro", personaje: "Fitchum" }
+        ]
+    },
+    "a-tale-of-love-and-darkness-2015": {
+        director: "Natalie Portman",
+        elenco: [
+            { actor: "Natalie Portman", personaje: "Fania Oz" },
+            { actor: "Makram J. Khoury", personaje: "Halawani" },
+            { actor: "Shira Haas", personaje: "Kira" },
+            { actor: "Neta Riskin", personaje: "Haya" },
+            { actor: "Gilad Kahana", personaje: "Arieh" }
+        ]
+    },
+    "thor-the-dark-world-2013": {
+        director: "Alan Taylor",
+        elenco: [
+            { actor: "Chris Hemsworth", personaje: "Thor" },
+            { actor: "Natalie Portman", personaje: "Jane Foster" },
+            { actor: "Tom Hiddleston", personaje: "Loki" },
+            { actor: "Christopher Eccleston", personaje: "Malekith" },
+            { actor: "Anthony Hopkins", personaje: "Odín" },
+            { actor: "Jaimie Alexander", personaje: "Sif" }
+        ]
+    },
+    "thor-2011": {
+        director: "Kenneth Branagh",
+        elenco: [
+            { actor: "Chris Hemsworth", personaje: "Thor" },
+            { actor: "Natalie Portman", personaje: "Jane Foster" },
+            { actor: "Tom Hiddleston", personaje: "Loki" },
+            { actor: "Anthony Hopkins", personaje: "Odín" },
+            { actor: "Stellan Skarsgård", personaje: "Erik Selvig" },
+            { actor: "Kat Dennings", personaje: "Darcy Lewis" }
+        ]
+    },
+    "your-highness-2011": {
+        director: "David Gordon Green",
+        elenco: [
+            { actor: "Danny McBride", personaje: "Thadeous" },
+            { actor: "James Franco", personaje: "Fabious" },
+            { actor: "Natalie Portman", personaje: "Isabel" },
+            { actor: "Zooey Deschanel", personaje: "Belladonna" },
+            { actor: "Justin Theroux", personaje: "Leezar" },
+            { actor: "Toby Jones", personaje: "Julie" }
+        ]
+    },
+    "black-swan-2010": {
+        director: "Darren Aronofsky",
+        elenco: [
+            { actor: "Natalie Portman", personaje: "Nina Sayers / La Reina Cisne" },
+            { actor: "Mila Kunis", personaje: "Lily / El Cisne Negro" },
+            { actor: "Vincent Cassel", personaje: "Thomas Leroy" },
+            { actor: "Barbara Hershey", personaje: "Erica Sayers" },
+            { actor: "Winona Ryder", personaje: "Beth Macintyre" }
+        ]
+    },
+    "the-other-woman-2010": {
+        director: "Don Roos",
+        elenco: [
+            { actor: "Natalie Portman", personaje: "Emilia Greenleaf" },
+            { actor: "Scott Cohen", personaje: "Jack Woolf" },
+            { actor: "Charlie Tahan", personaje: "William Woolf" },
+            { actor: "Lauren Ambrose", personaje: "Mindy" },
+            { actor: "Lisa Kudrow", personaje: "Carolyne Soule" },
+            { actor: "Michael Cristofer", personaje: "Sheldon Greenleaf" }
+        ]
+    },
+    "hesher-2010": {
+        director: "Spencer Susser",
+        elenco: [
+            { actor: "Joseph Gordon-Levitt", personaje: "Hesher" },
+            { actor: "Natalie Portman", personaje: "Nicole" },
+            { actor: "Devin Brochu", personaje: "T.J." },
+            { actor: "Rainn Wilson", personaje: "Paul Forney" },
+            { actor: "Piper Laurie", personaje: "Madeleine Forney" },
+            { actor: "John Carroll Lynch", personaje: "Larry" }
+        ]
+    },
+    "brothers-2009": {
+        director: "Jim Sheridan",
+        elenco: [
+            { actor: "Tobey Maguire", personaje: "Capitán Sam Cahill" },
+            { actor: "Jake Gyllenhaal", personaje: "Tommy Cahill" },
+            { actor: "Natalie Portman", personaje: "Grace Cahill" },
+            { actor: "Sam Shepard", personaje: "Hank Cahill" },
+            { actor: "Mare Winningham", personaje: "Elsie Cahill" },
+            { actor: "Bailee Madison", personaje: "Isabelle Cahill" }
+        ]
+    },
+    "the-other-boleyn-girl-2008": {
+        director: "Justin Chadwick",
+        elenco: [
+            { actor: "Natalie Portman", personaje: "Ana Bolena" },
+            { actor: "Scarlett Johansson", personaje: "María Bolena" },
+            { actor: "Eric Bana", personaje: "Enrique VIII" },
+            { actor: "Jim Sturgess", personaje: "George Bolena" },
+            { actor: "Mark Rylance", personaje: "Sir Thomas Bolena" },
+            { actor: "Kristin Scott Thomas", personaje: "Lady Elizabeth Bolena" }
+        ]
+    },
+    "my-blueberry-nights-2007": {
+        director: "Wong Kar-wai",
+        elenco: [
+            { actor: "Norah Jones", personaje: "Elizabeth" },
+            { actor: "Jude Law", personaje: "Jeremy" },
+            { actor: "David Strathairn", personaje: "Arnie" },
+            { actor: "Rachel Weisz", personaje: "Sue Lynne" },
+            { actor: "Natalie Portman", personaje: "Leslie" },
+            { actor: "Cat Power", personaje: "Katya" }
+        ]
+    },
+    "mr-magoriums-wonder-emporium-2007": {
+        director: "Zach Helm",
+        elenco: [
+            { actor: "Dustin Hoffman", personaje: "Sr. Edward Magorium" },
+            { actor: "Natalie Portman", personaje: "Molly Mahoney" },
+            { actor: "Jason Bateman", personaje: "Henry Weston" },
+            { actor: "Zach Mills", personaje: "Eric Applebaum" },
+            { actor: "Jonathan Potts", personaje: "Dr. Sage" },
+            { actor: "Rebecca Northan", personaje: "Ellie Applebaum" }
+        ]
+    },
+    "the-darjeeling-limited-2007": {
+        director: "Wes Anderson",
+        elenco: [
+            { actor: "Owen Wilson", personaje: "Francis" },
+            { actor: "Adrien Brody", personaje: "Peter" },
+            { actor: "Jason Schwartzman", personaje: "Jack" },
+            { actor: "Amara Karan", personaje: "Rita" },
+            { actor: "Natalie Portman", personaje: "Ex novia de Jack" }
+        ]
+    },
+    "goyas-ghosts-2006": {
+        director: "Miloš Forman",
+        elenco: [
+            { actor: "Javier Bardem", personaje: "Lorenzo Casamares" },
+            { actor: "Natalie Portman", personaje: "Inés Bilbatúa / Alicia" },
+            { actor: "Stellan Skarsgård", personaje: "Francisco Goya" },
+            { actor: "Randy Quaid", personaje: "Rey Carlos IV" },
+            { actor: "José Luis Gómez", personaje: "Tomás Bilbatúa" }
+        ]
+    },
+    "v-for-vendetta-2006": {
+        director: "James McTeigue",
+        elenco: [
+            { actor: "Natalie Portman", personaje: "Evey" },
+            { actor: "Hugo Weaving", personaje: "V / William Rookwood" },
+            { actor: "Stephen Rea", personaje: "Finch" },
+            { actor: "Stephen Fry", personaje: "Deitrich" },
+            { actor: "John Hurt", personaje: "Adam Sutler" },
+            { actor: "Tim Pigott-Smith", personaje: "Creedy" }
+        ]
+    },
+    "free-zone-2005": {
+        director: "Amos Gitai",
+        elenco: [
+            { actor: "Natalie Portman", personaje: "Rebecca" },
+            { actor: "Hana Laslo", personaje: "Hanna Ben Moshe" },
+            { actor: "Hiam Abbass", personaje: "Leila" },
+            { actor: "Carmen Maura", personaje: "Sra. Breitberg" },
+            { actor: "Makram J. Khoury", personaje: "Samir \"El Americano\"" }
+        ]
+    },
+    "star-wars-episode-iii-revenge-of-the-sith-2005": {
+        director: "George Lucas",
+        elenco: [
+            { actor: "Hayden Christensen", personaje: "Anakin Skywalker / Darth Vader" },
+            { actor: "Ewan McGregor", personaje: "Obi-Wan Kenobi" },
+            { actor: "Natalie Portman", personaje: "Padmé Amidala" },
+            { actor: "Ian McDiarmid", personaje: "Canciller Palpatine / Darth Sidious" },
+            { actor: "Samuel L. Jackson", personaje: "Mace Windu" },
+            { actor: "Jimmy Smits", personaje: "Senador Bail Organa" }
+        ]
+    },
+    "closer-2004": {
+        director: "Mike Nichols",
+        elenco: [
+            { actor: "Jude Law", personaje: "Dan" },
+            { actor: "Natalie Portman", personaje: "Alice" },
+            { actor: "Julia Roberts", personaje: "Anna" },
+            { actor: "Clive Owen", personaje: "Larry" }
+        ]
+    },
+    "garden-state-2004": {
+        director: "Zach Braff",
+        elenco: [
+            { actor: "Zach Braff", personaje: "Andrew Largeman" },
+            { actor: "Natalie Portman", personaje: "Sam" },
+            { actor: "Ian Holm", personaje: "Gideon Largeman" },
+            { actor: "Peter Sarsgaard", personaje: "Mark" },
+            { actor: "Jean Smart", personaje: "Carol" },
+            { actor: "Armando Riesco", personaje: "Jesse" }
+        ]
+    },
+    "cold-mountain-2003": {
+        director: "Anthony Minghella",
+        elenco: [
+            { actor: "Jude Law", personaje: "Inman" },
+            { actor: "Nicole Kidman", personaje: "Ada Monroe" },
+            { actor: "Renée Zellweger", personaje: "Ruby Thewes" },
+            { actor: "Eileen Atkins", personaje: "Maddy" },
+            { actor: "Brendan Gleeson", personaje: "Stobrod Thewes" },
+            { actor: "Natalie Portman", personaje: "Sara" }
+        ]
+    },
+    "star-wars-episode-ii-attack-of-the-clones-2002": {
+        director: "George Lucas",
+        elenco: [
+            { actor: "Hayden Christensen", personaje: "Anakin Skywalker" },
+            { actor: "Ewan McGregor", personaje: "Obi-Wan Kenobi" },
+            { actor: "Natalie Portman", personaje: "Padmé Amidala" },
+            { actor: "Christopher Lee", personaje: "Conde Dooku" },
+            { actor: "Samuel L. Jackson", personaje: "Mace Windu" },
+            { actor: "Frank Oz", personaje: "Yoda (voz)" }
+        ]
+    },
+    "where-the-heart-is-2000": {
+        director: "Matt Williams",
+        elenco: [
+            { actor: "Natalie Portman", personaje: "Novalee Nation" },
+            { actor: "Ashley Judd", personaje: "Lexie Coop" },
+            { actor: "Stockard Channing", personaje: "Thelma \"Sister\" Husband" },
+            { actor: "Joan Cusack", personaje: "Ruth Meyers" },
+            { actor: "Sally Field", personaje: "Mamá Lil" },
+            { actor: "James Frain", personaje: "Forney Hull" }
+        ]
+    },
+    "anywhere-but-here-1999": {
+        director: "Wayne Wang",
+        elenco: [
+            { actor: "Susan Sarandon", personaje: "Adele August" },
+            { actor: "Natalie Portman", personaje: "Ann August" },
+            { actor: "Hart Bochner", personaje: "Josh Spritzer" },
+            { actor: "Eileen Ryan", personaje: "Lillian" },
+            { actor: "Ray Baker", personaje: "Ted" },
+            { actor: "John Diehl", personaje: "Jimmy" }
+        ]
+    },
+    "star-wars-episode-i-the-phantom-menace-1999": {
+        director: "George Lucas",
+        elenco: [
+            { actor: "Liam Neeson", personaje: "Qui-Gon Jinn" },
+            { actor: "Ewan McGregor", personaje: "Obi-Wan Kenobi" },
+            { actor: "Natalie Portman", personaje: "Padmé Amidala" },
+            { actor: "Jake Lloyd", personaje: "Anakin Skywalker" },
+            { actor: "Ian McDiarmid", personaje: "Senador Palpatine" },
+            { actor: "Pernilla August", personaje: "Shmi Skywalker" }
+        ]
+    },
+    "mars-attacks-1996": {
+        director: "Tim Burton",
+        elenco: [
+            { actor: "Jack Nicholson", personaje: "Presidente Dale / Art Land" },
+            { actor: "Glenn Close", personaje: "Marsha Dale" },
+            { actor: "Annette Bening", personaje: "Barbara Land" },
+            { actor: "Pierce Brosnan", personaje: "Donald Kessler" },
+            { actor: "Natalie Portman", personaje: "Taffy Dale" }
+        ]
+    },
+    "everyone-says-i-love-you-1996": {
+        director: "Woody Allen",
+        elenco: [
+            { actor: "Woody Allen", personaje: "Joe Berlin" },
+            { actor: "Natasha Lyonne", personaje: "Djuna \"D.J.\" Berlin" },
+            { actor: "Goldie Hawn", personaje: "Steffi Dandridge" },
+            { actor: "Alan Alda", personaje: "Bob Dandridge" },
+            { actor: "Drew Barrymore", personaje: "Skylar Dandridge" },
+            { actor: "Natalie Portman", personaje: "Laura Dandridge" }
+        ]
+    },
+    "beautiful-girls-1996": {
+        director: "Ted Demme",
+        elenco: [
+            { actor: "Timothy Hutton", personaje: "Willie Conway" },
+            { actor: "Matt Dillon", personaje: "Tommy \"Birdman\" Rowland" },
+            { actor: "Noah Emmerich", personaje: "Michael \"Mo\" Morris" },
+            { actor: "Annabeth Gish", personaje: "Tracy Stover" },
+            { actor: "Uma Thurman", personaje: "Andera" },
+            { actor: "Natalie Portman", personaje: "Marty" }
+        ]
+    },
+    "l-on-the-professional-1994": {
+        director: "Luc Besson",
+        elenco: [
+            { actor: "Jean Reno", personaje: "Léon Montana" },
+            { actor: "Natalie Portman", personaje: "Mathilda Lando" },
+            { actor: "Gary Oldman", personaje: "Norman Stansfield" },
+            { actor: "Danny Aiello", personaje: "Viejo Tony" },
+            { actor: "Peter Appel", personaje: "Agente Malky" }
+        ]
+    },
+    "lady-in-the-lake-2024-serie": {
+        elenco: [
+            { actor: "Natalie Portman", personaje: "Maddie Schwartz" },
+            { actor: "Moses Ingram", personaje: "Cleo Johnson" },
+            { actor: "Y'lan Noel", personaje: "Ferdie" },
+            { actor: "Brett Gelman", personaje: "Milton" },
+            { actor: "Byron Bowers", personaje: "Slappy" },
+            { actor: "Noah Jupe", personaje: "Seth" }
+        ]
+    },
     "father-mother-sister-brother-2025": {
         director: "Jim Jarmusch",
         elenco: [
@@ -47637,6 +48166,16 @@ botonesFiltroCateBlanchett.forEach(boton => {
     });
 });
 inicializarFiltroTipoActor('seccion-cate-blanchett', 'btn-filtro-cateblanchett');
+
+const botonesFiltroNataliePortman = document.querySelectorAll('.btn-filtro-natalieportman');
+botonesFiltroNataliePortman.forEach(boton => {
+    boton.addEventListener('click', function() {
+        botonesFiltroNataliePortman.forEach(b => b.classList.remove('activo'));
+        this.classList.add('activo');
+        aplicarFiltroTipoYDecadaActor('seccion-natalie-portman', 'btn-filtro-natalieportman');
+    });
+});
+inicializarFiltroTipoActor('seccion-natalie-portman', 'btn-filtro-natalieportman');
 
 const botonesFiltroZendaya = document.querySelectorAll('.btn-filtro-zendaya');
 botonesFiltroZendaya.forEach(boton => {
