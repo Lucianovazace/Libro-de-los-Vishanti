@@ -68709,7 +68709,7 @@ const RECOPILA_DC = {
     "Batman/Superman (ECC Nuevos 52) #5": "Batman/Superman #3.1 (2013)",
     "Batman: Año Cero, Historias Paralelas (ECC)": "Batman Vol. 2 #0 y Detective Comics Vol. 2 #0 (2012) (más complementos)",
     "Superman: Año Cero (ECC)": "Action Comics Vol. 2 #0, Superman Vol. 3 #0, Superboy Vol. 6 #0, Supergirl Vol. 6 #0 y Action Comics Vol. 2 Annual #1 (2012) (sin confirmar)",
-    "Superman: El Hombre de Acero (ECC Nuevos 52) #1": "Superman Unchained #1 (2013) (sin confirmar)",
+    "Superman: El Hombre de Acero (ECC Nuevos 52) #1": "Superman Unchained #1 (2013)",
     "Superman: El Hombre de Acero (ECC Nuevos 52) #2": "Superman Unchained #2 (2013) (sin confirmar)",
     "Superman: El Hombre de Acero (ECC Nuevos 52) #3": "Superman Unchained #3 (2013) (sin confirmar)",
     "La Oscuridad: Año Cero (ECC)": "Justice League Dark #0, Animal Man Vol. 2 #0 y I, Vampire #0 (2012) (más otros)",
