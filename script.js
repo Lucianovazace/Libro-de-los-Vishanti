@@ -14008,7 +14008,7 @@ function aplicarVistoEnTarjetas(titulo, marcado) {
 // Al marcar "Lo tengo" en un cómic, las otras ediciones que recopilan lo
 // mismo (ej. Hush de Ovni -> Silencio de Salvat) se marcan como vistas.
 function propagarTengoAVistos(titulo) {
-    const pendientes = titulosEquivalentes(titulo).filter(t => !titulosVistosGuardados.has(t));
+    const pendientes = titulosVistoDeTomo(titulo).filter(t => !titulosVistosGuardados.has(t));
     if (!pendientes.length) return;
     pendientes.forEach(t => aplicarVistoEnTarjetas(t, true));
     guardarProgresoUsuario(pendientes, true);
@@ -14074,7 +14074,7 @@ function sincronizarVistos() {
 
             // Si es un cómic, las otras ediciones que recopilan lo mismo (otra
             // colección, otro nombre) se marcan/desmarcan juntas.
-            titulosEquivalentes(titulo).forEach(t => {
+            titulosVistoDeTomo(titulo).forEach(t => {
                 titulosAfectados.push(t);
                 aplicarVistoEnTarjetas(t, marcandoComoVisto);
             });
@@ -68911,6 +68911,16 @@ function titulosEquivalentes(titulo) {
     // Marvel: mismo material en distintas colecciones, según RECOPILA_MARVEL
     marvelTitulosCubiertos(titulo).forEach(t => { if (_equivComicsSet.has(t)) resultado.add(t); });
     return [...resultado];
+}
+
+// Visto/Tengo de un tomo: además de las otras ediciones equivalentes, baja a los
+// números del run original de USA que ese tomo recopila (según RECOPILA_DC/MARVEL).
+// Aparte de titulosEquivalentes a propósito: esa se usa también para "leído" y
+// no debe marcar un tomo como leído porque se vio un solo número del run.
+function titulosVistoDeTomo(titulo) {
+    const out = new Set(titulosEquivalentes(titulo));
+    try { titulosRunCubiertosPorTomo(titulo).forEach(t => { if (t !== titulo) out.add(t); }); } catch (e) { /* RECOPILA sin cargar */ }
+    return [...out];
 }
 
 function recoPrepararCatalogo() {
