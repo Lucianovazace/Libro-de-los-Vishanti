@@ -14933,12 +14933,32 @@ function mostrarAparicionesEpisodios(seccion) {
     encabezado.insertAdjacentElement('afterend', bloque);
 }
 
+// Posición de scroll: al abrir una colección/sección nueva se arranca arriba
+// (antes quedaba a la misma altura de la lista de la que venías); al volver
+// a la sección anterior se recupera la altura donde estabas.
+const pilaScrollSecciones = [];
 function cambiarSeccion(seccionNueva) {
+    const seccionSaliente = seccionActivaActual;
+    let scrollDestino = 0;
+    if (seccionSaliente && seccionSaliente !== seccionNueva) {
+        const tope = pilaScrollSecciones[pilaScrollSecciones.length - 1];
+        if (tope && tope.id === seccionNueva.id) {
+            scrollDestino = tope.y;
+            pilaScrollSecciones.pop();
+        } else {
+            pilaScrollSecciones.push({ id: seccionSaliente.id, y: window.scrollY });
+            if (pilaScrollSecciones.length > 40) pilaScrollSecciones.shift();
+        }
+    }
     actualizarOrigenAtajo(seccionNueva);
     ordenarCartillaPorLanzamiento(seccionNueva);
     todasLasSecciones.forEach(sec => sec.classList.add('oculto'));
     seccionNueva.classList.remove('oculto');
     seccionActivaActual = seccionNueva;
+    if (seccionSaliente !== seccionNueva) {
+        window.scrollTo(0, scrollDestino);
+        requestAnimationFrame(() => window.scrollTo(0, scrollDestino));
+    }
     mostrarAparicionesEpisodios(seccionNueva);
     if(menuCategorias) menuCategorias.classList.add('oculto');
     if(menuDoomsday) menuDoomsday.classList.add('oculto');
