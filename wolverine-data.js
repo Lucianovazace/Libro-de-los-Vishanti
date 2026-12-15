@@ -130,9 +130,9 @@ const WOLVERINE_SERIES = [
     { vol: "wlv-v6", nombre: "Wolverine Vol. 6", anios: "2014-2015", era: _WA, rangos: [[1, 12]], extras: ["Annual #1"], alias: ["Wolverine", "Wolverine Vol. 2014", "Wolverine (2014)"], estricto: true, verificado: true },
     { vol: "wlv-death", nombre: "Death of Wolverine", anios: "2014", era: _WA, rangos: [[1, 4]], alias: ["La muerte de Wolverine"], verificado: true },
     // Old Man Logan: futuro alternativo (Tierra-807128 en Secret Wars; en 2016-18 vive en la Tierra-616).
-    { vol: "wlv-oml15", nombre: "Old Man Logan (2015)", anios: "2015", era: _WA, rangos: [[1, 5]], alias: ["Old Man Logan"], estricto: true, verificado: true },
+    { vol: "wlv-oml15", nombre: "Old Man Logan (2015)", anios: "2015", era: _WA, rangos: [[1, 5]], alias: ["Old Man Logan", "Old Man Logan Vol. 2015"], estricto: true, verificado: true },
     { vol: "wlv-anw", nombre: "All-New Wolverine", anios: "2015-2018", era: _WA, rangos: [[1, 35]], extras: ["Annual #1"], alias: ["All New Wolverine"], verificado: true },
-    { vol: "wlv-oml16", nombre: "Old Man Logan (2016)", anios: "2016-2018", era: _WA, rangos: [[1, 50]], alias: ["Old Man Logan", "Old Man Logan Vol. 2"], estricto: true, verificado: true },
+    { vol: "wlv-oml16", nombre: "Old Man Logan (2016)", anios: "2016-2018", era: _WA, rangos: [[1, 50]], alias: ["Old Man Logan", "Old Man Logan Vol. 2", "Old Man Logan (Vol. 2)", "Old Man Logan Vol. 2017"], estricto: true, verificado: true },
     { vol: "wlv-return", nombre: "Return of Wolverine", anios: "2018-2019", era: _WA, rangos: [[1, 5]], verificado: true },
     { vol: "wlv-iw", nombre: "Wolverine: Infinity Watch", anios: "2019", era: _WA, rangos: [[1, 5]], alias: ["Infinity Watch"], estricto: true, verificado: true },
     _w1("wlv-exit", "Wolverine: Exit Wounds", "2019", _WA, ["Exit Wounds"], true),
