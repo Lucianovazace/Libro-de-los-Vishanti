@@ -75,7 +75,7 @@ const XMEN_PORTADAS = {
 };
 const XMEN_SERIES = [
     // The X-Men #1-66 (1963-70) y #94-141 (1975-81). #67-93 son reimpresiones (omitidas). Annual #1 (jul. 1970) y #2 (1971).
-    { vol: "xm-v1", nombre: "The X-Men Vol. 1", anios: "1963-1981", era: _XB, rangos: [[1, 66, _XP], [94, 141]], extras: [["Annual #1", _XP], ["Annual #2", _XB]], alias: ["X-Men Vol. 1", "X-Men"], verificado: true },
+    { vol: "xm-v1", nombre: "The X-Men Vol. 1", anios: "1963-1981", era: _XB, rangos: [[1, 66, _XP], [94, 141]], extras: [["Annual #1", _XP], ["Annual #2", _XB]], alias: ["X-Men Vol. 1", "X-Men", "Uncanny X-Men", "The Uncanny X-Men"], verificado: true },
     // Giant-Size X-Men: Whakoom solo lista #1-4; #1 es el de la nueva formación (1975); #2-5 se cargan por pedido (se cree que son reimpresiones), sin confirmar.
     { vol: "xm-gs", nombre: "Giant-Size X-Men", anios: "1975-1976", era: _XB, rangos: [[1, 5]], alias: ["Giant Size X-Men", "Giant-Size X-Men Vol. 1"], estricto: true, verificado: false },
     // Uncanny X-Men #142-544 (1981-2011). #-1 (jul. 1997), #534.1 y Annual #3-28 (Whakoom: #25 figura como "2001").
