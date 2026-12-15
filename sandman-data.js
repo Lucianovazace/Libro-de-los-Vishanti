@@ -1,0 +1,63 @@
+// ============================================================
+// SANDMAN (DC / VERTIGO / BLACK LABEL) - RUN COMPLETO EN USA. Usa construirEntradasRun() de flash-data.js (cargar después). Formato: ver encabezado de flash-data.js.
+// Los títulos generados (nombre + numero) son claves del progreso del usuario: NO renombrar una vez publicados.
+// Orden por fecha de inicio de cada serie. Volúmenes: The Sandman Vol. 2 (1989, como el Contiene de los tomos Ovni: "The Sandman #1-75"), The Dreaming Vol. 1 (1996) y Vol. 2 (2018), Lucifer Vol. 1 (2000, Carey), Vol. 2 (2016, Holly Black) y Vol. 3 (2018, Watters), The Books of Magic Vol. 1 (1990), Vol. 2 (1994) y Vol. 3 (2018).
+// Era: Vertigo 1989-2011 = post-crisis; 2016 = nuevos-52 (por fecha); 2018-2020 = renacimiento; 2021-2022 = infinite-frontier; 2023+ = dawn-of-dc.
+// Los Contiene de Lucifer y Books of Magic en RECOPILA_DC llevan año (2000-06 / 1990-91) para desambiguar los tres volúmenes de cada serie.
+// NO CARGADO: reimpresiones y recopilaciones, Sandman Mystery Theatre (serie propia, no Sandman de Gaiman), Vertigo Jam / Vertigo Preview, apariciones en Hellblazer, Justice League Dark, Swamp Thing Annual #7 (ya en el run de Swamp Thing), Death: The Wheel / A Winter's Tale (no confirmados), Lucifer 2018 #20-24 (solo en tomo), Locke & Key: Hell & Gone.
+// PORTADAS: solo The Sandman Vol. 2 #1-75 (Whakoom, edición 230028); el resto queda con placeholder.
+// PENDIENTE (no confirmado): "The Sandman Vol. 3 Special", The Corinthian / Dead Boy Detectives (Vertigo original), fechas exactas de las Sandman Presents (2000-2004), Books of Magic Vol. 2 (#1-75 de memoria), Children's Crusade (años).
+// Fuentes: Wikipedia (The Sandman Universe, tabla de series y fechas), Crushing Krisis (Lucifer), Whakoom, Comic Vine, dic. 2026.
+// ============================================================
+// Portadas reales de Whakoom (ediciones USA). Valor = ruta dentro de https://i1.whakoom.com/large/ (sin .jpg). Sin portada propia: placeholder.
+const SANDMAN_PORTADAS = {
+    "snd-v2": {"#1":"2c/3e/3ed73f226a6144e8bfb97f6a06eed75b","#2":"2c/38/312a1816bde6407baa5045ad642761c2","#3":"25/0c/fdf57de93c0a4959896488913ebb5760","#4":"08/1c/a3701402da644081937ca5d160a76663","#5":"3f/1c/de9dcde32e7a4cb092b14f21efad71ee","#6":"1d/07/8be2a01410d54d04bb31cf8a33103078","#7":"2a/37/add5996952864ecc98890eecdbe4830c","#8":"1b/09/56924356b2d44ad6968b54321b7cd7dd","#9":"27/34/8cc5e06070c1420eadfc4c13fbc2629b","#10":"17/0e/970f3d253c0e4d19bac780127e25a750","#11":"10/19/939b72c4bb9f4680bb88e07abc2019fb","#12":"20/0b/5ac3b9b64f5e4868a58aca8b3bbeb856","#13":"37/02/809f3880930a4c1385e807be761c334a","#14":"0b/06/2fd40188f9994df1b8d57f5b1a2fd061","#15":"19/07/54f94b77573c45d0b9abd188b746fd97","#16":"02/11/dec983957ca242c49766ad4d1669bd81","#17":"0f/3f/7f5a2b6c4707417995fdda6d7eea49c4","#18":"11/11/3c44ae7947bd40edb027fee1d1a0aeeb","#19":"1c/1f/755dc8e6dadf47f5be18b0cdb6cc208e","#20":"31/06/e31f301e491e47ceaa27678a06f4d5c3","#21":"19/2b/16cdb054b6c04c1094d87ef6697df700","#22":"31/00/2435b95eae3146b98e8db5f3caccaac3","#23":"2f/3e/81e2f1286fbe4628822caa9bda4f1998","#24":"2b/35/a3a97a0a72b5438790963bbdd338a406","#25":"3c/03/05566129298543fc8950ad239d2fe1a9","#26":"07/0e/03f338a44854425db91cbacc5f3150d1","#27":"0b/27/58b015f667fe459786af4e21e7de64e4","#28":"26/2e/24cd6c8fdc4844afb618eb007498ac15","#29":"2d/0b/b1fc9a5f5b734e4fa4696965a122e464","#30":"34/1f/6051ec32cd8e4f9ebecc0e7e6ae9737d","#31":"24/0a/795e09d49b1d498d92a18353d6c62585","#32":"20/0e/92e1cffeb1204153a4d955fe9b22f65c","#33":"1f/34/0903bfbbb4c04946a20b2aa5875ae1a8","#34":"33/14/f4480396fee547e28b23e2eaf19217b6","#35":"2b/37/c1896bd0d38b413cbf0ed514ee0d9669","#36":"12/2a/601a3884992b4446a559f28a947a8353","#37":"0e/1e/e84c8d98fc3a4155bee4a563ca6706e1","#38":"39/2f/319f28f2e2e7437ba6205543c96f9ce6","#39":"06/32/6c6b130f31cd4372bd4073713f7e74e1","#40":"0f/36/c52f52a7c7d94d739f09a6094b50bf46","#41":"3d/0a/eea77538e81e402da2131110c7ada23c","#42":"01/29/a79499aa69a94a6fa0f6a9f8a5b33a55","#43":"22/38/7cad03938f8a4591b4ac151e11019724","#44":"1d/2d/fe06bfd10ded4aff9b866b1a24f4dc3e","#45":"3f/21/b67925d7902c4edb9b06f58087a7dc64","#46":"29/34/0ea3b900e9a54d52a2f0436109b0d8a2","#47":"07/20/eedeb6b428994dd3b39e1c8fe14c8d36","#48":"1e/13/00b7e92113b54696ab9c45126b92d41b","#49":"02/14/a9de971ebbee437ba7bb077b441e0091","#50":"13/25/9c56c8c0e3f54de7a9101e34f57cc31e","#51":"02/16/b28289dbe3fd44ea90aeba7fa640abe2","#52":"23/1c/b944342bd4c4478bba4c7580337f3482","#53":"27/19/96a4e45511cb4154b756212319f2a34c","#54":"30/2a/4d997e51c6a644e985e4e101bd858b36","#55":"2b/05/d807b88565f94a1e8ec2769bbe42370f","#56":"0b/0a/6dd19f2173914791b823e96a35442708","#57":"1e/35/6b422adb9d5c408ca15738aaab5adb17","#58":"0d/30/8ff3874099f94429a77a6af46f0ee180","#59":"28/28/93b052e862b946d794a304ddf67e8295","#60":"30/2c/2157c7ce9e3241bd8085b6a207ca92a6","#61":"09/18/0e16a80b9fe44f79a704a08cafc3c3b3","#62":"1e/30/ab52418a7c994be5a23e132726bdb421","#63":"33/27/599d67ac5b00493eaf20acab3483ecba","#64":"1c/08/0ec98ac27e17481286fe84445a5886ad","#65":"14/15/33cefaac854d44b79a4ff994bc5ea0bb","#66":"1c/3a/9166d10cdc834d018c0d4aaea7c4428b","#67":"27/2e/cc164fe6dc3347d0b5440c4ae2a6a6eb","#68":"01/36/cce899162bdb4e46acfe48c1b8009c97","#69":"0e/12/9e2fbf607e65405dae563abc1dea3c72","#70":"32/1e/1f49f9b4b9754fabb1343086dc090815","#71":"1b/3b/488ed3a2881f42cb88ded36a1b8791f3","#72":"26/0f/30643c52ad0b4971a7670ba35b095862","#73":"13/31/352950d2bb2b48eebec346c33a0a5507","#74":"31/15/56c0376ecba04da7841edbf68d5c3c38","#75":"28/25/a91f50bc2df64929b1c58e70c9e1354a"}
+};
+const SANDMAN_RANGO = (a, b) => Array.from({ length: b - a + 1 }, (_, i) => a + i);
+const SANDMAN_SERIES = [
+    { vol: "snd-v2", nombre: "The Sandman Vol. 2", anios: "1989-1996", era: "post-crisis", rangos: [[1, 75]], alias: ["Sandman", "The Sandman"], verificado: true },
+    // false: años por una sola fuente / de memoria.
+    { vol: "snd-bom1", nombre: "The Books of Magic Vol. 1", anios: "1990-1991", era: "post-crisis", rangos: [[1, 4]], alias: ["The Books of Magic", "Books of Magic"], verificado: false },
+    { vol: "snd-special", nombre: "The Sandman Special", anios: "1991", era: "post-crisis", numeros: [1], alias: ["Sandman Special"], verificado: false },
+    { vol: "snd-death-hcl", nombre: "Death: The High Cost of Living", anios: "1993", era: "post-crisis", rangos: [[1, 3]], alias: ["Death: High Cost of Living", "High Cost of Living"], verificado: true },
+    { vol: "snd-crusade", nombre: "The Children's Crusade", anios: "1993-1994", era: "post-crisis", rangos: [[1, 2]], alias: ["Children's Crusade"], verificado: false },
+    { vol: "snd-death-talks", nombre: "Death Talks About Life", anios: "1994", era: "post-crisis", numeros: [1], verificado: false },
+    { vol: "snd-bom2", nombre: "The Books of Magic Vol. 2", anios: "1994-2000", era: "post-crisis", rangos: [[1, 75]], alias: ["The Books of Magic", "Books of Magic"], verificado: false },
+    { vol: "snd-midnight", nombre: "Sandman Midnight Theatre", anios: "1995", era: "post-crisis", numeros: [1], verificado: false },
+    { vol: "snd-dreaming1", nombre: "The Dreaming Vol. 1", anios: "1996-2001", era: "post-crisis", rangos: [[1, 60]], alias: ["The Dreaming", "Dreaming"], verificado: false },
+    { vol: "snd-death-toyl", nombre: "Death: The Time of Your Life", anios: "1996", era: "post-crisis", rangos: [[1, 3]], alias: ["Death: Time of Your Life", "Time of Your Life"], verificado: true },
+    { vol: "snd-sp-lucifer", nombre: "The Sandman Presents: Lucifer", anios: "1999", era: "post-crisis", rangos: [[1, 3]], alias: ["Sandman Presents: Lucifer"], verificado: true },
+    { vol: "snd-sp-love-street", nombre: "The Sandman Presents: Love Street", anios: "1999", era: "post-crisis", rangos: [[1, 3]], verificado: false },
+    { vol: "snd-sp-taller", nombre: "The Sandman Presents: Taller Than You Think", anios: "2000", era: "post-crisis", numeros: [1], verificado: false },
+    { vol: "snd-sp-petrefax", nombre: "The Sandman Presents: Petrefax", anios: "2000", era: "post-crisis", rangos: [[1, 4]], verificado: false },
+    { vol: "snd-sp-merv", nombre: "The Sandman Presents: Merv Pumpkinhead, Agent of D.R.E.A.M.", anios: "2000", era: "post-crisis", numeros: [1], verificado: false },
+    { vol: "snd-sp-dreams", nombre: "The Sandman Presents: Everything You Always Wanted to Know About Dreams", anios: "2000", era: "post-crisis", numeros: [1], verificado: false },
+    { vol: "snd-lucifer1", nombre: "Lucifer Vol. 1", anios: "2000-2006", era: "post-crisis", rangos: [[1, 75]], alias: ["Lucifer"], verificado: true },
+    { vol: "snd-sp-furies", nombre: "The Sandman Presents: The Furies", anios: "2002", era: "post-crisis", rangos: [[1, 3]], verificado: false },
+    { vol: "snd-nirvana", nombre: "Lucifer: Nirvana", anios: "2002", era: "post-crisis", numeros: [1], verificado: false },
+    { vol: "snd-endless-nights", nombre: "The Sandman: Endless Nights", anios: "2003", era: "post-crisis", numeros: [1], verificado: true },
+    { vol: "snd-death-door", nombre: "Death: At Death's Door", anios: "2003", era: "post-crisis", numeros: [1], alias: ["At Death's Door"], verificado: false },
+    { vol: "snd-sp-bast", nombre: "The Sandman Presents: Bast: Eternity Game", anios: "2003", era: "post-crisis", rangos: [[1, 3]], verificado: false },
+    { vol: "snd-sp-thessaly", nombre: "The Sandman Presents: Thessaly: Witch for Hire", anios: "2004", era: "post-crisis", rangos: [[1, 4]], verificado: false },
+    { vol: "snd-dream-hunters", nombre: "The Sandman: The Dream Hunters", anios: "2008-2009", era: "post-crisis", rangos: [[1, 4]], alias: ["Sandman: The Dream Hunters", "The Dream Hunters"], verificado: false },
+    { vol: "snd-overture", nombre: "The Sandman: Overture", anios: "2013-2015", era: "nuevos-52", rangos: [[1, 6]], alias: ["Sandman: Overture"], verificado: true },
+    // false: Lucifer 2016 (Holly Black, Vertigo) #1-19 según Crushing Krisis, sin fechas de cierre.
+    { vol: "snd-lucifer2", nombre: "Lucifer Vol. 2", anios: "2016-2017", era: "nuevos-52", rangos: [[1, 19]], alias: ["Lucifer"], verificado: false },
+    { vol: "snd-universe", nombre: "The Sandman Universe", anios: "2018", era: "renacimiento", numeros: [1], verificado: true },
+    { vol: "snd-dreaming2", nombre: "The Dreaming Vol. 2", anios: "2018-2020", era: "renacimiento", rangos: [[1, 20]], alias: ["The Dreaming", "Dreaming"], verificado: true },
+    { vol: "snd-whispers", nombre: "House of Whispers", anios: "2018-2020", era: "renacimiento", rangos: [[1, 22]], verificado: true },
+    // false: Wikipedia da #1-24 (#19-24 solo en tomo); Crushing Krisis #1-19. Se cargan los 19 en fascículo.
+    { vol: "snd-lucifer3", nombre: "Lucifer Vol. 3", anios: "2018-2020", era: "renacimiento", rangos: [[1, 19]], alias: ["Lucifer"], verificado: false },
+    { vol: "snd-bom3", nombre: "The Books of Magic Vol. 3", anios: "2018-2020", era: "renacimiento", rangos: [[1, 23]], alias: ["The Books of Magic", "Books of Magic"], verificado: true },
+    { vol: "snd-presents-hb", nombre: "The Sandman Universe Presents: Hellblazer", anios: "2019", era: "renacimiento", numeros: [1], verificado: true },
+    { vol: "snd-jc-hb", nombre: "John Constantine, Hellblazer", anios: "2019-2020", era: "renacimiento", rangos: [[1, 12]], alias: ["John Constantine Hellblazer"], verificado: true },
+    { vol: "snd-waking-hours", nombre: "The Dreaming: Waking Hours", anios: "2020-2021", era: "renacimiento", rangos: [[1, 12]], alias: ["Waking Hours"], verificado: true },
+    { vol: "snd-nightmare", nombre: "The Sandman Universe: Nightmare Country", anios: "2022", era: "infinite-frontier", rangos: [[1, 6]], alias: ["Nightmare Country"], verificado: true },
+    { vol: "snd-dbd", nombre: "The Sandman Universe: Dead Boy Detectives", anios: "2022-2023", era: "infinite-frontier", rangos: [[1, 6]], alias: ["Dead Boy Detectives"], verificado: true },
+    { vol: "snd-glass-house", nombre: "The Sandman Universe: Nightmare Country - The Glass House", anios: "2023", era: "dawn-of-dc", rangos: [[1, 6]], alias: ["Nightmare Country: The Glass House"], verificado: true },
+    { vol: "snd-thessaly", nombre: "The Sandman Universe Special: Thessaly", anios: "2023", era: "dawn-of-dc", numeros: [1], verificado: true },
+    { vol: "snd-dia", nombre: "John Constantine, Hellblazer: Dead in America", anios: "2024", era: "dawn-of-dc", rangos: [[1, 11]], verificado: false },
+];
+SANDMAN_SERIES.forEach(s => { s.portadas = SANDMAN_PORTADAS[s.vol]; });
+const SANDMAN_ENTRADAS = construirEntradasRun(SANDMAN_SERIES, "sandman-run-usa");
+poblarBotonesVolumenRun("sandman-run-usa", SANDMAN_SERIES);
