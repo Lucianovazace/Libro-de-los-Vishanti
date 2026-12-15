@@ -7033,7 +7033,7 @@ const listaMedia = [
     { titulo: "Marvel Ultimate Edicion Integral #48: The Ultimates 05: La Republica Esta Ardiendo", categoria: "marvel-universo-ultimate", editorial: "salvat", subtipo: "iron-man,capitan-america,thor", tipo: "Cómic", poster: "https://www.salvat.com/38359-large_default/the-ultimates-la-republica-esta-ardiendo.jpg" },
     { titulo: "Marvel Ultimate Edicion Integral #49: Ultimate X-Men 09: El Futuro es Hoy", categoria: "marvel-universo-ultimate", editorial: "salvat", subtipo: "x-men", tipo: "Cómic", poster: "https://www.salvat.com/38493-large_default/ultimate-x-men-el-futuro-es-hoy.jpg" },
     { titulo: "Marvel Ultimate Edicion Integral #50: The Ultimates 06: Divididos Caemos, Unidos Resistimos", categoria: "marvel-universo-ultimate", editorial: "salvat", subtipo: "iron-man,capitan-america,thor", tipo: "Cómic", poster: "https://www.salvat.com/38576-large_default/the-ultimates-divididos-caemos-unidos-resistimos.jpg" },
-    { titulo: "Marvel Ultimate Edicion Integral #52: Ultimate X-Men 10\" Dividimos Caemos, Unidos Resistimos", categoria: "marvel-universo-ultimate", subtipo: "x-men", tipo: "Cómic", poster: "https://www.salvat.com/38672-large_default/x-men-dividimos-caemos-unidos-resistimos.jpg" },
+    { titulo: "Marvel Ultimate Edicion Integral #52: Ultimate X-Men 10\" Dividimos Caemos, Unidos Resistimos", categoria: "marvel-universo-ultimate", editorial: "salvat", subtipo: "x-men", tipo: "Cómic", poster: "https://www.salvat.com/38672-large_default/x-men-dividimos-caemos-unidos-resistimos.jpg" },
     { titulo: "Marvel Ultimate Edicion Integral #53: Ultimate Spider-Man 20: La Guerra de Veneno", categoria: "marvel-universo-ultimate", editorial: "salvat", subtipo: "spider-man,venom", tipo: "Cómic", poster: "https://www.salvat.com/38899-large_default/spiderman-la-guerra-de-veneno.jpg" },
     { titulo: "Marvel Ultimate Edicion Integral #54: The Ultimates 07: Ultimates Desunidos", categoria: "marvel-universo-ultimate", editorial: "salvat", subtipo: "iron-man,capitan-america,thor", tipo: "Cómic", poster: "https://www.salvat.com/38901-large_default/the-ultimates-ultimates-desunidos.jpg" },
     { titulo: "Marvel Ultimate Edicion Integral #55: Ultimate X-Men 11: Recursos Naturales", categoria: "marvel-universo-ultimate", editorial: "salvat", subtipo: "x-men", tipo: "Cómic", poster: "https://www.salvat.com/39118-large_default/x-men-recursos-naturales.jpg" },
@@ -52530,6 +52530,8 @@ function titulosRunDcCubiertos(tituloTomo) {
                 for (let n = a; n <= b; n++) if (existentes.has(c.nombre + ' ' + pref + '#' + n)) return true;
                 return false;
             });
+            // Dos registros con el mismo nombre (serie principal + sus annuals/especiales) no son una ambigüedad: es la misma serie.
+            if (validas.length > 1 && new Set(validas.map(c => c.nombre)).size === 1) validas = [validas[0]];
             if (validas.length > 1) {
                 const my = texto.slice(m.index + m[0].length, m.index + m[0].length + 40).match(/\((\d{4})/);
                 const y = my ? parseInt(my[1], 10) : null;
@@ -52657,6 +52659,7 @@ function titulosRunMarvelCubiertos(tituloTomo) {
             const anios = _aniosDelContiene(texto, fin);
             claves.forEach(k => { // número por número: una lista puede mezclar volúmenes ("#210 y #678-679")
                 let validas = posibles.filter(c => existentes.has(c.nombre + ' ' + k));
+                if (validas.length > 1 && new Set(validas.map(c => c.nombre)).size === 1) validas = [validas[0]]; // misma serie dividida en registros (principal + annuals)
                 if (validas.length > 1) { // mismo número en varios volúmenes: decide el año
                     const dentro = margen => validas.filter(c => c.anios && anios.some(y => y >= c.anios[0] - margen && y <= c.anios[1] + margen));
                     const exactas = dentro(0);
