@@ -65903,7 +65903,7 @@ const RECOPILA_OVNI_EXTRA = {
     "Superman/Batman: Los Mejores del Mundo (Gibbons/Rude, Ovni)": "Superman/Batman: World's Finest #1-3",
     "Lucifer Vol. 1: El Diablo en el Umbral (Ovni)": "Sandman Presents: Lucifer #1-3 y Lucifer #1-4",
     "Superman/Batman: Enemigos Públicos (Ovni)": "Superman/Batman #1-7",
-    "Universo DC por Eduardo Risso (Ovni)": "Jonny Double #1-4, Heartthrobs #3, Flinch #2, Winter's Edge #1, Weird Western Tales #3, JSA All-Stars #6, Wednesday Comics y más",
+    "Universo DC por Eduardo Risso (Ovni)": "Jonny Double #1-4, Heartthrobs #3, Flinch #2, Winter's Edge #1, Weird Western Tales #3, JSA All-Stars #6 (2003), Wednesday Comics y más",
     "Batmanga Vol. 1 (Ovni)": "Batman: The Jiro Kuwata Batmanga cap. 1-19",
     "La Muerte de Superman: 30 Aniversario (Ovni)": "The Death of Superman 30th Anniversary Special y Day of Doom",
     "Universo Batman (Ovni)": "Batman: Universe #1-6",
@@ -67556,6 +67556,7 @@ const RECOPILA_MARVEL = {
 // Lo que el parser no lee (#0.1, "Annual 1999", etc.) va dentro de "(más ...)". Marcas "(sin confirmar)"/"(deducido)"
 // cuentan para el orden pero no generan equivalencias. Se cargan los mismos tomos que el índice de RECOPILA_MARVEL.
 const RECOPILA_DC = {
+    "Universo DC por Eduardo Risso (Ovni)": "Jonny Double #1-4, Heartthrobs #3, Flinch #2, Winter's Edge #1, Weird Western Tales #3, JSA All-Stars #6 (2003), Wednesday Comics y más",
     "Flashpoint: Resistencia (ECC)": "Flashpoint: The Canterbury Cricket, Flashpoint: Lois Lane and the Resistance #1-3 y Action Comics #900 (historia corta) (2011)",
     "JLA va al Infierno (ECC) #1": "JLA 80-Page Giant 2011 (parte 1) (2011)",
     "JLA va al Infierno (ECC) #2": "JLA 80-Page Giant 2011 (parte 2) (2011)",
@@ -67892,7 +67893,7 @@ const RECOPILA_DC = {
     "Superman: El Regreso de Superman": "Action Comics #689-692, Action Comics Annual #5, Adventures of Superman #503-505, Adventures of Superman Annual #5, Green Lantern Vol. 3 #46, Superman Vol. 2 #80-83 y Superman: The Man of Steel #24-26 (1993)",
     "Superman: La Saga de Superboy": "Action Comics #587-593, Superman Vol. 2 #5-9 y Legion of Super-Heroes Vol. 3 #37-38 (1987)",
     "Superman: Doomsday": "Doomsday Annual #1, Superman: The Doomsday Wars #1-3 y Superman/Doomsday: Hunter/Prey #1-3 (1994-99)",
-    "DC Coleccion Novelas Graficas #63: Superman: Krisis de la Kryptonita Karmesí": "Superman Vol. 2 #49-50, Adventures of Superman #472-473, Action Comics #659-660, Starman #28 y Superman #61 (1990, con material de 1949)",
+    "DC Coleccion Novelas Graficas #63: Superman: Krisis de la Kryptonita Karmesí": "Superman Vol. 2 #49-50, Adventures of Superman #472-473, Action Comics #659-660, Starman Vol. 1 #28 y Superman #61 (1990, con material de 1949)",
     "DC Coleccion Novelas Graficas #10: JLA: Año Uno - Parte 1": "JLA: Year One #1-6 y Justice League of America #9 (1998, con material de 1961)",
     "Liga de la Justicia (Clarín) #1: El Poder y la Gloria Vol. 1": "Justice League of America Vol. 4 #1-2 y Secret Origins Vol. 3 #2 (2014-15) (de Secret Origins, solo el origen de Batman)",
     "Liga de la Justicia (Clarín) #2: El Poder y la Gloria Vol. 2": "Justice League of America Vol. 4 #3-4 y #6-7 (2015-16)",
