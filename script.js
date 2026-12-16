@@ -15007,35 +15007,29 @@ function textoBuscableDeTarjeta(tarjeta) {
 const buscadorGlobal = document.getElementById('buscador-global');
 const todasLasSeccionesParaBuscador = document.querySelectorAll('main section');
 
+// La búsqueda oculta/muestra con clases propias: así no pisa el style.display
+// que dejaron los filtros de era/personaje, y al borrarla todo vuelve como estaba.
+function quitarMarcasBusqueda() {
+    document.querySelectorAll('.coincide-busqueda, .oculto-por-busqueda').forEach(t => t.classList.remove('coincide-busqueda', 'oculto-por-busqueda'));
+}
+
 if(buscadorGlobal) {
     buscadorGlobal.addEventListener('input', function() {
         const textoBuscado = normalizarParaBuscar(this.value).trim();
-        const todasLasTarjetas = document.querySelectorAll('.tarjeta-media');
 
         if (textoBuscado === '') {
             todasLasSeccionesParaBuscador.forEach(sec => sec.classList.add('oculto'));
             if(seccionActivaActual) seccionActivaActual.classList.remove('oculto');
-            todasLasTarjetas.forEach(tarjeta => { tarjeta.style.display = 'flex'; });
-            
-            // Re-ocultar los eventos del arrowverse si volvemos de buscar
-            document.querySelectorAll('#grilla-arrowverse .tarjeta-media').forEach(t => {
-                const tipoArr = t.getAttribute('data-tipo');
-                const botonActivo = document.querySelector('.btn-filtro-arrowverse.activo');
-                if (botonActivo && botonActivo.getAttribute('data-tipo') !== 'cronologico' && botonActivo.getAttribute('data-tipo') !== tipoArr) {
-                     t.style.display = 'none';
-                }
-            });
+            quitarMarcasBusqueda();
         } else {
             todasLasSeccionesParaBuscador.forEach(sec => {
                 let tieneCoincidencias = false;
                 const tarjetasEnSeccion = sec.querySelectorAll('.tarjeta-media');
                 tarjetasEnSeccion.forEach(tarjeta => {
-                    if (textoBuscableDeTarjeta(tarjeta).includes(textoBuscado)) {
-                        tarjeta.style.display = 'flex';
-                        tieneCoincidencias = true;
-                    } else {
-                        tarjeta.style.display = 'none';
-                    }
+                    const coincide = textoBuscableDeTarjeta(tarjeta).includes(textoBuscado);
+                    tarjeta.classList.toggle('coincide-busqueda', coincide);
+                    tarjeta.classList.toggle('oculto-por-busqueda', !coincide);
+                    if (coincide) tieneCoincidencias = true;
                 });
                 if (tieneCoincidencias) sec.classList.remove('oculto');
                 else sec.classList.add('oculto');
@@ -15233,6 +15227,12 @@ function cambiarSeccion(seccionNueva) {
             pilaScrollSecciones.push({ id: seccionSaliente.id, y: window.scrollY });
             if (pilaScrollSecciones.length > 40) pilaScrollSecciones.shift();
         }
+    }
+    // Si se navega con una búsqueda escrita, se limpia: si no, la sección
+    // nueva aparecía con las tarjetas que no coincidían ocultas.
+    if (buscadorGlobal && buscadorGlobal.value) {
+        buscadorGlobal.value = '';
+        quitarMarcasBusqueda();
     }
     actualizarOrigenAtajo(seccionNueva);
     ordenarCartillaPorLanzamiento(seccionNueva);
@@ -65215,7 +65215,7 @@ if(btnVolverCaminoVillanoElseworlds) {
 const btnVolverNuevos52OrdenLectura = document.getElementById('btn-volver-nuevos-52-orden-lectura');
 if(btnVolverNuevos52OrdenLectura) {
     btnVolverNuevos52OrdenLectura.addEventListener('click', () => {
-        cambiarSeccion(document.getElementById('seccion-dc-argentina'));
+        cambiarSeccion(document.getElementById('seccion-dc-orden-lectura'));
     });
 }
 
