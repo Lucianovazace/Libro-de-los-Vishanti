@@ -7119,6 +7119,7 @@ if (typeof DEATHSTROKE_ENTRADAS !== "undefined") listaMedia.push(...DEATHSTROKE_
 if (typeof HAWKMAN_ENTRADAS !== "undefined") listaMedia.push(...HAWKMAN_ENTRADAS);
 if (typeof DOOM_PATROL_ENTRADAS !== "undefined") listaMedia.push(...DOOM_PATROL_ENTRADAS);
 if (typeof SWAMP_THING_ENTRADAS !== "undefined") listaMedia.push(...SWAMP_THING_ENTRADAS);
+if (typeof EVENTOS_DC_ENTRADAS !== "undefined") listaMedia.push(...EVENTOS_DC_ENTRADAS);
 if (typeof SANDMAN_ENTRADAS !== "undefined") listaMedia.push(...SANDMAN_ENTRADAS);
 if (typeof JSA_ENTRADAS !== "undefined") listaMedia.push(...JSA_ENTRADAS);
 // Runs USA de Marvel (ver RUNS_MARVEL_IDS)
@@ -7477,7 +7478,7 @@ function titulosFijosDe(colId) {
     return f ? f.titulos : null;
 }
 
-const RUNS_USA_IDS = ['flash-run-usa', 'green-arrow-run-usa', 'batman-run-usa', 'superman-run-usa', 'wonder-woman-run-usa', 'nightwing-run-usa', 'red-hood-run-usa', 'justice-league-run-usa', 'supergirl-run-usa', 'aquaman-run-usa', 'teen-titans-run-usa', 'batgirl-run-usa', 'martian-manhunter-run-usa', 'shazam-run-usa', 'green-lantern-run-usa', 'robin-run-usa', 'harley-quinn-run-usa', 'catwoman-run-usa', 'joker-run-usa', 'suicide-squad-run-usa', 'deathstroke-run-usa', 'hawkman-run-usa', 'doom-patrol-run-usa', 'swamp-thing-run-usa', 'sandman-run-usa', 'jsa-run-usa', 'spiderman-run-usa', 'venom-run-usa', 'carnage-run-usa', 'spider-gwen-run-usa', 'miles-morales-run-usa', 'ultimate-spider-man-run-usa', 'spider-verse-run-usa', 'scarlet-spider-run-usa', 'spider-woman-run-usa', 'thor-run-usa', 'captain-america-run-usa', 'avengers-run-usa', 'iron-man-run-usa', 'hulk-run-usa', 'she-hulk-run-usa', 'daredevil-run-usa', 'fantastic-four-run-usa', 'doctor-strange-run-usa', 'x-men-run-usa', 'wolverine-run-usa', 'black-panther-run-usa', 'deadpool-run-usa', 'punisher-run-usa', 'ghost-rider-run-usa', 'guardianes-run-usa', 'x-force-run-usa', 'cyclops-run-usa', 'new-mutants-run-usa', 'eventos-marvel-run-usa', 'moon-knight-run-usa', 'ms-marvel-run-usa', 'silver-surfer-run-usa', 'nova-run-usa', 'shang-chi-run-usa', 'eternals-run-usa', 'vision-run-usa', 'runaways-run-usa', 'scarlet-witch-run-usa', 'storm-run-usa', 'thing-run-usa', 'otras-series-marvel-run-usa'];
+const RUNS_USA_IDS = ['flash-run-usa', 'eventos-dc-run-usa', 'green-arrow-run-usa', 'batman-run-usa', 'superman-run-usa', 'wonder-woman-run-usa', 'nightwing-run-usa', 'red-hood-run-usa', 'justice-league-run-usa', 'supergirl-run-usa', 'aquaman-run-usa', 'teen-titans-run-usa', 'batgirl-run-usa', 'martian-manhunter-run-usa', 'shazam-run-usa', 'green-lantern-run-usa', 'robin-run-usa', 'harley-quinn-run-usa', 'catwoman-run-usa', 'joker-run-usa', 'suicide-squad-run-usa', 'deathstroke-run-usa', 'hawkman-run-usa', 'doom-patrol-run-usa', 'swamp-thing-run-usa', 'sandman-run-usa', 'jsa-run-usa', 'spiderman-run-usa', 'venom-run-usa', 'carnage-run-usa', 'spider-gwen-run-usa', 'miles-morales-run-usa', 'ultimate-spider-man-run-usa', 'spider-verse-run-usa', 'scarlet-spider-run-usa', 'spider-woman-run-usa', 'thor-run-usa', 'captain-america-run-usa', 'avengers-run-usa', 'iron-man-run-usa', 'hulk-run-usa', 'she-hulk-run-usa', 'daredevil-run-usa', 'fantastic-four-run-usa', 'doctor-strange-run-usa', 'x-men-run-usa', 'wolverine-run-usa', 'black-panther-run-usa', 'deadpool-run-usa', 'punisher-run-usa', 'ghost-rider-run-usa', 'guardianes-run-usa', 'x-force-run-usa', 'cyclops-run-usa', 'new-mutants-run-usa', 'eventos-marvel-run-usa', 'moon-knight-run-usa', 'ms-marvel-run-usa', 'silver-surfer-run-usa', 'nova-run-usa', 'shang-chi-run-usa', 'eternals-run-usa', 'vision-run-usa', 'runaways-run-usa', 'scarlet-witch-run-usa', 'storm-run-usa', 'thing-run-usa', 'otras-series-marvel-run-usa'];
 // Runs de Marvel (subconjunto de RUNS_USA_IDS): cambian el botón "Volver" y la sincronización con los tomos (RECOPILA_MARVEL).
 const RUNS_MARVEL_IDS = ['spiderman-run-usa', 'venom-run-usa', 'carnage-run-usa', 'spider-gwen-run-usa', 'miles-morales-run-usa', 'ultimate-spider-man-run-usa', 'spider-verse-run-usa', 'scarlet-spider-run-usa', 'spider-woman-run-usa', 'thor-run-usa', 'captain-america-run-usa', 'avengers-run-usa', 'iron-man-run-usa', 'hulk-run-usa', 'she-hulk-run-usa', 'daredevil-run-usa', 'fantastic-four-run-usa', 'doctor-strange-run-usa', 'x-men-run-usa', 'wolverine-run-usa', 'black-panther-run-usa', 'deadpool-run-usa', 'punisher-run-usa', 'ghost-rider-run-usa', 'guardianes-run-usa', 'x-force-run-usa', 'cyclops-run-usa', 'new-mutants-run-usa', 'eventos-marvel-run-usa', 'moon-knight-run-usa', 'ms-marvel-run-usa', 'silver-surfer-run-usa', 'nova-run-usa', 'shang-chi-run-usa', 'eternals-run-usa', 'vision-run-usa', 'runaways-run-usa', 'scarlet-witch-run-usa', 'storm-run-usa', 'thing-run-usa', 'otras-series-marvel-run-usa'];
 const colecciones = [
@@ -11202,6 +11203,16 @@ const colecciones = [
         peliculas: []
     },
     {
+        id: "eventos-dc-run-usa",
+        titulo: "Eventos DC - Run completo en USA",
+        categoria: "dc-camino-heroe",
+        poster: "https://placehold.co/300x450?text=Eventos+DC+Run+USA",
+        esContenedor: true,
+        etiqueta: "Cómic",
+        progresoCategoria: "eventos-dc-run-usa",
+        peliculas: []
+    },
+    {
         id: "swamp-thing-run-usa",
         titulo: "Swamp Thing - Run completo en USA",
         categoria: "dc-camino-heroe",
@@ -11952,7 +11963,7 @@ const colecciones = [
     }
 ];
 // Los runs completos aparecen en El Camino del Héroe solo cuando tienen números cargados.
-['flash','green-arrow','batman','superman','wonder-woman','nightwing','red-hood','justice-league','supergirl','aquaman','teen-titans','batgirl','martian-manhunter','shazam','green-lantern','robin','harley-quinn','catwoman','joker','suicide-squad','deathstroke','hawkman','doom-patrol','swamp-thing','sandman','jsa','spiderman'].forEach(r => {
+['flash','green-arrow','batman','superman','wonder-woman','nightwing','red-hood','justice-league','supergirl','aquaman','teen-titans','batgirl','martian-manhunter','shazam','green-lantern','robin','harley-quinn','catwoman','joker','suicide-squad','deathstroke','hawkman','doom-patrol','swamp-thing','sandman','jsa','eventos-dc','spiderman'].forEach(r => {
     const id = r + '-run-usa';
     if (!listaMedia.some(m => m.categoria === id)) {
         const i = colecciones.findIndex(c => c.id === id);
@@ -12773,6 +12784,7 @@ function abrirColeccion(colId) {
     'hawkman-run-usa':           { u: 'DC',     n: 'Línea aparte: Hawkman (run completo USA)', r: 43 },
     'doom-patrol-run-usa':       { u: 'DC',     n: 'Línea aparte: Doom Patrol (run completo USA)', r: 44 },
     'swamp-thing-run-usa':       { u: 'DC',     n: 'Línea aparte: Swamp Thing (run completo USA)', r: 45 },
+    'eventos-dc-run-usa':        { u: 'DC',     n: 'Eventos y series sueltas DC (run completo USA)', r: 46 },
     'sandman-run-usa':           { u: 'DC',     n: 'Línea aparte: Sandman (run completo USA)', r: 46 },
     'jsa-run-usa':               { u: 'DC',     n: 'Línea aparte: Sociedad de la Justicia (run completo USA)', r: 46.5 },
         'batman-run-usa': '.btn-filtro-run[data-tipo="todos"]',
@@ -12797,6 +12809,7 @@ function abrirColeccion(colId) {
         'hawkman-run-usa': '.btn-filtro-run[data-tipo="todos"]',
         'doom-patrol-run-usa': '.btn-filtro-run[data-tipo="todos"]',
         'swamp-thing-run-usa': '.btn-filtro-run[data-tipo="todos"]',
+        'eventos-dc-run-usa': '.btn-filtro-run[data-tipo="todos"]',
         'sandman-run-usa': '.btn-filtro-run[data-tipo="todos"]',
         'jsa-run-usa': '.btn-filtro-run[data-tipo="todos"]',
         'spiderman-run-usa': '.btn-filtro-run[data-tipo="todos"]',
@@ -13178,6 +13191,7 @@ function renderizarContenido() {
         "hawkman-run-usa": "seccion-hawkman-run-usa",
         "doom-patrol-run-usa": "seccion-doom-patrol-run-usa",
         "swamp-thing-run-usa": "seccion-swamp-thing-run-usa",
+        "eventos-dc-run-usa": "seccion-eventos-dc-run-usa",
         "sandman-run-usa": "seccion-sandman-run-usa",
         "jsa-run-usa": "seccion-jsa-run-usa",
         "spiderman-run-usa": "seccion-spiderman-run-usa",
@@ -18752,6 +18766,7 @@ const SECCIONES_COMICS_CON_MENU_FILTROS = {
     "hawkman-run-usa": ["grilla-hawkman-run-usa"],
     "doom-patrol-run-usa": ["grilla-doom-patrol-run-usa"],
     "swamp-thing-run-usa": ["grilla-swamp-thing-run-usa"],
+    "eventos-dc-run-usa": ["grilla-eventos-dc-run-usa"],
     "sandman-run-usa": ["grilla-sandman-run-usa"],
     "jsa-run-usa": ["grilla-jsa-run-usa"],
     "spiderman-run-usa": ["grilla-spiderman-run-usa"],
@@ -52693,7 +52708,7 @@ function guardarTengoEnStorage() {
 // ==========================================
 function seriesDeRunsUsa() {
     const lista = [];
-    ['FLASH', 'GREEN_ARROW', 'GREEN_LANTERN', 'ROBIN', 'HARLEY_QUINN', 'CATWOMAN', 'JOKER', 'SUICIDE_SQUAD', 'DEATHSTROKE', 'HAWKMAN', 'DOOM_PATROL', 'SWAMP_THING', 'SANDMAN', 'JSA', 'BATMAN', 'SUPERMAN', 'WONDER_WOMAN', 'NIGHTWING', 'RED_HOOD', 'JUSTICE_LEAGUE', 'SUPERGIRL', 'AQUAMAN', 'TEEN_TITANS', 'BATGIRL', 'MARTIAN_MANHUNTER', 'SHAZAM'].forEach(n => {
+    ['FLASH', 'GREEN_ARROW', 'GREEN_LANTERN', 'ROBIN', 'HARLEY_QUINN', 'CATWOMAN', 'JOKER', 'SUICIDE_SQUAD', 'DEATHSTROKE', 'HAWKMAN', 'DOOM_PATROL', 'SWAMP_THING', 'SANDMAN', 'JSA', 'EVENTOS_DC', 'BATMAN', 'SUPERMAN', 'WONDER_WOMAN', 'NIGHTWING', 'RED_HOOD', 'JUSTICE_LEAGUE', 'SUPERGIRL', 'AQUAMAN', 'TEEN_TITANS', 'BATGIRL', 'MARTIAN_MANHUNTER', 'SHAZAM'].forEach(n => {
         try { const s = eval(n + '_SERIES'); if (Array.isArray(s)) lista.push(...s); } catch (e) { /* run no cargado */ }
     });
     return lista;
@@ -52703,6 +52718,8 @@ function _aliasesDeSerie(s) {
     const base = s.nombre.replace(/\s*\(.*\)\s*$/, '');
     const set = new Set([base, base.replace(/\s+Vol\.\s*\d+\s*$/, ''), base.replace(/^The\s+/, ''), base.replace(/^The\s+/, '').replace(/\s+Vol\.\s*\d+\s*$/, '')]);
     (s.alias || []).forEach(x => set.add(x));
+    // soloNombre: la versión sin "Vol. N" chocaría con otra serie; solo se acepta el nombre completo.
+    if (s.soloNombre) return [s.nombre, ...(s.alias || [])];
     return [...set].filter(x => x);
 }
 function _rangoAniosDeSerie(s) {
@@ -52726,16 +52743,20 @@ function titulosRunDcCubiertos(tituloTomo) {
     if (!_cacheRunsTengo) {
         const existentes = new Set(listaMedia.filter(m => RUNS_USA_IDS.includes(m.categoria)).map(m => m.titulo));
         const porAlias = new Map();
+        const unicas = [];
+        const citas = [];
         seriesDeRunsUsa().forEach(s => {
             const rec = { nombre: s.nombre, anios: _rangoAniosDeSerie(s) };
+            Object.entries(s.citas || {}).forEach(([cita, titulos]) => citas.push({ cita, titulos }));
+            if (s.unico) unicas.push({ nombre: s.nombre, alias: _aliasesDeSerie(s) });
             _aliasesDeSerie(s).forEach(al => {
                 if (!porAlias.has(al)) porAlias.set(al, []);
                 porAlias.get(al).push(rec);
             });
         });
-        _cacheRunsTengo = { existentes, porAlias };
+        _cacheRunsTengo = { existentes, porAlias, unicas, citas };
     }
-    const { existentes, porAlias } = _cacheRunsTengo;
+    const { existentes, porAlias, unicas, citas } = _cacheRunsTengo;
     const out = new Set();
     porAlias.forEach((candidatas, alias) => {
         const esc = alias.replace(/[.*+?^${}()|[\]\\]/g, '\\$&');
@@ -52770,6 +52791,12 @@ function titulosRunDcCubiertos(tituloTomo) {
                 }
             });
         }
+    });
+    // Novelas gráficas / one-shots que el Contiene cita sin número (unico:true).
+    // Citas textuales de cards cuyo título difiere del nombre que usa el Contiene (campo citas de la serie).
+    citas.forEach(c => { if (texto.includes(c.cita)) c.titulos.forEach(t => { if (existentes.has(t)) out.add(t); }); });
+    unicas.forEach(u => {
+        if (u.alias.some(al => new RegExp('(?<![\\w/&-]|: )' + al.replace(/[.*+?^${}()|[\]\\]/g, '\\$&') + '(?![\\w/&:-]| ?#| Annual| \\d| Vol| [IVX]+\\b)').test(texto)) && existentes.has(u.nombre + ' #1')) out.add(u.nombre + ' #1');
     });
     return [...out];
 }
