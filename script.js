@@ -52719,8 +52719,9 @@ function _aliasesDeSerie(s) {
     const set = new Set([base, base.replace(/\s+Vol\.\s*\d+\s*$/, ''), base.replace(/^The\s+/, ''), base.replace(/^The\s+/, '').replace(/\s+Vol\.\s*\d+\s*$/, '')]);
     (s.alias || []).forEach(x => set.add(x));
     // soloNombre: la versión sin "Vol. N" chocaría con otra serie; solo se acepta el nombre completo.
-    if (s.soloNombre) return [s.nombre, ...(s.alias || [])];
-    return [...set].filter(x => x);
+    // sinAlias: nombres que los Contiene usan para OTRA serie (p. ej. el título de la tarjeta usa otra numeración de volúmenes).
+    const lista = s.soloNombre ? [s.nombre, ...(s.alias || [])] : [...set].filter(x => x);
+    return s.sinAlias ? lista.filter(x => !s.sinAlias.includes(x)) : lista;
 }
 function _rangoAniosDeSerie(s) {
     const m = String(s.anios || '').match(/(\d{4})(?:\D+(\d{4}|actualidad))?/);

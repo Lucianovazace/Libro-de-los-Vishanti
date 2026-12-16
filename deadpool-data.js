@@ -110,8 +110,9 @@ const DEADPOOL_SERIES = [
     _dp1("dpl-max-xmas", "Deadpool Max X-Mas Special", "2011", _DPA, ["Deadpool MAX X-Mas Special", "Deadpool Max Xmas Special"], false),
     // Deadpool Kills the Marvel Universe y variantes: realidades alternativas (Tierra-12041 y otras).
     _dpn("dpl-kmu", "Deadpool Kills the Marvel Universe", "2011-2012", _DPR, 4, []),
+    // sinAlias: en los Contiene, "Deadpool Vol. 4" es la serie de 2015 (acá "Deadpool Vol. 5"), nunca la de 2012.
     // Vol. 4 (Marvel NOW!, 2012-15, Posehn/Duggan): #1-45 + Annual #1-2 (2013-14). Legacy #250 no confirmado, no cargado.
-    { vol: "dpl-v4", nombre: "Deadpool Vol. 4", anios: "2012-2015", era: _DPA, rangos: [[1, 45]], extras: ["Annual #1", "Annual #2"], alias: ["Deadpool", "Deadpool Vol. 5", "Deadpool (Vol. 5)", "DEADPOOL Vol. 5", "Deadpool Vol. 2012", "Deadpool Vol. 2013", "Deadpool Vol. 2014", "Deadpool (2012)"], verificado: true },
+    { vol: "dpl-v4", nombre: "Deadpool Vol. 4", anios: "2012-2015", era: _DPA, rangos: [[1, 45]], extras: ["Annual #1", "Annual #2"], alias: ["Deadpool", "Deadpool Vol. 5", "Deadpool (Vol. 5)", "DEADPOOL Vol. 5", "Deadpool Vol. 2012", "Deadpool Vol. 2013", "Deadpool Vol. 2014", "Deadpool (2012)"], sinAlias: ["Deadpool Vol. 4"], verificado: true },
     _dpn("dpl-killustrated", "Deadpool Killustrated", "2013", _DPR, 4, ["Classic Killustrated"]),
     _dpn("dpl-kdp", "Deadpool Kills Deadpool", "2013", _DPR, 4, ["Deadpool kills Deadpool"]),
     _dpn("dpl-vsxf", "Deadpool vs. X-Force", "2014", _DPA, 4, ["Deadpool vs X-Force"]),
@@ -120,7 +121,7 @@ const DEADPOOL_SERIES = [
     { vol: "dpl-hawkeye", nombre: "Hawkeye vs. Deadpool", anios: "2014-2015", era: _DPA, rangos: [[1, 4]], extras: ["#0"], alias: ["Hawkeye vs Deadpool"], verificado: true },
     _dpn("dpl-gauntlet", "Deadpool: Dracula's Gauntlet", "2014", _DPA, 7, ["Dracula's Gauntlet"]),
     // Vol. 5 (2015-17, Gerry Duggan): fuentes dan #1-27 y hasta #36. Legacy no confirmado.
-    { vol: "dpl-v5", nombre: "Deadpool Vol. 5", anios: "2015-2017", era: _DPA, rangos: [[1, 36]], extras: ["Annual #1"], alias: ["Deadpool", "Deadpool Vol. 6", "Deadpool (Vol. 6)", "Deadpool (Vol. 4)", "Deadpool Vol. 2015", "Deadpool Vol. 2016", "Deadpool Vol. 2017", "Deadpool (2015)"], verificado: false },
+    { vol: "dpl-v5", nombre: "Deadpool Vol. 5", anios: "2015-2017", era: _DPA, rangos: [[1, 36]], extras: ["Annual #1"], alias: ["Deadpool", "Deadpool Vol. 6", "Deadpool (Vol. 6)", "Deadpool (Vol. 4)", "Deadpool Vol. 4", "Deadpool Vol. 2015", "Deadpool Vol. 2016", "Deadpool Vol. 2017", "Deadpool (2015)"], verificado: false },
     _dpn("dpl-thanos", "Deadpool vs. Thanos", "2015", _DPA, 4, ["Deadpool vs Thanos"]),
     _dpn("dpl-sss", "Deadpool's Secret Secret Wars", "2015", _DPA, 4, ["Secret Secret Wars"]),
     _dpn("dpl-mrs", "Mrs. Deadpool and the Howling Commandos", "2015", _DPA, 4, [], true),
