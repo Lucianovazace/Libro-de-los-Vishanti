@@ -5316,17 +5316,17 @@ const listaMedia = [
     { titulo: "Superman/Spider-Man (Crossover DC Marvel)", categoria: "elseworlds-otros-dc", editorial: "panini", subtipo: "superman", tipo: "Cómic", poster: "https://coleccionablesblog.com.ar/wp-content/uploads/2026/09/Superman-Spiderman-Crossover-DC-Marvel.jpg" },
     { titulo: "Batman y El Joker: Dúo Mortal", categoria: "elseworlds-otros-dc", editorial: "ovni", subtipo: "batman,joker", tipo: "Cómic", poster: "https://acdn-us.mitiendanube.com/stores/001/184/069/products/batman_y_el_joker_duo_mortal_cov-0656de0f0b2f40c4b516995676897474-640-0.webp" },
     { titulo: "Batman: Criatura de la Noche", categoria: "elseworlds-otros-dc", editorial: "ovni", subtipo: "batman", tipo: "Cómic", poster: "https://acdn-us.mitiendanube.com/stores/001/184/069/products/batman_criatura_de_la_noche_cov1-684a4b9f5dd7a25baa16034073568616-640-0.webp" },
-    { titulo: "Batman: El Contraataque del Caballero Oscuro", categoria: "elseworlds-otros-dc", editorial: "ovni", subtipo: "batman", tipo: "Cómic", poster: "https://acdn-us.mitiendanube.com/stores/001/184/069/products/el-contraataque-del-caballero-oscuro_cov1-9ffc2013dfd06c39b216547976690710-640-0.webp" },
+    { titulo: "Batman: El Regreso del Caballero Oscuro", categoria: "dark-knight-saga-dc", editorial: "ovni", subtipo: "batman,joker,two-face", tipo: "Cómic", poster: "https://acdn-us.mitiendanube.com/stores/001/184/069/products/batman_tdkr_cov-3ea11f0f5bfc30a81317183184295034-640-0.webp" },
     { titulo: "Batman: El Detective", categoria: "elseworlds-otros-dc", editorial: "ovni", subtipo: "batman", tipo: "Cómic", poster: "https://acdn-us.mitiendanube.com/stores/001/184/069/products/batman_el_detective_cov1-71752c331f6acefbe116560445922421-640-0.webp" },
     { titulo: "Esenciales DC #15: La Edad de Oro", categoria: "elseworlds-otros-dc", editorial: "ovni", subtipo: "batman,superman", tipo: "Cómic", poster: "https://acdn-us.mitiendanube.com/stores/001/184/069/products/la_edad_de_oro_cov1-02c48988cd7bb6a27116554004286086-480-0.webp" },
     { titulo: "Batman: El Mundo", categoria: "elseworlds-otros-dc", editorial: "ovni", subtipo: "batman", tipo: "Cómic", poster: "https://acdn-us.mitiendanube.com/stores/001/184/069/products/batman_el_mundo_-cov-_arg_jpg-eede9c3b95140ae74117644341491578-1024-1024.webp" },
-    { titulo: "Batman: El Regreso del Caballero Oscuro", categoria: "elseworlds-otros-dc", editorial: "ovni", subtipo: "batman,joker,two-face", tipo: "Cómic", poster: "https://acdn-us.mitiendanube.com/stores/001/184/069/products/batman_tdkr_cov-3ea11f0f5bfc30a81317183184295034-640-0.webp" },
+    { titulo: "Batman: El Contraataque del Caballero Oscuro", categoria: "dark-knight-saga-dc", editorial: "ovni", subtipo: "batman", tipo: "Cómic", poster: "https://acdn-us.mitiendanube.com/stores/001/184/069/products/el-contraataque-del-caballero-oscuro_cov1-9ffc2013dfd06c39b216547976690710-640-0.webp" },
     { titulo: "Batman: Último Caballero en la Tierra", categoria: "elseworlds-otros-dc", editorial: "ovni", subtipo: "batman", tipo: "Cómic", poster: "https://acdn-us.mitiendanube.com/stores/001/184/069/products/batman_ultimo_caballero_en_la_tierra_cov1-ac627f9f4cc855560715948590044699-1024-1024.webp" },
     { titulo: "Batman: Joker", categoria: "elseworlds-otros-dc", editorial: "ovni", subtipo: "batman,joker", tipo: "Cómic", poster: "https://acdn-us.mitiendanube.com/stores/001/184/069/products/batmanjokervol011-442925537bd1ad6f2915908776239475-1024-1024.webp" },
     { titulo: "Batman: Europa", categoria: "elseworlds-otros-dc", editorial: "ovni", subtipo: "batman,joker", tipo: "Cómic", poster: "https://acdn-us.mitiendanube.com/stores/001/184/069/products/batmantomo05europacovvol171-fc694c67089b18979615908775681882-1024-1024.webp" },
     { titulo: "Harleen", categoria: "elseworlds-otros-dc", editorial: "ovni", subtipo: "harley-quinn", tipo: "Cómic", poster: "https://acdn-us.mitiendanube.com/stores/001/184/069/products/harleen_cov1-8f90211022555f620415948599218803-1024-1024.webp" },
     { titulo: "V de Vendetta", categoria: "elseworlds-otros-dc", editorial: "ovni", subtipo: "", tipo: "Cómic", poster: "https://acdn-us.mitiendanube.com/stores/001/184/069/products/v-de-vendetta-cov-hc-11-69d8a139d17bc06f9316269949006457-1024-1024.webp" },
-    { titulo: "Batman: Caballero Oscuro III: La Raza Superior", categoria: "elseworlds-otros-dc", editorial: "ovni", subtipo: "batman", tipo: "Cómic", poster: "https://acdn-us.mitiendanube.com/stores/001/184/069/products/dark_knight_iii_cov_arg1-b2ad2a2b32c21e690715952935768246-1024-1024.webp" },
+    { titulo: "Batman: Caballero Oscuro III: La Raza Superior", categoria: "dark-knight-saga-dc", editorial: "ovni", subtipo: "batman", tipo: "Cómic", poster: "https://acdn-us.mitiendanube.com/stores/001/184/069/products/dark_knight_iii_cov_arg1-b2ad2a2b32c21e690715952935768246-1024-1024.webp" },
     { titulo: "Batman: Gargola de Gotham", categoria: "elseworlds-otros-dc", editorial: "ovni", subtipo: "batman", tipo: "Cómic", poster: "https://acdn-us.mitiendanube.com/stores/001/184/069/products/batman_-la_g_c3_81rgola_de_gotham-_cov-c9ffb9636b712c1ffe17849040300962-1024-1024.webp" },
     { titulo: "Batman: Gotham: Luz de Gas", categoria: "elseworlds-otros-dc", editorial: "ovni", subtipo: "batman", tipo: "Cómic", poster: "https://acdn-us.mitiendanube.com/stores/001/184/069/products/batman_luz_de_gas_cov_2da_ed-4c12259aa42c33930517835531990716-640-0.webp" },
     { titulo: "Batman: Justicia Absoluta Vol. 1", categoria: "elseworlds-otros-dc", editorial: "ovni", subtipo: "batman,deathstroke,joker,killer-croc,riddler", tipo: "Cómic", poster: "https://acdn-us.mitiendanube.com/stores/001/184/069/products/batman_justicia_absoluta_1_covs-2b2e46114a0a32b76617322857547468-1024-1024.webp" },
@@ -5405,14 +5405,14 @@ const listaMedia = [
     { titulo: "Liga de La Justicia: El Clavo", categoria: "elseworlds-otros-dc", editorial: "ovni", subtipo: "batman,liga,superman,wonder-woman", tipo: "Cómic", poster: "https://acdn-us.mitiendanube.com/stores/001/184/069/products/jla_el_clavo_cov_arg1-303f14889a2157546e16826545382566-1024-1024.webp" },
     { titulo: "Liga de La Justicia: Ultimo Viaje", categoria: "elseworlds-otros-dc", editorial: "ovni", subtipo: "batman,green-lantern-hal-jordan,liga,superman,wonder-woman", tipo: "Cómic", poster: "https://acdn-us.mitiendanube.com/stores/001/184/069/products/liga-de-la-justicia-ultimo-viaje-cov1-2e4f6414c528ee6cbf16475398000446-640-0.webp" },
     { titulo: "DC La Nueva Frontera", categoria: "elseworlds-otros-dc", editorial: "ovni", subtipo: "batman,green-lantern-hal-jordan,martian-manhunter,superman,wonder-woman", tipo: "Cómic", poster: "https://acdn-us.mitiendanube.com/stores/001/184/069/products/nueva_frontera_cov-6930c4aa8c000c48c817691831267874-1024-1024.webp" },
-    { titulo: "El Regreso del Caballero Oscuro: El Niño Prodigio", categoria: "elseworlds-otros-dc", editorial: "ovni", subtipo: "batman", tipo: "Cómic", poster: "https://acdn-us.mitiendanube.com/stores/001/184/069/products/el_regreso_del_caballero_oscuro_el_nino_prodigio_cov1-8343abb50bce89b70c16003698437953-640-0.webp" },
+    { titulo: "El Regreso del Caballero Oscuro: El Niño Prodigio", categoria: "dark-knight-saga-dc", editorial: "ovni", subtipo: "batman", tipo: "Cómic", poster: "https://acdn-us.mitiendanube.com/stores/001/184/069/products/el_regreso_del_caballero_oscuro_el_nino_prodigio_cov1-8343abb50bce89b70c16003698437953-640-0.webp" },
     { titulo: "Escuadron Suicida: ¡Atrapen al Joker!", categoria: "elseworlds-otros-dc", editorial: "ovni", subtipo: "escuadron-suicida,harley-quinn,joker", tipo: "Cómic", poster: "https://acdn-us.mitiendanube.com/stores/001/184/069/products/escuadron_suicida_-_atrapen_al_joker_cov1-c20fe8a2efaf8ca31f16577739795674-1024-1024.webp" },
     { titulo: "Batman: Una Muerte en La Familia ¡Robin Vive!", categoria: "elseworlds-otros-dc", editorial: "ovni", subtipo: "batman,jason-todd,joker", tipo: "Cómic", poster: "https://acdn-us.mitiendanube.com/stores/001/184/069/products/una_muerte_en_la_familia_-_robin_vive_cov-cd85364f0874c4d9f717570146802805-640-0.webp" },
-    { titulo: "Batman: Caballero Blanco", categoria: "elseworlds-otros-dc", editorial: "ovni", subtipo: "batman,joker", tipo: "Cómic", poster: "https://acdn-us.mitiendanube.com/stores/001/184/069/products/batman_caballero_blanco_cov-3ratapa1-d4ab1e58ab6486868c16693753427572-640-0.webp" },
-    { titulo: "Batman: La Maldición del Caballero Blanco", categoria: "elseworlds-otros-dc", editorial: "ovni", subtipo: "azrael,batman,joker", tipo: "Cómic", poster: "https://acdn-us.mitiendanube.com/stores/001/184/069/products/batman_curse_of_the_white_knight_cov_arg11-17941ec2fc2c82f25115948576602496-1024-1024.webp" },
-    { titulo: "Batman: El Caballero Blanco Presenta - Harley Quinn", categoria: "elseworlds-otros-dc", editorial: "ovni", subtipo: "batman,harley-quinn", tipo: "Cómic", poster: "https://acdn-us.mitiendanube.com/stores/001/184/069/products/bwk_harley_cov1-6a603ddf0c1b3c19b516252260323632-640-0.webp" },
-    { titulo: "Batman: Más Allá del Caballero Blanco", categoria: "elseworlds-otros-dc", editorial: "ovni", subtipo: "azrael,batman", tipo: "Cómic", poster: "https://acdn-us.mitiendanube.com/stores/001/184/069/products/batman_-_caballero_blanco_del_futuro1-9ccad08ac05b2c4f6616838692507247-640-0.webp" },
-    { titulo: "Batman: El Caballero Blanco Presenta - Generación Joker", categoria: "elseworlds-otros-dc", editorial: "ovni", subtipo: "batman,joker", tipo: "Cómic", poster: "https://acdn-us.mitiendanube.com/stores/001/184/069/products/batman_-_caballero_blanco__generacion_joker_cov-6938a10ab9dc3c971017377252359794-1024-1024.webp" },
+    { titulo: "Batman: Caballero Blanco", categoria: "caballero-blanco-dc", editorial: "ovni", subtipo: "batman,joker", tipo: "Cómic", poster: "https://acdn-us.mitiendanube.com/stores/001/184/069/products/batman_caballero_blanco_cov-3ratapa1-d4ab1e58ab6486868c16693753427572-640-0.webp" },
+    { titulo: "Batman: La Maldición del Caballero Blanco", categoria: "caballero-blanco-dc", editorial: "ovni", subtipo: "azrael,batman,joker", tipo: "Cómic", poster: "https://acdn-us.mitiendanube.com/stores/001/184/069/products/batman_curse_of_the_white_knight_cov_arg11-17941ec2fc2c82f25115948576602496-1024-1024.webp" },
+    { titulo: "Batman: El Caballero Blanco Presenta - Harley Quinn", categoria: "caballero-blanco-dc", editorial: "ovni", subtipo: "batman,harley-quinn", tipo: "Cómic", poster: "https://acdn-us.mitiendanube.com/stores/001/184/069/products/bwk_harley_cov1-6a603ddf0c1b3c19b516252260323632-640-0.webp" },
+    { titulo: "Batman: Más Allá del Caballero Blanco", categoria: "caballero-blanco-dc", editorial: "ovni", subtipo: "azrael,batman", tipo: "Cómic", poster: "https://acdn-us.mitiendanube.com/stores/001/184/069/products/batman_-_caballero_blanco_del_futuro1-9ccad08ac05b2c4f6616838692507247-640-0.webp" },
+    { titulo: "Batman: El Caballero Blanco Presenta - Generación Joker", categoria: "caballero-blanco-dc", editorial: "ovni", subtipo: "batman,joker", tipo: "Cómic", poster: "https://acdn-us.mitiendanube.com/stores/001/184/069/products/batman_-_caballero_blanco__generacion_joker_cov-6938a10ab9dc3c971017377252359794-1024-1024.webp" },
     { titulo: "Batman: Caballero de La Venganza", categoria: "elseworlds-otros-dc", editorial: "ovni", subtipo: "batman,joker", tipo: "Cómic", poster: "https://acdn-us.mitiendanube.com/stores/001/184/069/products/batman-flashpoint-caballero-de-la-venganza-cov1-99b0736d7f8ac3bb2e16700426190697-1024-1024.webp" },
     { titulo: "Batman '89", categoria: "elseworlds-otros-dc", editorial: "ovni", subtipo: "batman", tipo: "Cómic", poster: "https://acdn-us.mitiendanube.com/stores/001/184/069/products/batman89_sobre1-b9133af127add1c86416657195674213-1024-1024.webp" },
     { titulo: "DC Comics Presenta: Batman/Fortnite: Punto Cero", categoria: "elseworlds-otros-dc", editorial: "ovni", subtipo: "batman", tipo: "Cómic", poster: "https://acdn-us.mitiendanube.com/stores/001/184/069/products/dccp_batman_fortnite_cov_arg-509cbb22fbeb597f3816977288339733-1024-1024.webp" },
@@ -11349,6 +11349,24 @@ const colecciones = [
         peliculas: []
     },
     {
+        id: "dark-knight-saga-dc",
+        titulo: "El Caballero Oscuro Regresa",
+        categoria: "dc-argentina",
+        poster: "https://acdn-us.mitiendanube.com/stores/001/184/069/products/batman_tdkr_cov-3ea11f0f5bfc30a81317183184295034-640-0.webp",
+        esContenedor: true,
+        etiqueta: "Cómic",
+        peliculas: []
+    },
+    {
+        id: "caballero-blanco-dc",
+        titulo: "Batman: Caballero Blanco",
+        categoria: "dc-argentina",
+        poster: "https://acdn-us.mitiendanube.com/stores/001/184/069/products/batman_caballero_blanco_cov-3ratapa1-d4ab1e58ab6486868c16693753427572-640-0.webp",
+        esContenedor: true,
+        etiqueta: "Cómic",
+        peliculas: []
+    },
+    {
         id: "elseworlds-otros-dc",
         titulo: "Crossovers y Elseworlds",
         categoria: "dc-argentina",
@@ -12970,6 +12988,8 @@ function renderizarColecciones() {
         "pre-crisis-dc": "seccion-pre-crisis-dc",
         "infinite-frontier-dc": "seccion-infinite-frontier-dc",
         "elseworlds-otros-dc": "seccion-elseworlds-otros-dc",
+        "dark-knight-saga-dc": "seccion-dark-knight-saga-dc",
+        "caballero-blanco-dc": "seccion-caballero-blanco-dc",
         "los-nuevos-52-dc-argentina": "seccion-los-nuevos-52-dc-argentina",
         "marvel-comics-hub": "seccion-marvel-comics-hub",
         "marvel-camino-heroe": "seccion-marvel-camino-heroe",
@@ -13760,6 +13780,8 @@ function renderizarContenido() {
         "pre-crisis-dc": "seccion-pre-crisis-dc",
         "infinite-frontier-dc": "seccion-infinite-frontier-dc",
         "elseworlds-otros-dc": "seccion-elseworlds-otros-dc",
+        "dark-knight-saga-dc": "seccion-dark-knight-saga-dc",
+        "caballero-blanco-dc": "seccion-caballero-blanco-dc",
         "los-nuevos-52-dc-argentina": "seccion-los-nuevos-52-dc-argentina",
         "absolute-dc": "seccion-absolute-dc",
         "renacimiento-dc": "seccion-renacimiento-dc",
@@ -13868,7 +13890,7 @@ function renderizarContenido() {
                 const grillaVillanoPrincipal = document.getElementById("grilla-camino-villano-principal");
                 if (grillaVillanoPrincipal) grillaVillanoPrincipal.insertAdjacentHTML('beforeend', htmlTarjeta);
             }
-            if (item.categoria === "absolute-dc" || item.categoria === "elseworlds-otros-dc") {
+            if (item.categoria === "absolute-dc" || item.categoria === "elseworlds-otros-dc" || item.categoria === "dark-knight-saga-dc" || item.categoria === "caballero-blanco-dc") {
                 const grillaElseworlds = document.getElementById("grilla-camino-heroe-elseworlds");
                 if (grillaElseworlds) grillaElseworlds.insertAdjacentHTML('beforeend', htmlTarjeta);
 
@@ -13911,7 +13933,7 @@ function renderizarContenido() {
                 const grillaEsencialesPredeterminado = document.getElementById("grilla-esenciales-predeterminado");
                 if (grillaEsencialesPredeterminado) grillaEsencialesPredeterminado.insertAdjacentHTML('beforeend', htmlTarjetaEsenciales);
 
-                if (item.categoria === "elseworlds-otros-dc" || item.categoria === "absolute-dc") {
+                if (item.categoria === "elseworlds-otros-dc" || item.categoria === "absolute-dc" || item.categoria === "dark-knight-saga-dc" || item.categoria === "caballero-blanco-dc") {
                     const grillaEsencialesElseworlds = document.getElementById("grilla-esenciales-elseworlds");
                     if (grillaEsencialesElseworlds) grillaEsencialesElseworlds.insertAdjacentHTML('beforeend', htmlTarjetaEsenciales);
                 }
@@ -19256,6 +19278,8 @@ const SECCIONES_COMICS_CON_MENU_FILTROS = {
     "camino-villano-principal": ["grilla-camino-villano-principal"],
     "camino-villano-elseworlds": ["grilla-camino-villano-elseworlds"],
     "elseworlds-otros-dc": ["grilla-elseworlds-otros-dc"],
+    "dark-knight-saga-dc": ["grilla-dark-knight-saga-dc"],
+    "caballero-blanco-dc": ["grilla-caballero-blanco-dc"],
     "renacimiento-dc": ["grilla-renacimiento-dc"],
     "infinite-frontier-dc": ["grilla-infinite-frontier-dc"],
     "pre-crisis-dc": ["grilla-pre-crisis-dc"],
@@ -52974,6 +52998,8 @@ inicializarFiltroTipoPersonaje('post-crisis-dc');
 inicializarFiltroTipoPersonaje('post-crisis-infinita-dc');
 inicializarFiltroTipoPersonaje('los-nuevos-52-dc-argentina');
 inicializarFiltroTipoPersonaje('elseworlds-otros-dc');
+inicializarFiltroTipoPersonaje('dark-knight-saga-dc');
+inicializarFiltroTipoPersonaje('caballero-blanco-dc');
 inicializarFiltroTipoPersonaje('renacimiento-dc');
 inicializarFiltroTipoPersonaje('absolute-dc');
 
@@ -65635,6 +65661,20 @@ if(btnVolverInfiniteFrontierDc) {
     });
 }
 
+const btnVolverDarkKnightSagaDc = document.getElementById('btn-volver-dark-knight-saga-dc');
+if(btnVolverDarkKnightSagaDc) {
+    btnVolverDarkKnightSagaDc.addEventListener('click', () => {
+        cambiarSeccion(document.getElementById('seccion-dc-argentina'));
+    });
+}
+
+const btnVolverCaballeroBlancoDc = document.getElementById('btn-volver-caballero-blanco-dc');
+if(btnVolverCaballeroBlancoDc) {
+    btnVolverCaballeroBlancoDc.addEventListener('click', () => {
+        cambiarSeccion(document.getElementById('seccion-dc-argentina'));
+    });
+}
+
 const btnVolverElseworldsOtrosDc = document.getElementById('btn-volver-elseworlds-otros-dc');
 if(btnVolverElseworldsOtrosDc) {
     btnVolverElseworldsOtrosDc.addEventListener('click', () => {
@@ -70043,6 +70083,8 @@ const LT_ERAS = {
     'absolute-dc':               { u: 'DC',     n: 'Absolute DC',                      r: 7 },
     'green-lantern-hal-jordan':  { u: 'DC',     n: 'Línea aparte: Green Lantern (Hal Jordan)', r: 20 },
     'elseworlds-otros-dc':       { u: 'DC',     n: 'Línea aparte: Elseworlds y otros', r: 21 },
+    'dark-knight-saga-dc':       { u: 'DC',     n: 'Línea aparte: El Caballero Oscuro Regresa', r: 22 },
+    'caballero-blanco-dc':       { u: 'DC',     n: 'Línea aparte: Batman Caballero Blanco', r: 23 },
     'marvel-edad-plata':         { u: 'Marvel', n: 'Edad de Plata (1961-1970)',        r: 1 },
     'marvel-edad-bronce':        { u: 'Marvel', n: 'Edad de Bronce (1970-1986)',       r: 2 },
     'marvel-edad-moderna-1':     { u: 'Marvel', n: 'Edad Moderna I (1986-2000)',       r: 3 },
