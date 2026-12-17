@@ -4,6 +4,8 @@
   var params = new URLSearchParams(location.search);
   if (params.get('tema') === 'claro') document.body.classList.add('claro');
   if (params.get('compacto') === '1') document.body.classList.add('compacto');
+  var SIN = params.get('sintracking') === '1';
+  if (SIN) document.body.classList.add('sintracking');
   var KEY = 'ovni-tl-v1';
   var estado = { vista: 'catalogo', uni: 'todo', ocultarLeidos: false, q: '', tengo: {}, leido: {} };
   if (/^(Marvel|DC)$/.test(params.get('universo') || '')) estado.uni = params.get('universo');
