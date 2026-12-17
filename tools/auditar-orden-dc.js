@@ -14,8 +14,8 @@ for (const m of bloque.matchAll(/^\s*"([^"]+)":\s*"([^"]*)"/gm)) rec[m[1]] = m[2
 const secciones = {
   'pre-crisis-dc': [1930, 1986], 'post-crisis-dc': [1986, 2005], 'post-crisis-infinita-dc': [2005, 2011],
   'nuevos-52-orden-lectura': [2011, 2016], 'los-nuevos-52-dc-argentina': [2011, 2016],
-  'renacimiento-dc': [2016, 2021], 'infinite-frontier-dc': [2021, 2026],
-  'dawn-of-dc': [2023, 2100], 'absolute-dc': [2024, 2100]
+  'renacimiento-dc': [2016, 2021], 'infinite-frontier-dc': [2021, 2100],
+  'absolute-dc': [2024, 2100]
 };
 // Tomos cuya posición sigue la cronología interna y no su fecha de publicación (retrospectivos,
 // cierres de una saga, etc.). El auditor usa este año en lugar del que figura en "Contiene".
