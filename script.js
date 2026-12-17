@@ -4575,10 +4575,10 @@ const listaMedia = [
     { titulo: "La Cosa del Pantano (ECC) #1", categoria: "los-nuevos-52-dc-argentina", editorial: "ecc-sudamerica", personajes: "swamp-thing", tipo: "Cómic", poster: "https://i1.whakoom.com/large/3c/33/e0eb95b3d2f44f73be978b46ead42cb0.jpg" },
     { titulo: "La Cosa del Pantano (ECC) #2", categoria: "los-nuevos-52-dc-argentina", editorial: "ecc-sudamerica", personajes: "swamp-thing", tipo: "Cómic", poster: "https://i1.whakoom.com/large/30/2c/f80ed81c83da4b6c802f8a5057aedb56.jpg" },
     { titulo: "La Cosa del Pantano (ECC) #3", categoria: "los-nuevos-52-dc-argentina", editorial: "ecc-sudamerica", personajes: "swamp-thing", tipo: "Cómic", poster: "https://i1.whakoom.com/large/1f/35/df0077df18e44789b43d38a19fbe0c62.jpg" },
-    { titulo: "Nightwing (ECC Nuevos 52) #1", categoria: "los-nuevos-52-dc-argentina", editorial: "ecc-sudamerica", personajes: "nightwing", tipo: "Cómic", poster: "https://i1.whakoom.com/large/06/2d/2728e84a6dce40f39e168810b0cb0fe3.jpg" },
-    { titulo: "Nightwing (ECC Nuevos 52) #2", categoria: "los-nuevos-52-dc-argentina", editorial: "ecc-sudamerica", personajes: "nightwing", tipo: "Cómic", poster: "https://i1.whakoom.com/large/28/1d/0c906ca5f1334c35ba64c93a7c26988d.jpg" },
-    { titulo: "Nightwing (ECC Nuevos 52) #3", categoria: "los-nuevos-52-dc-argentina", editorial: "ecc-sudamerica", personajes: "nightwing", tipo: "Cómic", poster: "https://i1.whakoom.com/large/15/07/483197be076c4280a154b9f87c9c614f.jpg" },
-    { titulo: "Nightwing (ECC Nuevos 52) #4", categoria: "los-nuevos-52-dc-argentina", editorial: "ecc-sudamerica", personajes: "nightwing", tipo: "Cómic", poster: "https://i1.whakoom.com/large/07/07/ca361b1f0a024c0c81ba9931c0a5fa91.jpg" },
+    { titulo: "Nightwing (ECC Nuevos 52) #1", categoria: "los-nuevos-52-dc-argentina", editorial: "ecc-sudamerica", personajes: "dick-grayson", tipo: "Cómic", poster: "https://i1.whakoom.com/large/06/2d/2728e84a6dce40f39e168810b0cb0fe3.jpg" },
+    { titulo: "Nightwing (ECC Nuevos 52) #2", categoria: "los-nuevos-52-dc-argentina", editorial: "ecc-sudamerica", personajes: "dick-grayson", tipo: "Cómic", poster: "https://i1.whakoom.com/large/28/1d/0c906ca5f1334c35ba64c93a7c26988d.jpg" },
+    { titulo: "Nightwing (ECC Nuevos 52) #3", categoria: "los-nuevos-52-dc-argentina", editorial: "ecc-sudamerica", personajes: "dick-grayson", tipo: "Cómic", poster: "https://i1.whakoom.com/large/15/07/483197be076c4280a154b9f87c9c614f.jpg" },
+    { titulo: "Nightwing (ECC Nuevos 52) #4", categoria: "los-nuevos-52-dc-argentina", editorial: "ecc-sudamerica", personajes: "dick-grayson", tipo: "Cómic", poster: "https://i1.whakoom.com/large/07/07/ca361b1f0a024c0c81ba9931c0a5fa91.jpg" },
     { titulo: "Catwoman (ECC Nuevos 52) #1", categoria: "los-nuevos-52-dc-argentina", editorial: "ecc-sudamerica", personajes: "catwoman", tipo: "Cómic", poster: "https://i1.whakoom.com/large/24/3b/6605bf960d6246538a68fdbc2add3cec.jpg" },
     { titulo: "Catwoman (ECC Nuevos 52) #2", categoria: "los-nuevos-52-dc-argentina", editorial: "ecc-sudamerica", personajes: "catwoman", tipo: "Cómic", poster: "https://i1.whakoom.com/large/32/04/51c5413f7b4a4522a765a94e607c4cb7.jpg" },
     { titulo: "Catwoman (ECC Nuevos 52) #3", categoria: "los-nuevos-52-dc-argentina", editorial: "ecc-sudamerica", personajes: "catwoman", tipo: "Cómic", poster: "https://i1.whakoom.com/large/3d/3b/9aaa578786934ff89c69280e753aebf3.jpg" },
@@ -52901,7 +52901,7 @@ const GRUPOS_TIPO_PERSONAJE = {
         ["batgirl", "Batgirl"], ["batwoman", "Batwoman"], ["black-canary", "Canario Negro"], ["canario-negro", "Canario Negro"],
         ["titans", "Titanes"], ["titanes", "Titanes"], ["outsiders", "Outsiders"], ["superhijos", "Superhijos"], ["young-justice", "Young Justice"],
         ["jsa", "JSA"], ["all-star-squadron", "All-Star Squadron"], ["legion-superheroes", "Legión de Superhéroes"], ["legion-de-superheroes", "Legión de Superhéroes"],
-        ["doom-patrol", "Doom Patrol"], ["animal-man", "Animal Man"], ["booster-gold", "Booster Gold"], ["hawkman", "Hawkman"], ["shazam", "Shazam"],
+        ["doom-patrol", "Doom Patrol"], ["animal-man", "Animal Man"], ["swamp-thing", "Swamp Thing"], ["liga-oscura", "Liga de la Justicia Oscura"], ["green-lantern-corps", "Green Lantern Corps"], ["damian-wayne", "Damian Wayne"], ["booster-gold", "Booster Gold"], ["hawkman", "Hawkman"], ["shazam", "Shazam"],
         ["starman", "Starman"], ["zatanna", "Zatanna"], ["question", "Question"], ["the-question", "Question"], ["mister-miracle", "Mister Miracle"],
         ["plastic-man", "Plastic Man"], ["dr-manhattan", "Dr. Manhattan"] ] },
     villanos: { titulo: "Villanos", personajes: [
@@ -52927,7 +52927,7 @@ function inicializarFiltroTipoPersonaje(seccionId) {
     let grupoActual = 'todos';
     let personajeActual = null;
 
-    const etiquetasDe = t => (t.getAttribute('data-subtipo') || '').split(',');
+    const etiquetasDe = t => (t.getAttribute('data-subtipo') || t.getAttribute('data-personajes') || '').split(',');
     const aplicar = () => {
         seccion.querySelectorAll('.tarjeta-media').forEach(t => {
             const et = etiquetasDe(t);
@@ -52986,6 +52986,7 @@ inicializarFiltroTipoPersonaje('infinite-frontier-dc');
 inicializarFiltroTipoPersonaje('pre-crisis-dc');
 inicializarFiltroTipoPersonaje('post-crisis-dc');
 inicializarFiltroTipoPersonaje('post-crisis-infinita-dc');
+inicializarFiltroTipoPersonaje('los-nuevos-52-dc-argentina');
 inicializarFiltroTipoPersonaje('elseworlds-otros-dc');
 inicializarFiltroTipoPersonaje('renacimiento-dc');
 inicializarFiltroTipoPersonaje('absolute-dc');
