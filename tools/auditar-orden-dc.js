@@ -32,8 +32,13 @@ const ANIO_CRONOLOGICO = {
   'DC Coleccion Novelas Graficas #15: Green Arrow: Año Uno': 1987,
   // Recopilaciones que reúnen material anterior a su fecha de edición
   'Lobo: Greatest Hits': 1990,
-  'Esenciales DC #22: Batman: La Trilogia del Demonio': 1983
+  'Liga de La Justicia Internacional #10: Origenes Secretos': 1992, // reúne material de 1988-92
+  'Superman / Batman: Los Mejores del Mundo': 1987, // World's Finest (1990), historia ambientada en los primeros años
+  'Sensacional Wonder Woman': 2003, // historia de los primeros años de Wonder Woman
+  'DC Colección Heroes y Villanos #24: Canario Negro y Zatanna: Hechizo de Sangre': 2002
 };
+// Antologías cuyos relatos transcurren en los primeros años de Batman (se ubican por esa cronología)
+const ANIO_PREFIJO = [['Batman: Leyendas del Caballero Oscuro #', 1989]];
 const orden = {}, heroe = {};
 for (const m of s.matchAll(/titulo: "([^"]+)", categoria: "([a-z0-9-]+)"(?:[^\n]*?subtipo: "([^"]*)")?/g)) {
   if (secciones[m[2]]) (orden[m[2]] = orden[m[2]] || []).push(m[1]);
@@ -48,7 +53,8 @@ for (const sec of Object.keys(secciones)) {
   console.log(`\n== ${sec} (${min}-${max}): ${lista.length}/${todos.length} tomos con contenido cargado`);
   for (const t of lista) {
     const a = (rec[t].match(/\((?:[^)]*?)(\d{4})/) || [])[1];
-    const anio = ANIO_CRONOLOGICO[t] || (a ? +a : null);
+    const pref = ANIO_PREFIJO.find(([x]) => t.startsWith(x));
+    const anio = ANIO_CRONOLOGICO[t] || (pref ? pref[1] : (a ? +a : null));
     let nota = '';
     // Las secciones se ordenan por bloques de personaje: al cambiar de personaje se reinicia la comparación
     if (heroe[t] !== heroeAct) { heroeAct = heroe[t]; maxVisto = 0; tituloMax = ''; }
