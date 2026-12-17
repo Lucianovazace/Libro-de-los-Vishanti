@@ -4,14 +4,16 @@
   if (params.get('tema') === 'claro') document.body.classList.add('claro');
   if (params.get('sintracking') === '1') document.body.classList.add('sintracking');
   var KEY = 'ovni-tl-v1';
-  var E = { uni: 'todo', era: null, q: '', solo: false, tengo: {} };
+  var E = { uni: 'todo', era: (window.EMBED_CFG && window.EMBED_CFG.unica) ? '0' : null, q: '', solo: false, tengo: {} };
   if (/^(Marvel|DC)$/.test(params.get('universo') || '')) E.uni = params.get('universo');
   try { E.tengo = (JSON.parse(localStorage.getItem(KEY) || '{}')).tengo || {}; } catch (e) {}
   function guardar() { try { var g = JSON.parse(localStorage.getItem(KEY) || '{}'); g.tengo = E.tengo; localStorage.setItem(KEY, JSON.stringify(g)); } catch (e) {} }
   function esc(s) { return String(s).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;'); }
   function sa(s) { return s.normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLowerCase(); }
-  var DESC = window.OVNI_DESC || {};
-  document.getElementById('sub').textContent = D.items.length + ' tomos de Marvel y DC. Abrí una colección para ver sus tomos.';
+  var DESC = window.OVNI_DESC || {}, CFG = window.EMBED_CFG || {};
+  if (CFG.titulo) { document.title = CFG.titulo; document.querySelector('h1').textContent = CFG.titulo; }
+  document.getElementById('sub').textContent = CFG.unica ? D.items.length + ' tomos publicados hasta ahora.' : D.items.length + ' tomos de Marvel y DC. Abrí una colección para ver sus tomos.';
+  if (CFG.unica) document.querySelectorAll('[data-uni]').forEach(function (x) { x.style.display = 'none'; });
 
   var eras = {};
   D.items.forEach(function (it, idx) {
@@ -47,7 +49,7 @@
       c.innerHTML = h || '<p class="vacio">No hay nada para mostrar con este filtro.</p>';
     } else if (E.era !== null) {
       var e = eras[E.era];
-      c.innerHTML = '<button class="volver" data-volver="1">← Volver</button><h2>' + (e.aparte ? 'Línea aparte · ' : '') + esc(e.u + ' · ' + e.n) + '</h2><p class="sub">' + e.items.length + ' tomos</p><div class="grilla">' + e.items.map(tarjetaTomo).join('') + '</div>';
+      c.innerHTML = (CFG.unica ? '' : '<button class="volver" data-volver="1">← Volver</button>') + '<h2>' + (e.aparte ? 'Línea aparte · ' : '') + esc(e.u + ' · ' + e.n) + '</h2><p class="sub">' + e.items.length + ' tomos</p><div class="grilla">' + e.items.map(tarjetaTomo).join('') + '</div>';
     } else {
       unis.forEach(function (u) {
         h += '<h2 class="u">' + u + '</h2><div class="grilla">';
@@ -72,7 +74,7 @@
     var it = D.items[idx], e = D.eras[it.e], d = DESC[it.t];
     document.getElementById('caja').innerHTML = '<button class="x" data-cerrar="1">×</button><img src="' + esc(it.p) + '" alt="">' +
       '<div><h3>' + esc(it.t) + '</h3><div>' + esc(e.u + ' · ' + e.n) + '</div>' +
-      '<div class="k">Contiene</div><div>' + (it.c ? esc(it.c) : '—') + '</div>' +
+      (it.f ? '<div class="k">Salida en Argentina</div><div>' + esc(it.f) + '</div>' : '') + '<div class="k">Contiene</div><div>' + (it.c ? esc(it.c) : '—') + '</div>' +
       '<div class="k">Descripción</div>' + (d ? '<div>' + esc(d) + '</div>' : '<div class="desc-vacia">Reseña de contratapa: la completa la editorial.</div>') + '</div>';
     document.getElementById('modal').hidden = false; avisar();
   }
