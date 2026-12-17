@@ -12,7 +12,7 @@ const bloque = (s.match(/const RECOPILA_DC = \{([\s\S]*?)\n\};/) || [, ''])[1];
 const rec = {};
 for (const m of bloque.matchAll(/^\s*"([^"]+)":\s*"([^"]*)"/gm)) rec[m[1]] = m[2];
 const secciones = {
-  'pre-crisis-dc': [1930, 1986], 'post-crisis-dc': [1986, 2011],
+  'pre-crisis-dc': [1930, 1986], 'post-crisis-dc': [1986, 2005], 'post-crisis-infinita-dc': [2005, 2011],
   'nuevos-52-orden-lectura': [2011, 2016], 'los-nuevos-52-dc-argentina': [2011, 2016],
   'renacimiento-dc': [2016, 2021], 'infinite-frontier-dc': [2021, 2026],
   'dawn-of-dc': [2023, 2100], 'absolute-dc': [2024, 2100]
@@ -27,13 +27,16 @@ const ANIO_CRONOLOGICO = {
   'Batman: La Historia y la Leyenda #3: El Ojo del Observador': 1987,
   'DC Coleccion Novelas Graficas #28: Batman: El Nacimiento del Demonio - Parte 2': 1989,
   // Bloque de orígenes ("Año Uno", "Origen Secreto")
-  'DC Coleccion Novelas Graficas #23: Robin: Año Uno': 2007,
-  'Batman: Tiempo Muerto': 2008,
+  'DC Coleccion Novelas Graficas #23: Robin: Año Uno': 2005,
+  'Batman: Tiempo Muerto': 2005,
+  'DC Coleccion Novelas Graficas #93: Batman: Amantes y Dementes': 2005, // Batman Confidential: primeros años
   'DC Coleccion Novelas Graficas #15: Green Arrow: Año Uno': 1987,
   // Recopilaciones que reúnen material anterior a su fecha de edición
   'Lobo: Greatest Hits': 1990,
   'Liga de La Justicia Internacional #10: Origenes Secretos': 1992, // reúne material de 1988-92
   'Superman / Batman: Los Mejores del Mundo': 1987, // World's Finest (1990), historia ambientada en los primeros años
+  'DC Coleccion Novelas Graficas #39: Superman: Origen Secreto': 2005, // relatos de origen: se ubican en su bloque
+  'DC Coleccion Novelas Graficas #6: Green Lantern: Origen Secreto': 2005,
   'Sensacional Wonder Woman': 2003, // historia de los primeros años de Wonder Woman
   'DC Colección Heroes y Villanos #24: Canario Negro y Zatanna: Hechizo de Sangre': 2002
 };
