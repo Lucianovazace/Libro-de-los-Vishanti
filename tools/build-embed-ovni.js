@@ -25,6 +25,10 @@ while ((m = re.exec(s))) {
   items.push({ t, e: eraIdx[cat], p: poster, c: (rec[t] || '').replace(/ \(deducido\)/g, '').replace(/ \(sin confirmar\)/g, ''), h: hito(t), n: (sub || '').split(',')[0] });
 }
 // Dentro de cada era se respeta el orden de carga del sitio (que ya es el de lectura).
-const salida = 'window.OVNI_TL = ' + JSON.stringify({ generado: new Date().toISOString().slice(0, 10), eras: listaEras, items }) + ';\n';
+const enTienda = items.filter(x => /mitiendanube/.test(x.p));
+const gen = new Date().toISOString().slice(0, 10);
+// ovni-data.js = solo los tomos que figuran en ovnipress.net (estén o no en stock); ovni-data-completo.js = todos los tomos de OVNI del sitio.
+const salida = 'window.OVNI_TL = ' + JSON.stringify({ generado: gen, eras: listaEras, items: enTienda }) + ';\n';
 fs.writeFileSync(__dirname + '/../embed/ovni-data.js', salida);
-console.log('tomos de OVNI:', items.length, '· eras:', listaEras.length, '· KB:', Math.round(salida.length / 1024));
+fs.writeFileSync(__dirname + '/../embed/ovni-data-completo.js', 'window.OVNI_TL = ' + JSON.stringify({ generado: gen, eras: listaEras, items }) + ';\n');
+console.log('tomos de OVNI:', items.length, '· en la tienda:', enTienda.length, '· eras:', listaEras.length, '· KB:', Math.round(salida.length / 1024));
