@@ -2,6 +2,7 @@
   'use strict';
   var D = window.OVNI_TL, params = new URLSearchParams(location.search);
   if (params.get('tema') === 'claro') document.body.classList.add('claro');
+  if (params.get('tema') === 'oscuro') document.body.classList.add('oscuro');
   if (params.get('sintracking') === '1') document.body.classList.add('sintracking');
   var KEY = 'ovni-tl-v1';
   var E = { uni: 'todo', era: (window.EMBED_CFG && window.EMBED_CFG.unica) ? '0' : null, q: '', solo: false, tengo: {} };

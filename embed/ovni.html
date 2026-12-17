@@ -4,47 +4,48 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Catálogo de tomos · OVNI Press</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Braah+One&family=Montserrat:wght@400;500;700&display=swap" rel="stylesheet">
 <style>
-:root { --bg-color:#0f1115; --card:#1e2129; --btn:#444; --btn2:#2a2d35; --accent-color:#e50914; --text-color:#f1f1f1; --suave:#aaa; --success-color:#28a745; --borde:#333; }
-body.claro { --bg-color:#f4f5f8; --card:#fff; --btn:#d5d8e0; --btn2:#e4e6ec; --text-color:#1c2030; --suave:#5d6577; --borde:#d5d8e0; }
+/* Estilo igual al de ovnipress.net: fondo #eee, texto negro, Montserrat + Braah One, botones negros redondeados en mayúsculas. */
+:root { --bg-color:#eee; --card:transparent; --btn:#000; --btn2:#fff; --accent-color:#000; --text-color:#000; --suave:#555; --success-color:#27ae60; --borde:#bdbdbd; --btn-texto:#eee; }
+body.oscuro { --bg-color:#000; --btn2:#1a1a1a; --btn:#eee; --btn-texto:#000; --accent-color:#eee; --text-color:#eee; --suave:#aaa; --borde:#444; }
 * { box-sizing:border-box; }
-html, body { margin:0; background:var(--bg-color); color:var(--text-color); font-family:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif; }
-.wrap { max-width:1100px; margin:0 auto; padding:16px; }
-h1 { font-size:22px; margin:0 0 4px; }
-.sub { color:var(--suave); font-size:13px; margin:0 0 14px; }
-.barra { display:flex; flex-wrap:wrap; gap:8px; margin-bottom:16px; align-items:center; }
-.barra button { background:var(--btn2); color:var(--text-color); border:none; border-radius:5px; padding:8px 16px; font-weight:bold; cursor:pointer; }
-.barra button.activo { background:var(--accent-color); color:#fff; }
-.barra input { flex:1; min-width:150px; background:var(--card); color:var(--text-color); border:1px solid var(--borde); border-radius:8px; padding:8px 12px; font:inherit; }
-.grilla { display:grid; grid-template-columns:repeat(auto-fill,minmax(180px,1fr)); gap:20px; }
-.tarjeta { background:var(--card); border-radius:10px; overflow:hidden; text-align:center; padding-bottom:15px; box-shadow:0 4px 6px rgba(0,0,0,.3); display:flex; flex-direction:column; justify-content:space-between; transition:transform .3s ease; }
-.tarjeta:hover { transform:translateY(-5px); }
-.tarjeta img { width:100%; aspect-ratio:2/3; object-fit:cover; display:block; border-bottom:3px solid transparent; background:var(--borde); }
+html, body { margin:0; background:var(--bg-color); color:var(--text-color); font:14px/1.4 Montserrat,sans-serif; }
+.wrap { max-width:1200px; margin:0 auto; padding:20px 16px; }
+h1, h2 { font-family:"Braah One",Montserrat,sans-serif; font-weight:700; }
+h1 { font-size:28px; margin:0 0 6px; text-align:center; }
+.sub { color:var(--suave); font-size:13px; margin:0 0 18px; text-align:center; }
+.barra { display:flex; flex-wrap:wrap; gap:10px; margin-bottom:22px; align-items:center; justify-content:center; }
+.barra button { background:var(--btn2); color:var(--text-color); border:1px solid var(--borde); border-radius:10px; padding:10px 18px; font:700 14px Montserrat,sans-serif; cursor:pointer; }
+.barra button.activo { background:var(--btn); color:var(--btn-texto); border-color:var(--btn); }
+.barra input { flex:1; min-width:180px; max-width:420px; background:#f7f7f7; color:#000; border:1px solid var(--borde); border-radius:10px; padding:11px 14px; font:14px Montserrat,sans-serif; }
+.grilla { display:grid; grid-template-columns:repeat(auto-fill,minmax(200px,1fr)); gap:28px 24px; }
+.tarjeta { background:transparent; text-align:left; display:flex; flex-direction:column; justify-content:flex-start; }
+.tarjeta img { width:100%; aspect-ratio:2/3; object-fit:cover; display:block; background:#d9d9d9; border-bottom:4px solid transparent; }
 .tarjeta.tengo img { border-bottom-color:var(--success-color); }
-.tarjeta h3 { font-size:15px; margin:10px; }
-.tarjeta p { font-size:12px; color:var(--suave); margin:0 10px 10px; }
-.tarjeta.era { border:2px solid var(--accent-color); }
-.tarjeta.era.dc { border-color:#2f7de1; } .tarjeta.era.marvel { border-color:#e23636; }
-.pb { background:var(--borde); border-radius:10px; height:8px; margin:0 15px 4px; overflow:hidden; }
+.tarjeta h3 { font:400 14px Montserrat,sans-serif; margin:12px 0 4px; }
+.tarjeta p { font-size:12px; color:var(--suave); margin:0 0 10px; }
+.tarjeta.era h3 { font-family:"Braah One",Montserrat,sans-serif; font-size:18px; }
+.pb { background:#d4d4d4; border-radius:10px; height:6px; margin:2px 0 4px; overflow:hidden; }
 .pb i { display:block; height:100%; background:var(--success-color); width:0; }
-.pbt { font-size:11px; color:var(--suave); margin-bottom:10px; }
-.btn { background:var(--btn); color:#fff; border:none; padding:6px 12px; border-radius:20px; cursor:pointer; font-weight:bold; margin:2px 4px; }
-.btn.abrir { background:var(--accent-color); }
-.btn.on { background:var(--success-color); }
-.btn.info { background:var(--btn2); color:var(--text-color); }
-.volver { background:var(--btn2); color:var(--text-color); border:none; padding:8px 16px; border-radius:5px; cursor:pointer; font-weight:bold; margin-bottom:12px; }
-h2 { margin:0 0 6px; font-size:19px; } h2.u { margin-top:20px; }
+.pbt { font-size:11px; color:var(--suave); margin:0 0 10px; }
+.btn { background:var(--btn); color:var(--btn-texto); border:none; padding:9px 16px; border-radius:40px; cursor:pointer; font:700 12px Montserrat,sans-serif; text-transform:uppercase; margin:0 6px 6px 0; }
+.btn.on { background:var(--success-color); color:#fff; }
+.btn.info { background:transparent; color:var(--text-color); border:1px solid var(--text-color); }
+.volver { background:var(--btn2); color:var(--text-color); border:1px solid var(--borde); padding:9px 18px; border-radius:10px; cursor:pointer; font:700 13px Montserrat,sans-serif; margin-bottom:14px; }
+h2 { margin:0 0 6px; font-size:22px; } h2.u { margin-top:26px; }
 .vacio { color:var(--suave); padding:30px 0; text-align:center; }
-.pie { color:var(--suave); font-size:11px; margin:24px 0 8px; text-align:center; }
-.modal { position:fixed; inset:0; background:rgba(0,0,0,.7); display:flex; align-items:center; justify-content:center; padding:16px; z-index:9; }
+.pie { color:var(--suave); font-size:11px; margin:30px 0 8px; text-align:center; }
+.modal { position:fixed; inset:0; background:rgba(0,0,0,.65); display:flex; align-items:center; justify-content:center; padding:16px; z-index:9; }
 .modal[hidden] { display:none; }
-.caja { background:var(--card); border-radius:12px; max-width:520px; width:100%; max-height:90vh; overflow:auto; display:flex; gap:14px; padding:16px; position:relative; }
-.caja img { width:130px; aspect-ratio:2/3; object-fit:cover; border-radius:8px; flex:none; background:var(--borde); }
-.caja h3 { margin:0 0 6px; font-size:17px; } .caja .k { font-size:12px; color:var(--suave); margin:8px 0 2px; text-transform:uppercase; letter-spacing:.04em; }
-.caja .x { position:absolute; top:6px; right:10px; background:none; border:none; color:var(--text-color); font-size:22px; cursor:pointer; }
-.desc-vacia { color:var(--suave); font-style:italic; font-size:13px; }
+.caja { background:#eee; color:#000; border-radius:12px; max-width:560px; width:100%; max-height:90vh; overflow:auto; display:flex; gap:16px; padding:18px; position:relative; }
+.caja img { width:140px; aspect-ratio:2/3; object-fit:cover; flex:none; background:#d9d9d9; }
+.caja h3 { margin:0 0 6px; font:700 18px "Braah One",Montserrat,sans-serif; } .caja .k { font-size:11px; color:#555; margin:10px 0 2px; text-transform:uppercase; letter-spacing:.05em; font-weight:700; }
+.caja .x { position:absolute; top:6px; right:12px; background:none; border:none; color:#000; font-size:24px; cursor:pointer; }
+.desc-vacia { color:#666; font-style:italic; font-size:13px; }
 body.sintracking .tr { display:none!important; }
-@media (max-width:520px){ .caja{flex-direction:column;} .caja img{width:120px;} }
+@media (max-width:520px){ .caja{flex-direction:column;} .caja img{width:120px;} .grilla{grid-template-columns:repeat(2,1fr);gap:22px 14px;} }
 </style>
 </head>
 <body>

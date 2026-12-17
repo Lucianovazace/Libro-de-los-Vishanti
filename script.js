@@ -68346,6 +68346,9 @@ const RECOPILA_MARVEL = {
 // Lo que el parser no lee (#0.1, "Annual 1999", etc.) va dentro de "(más ...)". Marcas "(sin confirmar)"/"(deducido)"
 // cuentan para el orden pero no generan equivalencias. Se cargan los mismos tomos que el índice de RECOPILA_MARVEL.
 const RECOPILA_DC = {
+    "Liga de la Justicia: Los Superhéroes Más Grandiosos de la Tierra (Ovni)": "Superman: Peace on Earth, Batman: War on Crime, Shazam!: The Power of Hope, Wonder Woman: Spirit of Truth y JLA: Liberty and Justice (1998-2003)",
+    "Universo DC por Enrique Alcatena (Ovni)": "Antología de historias cortas y sagas de Alcatena en DC, con guiones de Alan Grant, Chuck Dixon y Timothy Truman, entre otros, más ilustraciones inéditas",
+    "Universo DC por Ariel Olivetti (Ovni)": "Antología de historias unitarias, miniseries y sagas de Olivetti en DC, con guiones de Alan Grant, Mark Millar y James Tynion IV, entre otros",
     "Universo DC por Eduardo Risso (Ovni)": "Jonny Double #1-4, Heartthrobs #3, Flinch #2, Winter's Edge #1, Weird Western Tales #3, JSA All-Stars #6 (2003), Wednesday Comics y más",
     "Flashpoint: Resistencia (ECC)": "Flashpoint: The Canterbury Cricket, Flashpoint: Lois Lane and the Resistance #1-3 y Action Comics #900 (historia corta) (2011)",
     "JLA va al Infierno (ECC) #1": "JLA 80-Page Giant 2011 (parte 1) (2011)",
