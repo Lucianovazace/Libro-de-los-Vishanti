@@ -6867,6 +6867,7 @@ const listaMedia = [
     { titulo: "The Amazing Spider-Man (2022) #28: Gang War [3 de 3]", categoria: "marvel-actualidad", editorial: "panini", subtipo: "spider-man", tipo: "Cómic", poster: "https://i1.whakoom.com/large/11/2b/3f8ff18180164e288269d757da4932e7.jpg" },
     { titulo: "The Amazing Spider-Man (2022) #29: Respiro", categoria: "marvel-actualidad", editorial: "panini", subtipo: "spider-man", tipo: "Cómic", poster: "https://i1.whakoom.com/large/0f/35/7d35f2cf80364fa582b73a7f9e04aa5b.jpg" },
     { titulo: "The Amazing Spider-Man (2022) #30: Volviéndose verde [1 de 3]", categoria: "marvel-actualidad", editorial: "panini", subtipo: "spider-man", tipo: "Cómic", poster: "https://i1.whakoom.com/large/36/0f/68b3336474b4403a81c8005bed500b08.jpg" },
+    { titulo: "The Amazing Spider-Man (2022) #31: Volviéndose verde [2 de 3]", categoria: "marvel-actualidad", editorial: "panini", subtipo: "spider-man", tipo: "Cómic", poster: "https://i1.whakoom.com/large/12/2a/b6755dd1a4fc435eb0c14b8bb270e7cd.jpg" },
     { titulo: "Moon Knight (2021) #4: Camino a la ruina", categoria: "marvel-actualidad", editorial: "panini", tipo: "Cómic", poster: "https://i1.whakoom.com/large/3f/03/c6b3e2e6172645279d18c2a1b93dcfe7.jpg" },
     { titulo: "Moon Knight (2021) #5: Los últimos días de Moon Knight", categoria: "marvel-actualidad", editorial: "panini", tipo: "Cómic", poster: "https://i1.whakoom.com/large/28/23/b3c51116de8a48528b75bc82eebbfaf0.jpg" },
     { titulo: "Venom (2021) #4: Iluminación", categoria: "marvel-actualidad", editorial: "panini", subtipo: "spider-man,venom", tipo: "Cómic", poster: "https://i1.whakoom.com/large/2e/30/24f36aabdf184715859043d9cf795bf2.jpg" },
@@ -6927,6 +6928,7 @@ const listaMedia = [
     { titulo: "X-Men (2024) #1: Especies bautizadas con fuego", categoria: "marvel-actualidad", editorial: "panini", subtipo: "x-men", tipo: "Cómic", poster: "https://i1.whakoom.com/large/19/01/c6fdad8e8bef4751962b2965d74b658b.jpg" },
     { titulo: "X-Men (2024) #2: Scott Summers vs. los Estados Unidos de América", categoria: "marvel-actualidad", editorial: "panini", subtipo: "x-men", tipo: "Cómic", poster: "https://i1.whakoom.com/large/1e/27/f4dc0a31d95344c1b707242ba35c8c70.jpg" },
     { titulo: "X-Men (2024) #3: Upstarts", categoria: "marvel-actualidad", editorial: "panini", subtipo: "x-men", tipo: "Cómic", poster: "https://i1.whakoom.com/large/2e/3f/1955627723b2488d93f7e182289c8906.jpg" },
+    { titulo: "X-Men (2024) #4: Ladrido", categoria: "marvel-actualidad", editorial: "panini", subtipo: "x-men", tipo: "Cómic", poster: "https://i1.whakoom.com/large/11/0f/ad252b4e54d54eab97e693d17eb60a86.jpg" },
 
     // --- COLECCIÓN DEFINITIVA DE NOVELAS GRÁFICAS DE MARVEL (Salvat) ---
     // --- UNIVERSO ULTIMATE ---
@@ -7017,6 +7019,7 @@ const listaMedia = [
     { titulo: "Ultimate Invasion", categoria: "marvel-universo-ultimate", editorial: "panini", tipo: "Cómic", poster: "https://i1.whakoom.com/large/1e/19/c36f69d7b777482abbdbea46d6a8f439.jpg" },
     { titulo: "Ultimate Spider-Man (2024) #1: Casado con hijos", categoria: "marvel-universo-ultimate", editorial: "panini", subtipo: "spider-man", tipo: "Cómic", poster: "https://i1.whakoom.com/large/2b/39/f2dc2c13dc3649b18f7e97f01152f584.jpg" },
     { titulo: "Ultimate Spider-Man (2024) #2: The Paper", categoria: "marvel-universo-ultimate", editorial: "panini", subtipo: "spider-man", tipo: "Cómic", poster: "https://i1.whakoom.com/large/0f/39/5c56d65b36954da2a81a8d7d46af3d9c.jpg" },
+    { titulo: "Ultimate Spider-Man (2024) #3: Negocio familiar", categoria: "marvel-universo-ultimate", editorial: "panini", subtipo: "spider-man", tipo: "Cómic", poster: "https://i1.whakoom.com/large/26/0f/9a99fe495a75444283c6622f6301b519.jpg" },
     { titulo: "Ultimate Black Panther (2024) #1: Paz y guerra", categoria: "marvel-universo-ultimate", editorial: "panini", tipo: "Cómic", poster: "https://i1.whakoom.com/large/07/29/a9aa1956e93040ecaccb55f9ce2fff15.jpg" },
     { titulo: "Ultimate Black Panther (2024) #2: Dioses y reyes", categoria: "marvel-universo-ultimate", editorial: "panini", tipo: "Cómic", poster: "https://i1.whakoom.com/large/2a/3e/63151e311cb44d0fb5b14c9fcaeef5f7.jpg" },
     { titulo: "Ultimate X-Men (2024) #1: Miedos y odio", categoria: "marvel-universo-ultimate", editorial: "panini", subtipo: "x-men", tipo: "Cómic", poster: "https://i1.whakoom.com/large/38/3e/cb755b5ce0ff44adb9bb6705d260a22c.jpg" },
@@ -7614,7 +7617,8 @@ const COLECCIONES_LISTA_FIJA = [
         "The Amazing Spider-Man (2022) #27: Gang War [2 de 3]",
         "The Amazing Spider-Man (2022) #28: Gang War [3 de 3]",
         "The Amazing Spider-Man (2022) #29: Respiro",
-        "The Amazing Spider-Man (2022) #30: Volviéndose verde [1 de 3]"
+        "The Amazing Spider-Man (2022) #30: Volviéndose verde [1 de 3]",
+        "The Amazing Spider-Man (2022) #31: Volviéndose verde [2 de 3]"
     ] },
     { id: "panini-amazing-spider-man-2018", titulos: [
         "The Amazing Spider-Man (2018) #0: De vuelta a las bases",
@@ -7707,6 +7711,35 @@ const COLECCIONES_LISTA_FIJA = [
         "Avengers Salvajes (2019) #5: La profanación de todas las cosas",
         "Avengers Salvajes (2019) #6: El tiempo es el borde más filoso",
         "Avengers Salvajes (2019) #7: Escape de Nueva York"
+    ] },
+    { id: "panini-capitan-america-2018", titulos: [
+        "Capitán América (2018) #1: Invierno en Estados Unidos",
+        "Capitán América (2018) #2: Capitán de la nada",
+        "Capitán América (2018) #3: La leyenda de Steve",
+        "Capitán América (2018) #4: Todos mueren jóvenes: 1ra. parte",
+        "Capitán América (2018) #5: Todos mueren jovenes: 2da. Parte"
+    ] },
+    { id: "panini-capitan-america-2022", titulos: [
+        "Capitán América (2022) #1: Revolución",
+        "Capitán América (2022) #2: Patria",
+        "Capitán América (2022) #3: El invasor",
+        "Capitán América (2022) #4: Pax Mohannda",
+        "Capitán América (2022) #5: Guerra Fría",
+        "Capitán América (2022) #6: Secuelas de la guerra Fría"
+    ] },
+    { id: "panini-valkyria-jane-foster", titulos: [
+        "Valkyria: Jane Foster #1: Lo Sagrado y lo Profano",
+        "Valkyria: Jane Foster #2: Al Final de todas las Cosas",
+        "Valkyria: Jane Foster #3: Las Poderosas Valkyrias",
+        "Valkyria: Jane Foster #4: El Rey de Negro",
+        "Valkyria: Jane Foster #5: Jane Foster y el Poderoso Thor"
+    ] },
+    { id: "panini-moon-knight-2021", titulos: [
+        "Moon Knight (2021) #1: La congregación de la medianoche",
+        "Moon Knight (2021) #2: Demasiado rudo para morir",
+        "Moon Knight (2021) #3: A medio camino de la cordura",
+        "Moon Knight (2021) #4: Camino a la ruina",
+        "Moon Knight (2021) #5: Los últimos días de Moon Knight"
     ] }
 ];
 function titulosFijosDe(colId) {
@@ -11175,6 +11208,46 @@ const colecciones = [
         peliculas: []
     },
     {
+        id: "panini-capitan-america-2018",
+        etiqueta: "Colección",
+        titulo: "Capitán América (2018) (Panini)",
+        categoria: "colecciones-hub",
+        poster: "https://i1.whakoom.com/large/37/10/9a30143c953345f880b83d3d72bfed17.jpg",
+        esContenedor: true,
+        categoriaEditorial: "marvel",
+        peliculas: []
+    },
+    {
+        id: "panini-capitan-america-2022",
+        etiqueta: "Colección",
+        titulo: "Capitán América (2022) (Panini)",
+        categoria: "colecciones-hub",
+        poster: "https://i1.whakoom.com/large/38/03/224023cad1ce46d8913133a3e179bb09.jpg",
+        esContenedor: true,
+        categoriaEditorial: "marvel",
+        peliculas: []
+    },
+    {
+        id: "panini-valkyria-jane-foster",
+        etiqueta: "Colección",
+        titulo: "Valkyria: Jane Foster (Panini)",
+        categoria: "colecciones-hub",
+        poster: "https://i1.whakoom.com/large/0b/33/d0de502246b4417b933081239ae7b9d8.jpg",
+        esContenedor: true,
+        categoriaEditorial: "marvel",
+        peliculas: []
+    },
+    {
+        id: "panini-moon-knight-2021",
+        etiqueta: "Colección",
+        titulo: "Moon Knight (2021) (Panini)",
+        categoria: "colecciones-hub",
+        poster: "https://i1.whakoom.com/large/32/36/2ae96ac2a0ed4d8aa953b4e091bbcb16.jpg",
+        esContenedor: true,
+        categoriaEditorial: "marvel",
+        peliculas: []
+    },
+    {
         id: "dc-camino-heroe",
         titulo: "El Camino del Héroe",
         categoria: "dc-comics-hub",
@@ -12880,6 +12953,10 @@ function renderizarColecciones() {
         "panini-daredevil-2019": "seccion-panini-daredevil-2019",
         "panini-wolverine-2022": "seccion-panini-wolverine-2022",
         "panini-avengers-salvajes-2019": "seccion-panini-avengers-salvajes-2019",
+        "panini-capitan-america-2018": "seccion-panini-capitan-america-2018",
+        "panini-capitan-america-2022": "seccion-panini-capitan-america-2022",
+        "panini-valkyria-jane-foster": "seccion-panini-valkyria-jane-foster",
+        "panini-moon-knight-2021": "seccion-panini-moon-knight-2021",
         "dc-comics-hub": "seccion-dc-comics-hub",
         "dc-camino-heroe": "seccion-dc-camino-heroe",
         "dc-orden-lectura": "seccion-dc-orden-lectura",
@@ -67211,6 +67288,7 @@ const RECOPILA_MARVEL = {
     "The Amazing Spider-Man (2022) #28: Gang War [3 de 3]": "Amazing Spider-Man Vol. 2023 #43-44, Jackpot 2024 #1 (2023)",
     "The Amazing Spider-Man (2022) #29: Respiro": "Amazing Spider-Man Vol. 2023 #45-48, Web of Spider-Man #1 (2023)",
     "The Amazing Spider-Man (2022) #30: Volviéndose verde [1 de 3]": "Amazing Spider-Man Vol. 2023 #50, Web of Spider-Man #1 (2023)",
+    "The Amazing Spider-Man (2022) #31: Volviéndose verde [2 de 3]": "Amazing Spider-Man Vol. 2022 #51-52, The Spectacular Spider-Men #1 (2024)",
     "Moon Knight (2021) #1: La congregación de la medianoche": "Moon Knight Vol. 9 #1-6 (2021-22)",
     "Moon Knight (2021) #2: Demasiado rudo para morir": "Moon Knight Vol. 9 #7-12, Devil´s Reign: Moon Knight (2022)",
     "Moon Knight (2021) #3: A medio camino de la cordura": "Moon Knight Vol. 9 #13-18, Moon Knight Vol. 9 Annual #1 (2022-23)",
@@ -67269,6 +67347,7 @@ const RECOPILA_MARVEL = {
     "Marvel Omnibus: Wolverine de Mark Millar": "Wolverine Vol. 2003 #20-32, #66-72, Wolverine: Old Man Logan Giant-Size #1 (2003-09)",
     "Ultimate Spider-Man (2024) #1: Casado con hijos": "Ultimate Spider-Man #1-6 (2024)",
     "Ultimate Spider-Man (2024) #2: The Paper": "Ultimate Spider-Man #7-12 (2024)",
+    "Ultimate Spider-Man (2024) #3: Negocio familiar": "Ultimate Spider-Man #13-18 (2024)",
     "Ultimate Black Panther (2024) #1: Paz y guerra": "Ultimate Black Panther #1-6 (2024)",
     "Ultimate Black Panther (2024) #2: Dioses y reyes": "Ultimate Black Panther #7-12 (2024-25)",
     "Ultimate X-Men (2024) #1: Miedos y odio": "Ultimate X-Men #1-6 (2024)",
@@ -67325,6 +67404,7 @@ const RECOPILA_MARVEL = {
     "X-Men (2024) #1: Especies bautizadas con fuego": "X-Men Vol. 2024 #1-2, Uncanny X-Men Vol. 2024 #1, material del Free Comic Book Day 2024: Blood Hunt/X-Men #1 (2024)",
     "X-Men (2024) #2: Scott Summers vs. los Estados Unidos de América": "Exceptional X-Men #1, X-Men Vol. 2024 #3, Uncanny X-Men Vol. 2024 #2, Phoenix #1 (2024)",
     "X-Men (2024) #3: Upstarts": "Uncanny X-Men Vol. 2024 #3, X-Men Vol. 2024 #4-5, Exceptional X-Men #2, Storm #1 (2024)",
+    "X-Men (2024) #4: Ladrido": "X-Men Vol. 2024 #6, Uncanny X-Men Vol. 2024 #4, Phoenix #2, Storm #2, Exceptional X-Men #3 (2024)",
     "Ultimate Wolverine (2025)": "Ultimate Wolverine #1-6, Ultimate Universe: One Year In #1 (2024-25)",
     "La Muerte de Spider-Man #1": "Ultimate Spider-Man Vol. 1 #155-157 (2011)",
     "La Muerte de Spider-Man #2": "Ultimate Spider-Man Vol. 1 #158-160 (2011)",
