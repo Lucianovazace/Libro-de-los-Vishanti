@@ -3,64 +3,65 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Línea de Tiempo · Tomos de OVNI Press</title>
+<title>Catálogo de tomos · OVNI Press</title>
 <style>
-:root { --bg:#12141a; --card:#1b1f29; --borde:#2a2e38; --texto:#e8eaf0; --suave:#9aa1b2; --acento:#ff6b35; --ok:#3ecf8e; --marvel:#e23636; --dc:#2f7de1; }
-body.claro { --bg:#f6f7fa; --card:#fff; --borde:#d9dce4; --texto:#1c2030; --suave:#5d6577; }
+:root { --bg-color:#0f1115; --card:#1e2129; --btn:#444; --btn2:#2a2d35; --accent-color:#e50914; --text-color:#f1f1f1; --suave:#aaa; --success-color:#28a745; --borde:#333; }
+body.claro { --bg-color:#f4f5f8; --card:#fff; --btn:#d5d8e0; --btn2:#e4e6ec; --text-color:#1c2030; --suave:#5d6577; --borde:#d5d8e0; }
 * { box-sizing:border-box; }
-html, body { margin:0; background:var(--bg); color:var(--texto); font:15px/1.4 system-ui, -apple-system, Segoe UI, Roboto, sans-serif; }
-.wrap { max-width:900px; margin:0 auto; padding:14px; }
-h1 { font-size:20px; margin:0 0 4px; }
-.sub { color:var(--suave); font-size:13px; margin:0 0 12px; }
-.barra { display:flex; flex-wrap:wrap; gap:8px; margin-bottom:12px; align-items:center; }
-.barra button, .barra input { background:var(--card); color:var(--texto); border:1px solid var(--borde); border-radius:999px; padding:7px 13px; font:inherit; font-size:13px; cursor:pointer; }
-.barra input { cursor:text; flex:1; min-width:140px; border-radius:10px; }
-.barra button.activo { background:var(--acento); border-color:var(--acento); color:#fff; }
-.resumen { display:flex; flex-wrap:wrap; gap:8px; margin-bottom:14px; }
-.res { flex:1; min-width:200px; background:var(--card); border:1px solid var(--borde); border-left:4px solid var(--acento); border-radius:10px; padding:10px 12px; font-size:13px; }
-.res.marvel { border-left-color:var(--marvel); } .res.dc { border-left-color:var(--dc); }
-.res em { font-style:normal; font-weight:600; }
-h2.uni { font-size:17px; margin:20px 0 6px; padding-bottom:4px; border-bottom:2px solid var(--borde); }
-h2.uni.marvel { border-color:var(--marvel); } h2.uni.dc { border-color:var(--dc); }
-h3.era { font-size:14px; margin:14px 0 6px; color:var(--suave); text-transform:uppercase; letter-spacing:.04em; }
-ol { list-style:none; margin:0; padding:0; display:grid; gap:8px; }
-li { display:flex; gap:10px; background:var(--card); border:1px solid var(--borde); border-radius:10px; padding:8px; position:relative; }
-li.hito { border-color:var(--acento); }
-li.siguiente { outline:2px solid var(--ok); }
-li.leido { opacity:.6; }
-li img { width:58px; height:86px; object-fit:cover; border-radius:6px; background:var(--borde); flex:none; }
-.txt { min-width:0; flex:1; }
-.tit { font-weight:600; font-size:14px; display:block; }
-.badge { display:inline-block; font-size:11px; color:var(--acento); margin-bottom:2px; }
-.sig { font-size:12px; color:var(--ok); font-weight:600; }
-details { font-size:12px; color:var(--suave); margin-top:3px; }
-summary { cursor:pointer; }
-.acc { display:flex; gap:6px; margin-top:6px; flex-wrap:wrap; }
-.acc button { background:transparent; color:var(--texto); border:1px solid var(--borde); border-radius:8px; padding:4px 9px; font:inherit; font-size:12px; cursor:pointer; }
-.acc button.on { background:var(--ok); border-color:var(--ok); color:#06210f; }
-.vacio { color:var(--suave); padding:24px 0; text-align:center; }
+html, body { margin:0; background:var(--bg-color); color:var(--text-color); font-family:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif; }
+.wrap { max-width:1100px; margin:0 auto; padding:16px; }
+h1 { font-size:22px; margin:0 0 4px; }
+.sub { color:var(--suave); font-size:13px; margin:0 0 14px; }
+.barra { display:flex; flex-wrap:wrap; gap:8px; margin-bottom:16px; align-items:center; }
+.barra button { background:var(--btn2); color:var(--text-color); border:none; border-radius:5px; padding:8px 16px; font-weight:bold; cursor:pointer; }
+.barra button.activo { background:var(--accent-color); color:#fff; }
+.barra input { flex:1; min-width:150px; background:var(--card); color:var(--text-color); border:1px solid var(--borde); border-radius:8px; padding:8px 12px; font:inherit; }
+.grilla { display:grid; grid-template-columns:repeat(auto-fill,minmax(180px,1fr)); gap:20px; }
+.tarjeta { background:var(--card); border-radius:10px; overflow:hidden; text-align:center; padding-bottom:15px; box-shadow:0 4px 6px rgba(0,0,0,.3); display:flex; flex-direction:column; justify-content:space-between; transition:transform .3s ease; }
+.tarjeta:hover { transform:translateY(-5px); }
+.tarjeta img { width:100%; aspect-ratio:2/3; object-fit:cover; display:block; border-bottom:3px solid transparent; background:var(--borde); }
+.tarjeta.tengo img { border-bottom-color:var(--success-color); }
+.tarjeta h3 { font-size:15px; margin:10px; }
+.tarjeta p { font-size:12px; color:var(--suave); margin:0 10px 10px; }
+.tarjeta.era { border:2px solid var(--accent-color); }
+.tarjeta.era.dc { border-color:#2f7de1; } .tarjeta.era.marvel { border-color:#e23636; }
+.pb { background:var(--borde); border-radius:10px; height:8px; margin:0 15px 4px; overflow:hidden; }
+.pb i { display:block; height:100%; background:var(--success-color); width:0; }
+.pbt { font-size:11px; color:var(--suave); margin-bottom:10px; }
+.btn { background:var(--btn); color:#fff; border:none; padding:6px 12px; border-radius:20px; cursor:pointer; font-weight:bold; margin:2px 4px; }
+.btn.abrir { background:var(--accent-color); }
+.btn.on { background:var(--success-color); }
+.btn.info { background:var(--btn2); color:var(--text-color); }
+.volver { background:var(--btn2); color:var(--text-color); border:none; padding:8px 16px; border-radius:5px; cursor:pointer; font-weight:bold; margin-bottom:12px; }
+h2 { margin:0 0 6px; font-size:19px; } h2.u { margin-top:20px; }
+.vacio { color:var(--suave); padding:30px 0; text-align:center; }
 .pie { color:var(--suave); font-size:11px; margin:24px 0 8px; text-align:center; }
-.compacto li img { display:none; }
-body.sintracking .acc,body.sintracking [data-vista="mia"],body.sintracking #btn-leidos{display:none!important}
+.modal { position:fixed; inset:0; background:rgba(0,0,0,.7); display:flex; align-items:center; justify-content:center; padding:16px; z-index:9; }
+.modal[hidden] { display:none; }
+.caja { background:var(--card); border-radius:12px; max-width:520px; width:100%; max-height:90vh; overflow:auto; display:flex; gap:14px; padding:16px; position:relative; }
+.caja img { width:130px; aspect-ratio:2/3; object-fit:cover; border-radius:8px; flex:none; background:var(--borde); }
+.caja h3 { margin:0 0 6px; font-size:17px; } .caja .k { font-size:12px; color:var(--suave); margin:8px 0 2px; text-transform:uppercase; letter-spacing:.04em; }
+.caja .x { position:absolute; top:6px; right:10px; background:none; border:none; color:var(--text-color); font-size:22px; cursor:pointer; }
+.desc-vacia { color:var(--suave); font-style:italic; font-size:13px; }
+body.sintracking .tr { display:none!important; }
+@media (max-width:520px){ .caja{flex-direction:column;} .caja img{width:120px;} }
 </style>
 </head>
 <body>
 <div class="wrap" id="app">
-  <h1>Línea de Tiempo · Tomos de OVNI Press</h1>
+  <h1>Catálogo de tomos · OVNI Press</h1>
   <p class="sub" id="sub"></p>
   <div class="barra">
-    <button data-vista="catalogo" class="activo">Todo el catálogo</button>
-    <button data-vista="mia">Mi línea (los que tengo)</button>
     <button data-uni="todo" class="activo">Marvel + DC</button>
     <button data-uni="Marvel">Marvel</button>
     <button data-uni="DC">DC</button>
-    <button id="btn-leidos">Ocultar leídos</button>
+    <button data-solo="tengo" class="tr" id="btn-tengo">Solo los que tengo</button>
     <input id="buscar" type="search" placeholder="Buscar un tomo…">
   </div>
-  <div class="resumen" id="resumen"></div>
   <div id="contenido"></div>
-  <p class="pie">Orden de lectura cronológico dentro de cada universo. Tus marcas («Lo tengo» y «Leído») se guardan solo en este navegador.</p>
+  <p class="pie">Los tomos están ordenados para leerse en secuencia dentro de cada universo. Tus marcas («Lo tengo») se guardan solo en este navegador.</p>
 </div>
+<div class="modal" id="modal" hidden><div class="caja" id="caja"></div></div>
 <script src="ovni-data.js"></script>
 <script src="ovni.js"></script>
 </body>

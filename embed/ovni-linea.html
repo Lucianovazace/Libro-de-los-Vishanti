@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Línea de Tiempo · Tomos de OVNI Press</title>
+<style>
+:root { --bg:#12141a; --card:#1b1f29; --borde:#2a2e38; --texto:#e8eaf0; --suave:#9aa1b2; --acento:#ff6b35; --ok:#3ecf8e; --marvel:#e23636; --dc:#2f7de1; }
+body.claro { --bg:#f6f7fa; --card:#fff; --borde:#d9dce4; --texto:#1c2030; --suave:#5d6577; }
+* { box-sizing:border-box; }
+html, body { margin:0; background:var(--bg); color:var(--texto); font:15px/1.4 system-ui, -apple-system, Segoe UI, Roboto, sans-serif; }
+.wrap { max-width:900px; margin:0 auto; padding:14px; }
+h1 { font-size:20px; margin:0 0 4px; }
+.sub { color:var(--suave); font-size:13px; margin:0 0 12px; }
+.barra { display:flex; flex-wrap:wrap; gap:8px; margin-bottom:12px; align-items:center; }
+.barra button, .barra input { background:var(--card); color:var(--texto); border:1px solid var(--borde); border-radius:999px; padding:7px 13px; font:inherit; font-size:13px; cursor:pointer; }
+.barra input { cursor:text; flex:1; min-width:140px; border-radius:10px; }
+.barra button.activo { background:var(--acento); border-color:var(--acento); color:#fff; }
+.resumen { display:flex; flex-wrap:wrap; gap:8px; margin-bottom:14px; }
+.res { flex:1; min-width:200px; background:var(--card); border:1px solid var(--borde); border-left:4px solid var(--acento); border-radius:10px; padding:10px 12px; font-size:13px; }
+.res.marvel { border-left-color:var(--marvel); } .res.dc { border-left-color:var(--dc); }
+.res em { font-style:normal; font-weight:600; }
+h2.uni { font-size:17px; margin:20px 0 6px; padding-bottom:4px; border-bottom:2px solid var(--borde); }
+h2.uni.marvel { border-color:var(--marvel); } h2.uni.dc { border-color:var(--dc); }
+h3.era { font-size:14px; margin:14px 0 6px; color:var(--suave); text-transform:uppercase; letter-spacing:.04em; }
+ol { list-style:none; margin:0; padding:0; display:grid; gap:8px; }
+li { display:flex; gap:10px; background:var(--card); border:1px solid var(--borde); border-radius:10px; padding:8px; position:relative; }
+li.hito { border-color:var(--acento); }
+li.siguiente { outline:2px solid var(--ok); }
+li.leido { opacity:.6; }
+li img { width:58px; height:86px; object-fit:cover; border-radius:6px; background:var(--borde); flex:none; }
+.txt { min-width:0; flex:1; }
+.tit { font-weight:600; font-size:14px; display:block; }
+.badge { display:inline-block; font-size:11px; color:var(--acento); margin-bottom:2px; }
+.sig { font-size:12px; color:var(--ok); font-weight:600; }
+details { font-size:12px; color:var(--suave); margin-top:3px; }
+summary { cursor:pointer; }
+.acc { display:flex; gap:6px; margin-top:6px; flex-wrap:wrap; }
+.acc button { background:transparent; color:var(--texto); border:1px solid var(--borde); border-radius:8px; padding:4px 9px; font:inherit; font-size:12px; cursor:pointer; }
+.acc button.on { background:var(--ok); border-color:var(--ok); color:#06210f; }
+.vacio { color:var(--suave); padding:24px 0; text-align:center; }
+.pie { color:var(--suave); font-size:11px; margin:24px 0 8px; text-align:center; }
+.compacto li img { display:none; }
+body.sintracking .acc,body.sintracking [data-vista="mia"],body.sintracking #btn-leidos{display:none!important}
+</style>
+</head>
+<body>
+<div class="wrap" id="app">
+  <h1>Línea de Tiempo · Tomos de OVNI Press</h1>
+  <p class="sub" id="sub"></p>
+  <div class="barra">
+    <button data-vista="catalogo" class="activo">Todo el catálogo</button>
+    <button data-vista="mia">Mi línea (los que tengo)</button>
+    <button data-uni="todo" class="activo">Marvel + DC</button>
+    <button data-uni="Marvel">Marvel</button>
+    <button data-uni="DC">DC</button>
+    <button id="btn-leidos">Ocultar leídos</button>
+    <input id="buscar" type="search" placeholder="Buscar un tomo…">
+  </div>
+  <div class="resumen" id="resumen"></div>
+  <div id="contenido"></div>
+  <p class="pie">Orden de lectura cronológico dentro de cada universo. Tus marcas («Lo tengo» y «Leído») se guardan solo en este navegador.</p>
+</div>
+<script src="ovni-data.js"></script>
+<script src="ovni-linea.js"></script>
+</body>
+</html>
