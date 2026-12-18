@@ -161,6 +161,10 @@ Object.entries({
     "jl-dark-tomorrow": {"#1":"https://comicvine.gamespot.com/a/uploads/scale_large/11/110017/9806662-wwww.jpg"},
     "jl-omega-act": {"#1":"https://comicvine.gamespot.com/a/uploads/scale_large/11161/111615891/9881647-cover.jpg"}
 }).forEach(([v, m]) => { JUSTICE_LEAGUE_PORTADAS[v] = Object.assign(JUSTICE_LEAGUE_PORTADAS[v] || {}, m); });
+// Portadas Whakoom (DC, 18/12): solo claves que faltaban.
+Object.entries({
+    "jl-aquaman-drowned-earth": {"#1":"0c/3c/20223b0fe5e8443cb6867d686b409d06"}
+}).forEach(([v, m]) => { const t = (JUSTICE_LEAGUE_PORTADAS[v] = JUSTICE_LEAGUE_PORTADAS[v] || {}); Object.keys(m).forEach(k => { if (!(k in t)) t[k] = m[k]; }); });
 JUSTICE_LEAGUE_SERIES.forEach(s => { s.portadas = JUSTICE_LEAGUE_PORTADAS[s.vol]; });
 const JUSTICE_LEAGUE_ENTRADAS = construirEntradasRun(JUSTICE_LEAGUE_SERIES, "justice-league-run-usa");
 poblarBotonesVolumenRun("justice-league-run-usa", JUSTICE_LEAGUE_SERIES);

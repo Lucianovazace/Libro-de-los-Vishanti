@@ -89,6 +89,11 @@ Object.assign(FLASH_PORTADAS, {
 Object.entries({
     "flash-especiales": {"TV Special #1":"https://comicvine.gamespot.com/a/uploads/scale_large/5/50638/1104387-cover.jpg","Time Flies":"https://comicvine.gamespot.com/a/uploads/scale_large/5/50638/1104337-cover.jpg"}
 }).forEach(([v, m]) => { FLASH_PORTADAS[v] = Object.assign(FLASH_PORTADAS[v] || {}, m); });
+// Portadas Whakoom (DC, 18/12): solo claves que faltaban.
+Object.entries({
+    "flash-brave-bold": {"#1":"39/06/d447e857499e4165a56be96df0d3c158","#2":"21/14/b3e5330edae24e57ab16cc9ba5c4a02d","#3":"2f/02/4930521c5b0d496d9ddcef14fdc345f7","#4":"24/06/22c9e33704034d61aca2e041e556ca45","#5":"01/0b/9b0688e6555f48db967ca5687d9921ef","#6":"28/38/5c5316f489d44d98a51cdf70af64accd"},
+    "flash-especiales": {"Plus #1":"27/04/494c5075de9a4f57ba7b752f0dd99755","Our Worlds at War #1":"15/2f/4ef6e37439e2483e9217538b77adbc11"}
+}).forEach(([v, m]) => { const t = (FLASH_PORTADAS[v] = FLASH_PORTADAS[v] || {}); Object.keys(m).forEach(k => { if (!(k in t)) t[k] = m[k]; }); });
 FLASH_SERIES.forEach(s => { s.portadas = FLASH_PORTADAS[s.vol]; });
 const FLASH_ENTRADAS = construirEntradasRun(FLASH_SERIES, "flash-run-usa");
 

@@ -50,6 +50,11 @@ Object.assign(SUPERGIRL_PORTADAS, {
     "sg-team-luthor": {"#1":"0f/36/ba91afa3e7a64d79acfe47a114ea8313"},
     "sg-future-state": {"#1":"03/3c/11dc21ef78f94e4d83b42a2d67a00e64","#2":"0d/0a/30faf7c082af4ede837fc781f2838c43"}
 });
+// Portadas Whakoom (DC, 18/12): solo claves que faltaban.
+Object.entries({
+    "sg-v4": {"Annual #1":"07/3e/eab3066617654ac89a772b8dd0107ee2","Annual #2":"17/1c/4a603254457e4c75b8f9e058b23b6254"},
+    "sg-v7": {"Annual #1":"19/26/9cc6af78c38b4e9bb7db0ce7a0ff4f5e"}
+}).forEach(([v, m]) => { const t = (SUPERGIRL_PORTADAS[v] = SUPERGIRL_PORTADAS[v] || {}); Object.keys(m).forEach(k => { if (!(k in t)) t[k] = m[k]; }); });
 SUPERGIRL_SERIES.forEach(s => { s.portadas = SUPERGIRL_PORTADAS[s.vol]; });
 const SUPERGIRL_ENTRADAS = construirEntradasRun(SUPERGIRL_SERIES, "supergirl-run-usa");
 poblarBotonesVolumenRun("supergirl-run-usa", SUPERGIRL_SERIES);

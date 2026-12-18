@@ -40,6 +40,11 @@ Object.entries({
     "jk-devils-advocate": {"#1":"https://comicvine.gamespot.com/a/uploads/scale_large/8/84205/2888441-joker___devil_s_advocate_vol_1_1.jpg"},
     "jk-last-laugh-sf": {"#1":"https://comicvine.gamespot.com/a/uploads/scale_large/5/50638/1331877-39930_20060909225609_large.jpg"}
 }).forEach(([v, m]) => { JOKER_PORTADAS[v] = Object.assign(JOKER_PORTADAS[v] || {}, m); });
+// Portadas Whakoom (DC, 18/12): solo claves que faltaban.
+Object.entries({
+    "jk-yotv": {"#1":"17/38/9a9e8d92ef434e418dd2f28263fd3c66"},
+    "jk-asylum": {"#1":"28/19/5ebf805687c640b48014cfdd4f54651a"}
+}).forEach(([v, m]) => { const t = (JOKER_PORTADAS[v] = JOKER_PORTADAS[v] || {}); Object.keys(m).forEach(k => { if (!(k in t)) t[k] = m[k]; }); });
 JOKER_SERIES.forEach(s => { s.portadas = JOKER_PORTADAS[s.vol]; });
 const JOKER_ENTRADAS = construirEntradasRun(JOKER_SERIES, "joker-run-usa");
 poblarBotonesVolumenRun("joker-run-usa", JOKER_SERIES);

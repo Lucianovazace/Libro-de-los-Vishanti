@@ -43,6 +43,14 @@ const DOOM_PATROL_SERIES = [
     // false: serie en curso (sep. 2026, Van Poelgeest/Henrichon), número actual sin confirmar; sin portadas. Cargado #1-3 (a confirmar contra Whakoom/DC.com).
     { vol: "dpt-2026", nombre: "The Doom Patrol (2026)", anios: "2026", era: "dawn-of-dc", rangos: [[1, 3]], alias: ["The Doom Patrol"], verificado: false },
 ];
+// Portadas Whakoom (DC, 18/12): solo claves que faltaban.
+Object.entries({
+    "dpt-mga": {"#80":"16/19/d059eb1acc9d48d484dbfbff2506a58d","#81":"0c/03/1e94809fa30b4a6fa63239ac49cf2039","#82":"24/28/5be93d83274f48f2b7f23f00745de364","#83":"23/01/f6d51148c2664ba4a9da2c07af24cc25","#84":"3d/3b/5f7f6f6a29554defa35adbda943cc943","#85":"0c/14/9847f4d15c864dfb941e4d84912c3ea6"},
+    "dpt-v2": {"Annual #1":"2c/34/2e62617c3e6e4591b666a4a20d3f5ede","Annual #2":"1f/11/f91176ed497f41658ae02a7cbc7476ce"},
+    "dpt-especiales": {"Doom Patrol and Suicide Squad Special #1":"08/13/076cf1ae168a4d4ea374040c0e25f066"},
+    "dpt-milk-wars-2": {"#1":"0d/0b/a0cef50e70cf4fb49234227dd86b6438"},
+    "dpt-2026": {"#1":"05/03/907f8721ef564bab9e2f2c5adf6cdd3b","#2":"31/0d/9364f6e174dc4cfabef8852456e6a962","#3":"0f/0f/943ae61e814d4ad1a555fea2c15f143b"}
+}).forEach(([v, m]) => { const t = (DOOM_PATROL_PORTADAS[v] = DOOM_PATROL_PORTADAS[v] || {}); Object.keys(m).forEach(k => { if (!(k in t)) t[k] = m[k]; }); });
 DOOM_PATROL_SERIES.forEach(s => { s.portadas = DOOM_PATROL_PORTADAS[s.vol]; });
 const DOOM_PATROL_ENTRADAS = construirEntradasRun(DOOM_PATROL_SERIES, "doom-patrol-run-usa");
 poblarBotonesVolumenRun("doom-patrol-run-usa", DOOM_PATROL_SERIES);

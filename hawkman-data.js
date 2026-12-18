@@ -48,6 +48,11 @@ const HAWKMAN_SERIES = [
 Object.entries({
     "hk-legend": {"#1":"https://comicvine.gamespot.com/a/uploads/scale_large/0/4/44355-7225-51461-1-legend-of-the-hawkma.jpg","#2":"https://comicvine.gamespot.com/a/uploads/scale_large/0/4/44357-7225-51462-1-legend-of-the-hawkma.jpg","#3":"https://comicvine.gamespot.com/a/uploads/scale_large/0/4/44359-7225-51463-1-legend-of-the-hawkma.jpg"}
 }).forEach(([v, m]) => { HAWKMAN_PORTADAS[v] = Object.assign(HAWKMAN_PORTADAS[v] || {}, m); });
+// Portadas Whakoom (DC, 18/12): solo claves que faltaban.
+Object.entries({
+    "hk-hawkworld-v2": {"Annual #1":"22/08/27b1ec04bdab4ddb8cff4ddfd2a27258","Annual #2":"34/0f/725bee9ec3a24f3aa6b9950c1dc2306b","Annual #3":"3d/35/dc67c5bd9c474d49aa2ffaa689d0d030"},
+    "hk-found": {"#1":"16/30/f6d207fc490f4c3db2bba1f78226dbd1"}
+}).forEach(([v, m]) => { const t = (HAWKMAN_PORTADAS[v] = HAWKMAN_PORTADAS[v] || {}); Object.keys(m).forEach(k => { if (!(k in t)) t[k] = m[k]; }); });
 HAWKMAN_SERIES.forEach(s => { s.portadas = HAWKMAN_PORTADAS[s.vol]; });
 const HAWKMAN_ENTRADAS = construirEntradasRun(HAWKMAN_SERIES, "hawkman-run-usa");
 poblarBotonesVolumenRun("hawkman-run-usa", HAWKMAN_SERIES);
