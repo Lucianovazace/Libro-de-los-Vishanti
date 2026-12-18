@@ -43,6 +43,13 @@ const SUICIDE_SQUAD_SERIES = [
     { vol: "ss-kill-arkham", nombre: "Suicide Squad: Kill Arkham Asylum", anios: "2024-2025", era: "dawn-of-dc", rangos: [[1, 5]], verificado: false },
     { vol: "ss-dream-team", nombre: "Suicide Squad: Dream Team", anios: "2024-2025", era: "dawn-of-dc", rangos: [[1, 4]], verificado: false },
 ];
+// Portadas Whakoom (DC, 18/12): solo claves que faltaban.
+Object.entries({
+    "ss-v1": {"Annual #1":"2f/01/8d35aec77c6d4c09845a8221c59856e5"},
+    "ss-new": {"Annual #1":"1f/1f/3a5146acb34c433bb1cc3c7c7b23400f"},
+    "ss-v5": {"Rebirth #1":"25/00/f4b70fa355ef4a698a2baa0b706948b5","War Crimes Special #1":"3e/1c/945315ddcc5d41da8742c10be21fc874"},
+    "ss-v7": {"Annual #1":"21/0f/4a5761a2c8b94e20bd08f466642e4796"}
+}).forEach(([v, m]) => { const t = (SUICIDE_SQUAD_PORTADAS[v] = SUICIDE_SQUAD_PORTADAS[v] || {}); Object.keys(m).forEach(k => { if (!(k in t)) t[k] = m[k]; }); });
 SUICIDE_SQUAD_SERIES.forEach(s => { s.portadas = SUICIDE_SQUAD_PORTADAS[s.vol]; });
 const SUICIDE_SQUAD_ENTRADAS = construirEntradasRun(SUICIDE_SQUAD_SERIES, "suicide-squad-run-usa");
 poblarBotonesVolumenRun("suicide-squad-run-usa", SUICIDE_SQUAD_SERIES);

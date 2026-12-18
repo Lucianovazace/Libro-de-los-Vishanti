@@ -835,6 +835,10 @@ const EVENTOS_DC_SERIES = [
     { vol: "edc-sm-spider", nombre: "DC/Marvel: Superman/Spider-Man", anios: "2026", era: "dawn-of-dc", rangos: [[1, 1]], verificado: false },
     { vol: "edc-world-sg", nombre: "Supergirl: The World", anios: "2026", era: "dawn-of-dc", rangos: [[1, 1]], unico: true, verificado: false },
 ];
+// Portadas Whakoom (DC, 18/12): solo claves que faltaban.
+Object.entries({
+    "edc-question": {"Annual #1":"02/35/ed8716cca5dc4b39816eed45912165ef","Annual #2":"1f/0c/e0765fade4e54ac5b1895943f4f02e6c"}
+}).forEach(([v, m]) => { const t = (EVENTOS_DC_PORTADAS[v] = EVENTOS_DC_PORTADAS[v] || {}); Object.keys(m).forEach(k => { if (!(k in t)) t[k] = m[k]; }); });
 EVENTOS_DC_SERIES.forEach(s => { s.portadas = EVENTOS_DC_PORTADAS[s.vol]; });
 const EVENTOS_DC_ENTRADAS = construirEntradasRun(EVENTOS_DC_SERIES, "eventos-dc-run-usa");
 poblarBotonesVolumenRun("eventos-dc-run-usa", EVENTOS_DC_SERIES);

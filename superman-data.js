@@ -78,6 +78,12 @@ Object.assign(SUPERMAN_PORTADAS, {
     "sm-superman-special": {"#1":"04/00/9f6b31d766db4374b6f1449563ef83a7"},
     "sm-house-brainiac": {"#1":"12/13/42f0395846cf47d3a96baa088003574f"}
 });
+// Portadas Whakoom (DC, 18/12): solo claves que faltaban.
+Object.entries({
+    "sm-action-v1": {"#1,000,000":"27/19/d37dfede9cdf4e78918965188ff9429c","2021 Annual #1":"1f/05/a1ed19c88d0242659e80c4fe7e937482","2022 Annual #1":"17/31/3973c149534d4edcb9592e662f31ad17"},
+    "sm-superman-v6": {"2023 Annual #1":"34/3e/7eae63661fd44664852df900c23595a9"},
+    "sm-man-of-steel": {"Annual #1":"31/18/5667ef21b9584af2b538830620a2a323","Annual #2":"26/28/94d2049cde1b488c9e52d86a43e9ed95","Annual #3":"06/37/1edf6e5898f54c70bb6fcc9ac1015b49","Annual #4":"2a/0a/02c37e4784984728af825d7b41ac47b7","Annual #5":"29/11/773ee4eb73ce4a909e8a0450d34f29e6","Annual #6":"3d/32/96a1fa4ccce34f97be40c43d252ef91a"}
+}).forEach(([v, m]) => { const t = (SUPERMAN_PORTADAS[v] = SUPERMAN_PORTADAS[v] || {}); Object.keys(m).forEach(k => { if (!(k in t)) t[k] = m[k]; }); });
 SUPERMAN_SERIES.forEach(s => { s.portadas = SUPERMAN_PORTADAS[s.vol]; });
 const SUPERMAN_ENTRADAS = construirEntradasRun(SUPERMAN_SERIES, "superman-run-usa");
 poblarBotonesVolumenRun("superman-run-usa", SUPERMAN_SERIES);
