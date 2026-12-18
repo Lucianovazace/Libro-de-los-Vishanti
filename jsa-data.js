@@ -83,6 +83,10 @@ const JSA_SERIES = [
     { vol: "jsa-v4", nombre: "Justice Society of America Vol. 4", anios: "2022-2024", era: "infinite-frontier", rangos: [[1, 12]], verificado: true },
     { vol: "jsa-2024", nombre: "JSA Vol. 2", anios: "2024-2026", era: "dawn-of-dc", rangos: [[1, 24]], verificado: true },
 ];
+// Portadas Whakoom (DC, 18/12): solo claves que faltaban.
+Object.entries({
+    "jsa-v3": {"Annual #1":"0f/1f/c830896932b04786afa8e68da4aa34ba","Annual #2":"19/29/411e86b95d094e4bb9e1e1492a2c3ffb"}
+}).forEach(([v, m]) => { const t = (JSA_PORTADAS[v] = JSA_PORTADAS[v] || {}); Object.keys(m).forEach(k => { if (!(k in t)) t[k] = m[k]; }); });
 JSA_SERIES.forEach(s => { s.portadas = JSA_PORTADAS[s.vol]; });
 const JSA_ENTRADAS = construirEntradasRun(JSA_SERIES, "jsa-run-usa");
 poblarBotonesVolumenRun("jsa-run-usa", JSA_SERIES);

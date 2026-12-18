@@ -66,6 +66,12 @@ Object.entries({
 Object.entries({
     "ww-legend-1986": {"#1":"3b/11/814e8f1a87c94384a6d92b1aaa94fe94","#2":"25/1b/595306868fcc4d1cbf5d349d530be8c7","#3":"2c/2a/9f76a8f3dbbc46adba9d94cac472910e","#4":"1f/3b/f7ce38b36bbe4fa1a7198dc3164767ad"}
 }).forEach(([v, m]) => { const t = (WONDER_WOMAN_PORTADAS[v] = WONDER_WOMAN_PORTADAS[v] || {}); Object.keys(m).forEach(k => { if (!(k in t)) t[k] = m[k]; }); });
+// Portadas Whakoom (DC, 18/12): solo claves que faltaban.
+Object.entries({
+    "ww-v3": {"Annual #1":"00/19/13be1ca75cac4a26b5ac62436ad18fd0"},
+    "ww-v4": {"Futures End #1":"29/06/53c0925fa4c141338ffce7649c18ca49"},
+    "ww-v5": {"2021 Annual #1":"32/29/6bcb7fdcb25545e782980efb44a7ed1c"}
+}).forEach(([v, m]) => { const t = (WONDER_WOMAN_PORTADAS[v] = WONDER_WOMAN_PORTADAS[v] || {}); Object.keys(m).forEach(k => { if (!(k in t)) t[k] = m[k]; }); });
 WONDER_WOMAN_SERIES.forEach(s => { s.portadas = WONDER_WOMAN_PORTADAS[s.vol]; });
 const WONDER_WOMAN_ENTRADAS = construirEntradasRun(WONDER_WOMAN_SERIES, "wonder-woman-run-usa");
 poblarBotonesVolumenRun("wonder-woman-run-usa", WONDER_WOMAN_SERIES);

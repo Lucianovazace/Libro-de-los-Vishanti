@@ -190,6 +190,11 @@ Object.entries({
 Object.entries({
     "bm-ldk-2021": {"#1":"01/17/c27f313eb3c34b2baa24843494c5b6ef","#2":"07/18/640bbf77f0d945a99f7571aa59e7ff2a","#3":"1d/1d/4041c3c53a78421fb454c39430bcc138","#4":"18/25/62bcf003ca5f4518866e5c11b9442b46","#5":"13/06/27b2b238f73e4421ae0d29e6bdf39581","#6":"13/32/28b5aeac680a4d12a4b95a8633928621","#7":"10/14/18b0a92a401e41d9ae3e277eae63ca75","#8":"00/21/da41c1bf67544843b588aab88b44dfe7"}
 }).forEach(([v, m]) => { const t = (BATMAN_PORTADAS[v] = BATMAN_PORTADAS[v] || {}); Object.keys(m).forEach(k => { if (!(k in t)) t[k] = m[k]; }); });
+// Portadas Whakoom (DC, 18/12): solo claves que faltaban.
+Object.entries({
+    "bm-outsiders": {"Annual #1":"01/3b/819ed18c0f2e42f099ece51939efef2e","Annual #2":"14/12/0df3f845212045a1958a38c4f6e60bb4"},
+    "bm-batman-v1": {"#1,000,000":"27/1c/1e1f0a6dcd1848f3bbd3cebadc0e7225"}
+}).forEach(([v, m]) => { const t = (BATMAN_PORTADAS[v] = BATMAN_PORTADAS[v] || {}); Object.keys(m).forEach(k => { if (!(k in t)) t[k] = m[k]; }); });
 BATMAN_SERIES.forEach(s => { s.portadas = BATMAN_PORTADAS[s.vol]; });
 const BATMAN_ENTRADAS = construirEntradasRun(BATMAN_SERIES, "batman-run-usa");
 poblarBotonesVolumenRun("batman-run-usa", BATMAN_SERIES);

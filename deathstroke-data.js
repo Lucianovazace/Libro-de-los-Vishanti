@@ -34,6 +34,10 @@ const DEATHSTROKE_SERIES = [
 Object.entries({
     "ds-v4": {"Rebirth #1":"06/30/c0880b0d2e7a4d2faa1c11cbb63526f2"}
 }).forEach(([v, m]) => { const t = (DEATHSTROKE_PORTADAS[v] = DEATHSTROKE_PORTADAS[v] || {}); Object.keys(m).forEach(k => { if (!(k in t)) t[k] = m[k]; }); });
+// Portadas Whakoom (DC, 18/12): solo claves que faltaban.
+Object.entries({
+    "ds-v4": {"Annual #1":"2a/23/ed39b158222c4090aa5f2bf7945cf572"}
+}).forEach(([v, m]) => { const t = (DEATHSTROKE_PORTADAS[v] = DEATHSTROKE_PORTADAS[v] || {}); Object.keys(m).forEach(k => { if (!(k in t)) t[k] = m[k]; }); });
 DEATHSTROKE_SERIES.forEach(s => { s.portadas = DEATHSTROKE_PORTADAS[s.vol]; });
 const DEATHSTROKE_ENTRADAS = construirEntradasRun(DEATHSTROKE_SERIES, "deathstroke-run-usa");
 poblarBotonesVolumenRun("deathstroke-run-usa", DEATHSTROKE_SERIES);
