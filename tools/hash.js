@@ -1,0 +1,1 @@
+const s=JSON.stringify(JSON.parse(require('fs').readFileSync(process.argv[2],'utf8')));let h=0x811c9dc5;for(let i=0;i<s.length;i++){h^=s.charCodeAt(i);h=Math.imul(h,0x01000193)>>>0}console.log(h.toString(16),s.length)
