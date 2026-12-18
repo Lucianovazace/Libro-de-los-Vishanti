@@ -501,10 +501,10 @@ const listaMedia = [
     { titulo: "Star Wars: Tales of the Jedi", categoria: "sw-animacion", crono: 1.5, tipo: "Serie (Antología)", fichaTecnicaId: "sw-tales-of-the-jedi", poster: "https://lumiere-a.akamaihd.net/v1/images/tales-of-the-jedi-poster_dc892101.jpeg" },
 
     // --- STAR WARS: LIBROS Y CÓMICS ---
-    { titulo: "Thrawn (Trilogía)", categoria: "sw-libros", tipo: "Libro", poster: "https://placehold.co/300x450?text=Thrawn" },
-    { titulo: "Star Wars: Darth Vader (Cómic)", categoria: "sw-libros", tipo: "Cómic", poster: "https://placehold.co/300x450?text=Darth+Vader" },
-    { titulo: "Star Wars: Doctor Aphra (Cómic)", categoria: "sw-libros", tipo: "Cómic", poster: "https://placehold.co/300x450?text=Doctor+Aphra" },
-    { titulo: "Heir to the Empire", categoria: "sw-libros", tipo: "Libro", poster: "https://placehold.co/300x450?text=Heir+to+the+Empire" },
+    { titulo: "Thrawn (Trilogía)", categoria: "sw-libros", tipo: "Libro", poster: "https://covers.openlibrary.org/b/isbn/9780553296129-L.jpg" },
+    { titulo: "Star Wars: Darth Vader (Cómic)", categoria: "sw-libros", tipo: "Cómic", poster: "https://i1.whakoom.com/large/0a/1b/2aa85e0957dd40c1a744b112b9157444.jpg" },
+    { titulo: "Star Wars: Doctor Aphra (Cómic)", categoria: "sw-libros", tipo: "Cómic", poster: "https://i1.whakoom.com/large/19/2b/fe343f286a414af8925bdf038255d779.jpg" },
+    { titulo: "Heir to the Empire", categoria: "sw-libros", tipo: "Libro", poster: "https://covers.openlibrary.org/b/isbn/9780553296129-L.jpg" },
 
     // --- STAR WARS: VIDEOJUEGOS ---
     { titulo: "Star Wars Jedi: Fallen Order", categoria: "sw-videojuegos", crono: 7.8, tipo: "Videojuego", fichaTecnicaId: "sw-jedi-fallen-order", poster: "https://lumiere-a.akamaihd.net/v1/images/image_25a0f282.jpeg" },
