@@ -4856,6 +4856,7 @@ const listaMedia = [
     { titulo: "Batman Por Norm Breyfogle Vol. 6", categoria: "post-crisis-dc", editorial: "ovni", subtipo: "batman", tipo: "Cómic", poster: "https://acdn-us.mitiendanube.com/stores/001/184/069/products/batman_de_norm_breyfogle_vol_6_cov-b2b8d5807c77119e1e17843165059176-640-0.webp" },
     { titulo: "Batman: Caballero Oscuro, Ciudad Oscura", categoria: "post-crisis-dc", editorial: "ovni", subtipo: "batman,riddler", tipo: "Cómic", poster: "https://acdn-us.mitiendanube.com/stores/001/184/069/products/batman_de_peter_milligan_cov-688b788a3bf297f76a17860562706539-640-0.webp" },
     { titulo: "Batman Por Norm Breyfogle Vol. 7", categoria: "post-crisis-dc", editorial: "ovni", subtipo: "batman,anarky", tipo: "Cómic", poster: "https://acdn-us.mitiendanube.com/stores/001/184/069/products/batman_de_norm_breyfogle_vol_7_cov-fb2147871dbcee93a217920793898265-1024-1024.webp" },
+    { titulo: "Batman Por Norm Breyfogle Vol. 8", categoria: "post-crisis-dc", editorial: "ovni", subtipo: "batman,anarky", tipo: "Cómic", poster: "https://acdn-us.mitiendanube.com/stores/001/184/069/products/batman_de_norm_breyfogle_vol_8_cov-78e7b44a08cb5af06917970176352223-640-0.webp" },
     { titulo: "Animal Man: Nacido Para ser Salvaje", categoria: "post-crisis-dc", editorial: "ovni", subtipo: "animal-man", tipo: "Cómic", poster: "https://acdn-us.mitiendanube.com/stores/001/184/069/products/animal_man_vol_04_cov_arg-0eeae8aa09841733c416990325781147-640-0.webp" },
     { titulo: "Esenciales DC #19: Batman: Veneno", categoria: "post-crisis-dc", editorial: "ovni", subtipo: "bane,batman", tipo: "Cómic", poster: "https://acdn-us.mitiendanube.com/stores/001/184/069/products/batman-veneno_cov_arg1-e9451fa68870b3cf7f16789392570876-640-0.webp" },
     { titulo: "Batman: Leyendas del Caballero Oscuro #13: Veneno", categoria: "post-crisis-dc", editorial: "ovni", subtipo: "bane,batman", tipo: "Cómic", poster: "https://acdn-us.mitiendanube.com/stores/001/184/069/products/batman_veneno_2da_cov-250c58f861dc0fc03317600407086103-640-0.webp" },
@@ -6870,6 +6871,7 @@ const listaMedia = [
     { titulo: "The Amazing Spider-Man (2022) #29: Respiro", categoria: "marvel-actualidad", editorial: "panini", subtipo: "spider-man", tipo: "Cómic", poster: "https://i1.whakoom.com/large/0f/35/7d35f2cf80364fa582b73a7f9e04aa5b.jpg" },
     { titulo: "The Amazing Spider-Man (2022) #30: Volviéndose verde [1 de 3]", categoria: "marvel-actualidad", editorial: "panini", subtipo: "spider-man", tipo: "Cómic", poster: "https://i1.whakoom.com/large/36/0f/68b3336474b4403a81c8005bed500b08.jpg" },
     { titulo: "The Amazing Spider-Man (2022) #31: Volviéndose verde [2 de 3]", categoria: "marvel-actualidad", editorial: "panini", subtipo: "spider-man", tipo: "Cómic", poster: "https://i1.whakoom.com/large/12/2a/b6755dd1a4fc435eb0c14b8bb270e7cd.jpg" },
+    { titulo: "The Amazing Spider-Man (2022) #32: Conoce a Spider-Goblin", categoria: "marvel-actualidad", editorial: "panini", subtipo: "spider-man", tipo: "Cómic", poster: "https://acdn-us.mitiendanube.com/stores/001/184/069/products/qaspi032-76c29a14216157830817970178803234-640-0.webp" },
     { titulo: "Moon Knight (2021) #4: Camino a la ruina", categoria: "marvel-actualidad", editorial: "panini", tipo: "Cómic", poster: "https://i1.whakoom.com/large/3f/03/c6b3e2e6172645279d18c2a1b93dcfe7.jpg" },
     { titulo: "Moon Knight (2021) #5: Los últimos días de Moon Knight", categoria: "marvel-actualidad", editorial: "panini", tipo: "Cómic", poster: "https://i1.whakoom.com/large/28/23/b3c51116de8a48528b75bc82eebbfaf0.jpg" },
     { titulo: "Venom (2021) #4: Iluminación", categoria: "marvel-actualidad", editorial: "panini", subtipo: "spider-man,venom", tipo: "Cómic", poster: "https://i1.whakoom.com/large/2e/30/24f36aabdf184715859043d9cf795bf2.jpg" },
@@ -6918,6 +6920,7 @@ const listaMedia = [
     { titulo: "The Avengers (2023) #26: Blood Hunt [2 de 2]", categoria: "marvel-actualidad", editorial: "panini", subtipo: "iron-man,capitan-america,thor", tipo: "Cómic", poster: "https://i1.whakoom.com/large/0a/02/8c336fcc026042baae34bf58f939eaa7.jpg" },
     { titulo: "The Avengers (2023) #27: Storm [1 de 8]", categoria: "marvel-actualidad", editorial: "panini", subtipo: "iron-man,capitan-america,thor", tipo: "Cómic", poster: "https://i1.whakoom.com/large/06/0e/16848dbcbe52459b8ab82ade4f90ec7d.jpg" },
     { titulo: "The Avengers (2023) #28: Storm [2 de 8]", categoria: "marvel-actualidad", editorial: "panini", subtipo: "iron-man,capitan-america,thor", tipo: "Cómic", poster: "https://i1.whakoom.com/large/1d/06/c99da01400664db49a0ee351a53ebc25.jpg" },
+    { titulo: "The Avengers (2023) #29", categoria: "marvel-actualidad", editorial: "panini", subtipo: "iron-man,capitan-america,thor", tipo: "Cómic", poster: "https://acdn-us.mitiendanube.com/stores/001/184/069/products/qaven029-53805b5e781974e2ae17970177367431-640-0.webp" },
     { titulo: "Spider-Boy (2023) #2: Juegos y diversión", categoria: "marvel-actualidad", editorial: "panini", subtipo: "spider-man", tipo: "Cómic", poster: "https://i1.whakoom.com/large/32/2a/6da206573fd4476db631cc3a5647dac0.jpg" },
     { titulo: "Capitán América (2023) #2: Intentando volver a casa", categoria: "marvel-actualidad", editorial: "panini", subtipo: "capitan-america", tipo: "Cómic", poster: "https://i1.whakoom.com/large/0c/30/cce8aaa5e15d4fdd94094d26104cbc0d.jpg" },
     { titulo: "La Venganza de Moon Knight (2024) #1: Luna nueva", categoria: "marvel-actualidad", editorial: "panini", tipo: "Cómic", poster: "https://i1.whakoom.com/large/31/25/832aa9a18ff4417bb4f3c664654ed297.jpg" },
@@ -7624,7 +7627,8 @@ const COLECCIONES_LISTA_FIJA = [
         "The Amazing Spider-Man (2022) #28: Gang War [3 de 3]",
         "The Amazing Spider-Man (2022) #29: Respiro",
         "The Amazing Spider-Man (2022) #30: Volviéndose verde [1 de 3]",
-        "The Amazing Spider-Man (2022) #31: Volviéndose verde [2 de 3]"
+        "The Amazing Spider-Man (2022) #31: Volviéndose verde [2 de 3]",
+        "The Amazing Spider-Man (2022) #32: Conoce a Spider-Goblin"
     ] },
     { id: "panini-amazing-spider-man-2018", titulos: [
         "The Amazing Spider-Man (2018) #0: De vuelta a las bases",
@@ -7668,7 +7672,8 @@ const COLECCIONES_LISTA_FIJA = [
         "The Avengers (2023) #25: Blood Hunt [1 de 2]",
         "The Avengers (2023) #26: Blood Hunt [2 de 2]",
         "The Avengers (2023) #27: Storm [1 de 8]",
-        "The Avengers (2023) #28: Storm [2 de 8]"
+        "The Avengers (2023) #28: Storm [2 de 8]",
+        "The Avengers (2023) #29"
     ] },
     { id: "panini-venom-2018", titulos: [
         "Venom (2018) #1: Rex",
@@ -67392,6 +67397,7 @@ const RECOPILA_MARVEL = {
     "The Amazing Spider-Man (2022) #29: Respiro": "Amazing Spider-Man Vol. 2023 #45-48, Web of Spider-Man #1 (2023)",
     "The Amazing Spider-Man (2022) #30: Volviéndose verde [1 de 3]": "Amazing Spider-Man Vol. 2023 #50, Web of Spider-Man #1 (2023)",
     "The Amazing Spider-Man (2022) #31: Volviéndose verde [2 de 3]": "Amazing Spider-Man Vol. 2022 #51-52, The Spectacular Spider-Men #1 (2024)",
+    "The Amazing Spider-Man (2022) #32: Conoce a Spider-Goblin": "Amazing Spider-Man Vol. 2022 #53-54, The Spectacular Spider-Men #2 (2024)",
     "Moon Knight (2021) #1: La congregación de la medianoche": "Moon Knight Vol. 9 #1-6 (2021-22)",
     "Moon Knight (2021) #2: Demasiado rudo para morir": "Moon Knight Vol. 9 #7-12, Devil´s Reign: Moon Knight (2022)",
     "Moon Knight (2021) #3: A medio camino de la cordura": "Moon Knight Vol. 9 #13-18, Moon Knight Vol. 9 Annual #1 (2022-23)",
@@ -67427,6 +67433,7 @@ const RECOPILA_MARVEL = {
     "The Avengers (2023) #26: Blood Hunt [2 de 2]": "Avengers Vol. 2024 #15-16, Uncanny Avengers Vol. 2024 #3, Crypt of Shadows #1 (2024)",
     "The Avengers (2023) #27: Storm [1 de 8]": "Avengers Vol. 2024 #17, Uncanny Avengers Vol. 2024 #4-5, Crypt of Shadows #1 (2024)",
     "The Avengers (2023) #28: Storm [2 de 8]": "Avengers Vol. 2024 #18, Black Panther: Blood Hunt #1, Alligator Loki #1 (2024)",
+    "The Avengers (2023) #29": "Avengers Vol. 2024 #19, Black Panther: Blood Hunt #2-3, Alligator Loki #1 (2024)",
     "Marvel Omnibus: Hawkeye de Fraction & Aja": "Hawkeye Vol. 4 #1-22, Hawkeye Vol. 4 Annual #1, Young Avengers Presents #6 (2012)",
     "Los Cuatro Fantásticos (2023) #1: ¿Qué les sucedió a los Cuatro Fantásticos?": "Fantastic Four Vol. 7 #1-6 (2023)",
     "Los Cuatro Fantásticos (2023) #2: Cuatro historias sobre la esperanza": "Fantastic Four Vol. 2023 #7-11 (2023)",
@@ -69578,6 +69585,7 @@ const RECOPILA_DC = {
     "Starman Vol. 1: Pecados del Padre": "Starman Vol. 2 #0-8 (1994-95)",
     "Batman de Grant Morrison Vol. 4: Batman y Robin": "Batman and Robin #1-12 y Batman #700 (2009-10)",
     "Batman Por Norm Breyfogle Vol. 7": "Batman: Shadow of the Bat #65-67, Batman: The Abduction #1 y Anarky #1-4 (1997)",
+    "Batman Por Norm Breyfogle Vol. 8": "Batman: Dreamland, DC Retroactive: Batman '90s #1, Detective Comics #1 (Detention Comics) y Anarky #1-8 (1997-99)",
     "Green Lantern de Geoff Johns #2: La Venganza de los Green Lanterns": "Green Lantern Vol. 4 #7-13 y Green Lantern Corps Vol. 2 #1-6 (2006)",
     "Batman: Asilo Arkham, Edición Absoluta (Ovni)": "Arkham Asylum: A Serious House on Serious Earth #1 y Batman: Legends of the Dark Knight #6-10 (1989-90)",
     "Hora Cero: Especial Aniversario (Ovni)": "Zero Hour 30th Anniversary Special #1 (1994-2024) (más cruces de 1995)",
