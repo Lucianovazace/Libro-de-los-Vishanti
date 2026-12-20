@@ -45,6 +45,7 @@ const CAPTAIN_AMERICA_PORTADAS = {
     "ca-corps": {"#1":"3a/1f/68d2f105c65544c1bbd62e536b91aa74","#2":"1f/2a/f1a31d7fa6724ae09ea3d12e4871b708","#3":"0d/33/5e374f8734064d04b47cabcf29d27246","#4":"1d/1d/fa17659892a44dc1ab3b065b6af14bf2","#5":"3b/26/a260429378124eb081b8e93063d5b9da"},
     "ca-ironman": {"#1":"03/06/927467710a9647a2bf6eea431e8b5fb9","#2":"06/14/695b3a40d64643f397fd5d72c8de9315","#3":"29/1c/5e03183b891842c2958d3be8a3874c9f","#4":"0b/1b/b55f47f878e54bf5a3ca0c2d6e7ae490","#5":"3e/37/9d3cbc59628c4e9380cffab684494250"},
     "ca-usca": {"#1":"05/15/855736678280432f85d4c937bde30074","#2":"16/1f/0c3b6c312c0842f1a56d4ddd7b6e6d4f","#3":"00/39/f6fbb12b90ca4de0a6d446a26e23f339","#4":"1a/16/0061b0e6060947f0ad76c63bfce27b13","#5":"19/1a/99ee49c5be4345458d900672b9e5fe53"},
+    "ca-annual-2018": {"#1":"2c/30/1ae49a72992e41848f9e8585ff1620c1"}
 };
 const CAPTAIN_AMERICA_SERIES = [
     // Golden Age (Timely): se carga en Edad de Plata por ser la era más temprana disponible. #74-75 aparecen como Captain America's Weird Tales (1949-50) pero Whakoom los numera dentro de la serie. CRONOLOGÍA: historias ambientadas en la Segunda Guerra Mundial (años 40 internos).
