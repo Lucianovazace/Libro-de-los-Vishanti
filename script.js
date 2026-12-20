@@ -53536,7 +53536,7 @@ function guardarTengoEnStorage() {
 // ==========================================
 function seriesDeRunsUsa() {
     const lista = [];
-    ['FLASH', 'GREEN_ARROW', 'GREEN_LANTERN', 'ROBIN', 'HARLEY_QUINN', 'CATWOMAN', 'JOKER', 'SUICIDE_SQUAD', 'DEATHSTROKE', 'HAWKMAN', 'DOOM_PATROL', 'SWAMP_THING', 'SANDMAN', 'JSA', 'LEGION', 'BIRDS_OF_PREY', 'ZATANNA', 'POWER_GIRL', 'CONSTANTINE', 'BLUE_BEETLE', 'BOOSTER_GOLD', 'LOBO', 'DOCTOR_FATE', 'QUESTION', 'PLASTIC_MAN', 'FIRESTORM', 'ATOM', 'SPECTRE', 'METAMORPHO', 'STATIC', 'MISTER_MIRACLE', 'HOURMAN', 'STARFIRE', 'STEEL', 'EVENTOS_DC', 'BATMAN', 'SUPERMAN', 'WONDER_WOMAN', 'NIGHTWING', 'RED_HOOD', 'JUSTICE_LEAGUE', 'SUPERGIRL', 'AQUAMAN', 'TEEN_TITANS', 'BATGIRL', 'MARTIAN_MANHUNTER', 'SHAZAM'].forEach(n => {
+    ['FLASH', 'GREEN_ARROW', 'GREEN_LANTERN', 'ROBIN', 'HARLEY_QUINN', 'CATWOMAN', 'JOKER', 'SUICIDE_SQUAD', 'DEATHSTROKE', 'HAWKMAN', 'DOOM_PATROL', 'SWAMP_THING', 'SANDMAN', 'JSA', 'LEGION', 'BIRDS_OF_PREY', 'ZATANNA', 'POWER_GIRL', 'CONSTANTINE', 'BLUE_BEETLE', 'BOOSTER_GOLD', 'LOBO', 'DOCTOR_FATE', 'QUESTION', 'PLASTIC_MAN', 'FIRESTORM', 'ATOM', 'SPECTRE', 'BLACK_LIGHTNING', 'METAMORPHO', 'STATIC', 'ANIMAL_MAN', 'MISTER_MIRACLE', 'HOURMAN', 'STARFIRE', 'STEEL', 'EVENTOS_DC', 'BATMAN', 'SUPERMAN', 'WONDER_WOMAN', 'NIGHTWING', 'RED_HOOD', 'JUSTICE_LEAGUE', 'SUPERGIRL', 'AQUAMAN', 'TEEN_TITANS', 'BATGIRL', 'MARTIAN_MANHUNTER', 'SHAZAM'].forEach(n => {
         try { const s = eval(n + '_SERIES'); if (Array.isArray(s)) lista.push(...s); } catch (e) { /* run no cargado */ }
     });
     return lista;
@@ -53589,7 +53589,7 @@ function titulosRunDcCubiertos(tituloTomo) {
     const out = new Set();
     porAlias.forEach((candidatas, alias) => {
         const esc = alias.replace(/[.*+?^${}()|[\]\\]/g, '\\$&');
-        const re = new RegExp('(?<![\\w/:&-])' + esc + ' (Annual )?#(\\d+)(?:-(\\d+))?(?!\\d|,\\d)', 'g');
+        const re = new RegExp('(?<![\\w/:&-]|\\bMan of )' + esc + ' (Annual )?#(\\d+)(?:-(\\d+))?(?!\\d|,\\d)', 'g');
         let m;
         while ((m = re.exec(texto)) !== null) {
             // "Batman: One Bad Day - Catwoman #1" no es también "Catwoman #1": gana el título compuesto más largo.

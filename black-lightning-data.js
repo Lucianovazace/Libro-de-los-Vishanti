@@ -20,7 +20,7 @@ const BLACK_LIGHTNING_PORTADAS = {
     "bl-v3": {"#1":"36/0e/2915b2d5de65428297f9281e455b4154","#2":"37/13/396b3cca4c2f41cbba75e2b0426c8cb9","#3":"15/06/07935b2e61904067aa077efdc99342fc","#4":"23/31/956db5fd30394557a4b405676aa33242","#5":"2f/38/dab3d1e838854b5ea6ed98a04d61fdb5"}
 };
 const BLACK_LIGHTNING_SERIES = [
-    { vol: "bl-v1", nombre: "Black Lightning Vol. 1", anios: "1977-1978", era: "pre-crisis", rangos: [[1, 11]], verificado: true },
+    { vol: "bl-v1", nombre: "Black Lightning Vol. 1", anios: "1977-1978", era: "pre-crisis", rangos: [[1, 11]], citas: { "Black Lightning #1 (1983-84, con material de 1977)": ["Black Lightning Vol. 1 #1"] }, verificado: true },
     { vol: "bl-v2", nombre: "Black Lightning Vol. 2", anios: "1995-1996", era: "post-crisis", rangos: [[1, 13]], verificado: true },
     { vol: "bl-yearone", nombre: "Black Lightning: Year One", anios: "2009", era: "post-crisis", rangos: [[1, 6]], soloNombre: true, verificado: true },
     { vol: "bl-cdh", nombre: "Black Lightning: Cold Dead Hands", anios: "2017-2018", era: "renacimiento", rangos: [[1, 6]], soloNombre: true, verificado: true },

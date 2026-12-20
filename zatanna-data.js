@@ -27,7 +27,7 @@ const ZATANNA_PORTADAS = {
     "zat-v2026": {"#1":"14/16/1d952e63ba75431a9e342ffd772f794c","#2":"27/1c/a9033ffc580c4309907070fb4f277fc7","#3":"02/24/74369f901c5845fe9e0a1ffd5ab2ef38","#4":"3d/25/0fa4c478155a4113a842735cf06e81a2","#5":"38/1c/3e625311a9df406cb4d1bd7faeaebecf","#6":"36/3f/fcca397f04f44facbdbbea0cc0627bca","#7":"1f/25/417de975ad07441783c2c5c66f843c58","#8":"02/3e/218c2adeea3c4d9e987382ec02ef5a05"},
 };
 const ZATANNA_SERIES = [
-    { vol: "zat-atom", nombre: "The Atom", anios: "1965", era: "pre-crisis", rangos: [[19, 19]], soloNombre: true, alias: ["DC K.O.: Harley Quinn vs. Zatanna"], verificado: true },
+    { vol: "zat-atom", nombre: "The Atom", anios: "1965", era: "pre-crisis", rangos: [[19, 19]], soloNombre: true, verificado: true },
     { vol: "zat-adventure", nombre: "Adventure Comics (Zatanna)", anios: "1971", era: "pre-crisis", rangos: [[413, 415]], soloNombre: true, verificado: true },
     { vol: "zat-worlds", nombre: "World's Finest Comics (Zatanna)", anios: "1981-1982", era: "pre-crisis", rangos: [[274, 278]], soloNombre: true, verificado: true },
     { vol: "zat-special", nombre: "Zatanna Special", anios: "1987", era: "post-crisis", rangos: [[1, 1]], alias: ["Zatanna Special"], verificado: true },

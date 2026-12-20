@@ -24,7 +24,7 @@ const STEEL_SERIES = [
     { vol: "stl-v1", nombre: "Steel Vol. 1", anios: "1994-1998", era: "post-crisis", rangos: [[0, 52]], verificado: true },
     { vol: "stl-annual", nombre: "Steel Annual", anios: "1994-1995", era: "post-crisis", rangos: [[1, 2]], soloNombre: true, verificado: true },
     { vol: "stl-film", nombre: "Steel: The Official Comic Adaptation", anios: "1997", era: "post-crisis", rangos: [[1, 1]], unico: true, soloNombre: true, verificado: true },
-    { vol: "stl-v2", nombre: "Steel Vol. 2", anios: "2011", era: "post-crisis", rangos: [[1, 1]], unico: true, verificado: true },
+    { vol: "stl-v2", nombre: "Steel Vol. 2", anios: "2011", era: "post-crisis", rangos: [[1, 1]], unico: true, soloNombre: true, verificado: true },
 ];
 STEEL_SERIES.forEach(s => { s.portadas = STEEL_PORTADAS[s.vol]; });
 const STEEL_ENTRADAS = construirEntradasRun(STEEL_SERIES, "steel-run-usa");
