@@ -1,0 +1,43 @@
+// ============================================================
+// IRON FIST (MARVEL) - RUN COMPLETO EN USA. Una tarjeta por número, series en orden de publicación.
+// Usa construirEntradasRun() y poblarBotonesVolumenRun() de flash-data.js (cargar después de flash-data.js y antes de script.js).
+// Formato y sincronización con tomos: ver spiderman-data.js / shang-chi-data.js.
+// nombre + " " + número = título de la tarjeta y CLAVE del progreso del usuario: NO CAMBIAR una vez publicado. Prefijo de vol: "if-"; constantes: IRON_FIST_*.
+// Numeración y portadas: ediciones USA de Whakoom (dic. 2026).
+// Danny Rand. Orden por año de publicación. Numeración y portadas de Whakoom; años de volúmenes por Comic Vine (Vol. 1 1975, Vol. 2 1996, Vol. 3 1998, Vol. 4 2004, Vol. 5 2017, Vol. 6 2022). Años de los one-shots de Immortal Iron Fist del editor (verificado:false).
+// Ya cargado en otras-series-marvel-data.js (no se duplica): Marvel Premiere Vol. 1 #15 y #25, Iron Fist Vol. 1 #1-7, The Immortal Iron Fist #1-6 y Power Man and Iron Fist #50-53. Aquí solo el complemento: Marvel Premiere Vol. 1 #16-24, Iron Fist Vol. 1 #8-15, Immortal Iron Fist #7-27 (+ Annual).
+// Iron Fist Vol. 5 (2017) según Whakoom: #1-7 y numeración legacy #73-80. Power Man and Iron Fist (1978-86) está en luke-cage-data.js.
+// ============================================================
+const IRON_FIST_PORTADAS = {
+    "if-mp": {"#16":"14/2b/9a572a86cfaa46468fa2fbd79879a953","#17":"32/36/e9c25e3577f54e3fa37d0dc650ca4041","#18":"08/2c/f8ad82c0fbce42b08bc564398ed03163","#19":"2a/21/2cd0fa9efdf9431c9669744d96c102ac","#20":"09/3d/e2c7ddcafdcd4331a90fa9eae4d00cd4","#21":"2d/07/51ebd76e3718420286892b82cc243ed8","#22":"1a/27/ac5ab0201f674d59aa28ac8e831b9018","#23":"22/18/f33741add6d048e1b7c6292d9e1f5ba7","#24":"1a/06/3f511a47baef426ca856d226d3040625"},
+    "if-v1": {"#8":"10/3c/4c4eccc8408647579d668290be26e604","#9":"2d/24/14c799627d1c480bace4f8f26dfffebc","#10":"23/0a/09259f260bdf4882b331103caad67b3a","#11":"25/16/8897dae16f2949b7aaf675c820acbedf","#12":"06/23/99acdc1070b84026bd88c4e8ca9f5e30","#13":"1c/34/a5b42bf59c0b4d6ea79a0ee1f082e9ee","#14":"04/39/2654e02762cb4280960feffe2526fa22","#15":"10/3d/8b9b40b9ee7c45218bbc3f752b4b0b35"},
+    "if-v2": {"#1":"20/3c/d4884e0939434eb1aa5b40c3dc1d5ff1","#2":"12/2e/f2b8f371f22148d7a4c981bc1d0607f5"},
+    "if-v3": {"#1":"04/27/11c7432b73b044a98b394ce02c968cb6","#2":"19/18/5deef791078944e194d9ddeafacb6c98","#3":"31/35/d5a6426977b3416cb8dca935f7b84152"},
+    "if-v4": {"#1":"14/28/b1e4896a405c4798b0df43b27632492e","#2":"3f/18/23f99a037b5343c1a31f3275c9c9737b","#3":"34/34/e8abef09cea64c58838f7303d7dc589a","#4":"2f/01/dca3281ff993413fb85f0b4090c30f09","#5":"26/0f/588274a41f2545f1acab5457ba338561","#6":"0b/05/3b146f9fcf4e48fbafab478afc744ee9"},
+    "if-imm": {"#7":"1e/37/f06dab968531488cac9b584b733b70a9","#8":"3f/23/8ce562d526824fe888753bc502bbbd9c","#9":"0e/30/0942ab1c59ce4fcdaa51fd30c17d0a71","#10":"1d/0f/f31cf1b5b8d44c17ba8c0e197bc94d51","#11":"23/35/bb09146cf6ed4011995efd7088aa5860","#12":"00/16/c2a6e3fa8a664260aed446b26d292ef6","#13":"34/20/726e74348a6e4910b297f4e940963c42","#14":"18/07/609851bf122c483a96b5db8e174a8d52","#15":"0c/14/c3fbeaf799734ee9b585416bcaf8957d","#16":"21/01/52c589e2110146188fff89567e957e0f","#17":"32/1a/441059deb5874a4cb7820151ff08abc7","#18":"12/2d/20668079bedc498d944bd6eaf50e7666","#19":"14/31/c58951120940484b8b5e90cf504746c8","#20":"1e/00/5fcbea8cdb5c42569820b4d340379dec","#21":"08/12/85dcd4f7d47c4274a4d1959e9081dbbd","#22":"18/02/f58863d8bc6a4279a4607999540437f8","#23":"2f/1c/f5585e70c17e4c838a3d5547e3162760","#24":"12/37/0c95db4e9b0a4ebe8f636ab51a52361e","#25":"03/09/87c0c07ddfbd4292ada1a3fc68d444e3","#26":"30/19/5a2aac9189a3402a9fe519966979b6a9","#27":"05/16/b529aeb9473c48a7ac805a50a832c3b7","Annual #1":"2a/03/f14acfc120404ebf93b51e7f862d0f20"},
+    "if-od": {"#1":"08/1b/757b6dd8ec1942afb950dbff4cf470f1"},
+    "if-or1": {"#1":"22/09/461fd20222564972bd0f7b57288e8ebb"},
+    "if-or2": {"#1":"2e/0a/82bc3ded443d49918a8474c2b02d06df"},
+    "if-lw": {"#1":"39/26/8b9c847ccde7493cb8ce119f89db9303","#2":"33/2b/b6eb61dd58144b7e89b91ca81c588627","#3":"30/27/21472f03389249ed83ba1fb9beeea81c","#4":"33/27/b7457066b983430da4eb1960a4749b63","#5":"0e/16/e4bdb9226074453e971b50766d85865d","#6":"01/0c/9ec374833f44497ebb82cadc33072959","#7":"15/0e/e5c46c78cfaa4535b5b5acc5c8488458","#8":"30/0e/60ddfcb38d1c417eaa50a60c7039ee5f","#9":"3b/29/6987fef60f8a4dbab659bf30fef45522","#10":"15/39/bd78d138987842ac9c7f5b2cf576b0e5","#11":"27/19/26cf965c724b4b1cba11195f3508dd06","#12":"0e/2a/3672d77ac3c042e9918ec79effb7d880"},
+    "if-v5": {"#1":"3b/19/ff09889219da4e8184f74f878f1fcf9e","#2":"0a/0b/71e4cfb4b72949c3b8af3616aa1b3119","#3":"3d/04/39ce2922089a415ab507db5a62a7dc18","#4":"31/1a/82da2adc8300416dbd6ae86fb6b47d00","#5":"2b/03/585cf6db0dae4dbe8fc9fa39db193aa9","#6":"11/15/e74d6eb549384ca1932c34d2e1eb7a16","#7":"0b/29/47a76818f9cf4810959f2ced51c87e38","#73":"14/2f/ef4463309c404652a842796310467370","#74":"34/0a/887f4044b0d04c8fadbab827fd210d4d","#75":"10/24/fa5971669e7a46b3b67695e49bb42b71","#76":"20/34/f549a2595aaf430ab459136ecb956b75","#77":"2d/24/d2d04d4848f448fbb623ab08783d3216","#78":"10/34/715009a1de034669bd5cbebe41724997","#79":"0d/3c/a75c195a916c4ee89d96d4cb33dec775","#80":"0b/25/fe11222d693147abb44f569462716acb"},
+    "if-hd": {"#1":"23/15/38b6d3de79da4e64b8fc4a78ee686fa6","#2":"1b/3c/1b7b9c918594427abcbc983a53b08be6","#3":"00/17/0f3c7bbc54ea45da983789ff54a2b739","#4":"0f/0e/4415c02a351b40c48149117833290bc7","#5":"36/2d/dfddc439c7fe4e469cd91c2b91de0f8c","#6":"23/0b/c8edad0af98d43b8be35b22a71f9159c"},
+    "if-v6": {"#1":"29/2e/3870f62799b64e06be655903a28493fc","#2":"39/2e/0d00e8665882406e85a1ede32f2202d4","#3":"06/03/acec0edd09b046339c758c4f90ef4c99","#4":"2b/1e/a0c257643f1e4e2496449cebfd39dc9a","#5":"0f/3c/684d0a2746984c4ea9dc321034013996"}
+};
+const IRON_FIST_SERIES = [
+    {"vol":"if-mp","nombre":"Marvel Premiere Vol. 1","anios":"1974-1975","era":"marvel-edad-bronce","rangos":[[16,24]],"estricto":false,"verificado":true},
+    {"vol":"if-v1","nombre":"Iron Fist Vol. 1","anios":"1975-1977","era":"marvel-edad-bronce","rangos":[[8,15]],"alias":["Iron Fist"],"estricto":true,"verificado":true},
+    {"vol":"if-v2","nombre":"Iron Fist Vol. 2 (1996)","anios":"1996","era":"marvel-edad-moderna-1","rangos":[[1,2]],"alias":["Iron Fist Vol. 2","Iron Fist"],"verificado":false,"estricto":true},
+    {"vol":"if-v3","nombre":"Iron Fist Vol. 3 (1998)","anios":"1998","era":"marvel-edad-moderna-1","rangos":[[1,3]],"alias":["Iron Fist Vol. 3","Iron Fist"],"verificado":false,"estricto":true},
+    {"vol":"if-v4","nombre":"Iron Fist Vol. 4 (2004)","anios":"2004","era":"marvel-edad-moderna-2","rangos":[[1,6]],"alias":["Iron Fist Vol. 4","Iron Fist"],"verificado":false,"estricto":true},
+    {"vol":"if-imm","nombre":"The Immortal Iron Fist","anios":"2007-2009","era":"marvel-edad-moderna-2","rangos":[[7,27]],"extras":["Annual #1"],"alias":["The Immortal Iron Fist","Immortal Iron Fist"],"estricto":true,"verificado":true},
+    {"vol":"if-od","nombre":"The Immortal Iron Fist: The Origin of Danny Rand","anios":"2008","era":"marvel-edad-moderna-2","rangos":[],"extras":["#1"],"unico":true,"verificado":false,"alias":["Immortal Iron Fist: The Origin of Danny Rand"],"estricto":true},
+    {"vol":"if-or1","nombre":"The Immortal Iron Fist: Orson Randall and the Green Mist of Death","anios":"2008","era":"marvel-edad-moderna-2","rangos":[],"extras":["#1"],"unico":true,"verificado":false,"estricto":true},
+    {"vol":"if-or2","nombre":"The Immortal Iron Fist: Orson Randall and the Death Queen of California","anios":"2009","era":"marvel-edad-moderna-2","rangos":[],"extras":["#1"],"unico":true,"verificado":false,"estricto":true},
+    {"vol":"if-lw","nombre":"Iron Fist: The Living Weapon","anios":"2014-2015","era":"marvel-actualidad","rangos":[[1,12]],"alias":["Iron Fist: Living Weapon"],"verificado":false,"estricto":true},
+    {"vol":"if-v5","nombre":"Iron Fist Vol. 5 (2017)","anios":"2017-2018","era":"marvel-actualidad","rangos":[[1,7],[73,80]],"alias":["Iron Fist Vol. 5","Iron Fist"],"verificado":false,"estricto":true},
+    {"vol":"if-hd","nombre":"Iron Fist: Heart of the Dragon","anios":"2021","era":"marvel-actualidad","rangos":[[1,6]],"verificado":false,"estricto":true},
+    {"vol":"if-v6","nombre":"Iron Fist Vol. 6 (2022)","anios":"2022-2023","era":"marvel-actualidad","rangos":[[1,5]],"alias":["Iron Fist Vol. 6","Iron Fist"],"verificado":false,"estricto":true}
+];
+IRON_FIST_SERIES.forEach(s => { s.portadas = IRON_FIST_PORTADAS[s.vol]; });
+const IRON_FIST_ENTRADAS = construirEntradasRun(IRON_FIST_SERIES, "iron-fist-run-usa");
+poblarBotonesVolumenRun("iron-fist-run-usa", IRON_FIST_SERIES);
