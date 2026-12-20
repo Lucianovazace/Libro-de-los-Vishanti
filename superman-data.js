@@ -84,6 +84,11 @@ Object.entries({
     "sm-superman-v6": {"2023 Annual #1":"34/3e/7eae63661fd44664852df900c23595a9"},
     "sm-man-of-steel": {"Annual #1":"31/18/5667ef21b9584af2b538830620a2a323","Annual #2":"26/28/94d2049cde1b488c9e52d86a43e9ed95","Annual #3":"06/37/1edf6e5898f54c70bb6fcc9ac1015b49","Annual #4":"2a/0a/02c37e4784984728af825d7b41ac47b7","Annual #5":"29/11/773ee4eb73ce4a909e8a0450d34f29e6","Annual #6":"3d/32/96a1fa4ccce34f97be40c43d252ef91a"}
 }).forEach(([v, m]) => { const t = (SUPERMAN_PORTADAS[v] = SUPERMAN_PORTADAS[v] || {}); Object.keys(m).forEach(k => { if (!(k in t)) t[k] = m[k]; }); });
+// Portadas Whakoom (DC, 18/12): solo claves que faltaban.
+Object.entries({
+    "sm-superman-v4": {"Annual #1":"31/32/8baba42fd3d4411b82d7249ce2c544ab"},
+    "sm-superman-v6": {"2026 Annual: Year One Thousand #1":"17/0a/020c191cbae449e1b87b0f4e5dd6b177"}
+}).forEach(([v, m]) => { const t = (SUPERMAN_PORTADAS[v] = SUPERMAN_PORTADAS[v] || {}); Object.keys(m).forEach(k => { if (!(k in t)) t[k] = m[k]; }); });
 SUPERMAN_SERIES.forEach(s => { s.portadas = SUPERMAN_PORTADAS[s.vol]; });
 const SUPERMAN_ENTRADAS = construirEntradasRun(SUPERMAN_SERIES, "superman-run-usa");
 poblarBotonesVolumenRun("superman-run-usa", SUPERMAN_SERIES);

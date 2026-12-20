@@ -98,6 +98,11 @@ Object.entries({
 Object.entries({
     "flash-v5": {"Annual 2022":"10/37/53cece908d474bf1b7edfcbec03491fd"}
 }).forEach(([v, m]) => { const t = (FLASH_PORTADAS[v] = FLASH_PORTADAS[v] || {}); Object.keys(m).forEach(k => { if (!(k in t)) t[k] = m[k]; }); });
+// Portadas Whakoom (DC, 18/12): solo claves que faltaban.
+Object.entries({
+    "flash-secret-files": {"2010 #1":"11/3a/ead6a418147044fe804dda36a61604de"},
+    "flash-v5": {"One-Minute War Special #1":"0a/05/eb6cba289f564398bcbd2305ae815441"}
+}).forEach(([v, m]) => { const t = (FLASH_PORTADAS[v] = FLASH_PORTADAS[v] || {}); Object.keys(m).forEach(k => { if (!(k in t)) t[k] = m[k]; }); });
 FLASH_SERIES.forEach(s => { s.portadas = FLASH_PORTADAS[s.vol]; });
 const FLASH_ENTRADAS = construirEntradasRun(FLASH_SERIES, "flash-run-usa");
 

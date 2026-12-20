@@ -169,6 +169,11 @@ Object.entries({
 Object.entries({
     "jl-dark-v2": {"Annual #1":"01/07/fc189e3cd3754b348e9320cfaa37fa7b"}
 }).forEach(([v, m]) => { const t = (JUSTICE_LEAGUE_PORTADAS[v] = JUSTICE_LEAGUE_PORTADAS[v] || {}); Object.keys(m).forEach(k => { if (!(k in t)) t[k] = m[k]; }); });
+// Portadas Whakoom (DC, 18/12): solo claves que faltaban.
+Object.entries({
+    "jl-heavens-ladder": {"#1":"2a/3d/76a9002f0dd644e78478991e51bdda80"},
+    "jl-international-v3": {"Annual #1":"2c/0e/16df41a9aced4a1793bab53816cfc150"}
+}).forEach(([v, m]) => { const t = (JUSTICE_LEAGUE_PORTADAS[v] = JUSTICE_LEAGUE_PORTADAS[v] || {}); Object.keys(m).forEach(k => { if (!(k in t)) t[k] = m[k]; }); });
 JUSTICE_LEAGUE_SERIES.forEach(s => { s.portadas = JUSTICE_LEAGUE_PORTADAS[s.vol]; });
 const JUSTICE_LEAGUE_ENTRADAS = construirEntradasRun(JUSTICE_LEAGUE_SERIES, "justice-league-run-usa");
 poblarBotonesVolumenRun("justice-league-run-usa", JUSTICE_LEAGUE_SERIES);

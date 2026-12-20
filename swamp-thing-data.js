@@ -62,6 +62,10 @@ Object.entries({
     "swt-deadly-green": {"#1":"14/26/801aed6e38144370b42014d41b92ed18"},
     "swt-1989": {"#1":"31/08/92f685d5a6884c88b00e8f02ad32c81d","#2":"38/0d/717a9c0ce179448c82b267fb8dd02006","#3":"3b/06/201c56a66c064b2eb21ceef15690c817","#4":"31/22/37aabcc523214f7eabd9839e22ae3cf8"}
 }).forEach(([v, m]) => { const t = (SWAMP_THING_PORTADAS[v] = SWAMP_THING_PORTADAS[v] || {}); Object.keys(m).forEach(k => { if (!(k in t)) t[k] = m[k]; }); });
+// Portadas Whakoom (DC, 18/12): solo claves que faltaban.
+Object.entries({
+    "swt-especiales": {"Vertigo Secret Files: Swamp Thing #1":"33/37/2d3a3803e8cf46ae81853aef4da129e7"}
+}).forEach(([v, m]) => { const t = (SWAMP_THING_PORTADAS[v] = SWAMP_THING_PORTADAS[v] || {}); Object.keys(m).forEach(k => { if (!(k in t)) t[k] = m[k]; }); });
 SWAMP_THING_SERIES.forEach(s => { s.portadas = SWAMP_THING_PORTADAS[s.vol]; });
 const SWAMP_THING_ENTRADAS = construirEntradasRun(SWAMP_THING_SERIES, "swamp-thing-run-usa");
 poblarBotonesVolumenRun("swamp-thing-run-usa", SWAMP_THING_SERIES);

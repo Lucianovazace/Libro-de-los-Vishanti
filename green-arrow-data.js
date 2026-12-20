@@ -55,5 +55,9 @@ Object.entries({
 Object.entries({
     "ga-v7": {"2024 Annual #1":"0c/2c/f9fd8aeade07455f926f931dc6097fe5"}
 }).forEach(([v, m]) => { const t = (GREEN_ARROW_PORTADAS[v] = GREEN_ARROW_PORTADAS[v] || {}); Object.keys(m).forEach(k => { if (!(k in t)) t[k] = m[k]; }); });
+// Portadas Whakoom (DC, 18/12): solo claves que faltaban.
+Object.entries({
+    "ga-v3": {"Secret Files and Origins #1":"20/2d/56eff401bd574be58a8f1fc699c2d098"}
+}).forEach(([v, m]) => { const t = (GREEN_ARROW_PORTADAS[v] = GREEN_ARROW_PORTADAS[v] || {}); Object.keys(m).forEach(k => { if (!(k in t)) t[k] = m[k]; }); });
 GREEN_ARROW_SERIES.forEach(s => { s.portadas = GREEN_ARROW_PORTADAS[s.vol]; });
 const GREEN_ARROW_ENTRADAS = construirEntradasRun(GREEN_ARROW_SERIES, "green-arrow-run-usa");

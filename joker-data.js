@@ -45,6 +45,11 @@ Object.entries({
     "jk-yotv": {"#1":"17/38/9a9e8d92ef434e418dd2f28263fd3c66"},
     "jk-asylum": {"#1":"28/19/5ebf805687c640b48014cfdd4f54651a"}
 }).forEach(([v, m]) => { const t = (JOKER_PORTADAS[v] = JOKER_PORTADAS[v] || {}); Object.keys(m).forEach(k => { if (!(k in t)) t[k] = m[k]; }); });
+// Portadas Whakoom (DC, 18/12): solo claves que faltaban.
+Object.entries({
+    "jk-v2": {"Annual #1":"18/1a/af27cccbf0b5472d882dba4a770b35f9"},
+    "jk-80th": {"#1":"00/26/37800720223f476eacd8ad316e379a3a"}
+}).forEach(([v, m]) => { const t = (JOKER_PORTADAS[v] = JOKER_PORTADAS[v] || {}); Object.keys(m).forEach(k => { if (!(k in t)) t[k] = m[k]; }); });
 JOKER_SERIES.forEach(s => { s.portadas = JOKER_PORTADAS[s.vol]; });
 const JOKER_ENTRADAS = construirEntradasRun(JOKER_SERIES, "joker-run-usa");
 poblarBotonesVolumenRun("joker-run-usa", JOKER_SERIES);
