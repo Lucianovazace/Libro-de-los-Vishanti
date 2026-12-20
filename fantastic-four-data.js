@@ -62,7 +62,11 @@ const FANTASTIC_FOUR_PORTADAS_RAW = {
     "ff-annual-2014": "1 0d/19/50d1d58213f44998b07ac840507e6ca6",
     "ff-negative-zone": "1 1b/0a/03a91e43a0d149d0bd0485689cef5b5b",
     "ff-rw-alpha": "1 1a/0e/d64227470a9d4d4ea292395cb64639d7",
-    "ff-rw-trial": "1 2f/36/d1134630bc514aa9b6d6f213abc503eb"
+    "ff-rw-trial": "1 2f/36/d1134630bc514aa9b6d6f213abc503eb",
+    "ff-wedding": "1 12/17/c1de6820307145b28bf701c1071155e4",
+    "ff-yancy": "1 37/05/15a0e4c6cc074a72ba4a3189b5e2da06",
+    "ff-road-trip": "1 1a/1c/846674654f694430af98eaf6eff5d20c",
+    "ff-grimm-noir": "1 1c/28/e6699aafd83f447a88dec48d6f7fd6a1"
 };
 const FANTASTIC_FOUR_PORTADAS = {};
 Object.entries(FANTASTIC_FOUR_PORTADAS_RAW).forEach(([vol, s]) => {
