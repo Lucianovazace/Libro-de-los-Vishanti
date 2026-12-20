@@ -195,6 +195,20 @@ Object.entries({
     "bm-outsiders": {"Annual #1":"01/3b/819ed18c0f2e42f099ece51939efef2e","Annual #2":"14/12/0df3f845212045a1958a38c4f6e60bb4"},
     "bm-batman-v1": {"#1,000,000":"27/1c/1e1f0a6dcd1848f3bbd3cebadc0e7225"}
 }).forEach(([v, m]) => { const t = (BATMAN_PORTADAS[v] = BATMAN_PORTADAS[v] || {}); Object.keys(m).forEach(k => { if (!(k in t)) t[k] = m[k]; }); });
+// Portadas Whakoom (DC, 18/12): solo claves que faltaban.
+Object.entries({
+    "bm-ldk-v2": {"100-Page Super Spectacular #1":"06/2c/07912511ce50497eac5f99804cdf4e1e","100-Page Super Spectacular #2":"25/17/a13664eb991e4d58bfee3c9b230092b9","100-Page Super Spectacular #3":"11/13/b56f595b727e4aa0a75a953535611a68","100-Page Super Spectacular #4":"18/09/8db1cba4f3ca4c148e706b7c60582781","100-Page Super Spectacular #5":"35/13/8414f6dbb9b647bc9ce7f0f19e5e7e65"},
+    "bm-ldk-v1": {"Halloween Special #1":"35/2f/29b9c6ffd7d94de1b4e9f096f3226f27"},
+    "bm-batman-v4": {"2026 Annual #1":"0a/02/c11b3224d95641089ade42b11d21f95d"},
+    "bm-br-v3": {"2024 Annual #1":"0c/29/d8c5b58c95674d1988a7918eb3509d2d"},
+    "bm-detective-v1": {"Annual #4":"0c/08/e4439268365745dba8157a9effde255e"},
+    "bm-superman-v1": {"Futures End #1":"31/02/96195ac0365f43e18e397fcb71a184cd","Annual #1":"16/1c/91a07c30ade6406d9391a0c4bf2f2e42","Annual #2":"0c/26/ea9a66b681984cfbbec9e352995e0882"},
+    "bm-superman-v2": {"Annual #1":"00/28/c8883f26d8844f2f9757cbf9425205d8"},
+    "bm-long-halloween": {"Special #1":"30/2f/ff226f86e7784b12aa27cfb8b6a0adc6"},
+    "bm-dark-knight-v2": {"Annual #1":"13/27/6b67b0b8de094806881694d122ced5ba"},
+    "bm-br-v2": {"Annual #1":"0b/25/c0a1e2680baf4f17a65639dd2347938a","Annual #2":"32/2c/4c86054eb3f94f208f519fc396bac6ae","Annual #3":"34/30/27f5063d16d2463a85a1635428e437e0"},
+    "bm-batman-v1": {"#245":"0e/2e/d1e9a39730134012985bd8c559a82298"}
+}).forEach(([v, m]) => { const t = (BATMAN_PORTADAS[v] = BATMAN_PORTADAS[v] || {}); Object.keys(m).forEach(k => { if (!(k in t)) t[k] = m[k]; }); });
 BATMAN_SERIES.forEach(s => { s.portadas = BATMAN_PORTADAS[s.vol]; });
 const BATMAN_ENTRADAS = construirEntradasRun(BATMAN_SERIES, "batman-run-usa");
 poblarBotonesVolumenRun("batman-run-usa", BATMAN_SERIES);
