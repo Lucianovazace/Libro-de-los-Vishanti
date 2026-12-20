@@ -26,7 +26,7 @@ const WOLVERINE_PORTADAS = {
     "wlv-dofp": {"#1":"25/09/9b573b3eb69a4c2ebd9ccabdbb5c88c5","#2":"29/11/d7aaad9cd03a4c618d1981593b4c7a7c","#3":"37/12/eaee3ae2202045308a4d44611fb00fee"},
     "wlv-not-dead": {},
     "wlv-punisher": {"#1":"23/32/e3cf12234f7748f19b720da11e235a48","#2":"18/0f/8280e62219e344fd8ae21754d708def2","#3":"06/14/1d332ac0352e4822b63ec5625a7634ca"},
-    "wlv-origin": {},
+    "wlv-origin": {"#1":"02/3c/5f7745dc491d4ae4b68385eb86cc564d","#2":"1c/15/ea5165df75af482fb116cecd66236b2b","#3":"3e/13/419ed91c488d4d8d99fd4fdd35bec166","#4":"1f/1c/1531fb5dfb304b0dab303ee248f65a4c","#5":"32/1d/e164def9bd2a476fa5854111f45f4a8a","#6":"31/18/c62a164578424ecfa1fa8fb16a195bed"},
     "wlv-netsuke": {"#1":"19/27/de4d211e0fe44799b8bdd4e1ffe548cd","#2":"2b/3e/49af044283eb492eaa121eec6c92317b","#3":"08/2f/c1f342e167214c00afe98bb714961c85","#4":"37/0e/b44d636519514c28bdc2f1a5b45138b2"},
     "wlv-snikt": {},
     "wlv-xisle": {"#1":"10/38/f104e40d7d094d59819990329d4713b2","#2":"36/04/fd20283002b2457cb85dbad9ed9cfb2b","#3":"13/2e/bde7de7a027b4fb6b48e66af0ece9cf2","#4":"18/3d/c9ce75ffa70b4207aada09514e5745f4","#5":"0a/22/1a8780e85ea54481a255689e0fe4f7b2"},
