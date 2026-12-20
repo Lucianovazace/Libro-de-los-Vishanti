@@ -121,7 +121,7 @@ const SPIDERMAN_PORTADAS = {
     "sm-fear-itself": {"#1":"34/0c/09a8f0ca735a47cbbec020facca38734","#2":"0e/09/650d5da0c6284d75a4d8e4444dd2c5e0","#3":"24/01/06b5f6a7a14347f0bf65389e379d539a"},
     "sm-clone-conspiracy": {"#1":"25/1d/21edcace236247228762456efa00d0e9","#2":"2e/1c/eb38692100354027b30c16a27b6d4328","#3":"10/1f/5cd2cff9f9214d58ac742b01ff453916","#4":"1d/27/c6440058500549d98c9187318299b202","#5":"3d/28/21e892a6f91e4c1b95ccb92e8dbb97e4"},
     "sm-clone-conspiracy-omega": {"#1":"3f/22/4f17ef949c1f4303ae9e42d0ce3c6159"},
-    "sm-life-story": {"#1":"14/08/f95f59bd89ba42019c287b8e8bb32ac3","#2":"2f/0e/ae5aa86a2bad413e98fed947787b5146","#3":"17/30/96d1d37a46d14f95b6000c84e1045cbe","#4":"27/12/5f49fbcc9e6845cc9763480b44568ba4","#5":"35/1a/03e9a613407a422387810092229e28c5","#6":"1e/17/fa160bd4e6f74734afb751c708c5c7ba"},
+    "sm-life-story": {"#1":"14/08/f95f59bd89ba42019c287b8e8bb32ac3","#2":"2f/0e/ae5aa86a2bad413e98fed947787b5146","#3":"17/30/96d1d37a46d14f95b6000c84e1045cbe","#4":"27/12/5f49fbcc9e6845cc9763480b44568ba4","#5":"35/1a/03e9a613407a422387810092229e28c5","#6":"1e/17/fa160bd4e6f74734afb751c708c5c7ba","Annual #1":"00/1c/e98afe8bd71a410786f935a836bdcf57"},
     "sm-symbiote": {"#1":"32/1a/7ad7b4588ad14c028871e2a05e46abac","#2":"0e/13/7a6eca9ecfc3455a8ca9dcd9b4a79423","#3":"23/0f/627e00cadeb44592944ba6230ab1cf03","#4":"28/28/16d8ebcb4d4241d8a206aece700647ce","#5":"32/3d/fc7124ab07ea432d809b890dc22c1a0a"},
     "sm-symbiote-alien": {"#1":"12/20/876b641d88a34f0ca37e2d1f68641ce1","#2":"30/32/1873d4259a024a999370299e4dd2ff00","#3":"3c/12/22eed2b5152d4a02b37e383a10179a26","#4":"24/07/5d61d99460e0446784f47f66796a0034","#5":"33/31/e8cb2483a17e4d3a80793e84910d1c0c"},
     "sm-symbiote-kib": {"#1":"25/1c/52073966707f4d2eb747524ce179445d","#2":"2d/2e/3e252cd76a964e6fb8790903c5459dea","#3":"26/06/25b4a3fc00044247b0bc12f023153299","#4":"3b/03/15b5ac0978e049bbb8c7d2cc6e21eac0","#5":"32/0e/217c271616a74652b754231d13dfcef8"},
@@ -132,6 +132,10 @@ const SPIDERMAN_PORTADAS = {
     "sm-spine-tingling": {"#0":"34/2c/385308748d88414e8583246d06e4c0e8","#1":"2f/2c/b9a1cd3c406a406886446184af65155a","#2":"28/32/ffe01f2458774e8b8fc34f59b5150d7c","#3":"20/1e/c0c5e37b9634428e848403d32964ff5f","#4":"2b/00/a3c7019e1aa4412da61ca8e76723d344"},
     "sm-shadow-goblin": {"#1":"0f/19/0eb6a58749614fff941260d91e465910","#2":"01/06/d595978c885447e2956df2242249c84a","#3":"38/37/fbf76eebc5f3404c869a58077796360d","#4":"15/3f/e19c355f643840649b47c2c7dd79414d"},
     "sm-black-suit-blood": {"#1":"3c/28/044e1daa289e416e9dffcb6a7eaccf10","#2":"1f/27/d6d0d0fe03314ca6bfd6f3b50a3a1be9","#3":"2a/28/0b3b6ce3fa484a66823133a04415cbba","#4":"31/11/82a5b50573264543bfe134b1d1fd7eb7"},
+    "sm-full-circle": {"#1":"35/2c/335eebf788654e228a809737431e7e83"},
+    "sm-2099-meets": {"#1":"26/3d/d9843519503c4102bb7b26503b17c23c"},
+    "sm-2099-exodus-alpha": {"#1":"2e/20/a9184420a57d4901b65b6b8a68dda6a0"},
+    "sm-2099-exodus-omega": {"#1":"31/3a/e15effc2296f4a01b637cc4f52dae2af"}
 };
 // Atajos: anuales "Annual #a" a "Annual #b" con su era.
 const _smAnuales = (a, b, era) => Array.from({ length: b - a + 1 }, (_, i) => ["Annual #" + (a + i), era]);
