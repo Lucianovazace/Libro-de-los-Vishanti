@@ -1,0 +1,10 @@
+{
+  "hubPoster": "39/27/42a4b9e250904ea2bc8bfbc51a13d860",
+  "eds": {
+    "ivrea": { "nombre": "Ivrea Argentina", "sigla": "Ivrea", "nota": "Ediciones argentinas de Ivrea (catálogo oficial ivrea.com.ar). Series por orden alfabético; tomos por número." },
+    "panini": { "nombre": "Panini Argentina", "sigla": "Panini", "nota": "Manga de Panini Comics Argentina. Series por orden alfabético; tomos por número." },
+    "distrito": { "nombre": "Distrito Manga", "sigla": "Distrito Manga", "nota": "Manga de Distrito Manga Argentina. Series por orden alfabético; tomos por número." },
+    "ovni": { "nombre": "Ovni Press (manga)", "sigla": "Ovni", "nota": "Manga de Ovni Press (Ovni Manga / Kodansha, Moztros Manga). Series por orden alfabético; tomos por número." },
+    "la-nacion": { "nombre": "La Nación (Manga Disney)", "sigla": "La Nación", "nota": "Colección Manga Disney de La Nación. Tomos por número." }
+  }
+}
