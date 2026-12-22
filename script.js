@@ -56155,6 +56155,105 @@ function alternarTengo(boton) {
     });
 }
 
+// ==========================================
+// COPIAR MI LISTA DE "LO TENGO": solo lectura del estado (titulosTengoGuardados + botones
+// .btn-tengo.activo del DOM). No guarda ni envía nada: el texto va al portapapeles del usuario.
+// Agrupa por sección en el orden del DOM; una vez por título; lo que no tenga tarjeta va a "Otros".
+// ==========================================
+function obtenerListaTengoAgrupada() {
+    const grupos = [];
+    const porSeccion = new Map();
+    const usados = new Set();
+    document.querySelectorAll('.btn-tengo.activo[data-titulo-tengo]').forEach(btn => {
+        const t = btn.dataset.tituloTengo;
+        if (!t || usados.has(t) || !titulosTengoGuardados.has(t)) return;
+        const sec = btn.closest('section');
+        if (sec && (sec.id === 'seccion-recomendaciones' || sec.id === 'seccion-mi-linea')) return; // vistas derivadas
+        const clave = sec ? (sec.id || 'sin-id') : 'sin-seccion';
+        if (!porSeccion.has(clave)) {
+            const h2 = sec && sec.querySelector('h2');
+            const g = { nombre: ((h2 && h2.textContent) || (sec && sec.id) || 'Otros').replace(/\s+/g, ' ').trim(), titulos: [] };
+            porSeccion.set(clave, g);
+            grupos.push(g);
+        }
+        porSeccion.get(clave).titulos.push(t);
+        usados.add(t);
+    });
+    const sueltos = [...titulosTengoGuardados].filter(t => !usados.has(t));
+    if (sueltos.length) grupos.push({ nombre: 'Otros', titulos: sueltos });
+    return grupos;
+}
+function textoListaTengo(grupos) {
+    const total = grupos.reduce((n, g) => n + g.titulos.length, 0);
+    const fecha = new Date().toLocaleDateString('es-AR', { day: '2-digit', month: '2-digit', year: 'numeric' });
+    let out = `Mi lista de Lo tengo — ${total} cómic${total === 1 ? '' : 's'} — Libro de los Vishanti\n${fecha}\n`;
+    grupos.forEach(g => { out += `\n${g.nombre} (${g.titulos.length})\n` + g.titulos.map(t => `- ${t}`).join('\n') + '\n'; });
+    return out;
+}
+function jsonListaTengo(grupos) {
+    const titulos = grupos.reduce((a, g) => a.concat(g.titulos), []);
+    return JSON.stringify({ origen: 'Libro de los Vishanti', fecha: new Date().toISOString().slice(0, 10), total: titulos.length, titulos }, null, 2);
+}
+function avisoCopiado(icono, chico, grande, esError) {
+    const cont = document.getElementById('contenedor-notificaciones-logros');
+    if (!cont) return;
+    const div = document.createElement('div');
+    div.className = 'notificacion-logro' + (esError ? ' notificacion-error' : '');
+    div.setAttribute('role', 'status');
+    const ic = document.createElement('div'); ic.className = 'logro-icono-notif'; ic.textContent = icono;
+    const tx = document.createElement('div'); tx.className = 'logro-texto-notif';
+    const sm = document.createElement('small'); sm.textContent = chico;
+    const st = document.createElement('strong'); st.textContent = grande;
+    tx.append(sm, st); div.append(ic, tx);
+    cont.appendChild(div);
+    setTimeout(() => div.remove(), 4000);
+}
+let copiarListaFoco = null;
+function abrirModalCopiarLista(texto) {
+    const modal = document.getElementById('modal-copiar-lista');
+    const area = document.getElementById('copiar-lista-texto');
+    if (!modal || !area) return;
+    copiarListaFoco = document.activeElement;
+    area.value = texto;
+    modal.classList.remove('oculto');
+    area.focus(); area.select();
+}
+function cerrarModalCopiarLista() {
+    const modal = document.getElementById('modal-copiar-lista');
+    if (modal) modal.classList.add('oculto');
+    if (copiarListaFoco && copiarListaFoco.focus) copiarListaFoco.focus();
+}
+async function copiarListaTengo(formato) {
+    const grupos = obtenerListaTengoAgrupada();
+    const total = grupos.reduce((n, g) => n + g.titulos.length, 0);
+    if (!total) { avisoCopiado('📭', 'Lo tengo', 'Todavía no marcaste ningún cómic como Lo tengo', true); return; }
+    const texto = formato === 'json' ? jsonListaTengo(grupos) : textoListaTengo(grupos);
+    try {
+        if (!navigator.clipboard || !navigator.clipboard.writeText) throw new Error('sin portapapeles');
+        await navigator.clipboard.writeText(texto);
+        avisoCopiado('📋', formato === 'json' ? 'Copiado como JSON' : 'Lista copiada', `¡Lista copiada! ${total} cómic${total === 1 ? '' : 's'}`);
+    } catch (e) {
+        abrirModalCopiarLista(texto);
+    }
+}
+(function conectarCopiarListaTengo() {
+    const bT = document.getElementById('btn-copiar-lista-tengo');
+    const bJ = document.getElementById('btn-copiar-lista-tengo-json');
+    if (bT) bT.addEventListener('click', () => copiarListaTengo('texto'));
+    if (bJ) bJ.addEventListener('click', () => copiarListaTengo('json'));
+    const modal = document.getElementById('modal-copiar-lista');
+    if (!modal) return;
+    document.getElementById('cerrar-modal-copiar-lista').addEventListener('click', cerrarModalCopiarLista);
+    modal.addEventListener('click', e => { if (e.target === modal) cerrarModalCopiarLista(); });
+    document.addEventListener('keydown', e => { if (e.key === 'Escape' && !modal.classList.contains('oculto')) cerrarModalCopiarLista(); });
+    document.getElementById('copiar-lista-seleccionar').addEventListener('click', () => {
+        const area = document.getElementById('copiar-lista-texto');
+        area.focus(); area.select();
+        let ok = false; try { ok = document.execCommand('copy'); } catch (e) { /* sin execCommand */ }
+        if (ok) { avisoCopiado('📋', 'Lista copiada', '¡Lista copiada!'); cerrarModalCopiarLista(); }
+    });
+})();
+
 // Aplica el filtro Tengo/No tengo/Todos sobre una o más grillas, sin tocar
 // el filtro de personaje/era que ya esté activo: usa una clase con
 // !important que se superpone al display que haya puesto ese otro filtro,

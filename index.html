@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Libro de los Vishanti</title>
 <script>if(new Date().getMonth()===10)document.documentElement.classList.add('musicales-activo');</script>
-<link rel="stylesheet" href="style.css?v=20261222mf">
+<link rel="stylesheet" href="style.css?v=20261222cp1">
 <script src="https://www.gstatic.com/firebasejs/10.7.1/firebase-app-compat.js"></script>
 <script src="https://www.gstatic.com/firebasejs/10.7.1/firebase-auth-compat.js"></script>
 <script src="https://www.gstatic.com/firebasejs/10.7.1/firebase-firestore-compat.js"></script>
@@ -144,6 +144,17 @@
         <button class="btn-modal" id="btn-crear-cuenta">Crear Cuenta</button>
         <button class="btn-modal" id="btn-iniciar-sesion" style="background-color:#3b5998; margin-top:8px;">Iniciar Sesión</button>
         <p id="mensaje-login" style="color:#ff6b6b; font-size:12px; margin-top:12px; min-height:14px;"></p>
+    </div>
+</div>
+
+<!-- Modal: copiar mi lista de Lo tengo (si el portapapeles no está disponible) -->
+<div id="modal-copiar-lista" class="modal oculto" role="dialog" aria-modal="true" aria-labelledby="copiar-lista-titulo">
+    <div class="modal-content modal-copiar-lista">
+        <button type="button" class="close-modal" id="cerrar-modal-copiar-lista" aria-label="Cerrar">&times;</button>
+        <h2 id="copiar-lista-titulo">Tu lista de Lo tengo</h2>
+        <p style="font-size:12px; color:#aaa; margin-bottom:10px;">No pude copiar automáticamente. Seleccioná el texto y copialo.</p>
+        <textarea id="copiar-lista-texto" readonly aria-label="Lista de Lo tengo para copiar"></textarea>
+        <button type="button" class="btn-modal" id="copiar-lista-seleccionar">Seleccionar y copiar</button>
     </div>
 </div>
 
@@ -61078,6 +61089,8 @@
         <div class="filtros-seccion comics-atajos">
             <button id="btn-recomendaciones" class="btn-filtro" style="background-color: #8e44ad; color:#fff;">¿Qué leo? 🎯</button>
             <button id="btn-mi-linea" class="btn-filtro" style="background-color: #2980b9; color:#fff;">Mi línea de tiempo 🧭</button>
+            <button id="btn-copiar-lista-tengo" class="btn-filtro btn-copiar-tengo" style="background-color: #27ae60; color:#fff;" aria-label="Copiar mi lista de Lo tengo al portapapeles">Copiar mi lista de Lo tengo 📋</button>
+            <button id="btn-copiar-lista-tengo-json" class="btn-filtro btn-copiar-tengo" style="background-color: #16a085; color:#fff;" aria-label="Copiar mi lista de Lo tengo como JSON">Copiar como JSON</button>
         </div>
         <div class="grilla-biblioteca" id="grilla-comics"></div>
     </section>
@@ -65327,7 +65340,7 @@
 <script src="elektra-data.js?v=20261222el"></script>
 <script src="captain-britain-data.js?v=20261222cb"></script>
 <script src="otras-series-marvel-data.js?v=20261222pr"></script>
-<script src="script.js?v=20261222cb"></script>
+<script src="script.js?v=20261222cp1"></script>
 <script src="libros-autores.js?v=20261212lb"></script>
 </body>
 </html>
