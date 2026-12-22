@@ -483,6 +483,102 @@ const listaMedia = [
     { titulo: "Pulga", categoria: "ind-nacional", editorial: "ovni", subtipo: "nacional", tipo: "Cómic", poster: "https://acdn-us.mitiendanube.com/stores/001/184/069/products/pulga-f5ee118af757ecc53217165516289047-640-0.webp" },
     { titulo: "Pulga y el Laberinto", categoria: "ind-nacional", editorial: "ovni", subtipo: "nacional", tipo: "Cómic", poster: "https://acdn-us.mitiendanube.com/stores/001/184/069/products/c_pulga_2_sobrecubierta-bb7f6ba1f5eaca884f17625201849240-640-0.webp" },
 
+    // --- STAR WARS (cómics, ediciones argentinas: Planeta, Ovni, Panini, Clarín, Gárgola/Conosur, Vértice) ---
+    // Star Wars: Canon (Disney/Marvel), en orden cronológico interno (BBY -> ABY)
+    { titulo: "Star Wars Episodio I: La amenaza fantasma - La historia de la película en cómic (Planeta)", categoria: "swc-canon", editorial: "planeta", tipo: "Cómic", poster: "https://i1.whakoom.com/large/08/35/4b2c55849cd349c698fe64fe4a2dc919.jpg" },
+    { titulo: "Star Wars Episodio II: El ataque de los clones (Planeta)", categoria: "swc-canon", editorial: "planeta", tipo: "Cómic", poster: "https://i1.whakoom.com/large/20/31/81164761625f461881fbd21cf46f9b5e.jpg" },
+    { titulo: "Star Wars Episodio III: La venganza de los Sith - La historia de la película en cómic (Planeta)", categoria: "swc-canon", editorial: "planeta", tipo: "Cómic", poster: "https://i1.whakoom.com/large/3f/10/653975cc55694550a399c4eb9fce462c.jpg" },
+    { titulo: "Star Wars: Darth Vader - Lord Oscuro #1 (Planeta)", categoria: "swc-canon", editorial: "planeta", tipo: "Cómic", poster: "https://i1.whakoom.com/large/08/18/24580ad09f244ab0815c3e2369cf96bf.jpg" },
+    { titulo: "Star Wars: Darth Vader - Lord Oscuro #2 (Planeta)", categoria: "swc-canon", editorial: "planeta", tipo: "Cómic", poster: "https://i1.whakoom.com/large/05/19/1f80e34560f74c19962c389c5f21309c.jpg" },
+    { titulo: "Star Wars: Darth Vader - Lord Oscuro #3 (Planeta)", categoria: "swc-canon", editorial: "planeta", tipo: "Cómic", poster: "https://i1.whakoom.com/large/30/2f/fc922296016a45f4a05c9fb9015fec6b.jpg" },
+    { titulo: "Star Wars: Darth Vader - Lord Oscuro #4 (Planeta)", categoria: "swc-canon", editorial: "planeta", tipo: "Cómic", poster: "https://i1.whakoom.com/large/0a/27/0698acefa66f4520918482c6365ab597.jpg" },
+    { titulo: "Star Wars: De los diarios de Obi-Wan Kenobi (Planeta)", categoria: "swc-canon", editorial: "planeta", tipo: "Cómic", poster: "https://i1.whakoom.com/large/14/0b/ce4c6a02bdb64f928644797522f11871.jpg" },
+    { titulo: "Star Wars: Lost Stars #1 (Panini)", categoria: "swc-canon", editorial: "panini", tipo: "Cómic", poster: "https://i1.whakoom.com/large/20/21/8447d21feee34a54bb4539477bb25ca9.jpg" },
+    { titulo: "Star Wars: Lost Stars #2 (Panini)", categoria: "swc-canon", editorial: "panini", tipo: "Cómic", poster: "https://i1.whakoom.com/large/2b/34/b456271616114f2eac06bd1b311ff2c2.jpg" },
+    { titulo: "Star Wars Episodio IV: Una nueva esperanza (Planeta)", categoria: "swc-canon", editorial: "planeta", tipo: "Cómic", poster: "https://i1.whakoom.com/large/3c/0d/21c5efe2f88f4599b79cf42f318f30aa.jpg" },
+    { titulo: "Star Wars #1 (Ovni)", categoria: "swc-canon", editorial: "ovni", tipo: "Cómic", poster: "https://i1.whakoom.com/large/0e/20/1b677bf90d744d5d8161a398a91a691c.jpg" },
+    { titulo: "Star Wars #2 (Ovni)", categoria: "swc-canon", editorial: "ovni", tipo: "Cómic", poster: "https://i1.whakoom.com/large/28/0b/d046957c348b4cea932aeb1fb3e97860.jpg" },
+    { titulo: "Star Wars: Darth Vader #1 (Planeta)", categoria: "swc-canon", editorial: "planeta", tipo: "Cómic", poster: "https://i1.whakoom.com/large/13/1b/cb981db1374e45df909b472c885cee93.jpg" },
+    { titulo: "Star Wars: Darth Vader #2 (Planeta)", categoria: "swc-canon", editorial: "planeta", tipo: "Cómic", poster: "https://i1.whakoom.com/large/10/1e/f7b053111a6045e9be1d78f1723f07df.jpg" },
+    { titulo: "Star Wars: Darth Vader #3 (Planeta)", categoria: "swc-canon", editorial: "planeta", tipo: "Cómic", poster: "https://i1.whakoom.com/large/1d/2b/e27ae24c90a44b5a91215358211f2610.jpg" },
+    { titulo: "Star Wars: Darth Vader #4 (Planeta)", categoria: "swc-canon", editorial: "planeta", tipo: "Cómic", poster: "https://i1.whakoom.com/large/00/19/8a0fb314c3604b3a9e38c2b29d1eb481.jpg" },
+    { titulo: "Star Wars: Darth Vader #1 (Ovni)", categoria: "swc-canon", editorial: "ovni", tipo: "Cómic", poster: "https://i1.whakoom.com/large/3b/17/99e1156b1cfb4e0eb3016be41b9a21b1.jpg" },
+    { titulo: "Star Wars: Darth Vader #2 (Ovni)", categoria: "swc-canon", editorial: "ovni", tipo: "Cómic", poster: "https://i1.whakoom.com/large/14/3c/62e8da8b4d154abd8c29f992296b1be5.jpg" },
+    { titulo: "Star Wars: Princesa Leia (Ovni)", categoria: "swc-canon", editorial: "ovni", tipo: "Cómic", poster: "https://i1.whakoom.com/large/0d/0a/b3dc6e5064464d0684733ab26c445fba.jpg" },
+    { titulo: "Star Wars Episodio V: El Imperio contraataca (Planeta)", categoria: "swc-canon", editorial: "planeta", tipo: "Cómic", poster: "https://i1.whakoom.com/large/2b/0e/00ff7745b6ec4441a03fea709c787ac9.jpg" },
+    { titulo: "Star Wars Episodio VI: El regreso del Jedi (Planeta)", categoria: "swc-canon", editorial: "planeta", tipo: "Cómic", poster: "https://i1.whakoom.com/large/21/0d/c32527cc5cbd4bcd95f11547751fdc14.jpg" },
+    { titulo: "Star Wars: Imperio Quebrado (Ovni)", categoria: "swc-canon", editorial: "ovni", tipo: "Cómic", poster: "https://i1.whakoom.com/large/17/30/196a6156af7b4dd4851138f82652c7b6.jpg" },
+    { titulo: "Star Wars Episodio VII: El despertar de la Fuerza - La historia de la película en cómic (Planeta)", categoria: "swc-canon", editorial: "planeta", tipo: "Cómic", poster: "https://i1.whakoom.com/large/21/33/7d366b1aa6e54d429b2ad1d17e2bc615.jpg" },
+    { titulo: "Star Wars Episodio VIII: Los últimos Jedi - La historia de la película en cómic (Planeta)", categoria: "swc-canon", editorial: "planeta", tipo: "Cómic", poster: "https://i1.whakoom.com/large/27/15/dd1eed460f7143eaac4f01d699756cc7.jpg" },
+
+    // Star Wars: Legends (Dark Horse y anteriores a 2014), en orden cronológico interno (BBY -> ABY)
+    { titulo: "Star Wars Episodio I: La amenaza fantasma #1 (Vértice)", categoria: "swc-legends", editorial: "vertice", tipo: "Cómic", poster: "https://i1.whakoom.com/large/2b/1a/981cd4637ae9465ebd2049a4e2d7b85c.jpg" },
+    { titulo: "Star Wars Episodio I: La amenaza fantasma #2 (Vértice)", categoria: "swc-legends", editorial: "vertice", tipo: "Cómic", poster: "https://i1.whakoom.com/large/19/18/fc14f6819b7348dba74d9f19727b5fb0.jpg" },
+    { titulo: "Star Wars Episodio I: La amenaza fantasma #3 (Vértice)", categoria: "swc-legends", editorial: "vertice", tipo: "Cómic", poster: "https://i1.whakoom.com/large/35/12/7a5247d2c1c144cda1cb996f3cf51e63.jpg" },
+    { titulo: "Star Wars Episodio I: La amenaza fantasma #4 (Vértice)", categoria: "swc-legends", editorial: "vertice", tipo: "Cómic", poster: "https://i1.whakoom.com/large/1d/0b/5aa8363243c346718aec28afb1a7d254.jpg" },
+    { titulo: "Star Wars: Episodio I (Gárgola)", categoria: "swc-legends", editorial: "gargola", tipo: "Cómic", poster: "https://i1.whakoom.com/large/09/1f/1e9f9def08784de7ac908f24c9455f02.jpg" },
+    { titulo: "Star Wars: Aventuras del Episodio I (Ovni)", categoria: "swc-legends", editorial: "ovni", tipo: "Cómic", poster: "https://i1.whakoom.com/large/18/13/fbd62f9276e3497fab9219b2b06a0977.jpg" },
+    { titulo: "Star Wars: Las Guerras Clon #1 (Ovni)", categoria: "swc-legends", editorial: "ovni", tipo: "Cómic", poster: "https://i1.whakoom.com/large/0c/26/c7214aaf2c04436aba4babb3b9b84d5e.jpg" },
+    { titulo: "Star Wars: Las Guerras Clon #2 (Ovni)", categoria: "swc-legends", editorial: "ovni", tipo: "Cómic", poster: "https://i1.whakoom.com/large/2f/2e/f22eeb0ffd3543aeb236ca691222206e.jpg" },
+    { titulo: "Star Wars: Las Guerras Clon #3 (Ovni)", categoria: "swc-legends", editorial: "ovni", tipo: "Cómic", poster: "https://i1.whakoom.com/large/0f/37/7650430da5e7455c9db07fce53acae06.jpg" },
+    { titulo: "Star Wars: Las Guerras Clon #4 (Ovni)", categoria: "swc-legends", editorial: "ovni", tipo: "Cómic", poster: "https://i1.whakoom.com/large/30/16/13f5481c79e348f3b6cdc345b5eace9e.jpg" },
+    { titulo: "Star Wars: Las Guerras Clon #5 (Ovni)", categoria: "swc-legends", editorial: "ovni", tipo: "Cómic", poster: "https://i1.whakoom.com/large/2d/0e/369dac6e00ea46acbcb7417d63b211e3.jpg" },
+    { titulo: "Star Wars: Las Guerras Clon #6 (Ovni)", categoria: "swc-legends", editorial: "ovni", tipo: "Cómic", poster: "https://i1.whakoom.com/large/37/10/f65294b0ad374295a2ca1ed4b15dfe9e.jpg" },
+    { titulo: "Star Wars: Las Guerras Clon (rústica) #1 (Ovni)", categoria: "swc-legends", editorial: "ovni", tipo: "Cómic", poster: "https://i1.whakoom.com/large/2d/3b/fd1e79302c58478da0c2ea97a39e9bb8.jpg" },
+    { titulo: "Star Wars: Las Guerras Clon (rústica) #2 (Ovni)", categoria: "swc-legends", editorial: "ovni", tipo: "Cómic", poster: "https://i1.whakoom.com/large/10/2d/73dc50dec3a241da90183e2343d0e116.jpg" },
+    { titulo: "Star Wars: Las Guerras Clon (rústica) #3 (Ovni)", categoria: "swc-legends", editorial: "ovni", tipo: "Cómic", poster: "https://i1.whakoom.com/large/1d/0c/7c76fa5a1d374e7baa38039285c1819f.jpg" },
+    { titulo: "Star Wars: Las Guerras Clon (rústica) #4 (Ovni)", categoria: "swc-legends", editorial: "ovni", tipo: "Cómic", poster: "https://i1.whakoom.com/large/0c/0c/48f04ce2091a4732a3b54587a949ef4c.jpg" },
+    { titulo: "Star Wars: Aventuras en las Guerras Clónicas #1 (Gárgola)", categoria: "swc-legends", editorial: "gargola", tipo: "Cómic", poster: "https://i1.whakoom.com/large/1e/17/3a4bdf7d7afc419890068699f152b7ea.jpg" },
+    { titulo: "Star Wars: Aventuras en las Guerras Clónicas #2 (Gárgola)", categoria: "swc-legends", editorial: "gargola", tipo: "Cómic", poster: "https://i1.whakoom.com/large/13/28/1d85482aca274256b4ce2967081f1955.jpg" },
+    { titulo: "Star Wars: Aventuras en las Guerras Clónicas #3 (Gárgola)", categoria: "swc-legends", editorial: "gargola", tipo: "Cómic", poster: "https://i1.whakoom.com/large/22/3f/d4b62e4f2abb4467bc901791924f8d23.jpg" },
+    { titulo: "Star Wars: Aventuras en las Guerras Clónicas #4 (Gárgola)", categoria: "swc-legends", editorial: "gargola", tipo: "Cómic", poster: "https://i1.whakoom.com/large/3a/0a/b5a197d21a654862ab9d469410f00138.jpg" },
+    { titulo: "Star Wars: Aventuras en las Guerras Clónicas #5 (Gárgola)", categoria: "swc-legends", editorial: "gargola", tipo: "Cómic", poster: "https://i1.whakoom.com/large/39/15/9ce4d9a6eede49ac9cc2397afc2b7125.jpg" },
+    { titulo: "Star Wars: Aventuras en las Guerras Clónicas #6 (Gárgola)", categoria: "swc-legends", editorial: "gargola", tipo: "Cómic", poster: "https://i1.whakoom.com/large/07/2f/f8440b96ef3f4b65adfd88a0796f7353.jpg" },
+    { titulo: "Colección Prestige Star Wars Leyendas #11 (Clarín)", categoria: "swc-legends", editorial: "clarin", tipo: "Cómic", poster: "https://i1.whakoom.com/large/00/2f/864fe2af40c3482ca12205990efb6ee9.jpg" },
+    { titulo: "Colección Prestige Star Wars Leyendas #12 (Clarín)", categoria: "swc-legends", editorial: "clarin", tipo: "Cómic", poster: "https://i1.whakoom.com/large/26/32/1553a242cdd1432295a53896b6124fd8.jpg" },
+    { titulo: "Colección Prestige Star Wars Leyendas #13 (Clarín)", categoria: "swc-legends", editorial: "clarin", tipo: "Cómic", poster: "https://i1.whakoom.com/large/32/12/8a9f19df0aa34353929c4b2276515eae.jpg" },
+    { titulo: "Colección Prestige Star Wars Leyendas #14 (Clarín)", categoria: "swc-legends", editorial: "clarin", tipo: "Cómic", poster: "https://i1.whakoom.com/large/23/06/23ec53838b7a439890179adfe1551dce.jpg" },
+    { titulo: "Colección Prestige Star Wars Leyendas #15 (Clarín)", categoria: "swc-legends", editorial: "clarin", tipo: "Cómic", poster: "https://i1.whakoom.com/large/3f/1d/0234b030e2bd464da309e2d335e15852.jpg" },
+    { titulo: "Star Wars: Darth Maul - Pena de muerte (Ovni)", categoria: "swc-legends", editorial: "ovni", tipo: "Cómic", poster: "https://i1.whakoom.com/large/10/06/533f78c63c35402787e57004a9c601e3.jpg" },
+    { titulo: "Colección Prestige Star Wars Leyendas #7 (Clarín)", categoria: "swc-legends", editorial: "clarin", tipo: "Cómic", poster: "https://i1.whakoom.com/large/18/02/4c05349ea8fc4f2da6f4766a3a39a4bf.jpg" },
+    { titulo: "Colección Prestige Star Wars Leyendas #8 (Clarín)", categoria: "swc-legends", editorial: "clarin", tipo: "Cómic", poster: "https://i1.whakoom.com/large/09/2a/9beefc68cd074abe994166d09f4b6947.jpg" },
+    { titulo: "Star Wars Episodio III: La venganza de los Sith (Gárgola)", categoria: "swc-legends", editorial: "gargola", tipo: "Cómic", poster: "https://i1.whakoom.com/large/0e/3f/04041ebe129c4d66a8dd0c0d5b32fda7.jpg" },
+    { titulo: "Star Wars: Purga (Ovni)", categoria: "swc-legends", editorial: "ovni", tipo: "Cómic", poster: "https://i1.whakoom.com/large/11/22/7d050a747bbe4b27a871fa3923557e91.jpg" },
+    { titulo: "Star Wars: La Obsesión de Darth Vader (Ovni)", categoria: "swc-legends", editorial: "ovni", tipo: "Cómic", poster: "https://i1.whakoom.com/large/14/1c/71782761590a4b8cbe48da32c7975d86.jpg" },
+    { titulo: "Star Wars: Darth Vader #1 (Gárgola)", categoria: "swc-legends", editorial: "gargola", tipo: "Cómic", poster: "https://i1.whakoom.com/large/2b/1b/d7e545abeeb247a18c8c54d3ed1f1736.jpg" },
+    { titulo: "Star Wars: Darth Vader #2 (Gárgola)", categoria: "swc-legends", editorial: "gargola", tipo: "Cómic", poster: "https://i1.whakoom.com/large/1b/3e/8f97d719a5aa4490a605b8ebeca5b1ca.jpg" },
+    { titulo: "Star Wars: Darth Vader (tomo único) (Gárgola)", categoria: "swc-legends", editorial: "gargola", tipo: "Cómic", poster: "https://i1.whakoom.com/large/13/06/6f2aeab7f9f243fca11cc8dd60b30096.jpg" },
+    { titulo: "Star Wars: Darth Maul - Hijo de Dathomir (Ovni)", categoria: "swc-legends", editorial: "ovni", tipo: "Cómic", poster: "https://i1.whakoom.com/large/08/00/6219ac606f2946e79ee3cb96f4fc2ec8.jpg" },
+    { titulo: "Colección Prestige Star Wars Leyendas #2 (Clarín)", categoria: "swc-legends", editorial: "clarin", tipo: "Cómic", poster: "https://i1.whakoom.com/large/0f/34/70e58f59822141928b7b142dda50e378.jpg" },
+    { titulo: "Colección Prestige Star Wars Leyendas #9 (Clarín)", categoria: "swc-legends", editorial: "clarin", tipo: "Cómic", poster: "https://i1.whakoom.com/large/0c/25/78e08b5451024cf48721152eab1e8c01.jpg" },
+    { titulo: "Colección Prestige Star Wars Leyendas #10 (Clarín)", categoria: "swc-legends", editorial: "clarin", tipo: "Cómic", poster: "https://i1.whakoom.com/large/1d/21/c7eacd844691477e91795df5539e0573.jpg" },
+    { titulo: "Star Wars: Darth Vader y el Comando Perdido (Ovni)", categoria: "swc-legends", editorial: "ovni", tipo: "Cómic", poster: "https://i1.whakoom.com/large/26/33/070f6dc22b8e40c39a65c6bdd89a9479.jpg" },
+    { titulo: "Star Wars: Darth Vader y la Prisión Fantasma (Ovni)", categoria: "swc-legends", editorial: "ovni", tipo: "Cómic", poster: "https://i1.whakoom.com/large/1f/1f/2c1f5153ce594d5a9aec92187ddedbd8.jpg" },
+    { titulo: "Star Wars: Darth Vader y el Noveno Asesino (Ovni)", categoria: "swc-legends", editorial: "ovni", tipo: "Cómic", poster: "https://i1.whakoom.com/large/2c/39/ddae6305c6b043f6b814547709c1f003.jpg" },
+    { titulo: "Star Wars: Darth Vader y el Llanto de las Sombras (Ovni)", categoria: "swc-legends", editorial: "ovni", tipo: "Cómic", poster: "https://i1.whakoom.com/large/1a/05/c748e59aa6ad4b81b69e41e2785d0eee.jpg" },
+    { titulo: "Colección Prestige Star Wars Leyendas #3 (Clarín)", categoria: "swc-legends", editorial: "clarin", tipo: "Cómic", poster: "https://i1.whakoom.com/large/30/12/3c48399def78463ca71fbd87bacdec1e.jpg" },
+    { titulo: "Colección Prestige Star Wars Leyendas #4 (Clarín)", categoria: "swc-legends", editorial: "clarin", tipo: "Cómic", poster: "https://i1.whakoom.com/large/2a/06/25758ee16f8b4efd821544862377ac77.jpg" },
+    { titulo: "Colección Prestige Star Wars Leyendas #5 (Clarín)", categoria: "swc-legends", editorial: "clarin", tipo: "Cómic", poster: "https://i1.whakoom.com/large/01/27/0dcec611dc9845d2a2f770a7a9f8d24d.jpg" },
+    { titulo: "Colección Prestige Star Wars Leyendas #6 (Clarín)", categoria: "swc-legends", editorial: "clarin", tipo: "Cómic", poster: "https://i1.whakoom.com/large/15/15/5e299784eb2e4cc1a263c98c73d31490.jpg" },
+    { titulo: "Star Wars: Leyendas #1 (Ovni)", categoria: "swc-legends", editorial: "ovni", tipo: "Cómic", poster: "https://i1.whakoom.com/large/1b/2c/62ac6246209449e99d2bc0f5f6a556e0.jpg" },
+    { titulo: "Star Wars: Leyendas #2 (Ovni)", categoria: "swc-legends", editorial: "ovni", tipo: "Cómic", poster: "https://i1.whakoom.com/large/25/39/5bf369f83f9849e38d4bec94235c2328.jpg" },
+    { titulo: "Star Wars: Leyendas #3 (Ovni)", categoria: "swc-legends", editorial: "ovni", tipo: "Cómic", poster: "https://i1.whakoom.com/large/23/21/35a929d1ffda4c53bdd85020130cbf34.jpg" },
+    { titulo: "Star Wars: Leyendas #4 (Ovni)", categoria: "swc-legends", editorial: "ovni", tipo: "Cómic", poster: "https://i1.whakoom.com/large/02/0e/f844f52aa6044af2909d0d32699453b9.jpg" },
+    { titulo: "Colección Prestige Star Wars Leyendas #1 (Clarín)", categoria: "swc-legends", editorial: "clarin", tipo: "Cómic", poster: "https://i1.whakoom.com/large/1e/1e/99999b4af11441719d6a40a3c4a383f5.jpg" },
+    { titulo: "Colección Imprescindibles Star Wars #4 (Ovni)", categoria: "swc-legends", editorial: "ovni", tipo: "Cómic", poster: "https://i1.whakoom.com/large/10/00/b51a2f9ec4d54f888c98549dc50817a1.jpg" },
+    { titulo: "Colección Imprescindibles Star Wars #1 (Ovni)", categoria: "swc-legends", editorial: "ovni", tipo: "Cómic", poster: "https://i1.whakoom.com/large/1a/2d/2140f8a3a6464c0185af949b765fa0a2.jpg" },
+    { titulo: "Colección Imprescindibles Star Wars #2 (Ovni)", categoria: "swc-legends", editorial: "ovni", tipo: "Cómic", poster: "https://i1.whakoom.com/large/2d/0a/a13a5a77fd6e437f913cbf7da45e64d6.jpg" },
+    { titulo: "Colección Imprescindibles Star Wars #3 (Ovni)", categoria: "swc-legends", editorial: "ovni", tipo: "Cómic", poster: "https://i1.whakoom.com/large/37/36/d90b059c5e914866be7d9ea4bf78107f.jpg" },
+    { titulo: "Star Wars: X-Wing - Líder Intrépido (Gárgola)", categoria: "swc-legends", editorial: "gargola", tipo: "Cómic", poster: "https://i1.whakoom.com/large/00/0b/c13ecbda218e4409bc4fe528b2d7bf43.jpg" },
+    { titulo: "Colección Imprescindibles Star Wars #5 (Ovni)", categoria: "swc-legends", editorial: "ovni", tipo: "Cómic", poster: "https://i1.whakoom.com/large/24/0d/74de7e0aa4fc475e8a7e1e14e75dff29.jpg" },
+    { titulo: "Colección Imprescindibles Star Wars #6 (Ovni)", categoria: "swc-legends", editorial: "ovni", tipo: "Cómic", poster: "https://i1.whakoom.com/large/12/06/87ad9607f14a465a9d91541adda31d3a.jpg" },
+
+    // Star Wars: fuera de continuidad y antologías
+    { titulo: "Darth Vader e hijo (Planeta)", categoria: "swc-otros", editorial: "planeta", tipo: "Cómic", poster: "https://i1.whakoom.com/large/1c/37/bd54cbf92939443e84e65be02391b7ea.jpg" },
+    { titulo: "Star Wars: Historias de la Guerra de las Galaxias #1 (Gárgola)", categoria: "swc-otros", editorial: "gargola", tipo: "Cómic", poster: "https://i1.whakoom.com/large/09/03/120140c66d424a7ea717096d7dd24017.jpg" },
+    { titulo: "Star Wars: Historias de la Guerra de las Galaxias #2 (Gárgola)", categoria: "swc-otros", editorial: "gargola", tipo: "Cómic", poster: "https://i1.whakoom.com/large/08/32/7d5d11fe562741b3a66c038512569247.jpg" },
+    { titulo: "Star Wars: Historias de la Guerra de las Galaxias #3 (Gárgola)", categoria: "swc-otros", editorial: "gargola", tipo: "Cómic", poster: "https://i1.whakoom.com/large/2d/25/aeea9c8fd0db4043b7539fac1726132e.jpg" },
+
     // --- ROAD TO DOOMSDAY (ordenado por fecha de estreno) ---
     { titulo: "X-Men (2000)", categoria: "doomsday", tier: 3, tipo: "Película", fichaTecnicaId: "xmen-2000", poster: "https://i.pinimg.com/736x/f9/7c/3f/f97c3f94f67ca6fd6ae7ad0470d6d553.jpg" },
     { titulo: "X2: X-Men United", categoria: "doomsday", tier: 3, tipo: "Película", fichaTecnicaId: "x2-xmen-united", poster: "https://m.media-amazon.com/images/I/714SAYP7EQL.AC_UF894,1000_QL80.jpg" },
@@ -10823,6 +10919,15 @@ const colecciones = [
         peliculas: []
     },
     {
+        id: "starwars-comics-hub",
+        etiqueta: "Colección",
+        titulo: "Star Wars (cómics argentinos)",
+        categoria: "comics",
+        poster: "https://i1.whakoom.com/large/13/1b/cb981db1374e45df909b472c885cee93.jpg",
+        esContenedor: true,
+        peliculas: []
+    },
+    {
         id: "dc-heroes-y-villanos-salvat",
         etiqueta: "Colección",
         titulo: "DC Colección de Héroes y Villanos",
@@ -11243,6 +11348,36 @@ const colecciones = [
         poster: "https://i1.whakoom.com/large/3f/31/e7f3fe9cc75f4a4f8b4d3da0824b9cf7.jpg",
         esContenedor: true,
         atajoId: "vertigo-dc-orden",
+        peliculas: []
+    },
+    {
+        id: "swc-canon",
+        etiqueta: "Cómic",
+        titulo: "Star Wars: Canon (Disney)",
+        categoria: "starwars-comics-hub",
+        poster: "https://i1.whakoom.com/large/08/18/24580ad09f244ab0815c3e2369cf96bf.jpg",
+        esContenedor: true,
+        progresoCategoria: "swc-canon",
+        peliculas: []
+    },
+    {
+        id: "swc-legends",
+        etiqueta: "Cómic",
+        titulo: "Star Wars: Legends",
+        categoria: "starwars-comics-hub",
+        poster: "https://i1.whakoom.com/large/1e/1e/99999b4af11441719d6a40a3c4a383f5.jpg",
+        esContenedor: true,
+        progresoCategoria: "swc-legends",
+        peliculas: []
+    },
+    {
+        id: "swc-otros",
+        etiqueta: "Cómic",
+        titulo: "Star Wars: Antologías y fuera de continuidad",
+        categoria: "starwars-comics-hub",
+        poster: "https://i1.whakoom.com/large/1c/37/bd54cbf92939443e84e65be02391b7ea.jpg",
+        esContenedor: true,
+        progresoCategoria: "swc-otros",
         peliculas: []
     },
     {
@@ -13898,6 +14033,10 @@ function renderizarColecciones() {
         "ind-eternauta": "seccion-ind-eternauta",
         "ind-planeta": "seccion-ind-planeta",
         "ind-nacional": "seccion-ind-nacional",
+        "starwars-comics-hub": "seccion-starwars-comics-hub",
+        "swc-canon": "seccion-swc-canon",
+        "swc-legends": "seccion-swc-legends",
+        "swc-otros": "seccion-swc-otros",
         "vertigo-dc-orden": "seccion-vertigo-dc-orden",
         "antes-de-watchmen-orden": "seccion-antes-de-watchmen-orden",
         "invencible-ovni-orden": "seccion-invencible-ovni-orden",
@@ -14885,6 +15024,10 @@ function renderizarContenido() {
         "ind-eternauta": "seccion-ind-eternauta",
         "ind-planeta": "seccion-ind-planeta",
         "ind-nacional": "seccion-ind-nacional",
+        "starwars-comics-hub": "seccion-starwars-comics-hub",
+        "swc-canon": "seccion-swc-canon",
+        "swc-legends": "seccion-swc-legends",
+        "swc-otros": "seccion-swc-otros",
         "vertigo-dc-orden": "seccion-vertigo-dc-orden",
         "antes-de-watchmen-orden": "seccion-antes-de-watchmen-orden",
         "saga-halloween": "seccion-saga-halloween",
@@ -68676,6 +68819,22 @@ if (btnVolverIndependientesHub) {
     }
 });
 
+// STAR WARS (cómics): botones "Volver" (subcolecciones -> hub Star Wars -> Cómics)
+const btnVolverStarwarsHub = document.getElementById('btn-volver-starwars-comics-hub');
+if (btnVolverStarwarsHub) {
+    btnVolverStarwarsHub.addEventListener('click', () => {
+        cambiarSeccion(document.getElementById('seccion-comics'));
+    });
+}
+["swc-canon", "swc-legends", "swc-otros"].forEach(id => {
+    const btn = document.getElementById('btn-volver-' + id);
+    if (btn) {
+        btn.addEventListener('click', () => {
+            cambiarSeccion(document.getElementById('seccion-starwars-comics-hub'));
+        });
+    }
+});
+
 const btnVolver_vertigo_dc_orden = document.getElementById('btn-volver-vertigo-dc-orden');
 if(btnVolver_vertigo_dc_orden) {
     btnVolver_vertigo_dc_orden.addEventListener('click', () => {
@@ -69797,6 +69956,43 @@ const RECOPILA_INDEP = {
     "Afterimage in Slow Motion Vol. 2": "Incluye el relato extra «El aroma de olivos dulces»",
     "Mitos Nórdicos Vol. 2": "Mitos nórdicos II #1-6",
     "Angela Della Morte (edición integral)": "Angela della Morte vol. 1 y 2 y galería de contenido adicional"
+};
+
+// "Contiene" de los cómics de STAR WARS (ediciones argentinas), tal como figura en la ficha de Whakoom (22/12/2026).
+// Solo se cargan los que la ficha detalla; el resto queda sin dato (no se inventa). Mapa documental (no se muestra en la tarjeta).
+const RECOPILA_STARWARS = {
+    "Star Wars: Darth Vader - Lord Oscuro #1 (Planeta)": "Darth Vader Vol 2 1 (June 7, 2017) - 6 (October 4, 2017) USA",
+    "Star Wars: Darth Vader - Lord Oscuro #2 (Planeta)": "Darth Vader Vol 2 7 (November 1, 2017) - 12 (February 28, 2018) USA",
+    "Star Wars: Darth Vader - Lord Oscuro #4 (Planeta)": "Star Wars Darth Vader: dark lord of the sith #19-25",
+    "Star Wars #2 (Ovni)": "Star Wars #7-12 USA",
+    "Star Wars: Darth Vader #1 (Planeta)": "Darth Vader Vol 1 1 (February 11, 2015) - 6 (June 3, 2015) USA",
+    "Star Wars: Darth Vader #2 (Planeta)": "Darth Vader Vol 1 7 (July 1, 2015) - 12 (November 11, 2015) USA",
+    "Star Wars: Darth Vader #3 (Planeta)": "Darth Vader Vol 1 13 (November 25, 2015) - 19 (April 13, 2016) USA",
+    "Star Wars: Darth Vader #4 (Planeta)": "Darth Vader Vol 1 20 (May 11, 2016) - 25 (October 12, 2016) USA",
+    "Star Wars: Darth Vader #2 (Ovni)": "Star Wars: Darth Vader #7-12",
+    "Star Wars: Imperio Quebrado (Ovni)": "Star Wars: Shattered Empire #1-4 USA, publicado por Marvel Comics",
+    "Colección Prestige Star Wars Leyendas #11 (Clarín)": "Star Wars: Blood Ties: A tale of Jango and Boba Fett #1-3",
+    "Colección Prestige Star Wars Leyendas #12 (Clarín)": "Star Wars: Blood Ties: A tale of Jango and Boba Fett #4, Boba Fett Overkill y Boba Fett - Agent of Doom",
+    "Colección Prestige Star Wars Leyendas #13 (Clarín)": "Star Wars: Republic #55-57",
+    "Colección Prestige Star Wars Leyendas #14 (Clarín)": "Star Wars: Republic #58-61",
+    "Colección Prestige Star Wars Leyendas #15 (Clarín)": "Star Wars: Republic #62 y Star Wars Jedi: Yoda",
+    "Colección Prestige Star Wars Leyendas #7 (Clarín)": "Star Wars: Republic #78-80",
+    "Colección Prestige Star Wars Leyendas #8 (Clarín)": "Star Wars: Republic #81-83",
+    "Star Wars: Purga (Ovni)": "Star Wars: Purge, Star Wars: Purge: Seconds to Die, Star Wars: Purge: The Hidden Blade, Star Wars: Purge: The Tyrant’s Fist, Part 1, Star Wars: Purge: The Tyrant’s Fist, Part 2",
+    "Colección Prestige Star Wars Leyendas #2 (Clarín)": "Star Wars: Purge — Tyrant's Fist #1-2 y Star Wars: Empire #22 — Alone Together",
+    "Colección Prestige Star Wars Leyendas #9 (Clarín)": "Star Wars: Dark Times #1-3",
+    "Colección Prestige Star Wars Leyendas #10 (Clarín)": "Star Wars: Dark Times #4-5, Star Wars: Republic #64",
+    "Colección Prestige Star Wars Leyendas #3 (Clarín)": "Star Wars: Empire #29-30 y #32",
+    "Colección Prestige Star Wars Leyendas #4 (Clarín)": "Star Wars: Empire #33-34 y Star Wars: Empire #5: Princess Warrior",
+    "Colección Prestige Star Wars Leyendas #5 (Clarín)": "Star Wars: Empire #6: Princess Warrior, Star Wars: Rebellion: My brother, my enemy #1-2",
+    "Colección Prestige Star Wars Leyendas #6 (Clarín)": "Star Wars: Rebellion: My brother, my enemy #3-5",
+    "Colección Prestige Star Wars Leyendas #1 (Clarín)": "Golpe Rebelde (Rebel Heist #1-4)",
+    "Colección Imprescindibles Star Wars #4 (Ovni)": "Star Wars: Shadows of the Empire #1-6",
+    "Colección Imprescindibles Star Wars #1 (Ovni)": "Star Wars: Heir to the Empire #1-6",
+    "Colección Imprescindibles Star Wars #2 (Ovni)": "Star Wars: Dark Force Rising #1-6",
+    "Colección Imprescindibles Star Wars #3 (Ovni)": "Star Wars: The Last Command #1-6",
+    "Colección Imprescindibles Star Wars #5 (Ovni)": "Star Wars: Dark Empire #1-6",
+    "Colección Imprescindibles Star Wars #6 (Ovni)": "Star Wars: Dark Empire 2 #1-6 y Star Wars: Empire's End #1-2"
 };
 
 // Productos de Ovni que todavía no están cargados en el sitio. Si se agregan,
