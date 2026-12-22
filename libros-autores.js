@@ -8,7 +8,7 @@
     // Clave: título en español tal como figura en el sitio (sin "Autor (año): ").
     const POPULARIDAD_LIBROS = {
         "Stephen King": {
-            "Carrie": 912026, "El resplandor": 1796233, "Ronda nocturna": 206080, "Apocalipsis": 872852,
+            "Carrie": 912026, "El resplandor": 1796233, "El umbral de la noche": 206080, "Apocalipsis": 872852,
             "La zona muerta": 257362, "Ojos de fuego": 255500, "Cujo": 336020, "Las cuatro estaciones": 227881,
             "El pistolero (La Torre Oscura I)": 688064, "Christine": 272834, "Cementerio de animales": 747898,
             "El ciclo del hombre lobo": 69143, "El talismán (con Peter Straub)": 152227, "Los ojos del dragón": 151350,
@@ -16,7 +16,7 @@
             "Los Tommyknockers": 170744, "Las cuatro después de medianoche": 117616,
             "Las tierras baldías (La Torre Oscura III)": 258647, "La tienda": 290932, "El juego de Gerald": 185853,
             "Dolores Claiborne": 179133, "Insomnio": 173905, "Rose Madder": 128579, "La milla verde": 384513,
-            "Desesperación": 158700, "Mago y cristal (La Torre Oscura IV)": 229879, "Bag of Bones": 216974,
+            "Desesperación": 158700, "Mago y cristal (La Torre Oscura IV)": 229879, "Un saco de huesos": 216974,
             "La chica que amaba a Tom Gordon": 186552, "Corazones en la Atlántida": 106078, "Cazador de sueños": 190797,
             "Casa negra (con Peter Straub)": 75463, "Todo es eventual": 112168, "Buick 8: un coche perverso": 77357,
             "Lobos del Calla (La Torre Oscura V)": 210246, "Canción de Susannah (La Torre Oscura VI)": 183362,
@@ -26,7 +26,7 @@
             "Joyland": 190257, "Revival": 147883, "Quien pierde paga": 200603, "El bazar de los malos sueños": 70605,
             "Fin de guardia": 166748, "Bellas durmientes (con Owen King)": 99301,
             "La caja de botones de Gwendy (con Richard Chizmar)": 84070, "El visitante": 407619, "Elevación": 168129,
-            "El instituto": 368199, "La sangre manda": 137632, "Más tarde": 159438, "Billy Summers": 205837,
+            "El instituto": 368199, "La sangre manda": 137632, "Después": 159438, "Billy Summers": 205837,
             "La última misión de Gwendy (con Richard Chizmar)": 24136, "Cuento de hadas": 362995, "Holly": 206790,
             "Si te gusta la oscuridad": 99539, "Never Flinch": 85535, "El misterio de Salem's Lot": 698531,
             "La mitad oscura": 157105, "22/11/63": 726662, "Doctor Sueño": 312935, "Mr. Mercedes": 397210,
@@ -37,13 +37,13 @@
         },
         "George R. R. Martin": {
             "Una canción para Lya (A Song for Lya)": 2449, "Muerte de la luz": 8207, "Nightflyers": 11055,
-            "Los reyes de la arena (Sandkings)": 6636, "Windhaven (con Lisa Tuttle)": 8001,
-            "Sueño del Fevre": 34470, "El rag del Armagedón": 4773, "Portraits of His Children": 804,
+            "Los reyes de la arena (Sandkings)": 6636, "Windhaven (novela gráfica, con Lisa Tuttle)": 8001,
+            "Sueño del Fevre": 34470, "El rag del Armagedón": 4773, "Retratos de sus hijos": 804,
             "Los viajes de Tuf": 13992, "Juego de tronos (Canción de hielo y fuego 1)": 2843093,
             "Choque de reyes (Canción de hielo y fuego 2)": 1062097, "El caballero errante (Dunk y Egg)": 34444,
             "Tormenta de espadas (Canción de hielo y fuego 3)": 878622, "Dreamsongs": 5302,
             "Festín de cuervos (Canción de hielo y fuego 4)": 819908,
-            "Hunter's Run (con Gardner Dozois y Daniel Abraham)": 3903,
+            "La huida del cazador (con Gardner Dozois y Daniel Abraham)": 3903,
             "Danza de dragones (Canción de hielo y fuego 5)": 761802,
             "El caballero de los Siete Reinos (Dunk y Egg)": 158741, "Fuego y Sangre": 161929,
             "El mundo de hielo y fuego": 43981
@@ -93,7 +93,9 @@
             "Dioses egipcios": 5529,
             "Héroes nórdicos": 12955,
             "La maldición del Campamento Júpiter": 9171,
-            "La corte de la muerte (Nico di Angelo 2)": 13798
+            "La corte de la muerte (Nico di Angelo 2)": 13798,
+            "Maldiciones y mitos": 2104,
+            "La profecía del rayo y las estrellas (Nico di Angelo 1)": 73470
         },
         "J.K. Rowling": {
             "Harry Potter y la piedra filosofal": 11952202,
@@ -116,7 +118,9 @@
             "El gusano de seda (Robert Galbraith)": 304425,
             "Sangre turbia (Robert Galbraith)": 155738,
             "Un corazón tan negro (Robert Galbraith)": 124342,
-            "La tumba veloz (Robert Galbraith)": 120916
+            "La tumba veloz (Robert Galbraith)": 120916,
+            "El oficio del mal (Robert Galbraith)": 237862,
+            "Blanco letal (Robert Galbraith)": 194810
         }
     };
 
