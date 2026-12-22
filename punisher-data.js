@@ -115,7 +115,8 @@ const PUNISHER_PORTADAS = {
     "pun-assassins": {"#1":"https://comicvine.gamespot.com/a/uploads/scale_medium/0/1808/1072258-the_punisher___assassin_s_guild___00___fc.jpg"},
     "pun-moors": {"#1":"https://comicvine.gamespot.com/a/uploads/scale_medium/5/51078/943369-imagehandler.ashx.jpeg"},
     "pun-preview": {"#2":"https://comicvine.gamespot.com/a/uploads/scale_medium/0/4/13431-2774-15064-1-marvel-preview.jpg"},
-    "pun-superaction": {"#1":"https://comicvine.gamespot.com/a/uploads/scale_medium/3/37015/739090-super_action1.jpg"}
+    "pun-superaction": {"#1":"https://comicvine.gamespot.com/a/uploads/scale_medium/3/37015/739090-super_action1.jpg"},
+    "pun-ddvspun": {"#1":"https://comicvine.gamespot.com/a/uploads/scale_medium/0/1867/677212-dvp1.jpg","#2":"https://comicvine.gamespot.com/a/uploads/scale_medium/0/1867/677215-dvp2.jpg","#3":"https://comicvine.gamespot.com/a/uploads/scale_medium/0/1867/677229-dvp3.jpg","#4":"https://comicvine.gamespot.com/a/uploads/scale_medium/0/1867/678325-dvp4.jpg","#5":"https://comicvine.gamespot.com/a/uploads/scale_medium/0/1867/678296-dvp5.jpg","#6":"https://comicvine.gamespot.com/a/uploads/scale_medium/11/110017/2764455-00daredevil_vs_punisher_6_cover.jpg"}
 };
 const PUNISHER_SERIES = [
     // Orígenes (Amazing Spider-Man #129 está en el run de Spider-Man)

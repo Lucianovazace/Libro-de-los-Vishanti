@@ -19,7 +19,8 @@ const DOOM_PATROL_PORTADAS = {
     "dpt-v6": {"#1":"2b/1f/c01bda3942d249c4891cf9b4c630fa67","#2":"24/1b/9d6ed85a45d9406dacaa08461e57a34a","#3":"3e/24/36ca4092429f485bb8f49e39e5bbdb6e","#4":"1c/10/de822bd8b0d241ffae18ab70a9152541","#5":"0e/35/a11e2b17107b49b3851450572dd065c2","#6":"12/29/f6352d7de44c46289ab1d8fdb927019d","#7":"27/05/b21073bd44d5482db5a35ed5b06e3f09","#8":"15/1a/ece1aee420cc458baab59c56a4b325ad","#9":"28/2f/f4ad12615afb44c2879a0b88cb5177fe","#10":"0b/29/cc641eb8a5b64e17970a2a2c32d04328","#11":"36/27/d111683171d44dfeb0284d57782d3a87","#12":"23/0f/79541b5b46624b74b2d6a97f6cf3722e"},
     "dpt-wotw": {"#1":"19/21/30f378b00434418b9140aa1e3baa1d8e","#2":"10/19/051691feb3014d2da242c1658c3560bc","#3":"02/39/5a5f5d6ebe974d038bdfc56258a2fb98","#4":"1f/05/a8a198865e244cdb8c974e0083721b80","#5":"13/3e/78229e4389584784bde9dc75c02a1f58","#6":"37/0f/9309f5268a984e4bad5f6390ca3cdc44","#7":"00/0f/f02fd5646c2a42c291ede677445289af"},
     "dpt-unstoppable": {"#1":"14/2e/cac7d90c4171429cb23bfce56e311ec2","#2":"38/31/8468f737198b47ad9f51ea77bd152a40","#3":"12/37/d56f15ff5b6b446684cb82cece3b1912","#4":"1f/2c/56962a57ad954ef5b5e2f4c513cc0c34","#5":"34/2b/76db409ad1c04dca91c49e37fec8472b","#6":"3e/00/a872d5f3c1154f7f88fcd66111fb8ca6","#7":"2d/29/a5eff9ad9e9d4962a3d02dddc5d9b5be"},
-    "dpt-especiales": {"Doom Force Special #1":"16/00/31edaf21ecac46088801da3e42922785"}
+    "dpt-especiales": {"Doom Force Special #1":"16/00/31edaf21ecac46088801da3e42922785"},
+    "dpt-milk-wars": {"#1":"https://comicvine.gamespot.com/a/uploads/scale_medium/6/67663/6303571-01.jpg"}
 };
 const DOOM_PATROL_SERIES = [
     // false: Whakoom no trae la serie; 6 números (#80-85, jun. 1963 - feb. 1964) según DCU Guide y Crushing Krisis; la Doom Patrol debuta en #80 y la serie pasa a llamarse Doom Patrol con #86.

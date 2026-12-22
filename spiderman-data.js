@@ -136,7 +136,8 @@ const SPIDERMAN_PORTADAS = {
     "sm-2099-meets": {"#1":"26/3d/d9843519503c4102bb7b26503b17c23c"},
     "sm-2099-exodus-alpha": {"#1":"2e/20/a9184420a57d4901b65b6b8a68dda6a0"},
     "sm-2099-exodus-omega": {"#1":"31/3a/e15effc2296f4a01b637cc4f52dae2af"},
-    "sm-black-cat": {"#1":"https://comicvine.gamespot.com/a/uploads/scale_medium/0/9116/1266780-1.jpg","#2":"https://comicvine.gamespot.com/a/uploads/scale_medium/4/49017/1317940-black_cat_cover_2.jpg","#3":"https://comicvine.gamespot.com/a/uploads/scale_medium/6/67663/1372826-03.jpg","#4":"https://comicvine.gamespot.com/a/uploads/scale_medium/7/74140/1455755-bc_01.jpg"}
+    "sm-black-cat": {"#1":"https://comicvine.gamespot.com/a/uploads/scale_medium/0/9116/1266780-1.jpg","#2":"https://comicvine.gamespot.com/a/uploads/scale_medium/4/49017/1317940-black_cat_cover_2.jpg","#3":"https://comicvine.gamespot.com/a/uploads/scale_medium/6/67663/1372826-03.jpg","#4":"https://comicvine.gamespot.com/a/uploads/scale_medium/7/74140/1455755-bc_01.jpg"},
+    "sm-the-list": {"#1":"https://comicvine.gamespot.com/a/uploads/scale_medium/5/52045/1030675-drlistasm001_dc11_0001.jpg"}
 };
 // Atajos: anuales "Annual #a" a "Annual #b" con su era.
 const _smAnuales = (a, b, era) => Array.from({ length: b - a + 1 }, (_, i) => ["Annual #" + (a + i), era]);

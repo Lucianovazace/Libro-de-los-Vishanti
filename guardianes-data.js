@@ -72,7 +72,8 @@ const GUARDIANES_PORTADAS = {
     "gdg-preview": {"#4":"https://comicvine.gamespot.com/a/uploads/scale_medium/6/67663/3968788-04.jpg"},
     "gdg-wok-spotlight": {"#1":"https://comicvine.gamespot.com/a/uploads/scale_medium/5/52212/992861-ms_war_of_kings.jpg"},
     "gdg-groot": {"#1":"https://comicvine.gamespot.com/a/uploads/scale_medium/6/67663/4598378-01.jpg","#2":"https://comicvine.gamespot.com/a/uploads/scale_medium/6/67663/4657339-02.jpg","#3":"https://comicvine.gamespot.com/a/uploads/scale_medium/6/67663/4726129-03.jpg","#4":"https://comicvine.gamespot.com/a/uploads/scale_medium/6/67663/4778938-04.jpg","#5":"https://comicvine.gamespot.com/a/uploads/scale_medium/6/67663/4838875-05.jpg","#6":"https://comicvine.gamespot.com/a/uploads/scale_medium/6/67663/4924216-06.jpg"},
-    "gdg-wanted": {"#1":"https://comicvine.gamespot.com/a/uploads/scale_medium/6/67663/3930271-01.jpg"}
+    "gdg-wanted": {"#1":"https://comicvine.gamespot.com/a/uploads/scale_medium/6/67663/3930271-01.jpg"},
+    "gdg-ann": {"#1":"https://comicvine.gamespot.com/a/uploads/scale_medium/0/77/108866-18137-108532-1-annihilation.jpg","#2":"https://comicvine.gamespot.com/a/uploads/scale_medium/11/110017/2945015-annihilation2_001.jpg","#3":"https://comicvine.gamespot.com/a/uploads/scale_medium/0/77/108925-18137-108534-1-annihilation.jpg","#4":"https://comicvine.gamespot.com/a/uploads/scale_medium/11/110017/2779248-annihilation4_001.jpg","#5":"https://comicvine.gamespot.com/a/uploads/scale_medium/11/110017/2779271-annihilation5_001.jpg","#6":"https://comicvine.gamespot.com/a/uploads/scale_medium/0/40/89943-18137-106331-1-annihilation.jpg"}
 };
 const GUARDIANES_SERIES = [
     // Guardianes originales (Vance Astro, Martinex, Charlie-27, Yondu) 1969-1977

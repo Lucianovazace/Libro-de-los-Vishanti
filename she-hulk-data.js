@@ -28,7 +28,9 @@ const SHE_HULK_PORTADAS = {
     "shk-sensational10": {"#1":"3c/0f/c94c8e9cfd614bd0829219cedd7751a7"},
     "shk-ann19": {"#1":"02/16/288f8e48e7f245dab679fab9053bdcfa"},
     "shk-imperial": {"#1":"08/3b/e934fc373b804ca0bb02ea6fa20f58b0"},
-    "shk-foth": {"#1":"24/3d/d4cd1c920aa44f10a54a8957fa179977","#2":"22/38/14240baa57f24f1d94814d1c15e6bc40","#3":"3c/09/8be431e27bc8461daac09cefc7564f44"}
+    "shk-foth": {"#1":"24/3d/d4cd1c920aa44f10a54a8957fa179977","#2":"22/38/14240baa57f24f1d94814d1c15e6bc40","#3":"3c/09/8be431e27bc8461daac09cefc7564f44"},
+    "shk-ceremony": {"#1":"https://comicvine.gamespot.com/a/uploads/scale_medium/6/67663/6477802-9058832822-68607.jpg","#2":"https://comicvine.gamespot.com/a/uploads/scale_medium/6/67663/6477803-9674295888-68608.jpg"},
+    "shk-thing": {"#1":"https://comicvine.gamespot.com/a/uploads/scale_medium/0/1867/973963-thingsh1.jpg"}
 };
 const SHE_HULK_SERIES = [
     // The Savage She-Hulk #1-25 (feb. 1980-feb. 1982), Whakoom/crushingkrisis. Los tomos lo citan "Savage She-Hulk".
