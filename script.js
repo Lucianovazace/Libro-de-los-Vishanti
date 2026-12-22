@@ -11446,29 +11446,29 @@ const colecciones = [
             { titulo: "Green Lantern: First Flight", poster: "https://image.tmdb.org/t/p/original/g2nlapGaanfxsVhPWHth8FAdNrm.jpg" },
             { titulo: "Superman/Batman: Public Enemies", poster: "https://image.tmdb.org/t/p/w500/izvMc22ywSLFWUXZEIuJJ8dms75.jpg" },
             { titulo: "Superman/Batman: Apocalypse", poster: "https://image.tmdb.org/t/p/original/3zZKtQAMcCWEq6EVh2mraJOAajY.jpg" },
-            { titulo: "Justice League: Crisis on Two Earths", poster: "https://m.media-amazon.com/images/M/MV5BNTVlMjI4NzQtNTU0MC00Y2UwLWJkOWMtYjNmMzI2MTgwZjY1XkEyXkFqcGc@.V1.jpg" },
-            { titulo: "Justice League: Doom", poster: "https://m.media-amazon.com/images/M/MV5BYmIwNjg5NjItZjRmZi00MDVlLThhYmQtNTBmNTRiY2I5Nzg1XkEyXkFqcGc@.V1_FMjpg_UX1000.jpg" },
-            { titulo: "Batman: Under the Red Hood", fichaTecnicaId: "batman-under-the-red-hood-2010", poster: "https://m.media-amazon.com/images/M/MV5BOTI2MWFkNjQtMzViMy00ZGJjLThiYzQtY2M2NDFhMTcxYzRhXkEyXkFqcGc@.V1_FMjpg_UX1000.jpg" },
-            { titulo: "All-Star Superman", poster: "https://m.media-amazon.com/images/M/MV5BNDM0Nzc3YjAtODIwMy00NWZiLTk4YzgtZGQ0OTk1ZDRhYmNkXkEyXkFqcGc@.V1.jpg" },
-            { titulo: "Green Lantern: Emerald Knights", poster: "https://m.media-amazon.com/images/M/MV5BY2QyZjVhM2EtNWM2NC00OTY1LTlhNTItYWZkNDFiYmJjYjljXkEyXkFqcGc@.V1.jpg" },
+            { titulo: "Justice League: Crisis on Two Earths", poster: "https://image.tmdb.org/t/p/w500/tN2lodc5g7Fkkus6I6Ch2tNTgb5.jpg" },
+            { titulo: "Justice League: Doom", poster: "https://image.tmdb.org/t/p/w500/jmEAGjDAIZdQQNASygPsATBgKBC.jpg" },
+            { titulo: "Batman: Under the Red Hood", fichaTecnicaId: "batman-under-the-red-hood-2010", poster: "https://image.tmdb.org/t/p/w500/7lmHqHg1rG9b4U8MjuyQjmJ7Qm0.jpg" },
+            { titulo: "All-Star Superman", poster: "https://image.tmdb.org/t/p/w500/cfVEMf0JgFEIG5i4gKHVac0CA2y.jpg" },
+            { titulo: "Green Lantern: Emerald Knights", poster: "https://image.tmdb.org/t/p/w500/weth8sLv9y8L9GsEyLRBUZewXUt.jpg" },
             { titulo: "Batman: Year One", poster: "https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p8859432_p_v10_al.jpg" },
-            { titulo: "Batman: The Dark Knight Returns Part 1", poster: "https://m.media-amazon.com/images/M/MV5BZDlhMmJiNGUtM2E2MS00ZmMxLWIyNjgtMGQ4NDBlZTliNmE4XkEyXkFqcGc@.V1.jpg" },
+            { titulo: "Batman: The Dark Knight Returns Part 1", poster: "https://image.tmdb.org/t/p/w500/rVr2Tdp2LcL3DheXUrVN345Myhg.jpg" },
             { titulo: "Batman: The Dark Knight Returns Part 2", poster: "https://static.wikia.nocookie.net/batman/images/b/bc/The_Dark_Knight_Returns_-_Part_1_Poster.jpg/revision/latest?cb=20220731083755" },
-            { titulo: "Superman vs. The Elite", poster: "https://m.media-amazon.com/images/M/MV5BNzRiMjc5ODktMjIxNi00YTVmLTk1Y2QtMmM5MDc4MzhjYjZkXkEyXkFqcGc@.V1.jpg" },
-            { titulo: "Superman: Unbound", poster: "https://m.media-amazon.com/images/M/MV5BMTkzMjczODQzMV5BMl5BanBnXkFtZTcwOTIyOTQ0OQ@@.V1_FMjpg_UX1000.jpg" },
+            { titulo: "Superman vs. The Elite", poster: "https://image.tmdb.org/t/p/w500/kozJARWRoGHlOu6UVCdVPD4n8Jm.jpg" },
+            { titulo: "Superman: Unbound", poster: "https://image.tmdb.org/t/p/w500/nnZKtmVSnueWd4pjk1BekLJxXRL.jpg" },
             { titulo: "Batman: Assault on Arkham", poster: "https://image.tmdb.org/t/p/original/7dF0MHMUMKdmCZdB1yPBbPSpokV.jpg" },
-            { titulo: "Justice League: Gods and Monsters", poster: "https://m.media-amazon.com/images/M/MV5BYWQzOGM5ZjctZGFhOS00MjcyLTgzZmEtNGVjZjczZmFhNWQyXkEyXkFqcGc@.V1_FMjpg_UX1000.jpg" },
+            { titulo: "Justice League: Gods and Monsters", poster: "https://image.tmdb.org/t/p/w500/9EoqQuEZKmQIYjexoUbkxMcMCVr.jpg" },
             { titulo: "Batman: The Killing Joke", poster: "https://cdng.europosters.eu/pod_public/1300/323460.jpg" },
             { titulo: "Batman: Gotham by Gaslight", poster: "https://i.ebayimg.com/images/g/oAIAAOSwv3NgYbIc/s-l1200.jpg" },
-            { titulo: "Superman: Red Son", poster: "https://m.media-amazon.com/images/M/MV5BNGM0YTQ3MzktZWQ0Mi00MWNhLWJlYTQtOGYxYzhmMDBmMzA0XkEyXkFqcGc@.V1.jpg" },
-            { titulo: "Batman: Soul of the Dragon", poster: "https://m.media-amazon.com/images/M/MV5BYzA4NmVhOTItNzg4MC00YTJjLTk5ZmMtYTJmY2NhM2ZiNmMyXkEyXkFqcGc@.V1_FMjpg_UX1000.jpg" },
-            { titulo: "Injustice Movie", poster: "https://i.pinimg.com/736x/10/3e/28/103e2858c657d918783491b46aababee.jpg" },
-            { titulo: "Catwoman: Hunted", poster: "https://m.media-amazon.com/images/M/MV5BNzQyNTIxZDgtMGI5NS00ZDk2LWJlOTItMmJmYzdhMDIzYzljXkEyXkFqcGc@.V1_FMjpg_UX1000.jpg" },
-            { titulo: "Batman and Superman: Battle of the Super Sons", poster: "https://m.media-amazon.com/images/M/MV5BNGRiMDYzMDQtMWI3ZC00MWEwLWJkYzYtNjQwNzZjODEzNmZiXkEyXkFqcGc@.V1_FMjpg_UX1000.jpg" },
+            { titulo: "Superman: Red Son", poster: "https://image.tmdb.org/t/p/w500/frSfz7olCSQsp2SmTyu2ciGGQiX.jpg" },
+            { titulo: "Batman: Soul of the Dragon", poster: "https://image.tmdb.org/t/p/w500/uDhnTtSxU5a8DtZdbbin3aZmkmU.jpg" },
+            { titulo: "Injustice Movie", poster: "https://image.tmdb.org/t/p/w500/rzrSeqqpm1BwJ3tcTznztBtLLSD.jpg" },
+            { titulo: "Catwoman: Hunted", poster: "https://image.tmdb.org/t/p/w500/iu01cvxs3eLQzra3YNF1pbpXIZa.jpg" },
+            { titulo: "Batman and Superman: Battle of the Super Sons", poster: "https://image.tmdb.org/t/p/w500/mvffaexT5kA3chOnGxwBSlRoshh.jpg" },
             { titulo: "Batman: The Doom That Came to Gotham", poster: "https://static.dc.com/2023-04/Movies_Thumb_BatmanDoomCame2Gotham.jpg" },
-            { titulo: "Crossover Justice League x RWBY Parte 1", poster: "https://m.media-amazon.com/images/M/MV5BNjE1ZWU2OWQtZTEwNS00ZDE2LTllMjgtZjA4YTNlMTQxYTUyXkEyXkFqcGc@.V1_FMjpg_UX1000.jpg" },
-            { titulo: "Crossover Justice League x RWBY Parte 2", poster: "https://m.media-amazon.com/images/M/MV5BMjA5NmExM2QtNTI1MS00ZjM0LTg0ZmItNmIzYjVmZGZmZGEwXkEyXkFqcGc@.V1.jpg" },
-            { titulo: "Watchmen", poster: "https://m.media-amazon.com/images/M/MV5BMjc5NGFlMzMtZjkwZS00MzliLTg5NzktZDYzNGNhNjdjNzAzXkEyXkFqcGc@.V1.jpg" }
+            { titulo: "Crossover Justice League x RWBY Parte 1", poster: "https://image.tmdb.org/t/p/w500/lCwLDdFH8oNRzUH0qgucdRGACAJ.jpg" },
+            { titulo: "Crossover Justice League x RWBY Parte 2", poster: "https://image.tmdb.org/t/p/w500/o9qmCvnJLCqMuKsrZ0tWvSCEWTz.jpg" },
+            { titulo: "Watchmen", poster: "https://image.tmdb.org/t/p/w500/m8rWq3j73ZGhDuSCZWMMoE9ePH1.jpg" }
         ]
     },
     {
@@ -11479,18 +11479,18 @@ const colecciones = [
         peliculas: [
             // "Teen Titans" ahora es ficha explorable con sus 5 temporadas (ver colecciones)
             // "The Batman" ahora es "The Batman (2004)", ficha explorable con sus 5 temporadas (ver colecciones)
-            { titulo: "Legion of Super Heroes", poster: "https://m.media-amazon.com/images/M/MV5BM2UyODExMTctYmQzZS00OTU1LWJiMmUtMjhjOWI4ODk0MDgwXkEyXkFqcGc@.V1.jpg" },
-            { titulo: "Batman: The Brave and the Bold", poster: "https://m.media-amazon.com/images/M/MV5BM2FkYTQ2MzUtNWI1NC00MTM0LTgyNzYtMDM3NmE1OWYyNjRjXkEyXkFqcGc@.V1.jpg" },
-            { titulo: "Young Justice", poster: "https://i.pinimg.com/736x/34/cf/e5/34cfe579fbd4b66a88f00ee0ab7e4ca6.jpg" },
+            { titulo: "Legion of Super Heroes", poster: "https://image.tmdb.org/t/p/w500/bz92ox9DKUTJr1Or1CqJ8zWffi2.jpg" },
+            { titulo: "Batman: The Brave and the Bold", poster: "https://image.tmdb.org/t/p/w500/tv2mOIRcPP4H0DhOH84xPgqui7d.jpg" },
+            { titulo: "Young Justice", poster: "https://image.tmdb.org/t/p/w500/fn2wMnrPWIjDMnxIf0H89ZtDehK.jpg" },
             { titulo: "Green Lantern: The Animated Series", poster: "https://static.wikia.nocookie.net/marvel_dc/images/3/3e/Green_Lantern_TAS_poster.jpg/revision/latest?cb=20211209132459" },
-            { titulo: "Beware the Batman", poster: "https://m.media-amazon.com/images/M/MV5BMzVhYWVkYmEtNDcxMS00ZWVmLWEwNDMtMzUyMTdkN2Y5ZmFhXkEyXkFqcGc@.V1.jpg" },
-            { titulo: "Teen Titans Go!", poster: "https://i.pinimg.com/originals/b9/14/e6/b914e6826251973ea7d7a58569f4d0c0.jpg" },
-            { titulo: "Justice League Action", poster: "https://m.media-amazon.com/images/M/MV5BNjFkZTQ0ZmItODZjZS00N2Q5LWI0MWUtZTliMzdkNmVkMmM0XkEyXkFqcGc@.V1.jpg" },
-            { titulo: "DC Super Hero Girls", poster: "https://m.media-amazon.com/images/M/MV5BMWI4ZmY0OTctYjY0OS00NTVmLThlZTMtYTI0OWY5M2QwNjE5XkEyXkFqcGc@.V1_FMjpg_UX1000.jpg" },
+            { titulo: "Beware the Batman", poster: "https://image.tmdb.org/t/p/w500/4BoJaShIuo6Mwpz6yrwc0ffBdwz.jpg" },
+            { titulo: "Teen Titans Go!", poster: "https://image.tmdb.org/t/p/w500/kPKAigYUlWRpnfo4Ptiwlz4FWXU.jpg" },
+            { titulo: "Justice League Action", poster: "https://image.tmdb.org/t/p/w500/AdTh5kAXYwo0dwHONqCFO7y8Jmf.jpg" },
+            { titulo: "DC Super Hero Girls", poster: "https://image.tmdb.org/t/p/w500/sjjyQ0OKUnUTzJpLi5CDOzZCE88.jpg" },
             { titulo: "Harley Quinn", poster: "https://static.wikia.nocookie.net/doblaje/images/d/d5/Harley_quinn_serie_animada.jpg/revision/latest?cb=20240831203415&path-prefix=es" },
-            { titulo: "My Adventures with Superman", poster: "https://m.media-amazon.com/images/M/MV5BNjU3NmE4MDctMDMzYS00NTc5LTg0MmYtNDg2NDhiOTAxMzhjXkEyXkFqcGc@.V1_FMjpg_UX1000.jpg" },
-            { titulo: "Batman: Caped Crusader", poster: "https://m.media-amazon.com/images/M/MV5BMjI1Y2NmNDgtZDVmMy00MjcwLTgwNmItMTFmMjcxMWRlYzQwXkEyXkFqcGc@.V1_FMjpg_UX1000.jpg" },
-            { titulo: "Suicide Squad Isekai", poster: "https://m.media-amazon.com/images/M/MV5BM2FkMDljMTctZGRkNS00NTBiLWFlMjQtZDUyMGZhMGE1NDRlXkEyXkFqcGc@.V1.jpg" }
+            { titulo: "My Adventures with Superman", poster: "https://image.tmdb.org/t/p/w500/eqCGgjQJRImIZp8dUOx1YUpx1dj.jpg" },
+            { titulo: "Batman: Caped Crusader", poster: "https://image.tmdb.org/t/p/w500/zCHmmoqtLsIsou866osiWtIWmoA.jpg" },
+            { titulo: "Suicide Squad Isekai", poster: "https://image.tmdb.org/t/p/w500/AbVwsBJnLoqJzPJn8dlGFSGfygy.jpg" }
         ]
     },
     {
@@ -11515,10 +11515,10 @@ const colecciones = [
         etiqueta: "Serie",
         esSerie: true,
         peliculas: [
-            { titulo: "The Batman (2004) Temporada 1", poster: "https://m.media-amazon.com/images/I/51122Iwfs4L._AC_UF894,1000_QL80_.jpg" },
+            { titulo: "The Batman (2004) Temporada 1", poster: "https://image.tmdb.org/t/p/w500/rPWGKj0qe4b5tOI8rGygFs6U603.jpg" },
             { titulo: "The Batman (2004) Temporada 2", poster: "https://img.rgstatic.com/content/show/be5f6315-4ca7-4972-b736-4326c5e2c134/aa774cc9-556e-4dcd-a751-2e6564220690/poster-342.jpg" },
             { titulo: "The Batman (2004) Temporada 3", poster: "https://image.tmdb.org/t/p/original/e1arGUEoveUPQ7p5O8glOq6L9Vw.jpg" },
-            { titulo: "The Batman (2004) Temporada 4", poster: "https://m.media-amazon.com/images/I/61TgjrLmJ1L._AC_UF894,1000_QL80_AIweblab1381794,T1_.jpg" },
+            { titulo: "The Batman (2004) Temporada 4", poster: "https://image.tmdb.org/t/p/w500/lqYHFrgJxjVe0E7mVJcZQeTUHkS.jpg" },
             { titulo: "The Batman (2004) Temporada 5", poster: "https://image.tmdb.org/t/p/w500/15KR4jWMS1xhPKMkoDGWttAYL6y.jpg" }
         ]
     },
@@ -11562,7 +11562,7 @@ const colecciones = [
         id: "brooklyn-nine-nine",
         titulo: "Brooklyn Nine-Nine",
         categoria: "sitcoms",
-        poster: "https://i.pinimg.com/736x/52/1d/27/521d271fb4b41a5e19a30de376361a30.jpg",
+        poster: "https://image.tmdb.org/t/p/w500/mpjlDzVjp7oyHUe2LaF9ltKe6f1.jpg",
         etiqueta: "Serie",
         esSerie: true,
         peliculas: [
@@ -11580,17 +11580,17 @@ const colecciones = [
         id: "how-i-met-your-mother",
         titulo: "How I Met Your Mother",
         categoria: "sitcoms",
-        poster: "https://i.pinimg.com/736x/d7/45/8b/d7458bebe96c423e6e07455fca7ee02d.jpg",
+        poster: "https://image.tmdb.org/t/p/w500/b34jPzmB0wZy7EjUZoleXOl2RRI.jpg",
         etiqueta: "Serie",
         esSerie: true,
         peliculas: [
-            { titulo: "How I Met Your Mother Temporada 1", poster: "https://i.pinimg.com/736x/f6/d3/c6/f6d3c6c20173efe4e9d28784c7c96977.jpg" },
+            { titulo: "How I Met Your Mother Temporada 1", poster: "https://image.tmdb.org/t/p/w500/7n8OEMRgIVkyPfswdBaftEBqQnI.jpg" },
             { titulo: "How I Met Your Mother Temporada 2", poster: "https://image.tmdb.org/t/p/original/8OEKsU865P88LrAO6dZ157VNvHV.jpg" },
-            { titulo: "How I Met Your Mother Temporada 3", poster: "https://i.pinimg.com/736x/72/79/61/727961664e1661c83f3b554e68f15510.jpg" },
+            { titulo: "How I Met Your Mother Temporada 3", poster: "https://image.tmdb.org/t/p/w500/4QwuGNHzByZxXftS01EMbks7Cn7.jpg" },
             { titulo: "How I Met Your Mother Temporada 4", poster: "https://image.tmdb.org/t/p/original/AfmO4EntQISSyXEe7k79Yj68ulZ.jpg" },
             { titulo: "How I Met Your Mother Temporada 5", poster: "https://image.tmdb.org/t/p/original/hNwfnZpuiTfSRCEJz77IO3Kvib6.jpg" },
             { titulo: "How I Met Your Mother Temporada 6", poster: "https://upload.wikimedia.org/wikipedia/en/d/d9/How_I_Met_Your_Mother_Season_6_DVD_Cover_Art.jpg" },
-            { titulo: "How I Met Your Mother Temporada 7", poster: "https://m.media-amazon.com/images/M/MV5BMGY5ODU4ZjYtOGE4Ny00ODFlLWFkYTItOWRlNjU4YzUzM2I1XkEyXkFqcGc@._V1_.jpg" },
+            { titulo: "How I Met Your Mother Temporada 7", poster: "https://image.tmdb.org/t/p/w500/8tme9C6s75sj0Nn7DQrn6PlNa1B.jpg" },
             { titulo: "How I Met Your Mother Temporada 8", poster: "https://static.wikia.nocookie.net/himym/images/3/3e/Season_8_DVD_Cover.jpg" },
             { titulo: "How I Met Your Mother Temporada 9", poster: "https://image.tmdb.org/t/p/original/ynDSoB5ilvp2qnSJp1WFCZSRjbm.jpg" }
         ]
@@ -11599,17 +11599,17 @@ const colecciones = [
         id: "two-and-a-half-men",
         titulo: "Two and a Half Men",
         categoria: "sitcoms",
-        poster: "https://i.pinimg.com/736x/b7/1f/e1/b71fe1055840e258a35922f103b715d3.jpg",
+        poster: "https://image.tmdb.org/t/p/w500/xgfjxyV3g1S68opzuvG6G87muDp.jpg",
         etiqueta: "Serie",
         esSerie: true,
         peliculas: [
             { titulo: "Two and a Half Men Temporada 1", poster: "https://upload.wikimedia.org/wikipedia/en/c/c9/Twoandahalfmen1.jpg?utm_source=en.wikipedia.org&utm_campaign=index&utm_content=original" },
             { titulo: "Two and a Half Men Temporada 2", poster: "https://image.tmdb.org/t/p/original/l03f6HTmnc82LlDCvR2q6pfWO87.jpg" },
-            { titulo: "Two and a Half Men Temporada 3", poster: "https://m.media-amazon.com/images/I/71bzzHERvOL.jpg" },
-            { titulo: "Two and a Half Men Temporada 4", poster: "https://m.media-amazon.com/images/I/71Egjr1TbYL.jpg" },
+            { titulo: "Two and a Half Men Temporada 3", poster: "https://image.tmdb.org/t/p/w500/I5Hhdvc5UIEyhgpRoNPqj99H49.jpg" },
+            { titulo: "Two and a Half Men Temporada 4", poster: "https://image.tmdb.org/t/p/w500/kcYIXEat3fR5FoVt4dbzQSnUDa6.jpg" },
             { titulo: "Two and a Half Men Temporada 5", poster: "https://image.tmdb.org/t/p/original/g52E3BZ6jKydQVxoGM15ePOEFXg.jpg" },
             { titulo: "Two and a Half Men Temporada 6", poster: "https://static.wikia.nocookie.net/twohalfmen/images/8/84/Two_and_a_Half_Men_The_Complete_Sixth_Season.png/revision/latest?cb=20200324061531" },
-            { titulo: "Two and a Half Men Temporada 7", poster: "https://m.media-amazon.com/images/I/91DaiIc04RL._AC_UF350,350_QL80_.jpg" },
+            { titulo: "Two and a Half Men Temporada 7", poster: "https://image.tmdb.org/t/p/w500/psgfTx3DYM8h8KDXGaHyvFmxroo.jpg" },
             { titulo: "Two and a Half Men Temporada 8", poster: "https://mx.web.img3.acsta.net/r_1280_720/pictures/19/08/22/20/01/5499677.jpg" },
             { titulo: "Two and a Half Men Temporada 9", poster: "https://www.horizont.net/news/media/6/Da-ne-Dre-Te-vo-Tw-an-a-Ha-Me--Warn-Brothe-Enterta-53954-detailpp.jpeg" },
             { titulo: "Two and a Half Men Temporada 10", poster: "https://image.tmdb.org/t/p/original/r2qiOEQcI9tSIk9KiJfuQ8hmPp7.jpg" },
@@ -11661,8 +11661,8 @@ const colecciones = [
         poster: "https://i.pinimg.com/564x/95/9b/f5/959bf5176a963ae78455679cf0103473.jpg",
         esVideojuego: true,
         peliculas: [
-            { titulo: "Injustice: Gods Among Us", fichaTecnicaId: "injustice-1", poster: "https://m.media-amazon.com/images/M/MV5BZjVjNTg1MWUtM2ZhYi00YzA2LWI2ZTctZTVjNzFhZGM2NDMxXkEyXkFqcGc@.V1_FMjpg_UX1000.jpg" },
-            { titulo: "Injustice 2", fichaTecnicaId: "injustice-2", poster: "https://m.media-amazon.com/images/M/MV5BZWI5ZDhjMmItMGZiZi00M2VlLTgxMmMtNDIzZDg0Njk2NmE3XkEyXkFqcGc@.V1.jpg" }
+            { titulo: "Injustice: Gods Among Us", fichaTecnicaId: "injustice-1", poster: "https://upload.wikimedia.org/wikipedia/en/f/f8/Injustice_Gods_Among_Us_Cover_Art.jpg" },
+            { titulo: "Injustice 2", fichaTecnicaId: "injustice-2", poster: "https://upload.wikimedia.org/wikipedia/en/3/36/Injustice_2_Cover.jpg" }
         ]
     },
     {
@@ -11674,9 +11674,9 @@ const colecciones = [
         peliculas: [
             { titulo: "Batman: Arkham Asylum", fichaTecnicaId: "arkham-asylum", poster: "https://static.posters.cz/image/1300/167596.jpg" },
             { titulo: "Batman: Arkham City", fichaTecnicaId: "arkham-city", poster: "https://static.posters.cz/image/1300/167587.jpg" },
-            { titulo: "Batman: Arkham Origins", fichaTecnicaId: "arkham-origins", poster: "https://m.media-amazon.com/images/M/MV5BMWZiMGViNmMtMGQ0OS00MjBkLWEwNDItNzA3MzgxMjQ3Y2M4XkEyXkFqcGc@.V1_FMjpg_UX1000.jpg" },
-            { titulo: "Batman: Arkham Knight", fichaTecnicaId: "arkham-knight", poster: "https://m.media-amazon.com/images/I/819Ow-bF-6L.jpg" },
-            { titulo: "Suicide Squad: Kill the Justice League", fichaTecnicaId: "suicide-squad-kjl", poster: "https://m.media-amazon.com/images/M/MV5BZmYyMWVkMGMtMzk1NC00ZTFiLTg5MGEtMGQxODE0YTJlYzZkXkEyXkFqcGc@._V1_.jpg" }
+            { titulo: "Batman: Arkham Origins", fichaTecnicaId: "arkham-origins", poster: "https://upload.wikimedia.org/wikipedia/en/4/4d/Batman-Arkham-Origins-Box-Art.jpg" },
+            { titulo: "Batman: Arkham Knight", fichaTecnicaId: "arkham-knight", poster: "https://upload.wikimedia.org/wikipedia/en/6/6c/Batman_Arkham_Knight_Cover_Art.jpg" },
+            { titulo: "Suicide Squad: Kill the Justice League", fichaTecnicaId: "suicide-squad-kjl", poster: "https://upload.wikimedia.org/wikipedia/en/2/2e/Suicide_Squad_Kill_the_Justice_League_cover_art.jpg" }
         ]
     },
     {
@@ -11686,11 +11686,11 @@ const colecciones = [
         poster: "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTy-P8ozs-75ixhoOjwsLnDm-azOf78e-BGJ6Lr0_bw1uHp0QaK1uVyKgY&s=10",
         esVideojuego: true,
         peliculas: [
-            { titulo: "LEGO Batman: The Videogame", fichaTecnicaId: "lego-batman-1", poster: "https://m.media-amazon.com/images/M/MV5BYjg1OGFiNjItNDJmNS00ZWNjLWJhZGUtNTY0Yzg4YmVkM2U0XkEyXkFqcGc@._V1_FMjpg_UX1000_.jpg" },
-            { titulo: "LEGO Batman 2: DC Super Heroes", fichaTecnicaId: "lego-batman-2", poster: "https://m.media-amazon.com/images/M/MV5BMjgyMThmZTgtNzk5MS00ZWQ0LWJhYjMtNmI5NzhhNGM1MWU4XkEyXkFqcGc@._V1_FMjpg_UX1000_.jpg" },
-            { titulo: "LEGO Batman 3: Beyond Gotham", fichaTecnicaId: "lego-batman-3", poster: "https://m.media-amazon.com/images/M/MV5BN2E3ZGM5MTAtOGE3NS00OWMyLWFkNmMtOTVlODUwOWNmMWE5XkEyXkFqcGc@._V1_FMjpg_UX1000_.jpg" },
+            { titulo: "LEGO Batman: The Videogame", fichaTecnicaId: "lego-batman-1", poster: "https://upload.wikimedia.org/wikipedia/en/e/e3/Lego_batman_cover.jpg" },
+            { titulo: "LEGO Batman 2: DC Super Heroes", fichaTecnicaId: "lego-batman-2", poster: "https://upload.wikimedia.org/wikipedia/en/4/43/Legobatman2.jpg" },
+            { titulo: "LEGO Batman 3: Beyond Gotham", fichaTecnicaId: "lego-batman-3", poster: "https://upload.wikimedia.org/wikipedia/en/2/2d/Lego_Batman_3_-_Beyond_Gotham_cover.jpg" },
             { titulo: "LEGO DC Super-Villains", fichaTecnicaId: "lego-dc-super-villains", poster: "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRtWxQKciBUEcUG1kHfFfAvAcWtvkUZ8j-eOgDLzz5EbuUXN5ts6tIcgqs&s=10" },
-            { titulo: "LEGO Batman: Legacy of the Dark Knight", fichaTecnicaId: "lego-batman-legacy", poster: "https://m.media-amazon.com/images/M/MV5BNDhlYTFmOGMtY2YxZi00ODczLTg0NTQtZDJiMzBjZWQ4YzU2XkEyXkFqcGc@._V1_FMjpg_UX1000_.jpg" }
+            { titulo: "LEGO Batman: Legacy of the Dark Knight", fichaTecnicaId: "lego-batman-legacy", poster: "https://upload.wikimedia.org/wikipedia/en/8/83/Lego_Batman_Legacy_of_the_Dark_Knight_cover_art.jpg" }
         ]
     },
     {
@@ -11701,7 +11701,7 @@ const colecciones = [
         esVideojuego: true,
         peliculas: [
             { titulo: "Batman: The Telltale Series (Temporada 1)", fichaTecnicaId: "batman-telltale-t1", poster: "https://m.media-amazon.com/images/M/MV5BZjcxMzA1YzAtYzA0Yi00ZjNlLThhZGQtMDgyOTQxYjkyY2IwXkEyXkFqcGc@._V1_FMjpg_UX1000_.jpg" },
-            { titulo: "Batman: The Enemy Within (Temporada 2)", poster: "https://m.media-amazon.com/images/M/MV5BNGYwYTZkNGQtNDI0ZC00ZGQzLWE4N2UtNTEzNTdjMWM3YmQ5XkEyXkFqcGc@._V1_.jpg" }
+            { titulo: "Batman: The Enemy Within (Temporada 2)", poster: "https://upload.wikimedia.org/wikipedia/en/0/09/BatmanTheEnemyWithin.jpg" }
         ]
     },
     {
@@ -11712,10 +11712,10 @@ const colecciones = [
         categoria: "marvel-animacion",
         poster: "https://image.tmdb.org/t/p/original/eXtlDP6kgUyYw0G2L9AxSWUp14Q.jpg",
         peliculas: [
-            { titulo: "Hulk y Los Agentes de S.M.A.S.H.", poster: "https://m.media-amazon.com/images/M/MV5BMTg1MzIxMzM4Nl5BMl5BanBnXkFtZTcwMTg3Mzc5OQ@@._V1_FMjpg_UX1000_.jpg" },
+            { titulo: "Hulk y Los Agentes de S.M.A.S.H.", poster: "https://image.tmdb.org/t/p/w500/gkGIiIIkHOeVXzwjBNFTRqTCnqF.jpg" },
             { titulo: "Guardianes de La Galaxia", poster: "https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p12037541_b_v8_ay.jpg" },
-            { titulo: "Iron Man y Hulk: Héroes Unidos", poster: "https://m.media-amazon.com/images/M/MV5BNmQ4NDY1YWEtNTdmZi00ZmQ5LTk3MzYtYzBkNzhmNTM2Yzk5XkEyXkFqcGc@._V1_FMjpg_UX1000_.jpg" },
-            { titulo: "Iron Man y Capitán América: Héroes Unidos", poster: "https://m.media-amazon.com/images/M/MV5BZjkxMTM1YmYtZDRkNC00YWNlLWFiYjAtZGIyMmQyYjI0ZjFjXkEyXkFqcGc@._V1_.jpg" },
+            { titulo: "Iron Man y Hulk: Héroes Unidos", poster: "https://image.tmdb.org/t/p/w500/xCBBQMPxXsqIlZUAbpeSo1SVj6R.jpg" },
+            { titulo: "Iron Man y Capitán América: Héroes Unidos", poster: "https://image.tmdb.org/t/p/w500/CX7eRlaxFXiW3UGQBdQUoSVZRi.jpg" },
             { titulo: "Ultimate Spider-Man", poster: "https://static.wikia.nocookie.net/spiderman/images/a/ad/Usmpromo.jpg/revision/latest?cb=20130127003133", enlaceColeccionId: "ultimate-spider-man", etiqueta: "Serie (todas las temporadas)" },
             { titulo: "Avengers Assemble", poster: "https://static.wikia.nocookie.net/marvelanimateduniversedisney/images/5/5e/Avengers_Assemble_Season_1_Poster.jpg/revision/latest?cb=20201015075047", enlaceColeccionId: "avengers-assemble", etiqueta: "Serie (todas las temporadas)" }
         ]
@@ -11728,12 +11728,12 @@ const colecciones = [
         categoria: "marvel-animacion",
         poster: "https://w0.peakpx.com/wallpaper/273/38/HD-wallpaper-x-men-beast-bishop-cyclops-gambit-marvel-psylocke-rogue-storm-wolverine-x-men.jpg",
         peliculas: [
-            { titulo: "Spider-Man: The Animated Series", poster: "https://m.media-amazon.com/images/M/MV5BYWRkN2M1NmQtZjhjMi00ODFjLTk2ODctYWJiOWNkNjg1OGY4XkEyXkFqcGc@._V1_FMjpg_UX1000_.jpg" },
-            { titulo: "Iron Man (1994)", poster: "https://m.media-amazon.com/images/M/MV5BY2Q1M2YyYzctNGZlZi00OTM3LTkxNTEtMGU0MTU1OWJiNjg5XkEyXkFqcGc@._V1_.jpg" },
-            { titulo: "Fantastic Four (1994)", poster: "https://m.media-amazon.com/images/M/MV5BNzM1MTM1MTMtMmQ2Zi00ZTM1LTk1MzctNTY1NGNiNzZiNmUyXkEyXkFqcGc@._V1_FMjpg_UX1000_.jpg" },
+            { titulo: "Spider-Man: The Animated Series", poster: "https://image.tmdb.org/t/p/w500/1BX1HZZqDoLDx9Ry4oET6dA9293.jpg" },
+            { titulo: "Iron Man (1994)", poster: "https://image.tmdb.org/t/p/w500/i8bNw4L6PkEn9hkIVX3oxNISrr9.jpg" },
+            { titulo: "Fantastic Four (1994)", poster: "https://image.tmdb.org/t/p/w500/jPVGruDYZtImosRkNv7eZhqxT1p.jpg" },
             { titulo: "The Incredible Hulk (1996)", poster: "https://image.tmdb.org/t/p/original/eXyZvkbrTdcM6CtAmQU7SqDRZdr.jpg" },
             { titulo: "X-Men '92", poster: "https://image.tmdb.org/t/p/original/2OFwsFhAobczgJWnVdwd9oZAF2N.jpg", enlaceColeccionId: "x-men-92", etiqueta: "Serie (todas las temporadas)" },
-            { titulo: "X-Men '97", poster: "https://m.media-amazon.com/images/M/MV5BZDE0Zjk5OGYtZTk3OC00ZDZhLWE2NGQtNzc3NmJhNjljYzY5XkEyXkFqcGc@._V1_.jpg", enlaceColeccionId: "x-men-97", etiqueta: "Serie (todas las temporadas)" }
+            { titulo: "X-Men '97", poster: "https://image.tmdb.org/t/p/w500/2HKBc5UiFw8JrruHq8S1Y7TnlW0.jpg", enlaceColeccionId: "x-men-97", etiqueta: "Serie (todas las temporadas)" }
         ]
     },
     {
@@ -11746,9 +11746,9 @@ const colecciones = [
         peliculas: [
             { titulo: "X-Men '92 Temporada 1", poster: "https://image.tmdb.org/t/p/original/2OFwsFhAobczgJWnVdwd9oZAF2N.jpg" },
             { titulo: "X-Men '92 Temporada 2", poster: "https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p7892108_b_v8_ab.jpg" },
-            { titulo: "X-Men '92 Temporada 3", poster: "https://i.pinimg.com/736x/97/e5/fb/97e5fb5e1f56010177351e0ca888da2b.jpg" },
-            { titulo: "X-Men '92 Temporada 4", poster: "https://i.pinimg.com/736x/f8/60/b1/f860b1dc29274f23a1b9748bcf3d2f1d.jpg" },
-            { titulo: "X-Men '92 Temporada 5", poster: "https://m.media-amazon.com/images/M/MV5BYWYwZDVkNWItYzdmMy00NjU4LWIxNDMtZDIwMTc1MTEzNzE4XkEyXkFqcGc@._V1_.jpg" }
+            { titulo: "X-Men '92 Temporada 3", poster: "https://image.tmdb.org/t/p/w500/dmQWZoWr8lAR0aFhBjsieVddlLf.jpg" },
+            { titulo: "X-Men '92 Temporada 4", poster: "https://image.tmdb.org/t/p/w500/rKqwgDcLiM08KEP2a3ac4shf5tt.jpg" },
+            { titulo: "X-Men '92 Temporada 5", poster: "https://image.tmdb.org/t/p/w500/nREygs8ZRcqyqBT9mSzPhlkmLtS.jpg" }
         ]
     },
     {
@@ -11757,7 +11757,7 @@ const colecciones = [
         esSerie: true,
         tierra: 92131,
         categoria: "marvel-90s",
-        poster: "https://m.media-amazon.com/images/M/MV5BZDE0Zjk5OGYtZTk3OC00ZDZhLWE2NGQtNzc3NmJhNjljYzY5XkEyXkFqcGc@._V1_.jpg",
+        poster: "https://image.tmdb.org/t/p/w500/2HKBc5UiFw8JrruHq8S1Y7TnlW0.jpg",
         peliculas: [
             { titulo: "X-Men '97 Temporada 1", poster: "https://image.tmdb.org/t/p/original/383PV0WolYYQvTriH0NfvMUA28R.jpg" },
             { titulo: "X-Men '97 Temporada 2", poster: "https://cdn.marvel.com/content/2x/xmen97_s2_final_mech2.webp" }
@@ -11772,7 +11772,7 @@ const colecciones = [
         poster: "https://image.tmdb.org/t/p/original/eXtlDP6kgUyYw0G2L9AxSWUp14Q.jpg",
         peliculas: [
             { titulo: "Ultimate Spider-Man Temporada 1", poster: "https://static.wikia.nocookie.net/spiderman/images/a/ad/Usmpromo.jpg/revision/latest?cb=20130127003133" },
-            { titulo: "Ultimate Spider-Man Temporada 2", poster: "https://m.media-amazon.com/images/M/MV5BMjFmOGZkYWQtMGQ4MC00NzRiLWI4ZTMtNDEwZDZiMDMyMzNmXkEyXkFqcGc@._V1_FMjpg_UX1000_.jpg" },
+            { titulo: "Ultimate Spider-Man Temporada 2", poster: "https://image.tmdb.org/t/p/w500/eXtlDP6kgUyYw0G2L9AxSWUp14Q.jpg" },
             { titulo: "Ultimate Spider-Man Temporada 3", poster: "https://static.wikia.nocookie.net/thedailybugle/images/b/b9/The_Spider-Verse_%28DVD%29.png/revision/latest?cb=20170914081853" },
             { titulo: "Ultimate Spider-Man Temporada 4", poster: "https://static.wikia.nocookie.net/marveldatabase/images/b/b2/Ultimate_Spider-Man_%28animated_series%29_Season_4_poster.jpg/revision/latest?cb=20150722203259" }
         ]
@@ -11783,12 +11783,12 @@ const colecciones = [
         esSerie: true,
         tierra: 12041,
         categoria: "marvel-disneyxd",
-        poster: "https://i.pinimg.com/736x/23/cc/1e/23cc1e9834742a247bfd317b5758fb7c.jpg",
+        poster: "https://image.tmdb.org/t/p/w500/aVYPq7FSvsdNQOXVIFnndXJPCXn.jpg",
         peliculas: [
             { titulo: "Avengers Assemble Temporada 1", poster: "https://static.wikia.nocookie.net/marvelanimateduniversedisney/images/5/5e/Avengers_Assemble_Season_1_Poster.jpg/revision/latest?cb=20201015075047" },
             { titulo: "Avengers Assemble Temporada 2", poster: "https://images.justwatch.com/poster/189024463/s718/season-2.jpg" },
-            { titulo: "Avengers Assemble Temporada 3", poster: "https://i.pinimg.com/564x/aa/4a/fd/aa4afd9065bef2125fa6c0edb820b8ad.jpg" },
-            { titulo: "Avengers Assemble Temporada 4", poster: "https://i.pinimg.com/736x/a0/ee/64/a0ee649ca735e45594927cbe5b135d0e.jpg" }
+            { titulo: "Avengers Assemble Temporada 3", poster: "https://image.tmdb.org/t/p/w500/tfwczYRkDmhHjpd5Pmzog8ZsWJD.jpg" },
+            { titulo: "Avengers Assemble Temporada 4", poster: "https://image.tmdb.org/t/p/w500/k8Nv5b6WQUlyR6U6DLr2E5hpJ4b.jpg" }
         ]
     },
     {
@@ -11800,8 +11800,8 @@ const colecciones = [
         poster: "https://image.tmdb.org/t/p/original/nH1ROb4ujGRuDItJyn5UrYY5uOB.jpg",
         peliculas: [
             { titulo: "Avengers: Los Héroes Más Poderosos de la Tierra", poster: "https://image.tmdb.org/t/p/original/nH1ROb4ujGRuDItJyn5UrYY5uOB.jpg" },
-            { titulo: "Wolverine and The X-Men", poster: "https://m.media-amazon.com/images/M/MV5BNzk4Nzg3NjMyMV5BMl5BanBnXkFtZTcwMjk3MjU0Mg@@._V1_FMjpg_UX1000_.jpg" },
-            { titulo: "Thor: Historias de Asgard", poster: "https://m.media-amazon.com/images/M/MV5BMTcxOTU4NzIxMV5BMl5BanBnXkFtZTcwNzE3NjAxNQ@@._V1_FMjpg_UX1000_.jpg" }
+            { titulo: "Wolverine and The X-Men", poster: "https://image.tmdb.org/t/p/w500/oSeJ2nESB77iC6SLo4qcqoadjdt.jpg" },
+            { titulo: "Thor: Historias de Asgard", poster: "https://image.tmdb.org/t/p/w500/nM2rBqEMrAFiNFHXKWOhUgdKK45.jpg" }
         ]
     },
     {
@@ -11811,9 +11811,9 @@ const colecciones = [
         poster: "https://i.pinimg.com/736x/e1/ec/6d/e1ec6d6a442eeb11e7cd0cf6b8669614.jpg",
         esVideojuego: true,
         peliculas: [
-            { titulo: "Marvel's Spider-Man", fichaTecnicaId: "marvel-spiderman-1", poster: "https://i.pinimg.com/736x/8a/0e/71/8a0e71a79745c31ad71f2a83f33b91e1.jpg" },
+            { titulo: "Marvel's Spider-Man", fichaTecnicaId: "marvel-spiderman-1", poster: "https://upload.wikimedia.org/wikipedia/en/e/e1/Spider-Man_PS4_cover.jpg" },
             { titulo: "Marvel's Spider-Man: Miles Morales", fichaTecnicaId: "marvel-spiderman-mm", poster: "https://image.api.playstation.com/vulcan/ap/rnd/202008/1423/cZaoNGoCXpClHpljuPVPSUlw.jpg" },
-            { titulo: "Marvel's Spider-Man 2", fichaTecnicaId: "marvel-spiderman-2", poster: "https://m.media-amazon.com/images/M/MV5BZmUwYTNjZTAtOTYxYS00NmM3LTkwODEtNWM2NDNlOGZlYzMyXkEyXkFqcGc@.V1.jpg" },
+            { titulo: "Marvel's Spider-Man 2", fichaTecnicaId: "marvel-spiderman-2", poster: "https://upload.wikimedia.org/wikipedia/en/0/0f/SpiderMan2PS5BoxArt.jpeg" },
             { titulo: "Marvel's Wolverine", poster: "https://cdnb.artstation.com/p/assets/images/images/092/247/923/large/bat-knight-channel-marvel-swolverine-coverartwallpaper01.webp?1759124311" }
         ]
     },
@@ -11983,7 +11983,7 @@ const colecciones = [
         id: "batman-lv-the-batman",
         titulo: "The Batman",
         categoria: "batman-contiene-peliculas",
-        poster: "https://m.media-amazon.com/images/I/71kUTilIdiL.jpg",
+        poster: "https://image.tmdb.org/t/p/w500/74xTEgt7R36Fpooo50r9T25onhq.jpg",
         esContenedor: true,
         atajoId: "the-batman",
         peliculas: []
@@ -12055,11 +12055,11 @@ const colecciones = [
         categoria: "dc-personajes",
         poster: "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTTfVC1CneZcljEkjQExYzjKpYa_ShQDgjvQRB8vwEsfvXrX8zZ28KIcznR&s=10",
         peliculas: [
-            { titulo: "Batman v Superman", fichaTecnicaId: "batman-v-superman", poster: "https://m.media-amazon.com/images/I/81o7zaih1mL._AC_UF894,1000_QL80_.jpg" },
+            { titulo: "Batman v Superman", fichaTecnicaId: "batman-v-superman", poster: "https://image.tmdb.org/t/p/w500/5UsK3grJvtQrtzEgqNlDljJW96w.jpg" },
             { titulo: "Suicide Squad", fichaTecnicaId: "suicide-squad-2016", poster: "https://image.tmdb.org/t/p/original/sk3FZgh3sRrmr8vyhaitNobMcfh.jpg" },
             { titulo: "Justice League", fichaTecnicaId: "justice-league-2017", poster: "https://www.guioteca.com/comics/files/2017/10/justice-league-final-poster-1039055.jpeg" },
             { titulo: "The Flash", fichaTecnicaId: "the-flash-2023", poster: "https://cdng.europosters.eu/pod_public/1300/317434.jpg" },
-            { titulo: "Zack Snyder's Justice League", fichaTecnicaId: "zack-snyders-justice-league-2021", poster: "https://m.media-amazon.com/images/M/MV5BNDA0MzM5YTctZTU2My00NGQ5LWE2NTEtNDM0MjZmMDBkOTZkXkEyXkFqcGc@._V1_.jpg" }
+            { titulo: "Zack Snyder's Justice League", fichaTecnicaId: "zack-snyders-justice-league-2021", poster: "https://image.tmdb.org/t/p/w500/tnAuB8q5vv7Ax9UAEje5Xi4BXik.jpg" }
         ]
     },
     {
@@ -12069,11 +12069,11 @@ const colecciones = [
         poster: "https://i.ebayimg.com/00/s/MTYwMFgxMDc5/z/F~4AAOSwzDxi5tqG/$_57.JPG?set_id=880000500F",
         peliculas: [
             { titulo: "Man of Steel", fichaTecnicaId: "man-of-steel", poster: "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQtrrTBfKpVp5mWI445MSXcFokIqvkHM737oEbS9U38ayvSDd4eIG8IVpkn&s=10" },
-            { titulo: "Batman v Superman", fichaTecnicaId: "batman-v-superman", poster: "https://m.media-amazon.com/images/I/81o7zaih1mL._AC_UF894,1000_QL80_.jpg" },
+            { titulo: "Batman v Superman", fichaTecnicaId: "batman-v-superman", poster: "https://image.tmdb.org/t/p/w500/5UsK3grJvtQrtzEgqNlDljJW96w.jpg" },
             { titulo: "Justice League", fichaTecnicaId: "justice-league-2017", poster: "https://www.guioteca.com/comics/files/2017/10/justice-league-final-poster-1039055.jpeg" },
             { titulo: "Black Adam", fichaTecnicaId: "black-adam-2022", poster: "https://i0.wp.com/codigoespagueti.com/wp-content/uploads/2022/06/black-adam.jpg?resize=1638%2C2048&ssl=1" },
             { titulo: "The Flash", fichaTecnicaId: "the-flash-2023", poster: "https://cdng.europosters.eu/pod_public/1300/317434.jpg" },
-            { titulo: "Zack Snyder's Justice League", fichaTecnicaId: "zack-snyders-justice-league-2021", poster: "https://m.media-amazon.com/images/M/MV5BNDA0MzM5YTctZTU2My00NGQ5LWE2NTEtNDM0MjZmMDBkOTZkXkEyXkFqcGc@._V1_.jpg" }
+            { titulo: "Zack Snyder's Justice League", fichaTecnicaId: "zack-snyders-justice-league-2021", poster: "https://image.tmdb.org/t/p/w500/tnAuB8q5vv7Ax9UAEje5Xi4BXik.jpg" }
         ]
     },
     {
@@ -12082,13 +12082,13 @@ const colecciones = [
         categoria: "dc-personajes",
         poster: "https://i.ebayimg.com/images/g/3psAAOSw4P9i5ryR/s-l1200.jpg",
         peliculas: [
-            { titulo: "Batman v Superman", fichaTecnicaId: "batman-v-superman", poster: "https://m.media-amazon.com/images/I/81o7zaih1mL._AC_UF894,1000_QL80_.jpg" },
+            { titulo: "Batman v Superman", fichaTecnicaId: "batman-v-superman", poster: "https://image.tmdb.org/t/p/w500/5UsK3grJvtQrtzEgqNlDljJW96w.jpg" },
             { titulo: "Wonder Woman", fichaTecnicaId: "wonder-woman-2017", poster: "https://im.ziffdavisinternational.com/ign_es/screenshot/default/wonder-woman-sp_q9yz.jpg" },
             { titulo: "Justice League", fichaTecnicaId: "justice-league-2017", poster: "https://www.guioteca.com/comics/files/2017/10/justice-league-final-poster-1039055.jpeg" },
             { titulo: "Wonder Woman 1984", fichaTecnicaId: "wonder-woman-1984", poster: "https://cdn.europosters.eu/image/1300/83411.jpg" },
             { titulo: "Shazam! Fury of the Gods", fichaTecnicaId: "shazam-fury-of-the-gods-2023", poster: "https://cinembrollos.com/wp-content/uploads/2023/02/shazam_fury_of_the_gods_ver5_xlg.jpeg" },
             { titulo: "The Flash", fichaTecnicaId: "the-flash-2023", poster: "https://cdng.europosters.eu/pod_public/1300/317434.jpg" },
-            { titulo: "Zack Snyder's Justice League", fichaTecnicaId: "zack-snyders-justice-league-2021", poster: "https://m.media-amazon.com/images/M/MV5BNDA0MzM5YTctZTU2My00NGQ5LWE2NTEtNDM0MjZmMDBkOTZkXkEyXkFqcGc@._V1_.jpg" }
+            { titulo: "Zack Snyder's Justice League", fichaTecnicaId: "zack-snyders-justice-league-2021", poster: "https://image.tmdb.org/t/p/w500/tnAuB8q5vv7Ax9UAEje5Xi4BXik.jpg" }
         ]
     },
     {
@@ -12109,9 +12109,9 @@ const colecciones = [
         titulo: "Ben 10: Alien Force",
         esSerie: true,
         categoria: "ben10",
-        poster: "https://m.media-amazon.com/images/M/MV5BOGQ5YWFjYjItODE5OC00ZDQxLTk5ZmYtNzY0YzM4NjIyMWFlXkEyXkFqcGc@.V1.jpg",
+        poster: "https://image.tmdb.org/t/p/w500/sEocAE3h5iu8CUNhdx1gHan7QJf.jpg",
         peliculas: [
-            { titulo: "Ben 10: Alien Force Temporada 1", poster: "https://i.pinimg.com/736x/d9/a9/a5/d9a9a50b5739f5ebf4a4272e89c42ba1.jpg" },
+            { titulo: "Ben 10: Alien Force Temporada 1", poster: "https://image.tmdb.org/t/p/w500/qbBCvYjyYoXyIEqDZkwdTJC5OvK.jpg" },
             { titulo: "Ben 10: Alien Force Temporada 2", poster: "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQzer-Sfcj-H3NRrr2ld9rGQfXetT3cgSUjNVWePJh_Ng&s=10" },
             { titulo: "Ben 10: Alien Force Temporada 3", poster: "https://image.tmdb.org/t/p/original/2d5w9VSW9r4LPes6rZGUYmWpG0r.jpg" }
         ]
@@ -12121,7 +12121,7 @@ const colecciones = [
         titulo: "Ben 10: Ultimate Alien",
         esSerie: true,
         categoria: "ben10",
-        poster: "https://m.media-amazon.com/images/M/MV5BNWIxMjZmNTQtNzkxZi00NTU5LThhOGYtODEyZGYyNDdkNTQxXkEyXkFqcGc@.V1.jpg",
+        poster: "https://image.tmdb.org/t/p/w500/n4KwrlUKO9S4GvOdZzmnz4zOxx7.jpg",
         peliculas: [
             { titulo: "Ben 10: Ultimate Alien Temporada 1", poster: "https://theworldofnerds.com/cdn/shop/files/61.png?v=1771398134&width=1946" },
             { titulo: "Ben 10: Ultimate Alien Temporada 2", poster: "https://image.tmdb.org/t/p/original/bHaQCAxuOSZhagTVceucxKaXeaT.jpg" },
@@ -14752,7 +14752,7 @@ const colecciones = [
         poster: "https://static.posters.cz/image/350/posters/death-note-group-i293517.jpg",
         peliculas: [
             { titulo: "Death Note", etiqueta: "Anime", poster: "https://cdn.europosters.eu/image/750/28405.jpg" },
-            { titulo: "Death Note\u200B", etiqueta: "Película", fichaTecnicaId: "death-note-2017", poster: "https://m.media-amazon.com/images/M/MV5BMTUwOTgzMTEyOF5BMl5BanBnXkFtZTgwNTk3MTM5MjI@._V1_.jpg" }
+            { titulo: "Death Note\u200B", etiqueta: "Película", fichaTecnicaId: "death-note-2017", poster: "https://image.tmdb.org/t/p/w500/8xRQ0KG9ZZzjEiFa5fgEaTKhc0d.jpg" }
         ]
     },
     {
@@ -14768,7 +14768,7 @@ const colecciones = [
         etiqueta: "Anime",
         titulo: "Dragon Ball Z",
         categoria: "dragonball",
-        poster: "https://m.media-amazon.com/images/I/81fhdW8tx3L.jpg",
+        poster: "https://image.tmdb.org/t/p/w500/tusvRAKTvKseubkfepvYkNHx5xH.jpg",
         peliculas: [
             { titulo: "Saga Saiyan", etiqueta: "Anime", poster: "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQxSr-aKYyKPVySvy3CpUF--Z9UM-IVdRuDam6yMP8zxu6MUkNLSgMkLG0&s=10" },
             { titulo: "Saga de Freezer", etiqueta: "Anime", poster: "https://static.wikia.nocookie.net/dragonball/images/2/2e/Arco_de_Freezer_Artwork_DBZ.png/revision/latest?cb=20180612015408&path-prefix=es" },
@@ -14781,17 +14781,17 @@ const colecciones = [
         etiqueta: "Anime",
         titulo: "Dragon Ball Super",
         categoria: "dragonball",
-        poster: "https://m.media-amazon.com/images/I/81Z-WeVM-sS._AC_UF894,1000_QL80_.jpg",
+        poster: "https://image.tmdb.org/t/p/w500/qEUrbXJ2qt4Rg84Btlx4STOhgte.jpg",
         peliculas: [
             { titulo: "Saga de Bills", etiqueta: "Anime", poster: "https://image.tmdb.org/t/p/original/oV8aSngwg5YPpcaNvlC8VOMCYtK.jpg" },
             { titulo: "La Batalla de los Dioses", poster: "https://image.tmdb.org/t/p/original/oBkUyWvoMmtski8UplBj2GuO66V.jpg" },
             { titulo: "Saga de la Resurrección de Freezer", etiqueta: "Anime", poster: "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSdp8uz95HVMymEVGeUIdyp0bl5juJj8QU0yCSGQqRLt9MVgZputG5v5dI&s=10" },
-            { titulo: "La Resurrección de F", poster: "https://m.media-amazon.com/images/M/MV5BNGZkMWExNjctN2I3ZC00NDYwLTk5ODQtYWMxNTdhNmMzMDA1XkEyXkFqcGc@._V1_.jpg" },
+            { titulo: "La Resurrección de F", poster: "https://image.tmdb.org/t/p/w500/soq3AxjALdBfdPAm8H7yuMmNL5Y.jpg" },
             { titulo: "Saga del Torneo del Universo 6", etiqueta: "Anime", poster: "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS9SdBgNJvPZZuQwqniUbOgAOyETZ30L8dDP1VwpIIyOw&s=10" },
             { titulo: "Saga de Black", etiqueta: "Anime", poster: "https://i.pinimg.com/736x/a0/b0/73/a0b0732ee82a57b35ca1b379810196b4.jpg" },
             { titulo: "Saga del Torneo de Poder", etiqueta: "Anime", poster: "https://i.pinimg.com/736x/c7/92/95/c79295cb907936831832bf5ec1ae17d5.jpg" },
             { titulo: "Dragon Ball Super: Broly", poster: "https://hips.hearstapps.com/es.h-cdn.co/fotoes/images/media/imagenes/recursos/dragon-ball-super-broly-poster/138134866-1-esl-ES/Dragon-ball-super-Broly-poster.jpg" },
-            { titulo: "Dragon Ball Super: Hero", poster: "https://m.media-amazon.com/images/I/61Oo8yO7qKL._AC_UF894,1000_QL80_.jpg" }
+            { titulo: "Dragon Ball Super: Hero", poster: "https://image.tmdb.org/t/p/w500/pi0iZOEHeA3ih4p1IwAG4x2DZNH.jpg" }
         ]
     },
     {
@@ -14808,12 +14808,12 @@ const colecciones = [
             { titulo: "Saga de Bills", etiqueta: "Anime", poster: "https://image.tmdb.org/t/p/original/oV8aSngwg5YPpcaNvlC8VOMCYtK.jpg" },
             { titulo: "La Batalla de los Dioses", poster: "https://image.tmdb.org/t/p/original/oBkUyWvoMmtski8UplBj2GuO66V.jpg" },
             { titulo: "Saga de la Resurrección de Freezer", etiqueta: "Anime", poster: "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSdp8uz95HVMymEVGeUIdyp0bl5juJj8QU0yCSGQqRLt9MVgZputG5v5dI&s=10" },
-            { titulo: "La Resurrección de F", poster: "https://m.media-amazon.com/images/M/MV5BNGZkMWExNjctN2I3ZC00NDYwLTk5ODQtYWMxNTdhNmMzMDA1XkEyXkFqcGc@._V1_.jpg" },
+            { titulo: "La Resurrección de F", poster: "https://image.tmdb.org/t/p/w500/soq3AxjALdBfdPAm8H7yuMmNL5Y.jpg" },
             { titulo: "Saga del Torneo del Universo 6", etiqueta: "Anime", poster: "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS9SdBgNJvPZZuQwqniUbOgAOyETZ30L8dDP1VwpIIyOw&s=10" },
             { titulo: "Saga de Black", etiqueta: "Anime", poster: "https://i.pinimg.com/736x/a0/b0/73/a0b0732ee82a57b35ca1b379810196b4.jpg" },
             { titulo: "Saga del Torneo de Poder", etiqueta: "Anime", poster: "https://i.pinimg.com/736x/c7/92/95/c79295cb907936831832bf5ec1ae17d5.jpg" },
             { titulo: "Dragon Ball Super: Broly", poster: "https://hips.hearstapps.com/es.h-cdn.co/fotoes/images/media/imagenes/recursos/dragon-ball-super-broly-poster/138134866-1-esl-ES/Dragon-ball-super-Broly-poster.jpg" },
-            { titulo: "Dragon Ball Super: Hero", poster: "https://m.media-amazon.com/images/I/61Oo8yO7qKL._AC_UF894,1000_QL80_.jpg" }
+            { titulo: "Dragon Ball Super: Hero", poster: "https://image.tmdb.org/t/p/w500/pi0iZOEHeA3ih4p1IwAG4x2DZNH.jpg" }
         ]
     },
     {
@@ -14823,12 +14823,12 @@ const colecciones = [
         poster: "https://images.wallpapersden.com/image/download/dragon-ball-z-kakarot-game-poster_a2xsbGeUmZqaraWkpJRnamVlrWhqaGo.jpg",
         esVideojuego: true,
         peliculas: [
-            { titulo: "Dragon Ball Xenoverse", fichaTecnicaId: "dragon-ball-xenoverse", poster: "https://m.media-amazon.com/images/M/MV5BYzMwZWUwODEtMTU3Zi00MDYwLTg1MjUtNGVlMDVlZDBkNGZmXkEyXkFqcGc@._V1_FMjpg_UX1000_.jpg" },
+            { titulo: "Dragon Ball Xenoverse", fichaTecnicaId: "dragon-ball-xenoverse", poster: "https://upload.wikimedia.org/wikipedia/en/0/0a/DB_Xenoverse.jpg" },
             { titulo: "Dragon Ball Xenoverse 2", poster: "https://myhotposters.com/cdn/shop/products/mL2170_361002e7-d15c-4843-9c0d-f63f9c575649_1024x1024.jpg?v=1748535523" },
-            { titulo: "Dragon Ball FighterZ", fichaTecnicaId: "dragon-ball-fighterz", poster: "https://m.media-amazon.com/images/M/MV5BY2E1YmJjMzktZTkwNC00ODY1LWIyNzMtMWVmZWRhOWY4MjE0XkEyXkFqcGc@._V1_.jpg" },
+            { titulo: "Dragon Ball FighterZ", fichaTecnicaId: "dragon-ball-fighterz", poster: "https://upload.wikimedia.org/wikipedia/en/a/ad/DBFZ_cover_art.jpg" },
             { titulo: "Dragon Ball Kakarot", poster: "https://m.media-amazon.com/images/M/MV5BODNkY2M4M2MtODY0ZS00MzJiLWEzOTktMjEzZmMwM2ZmN2ZmXkEyXkFqcGc@._V1_FMjpg_UX1000_.jpg" },
             { titulo: "Dragon Ball: The Breakers", poster: "https://image.api.playstation.com/vulcan/ap/rnd/202207/1919/mBaTykC1xLU8XfSKelYnOOnc.png" },
-            { titulo: "Dragon Ball Sparkling Zero", poster: "https://m.media-amazon.com/images/M/MV5BMzQ4ZGY4MGYtZTA0NC00MWFiLTkwNjgtNmQ2ZDFlMzgzOTJmXkEyXkFqcGc@._V1_.jpg" }
+            { titulo: "Dragon Ball Sparkling Zero", poster: "https://upload.wikimedia.org/wikipedia/en/7/7f/DBZ_Sparking_Zero_Cover_Art.jpg" }
         ]
     },
     {
@@ -14852,18 +14852,18 @@ const colecciones = [
         poster: "https://w0.peakpx.com/wallpaper/840/124/HD-wallpaper-dragon-ball-movies-broly-goku.jpg",
         peliculas: [
             { titulo: "¡Devuélveme a mi Gohan!", poster: "https://image.tmdb.org/t/p/w500/86ECobJsXdqcBzAKWS56EbawbOK.jpg" },
-            { titulo: "El Hombre Más Fuerte de Este Mundo", poster: "https://i.pinimg.com/564x/d2/0e/6c/d20e6cb1317bcb88f514c34a19a83627.jpg" },
+            { titulo: "El Hombre Más Fuerte de Este Mundo", poster: "https://image.tmdb.org/t/p/w500/5elbm3iLgGQ6nA5vqUmi9vIojbF.jpg" },
             { titulo: "La Súper Batalla Decisiva por La Tierra", poster: "https://image.tmdb.org/t/p/original/uGadvCa5w8X6zAWzdZlVQYNd6QR.jpg" },
-            { titulo: "El Súper Guerrero Son Goku", poster: "https://m.media-amazon.com/images/M/MV5BODE2NDUzMjk3M15BMl5BanBnXkFtZTYwOTA3MDc5._V1_FMjpg_UX1000_.jpg" },
+            { titulo: "El Súper Guerrero Son Goku", poster: "https://image.tmdb.org/t/p/w500/usMb0DzjnMkekizU3ZKkTHQ4x40.jpg" },
             { titulo: "Los Rivales Más Poderosos", poster: "https://static.wikia.nocookie.net/dragonball/images/7/7a/DBZ_Pel%C3%ADcula_5_p%C3%B3ster.png/revision/latest?cb=20180805032322&path-prefix=es" },
             { titulo: "El Regreso de Cooler", poster: "https://play-lh.googleusercontent.com/0BXSfNu39g6fzcQe5Sg67KbEvxWLu1WI7qnKLmzGbwLAgk-FWxu-9_AXHbjNH5d1DITM0ca_aIIs6GA1Cw" },
             { titulo: "¡¡Batalla Extrema!! Los Tres Grandes Súper Saiyajines", poster: "https://imgsrv.crunchyroll.com/cdn-cgi/image/fit=contain,format=auto,quality=85,width=480,height=720/catalog/crunchyroll/5b86e15beaedd745eeff303cb6ef8d20.png" },
             { titulo: "El Poder Invencible", poster: "https://image.tmdb.org/t/p/original/QWjeZq3sMcDPQpgWDwoJrkqgTu.jpg" },
-            { titulo: "La Galaxia Corre Peligro", poster: "https://m.media-amazon.com/images/M/MV5BMTUwODQ3MjQwN15BMl5BanBnXkFtZTcwMDgyOTUyMQ@@._V1_.jpg" },
+            { titulo: "La Galaxia Corre Peligro", poster: "https://image.tmdb.org/t/p/w500/oAUr61gawC5q4LlxtmfrIwKeGco.jpg" },
             { titulo: "El Regreso del Guerrero Legendario", poster: "https://image.tmdb.org/t/p/original/x83JFWT3zeqI1j2ubPp1xfPhJq4.jpg" },
             { titulo: "El Combate Definitivo", poster: "https://static.wikia.nocookie.net/dragonball/images/a/ad/DBZ_Pel%C3%ADcula_11_p%C3%B3ster.png/revision/latest?cb=20180805032326&path-prefix=es" },
-            { titulo: "¡El Renacer de la Fusión! Goku y Vegeta", poster: "https://i.pinimg.com/736x/fc/cc/10/fccc109144bc20921f2d01a3c8451e84.jpg" },
-            { titulo: "El Ataque del Dragón", poster: "https://m.media-amazon.com/images/M/MV5BMTk4MDIxNzk1N15BMl5BanBnXkFtZTcwNDk0MDQzMQ@@._V1_.jpg" }
+            { titulo: "¡El Renacer de la Fusión! Goku y Vegeta", poster: "https://image.tmdb.org/t/p/w500/rCU5ddP3FVSDJy81UldUsBuf3ag.jpg" },
+            { titulo: "El Ataque del Dragón", poster: "https://image.tmdb.org/t/p/w500/7uRu9EA3nie0n2mlVDDLlTI3IzC.jpg" }
         ]
     },
     {
@@ -14875,30 +14875,30 @@ const colecciones = [
         peliculas: [
             { titulo: "Saga Saiyan", etiqueta: "Anime", poster: "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQxSr-aKYyKPVySvy3CpUF--Z9UM-IVdRuDam6yMP8zxu6MUkNLSgMkLG0&s=10" },
             { titulo: "¡Devuélveme a mi Gohan!", poster: "https://image.tmdb.org/t/p/w500/86ECobJsXdqcBzAKWS56EbawbOK.jpg" },
-            { titulo: "El Hombre Más Fuerte de Este Mundo", poster: "https://i.pinimg.com/564x/d2/0e/6c/d20e6cb1317bcb88f514c34a19a83627.jpg" },
+            { titulo: "El Hombre Más Fuerte de Este Mundo", poster: "https://image.tmdb.org/t/p/w500/5elbm3iLgGQ6nA5vqUmi9vIojbF.jpg" },
             { titulo: "Saga de Freezer", etiqueta: "Anime", poster: "https://static.wikia.nocookie.net/dragonball/images/2/2e/Arco_de_Freezer_Artwork_DBZ.png/revision/latest?cb=20180612015408&path-prefix=es" },
             { titulo: "La Súper Batalla Decisiva por La Tierra", poster: "https://image.tmdb.org/t/p/original/uGadvCa5w8X6zAWzdZlVQYNd6QR.jpg" },
-            { titulo: "El Súper Guerrero Son Goku", poster: "https://m.media-amazon.com/images/M/MV5BODE2NDUzMjk3M15BMl5BanBnXkFtZTYwOTA3MDc5._V1_FMjpg_UX1000_.jpg" },
+            { titulo: "El Súper Guerrero Son Goku", poster: "https://image.tmdb.org/t/p/w500/usMb0DzjnMkekizU3ZKkTHQ4x40.jpg" },
             { titulo: "Los Rivales Más Poderosos", poster: "https://static.wikia.nocookie.net/dragonball/images/7/7a/DBZ_Pel%C3%ADcula_5_p%C3%B3ster.png/revision/latest?cb=20180805032322&path-prefix=es" },
             { titulo: "Saga de Cell", etiqueta: "Anime", poster: "https://static.posters.cz/image/750/32841.jpg" },
             { titulo: "El Regreso de Cooler", poster: "https://play-lh.googleusercontent.com/0BXSfNu39g6fzcQe5Sg67KbEvxWLu1WI7qnKLmzGbwLAgk-FWxu-9_AXHbjNH5d1DITM0ca_aIIs6GA1Cw" },
             { titulo: "¡¡Batalla Extrema!! Los Tres Grandes Súper Saiyajines", poster: "https://imgsrv.crunchyroll.com/cdn-cgi/image/fit=contain,format=auto,quality=85,width=480,height=720/catalog/crunchyroll/5b86e15beaedd745eeff303cb6ef8d20.png" },
             { titulo: "Saga de Majin Buu", etiqueta: "Anime", poster: "https://i.pinimg.com/736x/8a/a2/e4/8aa2e46c01ae0c287901c25449979902.jpg" },
             { titulo: "El Poder Invencible", poster: "https://image.tmdb.org/t/p/original/QWjeZq3sMcDPQpgWDwoJrkqgTu.jpg" },
-            { titulo: "La Galaxia Corre Peligro", poster: "https://m.media-amazon.com/images/M/MV5BMTUwODQ3MjQwN15BMl5BanBnXkFtZTcwMDgyOTUyMQ@@._V1_.jpg" },
+            { titulo: "La Galaxia Corre Peligro", poster: "https://image.tmdb.org/t/p/w500/oAUr61gawC5q4LlxtmfrIwKeGco.jpg" },
             { titulo: "El Regreso del Guerrero Legendario", poster: "https://image.tmdb.org/t/p/original/x83JFWT3zeqI1j2ubPp1xfPhJq4.jpg" },
             { titulo: "El Combate Definitivo", poster: "https://static.wikia.nocookie.net/dragonball/images/a/ad/DBZ_Pel%C3%ADcula_11_p%C3%B3ster.png/revision/latest?cb=20180805032326&path-prefix=es" },
-            { titulo: "¡El Renacer de la Fusión! Goku y Vegeta", poster: "https://i.pinimg.com/736x/fc/cc/10/fccc109144bc20921f2d01a3c8451e84.jpg" },
-            { titulo: "El Ataque del Dragón", poster: "https://m.media-amazon.com/images/M/MV5BMTk4MDIxNzk1N15BMl5BanBnXkFtZTcwNDk0MDQzMQ@@._V1_.jpg" },
+            { titulo: "¡El Renacer de la Fusión! Goku y Vegeta", poster: "https://image.tmdb.org/t/p/w500/rCU5ddP3FVSDJy81UldUsBuf3ag.jpg" },
+            { titulo: "El Ataque del Dragón", poster: "https://image.tmdb.org/t/p/w500/7uRu9EA3nie0n2mlVDDLlTI3IzC.jpg" },
             { titulo: "Saga de Bills", etiqueta: "Anime", poster: "https://image.tmdb.org/t/p/original/oV8aSngwg5YPpcaNvlC8VOMCYtK.jpg" },
             { titulo: "La Batalla de los Dioses", poster: "https://image.tmdb.org/t/p/original/oBkUyWvoMmtski8UplBj2GuO66V.jpg" },
             { titulo: "Saga de la Resurrección de Freezer", etiqueta: "Anime", poster: "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSdp8uz95HVMymEVGeUIdyp0bl5juJj8QU0yCSGQqRLt9MVgZputG5v5dI&s=10" },
-            { titulo: "La Resurrección de F", poster: "https://m.media-amazon.com/images/M/MV5BNGZkMWExNjctN2I3ZC00NDYwLTk5ODQtYWMxNTdhNmMzMDA1XkEyXkFqcGc@._V1_.jpg" },
+            { titulo: "La Resurrección de F", poster: "https://image.tmdb.org/t/p/w500/soq3AxjALdBfdPAm8H7yuMmNL5Y.jpg" },
             { titulo: "Saga del Torneo del Universo 6", etiqueta: "Anime", poster: "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS9SdBgNJvPZZuQwqniUbOgAOyETZ30L8dDP1VwpIIyOw&s=10" },
             { titulo: "Saga de Black", etiqueta: "Anime", poster: "https://i.pinimg.com/736x/a0/b0/73/a0b0732ee82a57b35ca1b379810196b4.jpg" },
             { titulo: "Saga del Torneo de Poder", etiqueta: "Anime", poster: "https://i.pinimg.com/736x/c7/92/95/c79295cb907936831832bf5ec1ae17d5.jpg" },
             { titulo: "Dragon Ball Super: Broly", poster: "https://hips.hearstapps.com/es.h-cdn.co/fotoes/images/media/imagenes/recursos/dragon-ball-super-broly-poster/138134866-1-esl-ES/Dragon-ball-super-Broly-poster.jpg" },
-            { titulo: "Dragon Ball Super: Hero", poster: "https://m.media-amazon.com/images/I/61Oo8yO7qKL._AC_UF894,1000_QL80_.jpg" },
+            { titulo: "Dragon Ball Super: Hero", poster: "https://image.tmdb.org/t/p/w500/pi0iZOEHeA3ih4p1IwAG4x2DZNH.jpg" },
             { titulo: "Saga del Gran Viaje", etiqueta: "Anime", poster: "https://pics.filmaffinity.com/dragon_ball_gt-891071273-large.jpg" },
             { titulo: "Saga de Baby", etiqueta: "Anime", poster: "https://i.pinimg.com/736x/74/bb/97/74bb9786b2eef3f4a1a730655d6e7475.jpg" },
             { titulo: "Saga de Super A-17", etiqueta: "Anime", poster: "https://i.pinimg.com/736x/51/3f/27/513f277d4ceeff41610c07ac62cfa348.jpg" },
@@ -14929,27 +14929,27 @@ const colecciones = [
         poster: "https://w0.peakpx.com/wallpaper/185/537/HD-wallpaper-lego-brand-logo.jpg",
         esVideojuego: true,
         peliculas: [
-            { titulo: "LEGO Star Wars: The Complete Saga", fichaTecnicaId: "lego-sw-complete-saga", poster: "https://m.media-amazon.com/images/M/MV5BM2Q4NzYzMDEtMGM1ZC00YTBkLTgyNzctYjFjYjAwZWY3NTJkXkEyXkFqcGc@.V1.jpg" },
-            { titulo: "LEGO Indiana Jones: The Original Adventures", fichaTecnicaId: "lego-ij1", poster: "https://m.media-amazon.com/images/M/MV5BNzJhZDQ3MzgtMWE3MS00M2U0LWI4MDUtN2UxZmE3MDIxZDYxXkEyXkFqcGc@._V1_FMjpg_UX1000_.jpg" },
-            { titulo: "LEGO Batman: The Videogame", fichaTecnicaId: "lego-batman-1", poster: "https://m.media-amazon.com/images/M/MV5BYjg1OGFiNjItNDJmNS00ZWNjLWJhZGUtNTY0Yzg4YmVkM2U0XkEyXkFqcGc@._V1_FMjpg_UX1000_.jpg" },
-            { titulo: "LEGO Indiana Jones 2: The Adventure Continues", fichaTecnicaId: "lego-ij2", poster: "https://m.media-amazon.com/images/M/MV5BNDg2NWI5MmUtNmYxYy00NDRhLWJjZjUtNmNhY2NjZGVmZjgxXkEyXkFqcGc@._V1_.jpg" },
+            { titulo: "LEGO Star Wars: The Complete Saga", fichaTecnicaId: "lego-sw-complete-saga", poster: "https://upload.wikimedia.org/wikipedia/en/5/56/Lego_Star_Wars-The_Complete_Saga.jpg" },
+            { titulo: "LEGO Indiana Jones: The Original Adventures", fichaTecnicaId: "lego-ij1", poster: "https://upload.wikimedia.org/wikipedia/en/e/ed/Lego_Indiana_Jones_cover.jpg" },
+            { titulo: "LEGO Batman: The Videogame", fichaTecnicaId: "lego-batman-1", poster: "https://upload.wikimedia.org/wikipedia/en/e/e3/Lego_batman_cover.jpg" },
+            { titulo: "LEGO Indiana Jones 2: The Adventure Continues", fichaTecnicaId: "lego-ij2", poster: "https://upload.wikimedia.org/wikipedia/en/b/bf/Lego_Indiana_Jones_2_The_Adventure_Continues_Game_Cover.jpg" },
             { titulo: "LEGO Harry Potter: Years 1-4", fichaTecnicaId: "lego-hp-1-4", poster: "https://static.wikia.nocookie.net/harrypotter/images/f/f2/Lego_Harry_Potter_Years_1-4.jpg/revision/latest?cb=20240714143408" },
             { titulo: "LEGO Star Wars III: The Clone Wars", fichaTecnicaId: "lego-sw3-clone-wars", poster: "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ1mOX8mHIXBiE73YDPXbNy50JeRmudW4Rps4JASYSDWsSgdUNSVF19NkA&s=10" },
             { titulo: "LEGO Pirates of the Caribbean: The Video Game", fichaTecnicaId: "lego-pirates", poster: "https://static.wikia.nocookie.net/lego/images/0/00/Lego-Pirates.png/revision/latest?cb=20170412000441" },
             { titulo: "LEGO Harry Potter: Years 5-7", fichaTecnicaId: "lego-hp-5-7", poster: "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRyjMxJglqEX0Bc2YSBdH-PoLSx-e_GyUB3m0imvP9yVLg798SYP2Y5gaw&s=10" },
-            { titulo: "LEGO Batman 2: DC Super Heroes", fichaTecnicaId: "lego-batman-2", poster: "https://m.media-amazon.com/images/M/MV5BMjgyMThmZTgtNzk5MS00ZWQ0LWJhYjMtNmI5NzhhNGM1MWU4XkEyXkFqcGc@._V1_FMjpg_UX1000_.jpg" },
-            { titulo: "LEGO The Lord of the Rings", fichaTecnicaId: "lego-lotr", poster: "https://m.media-amazon.com/images/M/MV5BYWUyOGRlYjEtNWI0ZS00YTZiLTkxOWYtMWE1NTU1ZjMwMzFmXkEyXkFqcGc@._V1_.jpg" },
+            { titulo: "LEGO Batman 2: DC Super Heroes", fichaTecnicaId: "lego-batman-2", poster: "https://upload.wikimedia.org/wikipedia/en/4/43/Legobatman2.jpg" },
+            { titulo: "LEGO The Lord of the Rings", fichaTecnicaId: "lego-lotr", poster: "https://upload.wikimedia.org/wikipedia/en/a/a0/Lego_Lord_of_the_Rings_cover.jpg" },
             { titulo: "LEGO Marvel Super Heroes", fichaTecnicaId: "lego-marvel-sh1", poster: "https://m.media-amazon.com/images/M/MV5BOTA5ODA2NTI2M15BMl5BanBnXkFtZTgwNTcxMzU1MDE@._V1_.jpg" },
-            { titulo: "LEGO: The Hobbit", fichaTecnicaId: "lego-hobbit", poster: "https://m.media-amazon.com/images/M/MV5BMzc3ODhiYmQtZjRhZS00NTRhLTk5NTMtYjRmNjRjYTE4NjQzXkEyXkFqcGc@._V1_FMjpg_UX1000_.jpg" },
-            { titulo: "LEGO Batman 3: Beyond Gotham", fichaTecnicaId: "lego-batman-3", poster: "https://m.media-amazon.com/images/M/MV5BN2E3ZGM5MTAtOGE3NS00OWMyLWFkNmMtOTVlODUwOWNmMWE5XkEyXkFqcGc@._V1_FMjpg_UX1000_.jpg" },
+            { titulo: "LEGO: The Hobbit", fichaTecnicaId: "lego-hobbit", poster: "https://upload.wikimedia.org/wikipedia/en/9/99/LegoTheHobbitVideoGameBoxart.jpg" },
+            { titulo: "LEGO Batman 3: Beyond Gotham", fichaTecnicaId: "lego-batman-3", poster: "https://upload.wikimedia.org/wikipedia/en/2/2d/Lego_Batman_3_-_Beyond_Gotham_cover.jpg" },
             { titulo: "LEGO Jurassic World", fichaTecnicaId: "lego-jurassic-world", poster: "https://store-images.s-microsoft.com/image/apps.52089.68158406662702906.9c84b6a8-f1ed-4ffd-af04-0f6efe4c4473.5645ea6b-a4d9-4914-be1e-652b9d950fd7" },
             { titulo: "LEGO Marvel's Avengers", fichaTecnicaId: "lego-marvel-avengers", poster: "https://store-images.s-microsoft.com/image/apps.53351.69418729968339172.e0511a41-4d32-4c9b-b786-629dba4b131f.b93252f6-c40e-489f-91bd-89f392ba663a" },
-            { titulo: "LEGO Star Wars: The Force Awakens", fichaTecnicaId: "lego-sw-tfa", poster: "https://m.media-amazon.com/images/M/MV5BNjhiYmVmZmItOGE2MS00ZDQ4LTk4MDUtMzAyZjE0NmE3YjZjXkEyXkFqcGc@._V1_.jpg" },
+            { titulo: "LEGO Star Wars: The Force Awakens", fichaTecnicaId: "lego-sw-tfa", poster: "https://upload.wikimedia.org/wikipedia/en/d/df/LegoStarWarsTheForceAwakens.jpg" },
             { titulo: "LEGO Marvel Super Heroes 2", fichaTecnicaId: "lego-marvel-sh2", poster: "https://static.wikia.nocookie.net/marveldatabase/images/8/84/LEGO_Marvel_Super_Heroes_2_box_art.jpg/revision/latest?cb=20170516213944" },
             { titulo: "LEGO The Incredibles", fichaTecnicaId: "lego-incredibles", poster: "https://store-images.s-microsoft.com/image/apps.47394.63814564947568672.1380b0de-7e85-4ee9-a156-948bc47549ea.9cd49bf2-2c46-4d1d-812c-ab716e7c55ad" },
             { titulo: "LEGO DC Super-Villains", fichaTecnicaId: "lego-dc-super-villains", poster: "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRtWxQKciBUEcUG1kHfFfAvAcWtvkUZ8j-eOgDLzz5EbuUXN5ts6tIcgqs&s=10" },
-            { titulo: "LEGO Star Wars: The Skywalker Saga", fichaTecnicaId: "lego-swss", poster: "https://m.media-amazon.com/images/M/MV5BZjJhMDExNmQtZDU0ZC00YTk5LThlMGQtNjU0NzZmN2JkOTczXkEyXkFqcGc@._V1_FMjpg_UX1000_.jpg" },
-            { titulo: "LEGO Batman: Legacy of the Dark Knight", fichaTecnicaId: "lego-batman-legacy", poster: "https://m.media-amazon.com/images/M/MV5BNDhlYTFmOGMtY2YxZi00ODczLTg0NTQtZDJiMzBjZWQ4YzU2XkEyXkFqcGc@._V1_FMjpg_UX1000_.jpg" }
+            { titulo: "LEGO Star Wars: The Skywalker Saga", fichaTecnicaId: "lego-swss", poster: "https://upload.wikimedia.org/wikipedia/en/0/0a/Lego_Star_Wars_The_Skywalker_Saga.jpg" },
+            { titulo: "LEGO Batman: Legacy of the Dark Knight", fichaTecnicaId: "lego-batman-legacy", poster: "https://upload.wikimedia.org/wikipedia/en/8/83/Lego_Batman_Legacy_of_the_Dark_Knight_cover_art.jpg" }
         ]
     },
     {
