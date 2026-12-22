@@ -49,7 +49,7 @@
             "El mundo de hielo y fuego": 43981
         },
         "Florencia Bonelli": {
-            "Bodas de odio": 2381, "Marlene": 2016, "Indias blancas": 3771, "El cuarto arcano": 55,
+            "Bodas de odio": 2381, "Indias blancas II: La vuelta del ranquel": 2878, "Marlene": 2016, "Indias blancas": 3771, "El cuarto arcano": 55,
             "Lo que dicen tus ojos": 5243, "El cuarto arcano II: El puerto de las tormentas": 1775,
             "Me llaman Artemio Furia": 1509, "Los enamorados del Nahuel Huapi y otras leyendas de amor": 45,
             "Caballo de fuego: París": 6312, "Caballo de fuego: Congo": 5155, "Caballo de fuego: Gaza": 4936,
@@ -107,6 +107,7 @@
             "Harry Potter y las Reliquias de la Muerte": 4280422,
             "Harry Potter y el legado maldito": 1181179,
             "Quidditch a través de los tiempos": 192194,
+            "Animales fantásticos y dónde encontrarlos": 423722,
             "Los cuentos de Beedle el Bardo": 520052,
             "Una vacante imprevista": 340203,
             "Animales fantásticos y dónde encontrarlos: guion original": 170453,
@@ -123,6 +124,8 @@
             "Blanco letal (Robert Galbraith)": 194810
         }
     };
+
+    window.POPULARIDAD_LIBROS = POPULARIDAD_LIBROS;
 
     // Devuelve { autor, anio, titulo, orden } para el título de una tarjeta de Libros.
     function analizarTitulo(texto) {
@@ -143,6 +146,91 @@
     // Lo usa script.js para agrupar por autor la lista de "Lo tengo" de libros.
     window.libroAutorDeTitulo = function (t) { return analizarTitulo(t).autor; };
 
+
+    // ---------------- Ficha de cada libro (sinopsis, Goodreads, saga, películas/series del sitio)
+    const EDITORIALES = {
+        'plaza-janes': 'Plaza & Janés', 'salamandra': 'Salamandra', 'montena': 'Montena', 'planeta': 'Planeta',
+        'la-nacion': 'La Nación', 'salvat': 'Salvat', 'minotauro': 'Minotauro', 'nova': 'Nova', 'ediciones-b': 'Ediciones B',
+        'alamut': 'Alamut', 'debolsillo': 'Debolsillo', 'plaza-janes-ar': 'Plaza & Janés', 'booket': 'Booket', 'alfaguara': 'Alfaguara',
+        'sudamericana': 'Sudamericana', 'penguin': 'Penguin', 'molino': 'Molino', 'edhasa': 'Edhasa', 'timun-mas': 'Timun Mas', 'destino': 'Destino', 'nova-ar': 'Nova'
+    };
+    function fmtNum(n) { return Number(n).toLocaleString('es-AR'); }
+    function datosFicha(info) {
+        const f = (window.LIBROS_FICHAS && window.LIBROS_FICHAS[info.autor] && window.LIBROS_FICHAS[info.autor][info.titulo]) || null;
+        const v = (window.LIBROS_VINCULOS && window.LIBROS_VINCULOS[info.autor] && window.LIBROS_VINCULOS[info.autor][info.titulo]) || [];
+        return { f: f, v: v, pop: info.pop };
+    }
+    function abrirFichaLibro(tarjeta) {
+        const sec = document.getElementById('seccion-ficha-libro');
+        if (!sec) return;
+        const info = tarjeta._libro;
+        const d = datosFicha(info);
+        const h3 = tarjeta.querySelector('h3');
+        const tituloCompleto = h3 ? h3.textContent.trim() : info.titulo;
+        const img = tarjeta.querySelector('img');
+        const ed = EDITORIALES[tarjeta.dataset.editorial] || '';
+        const q = id => sec.querySelector(id);
+        q('#ficha-libro-portada').src = img ? img.getAttribute('src') : '';
+        q('#ficha-libro-portada').alt = info.titulo;
+        q('#ficha-libro-titulo').textContent = info.titulo;
+        q('#ficha-libro-meta').textContent = [info.autor, info.anio ? 'Publicado en ' + info.anio + ' (edición original)' : '', ed ? 'Editorial ' + ed : ''].filter(Boolean).join(' · ');
+        q('#ficha-libro-sinopsis').textContent = (d.f && d.f.s) || 'Todavía no tiene sinopsis.';
+        const bloqueGr = q('#ficha-libro-goodreads');
+        if (d.pop != null) { bloqueGr.style.display = ''; q('#ficha-libro-goodreads-valor').textContent = fmtNum(d.pop); }
+        else bloqueGr.style.display = 'none';
+        const bloqueSaga = q('#ficha-libro-saga');
+        if (d.f && d.f.saga) {
+            bloqueSaga.style.display = '';
+            const hermanos = Object.keys(window.LIBROS_FICHAS[info.autor]).filter(k => window.LIBROS_FICHAS[info.autor][k].saga === d.f.saga && window.LIBROS_FICHAS[info.autor][k].n != null).length;
+            let txt = d.f.saga;
+            if (d.f.n != null) txt += ' · ' + (Number.isInteger(d.f.n) ? 'libro ' + d.f.n : 'entre los libros 4 y 5') + (hermanos > 1 && Number.isInteger(d.f.n) ? ' de ' + hermanos : '');
+            else txt += ' · complemento';
+            q('#ficha-libro-saga-texto').textContent = txt;
+        } else bloqueSaga.style.display = 'none';
+        const bloqueV = q('#ficha-libro-vinculos');
+        const lista = q('#ficha-libro-vinculos-lista');
+        lista.innerHTML = '';
+        if (d.v.length) {
+            bloqueV.style.display = '';
+            d.v.forEach(l => {
+                const b = document.createElement('button');
+                b.type = 'button';
+                b.className = 'btn-abrir-coleccion';
+                b.textContent = l.t + ' ➜';
+                b.addEventListener('click', () => {
+                    const dest = document.getElementById(l.f ? 'seccion-ficha-' + l.f : l.s);
+                    if (!dest) return;
+                    if (l.f) dest.dataset.origen = 'seccion-ficha-libro';
+                    cambiarSeccion(dest);
+                });
+                lista.appendChild(b);
+            });
+        } else bloqueV.style.display = 'none';
+        // Lo tengo
+        const bt = q('#ficha-libro-tengo');
+        bt.dataset.tituloTengo = tituloCompleto;
+        const tiene = typeof titulosTengoGuardados !== 'undefined' && titulosTengoGuardados.has(tituloCompleto);
+        bt.classList.toggle('activo', tiene);
+        bt.textContent = tiene ? '📗 Lo tengo' : '📘 No lo tengo';
+        cambiarSeccion(sec);
+    }
+    function conectarFichaLibro() {
+        const sec = document.getElementById('seccion-ficha-libro');
+        if (!sec) return;
+        const volver = document.getElementById('btn-volver-ficha-libro');
+        if (volver) volver.addEventListener('click', () => cambiarSeccion(document.getElementById('seccion-libros')));
+        const bt = document.getElementById('ficha-libro-tengo');
+        if (bt) bt.addEventListener('click', e => {
+            e.stopPropagation();
+            if (typeof alternarTengo !== 'function') return;
+            // alternarTengo actualiza las tarjetas (.btn-tengo); acá se refleja el estado en el botón de la ficha.
+            alternarTengo({ dataset: { tituloTengo: bt.dataset.tituloTengo } });
+            const tiene = titulosTengoGuardados.has(bt.dataset.tituloTengo);
+            bt.classList.toggle('activo', tiene);
+            bt.textContent = tiene ? '📗 Lo tengo' : '📘 No lo tengo';
+        });
+    }
+
     function iniciar() {
         const seccion = document.getElementById('seccion-libros');
         const grilla = document.getElementById('grilla-libros');
@@ -159,6 +247,16 @@
             info.pop = tabla[info.titulo] != null ? tabla[info.titulo] : null;
             info.idx = i;
             t._libro = info;
+            const hayFicha = (window.LIBROS_FICHAS && window.LIBROS_FICHAS[info.autor] && window.LIBROS_FICHAS[info.autor][info.titulo]);
+            if (hayFicha) {
+                const bf = document.createElement('button');
+                bf.type = 'button';
+                bf.className = 'btn-abrir-coleccion btn-ficha-tecnica-item';
+                bf.textContent = 'Ficha 📖';
+                bf.addEventListener('click', e => { e.stopPropagation(); abrirFichaLibro(t); });
+                const ant = t.querySelector('.btn-tengo');
+                if (ant) t.insertBefore(bf, ant); else t.appendChild(bf);
+            }
             if (!autores.has(info.autor)) autores.set(info.autor, []);
             autores.get(info.autor).push(t);
         });
@@ -267,6 +365,7 @@
             aplicarOrden();
         }));
 
+        conectarFichaLibro();
         verAutores();
     }
 

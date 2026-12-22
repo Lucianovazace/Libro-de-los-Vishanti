@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Libro de los Vishanti</title>
 <script>if(new Date().getMonth()===10)document.documentElement.classList.add('musicales-activo');</script>
-<link rel="stylesheet" href="style.css?v=202612221612">
+<link rel="stylesheet" href="style.css?v=202612221623">
 <script src="https://www.gstatic.com/firebasejs/10.7.1/firebase-app-compat.js"></script>
 <script src="https://www.gstatic.com/firebasejs/10.7.1/firebase-auth-compat.js"></script>
 <script src="https://www.gstatic.com/firebasejs/10.7.1/firebase-firestore-compat.js"></script>
@@ -182,6 +182,38 @@
             <button id="btn-copiar-lista-libros-json" class="btn-filtro btn-copiar-tengo" style="background-color: #16a085; color:#fff;" aria-label="Copiar mi lista de libros que tengo como JSON">Copiar como JSON</button>
         </div>
         <div class="grilla-biblioteca" id="grilla-libros"></div>
+    </section>
+
+    <!-- FICHA DE LIBRO (se completa desde libros-autores.js con libros-fichas.js) -->
+    <section id="seccion-ficha-libro" class="oculto">
+        <button class="btn-volver" id="btn-volver-ficha-libro">← Volver a Libros</button>
+        <div class="ficha-tecnica-encabezado">
+            <img id="ficha-libro-portada" class="ficha-tecnica-poster" alt="">
+        </div>
+        <h2 id="ficha-libro-titulo" style="text-align:center;"></h2>
+        <p id="ficha-libro-meta" class="ficha-tecnica-sinopsis" style="text-align:center;"></p>
+        <h3 class="subtitulo-ficha-tecnica subtitulo-ficha-tecnica-centrado">Sinopsis</h3>
+        <p id="ficha-libro-sinopsis" class="ficha-tecnica-sinopsis"></p>
+        <div id="ficha-libro-goodreads">
+            <h3 class="subtitulo-ficha-tecnica">Calificaciones en Goodreads</h3>
+            <div class="ficha-tecnica-puntuaciones">
+                <div class="puntuacion-card">
+                    <span class="puntuacion-fuente">Calificaciones</span>
+                    <span class="puntuacion-valor" id="ficha-libro-goodreads-valor"></span>
+                </div>
+            </div>
+        </div>
+        <div id="ficha-libro-saga">
+            <h3 class="subtitulo-ficha-tecnica">Saga o serie</h3>
+            <p id="ficha-libro-saga-texto" class="ficha-tecnica-sinopsis"></p>
+        </div>
+        <div id="ficha-libro-vinculos">
+            <h3 class="subtitulo-ficha-tecnica">En pantalla</h3>
+            <div id="ficha-libro-vinculos-lista" style="display:flex; flex-direction:column; gap:8px; align-items:center;"></div>
+        </div>
+        <div style="text-align:center; margin-top:18px;">
+            <button type="button" id="ficha-libro-tengo" class="btn-tengo-ficha" data-titulo-tengo="">📘 No lo tengo</button>
+        </div>
     </section>
 
     <!-- COLECCIÓN: ACTORES -->
@@ -66172,7 +66204,8 @@
 <script src="elektra-data.js?v=20261222el"></script>
 <script src="captain-britain-data.js?v=20261222cb"></script>
 <script src="otras-series-marvel-data.js?v=20261222pr"></script>
-<script src="script.js?v=202612221612"></script>
-<script src="libros-autores.js?v=202612221612"></script>
+<script src="script.js?v=202612221623"></script>
+<script src="libros-fichas.js?v=202612221623"></script>
+<script src="libros-autores.js?v=202612221623"></script>
 </body>
 </html>

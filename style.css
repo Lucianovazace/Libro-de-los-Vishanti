@@ -638,7 +638,7 @@ h2 {
     font-weight: bold;
 }
 
-.btn-tengo {
+.btn-tengo, .btn-tengo-ficha {
     background-color: #2a2e38;
     color: #ccc;
     border: 1px solid #444;
@@ -651,7 +651,7 @@ h2 {
     display: block;
 }
 
-.btn-tengo.activo {
+.btn-tengo.activo, .btn-tengo-ficha.activo {
     background-color: rgba(46, 204, 113, 0.15);
     border-color: #2ecc71;
     color: #2ecc71;
