@@ -140,6 +140,9 @@
         return { autor: 'Otros', anio: null, titulo: texto, orden: 0 };
     }
 
+    // Lo usa script.js para agrupar por autor la lista de "Lo tengo" de libros.
+    window.libroAutorDeTitulo = function (t) { return analizarTitulo(t).autor; };
+
     function iniciar() {
         const seccion = document.getElementById('seccion-libros');
         const grilla = document.getElementById('grilla-libros');
@@ -175,7 +178,10 @@
         barra.innerHTML =
             '<button class="btn-filtro-libros" id="libros-btn-autores">← Todos los autores</button>' +
             '<button class="btn-filtro-libros activo" data-orden="popularidad">Popularidad</button>' +
-            '<button class="btn-filtro-libros" data-orden="anio">Año de lanzamiento</button>';
+            '<button class="btn-filtro-libros" data-orden="anio">Año de lanzamiento</button>' +
+            '<button class="btn-filtro-libros activo" data-tengo-filtro="todos">Todos</button>' +
+            '<button class="btn-filtro-libros" data-tengo-filtro="tengo">📗 Lo tengo</button>' +
+            '<button class="btn-filtro-libros" data-tengo-filtro="no-tengo">📘 No lo tengo</button>';
 
         const titulo = document.createElement('h3');
         titulo.id = 'libros-titulo-autor';
@@ -243,12 +249,18 @@
 
         function verAutores() {
             autorActual = null;
+            barra.querySelectorAll('[data-tengo-filtro]').forEach(x => x.classList.toggle('activo', x.dataset.tengoFiltro === 'todos'));
+            if (typeof aplicarFiltroTengo === 'function') aplicarFiltroTengo(['grilla-libros'], 'todos');
             grilla.style.display = 'none';
             barra.style.display = 'none';
             titulo.style.display = 'none';
             grillaAutores.style.display = '';
         }
 
+        barra.querySelectorAll('[data-tengo-filtro]').forEach(b => b.addEventListener('click', () => {
+            barra.querySelectorAll('[data-tengo-filtro]').forEach(x => x.classList.toggle('activo', x === b));
+            if (typeof aplicarFiltroTengo === 'function') aplicarFiltroTengo(['grilla-libros'], b.dataset.tengoFiltro);
+        }));
         barra.querySelector('#libros-btn-autores').addEventListener('click', verAutores);
         barra.querySelectorAll('[data-orden]').forEach(b => b.addEventListener('click', () => {
             ordenActual = b.dataset.orden;

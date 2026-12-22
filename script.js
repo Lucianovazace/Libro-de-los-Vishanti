@@ -16897,13 +16897,14 @@ function renderizarContenido() {
                 : '';
             // "Tengo": posesión física del tomo/ejemplar, independiente de
             // si ya se leyó. Solo aplica a cómics.
-            const tieneEsteComic = esComic && titulosTengoGuardados.has(item.titulo);
-            const botonTengo = esComic
+            const esLibro = item.tipo === "Libro";
+            const tieneEsteComic = (esComic || esLibro) && titulosTengoGuardados.has(item.titulo);
+            const botonTengo = (esComic || esLibro)
                 ? `<button class="btn-tengo ${tieneEsteComic ? 'activo' : ''}" data-titulo-tengo="${item.titulo}">${tieneEsteComic ? '📗 Lo tengo' : '📘 No lo tengo'}</button>`
                 : '';
 
             const htmlTarjeta = `
-                <div class="tarjeta-media" style="${ocultarEstilo}" data-tier="${item.tier || ''}" data-tipo="${item.tipoArrow || ''}" data-crono="${item.crono || ''}" data-subtipo="${item.subtipo || ''}" data-personajes="${item.personajes || item.subtipo || ''}" data-orden="${item.ordenSalida || ''}" data-tierra="${item.tierra || ''}" data-editorial="${item.editorial || ''}" data-accion="${esVideojuego ? 'jugado' : 'visto'}" data-tengo="${esComic ? (tieneEsteComic ? 'si' : 'no') : ''}">
+                <div class="tarjeta-media" style="${ocultarEstilo}" data-tier="${item.tier || ''}" data-tipo="${item.tipoArrow || ''}" data-crono="${item.crono || ''}" data-subtipo="${item.subtipo || ''}" data-personajes="${item.personajes || item.subtipo || ''}" data-orden="${item.ordenSalida || ''}" data-tierra="${item.tierra || ''}" data-editorial="${item.editorial || ''}" data-accion="${esVideojuego ? 'jugado' : 'visto'}" data-tengo="${(esComic || esLibro) ? (tieneEsteComic ? 'si' : 'no') : ''}">
                     <img loading="lazy" src="${item.poster}" alt="${item.titulo}">
                     <h3>${item.titulo}</h3>
                     <p>${item.tipo}</p>
@@ -16913,7 +16914,7 @@ function renderizarContenido() {
                 </div>
             `;
             contenedorDestino.insertAdjacentHTML('beforeend', htmlTarjeta);
-            if (esComic) {
+            if (esComic || esLibro) {
                 const btnTengo = contenedorDestino.querySelector(`.tarjeta-media:last-child .btn-tengo`);
                 if (btnTengo) {
                     btnTengo.addEventListener('click', (e) => {
@@ -58558,33 +58559,43 @@ function alternarTengo(boton) {
 // .btn-tengo.activo del DOM). No guarda ni envía nada: el texto va al portapapeles del usuario.
 // Agrupa por sección en el orden del DOM; una vez por título; lo que no tenga tarjeta va a "Otros".
 // ==========================================
-function obtenerListaTengoAgrupada() {
+function obtenerListaTengoAgrupada(ambito) {
+    // ambito: 'libros' = solo la sección Libros; por defecto (cómics y demás) deja afuera los libros.
     const grupos = [];
     const porSeccion = new Map();
     const usados = new Set();
+    const titulosLibros = new Set();
+    document.querySelectorAll('#seccion-libros .btn-tengo[data-titulo-tengo]').forEach(b => titulosLibros.add(b.dataset.tituloTengo));
     document.querySelectorAll('.btn-tengo.activo[data-titulo-tengo]').forEach(btn => {
         const t = btn.dataset.tituloTengo;
         if (!t || usados.has(t) || !titulosTengoGuardados.has(t)) return;
         const sec = btn.closest('section');
+        const enLibros = titulosLibros.has(t);
+        if (ambito === 'libros' ? !enLibros : enLibros) return;
         if (sec && (sec.id === 'seccion-recomendaciones' || sec.id === 'seccion-mi-linea')) return; // vistas derivadas
-        const clave = sec ? (sec.id || 'sin-id') : 'sin-seccion';
+        const autorLibro = ambito === 'libros' ? (typeof window.libroAutorDeTitulo === 'function' ? window.libroAutorDeTitulo(t) : ((t.match(/^(.+?) \(\d{4}\): /) || [])[1] || null)) : null;
+        const mAutor = autorLibro ? [null, autorLibro] : null;
+        const clave = mAutor ? mAutor[1] : (sec ? (sec.id || 'sin-id') : 'sin-seccion');
         if (!porSeccion.has(clave)) {
             const h2 = sec && sec.querySelector('h2');
-            const g = { nombre: ((h2 && h2.textContent) || (sec && sec.id) || 'Otros').replace(/\s+/g, ' ').trim(), titulos: [] };
+            const g = { nombre: mAutor ? mAutor[1] : ((h2 && h2.textContent) || (sec && sec.id) || 'Otros').replace(/\s+/g, ' ').trim(), titulos: [] };
             porSeccion.set(clave, g);
             grupos.push(g);
         }
         porSeccion.get(clave).titulos.push(t);
         usados.add(t);
     });
-    const sueltos = [...titulosTengoGuardados].filter(t => !usados.has(t));
-    if (sueltos.length) grupos.push({ nombre: 'Otros', titulos: sueltos });
+    if (ambito !== 'libros') {
+        const sueltos = [...titulosTengoGuardados].filter(t => !usados.has(t) && !titulosLibros.has(t));
+        if (sueltos.length) grupos.push({ nombre: 'Otros', titulos: sueltos });
+    }
     return grupos;
 }
-function textoListaTengo(grupos) {
+function textoListaTengo(grupos, ambito) {
     const total = grupos.reduce((n, g) => n + g.titulos.length, 0);
     const fecha = new Date().toLocaleDateString('es-AR', { day: '2-digit', month: '2-digit', year: 'numeric' });
-    let out = `Mi lista de Lo tengo — ${total} cómic${total === 1 ? '' : 's'} — Libro de los Vishanti\n${fecha}\n`;
+    const unidad = ambito === 'libros' ? (total === 1 ? 'libro' : 'libros') : `cómic${total === 1 ? '' : 's'}`;
+    let out = `Mi lista de Lo tengo — ${total} ${unidad} — Libro de los Vishanti\n${fecha}\n`;
     grupos.forEach(g => { out += `\n${g.nombre} (${g.titulos.length})\n` + g.titulos.map(t => `- ${t}`).join('\n') + '\n'; });
     return out;
 }
@@ -58621,15 +58632,15 @@ function cerrarModalCopiarLista() {
     if (modal) modal.classList.add('oculto');
     if (copiarListaFoco && copiarListaFoco.focus) copiarListaFoco.focus();
 }
-async function copiarListaTengo(formato) {
-    const grupos = obtenerListaTengoAgrupada();
+async function copiarListaTengo(formato, ambito) {
+    const grupos = obtenerListaTengoAgrupada(ambito);
     const total = grupos.reduce((n, g) => n + g.titulos.length, 0);
-    if (!total) { avisoCopiado('📭', 'Lo tengo', 'Todavía no marcaste ningún cómic como Lo tengo', true); return; }
-    const texto = formato === 'json' ? jsonListaTengo(grupos) : textoListaTengo(grupos);
+    if (!total) { avisoCopiado('📭', 'Lo tengo', `Todavía no marcaste ningún ${ambito === 'libros' ? 'libro' : 'cómic'} como Lo tengo`, true); return; }
+    const texto = formato === 'json' ? jsonListaTengo(grupos) : textoListaTengo(grupos, ambito);
     try {
         if (!navigator.clipboard || !navigator.clipboard.writeText) throw new Error('sin portapapeles');
         await navigator.clipboard.writeText(texto);
-        avisoCopiado('📋', formato === 'json' ? 'Copiado como JSON' : 'Lista copiada', `¡Lista copiada! ${total} cómic${total === 1 ? '' : 's'}`);
+        avisoCopiado('📋', formato === 'json' ? 'Copiado como JSON' : 'Lista copiada', `¡Lista copiada! ${total} ${ambito === 'libros' ? (total === 1 ? 'libro' : 'libros') : 'cómic' + (total === 1 ? '' : 's')}`);
     } catch (e) {
         abrirModalCopiarLista(texto);
     }
@@ -58639,6 +58650,10 @@ async function copiarListaTengo(formato) {
     const bJ = document.getElementById('btn-copiar-lista-tengo-json');
     if (bT) bT.addEventListener('click', () => copiarListaTengo('texto'));
     if (bJ) bJ.addEventListener('click', () => copiarListaTengo('json'));
+    const bLT = document.getElementById('btn-copiar-lista-libros');
+    const bLJ = document.getElementById('btn-copiar-lista-libros-json');
+    if (bLT) bLT.addEventListener('click', () => copiarListaTengo('texto', 'libros'));
+    if (bLJ) bLJ.addEventListener('click', () => copiarListaTengo('json', 'libros'));
     const modal = document.getElementById('modal-copiar-lista');
     if (!modal) return;
     document.getElementById('cerrar-modal-copiar-lista').addEventListener('click', cerrarModalCopiarLista);
