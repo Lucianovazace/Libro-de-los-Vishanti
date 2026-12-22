@@ -5980,54 +5980,54 @@ const listaMedia = [
     // --- MARGOT ROBBIE (con filtros por década) ---
     { titulo: "Vigilante", categoria: "margot-robbie", subtipo: "2020", tipo: "Película", poster: "https://image.tmdb.org/t/p/w500/2iwLnWJkijNi0QAIadN1bKjF55r.jpg" },
     { titulo: "I.C.U", categoria: "margot-robbie", subtipo: "2020", tipo: "Película", poster: "https://image.tmdb.org/t/p/w500/4b5ymA5bgxW2rbm3VJFUE1Y0ytg.jpg" },
-    { titulo: "About Time", categoria: "margot-robbie", subtipo: "2010", tipo: "Película", poster: "https://m.media-amazon.com/images/M/MV5BMTA1ODUzMDA3NzFeQTJeQWpwZ15BbWU3MDgxMTYxNTk@.V1_FMjpg_UX1000.jpg" },
-    { titulo: "The Wolf of Wall Street", categoria: "margot-robbie", subtipo: "2010", tipo: "Película", poster: "https://m.media-amazon.com/images/M/MV5BMjIxMjgxNTk0MF5BMl5BanBnXkFtZTgwNjIyOTg2MDE@.V1.jpg" },
-    { titulo: "Z for Zachariah", categoria: "margot-robbie", subtipo: "2010", tipo: "Película", poster: "https://m.media-amazon.com/images/M/MV5BMTUwMTUwODUzNV5BMl5BanBnXkFtZTgwMDIxMDE5NTE@.V1.jpg" },
-    { titulo: "Focus", categoria: "margot-robbie", subtipo: "2010", tipo: "Película", poster: "https://m.media-amazon.com/images/I/51HjYkKwu8L.AC_UF894,1000_QL80.jpg" },
+    { titulo: "About Time", categoria: "margot-robbie", subtipo: "2010", tipo: "Película", poster: "https://image.tmdb.org/t/p/w500/ls6zswrOZVhCXQBh96DlbnLBajM.jpg" },
+    { titulo: "The Wolf of Wall Street", categoria: "margot-robbie", subtipo: "2010", tipo: "Película", poster: "https://image.tmdb.org/t/p/w500/kW9LmvYHAaS9iA0tHmZVq8hQYoq.jpg" },
+    { titulo: "Z for Zachariah", categoria: "margot-robbie", subtipo: "2010", tipo: "Película", poster: "https://image.tmdb.org/t/p/w500/c7rdpZlviWAcOOx5bnzfqPPPNvq.jpg" },
+    { titulo: "Focus", categoria: "margot-robbie", subtipo: "2010", tipo: "Película", poster: "https://image.tmdb.org/t/p/w500/lOzGWjceYTd0kd5HyX7Ch46O9kh.jpg" },
     { titulo: "Suite Française", categoria: "margot-robbie", subtipo: "2010", tipo: "Película", poster: "https://cdng.europosters.eu/pod_public/1300/324706.jpg" },
-    { titulo: "The Big Short", categoria: "margot-robbie", subtipo: "2010", tipo: "Película", fichaTecnicaId: "the-big-short-2015", poster: "https://m.media-amazon.com/images/M/MV5BZDZkNDQ3YjktYjBlZC00YTY1LTgxOGYtY2RhMWFhZmNkZGY3XkEyXkFqcGc@.V1.jpg" },
+    { titulo: "The Big Short", categoria: "margot-robbie", subtipo: "2010", tipo: "Película", fichaTecnicaId: "the-big-short-2015", poster: "https://image.tmdb.org/t/p/w500/scVEaJEwP8zUix8vgmMoJJ9Nq0w.jpg" },
     { titulo: "Whiskey Tango Foxtrot", categoria: "margot-robbie", subtipo: "2010", tipo: "Película", poster: "https://cdng.europosters.eu/pod_public/750/324143.jpg" },
-    { titulo: "La Leyenda de Tarzán", categoria: "margot-robbie", subtipo: "2010", tipo: "Película", poster: "https://m.media-amazon.com/images/M/MV5BMzY3OTI0OTcyMF5BMl5BanBnXkFtZTgwNjkxNTAwOTE@.V1_FMjpg_UX1000.jpg" },
+    { titulo: "La Leyenda de Tarzán", categoria: "margot-robbie", subtipo: "2010", tipo: "Película", poster: "https://image.tmdb.org/t/p/w500/eJrfz178xBGlxjDGxnBXTzWWa4w.jpg" },
     { titulo: "Suicide Squad", categoria: "margot-robbie", subtipo: "2010", tipo: "Película", fichaTecnicaId: "suicide-squad-2016", poster: "https://image.tmdb.org/t/p/original/sk3FZgh3sRrmr8vyhaitNobMcfh.jpg" },
-    { titulo: "Goodbye Christopher Robin", categoria: "margot-robbie", subtipo: "2010", tipo: "Película", poster: "https://m.media-amazon.com/images/M/MV5BZGVmNWZiNDgtMzk2YS00ZGM2LWFjOTQtODk5OGRkZmMzNmYzXkEyXkFqcGc@.V1.jpg" },
+    { titulo: "Goodbye Christopher Robin", categoria: "margot-robbie", subtipo: "2010", tipo: "Película", poster: "https://image.tmdb.org/t/p/w500/a6IK3hMlUHzXZZVLBTh0WZ5KoAb.jpg" },
     { titulo: "Yo, Tonya", categoria: "margot-robbie", subtipo: "2010", tipo: "Película", poster: "https://cdng.europosters.eu/pod_public/1300/323134.jpg" },
     { titulo: "Peter Rabbit", categoria: "margot-robbie", subtipo: "2010", tipo: "Película", poster: "https://www.movieposters.com/cdn/shop/products/d859b47d3fdf1f8660e0f09f4afa7fa7_14b224a4-6698-4168-bde5-d98c55c626c1_1024x1024.jpg?v=1759439329" },
-    { titulo: "Terminal", categoria: "margot-robbie", subtipo: "2010", tipo: "Película", poster: "https://m.media-amazon.com/images/M/MV5BOTliYzYyYTAtNzBjMy00MGE2LThmOWMtZWM1ZmI0MDE1ZjM3XkEyXkFqcGc@.V1.jpg" },
+    { titulo: "Terminal", categoria: "margot-robbie", subtipo: "2010", tipo: "Película", poster: "https://image.tmdb.org/t/p/w500/xi7pA3lL6Wb78p6Y6PgWoHDMjrM.jpg" },
     { titulo: "Mary Queen of Scots", categoria: "margot-robbie", subtipo: "2010", tipo: "Película", poster: "https://mir-s3-cdn-cf.behance.net/project_modules/hd/5166b095985439.5ea4161223dcd.jpg" },
     { titulo: "Dreamland", categoria: "margot-robbie", subtipo: "2010", tipo: "Película", poster: "https://m.media-amazon.com/images/M/MV5BNzNhNmZhZjQtZTI0ZC00NDFhLWFlZTUtODE4NjgwZmMyZjI2XkEyXkFqcGc@.V1_FMjpg_UX1000.jpg" },
     { titulo: "Once Upon a Time in Hollywood", categoria: "margot-robbie", fichaTecnicaId: "once-upon-a-time-in-hollywood-2019", subtipo: "2010", tipo: "Película", poster: "https://www.vintagemovieposters.co.uk/wp-content/uploads/2019/06/IMG_9717.jpeg" },
-    { titulo: "Bombshell", categoria: "margot-robbie", subtipo: "2010", tipo: "Película", poster: "https://m.media-amazon.com/images/I/51jbt9gccQL.jpg" },
+    { titulo: "Bombshell", categoria: "margot-robbie", subtipo: "2010", tipo: "Película", poster: "https://image.tmdb.org/t/p/w500/gbPfvwBqbiHpQkYZQvVwB6MVauV.jpg" },
     { titulo: "Birds of Prey and The Fantabulous Emancipation of One Harley Quinn", categoria: "margot-robbie", subtipo: "2020", tipo: "Película", fichaTecnicaId: "birds-of-prey-2020", poster: "https://ew.com/thmb/sT-h3pYSc53fKCWxtv5ro4Midno=/2000x0/filters:no_upscale():max_bytes(150000):strip_icc()/birds-of-prey-2000-90f0db5838084a8a8c2eca14edd37e1f.jpg" },
-    { titulo: "Peter Rabbit 2: The Runaway", categoria: "margot-robbie", subtipo: "2020", tipo: "Película", poster: "https://m.media-amazon.com/images/I/71-gh-srLUL.AC_UF894,1000_QL80.jpg" },
+    { titulo: "Peter Rabbit 2: The Runaway", categoria: "margot-robbie", subtipo: "2020", tipo: "Película", poster: "https://image.tmdb.org/t/p/w500/cycDz68DtTjJrDJ1fV8EBq2Xdpb.jpg" },
     { titulo: "The Suicide Squad", categoria: "margot-robbie", subtipo: "2020", tipo: "Película", fichaTecnicaId: "the-suicide-squad-2021", poster: "https://postercity.com.ar/wp-content/uploads/2021/10/the-SUICIDE-SQUAD-60-X-90.jpg" },
-    { titulo: "Amsterdam", categoria: "margot-robbie", subtipo: "2020", tipo: "Película", fichaTecnicaId: "amsterdam-2022", poster: "https://m.media-amazon.com/images/M/MV5BNzgxNTQzYTEtMDI3Yi00OGQ1LWFkNGMtZDEyM2JlYmE0YzUyXkEyXkFqcGc@.V1.jpg" },
-    { titulo: "Babylon", categoria: "margot-robbie", subtipo: "2020", tipo: "Película", poster: "https://m.media-amazon.com/images/I/61hxWeyTYcL.AC_UF894,1000_QL80.jpg" },
-    { titulo: "Asteroid City", categoria: "margot-robbie", subtipo: "2020", tipo: "Película", poster: "https://m.media-amazon.com/images/I/61fyOxnYzHL.AC_UF894,1000_QL80.jpg" },
+    { titulo: "Amsterdam", categoria: "margot-robbie", subtipo: "2020", tipo: "Película", fichaTecnicaId: "amsterdam-2022", poster: "https://image.tmdb.org/t/p/w500/6sJcVzGCwrDCBMV0DU6eRzA2UxM.jpg" },
+    { titulo: "Babylon", categoria: "margot-robbie", subtipo: "2020", tipo: "Película", poster: "https://image.tmdb.org/t/p/w500/wjOHjWCUE0YzDiEzKv8AfqHj3ir.jpg" },
+    { titulo: "Asteroid City", categoria: "margot-robbie", subtipo: "2020", tipo: "Película", poster: "https://image.tmdb.org/t/p/w500/hfo7pvL9Fys7rocfL4VOzw9qDEQ.jpg" },
     { titulo: "Barbie", categoria: "margot-robbie", subtipo: "2020", tipo: "Película", poster: "https://image.tmdb.org/t/p/original/dekMkQf0kqAmztUca9lX5e5Pjbp.jpg" },
-    { titulo: "A Big Bold Beautiful Journey", categoria: "margot-robbie", subtipo: "2020", tipo: "Película", fichaTecnicaId: "a-big-bold-beautiful-journey-2025", poster: "https://m.media-amazon.com/images/M/MV5BMzMwZWJiYjEtM2RkMi00ZDhjLTk4ZmMtZDQ2NDY2YTJkOTE5XkEyXkFqcGc@.V1_FMjpg_UX1000.jpg" },
+    { titulo: "A Big Bold Beautiful Journey", categoria: "margot-robbie", subtipo: "2020", tipo: "Película", fichaTecnicaId: "a-big-bold-beautiful-journey-2025", poster: "https://image.tmdb.org/t/p/w500/uMAkmQlKthQpTMiyPAKOYK3JnMs.jpg" },
     { titulo: "Wuthering Heights", categoria: "margot-robbie", subtipo: "2020", tipo: "Película", poster: "https://www.ecartelera.com/images/img/243200/243212_m.webp" },
 
     // --- ANDREW GARFIELD (con filtros por década) ---
-    { titulo: "Mainstream", categoria: "andrew-garfield", subtipo: "2020", tipo: "Película", poster: "https://m.media-amazon.com/images/M/MV5BYzNjYzVlYzktMTEzZS00ZjViLTg0MmQtOWRkZjNlYWQ0MGQ1XkEyXkFqcGc@._V1_.jpg" },
-    { titulo: "Los Ojos de Tammy Faye", categoria: "andrew-garfield", subtipo: "2020", tipo: "Película", fichaTecnicaId: "eyes-of-tammy-faye", poster: "https://m.media-amazon.com/images/M/MV5BMzcyY2JkZDYtMDEwNS00YzRlLTgxZTAtMDc1YTJmNWIxZjRlXkEyXkFqcGc@._V1_FMjpg_UX1000_.jpg" },
-    { titulo: "Tick, Tick... Boom!", categoria: "andrew-garfield", subtipo: "2020", tipo: "Película", fichaTecnicaId: "tick-tick-boom", poster: "https://m.media-amazon.com/images/M/MV5BOGYyNGJmNzctYzZjZi00MzUzLTg3YTYtYjk0OTNjMzA1OTE4XkEyXkFqcGc@._V1_FMjpg_UX1000_.jpg" },
+    { titulo: "Mainstream", categoria: "andrew-garfield", subtipo: "2020", tipo: "Película", poster: "https://image.tmdb.org/t/p/w500/9vTf02WXyldeKN4kfwZRwwI4XbG.jpg" },
+    { titulo: "Los Ojos de Tammy Faye", categoria: "andrew-garfield", subtipo: "2020", tipo: "Película", fichaTecnicaId: "eyes-of-tammy-faye", poster: "https://image.tmdb.org/t/p/w500/yL3IAfOxUH7h1Og9kxG3czxa4XV.jpg" },
+    { titulo: "Tick, Tick... Boom!", categoria: "andrew-garfield", subtipo: "2020", tipo: "Película", fichaTecnicaId: "tick-tick-boom", poster: "https://image.tmdb.org/t/p/w500/DPmfcuR8fh8ROYXgdjrAjSGA0o.jpg" },
     { titulo: "Spider-Man: No Way Home", categoria: "andrew-garfield", subtipo: "2020", tipo: "Película", fichaTecnicaId: "spider-man-no-way-home", poster: "https://www.cinemascomics.com/wp-content/uploads/2022/01/poster-Spider-man-no-way-home.jpg" },
-    { titulo: "Under The Banner of Heaven", categoria: "andrew-garfield", subtipo: "2020", tipo: "Serie", poster: "https://m.media-amazon.com/images/M/MV5BMDM2ZTA1ZjItMDlhNS00ZTMyLWI5MDEtOTk0YWI5ZmZjZjBkXkEyXkFqcGc@._V1_.jpg" },
+    { titulo: "Under The Banner of Heaven", categoria: "andrew-garfield", subtipo: "2020", tipo: "Serie", poster: "https://image.tmdb.org/t/p/w500/gKyXUkyKRg9LdZzZWRzk0eKD5HJ.jpg" },
     { titulo: "We Live in Time", categoria: "andrew-garfield", subtipo: "2020", tipo: "Película", fichaTecnicaId: "we-live-in-time-2024", poster: "https://image.tmdb.org/t/p/original/vEmiJetB0C7VJjw60QNXO0oMMws.jpg" },
-    { titulo: "After the Hunt", categoria: "andrew-garfield", subtipo: "2020", tipo: "Película", fichaTecnicaId: "after-the-hunt-2025", poster: "https://m.media-amazon.com/images/M/MV5BMzYyOTAwODEtZTY4My00MjVkLWJjYjUtMjE2N2UzYTE3MTY3XkEyXkFqcGc@._V1_.jpg" },
-    { titulo: "The Magic Faraway Tree", categoria: "andrew-garfield", subtipo: "2020", tipo: "Película", fichaTecnicaId: "magic-faraway-tree-2026", poster: "https://m.media-amazon.com/images/M/MV5BNGUzNzQzNWQtZTI2My00YmE2LTkyYzItNzFhMTM3OTVkYmNlXkEyXkFqcGc@._V1_.jpg" },
+    { titulo: "After the Hunt", categoria: "andrew-garfield", subtipo: "2020", tipo: "Película", fichaTecnicaId: "after-the-hunt-2025", poster: "https://image.tmdb.org/t/p/w500/ggZKnAKUUQunX5MFBQexW0JzhNo.jpg" },
+    { titulo: "The Magic Faraway Tree", categoria: "andrew-garfield", subtipo: "2020", tipo: "Película", fichaTecnicaId: "magic-faraway-tree-2026", poster: "https://image.tmdb.org/t/p/w500/6J6uCCvCUh5RQpKwrpMxUenHXkz.jpg" },
     { titulo: "The Uprising", categoria: "andrew-garfield", subtipo: "2020", tipo: "Película", poster: "https://m.media-amazon.com/images/M/MV5BODc1ZWRlMjQtMDc4NC00ODczLWIwNGMtZmFlZjA3YzIyZWVhXkEyXkFqcGc@._V1_FMjpg_UX1000_.jpg" },
 
     // --- MARVEL MULTIVERSO: UNIVERSAL ---
-    { titulo: "Howard The Duck", categoria: "universal", tipo: "Película", fichaTecnicaId: "howard-the-duck-1986", poster: "https://m.media-amazon.com/images/I/41IHpMp-VeL._AC_UF894,1000_QL80_.jpg" },
-    { titulo: "Hulk (2003)", categoria: "universal", tipo: "Película", fichaTecnicaId: "hulk-2003", poster: "https://m.media-amazon.com/images/M/MV5BNTQxMmVlMTItMGFjYi00MTc2LWE5MzMtYjFhZWJmZGY0MTY5XkEyXkFqcGc@._V1_FMjpg_UX1000_.jpg" },
+    { titulo: "Howard The Duck", categoria: "universal", tipo: "Película", fichaTecnicaId: "howard-the-duck-1986", poster: "https://image.tmdb.org/t/p/w500/30tnH0hy6S5FjGCfCdnkBd3wqS2.jpg" },
+    { titulo: "Hulk (2003)", categoria: "universal", tipo: "Película", fichaTecnicaId: "hulk-2003", poster: "https://image.tmdb.org/t/p/w500/UllIft2jLSBaay3zQyMV4GNdfy.jpg" },
 
     // --- ALFRED HITCHCOCK (con filtros por década) ---
     { titulo: "Frenzy", categoria: "alfred-hitchcock", subtipo: "1970", tipo: "Película", poster: "https://www.originalfilmart.com/cdn/shop/products/frenzy_1972_french_original_film_art_5000x.jpg?v=1605643383" },
     { titulo: "Family Plot", categoria: "alfred-hitchcock", subtipo: "1970", tipo: "Película", poster: "https://www.originalfilmart.com/cdn/shop/products/family_plot_1976_argentinean_original_film_art_f_spo_1600x.jpg?v=1562542017" },
     { titulo: "Psicosis", categoria: "alfred-hitchcock", subtipo: "1960", tipo: "Película", poster: "https://image.tmdb.org/t/p/original/zdaucUFApic9SDmmmuShxhTeAyv.jpg" },
     { titulo: "The Birds", categoria: "alfred-hitchcock", subtipo: "1960", tipo: "Película", poster: "https://image.tmdb.org/t/p/original/ADoJaT1s9Jlcfx3Tw2MIZ1BMxo.jpg" },
-    { titulo: "Marnie", categoria: "alfred-hitchcock", subtipo: "1960", tipo: "Película", poster: "https://m.media-amazon.com/images/M/MV5BMTIyMmJmOGUtODMzMy00NTUxLWJmZTQtMWQ4NWM1ZTg5MjZlXkEyXkFqcGc@._V1_.jpg" },
+    { titulo: "Marnie", categoria: "alfred-hitchcock", subtipo: "1960", tipo: "Película", poster: "https://image.tmdb.org/t/p/w500/nRRy4VO2A3Py7wiZBPz11PAlogp.jpg" },
     { titulo: "Torn Curtain", categoria: "alfred-hitchcock", subtipo: "1960", tipo: "Película", poster: "https://image.tmdb.org/t/p/original/aBuwKukOiHcoM7uy3Dd9Vy0575V.jpg" },
     { titulo: "Topaz", categoria: "alfred-hitchcock", subtipo: "1960", tipo: "Película", poster: "https://image.tmdb.org/t/p/original/hkZZpkW1uL8jQdgfMDsX0fvrCaG.jpg" },
     { titulo: "Stage Fright", categoria: "alfred-hitchcock", subtipo: "1950", tipo: "Película", poster: "https://image.tmdb.org/t/p/original/xW7x1OzIbX86wGRuMcF2nSFuGSn.jpg" },
@@ -6067,7 +6067,7 @@ const listaMedia = [
     { titulo: "Jamaica Inn", categoria: "alfred-hitchcock", subtipo: "1930", tipo: "Película", poster: "https://image.tmdb.org/t/p/original/cbIwfXHfLA7vNEemwN8BHjciK6c.jpg" },
     { titulo: "The Pleasure Garden", categoria: "alfred-hitchcock", subtipo: "1920", tipo: "Película", poster: "https://image.tmdb.org/t/p/original/6yO5WHbA7z9BVV1NkpOC1DSgD8X.jpg" },
     { titulo: "The Lodger: A Story of the London Fog", categoria: "alfred-hitchcock", subtipo: "1920", tipo: "Película", poster: "https://image.tmdb.org/t/p/original/kjhfOL3Nv0rUMM9xzbhjdLYjSF.jpg" },
-    { titulo: "The Mountain Eagle", categoria: "alfred-hitchcock", subtipo: "1920", tipo: "Película", poster: "https://m.media-amazon.com/images/M/MV5BMzhkOGI4NTAtMmY5MC00ZTgzLTkwZGItM2VlNDY3ZWJjMmRiXkEyXkFqcGc@._V1_.jpg" },
+    { titulo: "The Mountain Eagle", categoria: "alfred-hitchcock", subtipo: "1920", tipo: "Película", poster: "https://image.tmdb.org/t/p/w500/aakEpkD8ilDrTwsW3QGYiKkKUQt.jpg" },
     { titulo: "The Ring", categoria: "alfred-hitchcock", subtipo: "1920", tipo: "Película", poster: "https://image.tmdb.org/t/p/original/yxPYqDAJ7gTMEk05e5YwVFoDavB.jpg" },
     { titulo: "Downhill", categoria: "alfred-hitchcock", subtipo: "1920", tipo: "Película", poster: "https://m.media-amazon.com/images/M/MV5BZjM3YTZjOGUtY2VjNy00ODg2LWJhNzAtMGQ3MjNiZTk0MWQzXkEyXkFqcGc@._V1_.jpg" },
     { titulo: "The Farmer's Wife", categoria: "alfred-hitchcock", subtipo: "1920", tipo: "Película", poster: "https://image.tmdb.org/t/p/original/Af9LttBipvPnbFHhM5SabdJ5xXi.jpg" },
@@ -6076,9 +6076,9 @@ const listaMedia = [
     { titulo: "Blackmail", categoria: "alfred-hitchcock", subtipo: "1920", tipo: "Película", poster: "https://image.tmdb.org/t/p/original/aMH3UBjlX4ChgGsEvbDRSOkz5Hk.jpg" },
 
     // --- TOMB RAIDER (con filtro "Survivor") ---
-    { titulo: "Tomb Raider (2013)", categoria: "tomb-raider", subtipo: "survivor", tipo: "Videojuego", fichaTecnicaId: "tomb-raider-2013", poster: "https://m.media-amazon.com/images/M/MV5BZWRhNDIwMDQtOTE1ZS00YTQ1LThlYmYtYzBhZjE4NTEwZTIyXkEyXkFqcGc@._V1_.jpg" },
-    { titulo: "Rise of The Tomb Raider", categoria: "tomb-raider", subtipo: "survivor", tipo: "Videojuego", fichaTecnicaId: "rise-tomb-raider", poster: "https://m.media-amazon.com/images/M/MV5BMzI0NDJkNGUtOTc1MS00MzgyLThmYjgtOGU1YzdmYjhlMGU5XkEyXkFqcGc@._V1_.jpg" },
-    { titulo: "Shadow of The Tomb Raider", categoria: "tomb-raider", subtipo: "survivor", tipo: "Videojuego", fichaTecnicaId: "shadow-tomb-raider", poster: "https://m.media-amazon.com/images/M/MV5BNTI1ZTM4YjgtZjY0My00YTE2LTlhMTUtMGJlY2UwNzY1NjZmXkEyXkFqcGc@._V1_.jpg" },
+    { titulo: "Tomb Raider (2013)", categoria: "tomb-raider", subtipo: "survivor", tipo: "Videojuego", fichaTecnicaId: "tomb-raider-2013", poster: "https://upload.wikimedia.org/wikipedia/en/f/f1/TombRaider2013.jpg" },
+    { titulo: "Rise of The Tomb Raider", categoria: "tomb-raider", subtipo: "survivor", tipo: "Videojuego", fichaTecnicaId: "rise-tomb-raider", poster: "https://upload.wikimedia.org/wikipedia/en/2/29/Rise_of_the_Tomb_Raider.jpg" },
+    { titulo: "Shadow of The Tomb Raider", categoria: "tomb-raider", subtipo: "survivor", tipo: "Videojuego", fichaTecnicaId: "shadow-tomb-raider", poster: "https://upload.wikimedia.org/wikipedia/en/1/11/Shadow_of_the_Tomb_Raider_cover.png" },
 
     // --- ANDREW GARFIELD: Década de 2010 ---
     { titulo: "Never Let Me Go", categoria: "andrew-garfield", subtipo: "2010", tipo: "Película", fichaTecnicaId: "never-let-me-go-2010", poster: "https://image.tmdb.org/t/p/original/yUFrKRBLbVAtgSBMTVAL4wOXq6z.jpg" },
@@ -6103,7 +6103,7 @@ const listaMedia = [
     { titulo: "Alien 3", categoria: "david-fincher", subtipo: "1990", tipo: "Película", fichaTecnicaId: "alien-3", poster: "https://image.tmdb.org/t/p/original/hlabk6APJUeihZDaSD9N6iI0f4g.jpg" },
     { titulo: "Se7en", categoria: "david-fincher", subtipo: "1990", tipo: "Película", poster: "https://image.tmdb.org/t/p/original/191nKfP0ehp3uIvWqgPbFmI4lv9.jpg" },
     { titulo: "The Game", categoria: "david-fincher", subtipo: "1990", tipo: "Película", poster: "https://image.tmdb.org/t/p/original/xZ4QX9O8jr0JrfZzRPkt1VLfo7c.jpg" },
-    { titulo: "Club de la Pelea", categoria: "david-fincher", subtipo: "1990", tipo: "Película", poster: "https://m.media-amazon.com/images/I/81D+KJkO4SL.jpg" },
+    { titulo: "Club de la Pelea", categoria: "david-fincher", subtipo: "1990", tipo: "Película", poster: "https://image.tmdb.org/t/p/w500/jSziioSwPVrOy9Yow3XhWIBDjq1.jpg" },
 
     // --- GREEN LANTERN - HAL JORDAN (con filtros por etapa de lectura) ---
 
@@ -9636,7 +9636,7 @@ const colecciones = [
         poster: "https://image.tmdb.org/t/p/original/mEHMfWe7pCWMelEkdrtRvVULopT.jpg",
         peliculas: [
             { titulo: "Pennyworth Temporada 1", fichaTecnicaId: "pennyworth", poster: "https://static.wikia.nocookie.net/pennyworth/images/0/04/Pennyworth_Poster.jpg" },
-            { titulo: "Pennyworth Temporada 2", fichaTecnicaId: "pennyworth", poster: "https://m.media-amazon.com/images/M/MV5BYjJkNjk5ZjgtOGY1NS00NmQ2LWE2ZDYtNGZmOWZlNTM0YWRmXkEyXkFqcGc@._V1_.jpg" },
+            { titulo: "Pennyworth Temporada 2", fichaTecnicaId: "pennyworth", poster: "https://image.tmdb.org/t/p/w500/sF14a0UUhdLmDMv5vQ3QudoM31w.jpg" },
             { titulo: "Pennyworth Temporada 3", fichaTecnicaId: "pennyworth", poster: "https://rumblevfx.com/wp-content/uploads/2022/09/pennyworth3_poster001_v001.jpg" }
         ]
     },
@@ -9650,7 +9650,7 @@ const colecciones = [
         tipoArrow: "principal",
         crono: 1,
         peliculas: [
-            { titulo: "Arrow Temporada 1", poster: "https://i.pinimg.com/736x/d8/ff/4f/d8ff4f2a7c368e84b1b0062d9c7ed835.jpg" },
+            { titulo: "Arrow Temporada 1", poster: "https://image.tmdb.org/t/p/w500/pAdZsHyk7ROQqHzzK8QIM8OnR5f.jpg" },
             { titulo: "Arrow Temporada 2", poster: "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTmR9NQrOKmCPzNNBRTvyTRBk33jkn9SZiaj9Z9W-zec3Qh0dIXy242z0I&s=10" },
             { titulo: "Arrow Temporada 3", poster: "https://image.tmdb.org/t/p/original/uWwGLfG1SVeXseEo5VYO2IfT5VJ.jpg" },
             { titulo: "Arrow Temporada 4", poster: "https://static.wikia.nocookie.net/arrow/images/4/45/Arrow_season_4_poster_-_Aim._Higher..png/revision/latest?cb=20150903025613" },
@@ -9671,8 +9671,8 @@ const colecciones = [
         crono: 2,
         peliculas: [
             { titulo: "The Flash Temporada 1", poster: "https://image.tmdb.org/t/p/original/A3H6pewHfoy2bXmNhvycOe0xzlC.jpg" },
-            { titulo: "The Flash Temporada 2", poster: "https://i.pinimg.com/736x/57/3d/d8/573dd8cfd8e9ca6f18cc80374e4a374c.jpg" },
-            { titulo: "The Flash Temporada 3", poster: "https://i.pinimg.com/736x/7a/f1/be/7af1beccd0ac6a8facb66e8553c63d97.jpg" },
+            { titulo: "The Flash Temporada 2", poster: "https://image.tmdb.org/t/p/w500/8xWZPVX1cv9V5YD1RPeLj9QZDE9.jpg" },
+            { titulo: "The Flash Temporada 3", poster: "https://image.tmdb.org/t/p/w500/rN1hgV8Ag3bZmkv33Udm93hIxQp.jpg" },
             { titulo: "The Flash Temporada 4", poster: "https://static.wikia.nocookie.net/arrow/images/3/3b/The_Flash_season_4_poster_-_Reborn._Recharged.png/revision/latest?cb=20170930013346&path-prefix=es" },
             { titulo: "The Flash Temporada 5", poster: "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR1vPYBNd13FuxuTV8p9PdNd_PuqZ2TwUHLIaQlIWsecVdM6VeHgcMlrx20&s=10" },
             { titulo: "The Flash Temporada 6", poster: "https://image.tmdb.org/t/p/original/shyVhwVmuNlXUJxrAK40FWEIBAR.jpg" },
@@ -9694,7 +9694,7 @@ const colecciones = [
             { titulo: "Supergirl Temporada 1", poster: "https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p11779472_b_v8_ab.jpg" },
             { titulo: "Supergirl Temporada 2", poster: "https://www.scifinow.co.uk/wp-content/uploads/2016/08/supergirl-season-2-poster.jpg" },
             { titulo: "Supergirl Temporada 3", poster: "https://static.wikia.nocookie.net/arrow/images/d/d6/Supergirl_season_3_poster_-_Flying_Solo.png/revision/latest?cb=20170930013538&path-prefix=es" },
-            { titulo: "Supergirl Temporada 4", poster: "https://m.media-amazon.com/images/I/61QTyLbv6lL._AC_UF1000,1000_QL80_.jpg" },
+            { titulo: "Supergirl Temporada 4", poster: "https://image.tmdb.org/t/p/w500/ivqcndOjIWBuDJBjcFmtzehBzET.jpg" },
             { titulo: "Supergirl Temporada 5", poster: "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ78Y350vZHtm6D0D9T3EngJlPCLWQGB8326aylj2FqIO_1pK3Srsfkg0Dp&s=10" },
             { titulo: "Supergirl Temporada 6", poster: "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRuvfGEF31MsKqGYq8T9JuFEp-Es9Fa126Z8-gNbzDNpEqH1_zSTDs3balZ&s=10" }
         ]
@@ -9737,14 +9737,14 @@ const colecciones = [
         esSerie: true,
         categoria: "arrowverse",
         etiqueta: "Serie",
-        poster: "https://i.pinimg.com/564x/d5/44/a4/d544a4236f757cea8e84db91ffb92fff.jpg",
+        poster: "https://image.tmdb.org/t/p/w500/h1xbvvO6oqchfLe6xh0yLNnQxeM.jpg",
         tipoArrow: "principal",
         crono: 26,
         peliculas: [
             { titulo: "Black Lightning Temporada 1", poster: "https://cdn.seat42f.com/wp-content/uploads/2017/12/13200135/Black-Lightning-Season-1-Poster-Key-Art.jpg" },
-            { titulo: "Black Lightning Temporada 2", poster: "https://i.pinimg.com/736x/f1/a2/33/f1a2336de9bf9b77565ea61ebd7e4020.jpg" },
-            { titulo: "Black Lightning Temporada 3", poster: "https://i.pinimg.com/736x/74/f2/84/74f2847f04612b4dfddbd7cf26fd110b.jpg" },
-            { titulo: "Black Lightning Temporada 4", poster: "https://i.pinimg.com/736x/83/4f/41/834f412b96ce9315a9a7de806f1d80bd.jpg" }
+            { titulo: "Black Lightning Temporada 2", poster: "https://image.tmdb.org/t/p/w500/7R3jEEfRV2a3ElvMzrY4DnYJS8I.jpg" },
+            { titulo: "Black Lightning Temporada 3", poster: "https://image.tmdb.org/t/p/w500/90QFKG1QK7szgMIB2SxFADY1pvy.jpg" },
+            { titulo: "Black Lightning Temporada 4", poster: "https://image.tmdb.org/t/p/w500/h1xbvvO6oqchfLe6xh0yLNnQxeM.jpg" }
         ]
     },
     {
@@ -9789,7 +9789,7 @@ const colecciones = [
         etiqueta: "Serie - Tierra 9",
         peliculas: [
             { titulo: "Titans Temporada 1", poster: "https://image.tmdb.org/t/p/original/oCK6fykCZUQjTJG4IDhfWCxcXqG.jpg" },
-            { titulo: "Titans Temporada 2", poster: "https://m.media-amazon.com/images/I/713vv54Qo6L.jpg" },
+            { titulo: "Titans Temporada 2", poster: "https://image.tmdb.org/t/p/w500/amUmjoFt4dBsk2kIzGegG6guTNj.jpg" },
             { titulo: "Titans Temporada 3", poster: "https://static.wikia.nocookie.net/batman/images/4/44/Titans_temporada_3.png/revision/latest/scale-to-width-down/1000?cb=20210822234436&path-prefix=es" },
             { titulo: "Titans Temporada 4", poster: "https://pixieposters.co.uk/cdn/shop/files/titans-movie-poster_117b41c2-9809-4df9-a9ba-4455c5585923.jpg?v=1729977443" }
         ]
@@ -9803,9 +9803,9 @@ const colecciones = [
         tierra: 205,
         etiqueta: "Trilogía - Tierra 205",
         peliculas: [
-            { titulo: "Batman Inicia", poster: "https://i.pinimg.com/736x/67/88/19/678819ae9fc2b7104ecc124f2e586c05.jpg" },
+            { titulo: "Batman Inicia", poster: "https://image.tmdb.org/t/p/w500/sPX89Td70IDDjVr85jdSBb4rWGr.jpg" },
             { titulo: "The Dark Knight", poster: "https://image.tmdb.org/t/p/original/o8i8EDSWiwzTIiaMgyPnESKYIVd.jpg" },
-            { titulo: "The Dark Knight Rises", poster: "https://m.media-amazon.com/images/M/MV5BMTk4ODQzNDY3Ml5BMl5BanBnXkFtZTcwODA0NTM4Nw@@._V1_FMjpg_UX1000_.jpg" }
+            { titulo: "The Dark Knight Rises", poster: "https://image.tmdb.org/t/p/w500/hr0L2aueqlP2BYUblTTjmtn0hw4.jpg" }
         ]
     },
     {
@@ -9818,9 +9818,9 @@ const colecciones = [
         etiqueta: "Saga - Tierra 89",
         peliculas: [
             { titulo: "Batman (1989)", poster: "https://www.originalfilmart.com/cdn/shop/products/batman_1989_original_film_art_f_1600x.jpg?v=1562541693" },
-            { titulo: "Batman Regresa", poster: "https://m.media-amazon.com/images/M/MV5BZTliMDVkYTktZDdlMS00NTAwLWJhNzYtMWIwMDZjN2ViMGFiXkEyXkFqcGc@._V1_.jpg" },
+            { titulo: "Batman Regresa", poster: "https://image.tmdb.org/t/p/w500/jKBjeXM7iBBV9UkUcOXx3m7FSHY.jpg" },
             { titulo: "Batman Forever", poster: "https://www.originalfilmart.com/cdn/shop/files/BatmanForever_1995_Val_Kilmer_adv_original_film_art_5000x.webp?v=1684435176" },
-            { titulo: "Batman & Robin", fichaTecnicaId: "batman-and-robin-1997", poster: "https://m.media-amazon.com/images/I/71v6GPOxgGL._AC_UF894,1000_QL80_.jpg" }
+            { titulo: "Batman & Robin", fichaTecnicaId: "batman-and-robin-1997", poster: "https://image.tmdb.org/t/p/w500/oOKRgEP96prsk9LuhGuk2ZxdnNI.jpg" }
         ]
     },
     {
@@ -10818,14 +10818,14 @@ const colecciones = [
         poster: "https://i.pinimg.com/736x/96/0f/16/960f161b198900948370b273e62d068e.jpg",
         esVideojuego: true,
         peliculas: [
-            { titulo: "Borderlands (2009)", poster: "https://m.media-amazon.com/images/M/MV5BMDM2MTk5NTctZGRlMy00YWZiLThkYTItY2Q1ZTA4OWU3NWQ5XkEyXkFqcGc@._V1_FMjpg_UX1000_.jpg" },
+            { titulo: "Borderlands (2009)", poster: "https://upload.wikimedia.org/wikipedia/en/0/01/Borderlandscover.jpg" },
             { titulo: "Borderlands 2", poster: "https://upload.wikimedia.org/wikipedia/en/5/51/Borderlands_2_cover_art.png?utm_source=en.wikipedia.org&utm_campaign=index&utm_content=original" },
-            { titulo: "Borderlands: The Pre-Sequel", poster: "https://m.media-amazon.com/images/M/MV5BYjEzYTVhNTEtYTBmYS00OTA1LWFlYmMtYWYwMmU5MmRhNzA2XkEyXkFqcGc@._V1_FMjpg_UX1000_.jpg" },
-            { titulo: "Tales From The Borderlands", poster: "https://m.media-amazon.com/images/M/MV5BNGVlYzE4ZWEtZDAwZC00NGVjLWI1ZDUtOTdkNWY4MDE3MmVmXkEyXkFqcGc@._V1_FMjpg_UX1000_.jpg" },
-            { titulo: "Borderlands 3", poster: "https://m.media-amazon.com/images/M/MV5BODUxN2IyZjctZjY0Mi00NDc4LTg1ZWQtOTM2MGY2MmM5ODk3XkEyXkFqcGc@._V1_FMjpg_UX1000_.jpg" },
-            { titulo: "Tiny Tina's Wonderlands", poster: "https://m.media-amazon.com/images/M/MV5BYzQ2OGUwNzQtN2RkZS00MjYzLWFiNzctNjhiOTRlNmViZjFiXkEyXkFqcGc@._V1_FMjpg_UX1000_.jpg" },
-            { titulo: "New Tales from the Borderlands", poster: "https://m.media-amazon.com/images/M/MV5BZTcwYzcyYWMtMWZlZS00NzQwLTljMDctZmM3ZGQ2MjllMDcxXkEyXkFqcGc@._V1_FMjpg_UX1000_.jpg" },
-            { titulo: "Borderlands 4", poster: "https://m.media-amazon.com/images/M/MV5BZmE1OGFkMmEtMDhlYS00OTI2LTllMzQtNDA4ODhlYzZhMGY4XkEyXkFqcGc@._V1_FMjpg_UX1000_.jpg" }
+            { titulo: "Borderlands: The Pre-Sequel", poster: "https://upload.wikimedia.org/wikipedia/en/6/62/Borderlands_The_Pre-Sequel_box_art.jpg" },
+            { titulo: "Tales From The Borderlands", poster: "https://upload.wikimedia.org/wikipedia/en/7/71/Tales_from_the_Borderlands_cover_art.jpg" },
+            { titulo: "Borderlands 3", poster: "https://upload.wikimedia.org/wikipedia/en/2/21/Borderlands_3_cover_art.jpg" },
+            { titulo: "Tiny Tina's Wonderlands", poster: "https://upload.wikimedia.org/wikipedia/en/4/4d/Tiny_Tina_Wonderlands_cover_art.jpg" },
+            { titulo: "New Tales from the Borderlands", poster: "https://upload.wikimedia.org/wikipedia/en/6/6a/New_Tales_from_the_Borderlands_cover_art.jpg" },
+            { titulo: "Borderlands 4", poster: "https://upload.wikimedia.org/wikipedia/en/f/fd/Borderlands_4_cover_art.jpg" }
         ]
     },
     {
@@ -10899,10 +10899,10 @@ const colecciones = [
         etiqueta: "Colección",
         esSerie: true,
         peliculas: [
-            { titulo: "The Big Bang Theory", poster: "https://i.pinimg.com/736x/58/b0/76/58b0765cc93de801cd1db5f5d5b4f0d7.jpg" },
-            { titulo: "Young Sheldon", poster: "https://i.pinimg.com/736x/ee/87/2a/ee872a7f0270a08514629efe729d19af.jpg" },
+            { titulo: "The Big Bang Theory", poster: "https://image.tmdb.org/t/p/w500/euKFiO5M125rpngFRBbSW83beeI.jpg" },
+            { titulo: "Young Sheldon", poster: "https://image.tmdb.org/t/p/w500/42dEkEZRVy1x36JH2LP12k6c9A.jpg" },
             { titulo: "George and Mandy: First Marriage", poster: "https://image.tmdb.org/t/p/original/ituSKm0olDUK6y3wvAw11IhD0Ia.jpg" },
-            { titulo: "Stuart Fails To Save The Universe", poster: "https://m.media-amazon.com/images/M/MV5BNmRmODg5ZTctMTMyMS00YmZmLWEyZTMtMjFmOGU1NjYwMGI2XkEyXkFqcGc@.V1.jpg" }
+            { titulo: "Stuart Fails To Save The Universe", poster: "https://image.tmdb.org/t/p/w500/txj8ujTZwGUjpCdhCsQBnTlh4aS.jpg" }
         ]
     },
     {
@@ -10912,9 +10912,9 @@ const colecciones = [
         poster: "https://w0.peakpx.com/wallpaper/304/531/HD-wallpaper-michel-scott-the-office.jpg",
         esSerie: true,
         peliculas: [
-            { titulo: "The Office (US)", poster: "https://i.pinimg.com/736x/64/00/f5/6400f5ea275779e09884661e2a386341.jpg" },
-            { titulo: "The Office (UK)", poster: "https://m.media-amazon.com/images/M/MV5BNTk4MjNjODctNDgyZC00NDhkLWE1OGQtMjA3M2FlMDVjMjkzXkEyXkFqcGc@.V1_FMjpg_UX1000.jpg" },
-            { titulo: "The Paper", poster: "https://m.media-amazon.com/images/M/MV5BZGFmMGIxMmItNGYyMi00MzJkLWE5NTgtM2Y3YjMyMjk3YjJjXkEyXkFqcGc@.V1_FMjpg_UX1000.jpg" }
+            { titulo: "The Office (US)", poster: "https://image.tmdb.org/t/p/w500/dg9e5fPRRId8PoBE0F6jl5y85Eu.jpg" },
+            { titulo: "The Office (UK)", poster: "https://image.tmdb.org/t/p/w500/oX2JKE1RzAONMbYlujHx0hRAJo1.jpg" },
+            { titulo: "The Paper", poster: "https://image.tmdb.org/t/p/w500/ySA5MvhoxTdezNUMe0ifPmhxH4w.jpg" }
         ]
     },
     {
@@ -10950,8 +10950,8 @@ const colecciones = [
         poster: "https://i.pinimg.com/736x/a8/b0/5f/a8b05f8273dcee523b5e5d3da4139dbd.jpg",
         etiqueta: "Saga",
         peliculas: [
-            { titulo: "Rápido y Furioso", poster: "https://m.media-amazon.com/images/M/MV5BMzFiZTY2OGUtNzZmMC00MTk2LTgyNzMtZmM5YzMzNjIyYTljXkEyXkFqcGc@._V1_.jpg" },
-            { titulo: "2 Rápido 2 Furioso", poster: "https://m.media-amazon.com/images/I/71Wo+cFznbL.jpg" },
+            { titulo: "Rápido y Furioso", poster: "https://image.tmdb.org/t/p/w500/gqY0ITBgT7A82poL9jv851qdnIb.jpg" },
+            { titulo: "2 Rápido 2 Furioso", poster: "https://image.tmdb.org/t/p/w500/6nDZExrDKIXvSAghsFKVFRVJuSf.jpg" },
             { titulo: "Rápido y Furioso: Reto Tokio", poster: "https://www.originalfilmart.com/cdn/shop/products/Fast_and_the_Furious_Tokyo_Drift_2006_original_film_art_1600x.jpg?v=1562543128" },
             { titulo: "Rápidos y Furiosos", poster: "https://artofthemovies.co.uk/cdn/shop/products/IMG_2884-495541_2f955599-4d3a-4df1-a16d-7eaa10145e11-755857.jpg?v=1691050939&width=900" },
             { titulo: "Rápidos y Furiosos 5", poster: "https://image.tmdb.org/t/p/original/gEfQjjQwY7fh5bI4GlG0RrBu7Pz.jpg" },
@@ -10959,7 +10959,7 @@ const colecciones = [
             { titulo: "Rápidos y Furiosos 7", poster: "https://www.univision.com/_next/image?url=https%3A%2F%2Fuvn-brightspot.s3.amazonaws.com%2Fassets%2Fvixes%2Fbtg%2Fcine.batanga.com%2Ffiles%2Ffast-furious-7-nuevo-poster-y-titulo-oficial-2.jpg&w=1280&q=75" },
             { titulo: "Rápidos y Furiosos 8", poster: "https://www.originalfilmart.com/cdn/shop/products/fateofthefurious_2017_teaser_original_film_art_5000x.jpg?v=1594433283" },
             { titulo: "Rápidos y Furiosos: Hobbs & Shaw", poster: "https://es.web.img3.acsta.net/pictures/19/06/17/15/11/1838116.jpg" },
-            { titulo: "Rápidos y Furiosos 9", poster: "https://m.media-amazon.com/images/M/MV5BODJkMTQ5ZmQtNzQxYy00ZWNlLWI0ZGYtYjU1NzdiMjcyNDRmXkEyXkFqcGc@._V1_.jpg" },
+            { titulo: "Rápidos y Furiosos 9", poster: "https://image.tmdb.org/t/p/w500/deEmLILTPejEb6OGsXRJ5MCvyDW.jpg" },
             { titulo: "Rápidos y Furiosos X", poster: "https://image.tmdb.org/t/p/original/x3zlm6VxPvVrYWE3bHkYUQMR798.jpg" }
         ]
     },
@@ -10970,9 +10970,9 @@ const colecciones = [
         poster: "https://i.pinimg.com/736x/2d/11/37/2d11375e6307f12fa7d666ddf245ae4e.jpg",
         etiqueta: "Saga",
         peliculas: [
-            { titulo: "The Maze Runner", poster: "https://m.media-amazon.com/images/I/71YSw4vEquL._AC_UF894,1000_QL80_.jpg" },
+            { titulo: "The Maze Runner", poster: "https://image.tmdb.org/t/p/w500/ode14q7WtDugFDp78fo9lCsmay9.jpg" },
             { titulo: "Maze Runner: Prueba de Fuego", poster: "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS1ALr06ACcPoCaW91CMBk_yJKA1iQ7ZqL3hOolfj5AzZeADj3dhkLAT0M&s=10" },
-            { titulo: "Maze Runner: La Cura Mortal", poster: "https://m.media-amazon.com/images/M/MV5BMTYyNzk3MDc2NF5BMl5BanBnXkFtZTgwMDk3OTM1NDM@._V1_.jpg" }
+            { titulo: "Maze Runner: La Cura Mortal", poster: "https://image.tmdb.org/t/p/w500/s8K0US4tUEoOrQ1LDh0eppuwGDx.jpg" }
         ]
     },
     {
@@ -10983,11 +10983,11 @@ const colecciones = [
         etiqueta: "Saga",
         peliculas: [
             { titulo: "Los Juegos del Hambre", poster: "https://cdng.europosters.eu/pod_public/750/266325.jpg" },
-            { titulo: "Los Juegos del Hambre: En Llamas", poster: "https://m.media-amazon.com/images/M/MV5BMTAyMjQ3OTAxMzNeQTJeQWpwZ15BbWU4MDU0NzA1MzAx._V1_.jpg" },
+            { titulo: "Los Juegos del Hambre: En Llamas", poster: "https://image.tmdb.org/t/p/w500/vrQHDXjVmbYzadOXQ0UaObunoy2.jpg" },
             { titulo: "Los Juegos del Hambre: Sinsajo Parte Uno", poster: "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRgpNZKzB0XfI-nJGEcY-QAfnX7vnMo1UYj0rkHcs21wF2MyQkelGnaZNQ&s=10" },
-            { titulo: "Los Juegos del Hambre: Sinsajo Parte Dos", poster: "https://m.media-amazon.com/images/M/MV5BNjQzNDI2NTU1Ml5BMl5BanBnXkFtZTgwNTAyMDQ5NjE@._V1_.jpg" },
-            { titulo: "Los Juegos del Hambre: Balada de Pájaros Cantores y Serpientes", poster: "https://m.media-amazon.com/images/M/MV5BZDk2YjNhYzEtYzg2ZC00OWEwLWJhYzgtMGUzMWVjNDFmYzI5XkEyXkFqcGc@._V1_FMjpg_UX1000_.jpg" },
-            { titulo: "Los Juegos del Hambre: Amanecer en La Cosecha", poster: "https://m.media-amazon.com/images/M/MV5BNGRkYmM2MjUtZTY4Yi00YTNhLTk1MDEtYTQ3YjFiOTljM2Y1XkEyXkFqcGc@._V1_.jpg" }
+            { titulo: "Los Juegos del Hambre: Sinsajo Parte Dos", poster: "https://image.tmdb.org/t/p/w500/lImKHDfExAulp16grYm8zD5eONE.jpg" },
+            { titulo: "Los Juegos del Hambre: Balada de Pájaros Cantores y Serpientes", poster: "https://image.tmdb.org/t/p/w500/mBaXZ95R2OxueZhvQbcEWy2DqyO.jpg" },
+            { titulo: "Los Juegos del Hambre: Amanecer en La Cosecha", poster: "https://image.tmdb.org/t/p/w500/5ffVOGY3x3Sn3jovzvycJeizpks.jpg" }
         ]
     },
     {
@@ -11078,16 +11078,16 @@ const colecciones = [
         poster: "https://i.pinimg.com/736x/24/d6/52/24d652b3ce14247edb83207b95476b2b.jpg",
         peliculas: [
             { titulo: "Toy Story", fichaTecnicaId: "toy-story-1", poster: "https://m.media-amazon.com/images/I/71aBLaC4TzL.jpg" },
-            { titulo: "Toy Story 2", poster: "https://m.media-amazon.com/images/I/719aV3ujFKL.jpg" },
+            { titulo: "Toy Story 2", poster: "https://image.tmdb.org/t/p/w500/4rbcp3ng8n1MKHjpeqW0L7Fnpzz.jpg" },
             { titulo: "Toy Story 3", poster: "https://image.tmdb.org/t/p/original/xNMYWGov98EySsv31FVEcnMKt9q.jpg" },
             { titulo: "Toy Story Toons: Vacaciones en Hawaii", fichaTecnicaId: "ts-hawaii", poster: "https://image.tmdb.org/t/p/original/zK0tA15d6Ltr1FK7sEXv9zIpzEJ.jpg" },
             { titulo: "Toy Story Toons: Pequeño Gran Buzz", fichaTecnicaId: "ts-pequeno-gran-buzz", poster: "https://image.tmdb.org/t/p/original/vlnHxqUoVhGnquIQIQRptx67ouO.jpg" },
             { titulo: "Toy Story Toons: Fiesta-Saurio Rex", fichaTecnicaId: "ts-fiesta-saurio-rex", poster: "https://image.tmdb.org/t/p/original/uvaJu47RrDMTP7GAz3eDvveMC5X.jpg" },
-            { titulo: "Toy Story de Terror", fichaTecnicaId: "ts-terror", poster: "https://m.media-amazon.com/images/M/MV5BNDU5MWI4ZTctYTdlNi00MmQ1LTkzZGUtZmYxYWMyNmQ4MjdiXkEyXkFqcGc@._V1_FMjpg_UX1000_.jpg" },
+            { titulo: "Toy Story de Terror", fichaTecnicaId: "ts-terror", poster: "https://image.tmdb.org/t/p/w500/oPBEnNP4Fg4gv9c0KBhchmtoG4H.jpg" },
             { titulo: "Toy Story: Olvidados en el Tiempo", fichaTecnicaId: "ts-olvidados-tiempo", poster: "https://image.tmdb.org/t/p/original/yvP2nJL0V5Epey58Y2hNi43Ndkb.jpg" },
-            { titulo: "Lamp Life", fichaTecnicaId: "ts-lamp-life", poster: "https://m.media-amazon.com/images/M/MV5BZWFlZmViODItZmQ1Mi00NDdmLTk5Y2ItYzVkNTlkNzJkZjJmXkEyXkFqcGc@._V1_.jpg" },
+            { titulo: "Lamp Life", fichaTecnicaId: "ts-lamp-life", poster: "https://image.tmdb.org/t/p/w500/mJ95RnlammhYb6ZvBbQFLq8Jqnl.jpg" },
             { titulo: "Toy Story 4", poster: "https://hips.hearstapps.com/hmg-prod/images/toy-story-4-poster-1543427531.jpg" },
-            { titulo: "Forky Pregunta", fichaTecnicaId: "ts-forky-pregunta", poster: "https://m.media-amazon.com/images/M/MV5BNjZlZWYyMTEtMzQwOS00YzgxLWIzYzQtM2MyOGU4MDQ4NDY0XkEyXkFqcGc@._V1_FMjpg_UX1000_.jpg" },
+            { titulo: "Forky Pregunta", fichaTecnicaId: "ts-forky-pregunta", poster: "https://image.tmdb.org/t/p/w500/kd8Tuc1110dkhdWELC3APLvIJOK.jpg" },
             { titulo: "Toy Story 5", fichaTecnicaId: "toy-story-5", poster: "https://image.tmdb.org/t/p/original/7fe3lr1lMvuPZgOwwwPGuccipYj.jpg" }
         ]
     },
@@ -11097,8 +11097,8 @@ const colecciones = [
         categoria: "franquicias",
         poster: "https://m.media-amazon.com/images/M/MV5BNDU5MWI4ZTctYTdlNi00MmQ1LTkzZGUtZmYxYWMyNmQ4MjdiXkEyXkFqcGc@._V1_FMjpg_UX1000_.jpg",
         peliculas: [
-            { titulo: "Toy Story de Terror", fichaTecnicaId: "ts-terror", poster: "https://m.media-amazon.com/images/M/MV5BNDU5MWI4ZTctYTdlNi00MmQ1LTkzZGUtZmYxYWMyNmQ4MjdiXkEyXkFqcGc@._V1_FMjpg_UX1000_.jpg" },
-            { titulo: "El Extraño Mundo de Jack", fichaTecnicaId: "extrano-mundo-de-jack", poster: "https://m.media-amazon.com/images/M/MV5BNmYxOTAzZWYtOGI3Yi00ODc3LTk5ZjYtZTY0MzVkZTg3YmRiXkEyXkFqcGc@._V1_.jpg" },
+            { titulo: "Toy Story de Terror", fichaTecnicaId: "ts-terror", poster: "https://image.tmdb.org/t/p/w500/oPBEnNP4Fg4gv9c0KBhchmtoG4H.jpg" },
+            { titulo: "El Extraño Mundo de Jack", fichaTecnicaId: "extrano-mundo-de-jack", poster: "https://image.tmdb.org/t/p/w500/oQffRNjK8e19rF7xVYEN8ew0j7b.jpg" },
             { titulo: "Los Mundos de Coraline", fichaTecnicaId: "coraline", poster: "https://image.tmdb.org/t/p/original/4jeFXQYytChdZYE9JYO7Un87IlW.jpg" }
         ]
     },
@@ -11122,7 +11122,7 @@ const colecciones = [
             { titulo: "El Depredador", fichaTecnicaId: "el-depredador-2018", poster: "https://image.tmdb.org/t/p/original/a3eWGF6YPF7No5Rbtjc8QpDvz7l.jpg" },
             { titulo: "Prey", fichaTecnicaId: "prey-2022", poster: "https://image.tmdb.org/t/p/original/2FKjLRt7oK1bRRIrxgWmthbBdFh.jpg" },
             { titulo: "Alien: Romulus", fichaTecnicaId: "alien-romulus", poster: "https://image.tmdb.org/t/p/w220_and_h330_face/b33nnKl1GSFbao4l3fZDDqsMx0F.jpg" },
-            { titulo: "Depredador: Killer of Killers", fichaTecnicaId: "depredador-killer-of-killers", poster: "https://m.media-amazon.com/images/M/MV5BNjM2MjA4YzQtYjBkNS00YmU3LTllOTgtMDQzMjkzM2Q4MmM5XkEyXkFqcGc@._V1_FMjpg_UX1000_.jpg" },
+            { titulo: "Depredador: Killer of Killers", fichaTecnicaId: "depredador-killer-of-killers", poster: "https://image.tmdb.org/t/p/w500/2XDQa6EmFHSA37j1t0w88vpWqj9.jpg" },
             { titulo: "Depredador: Tierras Salvajes", fichaTecnicaId: "depredador-tierras-salvajes", poster: "https://image.tmdb.org/t/p/original/r7TEWHLr1lsIsTkiEFwtM3hAWma.jpg" }
         ]
     },
@@ -11172,8 +11172,8 @@ const colecciones = [
             { titulo: "Harry Potter y El Prisionero de Azkaban", fichaTecnicaId: "hp-prisionero-azkaban-2004", poster: "https://image.tmdb.org/t/p/original/aWxwnYoe8p2d2fcxOqtvAtJ72Rw.jpg" },
             { titulo: "Harry Potter y El Cáliz de Fuego", fichaTecnicaId: "hp-caliz-de-fuego-2005", poster: "https://image.tmdb.org/t/p/original/66hYnHiYsZDykIeCzHxLlTTmx1k.jpg" },
             { titulo: "Harry Potter y La Orden del Fénix", fichaTecnicaId: "hp-orden-del-fenix-2007", poster: "https://cdn.europosters.eu/image/1300/229630.jpg" },
-            { titulo: "Harry Potter y El Misterio del Príncipe Mestizo", fichaTecnicaId: "hp-misterio-del-principe-2009", poster: "https://m.media-amazon.com/images/M/MV5BNzU3NDg4NTAyNV5BMl5BanBnXkFtZTcwOTg2ODg1Mg@@._V1_.jpg" },
-            { titulo: "Harry Potter y Las Reliquias de La Muerte: Parte Uno", fichaTecnicaId: "hp-reliquias-parte-1-2010", poster: "https://m.media-amazon.com/images/I/71T7tbAYKrL.jpg" },
+            { titulo: "Harry Potter y El Misterio del Príncipe Mestizo", fichaTecnicaId: "hp-misterio-del-principe-2009", poster: "https://image.tmdb.org/t/p/w500/7gAB4UV00GpzJyP2SDPRJIJjF1G.jpg" },
+            { titulo: "Harry Potter y Las Reliquias de La Muerte: Parte Uno", fichaTecnicaId: "hp-reliquias-parte-1-2010", poster: "https://image.tmdb.org/t/p/w500/mZmeuaX9am1huFXSNebsHNhS7KO.jpg" },
             { titulo: "Harry Potter y Las Reliquias de La Muerte: Parte Dos", fichaTecnicaId: "hp-reliquias-parte-2-2011", poster: "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSSYI-dZ6-HWYhl44XeuN5IkKUUi4tFJH1SpUPczU-zIhJ_JmRgBSXGpUs-&s=10" }
         ]
     },
@@ -11183,9 +11183,9 @@ const colecciones = [
         categoria: "mundo-magico",
         poster: "https://i.pinimg.com/originals/e1/96/0d/e1960dbfbee3e952e1652929d87a6729.jpg",
         peliculas: [
-            { titulo: "Animales Fantásticos y Donde Encontrarlos", poster: "https://m.media-amazon.com/images/M/MV5BMjczYmNkYzctMDhmOC00YjFjLWE1ZjktNDVlMjZjODJhZGI0XkEyXkFqcGc@._V1_.jpg" },
-            { titulo: "Animales Fantásticos: Los Crímenes de Grindelwald", poster: "https://m.media-amazon.com/images/M/MV5BZGIyZjk5ODctNDg3MC00YTgyLThmYTAtNjZkNzk4Y2JhMDRhXkEyXkFqcGc@._V1_.jpg" },
-            { titulo: "Animales Fantásticos: Los Secretos de Dumbledore", poster: "https://m.media-amazon.com/images/M/MV5BZTk4MTU1MjctMmMwNy00OWQyLTlhMDItNmY4ZmU1OTQzOGVjXkEyXkFqcGc@._V1_.jpg" }
+            { titulo: "Animales Fantásticos y Donde Encontrarlos", poster: "https://image.tmdb.org/t/p/w500/h6NYfVUyM6CDURtZSnBpz647Ldd.jpg" },
+            { titulo: "Animales Fantásticos: Los Crímenes de Grindelwald", poster: "https://image.tmdb.org/t/p/w500/fMMrl8fD9gRCFJvsx0SuFwkEOop.jpg" },
+            { titulo: "Animales Fantásticos: Los Secretos de Dumbledore", poster: "https://image.tmdb.org/t/p/w500/3c5GNLB4yRSLBby0trHoA1DSQxQ.jpg" }
         ]
     },
     {
@@ -11215,10 +11215,10 @@ const colecciones = [
         ordenSalida: 1,
         crono: 3,
         peliculas: [
-            { titulo: "Game of Thrones Temporada 1", poster: "https://m.media-amazon.com/images/M/MV5BNGYxOGJkMjItZjVkZC00OGEzLWExNjktOTZmNGZhZmRlMTk2XkEyXkFqcGc@._V1_.jpg" },
+            { titulo: "Game of Thrones Temporada 1", poster: "https://image.tmdb.org/t/p/w500/wgfKiqzuMrFIkU1M68DDDY8kGC1.jpg" },
             { titulo: "Game of Thrones Temporada 2", poster: "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTKjd169m92GvS9ShtfplLzSW2foG-PcOWr1uzJBahiECoSos18dEYZsdE&s=10" },
             { titulo: "Game of Thrones Temporada 3", poster: "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQiZ4QgqQ7irwlOnYnTpOylhmSmzyC6_64C1F58h9FKriNMRx0CeGpeoyYN&s=10" },
-            { titulo: "Game of Thrones Temporada 4", poster: "https://i.pinimg.com/736x/0a/2d/87/0a2d87033a3784962184981b0f79219a.jpg" },
+            { titulo: "Game of Thrones Temporada 4", poster: "https://image.tmdb.org/t/p/w500/jXIMScXE4J4EVHUba1JgxZnWbo4.jpg" },
             { titulo: "Game of Thrones Temporada 5", poster: "https://cdn.europosters.eu/image/750/135458.jpg" },
             { titulo: "Game of Thrones Temporada 6", poster: "https://hips.hearstapps.com/digitalspyuk.cdnds.net/15/48/1448295180-game-of-thrones-season-six.jpg" },
             { titulo: "Game of Thrones Temporada 7", poster: "https://cdn.europosters.eu/image/750/49129.jpg" },
@@ -11230,13 +11230,13 @@ const colecciones = [
         titulo: "House of the Dragon",
         esSerie: true,
         categoria: "game-of-thrones",
-        poster: "https://i.pinimg.com/736x/4d/b6/39/4db639e88587f29b4b3207d12e90ebfa.jpg",
+        poster: "https://image.tmdb.org/t/p/w500/7V0Ebks0GgpKvQ7QbLAIdX5dos4.jpg",
         ordenSalida: 2,
         crono: 1,
         peliculas: [
             { titulo: "House of the Dragon Temporada 1", poster: "https://static.posters.cz/image/1300/230492.jpg" },
             { titulo: "House of the Dragon Temporada 2", poster: "https://i0.wp.com/img-tomatazos.buscafs.com/437722/437722.jpeg" },
-            { titulo: "House of the Dragon Temporada 3", poster: "https://i.pinimg.com/736x/f9/7b/6a/f97b6a91b29bbe9a85f5fa03050eaaab.jpg" }
+            { titulo: "House of the Dragon Temporada 3", poster: "https://image.tmdb.org/t/p/w500/wSvDQN6tZR4VzDDZD3MUPIghVjC.jpg" }
         ]
     },
     {
@@ -11332,7 +11332,7 @@ const colecciones = [
         id: "marvels-avengers",
         titulo: "Marvel's Avengers",
         categoria: "marvel-videojuegos",
-        poster: "https://m.media-amazon.com/images/M/MV5BMzRkYmUyMGYtYjk4OC00M2NlLThjMDAtZmIwODI4MDI3YTJlXkEyXkFqcGc@.V1.jpg",
+        poster: "https://upload.wikimedia.org/wikipedia/en/c/c0/Avengers_2020_cover_art.png",
         etiqueta: "Videojuego",
         esVideojuego: true,
         ocultarProgreso: true,
@@ -11388,7 +11388,7 @@ const colecciones = [
         peliculas: [
             { titulo: "The Bad Batch Temporada 1", fichaTecnicaId: "star-wars-the-bad-batch", poster: "https://lumiere-a.akamaihd.net/v1/images/image_960b1844.jpeg" },
             { titulo: "The Bad Batch Temporada 2", fichaTecnicaId: "star-wars-the-bad-batch", poster: "https://image.tmdb.org/t/p/w500/8ioSHilMhFczEYipgkaXI1KykeV.jpg" },
-            { titulo: "The Bad Batch Temporada 3", fichaTecnicaId: "star-wars-the-bad-batch", poster: "https://m.media-amazon.com/images/M/MV5BYmQzN2ViOTYtMWUxMy00YzdlLWEzZjktOWVjY2YzN2RiN2Q5XkEyXkFqcGc@._V1_FMjpg_UX1000_.jpg" }
+            { titulo: "The Bad Batch Temporada 3", fichaTecnicaId: "star-wars-the-bad-batch", poster: "https://image.tmdb.org/t/p/w500/8ioSHilMhFczEYipgkaXI1KykeV.jpg" }
         ]
     },
     {
@@ -11397,16 +11397,16 @@ const colecciones = [
         categoria: "dc-animacion",
         poster: "https://image.tmdb.org/t/p/original/1KS9d4yun6Ok8u5m4lU9dpFbJcc.jpg",
         peliculas: [
-            { titulo: "Superman: Man of Tomorrow", fichaTecnicaId: "superman-man-tomorrow", poster: "https://m.media-amazon.com/images/M/MV5BOTE2OWJlZTgtNTBlNC00MTVlLWIxNzItMzUyZjY3YTIwZTgxXkEyXkFqcGc@.V1.jpg" },
-            { titulo: "Justice Society: World War II", fichaTecnicaId: "justice-society-wwii", poster: "https://m.media-amazon.com/images/M/MV5BZjFkN2E5MWEtNjJjYy00Nzk3LTg0YzEtN2U5ZmM1YzdiMTczXkEyXkFqcGc@.V1_FMjpg_UX1000.jpg" },
+            { titulo: "Superman: Man of Tomorrow", fichaTecnicaId: "superman-man-tomorrow", poster: "https://image.tmdb.org/t/p/w500/n9GtiJiBETVFayQy7YnVdF9AucU.jpg" },
+            { titulo: "Justice Society: World War II", fichaTecnicaId: "justice-society-wwii", poster: "https://image.tmdb.org/t/p/w500/tOUJvmdjppmPYZOoykWmerSspMT.jpg" },
             { titulo: "Batman: The Long Halloween - Part One", fichaTecnicaId: "batman-long-halloween-p1", poster: "https://cdng.europosters.eu/pod_public/1300/318711.jpg" },
             { titulo: "Batman: The Long Halloween - Part Two", fichaTecnicaId: "batman-long-halloween-p2", poster: "https://cdng.europosters.eu/pod_public/1300/318712.jpg" },
             { titulo: "Green Lantern: Beware My Power", fichaTecnicaId: "green-lantern-beware-my-power-2022", poster: "https://cdng.europosters.eu/pod_public/1300/317857.jpg" },
             { titulo: "Legion of Super-Heroes", fichaTecnicaId: "legion-of-super-heroes-2023", poster: "https://static.wikia.nocookie.net/tomorrowverse/images/9/92/Legion_Artwork2.jpeg/revision/latest/scale-to-width-down/1200?cb=20221210224747" },
             { titulo: "Justice League: Warworld", fichaTecnicaId: "justice-league-warworld-2023", poster: "https://cdng.europosters.eu/pod_public/1300/317094.jpg" },
-            { titulo: "Justice League: Crisis on Infinite Earths - Part One", fichaTecnicaId: "jl-crisis-infinite-earths-p1-2024", poster: "https://m.media-amazon.com/images/M/MV5BNWQ1YWQwNWItNTI0NC00Mjk4LWJmOWItNDJmYjIzNzA3OWQ0XkEyXkFqcGc@._V1_FMjpg_UX1000_.jpg" },
+            { titulo: "Justice League: Crisis on Infinite Earths - Part One", fichaTecnicaId: "jl-crisis-infinite-earths-p1-2024", poster: "https://image.tmdb.org/t/p/w500/zR6C66EDklgTPLHRSmmMt5878MR.jpg" },
             { titulo: "Justice League: Crisis on Infinite Earths - Part Two", fichaTecnicaId: "jl-crisis-infinite-earths-p2-2024", poster: "https://cdng.europosters.eu/pod_public/1300/316398.jpg" },
-            { titulo: "Justice League: Crisis on Infinite Earths - Part Three", fichaTecnicaId: "jl-crisis-infinite-earths-p3-2024", poster: "https://m.media-amazon.com/images/M/MV5BMzZmODkzMGEtMzQ2OC00ZTY2LWFjNTUtMjBkZGFmMTU5ZmYxXkEyXkFqcGc@.V1_FMjpg_UX1000.jpg" }
+            { titulo: "Justice League: Crisis on Infinite Earths - Part Three", fichaTecnicaId: "jl-crisis-infinite-earths-p3-2024", poster: "https://image.tmdb.org/t/p/w500/a3q8NkM8uTh9E23VsbUOdDSbBeN.jpg" }
         ]
     },
     {
@@ -11415,22 +11415,22 @@ const colecciones = [
         categoria: "dc-animacion",
         poster: "https://images.theposterdb.com/prod/public/images/meta/collections/optimized/737528/poster.webp",
         peliculas: [
-            { titulo: "Justice League: The Flashpoint Paradox", fichaTecnicaId: "flashpoint-paradox-2013", poster: "https://m.media-amazon.com/images/I/91KSyIrPxZL.AC_UF894,1000_QL80.jpg" },
+            { titulo: "Justice League: The Flashpoint Paradox", fichaTecnicaId: "flashpoint-paradox-2013", poster: "https://image.tmdb.org/t/p/w500/hg6RYpSb3vU4i3yQDtE1YhSZNh5.jpg" },
             { titulo: "Justice League: War", fichaTecnicaId: "justice-league-war-2014", poster: "https://image.tmdb.org/t/p/original/pdNprWYdgcB8z4FLD3BhRmhEys1.jpg" },
             { titulo: "Son of Batman", fichaTecnicaId: "son-of-batman-2014", poster: "https://static.wikia.nocookie.net/dcanimatedmovieuniverse/images/7/78/Son_of_Batman.png/revision/latest/scale-to-width-down/1200?cb=20160221205814&path-prefix=es" },
-            { titulo: "Justice League: Throne of Atlantis", fichaTecnicaId: "throne-of-atlantis-2015", poster: "https://m.media-amazon.com/images/M/MV5BNDFmNGY3NTMtZTI1Yi00MWFlLThlNWEtNTNkZmI4ZWJjZGM5XkEyXkFqcGc@.V1.jpg" },
-            { titulo: "Batman vs. Robin", fichaTecnicaId: "batman-vs-robin-2015", poster: "https://m.media-amazon.com/images/M/MV5BMjI0ODY2MDE5Nl5BMl5BanBnXkFtZTgwMTk0NTcyNTE@.V1_FMjpg_UX1000.jpg" },
-            { titulo: "Batman: Bad Blood", fichaTecnicaId: "batman-bad-blood-2016", poster: "https://m.media-amazon.com/images/M/MV5BMzNjMzRmNzItNmIyOS00MGM1LWE2NTAtMDI0MzIwNTM1YzRmXkEyXkFqcGc@.V1.jpg" },
+            { titulo: "Justice League: Throne of Atlantis", fichaTecnicaId: "throne-of-atlantis-2015", poster: "https://image.tmdb.org/t/p/w500/iaYZA8teYeIxmR8wRrEED5wwR0u.jpg" },
+            { titulo: "Batman vs. Robin", fichaTecnicaId: "batman-vs-robin-2015", poster: "https://image.tmdb.org/t/p/w500/aGp9XDXmVM5lCKHWtgBC15S7XLr.jpg" },
+            { titulo: "Batman: Bad Blood", fichaTecnicaId: "batman-bad-blood-2016", poster: "https://image.tmdb.org/t/p/w500/ktjbGsGm5GKlHDvvwQajXvDW2BN.jpg" },
             { titulo: "Justice League vs. Teen Titans", fichaTecnicaId: "justice-league-vs-teen-titans-2016", poster: "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ7Qd-aNwbWnuqHBTzO65hwgME_W9SGEJV234WmuJBw-qRWUShxuhTkyTM&s=10" },
             { titulo: "Justice League Dark", fichaTecnicaId: "justice-league-dark-2017", poster: "https://static.wikia.nocookie.net/batman/images/0/07/Justice_League_Dark_2017.jpg/revision/latest?cb=20161116213129&path-prefix=es" },
-            { titulo: "Teen Titans: The Judas Contract", fichaTecnicaId: "teen-titans-judas-contract-2017", poster: "https://m.media-amazon.com/images/M/MV5BYzFmZWEwZDItZjhmNi00NmUwLWJhMWYtYmNiZTNmZTNjMGM5XkEyXkFqcGc@.V1_FMjpg_UX1000.jpg" },
-            { titulo: "Suicide Squad: Hell to Pay", fichaTecnicaId: "suicide-squad-hell-to-pay-2018", poster: "https://m.media-amazon.com/images/M/MV5BYmI4NjM2MjItYTU3My00YzE5LTg4MWQtM2UwNTM0ZDRlZDUxXkEyXkFqcGc@.V1.jpg" },
-            { titulo: "The Death of Superman", fichaTecnicaId: "death-of-superman-2018", poster: "https://m.media-amazon.com/images/M/MV5BOWJhNmYwYzgtYmUwYS00MzNhLTg2MzYtY2UxYzI2OGQyY2QyXkEyXkFqcGc@.V1_FMjpg_UX1000.jpg" },
+            { titulo: "Teen Titans: The Judas Contract", fichaTecnicaId: "teen-titans-judas-contract-2017", poster: "https://image.tmdb.org/t/p/w500/nuGIlNAJUati4qEAH1nrYKUA3xa.jpg" },
+            { titulo: "Suicide Squad: Hell to Pay", fichaTecnicaId: "suicide-squad-hell-to-pay-2018", poster: "https://image.tmdb.org/t/p/w500/va1IgsZeWBbKLsZcFwz3CM1MkMu.jpg" },
+            { titulo: "The Death of Superman", fichaTecnicaId: "death-of-superman-2018", poster: "https://image.tmdb.org/t/p/w500/y0uxSHaSFmt6XaBJgjkeLqe7aM.jpg" },
             { titulo: "Constantine: City of Demons", fichaTecnicaId: "constantine-city-of-demons-2018", poster: "https://cdn.kinocheck.com/i/w=1200/vuju4wtx61.jpg" },
             { titulo: "Reign of the Supermen", fichaTecnicaId: "reign-of-the-supermen-2019", poster: "https://image.tmdb.org/t/p/original/l1wMgglw36ljZBEjm0iGWrmpDbC.jpg" },
-            { titulo: "Batman: Hush", fichaTecnicaId: "batman-hush-2019", poster: "https://m.media-amazon.com/images/M/MV5BNDMxZjk0YzItZGIyMC00M2VjLWI3ZDAtM2IwZGFhMDMwZmRmXkEyXkFqcGc@.V1_FMjpg_UX1000.jpg" },
-            { titulo: "Wonder Woman: Bloodlines", fichaTecnicaId: "wonder-woman-bloodlines-2019", poster: "https://m.media-amazon.com/images/M/MV5BNjBjMzFhN2MtZmI4NS00YTM3LTk3MzctZjRlYjVjYjIwMjg4XkEyXkFqcGc@.V1_FMjpg_UX1000.jpg" },
-            { titulo: "Justice League Dark: Apokalips War", fichaTecnicaId: "justice-league-dark-apokolips-war-2020", poster: "https://m.media-amazon.com/images/M/MV5BNjIyNDg5ZWMtODI5ZC00M2NlLTk2NWYtZWEzOWJmYWVhMzY3XkEyXkFqcGc@.V1.jpg" }
+            { titulo: "Batman: Hush", fichaTecnicaId: "batman-hush-2019", poster: "https://image.tmdb.org/t/p/w500/eiVQORVyVuNNZHPAELuWtlXoQsD.jpg" },
+            { titulo: "Wonder Woman: Bloodlines", fichaTecnicaId: "wonder-woman-bloodlines-2019", poster: "https://image.tmdb.org/t/p/w500/w1SBqj0fn1j72ST5i1jauWo3swT.jpg" },
+            { titulo: "Justice League Dark: Apokalips War", fichaTecnicaId: "justice-league-dark-apokolips-war-2020", poster: "https://image.tmdb.org/t/p/w500/c01Y4suApJ1Wic2xLmaq1QYcfoZ.jpg" }
         ]
     },
     {
@@ -11439,12 +11439,12 @@ const colecciones = [
         categoria: "dc-animacion",
         poster: "https://i.pinimg.com/736x/11/31/1a/11311a67b1434bde66509a6c966a4847.jpg",
         peliculas: [
-            { titulo: "Superman: Doomsday", poster: "https://m.media-amazon.com/images/M/MV5BNTg2YzMxNGMtYmY2MS00Mjk1LTgwM2ItNzg3NDkwZWM3ZmRhXkEyXkFqcGc@.V1.jpg" },
-            { titulo: "Justice League: The New Frontier", poster: "https://m.media-amazon.com/images/M/MV5BNTU5NzM0NTU0NF5BMl5BanBnXkFtZTgwOTEyNzAwNzE@.V1_FMjpg_UX1000.jpg" },
+            { titulo: "Superman: Doomsday", poster: "https://image.tmdb.org/t/p/w500/itvuWm7DFWWzWgW0xgiaKzzWszP.jpg" },
+            { titulo: "Justice League: The New Frontier", poster: "https://image.tmdb.org/t/p/w500/bj25ueeYNkz4e5t8oMMaAOWmwOc.jpg" },
             { titulo: "Batman: Gotham Knight", poster: "https://image.tmdb.org/t/p/original/cIpswPrdfDhDZyOibu4rBpv6g6j.jpg" },
-            { titulo: "Wonder Woman", poster: "https://m.media-amazon.com/images/M/MV5BZDUwZWIxNDItMjFmNi00ZjY4LWIzNTUtMmVhNmFhMjk0YjU4XkEyXkFqcGc@.V1_FMjpg_UX1000.jpg" },
+            { titulo: "Wonder Woman", poster: "https://image.tmdb.org/t/p/w500/lwxE4mWJicopkTrPEHdyVhe8xnf.jpg" },
             { titulo: "Green Lantern: First Flight", poster: "https://image.tmdb.org/t/p/original/g2nlapGaanfxsVhPWHth8FAdNrm.jpg" },
-            { titulo: "Superman/Batman: Public Enemies", poster: "https://m.media-amazon.com/images/M/MV5BZTIxMjM4NmQtNmU0ZC00ZTFhLTg3NTktM2ExMjAxN2RhMDE3XkEyXkFqcGc@.V1.jpg" },
+            { titulo: "Superman/Batman: Public Enemies", poster: "https://image.tmdb.org/t/p/w500/izvMc22ywSLFWUXZEIuJJ8dms75.jpg" },
             { titulo: "Superman/Batman: Apocalypse", poster: "https://image.tmdb.org/t/p/original/3zZKtQAMcCWEq6EVh2mraJOAajY.jpg" },
             { titulo: "Justice League: Crisis on Two Earths", poster: "https://m.media-amazon.com/images/M/MV5BNTVlMjI4NzQtNTU0MC00Y2UwLWJkOWMtYjNmMzI2MTgwZjY1XkEyXkFqcGc@.V1.jpg" },
             { titulo: "Justice League: Doom", poster: "https://m.media-amazon.com/images/M/MV5BYmIwNjg5NjItZjRmZi00MDVlLThhYmQtNTBmNTRiY2I5Nzg1XkEyXkFqcGc@.V1_FMjpg_UX1000.jpg" },
