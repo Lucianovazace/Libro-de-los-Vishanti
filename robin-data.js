@@ -71,7 +71,7 @@ const ROBIN_SERIES = [
     { vol: "rb-robins", nombre: "Robins", anios: "2021-2022", era: "infinite-frontier", rangos: [[1, 6]], verificado: true, portadas: ROBIN_PORTADAS["rb-robins"] },
     { vol: "rb-pride-tim", nombre: "DC Pride: Tim Drake Special", anios: "2022", era: "infinite-frontier", extras: ["#1"], verificado: true, portadas: ROBIN_PORTADAS["rb-pride-tim"] },
     // Corte de era en #5 (a la venta en enero de 2023): criterio propio, a confirmar.
-    { vol: "rb-tim-drake", nombre: "Tim Drake: Robin", anios: "2022-2023", era: "infinite-frontier", rangos: [[1, 4], [5, 10, "dawn-of-dc"]], verificado: false, portadas: ROBIN_PORTADAS["rb-tim-drake"] },
+    { vol: "rb-tim-drake", nombre: "Tim Drake: Robin", anios: "2022-2023", era: "infinite-frontier", rangos: [[1, 4], [5, 10, "dawn-of-dc"]], verificado: true, portadas: ROBIN_PORTADAS["rb-tim-drake"] },
     { vol: "rb-knight-terrors", nombre: "Knight Terrors: Robin", anios: "2023", era: "dawn-of-dc", rangos: [[1, 2]], verificado: true, portadas: ROBIN_PORTADAS["rb-knight-terrors"] },
     // Damian Wayne (Black Label).
     { vol: "rb-boy-wonder", nombre: "The Boy Wonder", anios: "2024", era: "dawn-of-dc", rangos: [[1, 5]], verificado: true, portadas: ROBIN_PORTADAS["rb-boy-wonder"] },

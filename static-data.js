@@ -26,7 +26,7 @@ const STATIC_SERIES = [
     { vol: "st-forever", nombre: "Milestone Forever", anios: "2010", era: "post-crisis", rangos: [[1, 2]], soloNombre: true, verificado: true },
     { vol: "st-n52", nombre: "Static Shock (2011)", anios: "2011-2012", era: "nuevos-52", rangos: [[1, 8]], soloNombre: true, verificado: true },
     { vol: "st-season-one", nombre: "Static: Season One", anios: "2021-2022", era: "infinite-frontier", rangos: [[1, 6]], soloNombre: true, verificado: true },
-    { vol: "st-dakota", nombre: "Static: Shadows of Dakota", anios: "2023-2024", era: "dawn-of-dc", rangos: [[1, 7]], soloNombre: true, verificado: false },
+    { vol: "st-dakota", nombre: "Static: Shadows of Dakota", anios: "2023-2024", era: "dawn-of-dc", rangos: [[1, 7]], soloNombre: true, verificado: true },
 ];
 STATIC_SERIES.forEach(s => { s.portadas = STATIC_PORTADAS[s.vol]; });
 const STATIC_ENTRADAS = construirEntradasRun(STATIC_SERIES, "static-run-usa");

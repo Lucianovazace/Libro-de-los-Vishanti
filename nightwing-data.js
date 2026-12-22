@@ -27,12 +27,12 @@ const NIGHTWING_PORTADAS = {
 };
 const NIGHTWING_SERIES = [
     { vol: "nw-v1", nombre: "Nightwing Vol. 1", anios: "1995-1995", era: "post-crisis", rangos: [[1,4]], verificado: true, portadas: NIGHTWING_PORTADAS["nw-v1"] },
-    { vol: "nw-alfred", nombre: "Nightwing: Alfred's Return", anios: "1995-1995", era: "post-crisis", numeros: [1], verificado: false, portadas: NIGHTWING_PORTADAS["nw-alfred"] }, // portada de Whakoom
+    { vol: "nw-alfred", nombre: "Nightwing: Alfred's Return", anios: "1995-1995", era: "post-crisis", numeros: [1], verificado: true, portadas: NIGHTWING_PORTADAS["nw-alfred"] }, // portada de Whakoom
     { vol: "nw-v2", nombre: "Nightwing Vol. 2", anios: "1996-2009", era: "post-crisis", alias: ["Nightwing","Nightwing (1996)"], rangos: [[1,153]], extras: ["#1/2","#1,000,000","Annual #1","Annual #2"], verificado: true, portadas: NIGHTWING_PORTADAS["nw-v2"] },
     { vol: "nw-huntress", nombre: "Nightwing/Huntress", anios: "1998-1998", era: "post-crisis", rangos: [[1,4]], verificado: true, portadas: NIGHTWING_PORTADAS["nw-huntress"] },
     { vol: "nw-secret-files", nombre: "Nightwing: Secret Files and Origins", anios: "1999-1999", era: "post-crisis", numeros: [1], verificado: true, portadas: NIGHTWING_PORTADAS["nw-secret-files"] },
     { vol: "nw-80-page", nombre: "Nightwing 80-Page Giant", anios: "2000-2000", era: "post-crisis", numeros: [1], verificado: true, portadas: NIGHTWING_PORTADAS["nw-80-page"] },
-    { vol: "nw-target", nombre: "Nightwing: Target", anios: "2001-2001", era: "post-crisis", numeros: [1], verificado: false, portadas: NIGHTWING_PORTADAS["nw-target"] }, // portada de Comic Vine
+    { vol: "nw-target", nombre: "Nightwing: Target", anios: "2001-2001", era: "post-crisis", numeros: [1], verificado: true, portadas: NIGHTWING_PORTADAS["nw-target"] }, // portada de Comic Vine
     { vol: "nw-owaw", nombre: "Nightwing: Our Worlds at War", anios: "2001-2001", era: "post-crisis", numeros: [1], verificado: true, portadas: NIGHTWING_PORTADAS["nw-owaw"] },
     { vol: "nw-v3", nombre: "Nightwing Vol. 3 (Nuevos 52)", anios: "2011-2014", era: "nuevos-52", alias: ["Nightwing"], rangos: [[0,30]], extras: ["Annual #1"], verificado: true, portadas: NIGHTWING_PORTADAS["nw-v3"] },
     { vol: "nw-grayson", nombre: "Grayson", anios: "2014-2016", era: "nuevos-52", rangos: [[1,20]], extras: ["Annual #1","Annual #2","Annual #3"], verificado: true, portadas: NIGHTWING_PORTADAS["nw-grayson"] },

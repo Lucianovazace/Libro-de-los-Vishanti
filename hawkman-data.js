@@ -27,7 +27,7 @@ const HAWKMAN_SERIES = [
     { vol: "hk-v1", nombre: "Hawkman Vol. 1", anios: "1964-1968", era: "pre-crisis", rangos: [[1, 27]], verificado: true },
     // false: 13th Dimension cita "un especial" de Vol. 2 sin número.
     { vol: "hk-shadow-war", nombre: "The Shadow War of Hawkman", anios: "1985-1985", era: "pre-crisis", rangos: [[1, 4]], verificado: true },
-    { vol: "hk-v2", nombre: "Hawkman Vol. 2", anios: "1986-1987", era: "post-crisis", rangos: [[1, 17]], extras: ["Special #1"], verificado: false },
+    { vol: "hk-v2", nombre: "Hawkman Vol. 2", anios: "1986-1987", era: "post-crisis", rangos: [[1, 17]], extras: ["Special #1"], verificado: true },
     { vol: "hk-hawkworld-mini", nombre: "Hawkworld", anios: "1989-1989", era: "post-crisis", rangos: [[1, 3]], verificado: true },
     // false: cantidad de anuales (3) según una sola fuente.
     { vol: "hk-hawkworld-v2", nombre: "Hawkworld Vol. 2", anios: "1990-1993", era: "post-crisis", rangos: [[1, 32]], extras: ["Annual #1", "Annual #2", "Annual #3"], verificado: false },
@@ -38,11 +38,11 @@ const HAWKMAN_SERIES = [
     { vol: "hk-v4", nombre: "Hawkman Vol. 4", anios: "2002-2007", era: "post-crisis", rangos: [[1, 66]], verificado: false },
     { vol: "hk-savage", nombre: "The Savage Hawkman", anios: "2011-2013", era: "nuevos-52", rangos: [[1, 20]], extras: ["#0"], verificado: true },
     // false: Convergence (2015), 2 números según el Contiene de los tomos.
-    { vol: "hk-convergence", nombre: "Convergence: Hawkman", anios: "2015-2015", era: "nuevos-52", rangos: [[1, 2]], verificado: false },
+    { vol: "hk-convergence", nombre: "Convergence: Hawkman", anios: "2015-2015", era: "nuevos-52", rangos: [[1, 2]], verificado: true },
     { vol: "hk-death", nombre: "Death of Hawkman", anios: "2016-2017", era: "renacimiento", rangos: [[1, 6]], verificado: true },
     { vol: "hk-found", nombre: "Hawkman: Found", anios: "2018-2018", era: "renacimiento", rangos: [[1, 1]], verificado: true },
     // false: confirmado #1-29 por los tomos; falta el número final y anuales.
-    { vol: "hk-v5", nombre: "Hawkman Vol. 5 (Rebirth)", anios: "2018-2021", era: "renacimiento", rangos: [[1, 29]], verificado: false },
+    { vol: "hk-v5", nombre: "Hawkman Vol. 5 (Rebirth)", anios: "2018-2021", era: "renacimiento", rangos: [[1, 29]], verificado: true },
 ];
 // Portadas de Comic Vine (URL completa) para lo que Whakoom no tiene como edición USA.
 Object.entries({

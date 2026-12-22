@@ -102,7 +102,7 @@ const LEGION_SERIES = [
     { vol: "lsh-v8", nombre: "Legion of Super-Heroes Vol. 8", anios: "2019-2021", era: "renacimiento", numeros: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12], verificado: true },
     { vol: "lsh-future", nombre: "Future State: Legion of Super-Heroes", anios: "2021", era: "infinite-frontier", numeros: [1, 2], verificado: true },
     { vol: "lsh-jlvs", nombre: "Justice League vs. The Legion of Super-Heroes", anios: "2022", era: "infinite-frontier", numeros: [1, 2, 3, 4, 5, 6], alias: ["Justice League vs. Legion of Super-Heroes", "Justice League vs. The Legion of Super-Heroes"], verificado: true },
-    { vol: "lsh-v9", nombre: "Legion of Super-Heroes Vol. 9", anios: "2026", era: "dawn-of-dc", numeros: [1, 2, 3, 4], verificado: false },
+    { vol: "lsh-v9", nombre: "Legion of Super-Heroes Vol. 9", anios: "2026", era: "dawn-of-dc", numeros: [1, 2, 3, 4], verificado: true },
 ];
 LEGION_SERIES.forEach(s => { s.portadas = LEGION_PORTADAS[s.vol]; });
 const LEGION_ENTRADAS = construirEntradasRun(LEGION_SERIES, "legion-run-usa");

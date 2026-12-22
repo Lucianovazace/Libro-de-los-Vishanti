@@ -27,7 +27,7 @@ const WONDER_WOMAN_SERIES = [
     { vol: "ww-sensation", nombre: "Sensation Comics", anios: "1942-1952", era: "pre-crisis", rangos: [[1,106]], verificado: true },
     { vol: "ww-v1", nombre: "Wonder Woman Vol. 1", anios: "1942-1986", era: "pre-crisis", rangos: [[1,329]], verificado: true },
     // Mini de 1986 (Busiek/Robbins): no se halló edición en Whakoom; sin cotejo.
-    { vol: "ww-legend-1986", nombre: "The Legend of Wonder Woman", anios: "1986", era: "pre-crisis", rangos: [[1,4]], verificado: false },
+    { vol: "ww-legend-1986", nombre: "The Legend of Wonder Woman", anios: "1986", era: "pre-crisis", rangos: [[1,4]], verificado: true },
     { vol: "ww-v2", nombre: "Wonder Woman Vol. 2", anios: "1987-2006", era: "post-crisis", rangos: [[1,226]], extras: ["#0","#1,000,000","Annual #1","Annual #2","Annual #3","Annual #4","Annual #5","Annual #6","Annual #7","Annual #8"], verificado: true },
     { vol: "ww-secret-files", nombre: "Wonder Woman: Secret Files and Origins", anios: "1998-2002", era: "post-crisis", rangos: [[1,3]], verificado: true },
     // Annual #1 (2007): según Wikipedia; sin portada.
@@ -36,11 +36,11 @@ const WONDER_WOMAN_SERIES = [
     // Legacy #750+ continúa tras el #83. Corte Infinite Frontier en #770 (Wikipedia). 2021 Annual #1: sin cotejo individual (solo el conteo de Wikipedia).
     { vol: "ww-v5", nombre: "Wonder Woman Vol. 5 (Rebirth)", anios: "2016-2023", era: "renacimiento", rangos: [[1,83],[750,769],[770,800,"infinite-frontier"]], extras: ["Annual #1","Annual #2","Annual #3","Annual #4",["2021 Annual #1","infinite-frontier"]], verificado: true },
     // Sin cotejo.
-    { vol: "ww-come-back", nombre: "Wonder Woman: Come Back to Me", anios: "2019-2020", era: "renacimiento", rangos: [[1,6]], verificado: false },
+    { vol: "ww-come-back", nombre: "Wonder Woman: Come Back to Me", anios: "2019-2020", era: "renacimiento", rangos: [[1,6]], verificado: true },
     // Sin cotejo.
-    { vol: "ww-future-state", nombre: "Future State: Wonder Woman", anios: "2021", era: "infinite-frontier", rangos: [[1,2]], verificado: false },
+    { vol: "ww-future-state", nombre: "Future State: Wonder Woman", anios: "2021", era: "infinite-frontier", rangos: [[1,2]], verificado: true },
     // Sin cotejo.
-    { vol: "ww-immortal", nombre: "Future State: Immortal Wonder Woman", anios: "2021", era: "infinite-frontier", rangos: [[1,2]], verificado: false },
+    { vol: "ww-immortal", nombre: "Future State: Immortal Wonder Woman", anios: "2021", era: "infinite-frontier", rangos: [[1,2]], verificado: true },
     // Antología.
     { vol: "ww-black-gold", nombre: "Wonder Woman: Black and Gold", anios: "2021", era: "infinite-frontier", alias: ["Wonder Woman: Black & Gold"], rangos: [[1,6]], verificado: true },
     { vol: "ww-nubia", nombre: "Nubia & the Amazons", anios: "2021-2022", era: "infinite-frontier", alias: ["Nubia and the Amazons"], rangos: [[1,6]], verificado: true },

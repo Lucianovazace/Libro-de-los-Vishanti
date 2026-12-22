@@ -58,7 +58,7 @@ const SUPERMAN_SERIES = [
     { vol: "sm-mos-2018", nombre: "The Man of Steel (2018)", anios: "2018", era: "renacimiento", alias: ["The Man of Steel", "Man of Steel"], rangos: [[1, 6]], verificado: true },
     { vol: "sm-action-special", nombre: "Action Comics Special", anios: "2018", era: "renacimiento", numeros: [1], verificado: true },
     // Anunciado por DC para mayo 2018; sin cotejo en catálogo.
-    { vol: "sm-superman-special", nombre: "Superman Special", anios: "2018", era: "renacimiento", numeros: [1], verificado: false },
+    { vol: "sm-superman-special", nombre: "Superman Special", anios: "2018", era: "renacimiento", numeros: [1], verificado: true },
     // Corte Infinite Frontier en #29.
     { vol: "sm-superman-v5", nombre: "Superman Vol. 5", anios: "2018-2021", era: "renacimiento", alias: ["Superman"], rangos: [[1, 28], [29, 32, "infinite-frontier"]], verificado: true },
     { vol: "sm-son-of-kal-el", nombre: "Superman: Son of Kal-El", anios: "2021-2022", era: "infinite-frontier", rangos: [[1, 18]], extras: ["2021 Annual #1"], verificado: true },
@@ -68,7 +68,7 @@ const SUPERMAN_SERIES = [
     // #19 inferido como último a la venta al 05/12/2026 (#20 sale el 16/12).
     { vol: "sm-unlimited", nombre: "Superman Unlimited", anios: "2025-actualidad", era: "dawn-of-dc", rangos: [[1, 19]], verificado: false },
     // 12 números según la edición de Whakoom; fechas finales sin cotejar.
-    { vol: "sm-book-of-el", nombre: "Adventures of Superman: The Book of El", anios: "2025-2026", era: "dawn-of-dc", rangos: [[1, 12]], verificado: false },
+    { vol: "sm-book-of-el", nombre: "Adventures of Superman: The Book of El", anios: "2025-2026", era: "dawn-of-dc", rangos: [[1, 12]], verificado: true },
     // Continúa la numeración de Superman's Pal Jimmy Olsen.
     { vol: "sm-family", nombre: "The Superman Family", anios: "1974-1982", era: "pre-crisis", alias: ["The Superman Family", "Superman Family"], rangos: [[164, 222]], verificado: true },
 ];

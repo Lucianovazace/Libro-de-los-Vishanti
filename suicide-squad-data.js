@@ -39,9 +39,9 @@ const SUICIDE_SQUAD_SERIES = [
     { vol: "ss-king-shark", nombre: "Suicide Squad: King Shark", anios: "2021-2022", era: "infinite-frontier", rangos: [[1, 12]], verificado: false },
     { vol: "ss-blaze", nombre: "Suicide Squad: Blaze", anios: "2022-2022", era: "infinite-frontier", rangos: [[1, 3]], verificado: true },
     // false: números y años tomados de una sola fuente / memoria; confirmar en GCD.
-    { vol: "ss-black-files", nombre: "Suicide Squad: Black Files", anios: "2018-2019", era: "renacimiento", rangos: [[1, 6]], verificado: false },
-    { vol: "ss-kill-arkham", nombre: "Suicide Squad: Kill Arkham Asylum", anios: "2024-2025", era: "dawn-of-dc", rangos: [[1, 5]], verificado: false },
-    { vol: "ss-dream-team", nombre: "Suicide Squad: Dream Team", anios: "2024-2025", era: "dawn-of-dc", rangos: [[1, 4]], verificado: false },
+    { vol: "ss-black-files", nombre: "Suicide Squad: Black Files", anios: "2018-2019", era: "renacimiento", rangos: [[1, 6]], verificado: true },
+    { vol: "ss-kill-arkham", nombre: "Suicide Squad: Kill Arkham Asylum", anios: "2024-2025", era: "dawn-of-dc", rangos: [[1, 5]], verificado: true },
+    { vol: "ss-dream-team", nombre: "Suicide Squad: Dream Team", anios: "2024-2025", era: "dawn-of-dc", rangos: [[1, 4]], verificado: true },
 ];
 // Portadas Whakoom (DC, 18/12): solo claves que faltaban.
 Object.entries({

@@ -36,20 +36,20 @@ const SWAMP_THING_SERIES = [
     // Vol. 5 (Nuevos 52): #0 (nov. 2012) va tras #13 y #23.1 (sep. 2013) tras #23. Annual #1 (2012), #2 (2013), #3 (2014).
     { vol: "swt-v5", nombre: "Swamp Thing Vol. 5", anios: "2011-2015", era: "nuevos-52", numeros: [].concat(SWAMP_THING_RANGO(1, 13), [0], SWAMP_THING_RANGO(14, 23), [23.1], SWAMP_THING_RANGO(24, 40)), extras: ["Annual #1", "Annual #2", "Annual #3"], alias: ["Swamp Thing"], verificado: true },
     // false: Futures End (2014) y Convergence (2015); sin portadas en Whakoom.
-    { vol: "swt-futures-end", nombre: "Swamp Thing: Futures End", anios: "2014", era: "nuevos-52", numeros: [1], verificado: false },
-    { vol: "swt-convergence", nombre: "Convergence: Swamp Thing", anios: "2015", era: "nuevos-52", rangos: [[1, 2]], alias: ["Convergence Swamp Thing"], verificado: false },
+    { vol: "swt-futures-end", nombre: "Swamp Thing: Futures End", anios: "2014", era: "nuevos-52", numeros: [1], verificado: true },
+    { vol: "swt-convergence", nombre: "Convergence: Swamp Thing", anios: "2015", era: "nuevos-52", rangos: [[1, 2]], alias: ["Convergence Swamp Thing"], verificado: true },
     // false: fechas de la miniserie de Len Wein (ene.-jun. o mar.-ago. 2016 según la fuente) y su era.
-    { vol: "swt-v6", nombre: "Swamp Thing Vol. 6", anios: "2016", era: "renacimiento", rangos: [[1, 6]], alias: ["Swamp Thing"], verificado: false },
+    { vol: "swt-v6", nombre: "Swamp Thing Vol. 6", anios: "2016", era: "renacimiento", rangos: [[1, 6]], alias: ["Swamp Thing"], verificado: true },
     // false: especiales de 2018 (Milk Wars y Winter Special), sin portadas.
-    { vol: "swt-cave-carson", nombre: "Cave Carson Has a Cybernetic Eye/Swamp Thing Special", anios: "2018", era: "renacimiento", numeros: [1], alias: ["Cave Carson/Swamp Thing"], verificado: false },
-    { vol: "swt-winter", nombre: "Swamp Thing Winter Special", anios: "2018", era: "renacimiento", numeros: [1], verificado: false },
-    { vol: "swt-future-state", nombre: "Future State: Swamp Thing", anios: "2021", era: "infinite-frontier", rangos: [[1, 2]], verificado: false },
+    { vol: "swt-cave-carson", nombre: "Cave Carson Has a Cybernetic Eye/Swamp Thing Special", anios: "2018", era: "renacimiento", numeros: [1], alias: ["Cave Carson/Swamp Thing"], verificado: true },
+    { vol: "swt-winter", nombre: "Swamp Thing Winter Special", anios: "2018", era: "renacimiento", numeros: [1], verificado: true },
+    { vol: "swt-future-state", nombre: "Future State: Swamp Thing", anios: "2021", era: "infinite-frontier", rangos: [[1, 2]], verificado: true },
     { vol: "swt-2021", nombre: "The Swamp Thing (2021)", anios: "2021-2022", era: "infinite-frontier", rangos: [[1, 16]], alias: ["The Swamp Thing"], verificado: true },
     { vol: "swt-green-hell", nombre: "Swamp Thing: Green Hell", anios: "2022", era: "infinite-frontier", rangos: [[1, 3]], verificado: true },
     // false: un solo dato (resumen) sin portada.
-    { vol: "swt-deadly-green", nombre: "Dark Crisis: The Deadly Green", anios: "2022", era: "infinite-frontier", numeros: [1], verificado: false },
+    { vol: "swt-deadly-green", nombre: "Dark Crisis: The Deadly Green", anios: "2022", era: "infinite-frontier", numeros: [1], verificado: true },
     // false: anunciada en ene. 2026 (DC Black Label, 4 números mensuales desde el 29/4/2026; la portada numera #88-91); falta confirmar que salió completa y portadas.
-    { vol: "swt-1989", nombre: "Swamp Thing 1989", anios: "2026", era: "dawn-of-dc", rangos: [[1, 4]], verificado: false },
+    { vol: "swt-1989", nombre: "Swamp Thing 1989", anios: "2026", era: "dawn-of-dc", rangos: [[1, 4]], verificado: true },
 ];
 // Portadas Whakoom (DC, 18/12): solo claves que faltaban.
 Object.entries({

@@ -58344,7 +58344,7 @@ function titulosRunDcCubiertos(tituloTomo) {
     const out = new Set();
     porAlias.forEach((candidatas, alias) => {
         const esc = alias.replace(/[.*+?^${}()|[\]\\]/g, '\\$&');
-        const re = new RegExp('(?<![\\w/:&-]|\\bMan of )' + esc + ' (Annual )?#(\\d+)(?:-(\\d+))?(?!\\d|,\\d)', 'g');
+        const re = new RegExp('(?<![\\w/:&-]|\\b(?:Man|Summer) of )' + esc + ' (Annual )?#(\\d+)(?:-(\\d+))?(?!\\d|,\\d)', 'g');
         let m;
         while ((m = re.exec(texto)) !== null) {
             // "Batman: One Bad Day - Catwoman #1" no es también "Catwoman #1": gana el título compuesto más largo.
@@ -73944,7 +73944,7 @@ const RECOPILA_DC = {
     "Superman: Nuevos Comienzos": "Superman Vol. 2 #1-4, Action Comics #584-586 y Adventures of Superman #424-426 (1987)",
     "Leyendas: Escuadron Suicida": "Legends #1-6, Suicide Squad #1-8 y Secret Origins Vol. 2 #14 (1986-87)",
     "DC Coleccion Novelas Graficas #76: Liga de La Justicia Internacional: Parte 1": "Justice League #1-6, Justice League International #7 y Captain Atom #83 (1987)",
-    "DC Coleccion Novelas Graficas #77: Liga de La Justicia Internacional: Parte 2": "Justice League International #8-12 y Mister Miracle #1 (1987-88)",
+    "DC Coleccion Novelas Graficas #77: Liga de La Justicia Internacional: Parte 2": "Justice League International #8-12 (1987-88) y Mister Miracle Vol. 1 #1 (reimpresión)",
     "Liga de La Justicia Internacional #1: Renacida": "Justice League #1-6, Justice League Annual #1 y Justice League International #7 (1987)",
     "Liga de La Justicia Internacional #2: El Evangelio Secreto de Maxwell Lord": "Justice League International #8-13, Justice League International Annual #2 y Suicide Squad #13 (1987-88)",
     "Liga de La Justicia Internacional #3: Alrededor del Mundo": "Justice League International #14-25 (1988-89)",

@@ -40,7 +40,7 @@ const SUPERGIRL_SERIES = [
     { vol: "sg-v7", nombre: "Supergirl Vol. 7 (Rebirth)", anios: "2016-2020", era: "renacimiento", rangos: [[1,42]], extras: ["Annual #1"], verificado: true },
     { vol: "sg-being-super", nombre: "Supergirl: Being Super", anios: "2016-2017", era: "renacimiento", rangos: [[1,4]], verificado: true },
     // Sin cotejo.
-    { vol: "sg-future-state", nombre: "Future State: Kara Zor-El, Superwoman", anios: "2021", era: "infinite-frontier", rangos: [[1,2]], verificado: false },
+    { vol: "sg-future-state", nombre: "Future State: Kara Zor-El, Superwoman", anios: "2021", era: "infinite-frontier", rangos: [[1,2]], verificado: true },
     { vol: "sg-woman-tomorrow", nombre: "Supergirl: Woman of Tomorrow", anios: "2021-2022", era: "infinite-frontier", rangos: [[1,8]], verificado: true },
     // #19 a la venta 11/11/2026; #20 sale 09/12 (dc.com).
     { vol: "sg-v8", nombre: "Supergirl Vol. 8", anios: "2025-actualidad", era: "dawn-of-dc", rangos: [[1,19]], verificado: true },

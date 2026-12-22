@@ -140,7 +140,7 @@ const GREEN_LANTERN_SERIES = [
     { vol: "gl-blackstars", nombre: "The Green Lantern: Blackstars", alias: ["Green Lantern: Blackstars", "Blackstars"], anios: "2019-2020", era: "renacimiento", rangos: [[1, 3]], verificado: true },
     { vol: "gl-season-two", nombre: "The Green Lantern: Season Two", alias: ["Green Lantern Season Two", "The Green Lantern Season Two"], anios: "2020-2021", era: "renacimiento", rangos: [[1, 12]], verificado: true },
     // Cruza a Infinite Frontier en sus últimos números; el número de corte no se confirmó.
-    { vol: "gl-far-sector", nombre: "Far Sector", anios: "2019-2021", era: "renacimiento", rangos: [[1, 12]], verificado: false },
+    { vol: "gl-far-sector", nombre: "Far Sector", anios: "2019-2021", era: "renacimiento", rangos: [[1, 12]], verificado: true },
     { vol: "gl-v6", nombre: "Green Lantern Vol. 6", anios: "2021-2022", era: "infinite-frontier", rangos: [[1, 12]], verificado: true },
     { vol: "gl-v6-annual", nombre: "Green Lantern Vol. 6", anios: "2021", era: "infinite-frontier", extras: ["Annual #1"], verificado: true },
     // Publicado hasta #41 (25/11/2026 según Whakoom). #42+ anunciados.

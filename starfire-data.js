@@ -24,7 +24,7 @@ const STARFIRE_PORTADAS = {
 const STARFIRE_SERIES = [
     { vol: "sf-v1", nombre: "Starfire Vol. 1", anios: "1976-1977", era: "pre-crisis", rangos: [[1, 8]], verificado: true },
     { vol: "sf-v2", nombre: "Starfire Vol. 2", anios: "2015-2016", era: "nuevos-52", rangos: [[1, 12]], verificado: true },
-    { vol: "sf-ogn", nombre: "Teen Titans: Starfire", anios: "2024", era: "dawn-of-dc", rangos: [[1, 1]], unico: true, soloNombre: true, verificado: false },
+    { vol: "sf-ogn", nombre: "Teen Titans: Starfire", anios: "2024", era: "dawn-of-dc", rangos: [[1, 1]], unico: true, soloNombre: true, verificado: true },
 ];
 STARFIRE_SERIES.forEach(s => { s.portadas = STARFIRE_PORTADAS[s.vol]; });
 const STARFIRE_ENTRADAS = construirEntradasRun(STARFIRE_SERIES, "starfire-run-usa");

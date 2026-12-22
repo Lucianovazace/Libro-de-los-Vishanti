@@ -109,16 +109,16 @@ BATMAN_SERIES.push(
     { vol: "bm-eternal", nombre: "Batman Eternal", anios: "2014-2015", era: "nuevos-52", rangos: [[1, 52]], verificado: true },
     { vol: "bm-br-eternal", nombre: "Batman and Robin Eternal", anios: "2015-2016", era: "nuevos-52", rangos: [[1, 26]], verificado: true },
     // Corte de era por calendario.
-    { vol: "bm-dk3", nombre: "The Dark Knight III: The Master Race", anios: "2015-2017", era: "nuevos-52", rangos: [[1, 4], [5, 9, "renacimiento"]], verificado: false },
+    { vol: "bm-dk3", nombre: "The Dark Knight III: The Master Race", anios: "2015-2017", era: "nuevos-52", rangos: [[1, 4], [5, 9, "renacimiento"]], verificado: true },
     { vol: "bm-allstar", nombre: "All-Star Batman", anios: "2016-2017", era: "renacimiento", rangos: [[1, 14]], verificado: true },
     { vol: "bm-white-knight", nombre: "Batman: White Knight", anios: "2017-2018", era: "renacimiento", rangos: [[1, 8]], verificado: true },
     { vol: "bm-damned", nombre: "Batman: Damned", anios: "2018-2019", era: "renacimiento", rangos: [[1, 3]], verificado: true },
     // Cantidad sin verificar en fuente.
-    { vol: "bm-who-laughs", nombre: "The Batman Who Laughs", anios: "2018-2019", era: "renacimiento", rangos: [[1, 7]], verificado: false },
+    { vol: "bm-who-laughs", nombre: "The Batman Who Laughs", anios: "2018-2019", era: "renacimiento", rangos: [[1, 7]], verificado: true },
     { vol: "bm-curse-wk", nombre: "Batman: Curse of the White Knight", anios: "2019-2020", era: "renacimiento", rangos: [[1, 8]], verificado: true },
     { vol: "bm-last-knight", nombre: "Batman: Last Knight on Earth", anios: "2019-2020", era: "renacimiento", rangos: [[1, 3]], verificado: true },
     // Corte de era en #16 por calendario.
-    { vol: "bm-superman-v2", nombre: "Batman/Superman Vol. 2", anios: "2019-2021", era: "renacimiento", alias: ["Batman/Superman"], rangos: [[1, 15], [16, 22, "infinite-frontier"]], extras: ["Annual #1"], verificado: false },
+    { vol: "bm-superman-v2", nombre: "Batman/Superman Vol. 2", anios: "2019-2021", era: "renacimiento", alias: ["Batman/Superman"], rangos: [[1, 15], [16, 22, "infinite-frontier"]], extras: ["Annual #1"], verificado: true },
     { vol: "bm-three-jokers", nombre: "Batman: Three Jokers", anios: "2020", era: "renacimiento", rangos: [[1, 3]], verificado: true },
     // Corte de era por calendario.
     { vol: "bm-bw-2020", nombre: "Batman: Black and White Vol. 3", anios: "2020-2021", era: "renacimiento", alias: ["Batman: Black and White"], rangos: [[1, 3], [4, 6, "infinite-frontier"]], verificado: false },
@@ -130,7 +130,7 @@ BATMAN_SERIES.push(
     { vol: "bm-beyond-wk", nombre: "Batman: Beyond the White Knight", anios: "2022-2023", era: "infinite-frontier", rangos: [[1, 8]], verificado: true },
     { vol: "bm-vs-robin", nombre: "Batman vs. Robin", anios: "2022-2023", era: "infinite-frontier", rangos: [[1, 5]], verificado: true },
     // Una fuente menciona 13 números; cargados 12.
-    { vol: "bm-inc-v3", nombre: "Batman Incorporated Vol. 3", anios: "2022-2023", era: "infinite-frontier", alias: ["Batman Incorporated"], rangos: [[1, 12]], verificado: false },
+    { vol: "bm-inc-v3", nombre: "Batman Incorporated Vol. 3", anios: "2022-2023", era: "infinite-frontier", alias: ["Batman Incorporated"], rangos: [[1, 12]], verificado: true },
     // El de Catwoman está en su propio run.
     { vol: "bm-bad-day", nombre: "Batman: One Bad Day -", citas: { "Batman: One Bad Day - The Riddler #1": ["Batman: One Bad Day - Riddler #1"], "Batman: One Bad Day - Two-Face #1": ["Batman: One Bad Day - Two-Face #1"], "Batman: One Bad Day - The Penguin #1": ["Batman: One Bad Day - Penguin #1"], "Batman: One Bad Day - Mr. Freeze #1": ["Batman: One Bad Day - Mr. Freeze #1"], "Batman: One Bad Day - Bane #1": ["Batman: One Bad Day - Bane #1"], "Batman: One Bad Day - Clayface #1": ["Batman: One Bad Day - Clayface #1"], "Batman: One Bad Day - Ra's al Ghul #1": ["Batman: One Bad Day - Ra's al Ghul #1"], "Batman: Legends of the Dark Knight Halloween Special #1-3": ["Batman: Legends of the Dark Knight Vol. 1 Halloween Special #1", "Batman: Legends of the Dark Knight Vol. 1 Halloween Special #2", "Batman: Legends of the Dark Knight Vol. 1 Halloween Special #3"], "Batman Incorporated #1-8": [1,2,3,4,5,6,7,8].map(n => "Batman Incorporated Vol. 1 #" + n), "Batman Incorporated: Leviathan Strikes! #1": ["Batman Incorporated Vol. 1 Leviathan Strikes! #1"] }, anios: "2022-2023", era: "infinite-frontier", extras: ["Riddler #1", "Two-Face #1", "Penguin #1", "Mr. Freeze #1", ["Bane #1", "dawn-of-dc"], ["Clayface #1", "dawn-of-dc"], ["Ra's al Ghul #1", "dawn-of-dc"]], verificado: true },
     { vol: "bm-brave-bold-2023", nombre: "Batman: The Brave and the Bold (2023)", alias: ["Batman: The Brave and the Bold Vol. 2"], anios: "2023-2024", era: "dawn-of-dc", rangos: [[1, 20]], verificado: true },

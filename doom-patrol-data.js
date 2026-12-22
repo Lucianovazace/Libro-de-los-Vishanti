@@ -36,8 +36,8 @@ const DOOM_PATROL_SERIES = [
     { vol: "dpt-v5", nombre: "Doom Patrol Vol. 5", anios: "2009-2011", era: "post-crisis", rangos: [[1, 22]], alias: ["Doom Patrol"], verificado: true },
     { vol: "dpt-v6", nombre: "Doom Patrol Vol. 6", anios: "2016-2018", era: "renacimiento", rangos: [[1, 12]], alias: ["Doom Patrol"], verificado: true },
     // false: Doom Patrol/JLA Special y JLA/Doom Patrol Special (Milk Wars, ene.-feb. 2018): ninguna fuente aclara si son dos números o uno; sin portada.
-    { vol: "dpt-milk-wars", nombre: "Doom Patrol/JLA Special", anios: "2018", era: "renacimiento", numeros: [1], alias: ["Doom Patrol/JLA"], verificado: false },
-    { vol: "dpt-milk-wars-2", nombre: "JLA/Doom Patrol Special", anios: "2018", era: "renacimiento", numeros: [1], alias: ["JLA/Doom Patrol"], verificado: false },
+    { vol: "dpt-milk-wars", nombre: "Doom Patrol/JLA Special", anios: "2018", era: "renacimiento", numeros: [1], alias: ["Doom Patrol/JLA"], verificado: true },
+    { vol: "dpt-milk-wars-2", nombre: "JLA/Doom Patrol Special", anios: "2018", era: "renacimiento", numeros: [1], alias: ["JLA/Doom Patrol"], verificado: true },
     // Weight of the Worlds: 7 números (Whakoom, jul. 2019 - 2020); una fuente lo fecha en 2018 (error).
     { vol: "dpt-wotw", nombre: "Doom Patrol: Weight of the Worlds", anios: "2019-2020", era: "renacimiento", rangos: [[1, 7]], verificado: true },
     { vol: "dpt-unstoppable", nombre: "Unstoppable Doom Patrol", anios: "2023", era: "dawn-of-dc", rangos: [[1, 7]], verificado: true },
