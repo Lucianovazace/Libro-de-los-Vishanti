@@ -1637,6 +1637,23 @@ const listaMedia = [
     { titulo: "Zom 100: 100 cosas que quiero hacer antes de convertirme en zombi #17 (Panini)", categoria: "mg-panini-zom-100-100-cosas-que-quiero-hacer-antes-de-convertirme-en-zombi", editorial: "panini", subtipo: "manga", tipo: "Cómic", poster: "https://i1.whakoom.com/large/24/2d/f987ba4c92b342788a18e37ba95853a1.jpg" },
     { titulo: "Zom 100: 100 cosas que quiero hacer antes de convertirme en zombi #18 (Panini)", categoria: "mg-panini-zom-100-100-cosas-que-quiero-hacer-antes-de-convertirme-en-zombi", editorial: "panini", subtipo: "manga", tipo: "Cómic", poster: "https://i1.whakoom.com/large/1f/2d/cfa2f08465e7443dab167603a765093c.jpg" },
     { titulo: "Zom 100: 100 cosas que quiero hacer antes de convertirme en zombi #19 (Panini)", categoria: "mg-panini-zom-100-100-cosas-que-quiero-hacer-antes-de-convertirme-en-zombi", editorial: "panini", subtipo: "manga", tipo: "Cómic", poster: "https://i1.whakoom.com/large/3d/15/19732de7bf384cdbbbbd722b0a055402.jpg" },
+    { titulo: "ACCA: Departamento de Inspección de los 13 Distritos #1 (Ovni)", categoria: "mg-ovni-acca-departamento-de-inspeccion-de-los-13-distritos", editorial: "ovni", subtipo: "manga", tipo: "Cómic", poster: "https://acdn-us.mitiendanube.com/stores/001/184/069/products/acca_1_tapa-029554024978eb15c317468217162241-640-0.webp" },
+    { titulo: "ACCA: Departamento de Inspección de los 13 Distritos #2 (Ovni)", categoria: "mg-ovni-acca-departamento-de-inspeccion-de-los-13-distritos", editorial: "ovni", subtipo: "manga", tipo: "Cómic", poster: "https://acdn-us.mitiendanube.com/stores/001/184/069/products/a_tapa_acca_2_sobrecubierta-9bc62c53bb8791b12b17497754397659-640-0.webp" },
+    { titulo: "ACCA: Departamento de Inspección de los 13 Distritos #3 (Ovni)", categoria: "mg-ovni-acca-departamento-de-inspeccion-de-los-13-distritos", editorial: "ovni", subtipo: "manga", tipo: "Cómic", poster: "https://acdn-us.mitiendanube.com/stores/001/184/069/products/acca_3_sobrecubierta_es-884d9e408caab1f95017522397609693-640-0.webp" },
+    { titulo: "ACCA: Departamento de Inspección de los 13 Distritos #4-6 (Ovni)", categoria: "mg-ovni-acca-departamento-de-inspeccion-de-los-13-distritos", editorial: "ovni", subtipo: "manga", tipo: "Cómic", poster: "https://acdn-us.mitiendanube.com/stores/001/184/069/products/a_acca_4-5-6-tomo_final_dust_jacket-ae1419ba9ab087de6c17740260700703-640-0.webp" },
+    { titulo: "Ciudad Parásito #1 (Ovni)", categoria: "mg-ovni-ciudad-parasito", editorial: "ovni", subtipo: "manga", tipo: "Cómic", poster: "https://acdn-us.mitiendanube.com/stores/001/184/069/products/a_tapa_ciudad-parasito-01-76bcc434e201f19b3817636692080004-640-0.webp" },
+    { titulo: "Ciudad Parásito #2 (Ovni)", categoria: "mg-ovni-ciudad-parasito", editorial: "ovni", subtipo: "manga", tipo: "Cómic", poster: "https://acdn-us.mitiendanube.com/stores/001/184/069/products/a_tapa-ciudad-parasito-2-78b1487c7a9b13879817809434115107-640-0.webp" },
+    { titulo: "Ciudad Parásito #3 (Ovni)", categoria: "mg-ovni-ciudad-parasito", editorial: "ovni", subtipo: "manga", tipo: "Cómic", poster: "https://acdn-us.mitiendanube.com/stores/001/184/069/products/a_tapa-ciudad-parasito-3-ad0eec14f95701bd6e17963890664277-640-0.webp" },
+    { titulo: "Kerberos in the Silver Rain #1 (Ovni)", categoria: "mg-ovni-kerberos-in-the-silver-rain", editorial: "ovni", subtipo: "manga", tipo: "Cómic", poster: "https://acdn-us.mitiendanube.com/stores/001/184/069/products/kerberos-in-the-silver-rain-1-8dc8b262141a14b7b017468218467850-640-0.webp" },
+    { titulo: "Kerberos in the Silver Rain #2 (Ovni)", categoria: "mg-ovni-kerberos-in-the-silver-rain", editorial: "ovni", subtipo: "manga", tipo: "Cómic", poster: "https://acdn-us.mitiendanube.com/stores/001/184/069/products/a_tapa_kerbreros_2_sobrecubierta-b75242181e0e32808017497755544393-640-0.webp" },
+    { titulo: "Kerberos in the Silver Rain #3 (Ovni)", categoria: "mg-ovni-kerberos-in-the-silver-rain", editorial: "ovni", subtipo: "manga", tipo: "Cómic", poster: "https://acdn-us.mitiendanube.com/stores/001/184/069/products/a_tapa_kerbreros_3-32fb0f280c5a1908ad17522398822477-640-0.webp" },
+    { titulo: "Kinryo Rock #0 (Ovni)", categoria: "mg-ovni-kinryo-rock", editorial: "ovni", subtipo: "manga", tipo: "Cómic", poster: "https://acdn-us.mitiendanube.com/stores/001/184/069/products/a_tapa_kinryo_rock_0_sobrecubierta-8875585b0906de635517636687659208-640-0.webp" },
+    { titulo: "Kinryo Rock #1 (Ovni)", categoria: "mg-ovni-kinryo-rock", editorial: "ovni", subtipo: "manga", tipo: "Cómic", poster: "https://acdn-us.mitiendanube.com/stores/001/184/069/products/kinryo_rock_1_sobrecubierta_es-6e7b5c36382e955c4a17673634960919-640-0.webp" },
+    { titulo: "Kinryo Rock #2 (Ovni)", categoria: "mg-ovni-kinryo-rock", editorial: "ovni", subtipo: "manga", tipo: "Cómic", poster: "https://acdn-us.mitiendanube.com/stores/001/184/069/products/kinryo_rock_2-06da668abc7248018217733450018297-640-0.webp" },
+    { titulo: "Kinryo Rock #3 (Ovni)", categoria: "mg-ovni-kinryo-rock", editorial: "ovni", subtipo: "manga", tipo: "Cómic", poster: "https://acdn-us.mitiendanube.com/stores/001/184/069/products/a_kinryo_rock_3_sobrecubierta-bde737e5023078938317758466253262-640-0.webp" },
+    { titulo: "La criatura de Einstein #1 (Ovni)", categoria: "mg-ovni-la-criatura-de-einstein", editorial: "ovni", subtipo: "manga", tipo: "Cómic", poster: "https://acdn-us.mitiendanube.com/stores/001/184/069/products/a_tapa_einstein_1_sobrecubierta_es-ce179994aef8ceee6517468219714084-640-0.webp" },
+    { titulo: "La criatura de Einstein #2 (Ovni)", categoria: "mg-ovni-la-criatura-de-einstein", editorial: "ovni", subtipo: "manga", tipo: "Cómic", poster: "https://acdn-us.mitiendanube.com/stores/001/184/069/products/a_tapa_einstein_2_sobrecubierta-8a261addfc5b7265d717497756204790-640-0.webp" },
+    { titulo: "La criatura de Einstein #3 (Ovni)", categoria: "mg-ovni-la-criatura-de-einstein", editorial: "ovni", subtipo: "manga", tipo: "Cómic", poster: "https://acdn-us.mitiendanube.com/stores/001/184/069/products/a_tapa_einstein_3_sobrecubierta-a71956536122a2071717522400761157-640-0.webp" },
     // MANGA-DATA-END
     // --- ROAD TO DOOMSDAY (ordenado por fecha de estreno) ---
     { titulo: "X-Men (2000)", categoria: "doomsday", tier: 3, tipo: "Película", fichaTecnicaId: "xmen-2000", poster: "https://i.pinimg.com/736x/f9/7c/3f/f97c3f94f67ca6fd6ae7ad0470d6d553.jpg" },
@@ -12537,6 +12554,12 @@ const colecciones = [
     { id: "mg-panini-yu-gi-oh", etiqueta: "Manga", titulo: "Yu-Gi-Oh!", categoria: "mged-panini", poster: "https://i1.whakoom.com/large/3c/17/23ee59bf227a4ba28b892a2d03b3ea2e.jpg", esContenedor: true, progresoCategoria: "mg-panini-yu-gi-oh", peliculas: [] },
     { id: "mg-panini-yuna-de-la-posada-yuragi", etiqueta: "Manga", titulo: "Yuna de la Posada Yuragi", categoria: "mged-panini", poster: "https://i1.whakoom.com/large/05/16/3143057f824e48be9455c7ec24170891.jpg", esContenedor: true, progresoCategoria: "mg-panini-yuna-de-la-posada-yuragi", peliculas: [] },
     { id: "mg-panini-zom-100-100-cosas-que-quiero-hacer-antes-de-convertirme-en-zombi", etiqueta: "Manga", titulo: "Zom 100: 100 cosas que quiero hacer antes de convertirme en zombi", categoria: "mged-panini", poster: "https://i1.whakoom.com/large/1e/18/3c6aecf08743437a8787d29fe9a0726d.jpg", esContenedor: true, progresoCategoria: "mg-panini-zom-100-100-cosas-que-quiero-hacer-antes-de-convertirme-en-zombi", peliculas: [] },
+    { id: "mged-ovni", etiqueta: "Editorial", titulo: "Ovni Press (manga)", categoria: "manga-hub", poster: "https://acdn-us.mitiendanube.com/stores/001/184/069/products/acca_1_tapa-029554024978eb15c317468217162241-640-0.webp", esContenedor: true, peliculas: [] },
+    { id: "mg-ovni-acca-departamento-de-inspeccion-de-los-13-distritos", etiqueta: "Manga", titulo: "ACCA: Departamento de Inspección de los 13 Distritos", categoria: "mged-ovni", poster: "https://acdn-us.mitiendanube.com/stores/001/184/069/products/acca_1_tapa-029554024978eb15c317468217162241-640-0.webp", esContenedor: true, progresoCategoria: "mg-ovni-acca-departamento-de-inspeccion-de-los-13-distritos", peliculas: [] },
+    { id: "mg-ovni-ciudad-parasito", etiqueta: "Manga", titulo: "Ciudad Parásito", categoria: "mged-ovni", poster: "https://acdn-us.mitiendanube.com/stores/001/184/069/products/a_tapa_ciudad-parasito-01-76bcc434e201f19b3817636692080004-640-0.webp", esContenedor: true, progresoCategoria: "mg-ovni-ciudad-parasito", peliculas: [] },
+    { id: "mg-ovni-kerberos-in-the-silver-rain", etiqueta: "Manga", titulo: "Kerberos in the Silver Rain", categoria: "mged-ovni", poster: "https://acdn-us.mitiendanube.com/stores/001/184/069/products/kerberos-in-the-silver-rain-1-8dc8b262141a14b7b017468218467850-640-0.webp", esContenedor: true, progresoCategoria: "mg-ovni-kerberos-in-the-silver-rain", peliculas: [] },
+    { id: "mg-ovni-kinryo-rock", etiqueta: "Manga", titulo: "Kinryo Rock", categoria: "mged-ovni", poster: "https://acdn-us.mitiendanube.com/stores/001/184/069/products/a_tapa_kinryo_rock_0_sobrecubierta-8875585b0906de635517636687659208-640-0.webp", esContenedor: true, progresoCategoria: "mg-ovni-kinryo-rock", peliculas: [] },
+    { id: "mg-ovni-la-criatura-de-einstein", etiqueta: "Manga", titulo: "La criatura de Einstein", categoria: "mged-ovni", poster: "https://acdn-us.mitiendanube.com/stores/001/184/069/products/a_tapa_einstein_1_sobrecubierta_es-ce179994aef8ceee6517468219714084-640-0.webp", esContenedor: true, progresoCategoria: "mg-ovni-la-criatura-de-einstein", peliculas: [] },
     // MANGA-COLS-END
     {
         id: "vertigo-dc-orden",
@@ -16284,7 +16307,6 @@ function renderizarContenido() {
         "swc-canon": "seccion-swc-canon",
         "swc-legends": "seccion-swc-legends",
         "swc-otros": "seccion-swc-otros",
-        // MANGA-MAP-BEGIN
         "manga-hub": "seccion-manga-hub",
         "mged-panini": "seccion-mged-panini",
         "mg-panini-sera-que-el-amor-me-resulta-irresistible-is-it-because-of-love-that-i-can-t-resist": "seccion-mg-panini-sera-que-el-amor-me-resulta-irresistible-is-it-because-of-love-that-i-can-t-resist",
@@ -16382,6 +16404,12 @@ function renderizarContenido() {
         "mg-panini-yu-gi-oh": "seccion-mg-panini-yu-gi-oh",
         "mg-panini-yuna-de-la-posada-yuragi": "seccion-mg-panini-yuna-de-la-posada-yuragi",
         "mg-panini-zom-100-100-cosas-que-quiero-hacer-antes-de-convertirme-en-zombi": "seccion-mg-panini-zom-100-100-cosas-que-quiero-hacer-antes-de-convertirme-en-zombi",
+        "mged-ovni": "seccion-mged-ovni",
+        "mg-ovni-acca-departamento-de-inspeccion-de-los-13-distritos": "seccion-mg-ovni-acca-departamento-de-inspeccion-de-los-13-distritos",
+        "mg-ovni-ciudad-parasito": "seccion-mg-ovni-ciudad-parasito",
+        "mg-ovni-kerberos-in-the-silver-rain": "seccion-mg-ovni-kerberos-in-the-silver-rain",
+        "mg-ovni-kinryo-rock": "seccion-mg-ovni-kinryo-rock",
+        "mg-ovni-la-criatura-de-einstein": "seccion-mg-ovni-la-criatura-de-einstein",
         // MANGA-MAP-END
         "vertigo-dc-orden": "seccion-vertigo-dc-orden",
         "antes-de-watchmen-orden": "seccion-antes-de-watchmen-orden",
@@ -70290,6 +70318,12 @@ if (btnVolverStarwarsHub) {
     ir("btn-volver-mg-panini-yu-gi-oh", "seccion-mged-panini");
     ir("btn-volver-mg-panini-yuna-de-la-posada-yuragi", "seccion-mged-panini");
     ir("btn-volver-mg-panini-zom-100-100-cosas-que-quiero-hacer-antes-de-convertirme-en-zombi", "seccion-mged-panini");
+    ir("btn-volver-mged-ovni", 'seccion-manga-hub');
+    ir("btn-volver-mg-ovni-acca-departamento-de-inspeccion-de-los-13-distritos", "seccion-mged-ovni");
+    ir("btn-volver-mg-ovni-ciudad-parasito", "seccion-mged-ovni");
+    ir("btn-volver-mg-ovni-kerberos-in-the-silver-rain", "seccion-mged-ovni");
+    ir("btn-volver-mg-ovni-kinryo-rock", "seccion-mged-ovni");
+    ir("btn-volver-mg-ovni-la-criatura-de-einstein", "seccion-mged-ovni");
 })();
 // MANGA-VOLVER-END
 const btnVolver_vertigo_dc_orden = document.getElementById('btn-volver-vertigo-dc-orden');
