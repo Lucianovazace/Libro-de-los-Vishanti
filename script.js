@@ -3449,6 +3449,39 @@ const listaMedia = [
     { titulo: "The Unholy Trinity", categoria: "samuel-l-jackson", subtipo: "2020", tipo: "Película", fichaTecnicaId: "the-unholy-trinity-2025", poster: "https://image.tmdb.org/t/p/w500/gXYYIX5VesrDtR1iYJfvUnJBPLB" },
     { titulo: "The Beast", categoria: "samuel-l-jackson", subtipo: "2020", tipo: "Película", fichaTecnicaId: "the-beast-2026", poster: "https://image.tmdb.org/t/p/w500/ocg5JfJP19fodcv5uQUApkmZMdI" },
     { titulo: "Just Play Dead", categoria: "samuel-l-jackson", subtipo: "2020", tipo: "Película", fichaTecnicaId: "just-play-dead-2026", poster: "https://image.tmdb.org/t/p/w500/e0WaDBrrBAMcq2stAXCR7rXEsiw" },
+    { titulo: "Hermanas", categoria: "pedro-pascal", subtipo: "2000", tipo: "Película", fichaTecnicaId: "hermanas-2005", poster: "https://image.tmdb.org/t/p/w500/agIhWAeOqnuHQhmqKtsVnsG9uvU" },
+    { titulo: "Iris", categoria: "pedro-pascal", subtipo: "2000", tipo: "Película", fichaTecnicaId: "iris-2009", poster: "https://image.tmdb.org/t/p/w500/gEdlyGLfHMsUzVwHQCAXqWy2ULY" },
+    { titulo: "Game of Thrones", categoria: "pedro-pascal", subtipo: "2010", tipo: "Serie", fichaTecnicaId: "game-of-thrones-2011-serie", poster: "https://image.tmdb.org/t/p/w500/1XS1oqL89opfnbLl8WnZY1O1uJx.jpg" },
+    { titulo: "The Adjustment Bureau", categoria: "pedro-pascal", subtipo: "2010", tipo: "Película", fichaTecnicaId: "the-adjustment-bureau-2011", poster: "https://image.tmdb.org/t/p/w500/5ZzeR8iz1nEFLp94OBnbakLZawo" },
+    { titulo: "Burn Notice: The Fall of Sam Axe", categoria: "pedro-pascal", subtipo: "2010", tipo: "Película", fichaTecnicaId: "burn-notice-the-fall-of-sam-axe-2011", poster: "https://image.tmdb.org/t/p/w500/wgQuP4qrsjw4kNgR3sYQeaCNllm" },
+    { titulo: "Narcos", categoria: "pedro-pascal", subtipo: "2010", tipo: "Serie", fichaTecnicaId: "narcos-2015-serie", poster: "https://image.tmdb.org/t/p/w500/rTmal9fDbwh5F0waol2hq35U4ah.jpg" },
+    { titulo: "Bloodsucking Bastards", categoria: "pedro-pascal", subtipo: "2010", tipo: "Película", fichaTecnicaId: "bloodsucking-bastards-2015", poster: "https://image.tmdb.org/t/p/w500/ymDJQsmDSgQ4IGZAxW4aR0WpVAr" },
+    { titulo: "Kingsman: The Golden Circle", categoria: "pedro-pascal", subtipo: "2010", tipo: "Película", fichaTecnicaId: "kingsman-the-golden-circle-2017", poster: "https://image.tmdb.org/t/p/w500/34xBL6BXNYFqtHO9zhcgoakS4aP" },
+    { titulo: "The Great Wall", categoria: "pedro-pascal", subtipo: "2010", tipo: "Película", fichaTecnicaId: "the-great-wall-2016", poster: "https://image.tmdb.org/t/p/w500/p70dq1YxabemdZDm5K6Q8G10wSn" },
+    { titulo: "Prospect", categoria: "pedro-pascal", subtipo: "2010", tipo: "Película", fichaTecnicaId: "prospect-2018", poster: "https://image.tmdb.org/t/p/w500/1HpAwszXLsD8GeypDzK0me7fPFA" },
+    { titulo: "The Equalizer 2", categoria: "pedro-pascal", subtipo: "2010", tipo: "Película", fichaTecnicaId: "the-equalizer-2-2018", poster: "https://image.tmdb.org/t/p/w500/cQvc9N6JiMVKqol3wcYrGshsIdZ" },
+    { titulo: "If Beale Street Could Talk", categoria: "pedro-pascal", subtipo: "2010", tipo: "Película", fichaTecnicaId: "if-beale-street-could-talk-2018", poster: "https://image.tmdb.org/t/p/w500/qhUIOTSi3kr4290tKrVyeriyvrv" },
+    { titulo: "The Mandalorian", categoria: "pedro-pascal", subtipo: "2010", tipo: "Serie", fichaTecnicaId: "the-mandalorian-2019-serie", poster: "https://image.tmdb.org/t/p/w500/sWgBv7LV2PRoQgkxwlibdGXKz1S.jpg" },
+    { titulo: "Triple Frontier", categoria: "pedro-pascal", subtipo: "2010", tipo: "Película", fichaTecnicaId: "triple-frontier-2019", poster: "https://image.tmdb.org/t/p/w500/aBw8zYuAljVM1FeK5bZKITPH8ZD" },
+    { titulo: "Wonder Woman 1984", categoria: "pedro-pascal", subtipo: "2020", tipo: "Película", fichaTecnicaId: "wonder-woman-1984-2020", poster: "https://image.tmdb.org/t/p/w500/8UlWHLMpgZm9bx6QYh0NFoq67TZ" },
+    { titulo: "We Can Be Heroes", categoria: "pedro-pascal", subtipo: "2020", tipo: "Película", fichaTecnicaId: "we-can-be-heroes-2020", poster: "https://image.tmdb.org/t/p/w500/1S21HpcKY6uQ9UAw68aICmrJaq6" },
+    { titulo: "The Book of Boba Fett", categoria: "pedro-pascal", subtipo: "2020", tipo: "Serie", fichaTecnicaId: "the-book-of-boba-fett-2021-serie", poster: "https://image.tmdb.org/t/p/w500/gNbdjDi1HamTCrfvM9JeA94bNi2.jpg" },
+    { titulo: "The Bubble", categoria: "pedro-pascal", subtipo: "2020", tipo: "Película", fichaTecnicaId: "the-bubble-2022", poster: "https://image.tmdb.org/t/p/w500/edYk5TSowZIDv138bCpF5ls3XI5" },
+    { titulo: "House Comes with a Bird", categoria: "pedro-pascal", subtipo: "2020", tipo: "Película", fichaTecnicaId: "house-comes-with-a-bird-2022", poster: "https://image.tmdb.org/t/p/w500/nLyiP3dPpHwRlZVc813ZsAhGiDO" },
+    { titulo: "The Unbearable Weight of Massive Talent", categoria: "pedro-pascal", subtipo: "2020", tipo: "Película", fichaTecnicaId: "the-unbearable-weight-of-massive-talent-2022", poster: "https://image.tmdb.org/t/p/w500/aqhLeieyTpTUKPOfZ3jzo2La0Mq" },
+    { titulo: "Strange Way of Life", categoria: "pedro-pascal", subtipo: "2020", tipo: "Película", fichaTecnicaId: "strange-way-of-life-2023", poster: "https://image.tmdb.org/t/p/w500/uKOSFVplHUtvjtDEE5N4x8Hs9vL" },
+    { titulo: "The Last of Us", categoria: "pedro-pascal", subtipo: "2020", tipo: "Serie", fichaTecnicaId: "the-last-of-us-2023-serie", poster: "https://image.tmdb.org/t/p/w500/dmo6TYuuJgaYinXBPjrgG9mB5od.jpg" },
+    { titulo: "Gladiator II", categoria: "pedro-pascal", subtipo: "2020", tipo: "Película", fichaTecnicaId: "gladiator-ii-2024", poster: "https://image.tmdb.org/t/p/w500/2cxhvwyEwRlysAmRH4iodkvo0z5" },
+    { titulo: "The Wild Robot", categoria: "pedro-pascal", subtipo: "2020", tipo: "Película", fichaTecnicaId: "the-wild-robot-2024", poster: "https://image.tmdb.org/t/p/w500/wTnV3PCVW5O92JMrFvvrRcV39RU" },
+    { titulo: "Drive-Away Dolls", categoria: "pedro-pascal", subtipo: "2020", tipo: "Película", fichaTecnicaId: "drive-away-dolls-2024", poster: "https://image.tmdb.org/t/p/w500/yDKL1c2NWTLJdOqePBopU0wltIl" },
+    { titulo: "The Fantastic 4: First Steps", categoria: "pedro-pascal", subtipo: "2020", tipo: "Película", fichaTecnicaId: "the-fantastic-4-first-steps-2025", poster: "https://image.tmdb.org/t/p/w500/nf5qaSEvyYSNeFH0YhSs5EsBLX9" },
+    { titulo: "Eddington", categoria: "pedro-pascal", subtipo: "2020", tipo: "Película", fichaTecnicaId: "eddington-2025", poster: "https://image.tmdb.org/t/p/w500/4GIqZUgPZ146BhibsPHMHef2nXX" },
+    { titulo: "Materialists", categoria: "pedro-pascal", subtipo: "2020", tipo: "Película", fichaTecnicaId: "materialists-2025", poster: "https://image.tmdb.org/t/p/w500/eDo0pNruy0Qgj6BdTyHIR4cxHY8" },
+    { titulo: "Freaky Tales", categoria: "pedro-pascal", subtipo: "2020", tipo: "Película", fichaTecnicaId: "freaky-tales-2025", poster: "https://image.tmdb.org/t/p/w500/lo5mfglsGeMYmAkSRXs9DATNJxk" },
+    { titulo: "The Uninvited", categoria: "pedro-pascal", subtipo: "2020", tipo: "Película", fichaTecnicaId: "the-uninvited-2025", poster: "https://image.tmdb.org/t/p/w500/clojTZu0mEYAMejfoU4fgJ6FLJU" },
+    { titulo: "Avengers: Doomsday", categoria: "pedro-pascal", subtipo: "2020", tipo: "Película", fichaTecnicaId: "avengers-doomsday-2026", poster: "https://image.tmdb.org/t/p/w500/jzPwsojjFStf5lR5Nm07w2hH56G" },
+    { titulo: "The Mandalorian and Grogu", categoria: "pedro-pascal", subtipo: "2020", tipo: "Película", fichaTecnicaId: "the-mandalorian-and-grogu-2026", poster: "https://image.tmdb.org/t/p/w500/uwMKWjcNID0D9jjplsjkQS2OrB4" },
+    { titulo: "Behemoth!", categoria: "pedro-pascal", subtipo: "2020", tipo: "Película", fichaTecnicaId: "behemoth-2026", poster: "https://image.tmdb.org/t/p/w500/bcyGYWfcXr0GnXewaE5gkvYy1iQ" },
     { titulo: "Pennyworth", categoria: "emma-corrin", subtipo: "2010", tipo: "Serie", fichaTecnicaId: "pennyworth", poster: "https://image.tmdb.org/t/p/w500/sF14a0UUhdLmDMv5vQ3QudoM31w.jpg" },
     { titulo: "Misbehaviour", categoria: "emma-corrin", subtipo: "2020", tipo: "Película", fichaTecnicaId: "misbehaviour-2020", poster: "https://image.tmdb.org/t/p/w500/1whMBmSZgT6lQTuUooB9fAgOvR9.jpg" },
     { titulo: "The Crown", categoria: "emma-corrin", subtipo: "2020", tipo: "Serie", fichaTecnicaId: "the-crown-serie", poster: "https://image.tmdb.org/t/p/w500/7IbBxgYjpOp0i6BT1GRhrQ5EHBt.jpg" },
@@ -8510,6 +8543,16 @@ const colecciones = [
         esContenedor: true,
         etiqueta: "Actor",
         progresoCategoria: "samuel-l-jackson",
+        peliculas: []
+    },
+    {
+        id: "pedro-pascal",
+        titulo: "Pedro Pascal",
+        categoria: "actores",
+        poster: "https://image.tmdb.org/t/p/w500/2cxhvwyEwRlysAmRH4iodkvo0z5",
+        esContenedor: true,
+        etiqueta: "Actor",
+        progresoCategoria: "pedro-pascal",
         peliculas: []
     },
     {
@@ -13581,6 +13624,7 @@ function abrirColeccion(colId) {
         'scarlett-johansson': '.btn-filtro-scarlettjohansson[data-tipo="2020"]',
         'ryan-reynolds': '.btn-filtro-ryanreynolds[data-tipo="2020"]',
         'samuel-l-jackson': '.btn-filtro-samuelljackson[data-tipo="2020"]',
+        'pedro-pascal': '.btn-filtro-pedropascal[data-tipo="2020"]',
         'emma-corrin': '.btn-filtro-corrin[data-tipo="2020"]',
         'harrison-ford': '.btn-filtro-harrisonford[data-tipo="2020"]',
         'ewan-mcgregor': '.btn-filtro-mcgregor[data-tipo="2020"]',
@@ -14041,6 +14085,7 @@ function renderizarContenido() {
         "scarlett-johansson": "seccion-scarlett-johansson",
         "ryan-reynolds": "seccion-ryan-reynolds",
         "samuel-l-jackson": "seccion-samuel-l-jackson",
+        "pedro-pascal": "seccion-pedro-pascal",
         "emma-corrin": "seccion-emma-corrin",
         "harrison-ford": "seccion-harrison-ford",
         "ewan-mcgregor": "seccion-ewan-mcgregor",
@@ -16026,6 +16071,7 @@ var ORDEN_LANZAMIENTO_CARTILLAS = {
     "seccion-scarlett-johansson": {"My Mother's Wedding": "2025-08-08", "Jurassic World Rebirth": "2025-01-01", "The Phoenician Scheme": "2025-01-01", "Transformers One": "2024-01-01", "Fly Me to the Moon": "2024-01-01", "Asteroid City": "2023-01-01", "Sing 2": "2021-12-22", "Black Widow": "2021-01-01", "Jojo Rabbit": "2019-01-01", "Marriage Story": "2019-01-01", "Avengers: Infinity War": "2018-01-01", "Isle of Dogs": "2018-01-01", "Rough Night": "2017-06-16", "Ghost in the Shell": "2017-01-01", "Sing": "2016-12-21", "Captain America: Civil War": "2016-01-01", "The Jungle Book": "2016-01-01", "Hail, Caesar!": "2016-01-01", "Avengers: Age of Ultron": "2015-01-01", "Lucy": "2014-01-01", "Chef": "2014-01-01", "Captain America: The Winter Soldier": "2014-01-01", "Under the Skin": "2014-01-01", "Don Jon": "2013-01-01", "Hitchcock": "2012-01-01", "The Avengers": "2012-01-01", "We Bought a Zoo": "2011-01-01", "Iron Man 2": "2010-01-01", "Avengers: Endgame": "2019-01-01", "The Other Boleyn Girl": "2008-01-01", "Her": "2013-01-01", "He's Just Not That Into You": "2009-02-06", "The Spirit": "2008-12-25", "Vicky Cristina Barcelona": "2008-08-15", "The Nanny Diaries": "2007-08-24", "The Prestige": "2006-01-01", "The Black Dahlia": "2006-09-15", "Scoop": "2006-07-27", "Match Point": "2005-11-02", "The Island": "2005-01-01", "In Good Company": "2004-12-29", "The SpongeBob SquarePants Movie": "2004-01-01", "A Good Woman": "2004-01-01", "A Love Song for Bobby Long": "2004-09-02", "The Perfect Score": "2004-01-01", "Girl with a Pearl Earring": "2003-01-01", "Lost in Translation": "2003-01-01", "Eight Legged Freaks": "2002-01-01", "The Man Who Wasn't There": "2001-11-02", "Ghost World": "2001-07-20", "An American Rhapsody": "2001-06-22", "My Brother the Pig": "1999-09-10", "The Horse Whisperer": "1998-01-01", "Home Alone 3": "1997-12-12", "Manny & Lo": "1996-07-26", "If Lucy Fell": "1996-01-01", "Just Cause": "1995-01-01", "North": "1994-07-22"},
     "seccion-ryan-reynolds": {"Mayday": "2026-01-01", "Deadpool & Wolverine": "2024-01-01", "IF": "2024-05-17", "Ghosted": "2023-01-01", "Spirited": "2022-01-01", "The Adam Project": "2022-03-11", "Red Notice": "2021-11-05", "Free Guy": "2021-08-13", "Hitman's Wife's Bodyguard": "2021-06-16", "The Croods: A New Age": "2020-11-25", "6 Underground": "2019-01-01", "Fast & Furious Presents: Hobbs & Shaw": "2019-01-01", "Pokémon Detective Pikachu": "2019-01-01", "Deadpool 2": "2018-05-18", "Deadpool": "2016-01-01", "The Hitman's Bodyguard": "2017-01-01", "Life": "2017-01-01", "Criminal": "2016-04-15", "Self/less": "2015-07-10", "Mississippi Grind": "2015-09-25", "Woman in Gold": "2015-01-01", "The Captive": "2014-01-01", "The Voices": "2014-01-19", "R.I.P.D.": "2013-01-01", "Turbo": "2013-01-01", "The Croods": "2013-01-01", "Safe House": "2012-01-01", "The Change-Up": "2011-01-01", "Green Lantern": "2011-01-01", "Buried": "2010-09-24", "Paper Man": "2009-06-15", "The Proposal": "2009-06-19", "X-Men Origins: Wolverine": "2009-05-01", "Adventureland": "2009-04-03", "Fireflies in the Garden": "2011-10-11", "Chaos Theory": "2008-04-11", "Definitely, Maybe": "2008-02-14", "The Nines": "2007-01-21", "Smokin' Aces": "2006-01-01", "Just Friends": "2005-11-23", "Waiting...": "2005-10-07", "The Amityville Horror": "2005-01-01", "School of Life": "2005-02-19", "Blade: Trinity": "2004-01-01", "Harold & Kumar Go to White Castle": "2004-07-30", "Foolproof": "2003-01-01", "The In-Laws": "2003-05-23", "Buying the Cow": "2002-01-01", "National Lampoon's Van Wilder": "2002-03-29", "Finder's Fee": "2001-06-19", "Big Monster on Campus": "2000-10-17", "Dick": "1999-08-04", "Coming Soon": "1999-06-08", "The Alarmist": "1998-10-23", "Tourist Trap": "1998-04-05", "We All Fall Down": "1999-01-01", "Sabrina the Teenage Witch": "1996-04-07", "When Friendship Kills": "1996-02-19", "Serving in Silence: The Margarethe Cammermeyer Story": "1995-01-23", "My Name Is Kate": "1994-01-24", "Ordinary Magic": "1993-10-20", "Two Guys and a Girl": "1998-01-01", "Hillside": "1991-01-01"},
     "seccion-samuel-l-jackson": {"The Beast": "2026-01-01", "Just Play Dead": "2026-01-01", "Afterburn": "2025-01-01", "The Unholy Trinity": "2025-06-13", "The Piano Lesson": "2024-01-01", "The Garfield Movie": "2024-01-01", "Damaged": "2024-04-12", "Argylle": "2024-01-01", "The Marvels": "2023-01-01", "The Kill Room": "2023-09-28", "Paws of Fury: The Legend of Hank": "2022-01-01", "The Protégé": "2021-08-20", "Spiral: From the Book of Saw": "2021-05-14", "The Banker": "2020-01-01", "Star Wars: The Rise of Skywalker": "2019-01-01", "Captain Marvel": "2019-03-08", "Shaft": "2019-06-14", "Spider-Man: Far From Home": "2019-01-01", "Glass": "2019-01-18", "Incredibles 2": "2018-01-01", "Unicorn Store": "2019-04-05", "Kong: Skull Island": "2017-03-10", "xXx: Return of Xander Cage": "2017-01-01", "Miss Peregrine's Home for Peculiar Children": "2016-09-30", "Cell": "2016-07-08", "The Legend of Tarzan": "2016-01-01", "The Hateful Eight": "2015-01-01", "Chi-Raq": "2015-12-04", "Barely Lethal": "2015-05-29", "Kingsman: The Secret Service": "2015-01-01", "Big Game": "2014-01-01", "Kite": "2014-08-28", "RoboCop": "2014-02-12", "Reasonable Doubt": "2014-01-01", "Oldboy": "2013-11-27", "Django Unchained": "2012-01-01", "Zambezia": "2012-07-07", "The Samaritan": "2012-01-01", "Meeting Evil": "2012-05-03", "Arena": "2011-10-11", "Captain America: The First Avenger": "2011-07-22", "The Other Guys": "2010-08-06", "Unthinkable": "2010-01-01", "Mother and Child": "2009-11-07", "Astro Boy": "2009-10-23", "Soul Men": "2008-11-07", "Lakeview Terrace": "2008-09-19", "Jumper": "2008-02-14", "Cleaner": "2007-09-11", "1408": "2007-01-01", "Resurrecting the Champ": "2007-06-14", "Black Snake Moan": "2007-03-02", "Home of the Brave": "2006-12-15", "Snakes on a Plane": "2006-01-01", "Freedomland": "2006-01-01", "The Man": "2005-09-08", "Star Wars: Episode III - Revenge of the Sith": "2005-01-01", "xXx: State of the Union": "2005-01-01", "Coach Carter": "2005-01-01", "The Incredibles": "2004-01-01", "In My Country": "2004-01-01", "Kill Bill: Vol. 2": "2004-01-01", "Twisted": "2004-01-01", "S.W.A.T.": "2003-01-01", "Basic": "2003-04-18", "xXx": "2002-01-01", "No Good Deed": "2002-01-01", "Star Wars: Episode II - Attack of the Clones": "2002-05-16", "Changing Lanes": "2002-04-07", "The 51st State": "2001-01-01", "The Caveman's Valentine": "2001-01-19", "Unbreakable": "2000-01-01", "Shaft": "2000-06-15", "Rules of Engagement": "2000-01-01", "Deep Blue Sea": "1999-01-01", "Star Wars: Episode I - The Phantom Menace": "1999-05-19", "The Red Violin": "1998-01-01", "The Negotiator": "1998-01-01", "Sphere": "1998-01-01", "Jackie Brown": "1997-01-01", "Eve's Bayou": "1997-11-07", "One Eight Seven": "1997-07-29", "Hard Eight": "1997-02-28", "The Long Kiss Goodnight": "1996-01-01", "A Time to Kill": "1996-01-01", "The Great White Hype": "1996-05-03", "Die Hard: With a Vengeance": "1995-01-01", "Kiss of Death": "1995-04-21", "Losing Isaiah": "1995-03-17", "Pulp Fiction": "1994-01-01", "Fresh": "1994-08-24", "True Romance": "1993-01-01", "Jurassic Park": "1993-01-01", "Menace II Society": "1993-01-01", "Amos & Andrew": "1993-03-05", "National Lampoon's Loaded Weapon 1": "1993-02-04", "Patriot Games": "1992-01-01", "White Sands": "1992-04-24", "Juice": "1992-01-17", "Strictly Business": "1991-11-08", "Jungle Fever": "1991-06-07", "The Return of Superfly": "1990-11-09", "GoodFellas": "1990-01-01", "Mo' Better Blues": "1990-08-03", "Def by Temptation": "1990-03-23", "Do the Right Thing": "1989-01-01", "School Daze": "1988-02-12", "Avengers: Endgame": "2019-01-01", "The Hitman's Bodyguard": "2017-01-01", "Hitman's Wife's Bodyguard": "2021-06-16", "Turbo": "2013-01-01", "The Avengers": "2012-01-01", "Avengers: Age of Ultron": "2015-01-01", "Captain America: The Winter Soldier": "2014-01-01", "Iron Man 2": "2010-01-01", "The Spirit": "2008-12-25", "Secret Invasion": "2023-01-01", "The Last Days of Ptolemy Grey": "2022-01-01", "What If...?": "2021-01-01", "Afro Samurai": "2007-01-01"},
+    "seccion-pedro-pascal": {"Avengers: Doomsday": "2026-01-01", "The Mandalorian and Grogu": "2026-01-01", "Behemoth!": "2026-01-01", "The Fantastic 4: First Steps": "2025-01-01", "Eddington": "2025-01-01", "Materialists": "2025-01-01", "The Uninvited": "2025-04-11", "Freaky Tales": "2025-04-04", "Gladiator II": "2024-01-01", "The Wild Robot": "2024-01-01", "Drive-Away Dolls": "2024-02-23", "Strange Way of Life": "2023-01-01", "The Unbearable Weight of Massive Talent": "2022-04-22", "The Bubble": "2022-01-01", "House Comes with a Bird": "2022-03-23", "We Can Be Heroes": "2020-12-25", "Wonder Woman 1984": "2020-01-01", "Triple Frontier": "2019-03-06", "If Beale Street Could Talk": "2018-12-14", "Prospect": "2018-01-01", "The Equalizer 2": "2018-01-01", "Kingsman: The Golden Circle": "2017-01-01", "The Great Wall": "2017-02-17", "Bloodsucking Bastards": "2015-09-04", "The Adjustment Bureau": "2011-03-04", "Burn Notice: The Fall of Sam Axe": "2011-04-17", "Hermanas": "2005-01-01", "Iris": "2009-04-30", "The Mandalorian": "2019-01-01", "The Book of Boba Fett": "2021-01-01", "The Last of Us": "2023-01-01", "Narcos": "2015-01-01", "Game of Thrones": "2011-01-01"},
     'seccion-isabela-merced': {
         'Spirit Untamed': '2021-06-04', 'Sweet Girl': '2021-08-20', 'Maya and the Three': '2021-10-22',
         'Spirit & Friends': '2022-02-12', 'Father of the Bride': '2022-06-16', 'Rosaline': '2022-10-14',
@@ -17258,6 +17304,13 @@ if(btnVolverRyanReynolds) {
 const btnVolverSamuelLJackson = document.getElementById('btn-volver-samuel-l-jackson');
 if(btnVolverSamuelLJackson) {
     btnVolverSamuelLJackson.addEventListener('click', () => {
+        cambiarSeccion(document.getElementById('seccion-actores'));
+    });
+}
+
+const btnVolverPedroPascal = document.getElementById('btn-volver-pedro-pascal');
+if(btnVolverPedroPascal) {
+    btnVolverPedroPascal.addEventListener('click', () => {
         cambiarSeccion(document.getElementById('seccion-actores'));
     });
 }
@@ -22194,6 +22247,18 @@ if (btnVolverFichaHawkeyeSerie) {
     }
 });
 
+["avengers-doomsday-2026", "the-mandalorian-and-grogu-2026", "behemoth-2026", "the-fantastic-4-first-steps-2025", "the-uninvited-2025", "freaky-tales-2025", "the-wild-robot-2024", "strange-way-of-life-2023", "the-unbearable-weight-of-massive-talent-2022", "house-comes-with-a-bird-2022", "we-can-be-heroes-2020", "wonder-woman-1984-2020", "if-beale-street-could-talk-2018", "prospect-2018", "kingsman-the-golden-circle-2017", "bloodsucking-bastards-2015", "burn-notice-the-fall-of-sam-axe-2011", "hermanas-2005", "iris-2009", "the-mandalorian-2019-serie", "the-book-of-boba-fett-2021-serie", "the-last-of-us-2023-serie", "narcos-2015-serie", "game-of-thrones-2011-serie"].forEach(id => {
+    const btn = document.getElementById('btn-volver-ficha-' + id);
+    if (btn) {
+        btn.addEventListener('click', () => {
+            const seccionFicha = document.getElementById('seccion-ficha-' + id);
+            const idOrigen = seccionFicha ? seccionFicha.dataset.origen : '';
+            const seccionOrigen = idOrigen ? document.getElementById(idOrigen) : null;
+            cambiarSeccion(seccionOrigen || document.getElementById('seccion-pedro-pascal'));
+        });
+    }
+});
+
 ["parks-and-recreation-serie", "moneyball-2011", "passengers-2016"].forEach(id => {
     const btn = document.getElementById('btn-volver-ficha-' + id);
     if (btn) {
@@ -22592,6 +22657,30 @@ const btnVolverFichaLegoJurassicWorld = document.getElementById('btn-volver-fich
 // nueva, mientras el juego ya esté agregado a alguna colección.
 // ==========================================
 const FICHAS_TECNICAS_TITULOS = {
+    "avengers-doomsday-2026": "Avengers: Doomsday",
+    "the-mandalorian-and-grogu-2026": "The Mandalorian and Grogu",
+    "behemoth-2026": "Behemoth!",
+    "the-fantastic-4-first-steps-2025": "The Fantastic 4: First Steps",
+    "the-uninvited-2025": "The Uninvited",
+    "freaky-tales-2025": "Freaky Tales",
+    "the-wild-robot-2024": "The Wild Robot",
+    "strange-way-of-life-2023": "Strange Way of Life",
+    "the-unbearable-weight-of-massive-talent-2022": "The Unbearable Weight of Massive Talent",
+    "house-comes-with-a-bird-2022": "House Comes with a Bird",
+    "we-can-be-heroes-2020": "We Can Be Heroes",
+    "wonder-woman-1984-2020": "Wonder Woman 1984",
+    "if-beale-street-could-talk-2018": "If Beale Street Could Talk",
+    "prospect-2018": "Prospect",
+    "kingsman-the-golden-circle-2017": "Kingsman: The Golden Circle",
+    "bloodsucking-bastards-2015": "Bloodsucking Bastards",
+    "burn-notice-the-fall-of-sam-axe-2011": "Burn Notice: The Fall of Sam Axe",
+    "hermanas-2005": "Hermanas",
+    "iris-2009": "Iris",
+    "the-mandalorian-2019-serie": "The Mandalorian",
+    "the-book-of-boba-fett-2021-serie": "The Book of Boba Fett",
+    "the-last-of-us-2023-serie": "The Last of Us",
+    "narcos-2015-serie": "Narcos",
+    "game-of-thrones-2011-serie": "Game of Thrones",
     "the-beast-2026": "The Beast",
     "just-play-dead-2026": "Just Play Dead",
     "afterburn-2025": "Afterburn",
@@ -25128,6 +25217,254 @@ function inyectarReparto(seccionFichaId, elenco, director) {
 }
 
 const REPARTO_PELICULAS = {
+    "avengers-doomsday-2026": {
+        director: "Joe Russo, Anthony Russo",
+        elenco: [
+            { actor: "Robert Downey Jr.", personaje: "Victor von Doom" },
+            { actor: "Chris Evans", personaje: "Steve Rogers" },
+            { actor: "Chris Hemsworth", personaje: "Thor" },
+            { actor: "Pedro Pascal", personaje: "Reed Richards / Mr. Fantástico" },
+            { actor: "Paul Rudd", personaje: "Scott Lang / Ant-Man" },
+            { actor: "Anthony Mackie", personaje: "Sam Wilson / Capitán América" }
+        ]
+    },
+    "the-mandalorian-and-grogu-2026": {
+        director: "Jon Favreau",
+        elenco: [
+            { actor: "Pedro Pascal", personaje: "El Mandaloriano" },
+            { actor: "Jeremy Allen White", personaje: "Rotta (voz)" },
+            { actor: "Sigourney Weaver", personaje: "Coronel Ward" },
+            { actor: "Steve Blum", personaje: "Zeb Orrelios (voz)" }
+        ]
+    },
+    "behemoth-2026": {
+        director: "Tony Gilroy",
+        elenco: [
+            { actor: "Pedro Pascal", personaje: "Alex Serian" },
+            { actor: "Olivia Wilde", personaje: "Carol Spedding" },
+            { actor: "Eva Victor", personaje: "Nadia Hynes" },
+            { actor: "Will Arnett", personaje: "Andy Serian" },
+            { actor: "Erik Griffin", personaje: "Bobby Royster" },
+            { actor: "Kaya Ralls", personaje: "Bronte" }
+        ]
+    },
+    "the-fantastic-4-first-steps-2025": {
+        director: "Matt Shakman",
+        elenco: [
+            { actor: "Pedro Pascal", personaje: "Reed Richards / Mr. Fantástico" },
+            { actor: "Vanessa Kirby", personaje: "Sue Storm / La Mujer Invisible" },
+            { actor: "Ebon Moss-Bachrach", personaje: "Ben Grimm / La Cosa" },
+            { actor: "Joseph Quinn", personaje: "Johnny Storm / La Antorcha Humana" },
+            { actor: "Ralph Ineson", personaje: "Galactus" },
+            { actor: "Julia Garner", personaje: "Shalla-Bal / Silver Surfer" }
+        ]
+    },
+    "the-uninvited-2025": {
+        director: "Nadia Conners",
+        elenco: [
+            { actor: "Elizabeth Reaser", personaje: "Rose" },
+            { actor: "Walton Goggins", personaje: "Sammy" },
+            { actor: "Lois Smith", personaje: "Helen" },
+            { actor: "Eva De Dominici", personaje: "Delia" },
+            { actor: "Rufus Sewell", personaje: "Gerald" },
+            { actor: "Pedro Pascal", personaje: "Lucien" }
+        ]
+    },
+    "freaky-tales-2025": {
+        director: "Anna Boden, Ryan Fleck",
+        elenco: [
+            { actor: "Jay Ellis", personaje: "Sleepy Floyd" },
+            { actor: "Pedro Pascal", personaje: "Clint" },
+            { actor: "Ben Mendelsohn", personaje: "El Tipo" },
+            { actor: "Normani", personaje: "Entice" },
+            { actor: "Dominique Thorne", personaje: "Barbie" },
+            { actor: "Jack Champion", personaje: "Lucid" }
+        ]
+    },
+    "the-wild-robot-2024": {
+        director: "Chris Sanders",
+        elenco: [
+            { actor: "Lupita Nyong'o", personaje: "Roz / Rummage (voz)" },
+            { actor: "Pedro Pascal", personaje: "Fink (voz)" },
+            { actor: "Kit Connor", personaje: "Brightbill (voz)" },
+            { actor: "Bill Nighy", personaje: "Longneck (voz)" },
+            { actor: "Stephanie Hsu", personaje: "Vontra (voz)" },
+            { actor: "Matt Berry", personaje: "Paddler (voz)" }
+        ]
+    },
+    "strange-way-of-life-2023": {
+        director: "Pedro Almodóvar",
+        elenco: [
+            { actor: "Ethan Hawke", personaje: "Jake" },
+            { actor: "Pedro Pascal", personaje: "Silva" },
+            { actor: "Jason Fernández", personaje: "Jake joven" },
+            { actor: "José Condessa", personaje: "Silva joven" },
+            { actor: "Daniel Rived", personaje: "Ayudante del sheriff" },
+            { actor: "Sara Sálamo", personaje: "Conchita" }
+        ]
+    },
+    "the-unbearable-weight-of-massive-talent-2022": {
+        director: "Tom Gormican",
+        elenco: [
+            { actor: "Nicolas Cage", personaje: "Nick Cage / Nicky" },
+            { actor: "Pedro Pascal", personaje: "Javi Gutierrez" },
+            { actor: "Sharon Horgan", personaje: "Olivia" },
+            { actor: "Ike Barinholtz", personaje: "Martin" },
+            { actor: "Alessandra Mastronardi", personaje: "Gabriela" },
+            { actor: "Jacob Scipio", personaje: "Carlos" }
+        ]
+    },
+    "house-comes-with-a-bird-2022": {
+        director: "Janicza Bravo",
+        elenco: [
+            { actor: "Kelsey Lu", personaje: "Jean" },
+            { actor: "Natasha Lyonne", personaje: "Penn" },
+            { actor: "Pedro Pascal", personaje: "Nico" },
+            { actor: "Katherine Waterston", personaje: "Ruth" },
+            { actor: "Poorna Jagannathan", personaje: "Langley" },
+            { actor: "Sam Fragoso", personaje: "Voz en off" }
+        ]
+    },
+    "we-can-be-heroes-2020": {
+        director: "Robert Rodriguez",
+        elenco: [
+            { actor: "YaYa Gosselin", personaje: "Missy Moreno" },
+            { actor: "Lyon Daniels", personaje: "Noodles" },
+            { actor: "Andy Walken", personaje: "Wheels" },
+            { actor: "Hala Finley", personaje: "Ojo" },
+            { actor: "Lotus Blossom", personaje: "A Capella" },
+            { actor: "Pedro Pascal", personaje: "Marcus Moreno" }
+        ]
+    },
+    "wonder-woman-1984-2020": {
+        director: "Patty Jenkins",
+        elenco: [
+            { actor: "Gal Gadot", personaje: "Diana Prince" },
+            { actor: "Chris Pine", personaje: "Steve Trevor" },
+            { actor: "Kristen Wiig", personaje: "Barbara Minerva" },
+            { actor: "Pedro Pascal", personaje: "Maxwell Lord" },
+            { actor: "Robin Wright", personaje: "Antíope" },
+            { actor: "Connie Nielsen", personaje: "Hipólita" }
+        ]
+    },
+    "if-beale-street-could-talk-2018": {
+        director: "Barry Jenkins",
+        elenco: [
+            { actor: "KiKi Layne", personaje: "Tish Rivers" },
+            { actor: "Stephan James", personaje: "Alonzo 'Fonny' Hunt" },
+            { actor: "Regina King", personaje: "Sharon Rivers" },
+            { actor: "Colman Domingo", personaje: "Joseph Rivers" },
+            { actor: "Aunjanue Ellis-Taylor", personaje: "Sra. Hunt" },
+            { actor: "Pedro Pascal", personaje: "Pietro Alvarez" }
+        ]
+    },
+    "prospect-2018": {
+        director: "Zeek Earl, Christopher Caldwell",
+        elenco: [
+            { actor: "Sophie Thatcher", personaje: "Cee" },
+            { actor: "Pedro Pascal", personaje: "Ezra" },
+            { actor: "Jay Duplass", personaje: "Damon" },
+            { actor: "Andre Royo", personaje: "Oruf" },
+            { actor: "Sheila Vand", personaje: "Inumon" },
+            { actor: "Anwan Glover", personaje: "Mikken" }
+        ]
+    },
+    "kingsman-the-golden-circle-2017": {
+        director: "Matthew Vaughn",
+        elenco: [
+            { actor: "Taron Egerton", personaje: "Eggsy" },
+            { actor: "Colin Firth", personaje: "Harry Hart" },
+            { actor: "Julianne Moore", personaje: "Poppy" },
+            { actor: "Mark Strong", personaje: "Merlin" },
+            { actor: "Halle Berry", personaje: "Ginger" },
+            { actor: "Pedro Pascal", personaje: "Whiskey" }
+        ]
+    },
+    "bloodsucking-bastards-2015": {
+        director: "Brian James O'Connell",
+        elenco: [
+            { actor: "Fran Kranz", personaje: "Evan" },
+            { actor: "Joey Kern", personaje: "Tim" },
+            { actor: "Joel Murray", personaje: "Ted" },
+            { actor: "Pedro Pascal", personaje: "Max" },
+            { actor: "Emma Fitzpatrick", personaje: "Amanda" },
+            { actor: "Zabeth Russell", personaje: "Elaine" }
+        ]
+    },
+    "burn-notice-the-fall-of-sam-axe-2011": {
+        director: "Jeffrey Donovan",
+        elenco: [
+            { actor: "Bruce Campbell", personaje: "Sam Axe" },
+            { actor: "Kiele Sanchez", personaje: "Amanda Maples" },
+            { actor: "Chandra West", personaje: "Donna" },
+            { actor: "John Diehl", personaje: "Contraalmirante Lawrence" },
+            { actor: "RonReaco Lee", personaje: "Ben Delaney" },
+            { actor: "Pedro Pascal", personaje: "Comandante Veracruz" }
+        ]
+    },
+    "hermanas-2005": {
+        director: "Julia Solomonoff",
+        elenco: [
+            { actor: "Valeria Bertuccelli", personaje: "Elena Levín" },
+            { actor: "Ingrid Rubio", personaje: "Natalia Levin" },
+            { actor: "Adrián Navarro", personaje: "Sebastián Morini" },
+            { actor: "Milton De La Canal", personaje: "Tomás Morini" },
+            { actor: "Nicolás Pauls", personaje: "Martín García Solís" },
+            { actor: "Pedro Pascal", personaje: "Steve" }
+        ]
+    },
+    "iris-2009": {
+        director: "Maya Anand",
+        elenco: [
+            { actor: "Pedro Pascal", personaje: "Billy" },
+            { actor: "Laurie Kennedy", personaje: "Iris" },
+            { actor: "Edwin McDonough", personaje: "Arthur" }
+        ]
+    },
+    "the-mandalorian-2019-serie": {
+        elenco: [
+            { actor: "Pedro Pascal", personaje: "Din Djarin / El Mandaloriano" },
+            { actor: "Katee Sackhoff", personaje: "Bo-Katan Kryze" },
+            { actor: "Carl Weathers", personaje: "Greef Karga" },
+            { actor: "Emily Swallow", personaje: "La Armera" }
+        ]
+    },
+    "the-book-of-boba-fett-2021-serie": {
+        elenco: [
+            { actor: "Temuera Morrison", personaje: "Boba Fett" },
+            { actor: "Ming-Na Wen", personaje: "Fennec Shand" },
+            { actor: "Pedro Pascal", personaje: "Din Djarin / El Mandaloriano" }
+        ]
+    },
+    "the-last-of-us-2023-serie": {
+        elenco: [
+            { actor: "Bella Ramsey", personaje: "Ellie Williams" },
+            { actor: "Pedro Pascal", personaje: "Joel Miller" },
+            { actor: "Gabriel Luna", personaje: "Tommy Miller" },
+            { actor: "Isabela Merced", personaje: "Dina" },
+            { actor: "Young Mazino", personaje: "Jesse" },
+            { actor: "Rutina Wesley", personaje: "Maria" }
+        ]
+    },
+    "narcos-2015-serie": {
+        elenco: [
+            { actor: "Pedro Pascal", personaje: "Javier Peña" },
+            { actor: "Alberto Ammann", personaje: "Pacho Herrera" },
+            { actor: "Wagner Moura", personaje: "Pablo Escobar" },
+            { actor: "Boyd Holbrook", personaje: "Steve Murphy" },
+            { actor: "Joanna Christie", personaje: "Connie Murphy" },
+            { actor: "Paulina Gaitán", personaje: "Tata Escobar" }
+        ]
+    },
+    "game-of-thrones-2011-serie": {
+        elenco: [
+            { actor: "Peter Dinklage", personaje: "Tyrion Lannister" },
+            { actor: "Kit Harington", personaje: "Jon Snow" },
+            { actor: "Lena Headey", personaje: "Cersei Lannister" },
+            { actor: "Emilia Clarke", personaje: "Daenerys Targaryen" },
+            { actor: "Pedro Pascal", personaje: "Oberyn Martell" }
+        ]
+    },
     "the-beast-2026": {
         director: "Renny Harlin",
         elenco: [
@@ -52946,6 +53283,16 @@ botonesFiltroSamuelLJackson.forEach(boton => {
     });
 });
 inicializarFiltroTipoActor('seccion-samuel-l-jackson', 'btn-filtro-samuelljackson');
+
+const botonesFiltroPedroPascal = document.querySelectorAll('.btn-filtro-pedropascal');
+botonesFiltroPedroPascal.forEach(boton => {
+    boton.addEventListener('click', function() {
+        botonesFiltroPedroPascal.forEach(b => b.classList.remove('activo'));
+        this.classList.add('activo');
+        aplicarFiltroTipoYDecadaActor('seccion-pedro-pascal', 'btn-filtro-pedropascal');
+    });
+});
+inicializarFiltroTipoActor('seccion-pedro-pascal', 'btn-filtro-pedropascal');
 
 const botonesFiltroZendaya = document.querySelectorAll('.btn-filtro-zendaya');
 botonesFiltroZendaya.forEach(boton => {
