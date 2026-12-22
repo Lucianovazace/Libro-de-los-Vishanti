@@ -36,7 +36,7 @@ const M = {
 };
 const esc = s => String(s).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;');
 const q = s => JSON.stringify(s);
-const url = c => /^https?:/.test(c) ? c : 'https://i1.whakoom.com/large/' + c + '.jpg';
+const url = c => /^https?:/.test(c) ? c : c.startsWith('~') ? 'https://acdn-us.mitiendanube.com/stores/001/184/069/products/' + c.slice(1) + '-640-0.webp' : 'https://i1.whakoom.com/large/' + c + '.jpg';
 const num = n => { const m = String(n).match(/^\d+(\.\d+)?/); return m ? parseFloat(m[0]) : 1e9; };
 
 function reemplazar(texto, [ini, fin], contenido, ancla, despuesDeAncla) {
