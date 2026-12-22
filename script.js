@@ -3566,6 +3566,92 @@ const listaMedia = [
     { titulo: "Those About to Die", categoria: "anthony-hopkins", subtipo: "2020", tipo: "Serie", fichaTecnicaId: "those-about-to-die-2024-serie", poster: "https://image.tmdb.org/t/p/w500/gvz0m4MJ8sAj6yMcQdwN07bNjRY.jpg" },
     { titulo: "Locked", categoria: "anthony-hopkins", subtipo: "2020", tipo: "Película", fichaTecnicaId: "locked-2025", poster: "https://image.tmdb.org/t/p/w500/hhkiqXpfpufwxVrdSftzeKIANl3" },
     { titulo: "Avengers: Doomsday", categoria: "anthony-hopkins", subtipo: "2020", tipo: "Película", fichaTecnicaId: "avengers-doomsday-2026", poster: "https://image.tmdb.org/t/p/w500/jzPwsojjFStf5lR5Nm07w2hH56G" },
+    { titulo: "Brubaker", categoria: "morgan-freeman", subtipo: "1980", tipo: "Película", fichaTecnicaId: "brubaker-1980", poster: "https://image.tmdb.org/t/p/w500/fjf3elnOC32m1BdNyxiL8CzNc6t" },
+    { titulo: "Eyewitness", categoria: "morgan-freeman", subtipo: "1980", tipo: "Película", fichaTecnicaId: "eyewitness-1981", poster: "https://image.tmdb.org/t/p/w500/dxMbBWegmjtPfZNmw6HHJjgZkQt" },
+    { titulo: "Harry & Son", categoria: "morgan-freeman", subtipo: "1980", tipo: "Película", fichaTecnicaId: "harry-son-1984", poster: "https://image.tmdb.org/t/p/w500/kl9yUlWRBEyXNGIXav1WIRBy5te" },
+    { titulo: "Teachers", categoria: "morgan-freeman", subtipo: "1980", tipo: "Película", fichaTecnicaId: "teachers-1984", poster: "https://image.tmdb.org/t/p/w500/foWZXdAeNtMubNrjYqSni6iDuVp" },
+    { titulo: "Marie: A True Story", categoria: "morgan-freeman", subtipo: "1980", tipo: "Película", fichaTecnicaId: "marie-a-true-story-1985", poster: "https://image.tmdb.org/t/p/w500/ulZH8aa972yRBDnbbt07LCvHjDd" },
+    { titulo: "That Was Then... This Is Now", categoria: "morgan-freeman", subtipo: "1980", tipo: "Película", fichaTecnicaId: "that-was-then-this-is-now-1985", poster: "https://image.tmdb.org/t/p/w500/9uXl1EtvGo9qBPdtsJqwEcuckAZ" },
+    { titulo: "Street Smart", categoria: "morgan-freeman", subtipo: "1980", tipo: "Película", fichaTecnicaId: "street-smart-1987", poster: "https://image.tmdb.org/t/p/w500/7aPwpPjrEozWWBr4fZEwmFeTEh5" },
+    { titulo: "Clean and Sober", categoria: "morgan-freeman", subtipo: "1980", tipo: "Película", fichaTecnicaId: "clean-and-sober-1988", poster: "https://image.tmdb.org/t/p/w500/cU2VrB1SbKg3WypvK2Z0u1jLQEK" },
+    { titulo: "Glory", categoria: "morgan-freeman", subtipo: "1980", tipo: "Película", fichaTecnicaId: "glory-1989", poster: "https://image.tmdb.org/t/p/w500/pGDzBjZvzmSCIEduQBfESLMiwtp" },
+    { titulo: "Driving Miss Daisy", categoria: "morgan-freeman", subtipo: "1980", tipo: "Película", fichaTecnicaId: "driving-miss-daisy-1989", poster: "https://image.tmdb.org/t/p/w500/iaCzvcY42HihFxQBTZCTKMpsI0P" },
+    { titulo: "Lean On Me", categoria: "morgan-freeman", subtipo: "1980", tipo: "Película", fichaTecnicaId: "lean-on-me-1989", poster: "https://image.tmdb.org/t/p/w500/7xOyz2NlaoqZ6xIjJh0Goptm0tP" },
+    { titulo: "Johnny Handsome", categoria: "morgan-freeman", subtipo: "1980", tipo: "Película", fichaTecnicaId: "johnny-handsome-1989", poster: "https://image.tmdb.org/t/p/w500/hHilmOkEJzsDHsXBoY8fWiMuDqo" },
+    { titulo: "The Bonfire of the Vanities", categoria: "morgan-freeman", subtipo: "1990", tipo: "Película", fichaTecnicaId: "the-bonfire-of-the-vanities-1990", poster: "https://image.tmdb.org/t/p/w500/pdrPrygZ5dVKi8UxrUXMmq1k2iO" },
+    { titulo: "Robin Hood: Prince of Thieves", categoria: "morgan-freeman", subtipo: "1990", tipo: "Película", fichaTecnicaId: "robin-hood-prince-of-thieves-1991", poster: "https://image.tmdb.org/t/p/w500/hbRnWUNJkKKVN5mkcuC5ooqjE4e" },
+    { titulo: "Unforgiven", categoria: "morgan-freeman", subtipo: "1990", tipo: "Película", fichaTecnicaId: "unforgiven-1992", poster: "https://image.tmdb.org/t/p/w500/54roTwbX9fltg85zjsmrooXAs12" },
+    { titulo: "The Power of One", categoria: "morgan-freeman", subtipo: "1990", tipo: "Película", fichaTecnicaId: "the-power-of-one-1992", poster: "https://image.tmdb.org/t/p/w500/xOVPMNaQvMNHt68vijC1gvy81my" },
+    { titulo: "The Shawshank Redemption", categoria: "morgan-freeman", subtipo: "1990", tipo: "Película", fichaTecnicaId: "the-shawshank-redemption-1994", poster: "https://image.tmdb.org/t/p/w500/9cqNxx0GxF0bflZmeSMuL5tnGzr" },
+    { titulo: "Se7en", categoria: "morgan-freeman", subtipo: "1990", tipo: "Película", fichaTecnicaId: "se7en-1995", poster: "https://image.tmdb.org/t/p/w500/191nKfP0ehp3uIvWqgPbFmI4lv9" },
+    { titulo: "Outbreak", categoria: "morgan-freeman", subtipo: "1990", tipo: "Película", fichaTecnicaId: "outbreak-1995", poster: "https://image.tmdb.org/t/p/w500/4KymNvlWR0XF0sqX2BWRd9Z3yXR" },
+    { titulo: "Chain Reaction", categoria: "morgan-freeman", subtipo: "1990", tipo: "Película", fichaTecnicaId: "chain-reaction-1996", poster: "https://image.tmdb.org/t/p/w500/4ahjVHwXXsq5zK57ds8FwWY73MS" },
+    { titulo: "Moll Flanders", categoria: "morgan-freeman", subtipo: "1990", tipo: "Película", fichaTecnicaId: "moll-flanders-1996", poster: "https://image.tmdb.org/t/p/w500/lHVpzsvjLU7qSCB8UWFqIAavSRu" },
+    { titulo: "Amistad", categoria: "morgan-freeman", subtipo: "1990", tipo: "Película", fichaTecnicaId: "amistad-1997", poster: "https://image.tmdb.org/t/p/w500/6QqNyIHKow0jngiQgTNBOBrLILM" },
+    { titulo: "Kiss the Girls", categoria: "morgan-freeman", subtipo: "1990", tipo: "Película", fichaTecnicaId: "kiss-the-girls-1997", poster: "https://image.tmdb.org/t/p/w500/a4P8PD9kvN0IZnDzsyurVs2WaJX" },
+    { titulo: "Deep Impact", categoria: "morgan-freeman", subtipo: "1990", tipo: "Película", fichaTecnicaId: "deep-impact-1998", poster: "https://image.tmdb.org/t/p/w500/a3vQS7JKqlOb3MdVJHuTCP9s7Mg" },
+    { titulo: "Hard Rain", categoria: "morgan-freeman", subtipo: "1990", tipo: "Película", fichaTecnicaId: "hard-rain-1998", poster: "https://image.tmdb.org/t/p/w500/ggMcOVSax4lBXjYqqQUJLCtrar3" },
+    { titulo: "Under Suspicion", categoria: "morgan-freeman", subtipo: "2000", tipo: "Película", fichaTecnicaId: "under-suspicion-2000", poster: "https://image.tmdb.org/t/p/w500/2snkCKKthT5S8Ua0aMZkeaXkmBi" },
+    { titulo: "Nurse Betty", categoria: "morgan-freeman", subtipo: "2000", tipo: "Película", fichaTecnicaId: "nurse-betty-2000", poster: "https://image.tmdb.org/t/p/w500/1OCHR9z9k7go669AsShOkTj4CFb" },
+    { titulo: "Along Came a Spider", categoria: "morgan-freeman", subtipo: "2000", tipo: "Película", fichaTecnicaId: "along-came-a-spider-2001", poster: "https://image.tmdb.org/t/p/w500/1YtsND7vSNymylnOSzgg3DdVFMB" },
+    { titulo: "The Sum of All Fears", categoria: "morgan-freeman", subtipo: "2000", tipo: "Película", fichaTecnicaId: "the-sum-of-all-fears-2002", poster: "https://image.tmdb.org/t/p/w500/3E4LW4bjRhEMDeeXeIsmkJ94v8K" },
+    { titulo: "High Crimes", categoria: "morgan-freeman", subtipo: "2000", tipo: "Película", fichaTecnicaId: "high-crimes-2002", poster: "https://image.tmdb.org/t/p/w500/hywuHoNTiDXp0M32LUa228EQ2br" },
+    { titulo: "Bruce Almighty", categoria: "morgan-freeman", subtipo: "2000", tipo: "Película", fichaTecnicaId: "bruce-almighty-2003", poster: "https://image.tmdb.org/t/p/w500/wqkWrOFtYnZSvIMu8Lsmz7WIvKC" },
+    { titulo: "Dreamcatcher", categoria: "morgan-freeman", subtipo: "2000", tipo: "Película", fichaTecnicaId: "dreamcatcher-2003", poster: "https://image.tmdb.org/t/p/w500/lLhvwLNU4pLgvaNREVFaQ4n3lCf" },
+    { titulo: "Levity", categoria: "morgan-freeman", subtipo: "2000", tipo: "Película", fichaTecnicaId: "levity-2003", poster: "https://image.tmdb.org/t/p/w500/pLmF3LChsgxkF6dCBN0aHJR91Gu" },
+    { titulo: "Million Dollar Baby", categoria: "morgan-freeman", subtipo: "2000", tipo: "Película", fichaTecnicaId: "million-dollar-baby-2004", poster: "https://image.tmdb.org/t/p/w500/jcfEqKdWF1zeyvECPqp3mkWLct2" },
+    { titulo: "The Big Bounce", categoria: "morgan-freeman", subtipo: "2000", tipo: "Película", fichaTecnicaId: "the-big-bounce-2004", poster: "https://image.tmdb.org/t/p/w500/l6tzLXXGubnC6TbFgg8acfcvGRO" },
+    { titulo: "Edison", categoria: "morgan-freeman", subtipo: "2000", tipo: "Película", fichaTecnicaId: "edison-2005", poster: "https://image.tmdb.org/t/p/w500/7K2amWJd9lASC9R04M7IfVklBc1" },
+    { titulo: "Batman Begins", categoria: "morgan-freeman", subtipo: "2000", tipo: "Película", fichaTecnicaId: "batman-begins-2005", poster: "https://image.tmdb.org/t/p/w500/sPX89Td70IDDjVr85jdSBb4rWGr" },
+    { titulo: "Unleashed", categoria: "morgan-freeman", subtipo: "2000", tipo: "Película", fichaTecnicaId: "unleashed-2005", poster: "https://image.tmdb.org/t/p/w500/gghvmS3UxtOw1UHIgYjpeZNxHil" },
+    { titulo: "An Unfinished Life", categoria: "morgan-freeman", subtipo: "2000", tipo: "Película", fichaTecnicaId: "an-unfinished-life-2005", poster: "https://image.tmdb.org/t/p/w500/7ugLG1yF1l8HWYhmdmHHSC3kJ8b" },
+    { titulo: "Lucky Number Slevin", categoria: "morgan-freeman", subtipo: "2000", tipo: "Película", fichaTecnicaId: "lucky-number-slevin-2006", poster: "https://image.tmdb.org/t/p/w500/x21s3p5wPww534nYj1cWakTcqz4" },
+    { titulo: "10 Items or Less", categoria: "morgan-freeman", subtipo: "2000", tipo: "Película", fichaTecnicaId: "10-items-or-less-2006", poster: "https://image.tmdb.org/t/p/w500/2MBxFTeRe4m7DC49PmIkMXMjMEO" },
+    { titulo: "The Contract", categoria: "morgan-freeman", subtipo: "2000", tipo: "Película", fichaTecnicaId: "the-contract-2006", poster: "https://image.tmdb.org/t/p/w500/sU2yzV3T1LetBdQPAeBRDb4YwLo" },
+    { titulo: "Gone Baby Gone", categoria: "morgan-freeman", subtipo: "2000", tipo: "Película", fichaTecnicaId: "gone-baby-gone-2007", poster: "https://image.tmdb.org/t/p/w500/w98tAPUjNPxGAMCipNDWDt8PJo" },
+    { titulo: "Evan Almighty", categoria: "morgan-freeman", subtipo: "2000", tipo: "Película", fichaTecnicaId: "evan-almighty-2007", poster: "https://image.tmdb.org/t/p/w500/blI1ioXbgJWOJ3PbcBuSV65Ebwu" },
+    { titulo: "Feast of Love", categoria: "morgan-freeman", subtipo: "2000", tipo: "Película", fichaTecnicaId: "feast-of-love-2007", poster: "https://image.tmdb.org/t/p/w500/6Uyl94M1Yi8U0o6GddMRqAfa466" },
+    { titulo: "The Bucket List", categoria: "morgan-freeman", subtipo: "2000", tipo: "Película", fichaTecnicaId: "the-bucket-list-2007", poster: "https://image.tmdb.org/t/p/w500/idbNSe8zsYKQL97dJApfOrDSdya" },
+    { titulo: "The Dark Knight", categoria: "morgan-freeman", subtipo: "2000", tipo: "Película", fichaTecnicaId: "the-dark-knight-2008", poster: "https://image.tmdb.org/t/p/w500/qJ2tW6WMUDux911r6m7haRef0WH" },
+    { titulo: "Wanted", categoria: "morgan-freeman", subtipo: "2000", tipo: "Película", fichaTecnicaId: "wanted-2008", poster: "https://image.tmdb.org/t/p/w500/njy7Pz7ZHZceO7lNfGIHKphY8Hd" },
+    { titulo: "Invictus", categoria: "morgan-freeman", subtipo: "2000", tipo: "Película", fichaTecnicaId: "invictus-2009", poster: "https://image.tmdb.org/t/p/w500/runuhBAAX7PmdjGhqRKCyl4bh7z" },
+    { titulo: "Thick as Thieves", categoria: "morgan-freeman", subtipo: "2000", tipo: "Película", fichaTecnicaId: "thick-as-thieves-2009", poster: "https://image.tmdb.org/t/p/w500/4TOJiqayrIZQGtmmGjM3d7lp5gM" },
+    { titulo: "The Maiden Heist", categoria: "morgan-freeman", subtipo: "2000", tipo: "Película", fichaTecnicaId: "the-maiden-heist-2009", poster: "https://image.tmdb.org/t/p/w500/vrp0dqlp74A02YaUiwNpLElgTR0" },
+    { titulo: "RED", categoria: "morgan-freeman", subtipo: "2010", tipo: "Película", fichaTecnicaId: "red-2010", poster: "https://image.tmdb.org/t/p/w500/8eeK3OB5PeSRQD7BpZcGZKkehG" },
+    { titulo: "Dolphin Tale", categoria: "morgan-freeman", subtipo: "2010", tipo: "Película", fichaTecnicaId: "dolphin-tale-2011", poster: "https://image.tmdb.org/t/p/w500/af2SRFllNW26WFG84AfTv3xLT5t" },
+    { titulo: "The Dark Knight Rises", categoria: "morgan-freeman", subtipo: "2010", tipo: "Película", fichaTecnicaId: "the-dark-knight-rises-2012", poster: "https://image.tmdb.org/t/p/w500/hr0L2aueqlP2BYUblTTjmtn0hw4" },
+    { titulo: "The Magic of Belle Isle", categoria: "morgan-freeman", subtipo: "2010", tipo: "Película", fichaTecnicaId: "the-magic-of-belle-isle-2012", poster: "https://image.tmdb.org/t/p/w500/imoZLjmCnfG4f69Dq0f2Zsr9XOR" },
+    { titulo: "Last Vegas", categoria: "morgan-freeman", subtipo: "2010", tipo: "Película", fichaTecnicaId: "last-vegas-2013", poster: "https://image.tmdb.org/t/p/w500/9Aht200Eu2jYiE9cEQdFfNDtHl6" },
+    { titulo: "Now You See Me", categoria: "morgan-freeman", subtipo: "2010", tipo: "Película", fichaTecnicaId: "now-you-see-me-2013", poster: "https://image.tmdb.org/t/p/w500/tWsNYbrqy1p1w6K9zRk0mSchztT" },
+    { titulo: "Oblivion", categoria: "morgan-freeman", subtipo: "2010", tipo: "Película", fichaTecnicaId: "oblivion-2013", poster: "https://image.tmdb.org/t/p/w500/eO3r38fwnhb58M1YgcjQBd3VNcp" },
+    { titulo: "Olympus Has Fallen", categoria: "morgan-freeman", subtipo: "2010", tipo: "Película", fichaTecnicaId: "olympus-has-fallen-2013", poster: "https://image.tmdb.org/t/p/w500/u3GTFGwesNBNd0t1hiLaEk1iqZU" },
+    { titulo: "Lucy", categoria: "morgan-freeman", subtipo: "2010", tipo: "Película", fichaTecnicaId: "lucy-2014", poster: "https://image.tmdb.org/t/p/w500/kRbpUTRNm6QbLQFPFWUcNC4czEm" },
+    { titulo: "The Lego Movie", categoria: "morgan-freeman", subtipo: "2010", tipo: "Película", fichaTecnicaId: "the-lego-movie-2014", poster: "https://image.tmdb.org/t/p/w500/lbctonEnewCYZ4FYoTZhs8cidAl" },
+    { titulo: "Transcendence", categoria: "morgan-freeman", subtipo: "2010", tipo: "Película", fichaTecnicaId: "transcendence-2014", poster: "https://image.tmdb.org/t/p/w500/i3JqPtiJWnidaif3UA2K2Eng0hp" },
+    { titulo: "5 Flights Up", categoria: "morgan-freeman", subtipo: "2010", tipo: "Película", fichaTecnicaId: "5-flights-up-2014", poster: "https://image.tmdb.org/t/p/w500/2WI5oq2QswLB0kJFOcL7ZA5ndKr" },
+    { titulo: "Dolphin Tale 2", categoria: "morgan-freeman", subtipo: "2010", tipo: "Película", fichaTecnicaId: "dolphin-tale-2-2014", poster: "https://image.tmdb.org/t/p/w500/7ujGA9YqxQ3uwtMelCEsaBKasuR" },
+    { titulo: "Ted 2", categoria: "morgan-freeman", subtipo: "2010", tipo: "Película", fichaTecnicaId: "ted-2-2015", poster: "https://image.tmdb.org/t/p/w500/38C91I7Xft0gyY7BITm8i4yvuRb" },
+    { titulo: "Last Knights", categoria: "morgan-freeman", subtipo: "2010", tipo: "Película", fichaTecnicaId: "last-knights-2015", poster: "https://image.tmdb.org/t/p/w500/kDDwAQHkqPy8RYQc38lFTuRw8Ro" },
+    { titulo: "Momentum", categoria: "morgan-freeman", subtipo: "2010", tipo: "Película", fichaTecnicaId: "momentum-2015", poster: "https://image.tmdb.org/t/p/w500/49bPrxvgwUqEtvOfvTe3x92hEFV" },
+    { titulo: "Ben-Hur", categoria: "morgan-freeman", subtipo: "2010", tipo: "Película", fichaTecnicaId: "ben-hur-2016", poster: "https://image.tmdb.org/t/p/w500/c9CoGrBA5yw8A7YBMz0hGzfzpNq" },
+    { titulo: "Now You See Me 2", categoria: "morgan-freeman", subtipo: "2010", tipo: "Película", fichaTecnicaId: "now-you-see-me-2-2016", poster: "https://image.tmdb.org/t/p/w500/A81kDB6a1K86YLlcOtZB27jriJh" },
+    { titulo: "London Has Fallen", categoria: "morgan-freeman", subtipo: "2010", tipo: "Película", fichaTecnicaId: "london-has-fallen-2016", poster: "https://image.tmdb.org/t/p/w500/iEbLkYzyiUdOKNK4WNBFyGH7r2Y" },
+    { titulo: "Going in Style", categoria: "morgan-freeman", subtipo: "2010", tipo: "Película", fichaTecnicaId: "going-in-style-2017", poster: "https://image.tmdb.org/t/p/w500/4nfWsdsJfO5srRZgxiWC9xHub0W" },
+    { titulo: "Just Getting Started", categoria: "morgan-freeman", subtipo: "2010", tipo: "Película", fichaTecnicaId: "just-getting-started-2017", poster: "https://image.tmdb.org/t/p/w500/vtfYt7vi0cdzRCD7iUMTg3PPSoi" },
+    { titulo: "The Nutcracker and the Four Realms", categoria: "morgan-freeman", subtipo: "2010", tipo: "Película", fichaTecnicaId: "the-nutcracker-and-the-four-realms-2018", poster: "https://image.tmdb.org/t/p/w500/9vPDY8e7YxLwgVum7YZIUJbr4qc" },
+    { titulo: "The Poison Rose", categoria: "morgan-freeman", subtipo: "2010", tipo: "Película", fichaTecnicaId: "the-poison-rose-2019", poster: "https://image.tmdb.org/t/p/w500/gSzyUmg719TgAxarFZYWjLLMqvS" },
+    { titulo: "Angel Has Fallen", categoria: "morgan-freeman", subtipo: "2010", tipo: "Película", fichaTecnicaId: "angel-has-fallen-2019", poster: "https://image.tmdb.org/t/p/w500/fapXd3v9qTcNBTm39ZC4KUVQDNf" },
+    { titulo: "Vanquish", categoria: "morgan-freeman", subtipo: "2020", tipo: "Película", fichaTecnicaId: "vanquish-2021", poster: "https://image.tmdb.org/t/p/w500/AoWY1gkcNzabh229Icboa1Ff0BM" },
+    { titulo: "Hitman's Wife's Bodyguard", categoria: "morgan-freeman", subtipo: "2020", tipo: "Película", fichaTecnicaId: "hitmans-wifes-bodyguard-2021", poster: "https://image.tmdb.org/t/p/w500/6zwGWDpY8Zu0L6W4SYWERBR8Msw" },
+    { titulo: "The Comeback Trail", categoria: "morgan-freeman", subtipo: "2020", tipo: "Película", fichaTecnicaId: "the-comeback-trail-2020", poster: "https://image.tmdb.org/t/p/w500/ublJIJbc2NZ30ptXj4O2d2apo1t" },
+    { titulo: "Paradise Highway", categoria: "morgan-freeman", subtipo: "2020", tipo: "Película", fichaTecnicaId: "paradise-highway-2022", poster: "https://image.tmdb.org/t/p/w500/2ahZgaFAbWoKMfJHhmhZDrdStgD" },
+    { titulo: "The Minute You Wake Up Dead", categoria: "morgan-freeman", subtipo: "2020", tipo: "Película", fichaTecnicaId: "the-minute-you-wake-up-dead-2022", poster: "https://image.tmdb.org/t/p/w500/pUPwTbnAqfm95BZjNBnMMf39ChT" },
+    { titulo: "The Ritual Killer", categoria: "morgan-freeman", subtipo: "2020", tipo: "Película", fichaTecnicaId: "the-ritual-killer-2023", poster: "https://image.tmdb.org/t/p/w500/1VtHaELqLMovl8EueBWHDtihhzF" },
+    { titulo: "A Good Person", categoria: "morgan-freeman", subtipo: "2020", tipo: "Película", fichaTecnicaId: "a-good-person-2023", poster: "https://image.tmdb.org/t/p/w500/x973yfVzKJtPJsW11CoJDVWbXMZ" },
+    { titulo: "57 Seconds", categoria: "morgan-freeman", subtipo: "2020", tipo: "Película", fichaTecnicaId: "57-seconds-2023", poster: "https://image.tmdb.org/t/p/w500/dfS5qHWFuXyZQnwYREwb7N4qU5p" },
+    { titulo: "Gunner", categoria: "morgan-freeman", subtipo: "2020", tipo: "Película", fichaTecnicaId: "gunner-2024", poster: "https://image.tmdb.org/t/p/w500/g520YXNk4OsaFu6AMFyIir4qIWI" },
+    { titulo: "Now You See Me: Now You Don't", categoria: "morgan-freeman", subtipo: "2020", tipo: "Película", fichaTecnicaId: "now-you-see-me-now-you-dont-2025", poster: "https://image.tmdb.org/t/p/w500/oD3Eey4e4Z259XLm3eD3WGcoJAh" },
+    { titulo: "My Dead Friend Zoe", categoria: "morgan-freeman", subtipo: "2020", tipo: "Película", fichaTecnicaId: "my-dead-friend-zoe-2024", poster: "https://image.tmdb.org/t/p/w500/bRoDBpwGU5UW03hQMExN2l92Q93" },
     { titulo: "Pennyworth", categoria: "emma-corrin", subtipo: "2010", tipo: "Serie", fichaTecnicaId: "pennyworth", poster: "https://image.tmdb.org/t/p/w500/sF14a0UUhdLmDMv5vQ3QudoM31w.jpg" },
     { titulo: "Misbehaviour", categoria: "emma-corrin", subtipo: "2020", tipo: "Película", fichaTecnicaId: "misbehaviour-2020", poster: "https://image.tmdb.org/t/p/w500/1whMBmSZgT6lQTuUooB9fAgOvR9.jpg" },
     { titulo: "The Crown", categoria: "emma-corrin", subtipo: "2020", tipo: "Serie", fichaTecnicaId: "the-crown-serie", poster: "https://image.tmdb.org/t/p/w500/7IbBxgYjpOp0i6BT1GRhrQ5EHBt.jpg" },
@@ -8650,6 +8736,16 @@ const colecciones = [
         peliculas: []
     },
     {
+        id: "morgan-freeman",
+        titulo: "Morgan Freeman",
+        categoria: "actores",
+        poster: "https://image.tmdb.org/t/p/w500/9cqNxx0GxF0bflZmeSMuL5tnGzr",
+        esContenedor: true,
+        etiqueta: "Actor",
+        progresoCategoria: "morgan-freeman",
+        peliculas: []
+    },
+    {
         id: "emma-corrin",
         titulo: "Emma Corrin",
         categoria: "actores",
@@ -13720,6 +13816,7 @@ function abrirColeccion(colId) {
         'samuel-l-jackson': '.btn-filtro-samuelljackson[data-tipo="2020"]',
         'pedro-pascal': '.btn-filtro-pedropascal[data-tipo="2020"]',
         'anthony-hopkins': '.btn-filtro-anthonyhopkins[data-tipo="2020"]',
+        'morgan-freeman': '.btn-filtro-morganfreeman[data-tipo="2020"]',
         'emma-corrin': '.btn-filtro-corrin[data-tipo="2020"]',
         'harrison-ford': '.btn-filtro-harrisonford[data-tipo="2020"]',
         'ewan-mcgregor': '.btn-filtro-mcgregor[data-tipo="2020"]',
@@ -14182,6 +14279,7 @@ function renderizarContenido() {
         "samuel-l-jackson": "seccion-samuel-l-jackson",
         "pedro-pascal": "seccion-pedro-pascal",
         "anthony-hopkins": "seccion-anthony-hopkins",
+        "morgan-freeman": "seccion-morgan-freeman",
         "emma-corrin": "seccion-emma-corrin",
         "harrison-ford": "seccion-harrison-ford",
         "ewan-mcgregor": "seccion-ewan-mcgregor",
@@ -16169,6 +16267,7 @@ var ORDEN_LANZAMIENTO_CARTILLAS = {
     "seccion-samuel-l-jackson": {"The Beast": "2026-01-01", "Just Play Dead": "2026-01-01", "Afterburn": "2025-01-01", "The Unholy Trinity": "2025-06-13", "The Piano Lesson": "2024-01-01", "The Garfield Movie": "2024-01-01", "Damaged": "2024-04-12", "Argylle": "2024-01-01", "The Marvels": "2023-01-01", "The Kill Room": "2023-09-28", "Paws of Fury: The Legend of Hank": "2022-01-01", "The Protégé": "2021-08-20", "Spiral: From the Book of Saw": "2021-05-14", "The Banker": "2020-01-01", "Star Wars: The Rise of Skywalker": "2019-01-01", "Captain Marvel": "2019-03-08", "Shaft": "2019-06-14", "Spider-Man: Far From Home": "2019-01-01", "Glass": "2019-01-18", "Incredibles 2": "2018-01-01", "Unicorn Store": "2019-04-05", "Kong: Skull Island": "2017-03-10", "xXx: Return of Xander Cage": "2017-01-01", "Miss Peregrine's Home for Peculiar Children": "2016-09-30", "Cell": "2016-07-08", "The Legend of Tarzan": "2016-01-01", "The Hateful Eight": "2015-01-01", "Chi-Raq": "2015-12-04", "Barely Lethal": "2015-05-29", "Kingsman: The Secret Service": "2015-01-01", "Big Game": "2014-01-01", "Kite": "2014-08-28", "RoboCop": "2014-02-12", "Reasonable Doubt": "2014-01-01", "Oldboy": "2013-11-27", "Django Unchained": "2012-01-01", "Zambezia": "2012-07-07", "The Samaritan": "2012-01-01", "Meeting Evil": "2012-05-03", "Arena": "2011-10-11", "Captain America: The First Avenger": "2011-07-22", "The Other Guys": "2010-08-06", "Unthinkable": "2010-01-01", "Mother and Child": "2009-11-07", "Astro Boy": "2009-10-23", "Soul Men": "2008-11-07", "Lakeview Terrace": "2008-09-19", "Jumper": "2008-02-14", "Cleaner": "2007-09-11", "1408": "2007-01-01", "Resurrecting the Champ": "2007-06-14", "Black Snake Moan": "2007-03-02", "Home of the Brave": "2006-12-15", "Snakes on a Plane": "2006-01-01", "Freedomland": "2006-01-01", "The Man": "2005-09-08", "Star Wars: Episode III - Revenge of the Sith": "2005-01-01", "xXx: State of the Union": "2005-01-01", "Coach Carter": "2005-01-01", "The Incredibles": "2004-01-01", "In My Country": "2004-01-01", "Kill Bill: Vol. 2": "2004-01-01", "Twisted": "2004-01-01", "S.W.A.T.": "2003-01-01", "Basic": "2003-04-18", "xXx": "2002-01-01", "No Good Deed": "2002-01-01", "Star Wars: Episode II - Attack of the Clones": "2002-05-16", "Changing Lanes": "2002-04-07", "The 51st State": "2001-01-01", "The Caveman's Valentine": "2001-01-19", "Unbreakable": "2000-01-01", "Shaft": "2000-06-15", "Rules of Engagement": "2000-01-01", "Deep Blue Sea": "1999-01-01", "Star Wars: Episode I - The Phantom Menace": "1999-05-19", "The Red Violin": "1998-01-01", "The Negotiator": "1998-01-01", "Sphere": "1998-01-01", "Jackie Brown": "1997-01-01", "Eve's Bayou": "1997-11-07", "One Eight Seven": "1997-07-29", "Hard Eight": "1997-02-28", "The Long Kiss Goodnight": "1996-01-01", "A Time to Kill": "1996-01-01", "The Great White Hype": "1996-05-03", "Die Hard: With a Vengeance": "1995-01-01", "Kiss of Death": "1995-04-21", "Losing Isaiah": "1995-03-17", "Pulp Fiction": "1994-01-01", "Fresh": "1994-08-24", "True Romance": "1993-01-01", "Jurassic Park": "1993-01-01", "Menace II Society": "1993-01-01", "Amos & Andrew": "1993-03-05", "National Lampoon's Loaded Weapon 1": "1993-02-04", "Patriot Games": "1992-01-01", "White Sands": "1992-04-24", "Juice": "1992-01-17", "Strictly Business": "1991-11-08", "Jungle Fever": "1991-06-07", "The Return of Superfly": "1990-11-09", "GoodFellas": "1990-01-01", "Mo' Better Blues": "1990-08-03", "Def by Temptation": "1990-03-23", "Do the Right Thing": "1989-01-01", "School Daze": "1988-02-12", "Avengers: Endgame": "2019-01-01", "The Hitman's Bodyguard": "2017-01-01", "Hitman's Wife's Bodyguard": "2021-06-16", "Turbo": "2013-01-01", "The Avengers": "2012-01-01", "Avengers: Age of Ultron": "2015-01-01", "Captain America: The Winter Soldier": "2014-01-01", "Iron Man 2": "2010-01-01", "The Spirit": "2008-12-25", "Secret Invasion": "2023-01-01", "The Last Days of Ptolemy Grey": "2022-01-01", "What If...?": "2021-01-01", "Afro Samurai": "2007-01-01"},
     "seccion-pedro-pascal": {"Avengers: Doomsday": "2026-01-01", "The Mandalorian and Grogu": "2026-01-01", "Behemoth!": "2026-01-01", "The Fantastic 4: First Steps": "2025-01-01", "Eddington": "2025-01-01", "Materialists": "2025-01-01", "The Uninvited": "2025-04-11", "Freaky Tales": "2025-04-04", "Gladiator II": "2024-01-01", "The Wild Robot": "2024-01-01", "Drive-Away Dolls": "2024-02-23", "Strange Way of Life": "2023-01-01", "The Unbearable Weight of Massive Talent": "2022-04-22", "The Bubble": "2022-01-01", "House Comes with a Bird": "2022-03-23", "We Can Be Heroes": "2020-12-25", "Wonder Woman 1984": "2020-01-01", "Triple Frontier": "2019-03-06", "If Beale Street Could Talk": "2018-12-14", "Prospect": "2018-01-01", "The Equalizer 2": "2018-01-01", "Kingsman: The Golden Circle": "2017-01-01", "The Great Wall": "2017-02-17", "Bloodsucking Bastards": "2015-09-04", "The Adjustment Bureau": "2011-03-04", "Burn Notice: The Fall of Sam Axe": "2011-04-17", "Hermanas": "2005-01-01", "Iris": "2009-04-30", "The Mandalorian": "2019-01-01", "The Book of Boba Fett": "2021-01-01", "The Last of Us": "2023-01-01", "Narcos": "2015-01-01", "Game of Thrones": "2011-01-01"},
     "seccion-anthony-hopkins": {"Locked": "2025-01-01", "Mary": "2024-01-01", "Rebel Moon - Part Two: The Scargiver": "2024-01-01", "Freud's Last Session": "2023-12-22", "One Life": "2023-01-01", "Rebel Moon - Part One: A Child of Fire": "2023-01-01", "The Son": "2022-11-25", "Armageddon Time": "2022-10-28", "Zero Contact": "2022-05-27", "The Virtuoso": "2021-04-30", "The Father": "2020-01-01", "Elyse": "2020-12-04", "The Two Popes": "2019-11-27", "King Lear": "2018-01-01", "Thor: Ragnarok": "2017-01-01", "Transformers: The Last Knight": "2017-06-21", "Collide": "2016-01-01", "Misconduct": "2016-02-05", "The Dresser": "2016-05-30", "Blackway": "2015-10-03", "Solace": "2016-12-16", "Kidnapping Mr. Heineken": "2015-01-01", "Noah": "2014-01-01", "Thor: The Dark World": "2013-01-01", "RED 2": "2013-01-01", "Hitchcock": "2012-01-01", "360": "2012-01-01", "Thor": "2011-01-01", "The Rite": "2011-01-28", "You Will Meet a Tall Dark Stranger": "2010-09-22", "The Wolfman": "2010-02-12", "The City of Your Final Destination": "2009-03-21", "Beowulf": "2007-11-05", "Shortcut to Happiness": "2007-07-13", "Fracture": "2007-01-01", "Slipstream": "2007-02-10", "All the King's Men": "2006-09-10", "Bobby": "2006-09-05", "The World's Fastest Indian": "2005-12-07", "Proof": "2005-09-30", "Alexander": "2004-01-01", "The Human Stain": "2003-10-31", "Red Dragon": "2002-01-01", "Bad Company": "2002-06-07", "Hearts in Atlantis": "2001-09-28", "Hannibal": "2001-01-01", "Titus": "1999-01-01", "Instinct": "1999-06-04", "Meet Joe Black": "1998-11-12", "The Mask of Zorro": "1998-07-16", "Amistad": "1997-01-01", "The Edge": "1997-01-01", "Surviving Picasso": "1996-09-04", "August": "1996-08-08", "Nixon": "1995-12-22", "Legends of the Fall": "1994-01-01", "The Road to Wellville": "1994-10-28", "Shadowlands": "1993-12-25", "The Remains of the Day": "1993-01-01", "The Innocent": "1995-09-01", "Chaplin": "1992-01-01", "Bram Stoker's Dracula": "1992-01-01", "Howards End": "1992-01-01", "Spotswood": "1992-01-01", "Freejack": "1992-01-17", "The Silence of the Lambs": "1991-01-01", "Desperate Hours": "1990-10-05", "A Chorus of Disapproval": "1989-08-18", "84 Charing Cross Road": "1987-02-13", "The Bounty": "1984-05-04", "The Elephant Man": "1980-01-01", "A Change of Seasons": "1980-12-01", "Magic": "1978-11-08", "A Bridge Too Far": "1977-01-01", "Audrey Rose": "1977-04-06", "Juggernaut": "1974-01-01", "Young Winston": "1972-01-01", "When Eight Bells Toll": "1971-01-01", "The Looking Glass War": "1970-01-01", "The Lion in Winter": "1968-10-30", "International Velvet": "1978-07-19", "Avengers: Doomsday": "2026-01-01", "Westworld": "2016-01-01", "Those About to Die": "2024-01-01"},
+    "seccion-morgan-freeman": {"Now You See Me: Now You Don't": "2025-01-01", "Gunner": "2024-08-16", "My Dead Friend Zoe": "2025-02-28", "57 Seconds": "2023-09-29", "A Good Person": "2023-03-24", "The Ritual Killer": "2023-03-10", "The Minute You Wake Up Dead": "2022-11-04", "Paradise Highway": "2022-07-29", "Vanquish": "2021-04-16", "The Comeback Trail": "2021-07-23", "Angel Has Fallen": "2019-08-23", "The Poison Rose": "2019-05-24", "The Nutcracker and the Four Realms": "2018-11-02", "Just Getting Started": "2017-12-08", "Going in Style": "2017-01-01", "Ben-Hur": "2016-01-01", "Now You See Me 2": "2016-01-01", "London Has Fallen": "2016-01-01", "Momentum": "2015-10-16", "Ted 2": "2015-01-01", "Last Knights": "2015-04-03", "Dolphin Tale 2": "2014-09-12", "Lucy": "2014-01-01", "5 Flights Up": "2014-05-10", "Transcendence": "2014-04-17", "The Lego Movie": "2014-01-01", "Last Vegas": "2013-01-01", "Now You See Me": "2013-01-01", "Oblivion": "2013-01-01", "Olympus Has Fallen": "2013-01-01", "The Dark Knight Rises": "2012-01-01", "The Magic of Belle Isle": "2012-07-06", "Dolphin Tale": "2011-01-01", "RED": "2010-01-01", "Invictus": "2009-01-01", "The Maiden Heist": "2009-05-29", "Thick as Thieves": "2009-01-09", "The Dark Knight": "2008-01-01", "Wanted": "2008-06-19", "The Bucket List": "2007-12-25", "Feast of Love": "2007-09-28", "Gone Baby Gone": "2007-01-01", "Evan Almighty": "2007-06-09", "10 Items or Less": "2006-09-11", "The Contract": "2006-10-09", "Lucky Number Slevin": "2006-01-01", "An Unfinished Life": "2005-09-09", "Edison": "2005-01-01", "Batman Begins": "2005-01-01", "Unleashed": "2005-01-01", "Million Dollar Baby": "2004-01-01", "The Big Bounce": "2004-01-30", "Bruce Almighty": "2003-01-01", "Dreamcatcher": "2003-01-01", "Levity": "2003-03-16", "The Sum of All Fears": "2002-01-01", "High Crimes": "2002-04-05", "Along Came a Spider": "2001-04-06", "Nurse Betty": "2000-09-08", "Under Suspicion": "2000-01-01", "Deep Impact": "1998-01-01", "Hard Rain": "1998-01-01", "Kiss the Girls": "1997-10-03", "Chain Reaction": "1996-01-01", "Moll Flanders": "1996-06-14", "Se7en": "1995-01-01", "Outbreak": "1995-03-10", "The Shawshank Redemption": "1994-01-01", "Unforgiven": "1992-01-01", "The Power of One": "1992-01-01", "Robin Hood: Prince of Thieves": "1991-01-01", "The Bonfire of the Vanities": "1990-12-21", "Glory": "1989-01-01", "Driving Miss Daisy": "1989-01-01", "Johnny Handsome": "1989-09-12", "Lean On Me": "1989-03-03", "Clean and Sober": "1988-08-10", "Street Smart": "1987-03-20", "That Was Then... This Is Now": "1985-11-08", "Marie: A True Story": "1985-09-27", "Teachers": "1984-10-05", "Harry & Son": "1984-03-02", "Eyewitness": "1981-02-13", "Brubaker": "1980-01-01", "Amistad": "1997-01-01", "Hitman's Wife's Bodyguard": "2021-06-16"},
     'seccion-isabela-merced': {
         'Spirit Untamed': '2021-06-04', 'Sweet Girl': '2021-08-20', 'Maya and the Three': '2021-10-22',
         'Spirit & Friends': '2022-02-12', 'Father of the Bride': '2022-06-16', 'Rosaline': '2022-10-14',
@@ -17415,6 +17514,13 @@ if(btnVolverPedroPascal) {
 const btnVolverAnthonyHopkins = document.getElementById('btn-volver-anthony-hopkins');
 if(btnVolverAnthonyHopkins) {
     btnVolverAnthonyHopkins.addEventListener('click', () => {
+        cambiarSeccion(document.getElementById('seccion-actores'));
+    });
+}
+
+const btnVolverMorganFreeman = document.getElementById('btn-volver-morgan-freeman');
+if(btnVolverMorganFreeman) {
+    btnVolverMorganFreeman.addEventListener('click', () => {
         cambiarSeccion(document.getElementById('seccion-actores'));
     });
 }
@@ -22375,6 +22481,18 @@ if (btnVolverFichaHawkeyeSerie) {
     }
 });
 
+["now-you-see-me-now-you-dont-2025", "gunner-2024", "my-dead-friend-zoe-2024", "57-seconds-2023", "the-ritual-killer-2023", "the-minute-you-wake-up-dead-2022", "paradise-highway-2022", "vanquish-2021", "the-comeback-trail-2020", "angel-has-fallen-2019", "the-nutcracker-and-the-four-realms-2018", "just-getting-started-2017", "going-in-style-2017", "ben-hur-2016", "now-you-see-me-2-2016", "london-has-fallen-2016", "momentum-2015", "ted-2-2015", "last-knights-2015", "dolphin-tale-2-2014", "5-flights-up-2014", "now-you-see-me-2013", "olympus-has-fallen-2013", "the-magic-of-belle-isle-2012", "dolphin-tale-2011", "red-2010", "the-maiden-heist-2009", "thick-as-thieves-2009", "the-bucket-list-2007", "feast-of-love-2007", "gone-baby-gone-2007", "evan-almighty-2007", "10-items-or-less-2006", "the-contract-2006", "lucky-number-slevin-2006", "an-unfinished-life-2005", "edison-2005", "unleashed-2005", "million-dollar-baby-2004", "the-big-bounce-2004", "bruce-almighty-2003", "dreamcatcher-2003", "levity-2003", "high-crimes-2002", "along-came-a-spider-2001", "nurse-betty-2000", "under-suspicion-2000", "deep-impact-1998", "hard-rain-1998", "kiss-the-girls-1997", "moll-flanders-1996", "se7en-1995", "outbreak-1995", "the-shawshank-redemption-1994", "unforgiven-1992", "the-power-of-one-1992", "robin-hood-prince-of-thieves-1991", "driving-miss-daisy-1989", "johnny-handsome-1989", "lean-on-me-1989", "clean-and-sober-1988", "street-smart-1987", "that-was-then-this-is-now-1985", "marie-a-true-story-1985", "teachers-1984", "harry-son-1984", "eyewitness-1981", "brubaker-1980"].forEach(id => {
+    const btn = document.getElementById('btn-volver-ficha-' + id);
+    if (btn) {
+        btn.addEventListener('click', () => {
+            const seccionFicha = document.getElementById('seccion-ficha-' + id);
+            const idOrigen = seccionFicha ? seccionFicha.dataset.origen : '';
+            const seccionOrigen = idOrigen ? document.getElementById(idOrigen) : null;
+            cambiarSeccion(seccionOrigen || document.getElementById('seccion-morgan-freeman'));
+        });
+    }
+});
+
 ["parks-and-recreation-serie", "moneyball-2011", "passengers-2016"].forEach(id => {
     const btn = document.getElementById('btn-volver-ficha-' + id);
     if (btn) {
@@ -22773,6 +22891,74 @@ const btnVolverFichaLegoJurassicWorld = document.getElementById('btn-volver-fich
 // nueva, mientras el juego ya esté agregado a alguna colección.
 // ==========================================
 const FICHAS_TECNICAS_TITULOS = {
+    "now-you-see-me-now-you-dont-2025": "Now You See Me: Now You Don't",
+    "gunner-2024": "Gunner",
+    "my-dead-friend-zoe-2024": "My Dead Friend Zoe",
+    "57-seconds-2023": "57 Seconds",
+    "the-ritual-killer-2023": "The Ritual Killer",
+    "the-minute-you-wake-up-dead-2022": "The Minute You Wake Up Dead",
+    "paradise-highway-2022": "Paradise Highway",
+    "vanquish-2021": "Vanquish",
+    "the-comeback-trail-2020": "The Comeback Trail",
+    "angel-has-fallen-2019": "Angel Has Fallen",
+    "the-nutcracker-and-the-four-realms-2018": "The Nutcracker and the Four Realms",
+    "just-getting-started-2017": "Just Getting Started",
+    "going-in-style-2017": "Going in Style",
+    "ben-hur-2016": "Ben-Hur",
+    "now-you-see-me-2-2016": "Now You See Me 2",
+    "london-has-fallen-2016": "London Has Fallen",
+    "momentum-2015": "Momentum",
+    "ted-2-2015": "Ted 2",
+    "last-knights-2015": "Last Knights",
+    "dolphin-tale-2-2014": "Dolphin Tale 2",
+    "5-flights-up-2014": "5 Flights Up",
+    "now-you-see-me-2013": "Now You See Me",
+    "olympus-has-fallen-2013": "Olympus Has Fallen",
+    "the-magic-of-belle-isle-2012": "The Magic of Belle Isle",
+    "dolphin-tale-2011": "Dolphin Tale",
+    "red-2010": "RED",
+    "the-maiden-heist-2009": "The Maiden Heist",
+    "thick-as-thieves-2009": "Thick as Thieves",
+    "the-bucket-list-2007": "The Bucket List",
+    "feast-of-love-2007": "Feast of Love",
+    "gone-baby-gone-2007": "Gone Baby Gone",
+    "evan-almighty-2007": "Evan Almighty",
+    "10-items-or-less-2006": "10 Items or Less",
+    "the-contract-2006": "The Contract",
+    "lucky-number-slevin-2006": "Lucky Number Slevin",
+    "an-unfinished-life-2005": "An Unfinished Life",
+    "edison-2005": "Edison",
+    "unleashed-2005": "Unleashed",
+    "million-dollar-baby-2004": "Million Dollar Baby",
+    "the-big-bounce-2004": "The Big Bounce",
+    "bruce-almighty-2003": "Bruce Almighty",
+    "dreamcatcher-2003": "Dreamcatcher",
+    "levity-2003": "Levity",
+    "high-crimes-2002": "High Crimes",
+    "along-came-a-spider-2001": "Along Came a Spider",
+    "nurse-betty-2000": "Nurse Betty",
+    "under-suspicion-2000": "Under Suspicion",
+    "deep-impact-1998": "Deep Impact",
+    "hard-rain-1998": "Hard Rain",
+    "kiss-the-girls-1997": "Kiss the Girls",
+    "moll-flanders-1996": "Moll Flanders",
+    "se7en-1995": "Se7en",
+    "outbreak-1995": "Outbreak",
+    "the-shawshank-redemption-1994": "The Shawshank Redemption",
+    "unforgiven-1992": "Unforgiven",
+    "the-power-of-one-1992": "The Power of One",
+    "robin-hood-prince-of-thieves-1991": "Robin Hood: Prince of Thieves",
+    "driving-miss-daisy-1989": "Driving Miss Daisy",
+    "johnny-handsome-1989": "Johnny Handsome",
+    "lean-on-me-1989": "Lean On Me",
+    "clean-and-sober-1988": "Clean and Sober",
+    "street-smart-1987": "Street Smart",
+    "that-was-then-this-is-now-1985": "That Was Then... This Is Now",
+    "marie-a-true-story-1985": "Marie: A True Story",
+    "teachers-1984": "Teachers",
+    "harry-son-1984": "Harry & Son",
+    "eyewitness-1981": "Eyewitness",
+    "brubaker-1980": "Brubaker",
     "locked-2025": "Locked",
     "mary-2024": "Mary",
     "rebel-moon-part-two-the-scargiver-2024": "Rebel Moon - Part Two: The Scargiver",
@@ -25402,6 +25588,699 @@ function inyectarReparto(seccionFichaId, elenco, director) {
 }
 
 const REPARTO_PELICULAS = {
+    "now-you-see-me-now-you-dont-2025": {
+        director: "Ruben Fleischer",
+        elenco: [
+            { actor: "Jesse Eisenberg", personaje: "J. Daniel Atlas" },
+            { actor: "Dominic Sessa", personaje: "Bosco" },
+            { actor: "Ariana Greenblatt", personaje: "June" },
+            { actor: "Justice Smith", personaje: "Charlie" },
+            { actor: "Rosamund Pike", personaje: "Veronika Vanderberg" },
+            { actor: "Morgan Freeman", personaje: "Thaddeus Bradley" }
+        ]
+    },
+    "gunner-2024": {
+        director: "Dimitri Logothetis",
+        elenco: [
+            { actor: "Luke Hemsworth", personaje: "Lee Gunner" },
+            { actor: "Morgan Freeman", personaje: "Kendrick Ryker" },
+            { actor: "Joseph Baena", personaje: "Wally" },
+            { actor: "Maurice P. Kerry", personaje: "Sean Keller" },
+            { actor: "Mykel Shannon Jenkins", personaje: "Dobbs" }
+        ]
+    },
+    "my-dead-friend-zoe-2024": {
+        director: "Kyle Hausmann-Stokes",
+        elenco: [
+            { actor: "Sonequa Martin-Green", personaje: "Merit" },
+            { actor: "Natalie Morales", personaje: "Zoe" },
+            { actor: "Ed Harris", personaje: "Dale" },
+            { actor: "Morgan Freeman", personaje: "Dr. Cole" },
+            { actor: "Utkarsh Ambudkar", personaje: "Alex" }
+        ]
+    },
+    "57-seconds-2023": {
+        director: "Rusty Cundieff",
+        elenco: [
+            { actor: "Josh Hutcherson", personaje: "Franklin Fox" },
+            { actor: "Morgan Freeman", personaje: "Anton Burrell" },
+            { actor: "Greg Germann", personaje: "Sig Thorenson" },
+            { actor: "Lovie Simone", personaje: "Jala" },
+            { actor: "Bevin Bru", personaje: "Renee Renzler" }
+        ]
+    },
+    "the-ritual-killer-2023": {
+        director: "George Gallo",
+        elenco: [
+            { actor: "Morgan Freeman", personaje: "Dr. Mackles" },
+            { actor: "Cole Hauser", personaje: "Detective Lucas Boyd" },
+            { actor: "Vernon Davis", personaje: "Randoku" },
+            { actor: "Peter Stormare", personaje: "Capitán Marchand" },
+            { actor: "Giuseppe Zeno", personaje: "Inspector Mario Lavazzi" }
+        ]
+    },
+    "the-minute-you-wake-up-dead-2022": {
+        director: "Michael Mailer",
+        elenco: [
+            { actor: "Cole Hauser", personaje: "Jason" },
+            { actor: "Jaimie Alexander", personaje: "Delaine" },
+            { actor: "Morgan Freeman", personaje: "Sheriff Thurmond Fowler" },
+            { actor: "Darren Mann", personaje: "Lucius" },
+            { actor: "Andrew Stevens", personaje: "Dewey" }
+        ]
+    },
+    "paradise-highway-2022": {
+        director: "Anna Gutto",
+        elenco: [
+            { actor: "Juliette Binoche", personaje: "Sally" },
+            { actor: "Frank Grillo", personaje: "Dennis" },
+            { actor: "Morgan Freeman", personaje: "Gerick" },
+            { actor: "Hala Finley", personaje: "Leila" },
+            { actor: "Cameron Monaghan", personaje: "Agente especial Finley Sterling" }
+        ]
+    },
+    "vanquish-2021": {
+        director: "George Gallo",
+        elenco: [
+            { actor: "Ruby Rose", personaje: "Victoria" },
+            { actor: "Morgan Freeman", personaje: "Damon" },
+            { actor: "Patrick Muldoon", personaje: "Agente Monroe" },
+            { actor: "Julie Lott Gallo", personaje: "Gobernadora Ann Driscoll" },
+            { actor: "Ekaterina Baker", personaje: "Galyna" }
+        ]
+    },
+    "the-comeback-trail-2020": {
+        director: "George Gallo",
+        elenco: [
+            { actor: "Robert De Niro", personaje: "Max Barber" },
+            { actor: "Morgan Freeman", personaje: "Reggie Fontaine" },
+            { actor: "Tommy Lee Jones", personaje: "Duke Montana" },
+            { actor: "Zach Braff", personaje: "Walter Creason" },
+            { actor: "Emile Hirsch", personaje: "James Moore" }
+        ]
+    },
+    "angel-has-fallen-2019": {
+        director: "Ric Roman Waugh",
+        elenco: [
+            { actor: "Gerard Butler", personaje: "Mike Banning" },
+            { actor: "Morgan Freeman", personaje: "Alan Trumbull" },
+            { actor: "Jada Pinkett Smith", personaje: "Agente Thompson" },
+            { actor: "Lance Reddick", personaje: "David Gentry" },
+            { actor: "Tim Blake Nelson", personaje: "Vicepresidente Kirby" }
+        ]
+    },
+    "the-nutcracker-and-the-four-realms-2018": {
+        director: "Lasse Hallström, Joe Johnston",
+        elenco: [
+            { actor: "Mackenzie Foy", personaje: "Clara Stahlbaum" },
+            { actor: "Jayden Fowora-Knight", personaje: "Capitán Phillip Hoffman" },
+            { actor: "Tom Sweet", personaje: "Fritz Stahlbaum" },
+            { actor: "Keira Knightley", personaje: "Hada de Azúcar" },
+            { actor: "Helen Mirren", personaje: "Madre Ginger" },
+            { actor: "Morgan Freeman", personaje: "Drosselmeyer" }
+        ]
+    },
+    "just-getting-started-2017": {
+        director: "Ron Shelton",
+        elenco: [
+            { actor: "Morgan Freeman", personaje: "Duke" },
+            { actor: "Tommy Lee Jones", personaje: "Leo" },
+            { actor: "Rene Russo", personaje: "Suzie" },
+            { actor: "Joe Pantoliano", personaje: "Joey" },
+            { actor: "Glenne Headly", personaje: "Margarite" }
+        ]
+    },
+    "going-in-style-2017": {
+        director: "Zach Braff",
+        elenco: [
+            { actor: "Morgan Freeman", personaje: "Willie Davis" },
+            { actor: "Michael Caine", personaje: "Joe Harding" },
+            { actor: "Alan Arkin", personaje: "Albert Garner" },
+            { actor: "Ann-Margret", personaje: "Annie Santori" },
+            { actor: "John Ortiz", personaje: "Jesus" }
+        ]
+    },
+    "ben-hur-2016": {
+        director: "Timur Bekmambetov",
+        elenco: [
+            { actor: "Jack Huston", personaje: "Judah Ben-Hur" },
+            { actor: "Toby Kebbell", personaje: "Messala Severus" },
+            { actor: "Rodrigo Santoro", personaje: "Jesucristo" },
+            { actor: "Morgan Freeman", personaje: "Jeque Ilderim" },
+            { actor: "Nazanin Boniadi", personaje: "Esther" }
+        ]
+    },
+    "now-you-see-me-2-2016": {
+        director: "Jon M. Chu",
+        elenco: [
+            { actor: "Jesse Eisenberg", personaje: "J. Daniel Atlas" },
+            { actor: "Mark Ruffalo", personaje: "Dylan Rhodes" },
+            { actor: "Woody Harrelson", personaje: "Merritt McKinney / Chase McKinney" },
+            { actor: "Dave Franco", personaje: "Jack Wilder" },
+            { actor: "Daniel Radcliffe", personaje: "Walter Mabry" },
+            { actor: "Morgan Freeman", personaje: "Thaddeus Bradley" }
+        ]
+    },
+    "london-has-fallen-2016": {
+        director: "Babak Najafi",
+        elenco: [
+            { actor: "Gerard Butler", personaje: "Mike Banning" },
+            { actor: "Aaron Eckhart", personaje: "Presidente Benjamin Asher" },
+            { actor: "Angela Bassett", personaje: "Lynne Jacobs" },
+            { actor: "Morgan Freeman", personaje: "Alan Trumbull" },
+            { actor: "Melissa Leo", personaje: "Secretaria de Defensa Ruth McMillan" }
+        ]
+    },
+    "momentum-2015": {
+        director: "Stephen S. Campanelli",
+        elenco: [
+            { actor: "Olga Kurylenko", personaje: "Alexis Farraday" },
+            { actor: "Morgan Freeman", personaje: "Senador" },
+            { actor: "James Purefoy", personaje: "Sr. Washington" },
+            { actor: "Jenna Saras", personaje: "Jessica" },
+            { actor: "Lee-Anne Summers", personaje: "Penny Fuller" }
+        ]
+    },
+    "ted-2-2015": {
+        director: "Seth MacFarlane",
+        elenco: [
+            { actor: "Mark Wahlberg", personaje: "John" },
+            { actor: "Seth MacFarlane", personaje: "Ted (voz)" },
+            { actor: "Amanda Seyfried", personaje: "Samantha" },
+            { actor: "Jessica Barth", personaje: "Tami-Lynn" },
+            { actor: "Giovanni Ribisi", personaje: "Donny" },
+            { actor: "Morgan Freeman", personaje: "Patrick Meighan" }
+        ]
+    },
+    "last-knights-2015": {
+        director: "Kazuaki Kiriya",
+        elenco: [
+            { actor: "Clive Owen", personaje: "Raiden" },
+            { actor: "Morgan Freeman", personaje: "Bartok" },
+            { actor: "Aksel Hennie", personaje: "Geza Mott" },
+            { actor: "Shohreh Aghdashloo", personaje: "Maria" },
+            { actor: "James Babson", personaje: "Fat Jim" }
+        ]
+    },
+    "dolphin-tale-2-2014": {
+        director: "Charles Martin Smith",
+        elenco: [
+            { actor: "Nathan Gamble", personaje: "Sawyer Nelson" },
+            { actor: "Cozi Zuehlsdorff", personaje: "Hazel Haskett" },
+            { actor: "Harry Connick Jr.", personaje: "Dr. Clay Haskett" },
+            { actor: "Ashley Judd", personaje: "Lorraine Nelson" },
+            { actor: "Kris Kristofferson", personaje: "Reed Haskett" },
+            { actor: "Morgan Freeman", personaje: "Dr. Cameron McCarthy" }
+        ]
+    },
+    "5-flights-up-2014": {
+        director: "Richard Loncraine",
+        elenco: [
+            { actor: "Morgan Freeman", personaje: "Alex Carver" },
+            { actor: "Diane Keaton", personaje: "Ruth Carver" },
+            { actor: "Carrie Preston", personaje: "Miriam Carswell" },
+            { actor: "Cynthia Nixon", personaje: "Lily Portman" },
+            { actor: "Alysia Reiner", personaje: "Leggings azules" }
+        ]
+    },
+    "now-you-see-me-2013": {
+        director: "Louis Leterrier",
+        elenco: [
+            { actor: "Jesse Eisenberg", personaje: "J. Daniel Atlas" },
+            { actor: "Woody Harrelson", personaje: "Merritt McKinney" },
+            { actor: "Isla Fisher", personaje: "Henley Reeves" },
+            { actor: "Dave Franco", personaje: "Jack Wilder" },
+            { actor: "Mark Ruffalo", personaje: "Dylan Rhodes" },
+            { actor: "Morgan Freeman", personaje: "Thaddeus Bradley" }
+        ]
+    },
+    "olympus-has-fallen-2013": {
+        director: "Antoine Fuqua",
+        elenco: [
+            { actor: "Gerard Butler", personaje: "Mike Banning" },
+            { actor: "Aaron Eckhart", personaje: "Presidente Benjamin Asher" },
+            { actor: "Finley Jacobsen", personaje: "Connor" },
+            { actor: "Dylan McDermott", personaje: "Forbes" },
+            { actor: "Rick Yune", personaje: "Kang" },
+            { actor: "Morgan Freeman", personaje: "Alan Trumbull" }
+        ]
+    },
+    "the-magic-of-belle-isle-2012": {
+        director: "Rob Reiner",
+        elenco: [
+            { actor: "Morgan Freeman", personaje: "Monte Wildhorn" },
+            { actor: "Virginia Madsen", personaje: "Charlotte O'Neil" },
+            { actor: "Madeline Carroll", personaje: "Willow O'Neil" },
+            { actor: "Emma Fuhrmann", personaje: "Finnegan O'Neil" },
+            { actor: "Nicolette Pierini", personaje: "Flora O'Neil" }
+        ]
+    },
+    "dolphin-tale-2011": {
+        director: "Charles Martin Smith",
+        elenco: [
+            { actor: "Nathan Gamble", personaje: "Sawyer Nelson" },
+            { actor: "Cozi Zuehlsdorff", personaje: "Hazel Haskett" },
+            { actor: "Harry Connick Jr.", personaje: "Dr. Clay Haskett" },
+            { actor: "Austin Stowell", personaje: "Kyle Connellan" },
+            { actor: "Morgan Freeman", personaje: "Dr. McCarthy" }
+        ]
+    },
+    "red-2010": {
+        director: "Robert Schwentke",
+        elenco: [
+            { actor: "Bruce Willis", personaje: "Frank Moses" },
+            { actor: "John Malkovich", personaje: "Marvin Boggs" },
+            { actor: "Morgan Freeman", personaje: "Joe Matheson" },
+            { actor: "Helen Mirren", personaje: "Victoria" },
+            { actor: "Mary-Louise Parker", personaje: "Sarah Ross" }
+        ]
+    },
+    "the-maiden-heist-2009": {
+        director: "Peter Hewitt",
+        elenco: [
+            { actor: "Morgan Freeman", personaje: "Charles Peterson" },
+            { actor: "Christopher Walken", personaje: "Roger Barlow" },
+            { actor: "William H. Macy", personaje: "George McLendon" },
+            { actor: "Marcia Gay Harden", personaje: "Rose Barlow" },
+            { actor: "Philip Dorn Hebert", personaje: "Needlebaum" }
+        ]
+    },
+    "thick-as-thieves-2009": {
+        director: "Mimi Leder",
+        elenco: [
+            { actor: "Morgan Freeman", personaje: "Keith Ripley" },
+            { actor: "Antonio Banderas", personaje: "Gabriel Martin" },
+            { actor: "Robert Forster", personaje: "Tte. Weber" },
+            { actor: "Radha Mitchell", personaje: "Alexandra Korolenko" },
+            { actor: "Tom Hardy", personaje: "Michaels" }
+        ]
+    },
+    "the-bucket-list-2007": {
+        director: "Rob Reiner",
+        elenco: [
+            { actor: "Jack Nicholson", personaje: "Edward Cole" },
+            { actor: "Morgan Freeman", personaje: "Carter Chambers" },
+            { actor: "Sean Hayes", personaje: "Thomas" },
+            { actor: "Beverly Todd", personaje: "Virginia Chambers" },
+            { actor: "Alfonso Freeman", personaje: "Roger Chambers" }
+        ]
+    },
+    "feast-of-love-2007": {
+        director: "Robert Benton",
+        elenco: [
+            { actor: "Morgan Freeman", personaje: "Harry Stevenson" },
+            { actor: "Greg Kinnear", personaje: "Bradley Smith" },
+            { actor: "Radha Mitchell", personaje: "Diana Croce" },
+            { actor: "Billy Burke", personaje: "David Watson" },
+            { actor: "Selma Blair", personaje: "Kathryn Smith" }
+        ]
+    },
+    "gone-baby-gone-2007": {
+        director: "Ben Affleck",
+        elenco: [
+            { actor: "Casey Affleck", personaje: "Patrick Kenzie" },
+            { actor: "Michelle Monaghan", personaje: "Angie Gennaro" },
+            { actor: "Morgan Freeman", personaje: "Jack Doyle" },
+            { actor: "Ed Harris", personaje: "Remy Bressant" },
+            { actor: "John Ashton", personaje: "Nick Poole" }
+        ]
+    },
+    "evan-almighty-2007": {
+        director: "Tom Shadyac",
+        elenco: [
+            { actor: "Steve Carell", personaje: "Evan Baxter" },
+            { actor: "Morgan Freeman", personaje: "Dios" },
+            { actor: "Lauren Graham", personaje: "Joan Baxter" },
+            { actor: "Johnny Simmons", personaje: "Dylan Baxter" },
+            { actor: "Graham Phillips", personaje: "Jordan Baxter" }
+        ]
+    },
+    "10-items-or-less-2006": {
+        director: "Brad Silberling",
+        elenco: [
+            { actor: "Morgan Freeman", personaje: "Él" },
+            { actor: "Paz Vega", personaje: "Scarlet" },
+            { actor: "Jonah Hill", personaje: "Packy" },
+            { actor: "Bobby Cannavale", personaje: "Bobby" },
+            { actor: "Anne Dudek", personaje: "Lorraine" }
+        ]
+    },
+    "the-contract-2006": {
+        director: "Bruce Beresford",
+        elenco: [
+            { actor: "Morgan Freeman", personaje: "Frank Carden" },
+            { actor: "John Cusack", personaje: "Ray" },
+            { actor: "Alice Krige", personaje: "Miles" },
+            { actor: "Megan Dodds", personaje: "Sandra" },
+            { actor: "Corey Johnson", personaje: "Davis" }
+        ]
+    },
+    "lucky-number-slevin-2006": {
+        director: "Paul McGuigan",
+        elenco: [
+            { actor: "Josh Hartnett", personaje: "Slevin" },
+            { actor: "Morgan Freeman", personaje: "El Jefe" },
+            { actor: "Ben Kingsley", personaje: "El Rabino" },
+            { actor: "Lucy Liu", personaje: "Lindsey" },
+            { actor: "Bruce Willis", personaje: "Sr. Goodkat" }
+        ]
+    },
+    "an-unfinished-life-2005": {
+        director: "Lasse Hallström",
+        elenco: [
+            { actor: "Robert Redford", personaje: "Einar Gilkyson" },
+            { actor: "Jennifer Lopez", personaje: "Jean Gilkyson" },
+            { actor: "Morgan Freeman", personaje: "Mitch Bradley" },
+            { actor: "Becca Gardner", personaje: "Griff Gilkyson" },
+            { actor: "Josh Lucas", personaje: "Crane Curtis" }
+        ]
+    },
+    "edison-2005": {
+        director: "David J. Burke",
+        elenco: [
+            { actor: "Morgan Freeman", personaje: "Ashford" },
+            { actor: "LL Cool J", personaje: "Deed" },
+            { actor: "Justin Timberlake", personaje: "Pollack" },
+            { actor: "Kevin Spacey", personaje: "Wallace" },
+            { actor: "Dylan McDermott", personaje: "Lazerov" }
+        ]
+    },
+    "unleashed-2005": {
+        director: "Louis Leterrier",
+        elenco: [
+            { actor: "Jet Li", personaje: "Danny" },
+            { actor: "Morgan Freeman", personaje: "Sam" },
+            { actor: "Bob Hoskins", personaje: "Bart" },
+            { actor: "Kerry Condon", personaje: "Victoria" },
+            { actor: "Vincent Regan", personaje: "Raffles" }
+        ]
+    },
+    "million-dollar-baby-2004": {
+        director: "Clint Eastwood",
+        elenco: [
+            { actor: "Clint Eastwood", personaje: "Frankie Dunn" },
+            { actor: "Hilary Swank", personaje: "Maggie Fitzgerald" },
+            { actor: "Morgan Freeman", personaje: "Eddie 'Scrap-Iron' Dupris" },
+            { actor: "Jay Baruchel", personaje: "Danger Barch" },
+            { actor: "Mike Colter", personaje: "Big Willie Little" }
+        ]
+    },
+    "the-big-bounce-2004": {
+        director: "George Armitage",
+        elenco: [
+            { actor: "Owen Wilson", personaje: "Jack Ryan" },
+            { actor: "Morgan Freeman", personaje: "Walter Crewes" },
+            { actor: "Gary Sinise", personaje: "Ray Ritchie" },
+            { actor: "Sara Foster", personaje: "Nancy Hayes" },
+            { actor: "Willie Nelson", personaje: "Joe Lurie" }
+        ]
+    },
+    "bruce-almighty-2003": {
+        director: "Tom Shadyac",
+        elenco: [
+            { actor: "Jim Carrey", personaje: "Bruce Nolan" },
+            { actor: "Morgan Freeman", personaje: "Dios" },
+            { actor: "Jennifer Aniston", personaje: "Grace Connelly" },
+            { actor: "Philip Baker Hall", personaje: "Jack Baylor" },
+            { actor: "Catherine Bell", personaje: "Susan Ortega" }
+        ]
+    },
+    "dreamcatcher-2003": {
+        director: "Lawrence Kasdan",
+        elenco: [
+            { actor: "Thomas Jane", personaje: "Henry" },
+            { actor: "Damian Lewis", personaje: "Jonesy" },
+            { actor: "Morgan Freeman", personaje: "Coronel Abraham Curtis" },
+            { actor: "Jason Lee", personaje: "Beaver" },
+            { actor: "Timothy Olyphant", personaje: "Pete" }
+        ]
+    },
+    "levity-2003": {
+        director: "Ed Solomon",
+        elenco: [
+            { actor: "Billy Bob Thornton", personaje: "Manuel Jordan" },
+            { actor: "Morgan Freeman", personaje: "Miles Evans" },
+            { actor: "Holly Hunter", personaje: "Adele Easley" },
+            { actor: "Kirsten Dunst", personaje: "Sofia Mellinger" },
+            { actor: "Manuel Aranguiz", personaje: "Sr. Aguilar" }
+        ]
+    },
+    "high-crimes-2002": {
+        director: "Carl Franklin",
+        elenco: [
+            { actor: "Ashley Judd", personaje: "Claire Kubik" },
+            { actor: "Morgan Freeman", personaje: "Charlie Grimes" },
+            { actor: "Jim Caviezel", personaje: "Tom Kubik" },
+            { actor: "Adam Scott", personaje: "Teniente Terrence Embry" },
+            { actor: "Amanda Peet", personaje: "Jackie" }
+        ]
+    },
+    "along-came-a-spider-2001": {
+        director: "Lee Tamahori",
+        elenco: [
+            { actor: "Morgan Freeman", personaje: "Alex Cross" },
+            { actor: "Monica Potter", personaje: "Jezzie Flannigan" },
+            { actor: "Michael Wincott", personaje: "Gary Soneji" },
+            { actor: "Dylan Baker", personaje: "Ollie McArthur" },
+            { actor: "Mika Boorem", personaje: "Megan Rose" }
+        ]
+    },
+    "nurse-betty-2000": {
+        director: "Neil LaBute",
+        elenco: [
+            { actor: "Morgan Freeman", personaje: "Charlie" },
+            { actor: "Renée Zellweger", personaje: "Betty" },
+            { actor: "Chris Rock", personaje: "Wesley" },
+            { actor: "Greg Kinnear", personaje: "Dr. David Ravell" },
+            { actor: "Aaron Eckhart", personaje: "Del" }
+        ]
+    },
+    "under-suspicion-2000": {
+        director: "Stephen Hopkins",
+        elenco: [
+            { actor: "Gene Hackman", personaje: "Henry Hearst" },
+            { actor: "Morgan Freeman", personaje: "Capitán Victor Benezet" },
+            { actor: "Thomas Jane", personaje: "Detective Felix Owens" },
+            { actor: "Monica Bellucci", personaje: "Chantal Hearst" },
+            { actor: "Nydia Caro", personaje: "Isabella" }
+        ]
+    },
+    "deep-impact-1998": {
+        director: "Mimi Leder",
+        elenco: [
+            { actor: "Robert Duvall", personaje: "Capitán Spurgeon 'Fish' Tanner" },
+            { actor: "Téa Leoni", personaje: "Jenny Lerner" },
+            { actor: "Elijah Wood", personaje: "Leo Biederman" },
+            { actor: "Vanessa Redgrave", personaje: "Robin Lerner" },
+            { actor: "Morgan Freeman", personaje: "Presidente Tom Beck" }
+        ]
+    },
+    "hard-rain-1998": {
+        director: "Mikael Salomon",
+        elenco: [
+            { actor: "Morgan Freeman", personaje: "Jim" },
+            { actor: "Christian Slater", personaje: "Tom" },
+            { actor: "Minnie Driver", personaje: "Karen" },
+            { actor: "Randy Quaid", personaje: "Sheriff Mike Collins" },
+            { actor: "Ed Asner", personaje: "Tío Charlie" }
+        ]
+    },
+    "kiss-the-girls-1997": {
+        director: "Gary Fleder",
+        elenco: [
+            { actor: "Morgan Freeman", personaje: "Detective Alex Cross" },
+            { actor: "Ashley Judd", personaje: "Dra. Kate McTiernan" },
+            { actor: "Cary Elwes", personaje: "Detective Nick Ruskin" },
+            { actor: "Alex McArthur", personaje: "Detective Davey Sikes" },
+            { actor: "Tony Goldwyn", personaje: "Dr. Will Rudolph" }
+        ]
+    },
+    "moll-flanders-1996": {
+        director: "Pen Densham",
+        elenco: [
+            { actor: "Robin Wright", personaje: "Moll Flanders" },
+            { actor: "Morgan Freeman", personaje: "Hibble" },
+            { actor: "Stockard Channing", personaje: "Sra. Allworthy" },
+            { actor: "John Lynch", personaje: "Fielding" },
+            { actor: "Brenda Fricker", personaje: "Madame Mazzawatty" }
+        ]
+    },
+    "se7en-1995": {
+        director: "David Fincher",
+        elenco: [
+            { actor: "Morgan Freeman", personaje: "Somerset" },
+            { actor: "Brad Pitt", personaje: "Mills" },
+            { actor: "Gwyneth Paltrow", personaje: "Tracy" },
+            { actor: "John Cassini", personaje: "Oficial Davis" },
+            { actor: "Peter Crombie", personaje: "Dr. O'Neill" }
+        ]
+    },
+    "outbreak-1995": {
+        director: "Wolfgang Petersen",
+        elenco: [
+            { actor: "Dustin Hoffman", personaje: "Sam Daniels" },
+            { actor: "Rene Russo", personaje: "Robby Keough" },
+            { actor: "Morgan Freeman", personaje: "General Billy Ford" },
+            { actor: "Kevin Spacey", personaje: "Casey Schuler" },
+            { actor: "Cuba Gooding Jr.", personaje: "Mayor Salt" }
+        ]
+    },
+    "the-shawshank-redemption-1994": {
+        director: "Frank Darabont",
+        elenco: [
+            { actor: "Tim Robbins", personaje: "Andy Dufresne" },
+            { actor: "Morgan Freeman", personaje: "Ellis Boyd 'Red' Redding" },
+            { actor: "Bob Gunton", personaje: "Director Norton" },
+            { actor: "William Sadler", personaje: "Heywood" },
+            { actor: "Clancy Brown", personaje: "Capitán Byron T. Hadley" }
+        ]
+    },
+    "unforgiven-1992": {
+        director: "Clint Eastwood",
+        elenco: [
+            { actor: "Clint Eastwood", personaje: "William Munny" },
+            { actor: "Gene Hackman", personaje: "'Little' Bill Daggett" },
+            { actor: "Morgan Freeman", personaje: "Ned Logan" },
+            { actor: "Jaimz Woolvett", personaje: "El Chico de Schofield" },
+            { actor: "Richard Harris", personaje: "English Bob" }
+        ]
+    },
+    "the-power-of-one-1992": {
+        director: "John G. Avildsen",
+        elenco: [
+            { actor: "Morgan Freeman", personaje: "Geel Piet" },
+            { actor: "Stephen Dorff", personaje: "P.K. (18 años)" },
+            { actor: "Simon Fenton", personaje: "P.K. (12 años)" },
+            { actor: "Guy Witcher", personaje: "P.K. (7 años)" },
+            { actor: "Armin Mueller-Stahl", personaje: "Doc" }
+        ]
+    },
+    "robin-hood-prince-of-thieves-1991": {
+        director: "Kevin Reynolds",
+        elenco: [
+            { actor: "Kevin Costner", personaje: "Robin de Locksley / Robin Hood" },
+            { actor: "Morgan Freeman", personaje: "Azeem" },
+            { actor: "Mary Elizabeth Mastrantonio", personaje: "Marian" },
+            { actor: "Christian Slater", personaje: "Will Scarlett" },
+            { actor: "Alan Rickman", personaje: "Sheriff de Nottingham" }
+        ]
+    },
+    "driving-miss-daisy-1989": {
+        director: "Bruce Beresford",
+        elenco: [
+            { actor: "Morgan Freeman", personaje: "Hoke Colburn" },
+            { actor: "Jessica Tandy", personaje: "Daisy Werthan" },
+            { actor: "Dan Aykroyd", personaje: "Boolie Werthan" },
+            { actor: "Patti LuPone", personaje: "Florine Werthan" },
+            { actor: "Esther Rolle", personaje: "Idella" }
+        ]
+    },
+    "johnny-handsome-1989": {
+        director: "Walter Hill",
+        elenco: [
+            { actor: "Mickey Rourke", personaje: "Johnny Handsome" },
+            { actor: "Ellen Barkin", personaje: "Sunny Boyd" },
+            { actor: "Morgan Freeman", personaje: "Tte. A.Z. Drones" },
+            { actor: "Forest Whitaker", personaje: "Dr. Steven Fisher" },
+            { actor: "Elizabeth McGovern", personaje: "Donna McCarty" }
+        ]
+    },
+    "lean-on-me-1989": {
+        director: "John G. Avildsen",
+        elenco: [
+            { actor: "Morgan Freeman", personaje: "Director Joe Clark" },
+            { actor: "Beverly Todd", personaje: "Sra. Levias" },
+            { actor: "Robert Guillaume", personaje: "Dr. Frank Napier" },
+            { actor: "Ethan Phillips", personaje: "Sr. Rosenberg" },
+            { actor: "Lynne Thigpen", personaje: "Leonna Barrett" }
+        ]
+    },
+    "clean-and-sober-1988": {
+        director: "Glenn Gordon Caron",
+        elenco: [
+            { actor: "Michael Keaton", personaje: "Daryl Poynter" },
+            { actor: "Kathy Baker", personaje: "Charlie Standers" },
+            { actor: "Morgan Freeman", personaje: "Craig" },
+            { actor: "Tate Donovan", personaje: "Donald Towle" },
+            { actor: "Henry Judd Baker", personaje: "Xavier" }
+        ]
+    },
+    "street-smart-1987": {
+        director: "Jerry Schatzberg",
+        elenco: [
+            { actor: "Christopher Reeve", personaje: "Jonathan Fisher" },
+            { actor: "Kathy Baker", personaje: "Punchy" },
+            { actor: "Mimi Rogers", personaje: "Alison Parker" },
+            { actor: "Jay Patterson", personaje: "Leonard Pike" },
+            { actor: "Andre Gregory", personaje: "Ted Avery" },
+            { actor: "Morgan Freeman", personaje: "Leo 'Fast Black' Smalls Jr." }
+        ]
+    },
+    "that-was-then-this-is-now-1985": {
+        director: "Christopher Cain",
+        elenco: [
+            { actor: "Emilio Estevez", personaje: "Mark Jennings" },
+            { actor: "Craig Sheffer", personaje: "Bryon Douglas" },
+            { actor: "Larry B. Scott", personaje: "Terry Jones" },
+            { actor: "Jill Schoelen", personaje: "Angela Shepard" },
+            { actor: "Kim Delaney", personaje: "Cathy Carlson" },
+            { actor: "Morgan Freeman", personaje: "Charlie Woods" }
+        ]
+    },
+    "marie-a-true-story-1985": {
+        director: "Roger Donaldson",
+        elenco: [
+            { actor: "Sissy Spacek", personaje: "Marie Ragghianti" },
+            { actor: "Jeff Daniels", personaje: "Eddie Sisk" },
+            { actor: "Keith Szarabajka", personaje: "Kevin McCormack" },
+            { actor: "Morgan Freeman", personaje: "Charles Traughber" },
+            { actor: "Fred Thompson", personaje: "Fred Thompson" }
+        ]
+    },
+    "teachers-1984": {
+        director: "Arthur Hiller",
+        elenco: [
+            { actor: "Nick Nolte", personaje: "Alex Jurel" },
+            { actor: "JoBeth Williams", personaje: "Lisa Hammond" },
+            { actor: "Judd Hirsch", personaje: "Roger Rubell" },
+            { actor: "Ralph Macchio", personaje: "Eddie Pilikian" },
+            { actor: "Allen Garfield", personaje: "Carl Rosenberg" },
+            { actor: "Morgan Freeman", personaje: "Lewis" }
+        ]
+    },
+    "harry-son-1984": {
+        director: "Paul Newman",
+        elenco: [
+            { actor: "Paul Newman", personaje: "Harry Keach" },
+            { actor: "Robby Benson", personaje: "Howard Keach" },
+            { actor: "Ellen Barkin", personaje: "Katie Wilowski" },
+            { actor: "Wilford Brimley", personaje: "Tom Keach" },
+            { actor: "Judith Ivey", personaje: "Sally" },
+            { actor: "Morgan Freeman", personaje: "Siemanowski" }
+        ]
+    },
+    "eyewitness-1981": {
+        director: "Peter Yates",
+        elenco: [
+            { actor: "William Hurt", personaje: "Daryll Deever" },
+            { actor: "Sigourney Weaver", personaje: "Tony Sokolow" },
+            { actor: "Christopher Plummer", personaje: "Joseph" },
+            { actor: "James Woods", personaje: "Aldo Mercer" },
+            { actor: "Irene Worth", personaje: "Sra. Sokolow" },
+            { actor: "Morgan Freeman", personaje: "Teniente Black" }
+        ]
+    },
+    "brubaker-1980": {
+        director: "Stuart Rosenberg",
+        elenco: [
+            { actor: "Robert Redford", personaje: "Brubaker" },
+            { actor: "Yaphet Kotto", personaje: "Dickie Coombes" },
+            { actor: "Jane Alexander", personaje: "Lillian" },
+            { actor: "Murray Hamilton", personaje: "Deach" },
+            { actor: "David Keith", personaje: "Larry Lee Bullen" },
+            { actor: "Morgan Freeman", personaje: "Walter" }
+        ]
+    },
     "locked-2025": {
         director: "David Yarovesky",
         elenco: [
@@ -54247,6 +55126,16 @@ botonesFiltroAnthonyHopkins.forEach(boton => {
     });
 });
 inicializarFiltroTipoActor('seccion-anthony-hopkins', 'btn-filtro-anthonyhopkins');
+
+const botonesFiltroMorganFreeman = document.querySelectorAll('.btn-filtro-morganfreeman');
+botonesFiltroMorganFreeman.forEach(boton => {
+    boton.addEventListener('click', function() {
+        botonesFiltroMorganFreeman.forEach(b => b.classList.remove('activo'));
+        this.classList.add('activo');
+        aplicarFiltroTipoYDecadaActor('seccion-morgan-freeman', 'btn-filtro-morganfreeman');
+    });
+});
+inicializarFiltroTipoActor('seccion-morgan-freeman', 'btn-filtro-morganfreeman');
 
 const botonesFiltroZendaya = document.querySelectorAll('.btn-filtro-zendaya');
 botonesFiltroZendaya.forEach(boton => {
