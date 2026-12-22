@@ -60,13 +60,19 @@ const GUARDIANES_PORTADAS = {
     "gdg-tomorrow": {"#1":"2a/18/f9f95bd1da514092adb7c5c3b34432d7","#2":"0b/31/bca7b51a687848ba8c6bfe3fdb01e520"},
     "gdg-fcbd": {"#1":"03/26/920fa528692e42dd940f540a7005156e"},
     "gdg-best": {"#1":"25/0f/e4b61a1aed914343a9a39ca3d8997d79"},
-    "gdg-starlord16": {"#1":"01/18/bc1fc190649a4f90aa2942b0134ac588","#2":"21/10/20489eae253c45888d032405fceb2340","#3":"2a/0c/cb6cf00d98444f8e92cfc876926af4d5","#4":"15/0a/5c2b2c2335f7493a980d3b5b4eb16c56","#5":"38/19/faceced503bf43b292d51206d09e9ca5","#6":"17/31/857432b332714dcf80ed2f735e2a6b1a"},
+    "gdg-starlord16": {"#1":"01/18/bc1fc190649a4f90aa2942b0134ac588","#2":"21/10/20489eae253c45888d032405fceb2340","#3":"2a/0c/cb6cf00d98444f8e92cfc876926af4d5","#4":"15/0a/5c2b2c2335f7493a980d3b5b4eb16c56","#5":"38/19/faceced503bf43b292d51206d09e9ca5","#6":"17/31/857432b332714dcf80ed2f735e2a6b1a","#7":"https://comicvine.gamespot.com/a/uploads/scale_medium/6/67663/5212671-07.jpg","#8":"https://comicvine.gamespot.com/a/uploads/scale_medium/6/67663/5291607-08.jpg"},
     "gdg-gsdefenders": {"#5":"2e/34/c67ccc4536d44b189f5694246061b329"},
     "gdg-presents": {"#3":"32/33/0b41c2e3c735417590e309dde10923d2","#4":"18/2c/e5e7f32966ad44179e78386842e4078a","#5":"0f/35/9dcf2ea882cd4efbadc53527e830e65f","#6":"06/06/9d629a055f444f9583660f44cd9bfab7","#7":"3f/2c/69f2bea102c24982835a9c642c99bc45","#8":"38/37/ffa903b684a1453bb238d6f6aac93db9","#9":"3d/15/6d86a63ece5149d9b26df8efc59f45a8","#10":"00/3a/0d87d06b00a441669513f6a128c53e42","#11":"2c/1c/183823e1acce49d3a19d7f401ebcb614","#12":"36/1a/697002e209af4e7aa54631849b397ac7"},
     "gdg-slspecial": {"#1":"0b/2b/6501045bdff042519e713c0f0a46d23c"},
     "gdg-wok-warriors": {"#1":"34/2a/2975d3d2f47c4597a004669e323f98f0","#2":"20/19/1d3e159bc5f14bbf88fb6197b36fd1c8"},
     "gdg-gamora": {"#1":"37/38/e3e2497928cd4b399e8273e7d71a48a8","#2":"0c/25/9e261eaa29dc424b95e8671862d4f28e","#3":"09/00/d876fbdacdd84c2780d3fa4eafa55ebc","#4":"39/14/95a75e6a7ba14faf946e514329f557e3","#5":"16/26/3e0f66ef173848519529c7e1e2e7b579"},
-    "gdg-rocket17": {"#1":"26/14/a0ab556d08e8480ea0cc30389cabb1d6","#2":"28/07/74597046e28045f3b4a88b3c786dc3e2","#3":"05/30/0c81087a8e6e42b49f46ac9ceaf90a5e","#4":"19/24/39307287e612400bab33465ee0a9818a","#5":"18/37/ef88cb6582934e3485821fc18863763c","#6":"36/0d/b9a96241e7f948829238d0fb2ab28f15"}
+    "gdg-rocket17": {"#1":"26/14/a0ab556d08e8480ea0cc30389cabb1d6","#2":"28/07/74597046e28045f3b4a88b3c786dc3e2","#3":"05/30/0c81087a8e6e42b49f46ac9ceaf90a5e","#4":"19/24/39307287e612400bab33465ee0a9818a","#5":"18/37/ef88cb6582934e3485821fc18863763c","#6":"36/0d/b9a96241e7f948829238d0fb2ab28f15"},
+    "gdg-msh": {"#18":"https://comicvine.gamespot.com/a/uploads/scale_medium/0/4/9045-2353-9996-1-marvel-super-heroes.jpg"},
+    "gdg-defenders": {"#26":"https://comicvine.gamespot.com/a/uploads/scale_medium/8/84205/2854474-defendersguardians26cover.jpg","#27":"https://comicvine.gamespot.com/a/uploads/scale_medium/0/4/13911-2569-15579-1-defenders-the.jpg","#28":"https://comicvine.gamespot.com/a/uploads/scale_medium/0/4/14002-2569-15675-1-defenders-the.jpg","#29":"https://comicvine.gamespot.com/a/uploads/scale_medium/8/84205/2854645-21294.jpg"},
+    "gdg-preview": {"#4":"https://comicvine.gamespot.com/a/uploads/scale_medium/6/67663/3968788-04.jpg"},
+    "gdg-wok-spotlight": {"#1":"https://comicvine.gamespot.com/a/uploads/scale_medium/5/52212/992861-ms_war_of_kings.jpg"},
+    "gdg-groot": {"#1":"https://comicvine.gamespot.com/a/uploads/scale_medium/6/67663/4598378-01.jpg","#2":"https://comicvine.gamespot.com/a/uploads/scale_medium/6/67663/4657339-02.jpg","#3":"https://comicvine.gamespot.com/a/uploads/scale_medium/6/67663/4726129-03.jpg","#4":"https://comicvine.gamespot.com/a/uploads/scale_medium/6/67663/4778938-04.jpg","#5":"https://comicvine.gamespot.com/a/uploads/scale_medium/6/67663/4838875-05.jpg","#6":"https://comicvine.gamespot.com/a/uploads/scale_medium/6/67663/4924216-06.jpg"},
+    "gdg-wanted": {"#1":"https://comicvine.gamespot.com/a/uploads/scale_medium/6/67663/3930271-01.jpg"}
 };
 const GUARDIANES_SERIES = [
     // Guardianes originales (Vance Astro, Martinex, Charlie-27, Yondu) 1969-1977
