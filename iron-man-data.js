@@ -47,7 +47,8 @@ const IRON_MAN_PORTADAS = {
     "im-dir-annual": {"#1":"20/35/7ada28e99d5e432786721af923bd23df"},
     "im-kiss": {"#1":"29/0e/3460a9cfb13e4ad987262ac40ce563b1"},
     "im-ultimate": {"#1":"2b/02/b8de1035fa884835825e530ea72b8533","#2":"23/0e/db1bf475111d4a41a3fa87edf458696c","#3":"3c/04/c5fe0497da2e443da3a860e3d9668b61","#4":"1a/19/9aca22f9ae594ffab6e26aa47d4d1ab1","#5":"2d/3b/6de32b092d8f4b0b9e64a56b127ceaa3"},
-    "im-ultimate2": {"#1":"2d/15/2c0e8851b4c14cc3965015e190888e1f","#2":"1d/06/af91e354966d41f393b442e8cadd1fb2","#3":"0c/38/f1b765741676433488aa3c952929dae3","#4":"0d/20/1090013d76c943858c851acf2ddbdb1c","#5":"1f/3d/c9201b3e164b49b49e1e81e1301bd4ac"}
+    "im-ultimate2": {"#1":"2d/15/2c0e8851b4c14cc3965015e190888e1f","#2":"1d/06/af91e354966d41f393b442e8cadd1fb2","#3":"0c/38/f1b765741676433488aa3c952929dae3","#4":"0d/20/1090013d76c943858c851acf2ddbdb1c","#5":"1f/3d/c9201b3e164b49b49e1e81e1301bd4ac"},
+    "im-hyper": {"#1":"https://comicvine.gamespot.com/a/uploads/scale_medium/1/15776/595408-imh1a.jpg","#2":"https://comicvine.gamespot.com/a/uploads/scale_medium/0/574/201775-18732-115096-1-iron-man-hyperveloc.jpg","#3":"https://comicvine.gamespot.com/a/uploads/scale_medium/0/574/201776-18732-115097-1-iron-man-hyperveloc.jpg","#4":"https://comicvine.gamespot.com/a/uploads/scale_medium/0/574/201777-18732-115098-1-iron-man-hyperveloc.jpg","#5":"https://comicvine.gamespot.com/a/uploads/scale_medium/0/574/201778-18732-115099-1-iron-man-hyperveloc.jpg","#6":"https://comicvine.gamespot.com/a/uploads/scale_medium/1/15776/595407-imh6a.jpg"}
 };
 const IRON_MAN_SERIES = [
     // Tales of Suspense #39-58 (primera aparición de Iron Man, #39, mar. 1963; sigue con Iron Man hasta el #99). Los #59-99 ya están cargados en el run de Capitán América (captain-america-data.js, vol "ca-tos") con el mismo nombre: NO se repiten acá para no duplicar títulos (el progreso se comparte). Cronología: la serie sigue la numeración de publicación.

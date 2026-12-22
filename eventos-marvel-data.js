@@ -136,7 +136,7 @@ const EVENTOS_MARVEL_PORTADAS = {
     "ev-siege-xmen": {"#1":"12/35/08e6e32672484e2884d326598ef616cc"},
     "ev-fi-skull": {"#1":"3e/14/a8ecb3af17c1494ba81f07779641a746"},
     "ev-fi-sins": {"#1":"18/32/0d8c540f0f3f41b5a3c418459039c20a"},
-    "ev-fi-worthy": {"#1":"1e/3c/94191737703640bdb2d137645a405bfc"},
+    "ev-fi-worthy": {"#1":"1e/3c/94191737703640bdb2d137645a405bfc","#2":"https://comicvine.gamespot.com/a/uploads/scale_medium/5/57845/1807964-1447.jpg","#3":"https://comicvine.gamespot.com/a/uploads/scale_medium/0/5344/1808254-fear1.jpg","#4":"https://comicvine.gamespot.com/a/uploads/scale_medium/0/5344/1817569-00_cov.jpg","#5":"https://comicvine.gamespot.com/a/uploads/scale_medium/0/5344/1838334-00_cover.jpg","#6":"https://comicvine.gamespot.com/a/uploads/scale_medium/0/5344/1840715-00cov_attuma.jpg","#7":"https://comicvine.gamespot.com/a/uploads/scale_medium/0/5344/1915038-85.jpg"},
     "ev-fi-shame": {"#1":"10/18/7d88fe2d54a6405d9824eb6841f6d885"},
     "ev-mnp1": {"#1":"29/20/b7c6114b782c4ff69c6e8a2bde442db3"},
     "ev-xmen-season": {"#1":"14/20/6c77747da028463eaf5db8efada178f7"},

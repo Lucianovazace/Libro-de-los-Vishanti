@@ -42,6 +42,7 @@ const DAREDEVIL_PORTADAS = {
     "dd-v1-annual": {"#1":"02/18/9e41a72bdb324d90bee7b10625d161ab","#2":"01/37/9efe188ee3a24a90b2f39b36ab0c5629","#3":"1d/3b/0c8434b5080a4587bfc7d2d97d81093a","#4":"38/1b/60fb34a7ad61411aa8f69412e7bdf2dc","#5":"31/32/9c6849dfd5f148a995084350b4b3f26a","#6":"39/29/c4c2d6abc7e44e11a962d80a8e992ff4","#7":"3d/20/6149b89b18ce44b5a945c4b2c098779c","#8":"18/29/03e2bdd02f2c45ffbb3742dda4bddac8","#9":"37/24/fba2d3df914240fb998a0a3867eb5519","#10":"35/24/c58296bf760c43399ed43a6c77733b21"},
     "dd-v6-annual": {"#1":"3d/07/e653230558ce4450aea8715afaeffd33"},
     "dd-annual4": {"#1":"0e/2a/7cb773db18d3403aaac2eeeccddddaf2","#2":"0d/27/24d5a6d59b394c25b40b8a385cd0d4fe"},
+    "dd-noir": {"#1":"https://comicvine.gamespot.com/a/uploads/scale_medium/0/574/763680-dn_01a.jpg","#2":"https://comicvine.gamespot.com/a/uploads/scale_medium/0/9116/792127-2.jpg","#3":"https://comicvine.gamespot.com/a/uploads/scale_medium/6/67663/2549799-03a.jpg","#4":"https://comicvine.gamespot.com/a/uploads/scale_medium/0/9116/860848-4.jpg"}
 };
 const DAREDEVIL_SERIES = [
     // Daredevil Vol. 1 #1-380 (abr. 1964-oct. 1998) + #-1 (jul. 1997). Incluye Born Again (#227-233). Los tomos lo citan "Daredevil #1-5 (1964)".
