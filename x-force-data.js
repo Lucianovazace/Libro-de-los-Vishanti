@@ -39,7 +39,8 @@ const XFORCE_PORTADAS = {
     "xf-inglorious": {"#1":"15/36/9ee589eb2c314116a400b48695bf26e9","#2":"25/1e/ae7c4eb3a1d245e2b89c49b9976e7611","#3":"0b/34/0c030cb4532646d599a19a2d314c74f2","#4":"2f/08/9b893ac07de24d26b41714e519cae8e0","#5":"25/3a/6c2e5ca261e5411388e27482d90efc24","#6":"09/03/de70f70b37774077af04aa3215611cdd","#7":"19/2e/2322cc5b128d4a93a2b02e353d2e7a17","#8":"2c/33/f150f10c3b2c4a549724516b774d0b0e","#9":"09/00/eeb53f2bbb2e4d818d679562812b016a","#10":"06/37/9b07d0373e614df4b48e6f1e57e6fb6d"},
     "xf-necrosha-gathering": {"#1":"0e/24/32ad4b8b99c64d34a45e6aa9a4c5b7a6"},
     "xf-fearitself": {"#1":"16/04/990f9945421c490c9491c4d29c8827ba","#2":"3a/1c/03590188f465438c888b58dfbdb6feea","#3":"3f/0a/d89ceb04c256442c80d5fb775108fcb4"},
-    "xf-fugitive": {"#1":"10/17/0b006523033e45cf838c53cb05cf8c82","#2":"25/1f/862c26d65c5a4e3ea904bd8f0a85fd95"}
+    "xf-fugitive": {"#1":"10/17/0b006523033e45cf838c53cb05cf8c82","#2":"25/1f/862c26d65c5a4e3ea904bd8f0a85fd95"},
+    "xf-v1-ann": {"Annual #1":"https://comicvine.gamespot.com/a/uploads/scale_medium/0/4/31529-4822-35112-1-x-force-annual.jpg","Annual #2":"https://comicvine.gamespot.com/a/uploads/scale_medium/0/4/49738-4822-64589-1-x-force-annual.jpg","Annual #3":"https://comicvine.gamespot.com/a/uploads/scale_medium/0/4/49739-4822-64590-1-x-force-annual.jpg"}
 };
 const XFORCE_SERIES = [
     // Cierre de The New Mutants (feb.-mar. 1991): #98 (debut de Deadpool) ya está en el run de Deadpool.
