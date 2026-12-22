@@ -3482,6 +3482,90 @@ const listaMedia = [
     { titulo: "Avengers: Doomsday", categoria: "pedro-pascal", subtipo: "2020", tipo: "Película", fichaTecnicaId: "avengers-doomsday-2026", poster: "https://image.tmdb.org/t/p/w500/jzPwsojjFStf5lR5Nm07w2hH56G" },
     { titulo: "The Mandalorian and Grogu", categoria: "pedro-pascal", subtipo: "2020", tipo: "Película", fichaTecnicaId: "the-mandalorian-and-grogu-2026", poster: "https://image.tmdb.org/t/p/w500/uwMKWjcNID0D9jjplsjkQS2OrB4" },
     { titulo: "Behemoth!", categoria: "pedro-pascal", subtipo: "2020", tipo: "Película", fichaTecnicaId: "behemoth-2026", poster: "https://image.tmdb.org/t/p/w500/bcyGYWfcXr0GnXewaE5gkvYy1iQ" },
+    { titulo: "The Lion in Winter", categoria: "anthony-hopkins", subtipo: "1960", tipo: "Película", fichaTecnicaId: "the-lion-in-winter-1968", poster: "https://image.tmdb.org/t/p/w500/yMgJnZADJObzfjA70ygXJkjnrFX" },
+    { titulo: "The Looking Glass War", categoria: "anthony-hopkins", subtipo: "1970", tipo: "Película", fichaTecnicaId: "the-looking-glass-war-1970", poster: "https://image.tmdb.org/t/p/w500/5uEeOzMH9xSD5rbcVhYBQK5Prig" },
+    { titulo: "When Eight Bells Toll", categoria: "anthony-hopkins", subtipo: "1970", tipo: "Película", fichaTecnicaId: "when-eight-bells-toll-1971", poster: "https://image.tmdb.org/t/p/w500/nwDYGaJx2o6mABNElpe6o9ZL7TP" },
+    { titulo: "Young Winston", categoria: "anthony-hopkins", subtipo: "1970", tipo: "Película", fichaTecnicaId: "young-winston-1972", poster: "https://image.tmdb.org/t/p/w500/lBrw76I5NSsHwS8IcPPCe49JjqC" },
+    { titulo: "Juggernaut", categoria: "anthony-hopkins", subtipo: "1970", tipo: "Película", fichaTecnicaId: "juggernaut-1974", poster: "https://image.tmdb.org/t/p/w500/3c0qJYBVeDy1Jg0RBhlt60JA9x5" },
+    { titulo: "A Bridge Too Far", categoria: "anthony-hopkins", subtipo: "1970", tipo: "Película", fichaTecnicaId: "a-bridge-too-far-1977", poster: "https://image.tmdb.org/t/p/w500/gneIarUvpURo2pQZ7j1bL3EbAES" },
+    { titulo: "Audrey Rose", categoria: "anthony-hopkins", subtipo: "1970", tipo: "Película", fichaTecnicaId: "audrey-rose-1977", poster: "https://image.tmdb.org/t/p/w500/nEkJHfLBDav9PELzMz23mF7bAAi" },
+    { titulo: "International Velvet", categoria: "anthony-hopkins", subtipo: "1970", tipo: "Película", fichaTecnicaId: "international-velvet-1978", poster: "https://image.tmdb.org/t/p/w500/xWvDYwyY3rZTlSy4UFrvZjA06Q9" },
+    { titulo: "Magic", categoria: "anthony-hopkins", subtipo: "1970", tipo: "Película", fichaTecnicaId: "magic-1978", poster: "https://image.tmdb.org/t/p/w500/nkDUIHyr7MlDRgbHv98YbH0jvYr" },
+    { titulo: "The Elephant Man", categoria: "anthony-hopkins", subtipo: "1980", tipo: "Película", fichaTecnicaId: "the-elephant-man-1980", poster: "https://image.tmdb.org/t/p/w500/u0wpPYjuSt8DIe1Y3Vapnh8jcKE" },
+    { titulo: "A Change of Seasons", categoria: "anthony-hopkins", subtipo: "1980", tipo: "Película", fichaTecnicaId: "a-change-of-seasons-1980", poster: "https://image.tmdb.org/t/p/w500/eFjpzGCbb02D7lvpre1hNOLJ0Wm" },
+    { titulo: "The Bounty", categoria: "anthony-hopkins", subtipo: "1980", tipo: "Película", fichaTecnicaId: "the-bounty-1984", poster: "https://image.tmdb.org/t/p/w500/hMFgXhUv5UWqgZckOtSmv1H0diS" },
+    { titulo: "84 Charing Cross Road", categoria: "anthony-hopkins", subtipo: "1980", tipo: "Película", fichaTecnicaId: "84-charing-cross-road-1987", poster: "https://image.tmdb.org/t/p/w500/sbImaHsRP9TpCNIi4xMizaphZhk" },
+    { titulo: "A Chorus of Disapproval", categoria: "anthony-hopkins", subtipo: "1980", tipo: "Película", fichaTecnicaId: "a-chorus-of-disapproval-1989", poster: "https://image.tmdb.org/t/p/w500/fcqjkFdSIwXHLm8Scf8nAa67ZHh" },
+    { titulo: "Desperate Hours", categoria: "anthony-hopkins", subtipo: "1990", tipo: "Película", fichaTecnicaId: "desperate-hours-1990", poster: "https://image.tmdb.org/t/p/w500/gtIRVVHRRr4iWN8yJ6tQs0CqWV2" },
+    { titulo: "The Silence of the Lambs", categoria: "anthony-hopkins", subtipo: "1990", tipo: "Película", fichaTecnicaId: "the-silence-of-the-lambs-1991", poster: "https://image.tmdb.org/t/p/w500/uS9m8OBk1A8eM9I042bx8XXpqAq" },
+    { titulo: "Chaplin", categoria: "anthony-hopkins", subtipo: "1990", tipo: "Película", fichaTecnicaId: "chaplin-1992", poster: "https://image.tmdb.org/t/p/w500/Aeltt5tl02zrEj4GoMynHc94lWG" },
+    { titulo: "Bram Stoker's Dracula", categoria: "anthony-hopkins", subtipo: "1990", tipo: "Película", fichaTecnicaId: "bram-stokers-dracula-1992", poster: "https://image.tmdb.org/t/p/w500/wpRrdm6g8zWtJnzVqME5QwSKkn7" },
+    { titulo: "Howards End", categoria: "anthony-hopkins", subtipo: "1990", tipo: "Película", fichaTecnicaId: "howards-end-1992", poster: "https://image.tmdb.org/t/p/w500/1009nhfj28VhhQnVadtjkOacduX" },
+    { titulo: "Spotswood", categoria: "anthony-hopkins", subtipo: "1990", tipo: "Película", fichaTecnicaId: "spotswood-1992", poster: "https://image.tmdb.org/t/p/w500/t7YiAgDrraufIDlwAFU3fKtm0Hz" },
+    { titulo: "Freejack", categoria: "anthony-hopkins", subtipo: "1990", tipo: "Película", fichaTecnicaId: "freejack-1992", poster: "https://image.tmdb.org/t/p/w500/lSN8lIX90Az0t1qvIXC4MlCvd9a" },
+    { titulo: "The Remains of the Day", categoria: "anthony-hopkins", subtipo: "1990", tipo: "Película", fichaTecnicaId: "the-remains-of-the-day-1993", poster: "https://image.tmdb.org/t/p/w500/uDGDtqSvuch324WnM7Ukdp1bCAQ" },
+    { titulo: "Shadowlands", categoria: "anthony-hopkins", subtipo: "1990", tipo: "Película", fichaTecnicaId: "shadowlands-1993", poster: "https://image.tmdb.org/t/p/w500/5jTWY1M2O4Zhid4rLOpftzazRGn" },
+    { titulo: "Legends of the Fall", categoria: "anthony-hopkins", subtipo: "1990", tipo: "Película", fichaTecnicaId: "legends-of-the-fall-1994", poster: "https://image.tmdb.org/t/p/w500/89DRDb6mmNkIekqSeAzz13faQDt" },
+    { titulo: "The Road to Wellville", categoria: "anthony-hopkins", subtipo: "1990", tipo: "Película", fichaTecnicaId: "the-road-to-wellville-1994", poster: "https://image.tmdb.org/t/p/w500/zh7OVdFMpqpZ027z9RgVIwzxYjZ" },
+    { titulo: "The Innocent", categoria: "anthony-hopkins", subtipo: "1990", tipo: "Película", fichaTecnicaId: "the-innocent-1993", poster: "https://image.tmdb.org/t/p/w500/inQUT1SxTrAMzjE3zqpVU3qdsoq" },
+    { titulo: "Nixon", categoria: "anthony-hopkins", subtipo: "1990", tipo: "Película", fichaTecnicaId: "nixon-1995", poster: "https://image.tmdb.org/t/p/w500/cz2MTGr2wpDZLirgV2rGHBdA2t3" },
+    { titulo: "August", categoria: "anthony-hopkins", subtipo: "1990", tipo: "Película", fichaTecnicaId: "august-1996", poster: "https://image.tmdb.org/t/p/w500/lWU5Sf6xQGzVWd2OkKlDZhdK29k" },
+    { titulo: "Surviving Picasso", categoria: "anthony-hopkins", subtipo: "1990", tipo: "Película", fichaTecnicaId: "surviving-picasso-1996", poster: "https://image.tmdb.org/t/p/w500/olcQOdg54uBYDUkZbgw2FFTBaZI" },
+    { titulo: "Amistad", categoria: "anthony-hopkins", subtipo: "1990", tipo: "Película", fichaTecnicaId: "amistad-1997", poster: "https://image.tmdb.org/t/p/w500/6QqNyIHKow0jngiQgTNBOBrLILM" },
+    { titulo: "The Edge", categoria: "anthony-hopkins", subtipo: "1990", tipo: "Película", fichaTecnicaId: "the-edge-1997", poster: "https://image.tmdb.org/t/p/w500/zplJqfuUyqzW0D4jX3W1afl0d7b" },
+    { titulo: "The Mask of Zorro", categoria: "anthony-hopkins", subtipo: "1990", tipo: "Película", fichaTecnicaId: "the-mask-of-zorro-1998", poster: "https://image.tmdb.org/t/p/w500/y7x5tAFqE589IHwTUfamstD53RM" },
+    { titulo: "Meet Joe Black", categoria: "anthony-hopkins", subtipo: "1990", tipo: "Película", fichaTecnicaId: "meet-joe-black-1998", poster: "https://image.tmdb.org/t/p/w500/baH1LWTmKooo35s9YXkGabDJJaG" },
+    { titulo: "Titus", categoria: "anthony-hopkins", subtipo: "1990", tipo: "Película", fichaTecnicaId: "titus-1999", poster: "https://image.tmdb.org/t/p/w500/82mCeQoeT2C7h7vR6Ot9MQotE1R" },
+    { titulo: "Instinct", categoria: "anthony-hopkins", subtipo: "1990", tipo: "Película", fichaTecnicaId: "instinct-1999", poster: "https://image.tmdb.org/t/p/w500/8EKmzia6awjsqFxgBk5a82aTmb6" },
+    { titulo: "Hannibal", categoria: "anthony-hopkins", subtipo: "2000", tipo: "Película", fichaTecnicaId: "hannibal-2001", poster: "https://image.tmdb.org/t/p/w500/v5wAZwRqpGWmyAaaJ8BBHYuNXnj" },
+    { titulo: "Hearts in Atlantis", categoria: "anthony-hopkins", subtipo: "2000", tipo: "Película", fichaTecnicaId: "hearts-in-atlantis-2001", poster: "https://image.tmdb.org/t/p/w500/qPTEh8vutS5FSCDoR16MWVGHqTm" },
+    { titulo: "Red Dragon", categoria: "anthony-hopkins", subtipo: "2000", tipo: "Película", fichaTecnicaId: "red-dragon-2002", poster: "https://image.tmdb.org/t/p/w500/S8ozwficrsdBF1V8glQyCMzGg5" },
+    { titulo: "Bad Company", categoria: "anthony-hopkins", subtipo: "2000", tipo: "Película", fichaTecnicaId: "bad-company-2002", poster: "https://image.tmdb.org/t/p/w500/umu141mcfIEhRLgyQp7TWlGJFW" },
+    { titulo: "The Human Stain", categoria: "anthony-hopkins", subtipo: "2000", tipo: "Película", fichaTecnicaId: "the-human-stain-2003", poster: "https://image.tmdb.org/t/p/w500/zRgYzYpcXyXznlSc4swqNpXcnVs" },
+    { titulo: "Alexander", categoria: "anthony-hopkins", subtipo: "2000", tipo: "Película", fichaTecnicaId: "alexander-2004", poster: "https://image.tmdb.org/t/p/w500/jrwQu72sGwGqwE8Ijne89PSIvhp" },
+    { titulo: "Proof", categoria: "anthony-hopkins", subtipo: "2000", tipo: "Película", fichaTecnicaId: "proof-2005", poster: "https://image.tmdb.org/t/p/w500/h5z4JWhaPYMMXhYzwuK7SUgjmMm" },
+    { titulo: "The World's Fastest Indian", categoria: "anthony-hopkins", subtipo: "2000", tipo: "Película", fichaTecnicaId: "the-worlds-fastest-indian-2005", poster: "https://image.tmdb.org/t/p/w500/vUIwPFAAXeCUuS040uGC0xSatcG" },
+    { titulo: "Bobby", categoria: "anthony-hopkins", subtipo: "2000", tipo: "Película", fichaTecnicaId: "bobby-2006", poster: "https://image.tmdb.org/t/p/w500/ea6aSTUFQopOW7kWFZB9AvMYnbs" },
+    { titulo: "All the King's Men", categoria: "anthony-hopkins", subtipo: "2000", tipo: "Película", fichaTecnicaId: "all-the-kings-men-2006", poster: "https://image.tmdb.org/t/p/w500/r3Yu6JdufxUSqy6PJgT887UpSMt" },
+    { titulo: "Fracture", categoria: "anthony-hopkins", subtipo: "2000", tipo: "Película", fichaTecnicaId: "fracture-2007", poster: "https://image.tmdb.org/t/p/w500/qNen8x5gaikjIg9CFihgxYcJwQe" },
+    { titulo: "Slipstream", categoria: "anthony-hopkins", subtipo: "2000", tipo: "Película", fichaTecnicaId: "slipstream-2007", poster: "https://image.tmdb.org/t/p/w500/r1JPCrC9lVM2Nx1oY0CEXHO3eAY" },
+    { titulo: "Shortcut to Happiness", categoria: "anthony-hopkins", subtipo: "2000", tipo: "Película", fichaTecnicaId: "shortcut-to-happiness-2007", poster: "https://image.tmdb.org/t/p/w500/3wjWIV0ECQeWT4ckGwjSvupOtDS" },
+    { titulo: "Beowulf", categoria: "anthony-hopkins", subtipo: "2000", tipo: "Película", fichaTecnicaId: "beowulf-2007", poster: "https://image.tmdb.org/t/p/w500/7QsWYyJAV97N9jOh21pdRIqJeJq" },
+    { titulo: "The City of Your Final Destination", categoria: "anthony-hopkins", subtipo: "2000", tipo: "Película", fichaTecnicaId: "the-city-of-your-final-destination-2009", poster: "https://image.tmdb.org/t/p/w500/cZnLXkvocKkB2FVBNycouH5AopG" },
+    { titulo: "The Wolfman", categoria: "anthony-hopkins", subtipo: "2010", tipo: "Película", fichaTecnicaId: "the-wolfman-2010", poster: "https://image.tmdb.org/t/p/w500/fQqPoAHvHicie1ttuiV2q0yv9V7" },
+    { titulo: "You Will Meet a Tall Dark Stranger", categoria: "anthony-hopkins", subtipo: "2010", tipo: "Película", fichaTecnicaId: "you-will-meet-a-tall-dark-stranger-2010", poster: "https://image.tmdb.org/t/p/w500/oBhnI8UZQzTkAH1LMEtrBUmfpjS" },
+    { titulo: "Thor", categoria: "anthony-hopkins", subtipo: "2010", tipo: "Película", fichaTecnicaId: "thor-2011", poster: "https://image.tmdb.org/t/p/w500/prSfAi1xGrhLQNxVSUFh61xQ4Qy" },
+    { titulo: "The Rite", categoria: "anthony-hopkins", subtipo: "2010", tipo: "Película", fichaTecnicaId: "the-rite-2011", poster: "https://image.tmdb.org/t/p/w500/gRTxM95huMwIDfZBJWjuifMTfpx" },
+    { titulo: "Hitchcock", categoria: "anthony-hopkins", subtipo: "2010", tipo: "Película", fichaTecnicaId: "hitchcock-2012", poster: "https://image.tmdb.org/t/p/w500/zlG4QzB00VM6QHUmRkKaboCOgat" },
+    { titulo: "360", categoria: "anthony-hopkins", subtipo: "2010", tipo: "Película", fichaTecnicaId: "360-2012", poster: "https://image.tmdb.org/t/p/w500/xzI3p0c2oFRMx5fYQg2BoQzYCE0" },
+    { titulo: "Thor: The Dark World", categoria: "anthony-hopkins", subtipo: "2010", tipo: "Película", fichaTecnicaId: "thor-the-dark-world-2013", poster: "https://image.tmdb.org/t/p/w500/wp6OxE4poJ4G7c0U2ZIXasTSMR7" },
+    { titulo: "RED 2", categoria: "anthony-hopkins", subtipo: "2010", tipo: "Película", fichaTecnicaId: "red-2-2013", poster: "https://image.tmdb.org/t/p/w500/kMTG8jcjqFlq4A2GF3rpgbz73pF" },
+    { titulo: "Noah", categoria: "anthony-hopkins", subtipo: "2010", tipo: "Película", fichaTecnicaId: "noah-2014", poster: "https://image.tmdb.org/t/p/w500/vVLkHabnF5lVpCpqyhZBI5iCYMA" },
+    { titulo: "Kidnapping Mr. Heineken", categoria: "anthony-hopkins", subtipo: "2010", tipo: "Película", fichaTecnicaId: "kidnapping-mr-heineken-2015", poster: "https://image.tmdb.org/t/p/w500/6JAb9jQa4sONkutfqfR3I7LFpGd" },
+    { titulo: "Blackway", categoria: "anthony-hopkins", subtipo: "2010", tipo: "Película", fichaTecnicaId: "blackway-2015", poster: "https://image.tmdb.org/t/p/w500/e1ThQ0GGQ2IQ3bwSTR7mB406QV5" },
+    { titulo: "Collide", categoria: "anthony-hopkins", subtipo: "2010", tipo: "Película", fichaTecnicaId: "collide-2016", poster: "https://image.tmdb.org/t/p/w500/gVbAyw6GVvkgYH5nsBIrxOmeoia" },
+    { titulo: "Westworld", categoria: "anthony-hopkins", subtipo: "2010", tipo: "Serie", fichaTecnicaId: "westworld-2016-serie", poster: "https://image.tmdb.org/t/p/w500/8MfgyFHf7XEboZJPZXCIDqqiz6e.jpg" },
+    { titulo: "Misconduct", categoria: "anthony-hopkins", subtipo: "2010", tipo: "Película", fichaTecnicaId: "misconduct-2016", poster: "https://image.tmdb.org/t/p/w500/agQHIsW5nLbKS5exd79NhUw9uY8" },
+    { titulo: "The Dresser", categoria: "anthony-hopkins", subtipo: "2010", tipo: "Película", fichaTecnicaId: "the-dresser-2015", poster: "https://image.tmdb.org/t/p/w500/zu1RH6FJxRH3tavMrt1hSTSh6PP" },
+    { titulo: "Solace", categoria: "anthony-hopkins", subtipo: "2010", tipo: "Película", fichaTecnicaId: "solace-2015", poster: "https://image.tmdb.org/t/p/w500/pbcXpZgem8kgr90RwIUNAbC2ite" },
+    { titulo: "Thor: Ragnarok", categoria: "anthony-hopkins", subtipo: "2010", tipo: "Película", fichaTecnicaId: "thor-ragnarok-2017", poster: "https://image.tmdb.org/t/p/w500/rzRwTcFvttcN1ZpX2xv4j3tSdJu" },
+    { titulo: "Transformers: The Last Knight", categoria: "anthony-hopkins", subtipo: "2010", tipo: "Película", fichaTecnicaId: "transformers-the-last-knight-2017", poster: "https://image.tmdb.org/t/p/w500/s5HQf2Gb3lIO2cRcFwNL9sn1o1o" },
+    { titulo: "King Lear", categoria: "anthony-hopkins", subtipo: "2010", tipo: "Película", fichaTecnicaId: "king-lear-2018", poster: "https://image.tmdb.org/t/p/w500/dHd0YS1PGxjfZCVbYi9Hetg7zZd" },
+    { titulo: "The Two Popes", categoria: "anthony-hopkins", subtipo: "2010", tipo: "Película", fichaTecnicaId: "the-two-popes-2019", poster: "https://image.tmdb.org/t/p/w500/4d4mTSfDIFIbUbMLUfaKodvxYXA" },
+    { titulo: "The Father", categoria: "anthony-hopkins", subtipo: "2020", tipo: "Película", fichaTecnicaId: "the-father-2020", poster: "https://image.tmdb.org/t/p/w500/pr3bEQ517uMb5loLvjFQi8uLAsp" },
+    { titulo: "Elyse", categoria: "anthony-hopkins", subtipo: "2020", tipo: "Película", fichaTecnicaId: "elyse-2020", poster: "https://image.tmdb.org/t/p/w500/c2Yim2yCF8oGfRW7jOKcZ8MIrJN" },
+    { titulo: "The Virtuoso", categoria: "anthony-hopkins", subtipo: "2020", tipo: "Película", fichaTecnicaId: "the-virtuoso-2021", poster: "https://image.tmdb.org/t/p/w500/vXHzO26mJaOt4VO7ZFiM6No5ScT" },
+    { titulo: "Zero Contact", categoria: "anthony-hopkins", subtipo: "2020", tipo: "Película", fichaTecnicaId: "zero-contact-2022", poster: "https://image.tmdb.org/t/p/w500/r7HHBpntE8ygag10eiglEbkFDi" },
+    { titulo: "Armageddon Time", categoria: "anthony-hopkins", subtipo: "2020", tipo: "Película", fichaTecnicaId: "armageddon-time-2022", poster: "https://image.tmdb.org/t/p/w500/wMK717aDWhboXOiVbZ9sLBqLmKh" },
+    { titulo: "The Son", categoria: "anthony-hopkins", subtipo: "2020", tipo: "Película", fichaTecnicaId: "the-son-2022", poster: "https://image.tmdb.org/t/p/w500/hYR2doH3arnX0Y6WULuBPbtaLjN" },
+    { titulo: "One Life", categoria: "anthony-hopkins", subtipo: "2020", tipo: "Película", fichaTecnicaId: "one-life-2023", poster: "https://image.tmdb.org/t/p/w500/yvnIWt2j8VnDgwKJE2VMiFMa2Qo" },
+    { titulo: "Rebel Moon - Part One: A Child of Fire", categoria: "anthony-hopkins", subtipo: "2020", tipo: "Película", fichaTecnicaId: "rebel-moon-part-one-a-child-of-fire-2023", poster: "https://image.tmdb.org/t/p/w500/ui4DrH1cKk2vkHshcUcGt2lKxCm" },
+    { titulo: "Freud's Last Session", categoria: "anthony-hopkins", subtipo: "2020", tipo: "Película", fichaTecnicaId: "freuds-last-session-2023", poster: "https://image.tmdb.org/t/p/w500/mp7IBxFuvNZSVOOGESybvaPxd7y" },
+    { titulo: "Mary", categoria: "anthony-hopkins", subtipo: "2020", tipo: "Película", fichaTecnicaId: "mary-2024", poster: "https://image.tmdb.org/t/p/w500/wpApuf1xky92ug8n5mP5aP7DiDy" },
+    { titulo: "Rebel Moon - Part Two: The Scargiver", categoria: "anthony-hopkins", subtipo: "2020", tipo: "Película", fichaTecnicaId: "rebel-moon-part-two-the-scargiver-2024", poster: "https://image.tmdb.org/t/p/w500/95gnJZIk2rEkMO0Ch46x5CVjnms" },
+    { titulo: "Those About to Die", categoria: "anthony-hopkins", subtipo: "2020", tipo: "Serie", fichaTecnicaId: "those-about-to-die-2024-serie", poster: "https://image.tmdb.org/t/p/w500/gvz0m4MJ8sAj6yMcQdwN07bNjRY.jpg" },
+    { titulo: "Locked", categoria: "anthony-hopkins", subtipo: "2020", tipo: "Película", fichaTecnicaId: "locked-2025", poster: "https://image.tmdb.org/t/p/w500/hhkiqXpfpufwxVrdSftzeKIANl3" },
+    { titulo: "Avengers: Doomsday", categoria: "anthony-hopkins", subtipo: "2020", tipo: "Película", fichaTecnicaId: "avengers-doomsday-2026", poster: "https://image.tmdb.org/t/p/w500/jzPwsojjFStf5lR5Nm07w2hH56G" },
     { titulo: "Pennyworth", categoria: "emma-corrin", subtipo: "2010", tipo: "Serie", fichaTecnicaId: "pennyworth", poster: "https://image.tmdb.org/t/p/w500/sF14a0UUhdLmDMv5vQ3QudoM31w.jpg" },
     { titulo: "Misbehaviour", categoria: "emma-corrin", subtipo: "2020", tipo: "Película", fichaTecnicaId: "misbehaviour-2020", poster: "https://image.tmdb.org/t/p/w500/1whMBmSZgT6lQTuUooB9fAgOvR9.jpg" },
     { titulo: "The Crown", categoria: "emma-corrin", subtipo: "2020", tipo: "Serie", fichaTecnicaId: "the-crown-serie", poster: "https://image.tmdb.org/t/p/w500/7IbBxgYjpOp0i6BT1GRhrQ5EHBt.jpg" },
@@ -8556,6 +8640,16 @@ const colecciones = [
         peliculas: []
     },
     {
+        id: "anthony-hopkins",
+        titulo: "Anthony Hopkins",
+        categoria: "actores",
+        poster: "https://image.tmdb.org/t/p/w500/uS9m8OBk1A8eM9I042bx8XXpqAq",
+        esContenedor: true,
+        etiqueta: "Actor",
+        progresoCategoria: "anthony-hopkins",
+        peliculas: []
+    },
+    {
         id: "emma-corrin",
         titulo: "Emma Corrin",
         categoria: "actores",
@@ -13625,6 +13719,7 @@ function abrirColeccion(colId) {
         'ryan-reynolds': '.btn-filtro-ryanreynolds[data-tipo="2020"]',
         'samuel-l-jackson': '.btn-filtro-samuelljackson[data-tipo="2020"]',
         'pedro-pascal': '.btn-filtro-pedropascal[data-tipo="2020"]',
+        'anthony-hopkins': '.btn-filtro-anthonyhopkins[data-tipo="2020"]',
         'emma-corrin': '.btn-filtro-corrin[data-tipo="2020"]',
         'harrison-ford': '.btn-filtro-harrisonford[data-tipo="2020"]',
         'ewan-mcgregor': '.btn-filtro-mcgregor[data-tipo="2020"]',
@@ -14086,6 +14181,7 @@ function renderizarContenido() {
         "ryan-reynolds": "seccion-ryan-reynolds",
         "samuel-l-jackson": "seccion-samuel-l-jackson",
         "pedro-pascal": "seccion-pedro-pascal",
+        "anthony-hopkins": "seccion-anthony-hopkins",
         "emma-corrin": "seccion-emma-corrin",
         "harrison-ford": "seccion-harrison-ford",
         "ewan-mcgregor": "seccion-ewan-mcgregor",
@@ -16072,6 +16168,7 @@ var ORDEN_LANZAMIENTO_CARTILLAS = {
     "seccion-ryan-reynolds": {"Mayday": "2026-01-01", "Deadpool & Wolverine": "2024-01-01", "IF": "2024-05-17", "Ghosted": "2023-01-01", "Spirited": "2022-01-01", "The Adam Project": "2022-03-11", "Red Notice": "2021-11-05", "Free Guy": "2021-08-13", "Hitman's Wife's Bodyguard": "2021-06-16", "The Croods: A New Age": "2020-11-25", "6 Underground": "2019-01-01", "Fast & Furious Presents: Hobbs & Shaw": "2019-01-01", "Pokémon Detective Pikachu": "2019-01-01", "Deadpool 2": "2018-05-18", "Deadpool": "2016-01-01", "The Hitman's Bodyguard": "2017-01-01", "Life": "2017-01-01", "Criminal": "2016-04-15", "Self/less": "2015-07-10", "Mississippi Grind": "2015-09-25", "Woman in Gold": "2015-01-01", "The Captive": "2014-01-01", "The Voices": "2014-01-19", "R.I.P.D.": "2013-01-01", "Turbo": "2013-01-01", "The Croods": "2013-01-01", "Safe House": "2012-01-01", "The Change-Up": "2011-01-01", "Green Lantern": "2011-01-01", "Buried": "2010-09-24", "Paper Man": "2009-06-15", "The Proposal": "2009-06-19", "X-Men Origins: Wolverine": "2009-05-01", "Adventureland": "2009-04-03", "Fireflies in the Garden": "2011-10-11", "Chaos Theory": "2008-04-11", "Definitely, Maybe": "2008-02-14", "The Nines": "2007-01-21", "Smokin' Aces": "2006-01-01", "Just Friends": "2005-11-23", "Waiting...": "2005-10-07", "The Amityville Horror": "2005-01-01", "School of Life": "2005-02-19", "Blade: Trinity": "2004-01-01", "Harold & Kumar Go to White Castle": "2004-07-30", "Foolproof": "2003-01-01", "The In-Laws": "2003-05-23", "Buying the Cow": "2002-01-01", "National Lampoon's Van Wilder": "2002-03-29", "Finder's Fee": "2001-06-19", "Big Monster on Campus": "2000-10-17", "Dick": "1999-08-04", "Coming Soon": "1999-06-08", "The Alarmist": "1998-10-23", "Tourist Trap": "1998-04-05", "We All Fall Down": "1999-01-01", "Sabrina the Teenage Witch": "1996-04-07", "When Friendship Kills": "1996-02-19", "Serving in Silence: The Margarethe Cammermeyer Story": "1995-01-23", "My Name Is Kate": "1994-01-24", "Ordinary Magic": "1993-10-20", "Two Guys and a Girl": "1998-01-01", "Hillside": "1991-01-01"},
     "seccion-samuel-l-jackson": {"The Beast": "2026-01-01", "Just Play Dead": "2026-01-01", "Afterburn": "2025-01-01", "The Unholy Trinity": "2025-06-13", "The Piano Lesson": "2024-01-01", "The Garfield Movie": "2024-01-01", "Damaged": "2024-04-12", "Argylle": "2024-01-01", "The Marvels": "2023-01-01", "The Kill Room": "2023-09-28", "Paws of Fury: The Legend of Hank": "2022-01-01", "The Protégé": "2021-08-20", "Spiral: From the Book of Saw": "2021-05-14", "The Banker": "2020-01-01", "Star Wars: The Rise of Skywalker": "2019-01-01", "Captain Marvel": "2019-03-08", "Shaft": "2019-06-14", "Spider-Man: Far From Home": "2019-01-01", "Glass": "2019-01-18", "Incredibles 2": "2018-01-01", "Unicorn Store": "2019-04-05", "Kong: Skull Island": "2017-03-10", "xXx: Return of Xander Cage": "2017-01-01", "Miss Peregrine's Home for Peculiar Children": "2016-09-30", "Cell": "2016-07-08", "The Legend of Tarzan": "2016-01-01", "The Hateful Eight": "2015-01-01", "Chi-Raq": "2015-12-04", "Barely Lethal": "2015-05-29", "Kingsman: The Secret Service": "2015-01-01", "Big Game": "2014-01-01", "Kite": "2014-08-28", "RoboCop": "2014-02-12", "Reasonable Doubt": "2014-01-01", "Oldboy": "2013-11-27", "Django Unchained": "2012-01-01", "Zambezia": "2012-07-07", "The Samaritan": "2012-01-01", "Meeting Evil": "2012-05-03", "Arena": "2011-10-11", "Captain America: The First Avenger": "2011-07-22", "The Other Guys": "2010-08-06", "Unthinkable": "2010-01-01", "Mother and Child": "2009-11-07", "Astro Boy": "2009-10-23", "Soul Men": "2008-11-07", "Lakeview Terrace": "2008-09-19", "Jumper": "2008-02-14", "Cleaner": "2007-09-11", "1408": "2007-01-01", "Resurrecting the Champ": "2007-06-14", "Black Snake Moan": "2007-03-02", "Home of the Brave": "2006-12-15", "Snakes on a Plane": "2006-01-01", "Freedomland": "2006-01-01", "The Man": "2005-09-08", "Star Wars: Episode III - Revenge of the Sith": "2005-01-01", "xXx: State of the Union": "2005-01-01", "Coach Carter": "2005-01-01", "The Incredibles": "2004-01-01", "In My Country": "2004-01-01", "Kill Bill: Vol. 2": "2004-01-01", "Twisted": "2004-01-01", "S.W.A.T.": "2003-01-01", "Basic": "2003-04-18", "xXx": "2002-01-01", "No Good Deed": "2002-01-01", "Star Wars: Episode II - Attack of the Clones": "2002-05-16", "Changing Lanes": "2002-04-07", "The 51st State": "2001-01-01", "The Caveman's Valentine": "2001-01-19", "Unbreakable": "2000-01-01", "Shaft": "2000-06-15", "Rules of Engagement": "2000-01-01", "Deep Blue Sea": "1999-01-01", "Star Wars: Episode I - The Phantom Menace": "1999-05-19", "The Red Violin": "1998-01-01", "The Negotiator": "1998-01-01", "Sphere": "1998-01-01", "Jackie Brown": "1997-01-01", "Eve's Bayou": "1997-11-07", "One Eight Seven": "1997-07-29", "Hard Eight": "1997-02-28", "The Long Kiss Goodnight": "1996-01-01", "A Time to Kill": "1996-01-01", "The Great White Hype": "1996-05-03", "Die Hard: With a Vengeance": "1995-01-01", "Kiss of Death": "1995-04-21", "Losing Isaiah": "1995-03-17", "Pulp Fiction": "1994-01-01", "Fresh": "1994-08-24", "True Romance": "1993-01-01", "Jurassic Park": "1993-01-01", "Menace II Society": "1993-01-01", "Amos & Andrew": "1993-03-05", "National Lampoon's Loaded Weapon 1": "1993-02-04", "Patriot Games": "1992-01-01", "White Sands": "1992-04-24", "Juice": "1992-01-17", "Strictly Business": "1991-11-08", "Jungle Fever": "1991-06-07", "The Return of Superfly": "1990-11-09", "GoodFellas": "1990-01-01", "Mo' Better Blues": "1990-08-03", "Def by Temptation": "1990-03-23", "Do the Right Thing": "1989-01-01", "School Daze": "1988-02-12", "Avengers: Endgame": "2019-01-01", "The Hitman's Bodyguard": "2017-01-01", "Hitman's Wife's Bodyguard": "2021-06-16", "Turbo": "2013-01-01", "The Avengers": "2012-01-01", "Avengers: Age of Ultron": "2015-01-01", "Captain America: The Winter Soldier": "2014-01-01", "Iron Man 2": "2010-01-01", "The Spirit": "2008-12-25", "Secret Invasion": "2023-01-01", "The Last Days of Ptolemy Grey": "2022-01-01", "What If...?": "2021-01-01", "Afro Samurai": "2007-01-01"},
     "seccion-pedro-pascal": {"Avengers: Doomsday": "2026-01-01", "The Mandalorian and Grogu": "2026-01-01", "Behemoth!": "2026-01-01", "The Fantastic 4: First Steps": "2025-01-01", "Eddington": "2025-01-01", "Materialists": "2025-01-01", "The Uninvited": "2025-04-11", "Freaky Tales": "2025-04-04", "Gladiator II": "2024-01-01", "The Wild Robot": "2024-01-01", "Drive-Away Dolls": "2024-02-23", "Strange Way of Life": "2023-01-01", "The Unbearable Weight of Massive Talent": "2022-04-22", "The Bubble": "2022-01-01", "House Comes with a Bird": "2022-03-23", "We Can Be Heroes": "2020-12-25", "Wonder Woman 1984": "2020-01-01", "Triple Frontier": "2019-03-06", "If Beale Street Could Talk": "2018-12-14", "Prospect": "2018-01-01", "The Equalizer 2": "2018-01-01", "Kingsman: The Golden Circle": "2017-01-01", "The Great Wall": "2017-02-17", "Bloodsucking Bastards": "2015-09-04", "The Adjustment Bureau": "2011-03-04", "Burn Notice: The Fall of Sam Axe": "2011-04-17", "Hermanas": "2005-01-01", "Iris": "2009-04-30", "The Mandalorian": "2019-01-01", "The Book of Boba Fett": "2021-01-01", "The Last of Us": "2023-01-01", "Narcos": "2015-01-01", "Game of Thrones": "2011-01-01"},
+    "seccion-anthony-hopkins": {"Locked": "2025-01-01", "Mary": "2024-01-01", "Rebel Moon - Part Two: The Scargiver": "2024-01-01", "Freud's Last Session": "2023-12-22", "One Life": "2023-01-01", "Rebel Moon - Part One: A Child of Fire": "2023-01-01", "The Son": "2022-11-25", "Armageddon Time": "2022-10-28", "Zero Contact": "2022-05-27", "The Virtuoso": "2021-04-30", "The Father": "2020-01-01", "Elyse": "2020-12-04", "The Two Popes": "2019-11-27", "King Lear": "2018-01-01", "Thor: Ragnarok": "2017-01-01", "Transformers: The Last Knight": "2017-06-21", "Collide": "2016-01-01", "Misconduct": "2016-02-05", "The Dresser": "2016-05-30", "Blackway": "2015-10-03", "Solace": "2016-12-16", "Kidnapping Mr. Heineken": "2015-01-01", "Noah": "2014-01-01", "Thor: The Dark World": "2013-01-01", "RED 2": "2013-01-01", "Hitchcock": "2012-01-01", "360": "2012-01-01", "Thor": "2011-01-01", "The Rite": "2011-01-28", "You Will Meet a Tall Dark Stranger": "2010-09-22", "The Wolfman": "2010-02-12", "The City of Your Final Destination": "2009-03-21", "Beowulf": "2007-11-05", "Shortcut to Happiness": "2007-07-13", "Fracture": "2007-01-01", "Slipstream": "2007-02-10", "All the King's Men": "2006-09-10", "Bobby": "2006-09-05", "The World's Fastest Indian": "2005-12-07", "Proof": "2005-09-30", "Alexander": "2004-01-01", "The Human Stain": "2003-10-31", "Red Dragon": "2002-01-01", "Bad Company": "2002-06-07", "Hearts in Atlantis": "2001-09-28", "Hannibal": "2001-01-01", "Titus": "1999-01-01", "Instinct": "1999-06-04", "Meet Joe Black": "1998-11-12", "The Mask of Zorro": "1998-07-16", "Amistad": "1997-01-01", "The Edge": "1997-01-01", "Surviving Picasso": "1996-09-04", "August": "1996-08-08", "Nixon": "1995-12-22", "Legends of the Fall": "1994-01-01", "The Road to Wellville": "1994-10-28", "Shadowlands": "1993-12-25", "The Remains of the Day": "1993-01-01", "The Innocent": "1995-09-01", "Chaplin": "1992-01-01", "Bram Stoker's Dracula": "1992-01-01", "Howards End": "1992-01-01", "Spotswood": "1992-01-01", "Freejack": "1992-01-17", "The Silence of the Lambs": "1991-01-01", "Desperate Hours": "1990-10-05", "A Chorus of Disapproval": "1989-08-18", "84 Charing Cross Road": "1987-02-13", "The Bounty": "1984-05-04", "The Elephant Man": "1980-01-01", "A Change of Seasons": "1980-12-01", "Magic": "1978-11-08", "A Bridge Too Far": "1977-01-01", "Audrey Rose": "1977-04-06", "Juggernaut": "1974-01-01", "Young Winston": "1972-01-01", "When Eight Bells Toll": "1971-01-01", "The Looking Glass War": "1970-01-01", "The Lion in Winter": "1968-10-30", "International Velvet": "1978-07-19", "Avengers: Doomsday": "2026-01-01", "Westworld": "2016-01-01", "Those About to Die": "2024-01-01"},
     'seccion-isabela-merced': {
         'Spirit Untamed': '2021-06-04', 'Sweet Girl': '2021-08-20', 'Maya and the Three': '2021-10-22',
         'Spirit & Friends': '2022-02-12', 'Father of the Bride': '2022-06-16', 'Rosaline': '2022-10-14',
@@ -17311,6 +17408,13 @@ if(btnVolverSamuelLJackson) {
 const btnVolverPedroPascal = document.getElementById('btn-volver-pedro-pascal');
 if(btnVolverPedroPascal) {
     btnVolverPedroPascal.addEventListener('click', () => {
+        cambiarSeccion(document.getElementById('seccion-actores'));
+    });
+}
+
+const btnVolverAnthonyHopkins = document.getElementById('btn-volver-anthony-hopkins');
+if(btnVolverAnthonyHopkins) {
+    btnVolverAnthonyHopkins.addEventListener('click', () => {
         cambiarSeccion(document.getElementById('seccion-actores'));
     });
 }
@@ -22259,6 +22363,18 @@ if (btnVolverFichaHawkeyeSerie) {
     }
 });
 
+["locked-2025", "mary-2024", "rebel-moon-part-two-the-scargiver-2024", "freuds-last-session-2023", "one-life-2023", "rebel-moon-part-one-a-child-of-fire-2023", "zero-contact-2022", "the-virtuoso-2021", "elyse-2020", "the-two-popes-2019", "transformers-the-last-knight-2017", "collide-2016", "the-dresser-2015", "blackway-2015", "kidnapping-mr-heineken-2015", "red-2-2013", "360-2012", "the-rite-2011", "you-will-meet-a-tall-dark-stranger-2010", "the-wolfman-2010", "the-city-of-your-final-destination-2009", "beowulf-2007", "shortcut-to-happiness-2007", "fracture-2007", "slipstream-2007", "bobby-2006", "the-worlds-fastest-indian-2005", "proof-2005", "the-human-stain-2003", "red-dragon-2002", "bad-company-2002", "hearts-in-atlantis-2001", "hannibal-2001", "titus-1999", "instinct-1999", "meet-joe-black-1998", "the-mask-of-zorro-1998", "amistad-1997", "the-edge-1997", "surviving-picasso-1996", "august-1996", "nixon-1995", "legends-of-the-fall-1994", "the-road-to-wellville-1994", "shadowlands-1993", "the-remains-of-the-day-1993", "the-innocent-1993", "chaplin-1992", "howards-end-1992", "spotswood-1992", "freejack-1992", "the-silence-of-the-lambs-1991", "desperate-hours-1990", "a-chorus-of-disapproval-1989", "84-charing-cross-road-1987", "the-bounty-1984", "the-elephant-man-1980", "a-change-of-seasons-1980", "magic-1978", "a-bridge-too-far-1977", "audrey-rose-1977", "juggernaut-1974", "young-winston-1972", "when-eight-bells-toll-1971", "the-looking-glass-war-1970", "the-lion-in-winter-1968", "international-velvet-1978", "westworld-2016-serie", "those-about-to-die-2024-serie"].forEach(id => {
+    const btn = document.getElementById('btn-volver-ficha-' + id);
+    if (btn) {
+        btn.addEventListener('click', () => {
+            const seccionFicha = document.getElementById('seccion-ficha-' + id);
+            const idOrigen = seccionFicha ? seccionFicha.dataset.origen : '';
+            const seccionOrigen = idOrigen ? document.getElementById(idOrigen) : null;
+            cambiarSeccion(seccionOrigen || document.getElementById('seccion-anthony-hopkins'));
+        });
+    }
+});
+
 ["parks-and-recreation-serie", "moneyball-2011", "passengers-2016"].forEach(id => {
     const btn = document.getElementById('btn-volver-ficha-' + id);
     if (btn) {
@@ -22657,6 +22773,75 @@ const btnVolverFichaLegoJurassicWorld = document.getElementById('btn-volver-fich
 // nueva, mientras el juego ya esté agregado a alguna colección.
 // ==========================================
 const FICHAS_TECNICAS_TITULOS = {
+    "locked-2025": "Locked",
+    "mary-2024": "Mary",
+    "rebel-moon-part-two-the-scargiver-2024": "Rebel Moon - Part Two: The Scargiver",
+    "freuds-last-session-2023": "Freud's Last Session",
+    "one-life-2023": "One Life",
+    "rebel-moon-part-one-a-child-of-fire-2023": "Rebel Moon - Part One: A Child of Fire",
+    "zero-contact-2022": "Zero Contact",
+    "the-virtuoso-2021": "The Virtuoso",
+    "elyse-2020": "Elyse",
+    "the-two-popes-2019": "The Two Popes",
+    "transformers-the-last-knight-2017": "Transformers: The Last Knight",
+    "collide-2016": "Collide",
+    "the-dresser-2015": "The Dresser",
+    "blackway-2015": "Blackway",
+    "kidnapping-mr-heineken-2015": "Kidnapping Mr. Heineken",
+    "red-2-2013": "RED 2",
+    "360-2012": "360",
+    "the-rite-2011": "The Rite",
+    "you-will-meet-a-tall-dark-stranger-2010": "You Will Meet a Tall Dark Stranger",
+    "the-wolfman-2010": "The Wolfman",
+    "the-city-of-your-final-destination-2009": "The City of Your Final Destination",
+    "beowulf-2007": "Beowulf",
+    "shortcut-to-happiness-2007": "Shortcut to Happiness",
+    "fracture-2007": "Fracture",
+    "slipstream-2007": "Slipstream",
+    "bobby-2006": "Bobby",
+    "the-worlds-fastest-indian-2005": "The World's Fastest Indian",
+    "proof-2005": "Proof",
+    "the-human-stain-2003": "The Human Stain",
+    "red-dragon-2002": "Red Dragon",
+    "bad-company-2002": "Bad Company",
+    "hearts-in-atlantis-2001": "Hearts in Atlantis",
+    "hannibal-2001": "Hannibal",
+    "titus-1999": "Titus",
+    "instinct-1999": "Instinct",
+    "meet-joe-black-1998": "Meet Joe Black",
+    "the-mask-of-zorro-1998": "The Mask of Zorro",
+    "amistad-1997": "Amistad",
+    "the-edge-1997": "The Edge",
+    "surviving-picasso-1996": "Surviving Picasso",
+    "august-1996": "August",
+    "nixon-1995": "Nixon",
+    "legends-of-the-fall-1994": "Legends of the Fall",
+    "the-road-to-wellville-1994": "The Road to Wellville",
+    "shadowlands-1993": "Shadowlands",
+    "the-remains-of-the-day-1993": "The Remains of the Day",
+    "the-innocent-1993": "The Innocent",
+    "chaplin-1992": "Chaplin",
+    "howards-end-1992": "Howards End",
+    "spotswood-1992": "Spotswood",
+    "freejack-1992": "Freejack",
+    "the-silence-of-the-lambs-1991": "The Silence of the Lambs",
+    "desperate-hours-1990": "Desperate Hours",
+    "a-chorus-of-disapproval-1989": "A Chorus of Disapproval",
+    "84-charing-cross-road-1987": "84 Charing Cross Road",
+    "the-bounty-1984": "The Bounty",
+    "the-elephant-man-1980": "The Elephant Man",
+    "a-change-of-seasons-1980": "A Change of Seasons",
+    "magic-1978": "Magic",
+    "a-bridge-too-far-1977": "A Bridge Too Far",
+    "audrey-rose-1977": "Audrey Rose",
+    "juggernaut-1974": "Juggernaut",
+    "young-winston-1972": "Young Winston",
+    "when-eight-bells-toll-1971": "When Eight Bells Toll",
+    "the-looking-glass-war-1970": "The Looking Glass War",
+    "the-lion-in-winter-1968": "The Lion in Winter",
+    "international-velvet-1978": "International Velvet",
+    "westworld-2016-serie": "Westworld",
+    "those-about-to-die-2024-serie": "Those About to Die",
     "avengers-doomsday-2026": "Avengers: Doomsday",
     "the-mandalorian-and-grogu-2026": "The Mandalorian and Grogu",
     "behemoth-2026": "Behemoth!",
@@ -25217,6 +25402,765 @@ function inyectarReparto(seccionFichaId, elenco, director) {
 }
 
 const REPARTO_PELICULAS = {
+    "locked-2025": {
+        director: "David Yarovesky",
+        elenco: [
+            { actor: "Bill Skarsgård", personaje: "Eddie Barrish" },
+            { actor: "Anthony Hopkins", personaje: "William" },
+            { actor: "Ashley Cartwright", personaje: "Sarah" },
+            { actor: "Michael Eklund", personaje: "Karl" },
+            { actor: "Navid Charkhi", personaje: "Butter" },
+            { actor: "Sofia Tesema", personaje: "Lipstick Woman" }
+        ]
+    },
+    "mary-2024": {
+        director: "D.J. Caruso",
+        elenco: [
+            { actor: "Noa Cohen", personaje: "Mary" },
+            { actor: "Ido Tako", personaje: "Joseph" },
+            { actor: "Anthony Hopkins", personaje: "King Herod" },
+            { actor: "Ori Pfeffer", personaje: "Joachim" },
+            { actor: "Hilla Vidor", personaje: "Anne" },
+            { actor: "Dudley O'Shaughnessy", personaje: "Gabriel" }
+        ]
+    },
+    "rebel-moon-part-two-the-scargiver-2024": {
+        director: "Zack Snyder",
+        elenco: [
+            { actor: "Sofia Boutella", personaje: "Kora / Arthelais" },
+            { actor: "Djimon Hounsou", personaje: "Titus" },
+            { actor: "Ed Skrein", personaje: "Atticus Noble" },
+            { actor: "Michiel Huisman", personaje: "Gunnar" },
+            { actor: "Bae Doona", personaje: "Nemesis" },
+            { actor: "Staz Nair", personaje: "Tarak" },
+            { actor: "Anthony Hopkins", personaje: "Jimmy (voz)" }
+        ]
+    },
+    "freuds-last-session-2023": {
+        director: "Matt Brown",
+        elenco: [
+            { actor: "Anthony Hopkins", personaje: "Sigmund Freud" },
+            { actor: "Matthew Goode", personaje: "C. S. Lewis" },
+            { actor: "Liv Lisa Fries", personaje: "Anna Freud" },
+            { actor: "Jodi Balfour", personaje: "Dorothy Burlingham" },
+            { actor: "Jeremy Northam", personaje: "Ernest Jones" },
+            { actor: "Stephen Campbell Moore", personaje: "J. R. R. Tolkien" }
+        ]
+    },
+    "one-life-2023": {
+        director: "James Hawes",
+        elenco: [
+            { actor: "Anthony Hopkins", personaje: "Nicholas Winton" },
+            { actor: "Johnny Flynn", personaje: "Nicholas Winton joven" },
+            { actor: "Lena Olin", personaje: "Grete Winton" },
+            { actor: "Romola Garai", personaje: "Doreen Warriner" },
+            { actor: "Alex Sharp", personaje: "Trevor Chadwick" },
+            { actor: "Jonathan Pryce", personaje: "Martin Blake" }
+        ]
+    },
+    "rebel-moon-part-one-a-child-of-fire-2023": {
+        director: "Zack Snyder",
+        elenco: [
+            { actor: "Sofia Boutella", personaje: "Kora / Arthelais" },
+            { actor: "Djimon Hounsou", personaje: "Titus" },
+            { actor: "Ed Skrein", personaje: "Atticus Noble" },
+            { actor: "Michiel Huisman", personaje: "Gunnar" },
+            { actor: "Bae Doona", personaje: "Nemesis" },
+            { actor: "Ray Fisher", personaje: "Darrian Bloodaxe" },
+            { actor: "Anthony Hopkins", personaje: "Jimmy (voz)" }
+        ]
+    },
+    "zero-contact-2022": {
+        director: "Rick Dugdale",
+        elenco: [
+            { actor: "Anthony Hopkins", personaje: "Finley Hart" },
+            { actor: "Chris Brochu", personaje: "Sam Hart" },
+            { actor: "Aleks Paunovic", personaje: "Trevor" },
+            { actor: "TJ Kayama", personaje: "Riku" },
+            { actor: "Martin Stenmarck", personaje: "Hakan" },
+            { actor: "Rukiya Bernard", personaje: "Taylor" }
+        ]
+    },
+    "the-virtuoso-2021": {
+        director: "Nick Stagliano",
+        elenco: [
+            { actor: "Anthony Hopkins", personaje: "El Mentor" },
+            { actor: "Anson Mount", personaje: "El Virtuoso" },
+            { actor: "Abbie Cornish", personaje: "La Camarera" },
+            { actor: "Diora Baird", personaje: "Novia de Johnnie" },
+            { actor: "Eddie Marsan", personaje: "El Solitario" },
+            { actor: "David Morse", personaje: "El Ayudante del sheriff" }
+        ]
+    },
+    "elyse-2020": {
+        director: "Stella Hopkins",
+        elenco: [
+            { actor: "Anthony Hopkins", personaje: "Dr. Philip Lewis" },
+            { actor: "Lisa Pepper", personaje: "Elyse Bridges" },
+            { actor: "Aaron Tucker", personaje: "Steven Bridges" },
+            { actor: "Tara Arroyave", personaje: "Carmen Luna" },
+            { actor: "Fran Tucker", personaje: "Goldie Madison" },
+            { actor: "Anthony Apel", personaje: "David Gabriel" }
+        ]
+    },
+    "the-two-popes-2019": {
+        director: "Fernando Meirelles",
+        elenco: [
+            { actor: "Jonathan Pryce", personaje: "Jorge Bergoglio / Papa Francisco" },
+            { actor: "Anthony Hopkins", personaje: "Joseph Ratzinger / Papa Benedicto XVI" },
+            { actor: "Juan Minujín", personaje: "Jorge Bergoglio joven" },
+            { actor: "Luis Gnecco", personaje: "Cardenal Hummes" },
+            { actor: "Cristina Banegas", personaje: "Lisabetta" },
+            { actor: "María Ucedo", personaje: "Esther Ballestrina" }
+        ]
+    },
+    "transformers-the-last-knight-2017": {
+        director: "Michael Bay",
+        elenco: [
+            { actor: "Mark Wahlberg", personaje: "Cade Yeager" },
+            { actor: "Laura Haddock", personaje: "Viviane Wembly" },
+            { actor: "Peter Cullen", personaje: "Optimus Prime (voz)" },
+            { actor: "Anthony Hopkins", personaje: "Sir Edmund Burton" },
+            { actor: "Erik Aadahl", personaje: "Bumblebee (voz)" },
+            { actor: "Josh Duhamel", personaje: "Coronel William Lennox" }
+        ]
+    },
+    "collide-2016": {
+        director: "Eran Creevy",
+        elenco: [
+            { actor: "Nicholas Hoult", personaje: "Casey Stein" },
+            { actor: "Felicity Jones", personaje: "Juliette Marne" },
+            { actor: "Anthony Hopkins", personaje: "Hagen Kahl" },
+            { actor: "Ben Kingsley", personaje: "Geran" },
+            { actor: "Marwan Kenzari", personaje: "Matthias" },
+            { actor: "Aleksandar Jovanović", personaje: "Jonas" }
+        ]
+    },
+    "the-dresser-2015": {
+        director: "Richard Eyre",
+        elenco: [
+            { actor: "Ian McKellen", personaje: "Norman" },
+            { actor: "Anthony Hopkins", personaje: "Sir" },
+            { actor: "Emily Watson", personaje: "Su Señoría" },
+            { actor: "Vanessa Kirby", personaje: "Irene" },
+            { actor: "Sarah Lancashire", personaje: "Madge" },
+            { actor: "Edward Fox", personaje: "Thornton" }
+        ]
+    },
+    "blackway-2015": {
+        director: "Daniel Alfredson",
+        elenco: [
+            { actor: "Anthony Hopkins", personaje: "Lester" },
+            { actor: "Julia Stiles", personaje: "Lillian" },
+            { actor: "Alexander Ludwig", personaje: "Nate" },
+            { actor: "Ray Liotta", personaje: "Richard Blackway" },
+            { actor: "Steve Bacic", personaje: "Fitzgerald" },
+            { actor: "Lochlyn Munro", personaje: "Murdoch" }
+        ]
+    },
+    "kidnapping-mr-heineken-2015": {
+        director: "Daniel Alfredson",
+        elenco: [
+            { actor: "Anthony Hopkins", personaje: "Freddy Heineken" },
+            { actor: "Jim Sturgess", personaje: "Cor Van Hout" },
+            { actor: "Sam Worthington", personaje: "Willem Holleeder" },
+            { actor: "Ryan Kwanten", personaje: "Jan 'Cat' Boellard" },
+            { actor: "Mark van Eeuwen", personaje: "Frans 'Spikes' Meijer" },
+            { actor: "Thomas Cocquerel", personaje: "Martin 'Brakes' Erkamps" }
+        ]
+    },
+    "red-2-2013": {
+        director: "Dean Parisot",
+        elenco: [
+            { actor: "Bruce Willis", personaje: "Frank Moses" },
+            { actor: "John Malkovich", personaje: "Marvin Boggs" },
+            { actor: "Mary-Louise Parker", personaje: "Sarah Ross" },
+            { actor: "Dan Jeannotte", personaje: "Joven agente del FBI" },
+            { actor: "Anthony Hopkins", personaje: "Bailey" },
+            { actor: "Helen Mirren", personaje: "Victoria" }
+        ]
+    },
+    "360-2012": {
+        director: "Fernando Meirelles",
+        elenco: [
+            { actor: "Rachel Weisz", personaje: "Rose" },
+            { actor: "Jude Law", personaje: "Michael Daly" },
+            { actor: "Ben Foster", personaje: "Tyler" },
+            { actor: "Anthony Hopkins", personaje: "John" },
+            { actor: "Moritz Bleibtreu", personaje: "El vendedor" },
+            { actor: "Gabriela Marcinková", personaje: "Anna" }
+        ]
+    },
+    "the-rite-2011": {
+        director: "Mikael Håfström",
+        elenco: [
+            { actor: "Anthony Hopkins", personaje: "Padre Lucas Trevant" },
+            { actor: "Colin O'Donoghue", personaje: "Michael Kovak" },
+            { actor: "Alice Braga", personaje: "Angeline" },
+            { actor: "Rutger Hauer", personaje: "Istvan Kovak" },
+            { actor: "Ciarán Hinds", personaje: "Padre Xavier" },
+            { actor: "Toby Jones", personaje: "Padre Matthew" }
+        ]
+    },
+    "you-will-meet-a-tall-dark-stranger-2010": {
+        director: "Woody Allen",
+        elenco: [
+            { actor: "Antonio Banderas", personaje: "Greg" },
+            { actor: "Josh Brolin", personaje: "Roy" },
+            { actor: "Anthony Hopkins", personaje: "Alfie" },
+            { actor: "Gemma Jones", personaje: "Helena Shepridge" },
+            { actor: "Freida Pinto", personaje: "Dia" },
+            { actor: "Lucy Punch", personaje: "Charmaine" }
+        ]
+    },
+    "the-wolfman-2010": {
+        director: "Joe Johnston",
+        elenco: [
+            { actor: "Benicio del Toro", personaje: "Lawrence Talbot" },
+            { actor: "Anthony Hopkins", personaje: "Sir John Talbot" },
+            { actor: "Emily Blunt", personaje: "Gwen Conliffe" },
+            { actor: "Hugo Weaving", personaje: "Inspector Francis Abberline" },
+            { actor: "Geraldine Chaplin", personaje: "Maleva" },
+            { actor: "Art Malik", personaje: "Singh" }
+        ]
+    },
+    "the-city-of-your-final-destination-2009": {
+        director: "James Ivory",
+        elenco: [
+            { actor: "Omar Metwally", personaje: "Omar Razaghi" },
+            { actor: "Anthony Hopkins", personaje: "Adam Gund" },
+            { actor: "Alexandra Maria Lara", personaje: "Deirdre Rothemund" },
+            { actor: "Charlotte Gainsbourg", personaje: "Arden Langdon" },
+            { actor: "Laura Linney", personaje: "Caroline Gund" },
+            { actor: "Norma Aleandro", personaje: "Sra. Van Euwen" }
+        ]
+    },
+    "beowulf-2007": {
+        director: "Robert Zemeckis",
+        elenco: [
+            { actor: "Ray Winstone", personaje: "Beowulf / El Hombre Dorado / Dragón" },
+            { actor: "Angelina Jolie", personaje: "Madre de Grendel" },
+            { actor: "Anthony Hopkins", personaje: "Hrothgar (voz)" },
+            { actor: "John Malkovich", personaje: "Unferth (voz)" },
+            { actor: "Robin Wright", personaje: "Wealthow (voz)" },
+            { actor: "Brendan Gleeson", personaje: "Wiglaf (voz)" }
+        ]
+    },
+    "shortcut-to-happiness-2007": {
+        director: "Alec Baldwin",
+        elenco: [
+            { actor: "Alec Baldwin", personaje: "Bez Stone" },
+            { actor: "Jennifer Love Hewitt", personaje: "El Diablo" },
+            { actor: "Anthony Hopkins", personaje: "Daniel Webster" },
+            { actor: "Dan Aykroyd", personaje: "Julius Jensen" },
+            { actor: "Kim Cattrall", personaje: "Constance Hurry" },
+            { actor: "Barry Miller", personaje: "Mike Weiss" }
+        ]
+    },
+    "fracture-2007": {
+        director: "Gregory Hoblit",
+        elenco: [
+            { actor: "Anthony Hopkins", personaje: "Ted Crawford" },
+            { actor: "Ryan Gosling", personaje: "Willy Beachum" },
+            { actor: "David Strathairn", personaje: "Joe Lobruto" },
+            { actor: "Rosamund Pike", personaje: "Nikki Gardner" },
+            { actor: "Embeth Davidtz", personaje: "Jennifer Crawford" },
+            { actor: "Billy Burke", personaje: "Rob Nunally" }
+        ]
+    },
+    "slipstream-2007": {
+        director: "Anthony Hopkins",
+        elenco: [
+            { actor: "Anthony Hopkins", personaje: "Felix Bonhoeffer" },
+            { actor: "Stella Arroyave", personaje: "Gina" },
+            { actor: "Lana Antonova", personaje: "Lily" },
+            { actor: "Lindsay Barth", personaje: "Hermana de Shelly" },
+            { actor: "Michael Clarke Duncan", personaje: "Mort / Phil Henderson / Patrullero" },
+            { actor: "S. Epatha Merkerson", personaje: "Bonnie" }
+        ]
+    },
+    "bobby-2006": {
+        director: "Emilio Estevez",
+        elenco: [
+            { actor: "Anthony Hopkins", personaje: "John Casey" },
+            { actor: "William H. Macy", personaje: "Paul Ebbers" },
+            { actor: "Harry Belafonte", personaje: "Nelson" },
+            { actor: "Freddy Rodríguez", personaje: "José Rojas" },
+            { actor: "Laurence Fishburne", personaje: "Edward Robinson" },
+            { actor: "Heather Graham", personaje: "Angela" }
+        ]
+    },
+    "the-worlds-fastest-indian-2005": {
+        director: "Roger Donaldson",
+        elenco: [
+            { actor: "Anthony Hopkins", personaje: "Burt Munro" },
+            { actor: "Walton Goggins", personaje: "Marty Dickerson" },
+            { actor: "Diane Ladd", personaje: "Ada" },
+            { actor: "Bruce Greenwood", personaje: "Jerry" },
+            { actor: "Iain Rea", personaje: "George" },
+            { actor: "Tessa Mitchell", personaje: "Sarah" }
+        ]
+    },
+    "proof-2005": {
+        director: "John Madden",
+        elenco: [
+            { actor: "Gwyneth Paltrow", personaje: "Catherine Llewellyn" },
+            { actor: "Anthony Hopkins", personaje: "Robert Llewellyn" },
+            { actor: "Jake Gyllenhaal", personaje: "Harold 'Hal' Dobbs" },
+            { actor: "Hope Davis", personaje: "Claire Llewellyn" },
+            { actor: "Danny McCarthy", personaje: "Policía" },
+            { actor: "Tobiasz Daszkiewicz", personaje: "Chofer de limusina" }
+        ]
+    },
+    "the-human-stain-2003": {
+        director: "Robert Benton",
+        elenco: [
+            { actor: "Anthony Hopkins", personaje: "Coleman Silk" },
+            { actor: "Nicole Kidman", personaje: "Faunia Farley" },
+            { actor: "Ed Harris", personaje: "Lester Farley" },
+            { actor: "Gary Sinise", personaje: "Nathan Zuckerman" },
+            { actor: "Wentworth Miller", personaje: "Coleman Silk joven" },
+            { actor: "Jacinda Barrett", personaje: "Steena Paulsson" }
+        ]
+    },
+    "red-dragon-2002": {
+        director: "Brett Ratner",
+        elenco: [
+            { actor: "Edward Norton", personaje: "Will Graham" },
+            { actor: "Anthony Hopkins", personaje: "Hannibal Lecter" },
+            { actor: "Ralph Fiennes", personaje: "Francis Dolarhyde" },
+            { actor: "Emily Watson", personaje: "Reba McClane" },
+            { actor: "Harvey Keitel", personaje: "Jack Crawford" },
+            { actor: "Philip Seymour Hoffman", personaje: "Freddy Lounds" }
+        ]
+    },
+    "bad-company-2002": {
+        director: "Joel Schumacher",
+        elenco: [
+            { actor: "Anthony Hopkins", personaje: "Oakes" },
+            { actor: "Chris Rock", personaje: "Jake Hayes / Kevin Pope" },
+            { actor: "Gabriel Macht", personaje: "Seale" },
+            { actor: "Peter Stormare", personaje: "Adrik Vas" },
+            { actor: "John Slattery", personaje: "Roland Yates" },
+            { actor: "Kerry Washington", personaje: "Julie" }
+        ]
+    },
+    "hearts-in-atlantis-2001": {
+        director: "Scott Hicks",
+        elenco: [
+            { actor: "Anthony Hopkins", personaje: "Ted Brautigan" },
+            { actor: "Anton Yelchin", personaje: "Robert 'Bobby' Garfield" },
+            { actor: "Hope Davis", personaje: "Elizabeth 'Liz' Garfield" },
+            { actor: "Mika Boorem", personaje: "Carol Gerber" },
+            { actor: "David Morse", personaje: "Bobby Garfield adulto" },
+            { actor: "Alan Tudyk", personaje: "Monte Man" }
+        ]
+    },
+    "hannibal-2001": {
+        director: "Ridley Scott",
+        elenco: [
+            { actor: "Anthony Hopkins", personaje: "Dr. Hannibal Lecter" },
+            { actor: "Julianne Moore", personaje: "Clarice M. Starling" },
+            { actor: "Gary Oldman", personaje: "Mason Verger" },
+            { actor: "Ray Liotta", personaje: "Paul Krendler" },
+            { actor: "Giancarlo Giannini", personaje: "Insp. Renaldo Pazzi" },
+            { actor: "Željko Ivanek", personaje: "Dr. Cordell Doemling" }
+        ]
+    },
+    "titus-1999": {
+        director: "Julie Taymor",
+        elenco: [
+            { actor: "Anthony Hopkins", personaje: "Titus Andronicus" },
+            { actor: "Jessica Lange", personaje: "Tamora" },
+            { actor: "Jonathan Rhys Meyers", personaje: "Chiron" },
+            { actor: "Matthew Rhys", personaje: "Demetrio" },
+            { actor: "Harry Lennix", personaje: "Aaron" },
+            { actor: "Angus Macfadyen", personaje: "Lucio" }
+        ]
+    },
+    "instinct-1999": {
+        director: "Jon Turteltaub",
+        elenco: [
+            { actor: "Anthony Hopkins", personaje: "Dr. Ethan Powell" },
+            { actor: "Cuba Gooding Jr.", personaje: "Dr. Theo Caulder" },
+            { actor: "Donald Sutherland", personaje: "Ben Hillard" },
+            { actor: "Maura Tierney", personaje: "Lynn Powell" },
+            { actor: "George Dzundza", personaje: "Dr. John Murray" },
+            { actor: "John Ashton", personaje: "Guardia Dacks" }
+        ]
+    },
+    "meet-joe-black-1998": {
+        director: "Martin Brest",
+        elenco: [
+            { actor: "Brad Pitt", personaje: "Joe Black / Joven en la cafetería" },
+            { actor: "Anthony Hopkins", personaje: "William Parrish" },
+            { actor: "Claire Forlani", personaje: "Susan Parrish" },
+            { actor: "Jake Weber", personaje: "Drew" },
+            { actor: "Marcia Gay Harden", personaje: "Allison" },
+            { actor: "Jeffrey Tambor", personaje: "Quince" }
+        ]
+    },
+    "the-mask-of-zorro-1998": {
+        director: "Martin Campbell",
+        elenco: [
+            { actor: "Antonio Banderas", personaje: "Alejandro Murrieta / Zorro" },
+            { actor: "Anthony Hopkins", personaje: "Don Diego de la Vega / Zorro" },
+            { actor: "Catherine Zeta-Jones", personaje: "Elena Montero / Elena Murrieta" },
+            { actor: "Stuart Wilson", personaje: "Don Rafael Montero" },
+            { actor: "Matt Letscher", personaje: "Capitán Harrison Love" },
+            { actor: "L.Q. Jones", personaje: "Three-Fingered Jack" }
+        ]
+    },
+    "amistad-1997": {
+        director: "Steven Spielberg",
+        elenco: [
+            { actor: "Morgan Freeman", personaje: "Theodore Joadson" },
+            { actor: "Nigel Hawthorne", personaje: "Martin Van Buren" },
+            { actor: "Anthony Hopkins", personaje: "John Quincy Adams" },
+            { actor: "Djimon Hounsou", personaje: "Cinque" },
+            { actor: "Matthew McConaughey", personaje: "Roger Sherman Baldwin" },
+            { actor: "David Paymer", personaje: "Secretario John Forsyth" }
+        ]
+    },
+    "the-edge-1997": {
+        director: "Lee Tamahori",
+        elenco: [
+            { actor: "Anthony Hopkins", personaje: "Charles Morse" },
+            { actor: "Alec Baldwin", personaje: "Robert Green" },
+            { actor: "Elle Macpherson", personaje: "Mickey Morse" },
+            { actor: "Harold Perrineau", personaje: "Stephen" },
+            { actor: "L.Q. Jones", personaje: "Styles" },
+            { actor: "Kathleen Wilhoite", personaje: "Ginny" }
+        ]
+    },
+    "surviving-picasso-1996": {
+        director: "James Ivory",
+        elenco: [
+            { actor: "Anthony Hopkins", personaje: "Pablo Picasso" },
+            { actor: "Natascha McElhone", personaje: "Françoise Gilot" },
+            { actor: "Julianne Moore", personaje: "Dora Maar" },
+            { actor: "Joss Ackland", personaje: "Henri Matisse" },
+            { actor: "Joan Plowright", personaje: "Abuela de Françoise" },
+            { actor: "Dennis Boutsikaris", personaje: "Kootz" }
+        ]
+    },
+    "august-1996": {
+        director: "Anthony Hopkins",
+        elenco: [
+            { actor: "Anthony Hopkins", personaje: "Ieuan Davies" },
+            { actor: "Leslie Phillips", personaje: "Profesor Alexander Blathwaite" },
+            { actor: "Kate Burton", personaje: "Helen Blathwaite" },
+            { actor: "Gawn Grainger", personaje: "Dr. Michael Lloyd" },
+            { actor: "Rhian Morgan", personaje: "Sian Blathwaite" },
+            { actor: "Hugh Lloyd", personaje: "Prosser" }
+        ]
+    },
+    "nixon-1995": {
+        director: "Oliver Stone",
+        elenco: [
+            { actor: "Anthony Hopkins", personaje: "Richard Nixon" },
+            { actor: "Joan Allen", personaje: "Pat Nixon" },
+            { actor: "Powers Boothe", personaje: "Alexander Haig" },
+            { actor: "Ed Harris", personaje: "E. Howard Hunt" },
+            { actor: "Bob Hoskins", personaje: "J. Edgar Hoover" },
+            { actor: "E.G. Marshall", personaje: "John Mitchell" }
+        ]
+    },
+    "legends-of-the-fall-1994": {
+        director: "Edward Zwick",
+        elenco: [
+            { actor: "Brad Pitt", personaje: "Tristan Ludlow" },
+            { actor: "Anthony Hopkins", personaje: "Coronel William Ludlow" },
+            { actor: "Aidan Quinn", personaje: "Alfred Ludlow" },
+            { actor: "Julia Ormond", personaje: "Susannah Fincannon Ludlow" },
+            { actor: "Henry Thomas", personaje: "Samuel Ludlow" },
+            { actor: "Karina Lombard", personaje: "Isabel Two Decker Ludlow" }
+        ]
+    },
+    "the-road-to-wellville-1994": {
+        director: "Alan Parker",
+        elenco: [
+            { actor: "Anthony Hopkins", personaje: "Dr. John Harvey Kellogg" },
+            { actor: "Bridget Fonda", personaje: "Eleanor Lightbody" },
+            { actor: "Matthew Broderick", personaje: "William Lightbody" },
+            { actor: "John Cusack", personaje: "Charles Ossining" },
+            { actor: "Dana Carvey", personaje: "George Kellogg" },
+            { actor: "Michael Lerner", personaje: "Goodloe Bender" }
+        ]
+    },
+    "shadowlands-1993": {
+        director: "Richard Attenborough",
+        elenco: [
+            { actor: "Anthony Hopkins", personaje: "C. S. 'Jack' Lewis" },
+            { actor: "Debra Winger", personaje: "Joy Gresham" },
+            { actor: "Edward Hardwicke", personaje: "Warnie Lewis" },
+            { actor: "John Wood", personaje: "Christopher Riley" },
+            { actor: "Michael Denison", personaje: "Harry Harrington" },
+            { actor: "Peter Firth", personaje: "Dr. Craig" }
+        ]
+    },
+    "the-remains-of-the-day-1993": {
+        director: "James Ivory",
+        elenco: [
+            { actor: "Anthony Hopkins", personaje: "James Stevens" },
+            { actor: "Emma Thompson", personaje: "Srta. Kenton" },
+            { actor: "James Fox", personaje: "Lord Darlington" },
+            { actor: "Christopher Reeve", personaje: "Jack Lewis" },
+            { actor: "Hugh Grant", personaje: "Reginald Cardinal" },
+            { actor: "Peter Vaughan", personaje: "William Stevens" }
+        ]
+    },
+    "the-innocent-1993": {
+        director: "John Schlesinger",
+        elenco: [
+            { actor: "Anthony Hopkins", personaje: "Glass" },
+            { actor: "Isabella Rossellini", personaje: "Maria" },
+            { actor: "Campbell Scott", personaje: "Leonard" },
+            { actor: "Ronald Nitschke", personaje: "Otto" },
+            { actor: "James Grant", personaje: "MacNamee" },
+            { actor: "Jeremy Sinden", personaje: "Capitán Lofting" }
+        ]
+    },
+    "chaplin-1992": {
+        director: "Richard Attenborough",
+        elenco: [
+            { actor: "Robert Downey Jr.", personaje: "Charles Spencer Chaplin" },
+            { actor: "Geraldine Chaplin", personaje: "Hannah Chaplin" },
+            { actor: "Paul Rhys", personaje: "Sydney Chaplin" },
+            { actor: "John Thaw", personaje: "Fred Karno" },
+            { actor: "Moira Kelly", personaje: "Hetty Kelly / Oona O'Neill" },
+            { actor: "Anthony Hopkins", personaje: "George Hayden" }
+        ]
+    },
+    "howards-end-1992": {
+        director: "James Ivory",
+        elenco: [
+            { actor: "Emma Thompson", personaje: "Margaret Schlegel" },
+            { actor: "Helena Bonham Carter", personaje: "Helen Schlegel" },
+            { actor: "Anthony Hopkins", personaje: "Henry J. Wilcox" },
+            { actor: "Samuel West", personaje: "Leonard Bast" },
+            { actor: "Vanessa Redgrave", personaje: "Ruth Wilcox" },
+            { actor: "Adrian Ross Magenty", personaje: "Tibby Schlegel" }
+        ]
+    },
+    "spotswood-1992": {
+        director: "Mark Joffe",
+        elenco: [
+            { actor: "Anthony Hopkins", personaje: "Errol Wallace" },
+            { actor: "Ben Mendelsohn", personaje: "Carey" },
+            { actor: "Alwyn Kurts", personaje: "Sr. Ball" },
+            { actor: "Bruno Lawrence", personaje: "Robert, padre de Carey" },
+            { actor: "John Walton", personaje: "Jerry Finn" },
+            { actor: "Rebecca Rigg", personaje: "Cheryl Ball" }
+        ]
+    },
+    "freejack-1992": {
+        director: "Geoff Murphy",
+        elenco: [
+            { actor: "Emilio Estevez", personaje: "Alex Furlong" },
+            { actor: "Mick Jagger", personaje: "Victor Vacendak" },
+            { actor: "Rene Russo", personaje: "Julie Redlund" },
+            { actor: "Anthony Hopkins", personaje: "Ian McCandless" },
+            { actor: "Jonathan Banks", personaje: "Mark Michelette" },
+            { actor: "David Johansen", personaje: "Brad Carter" }
+        ]
+    },
+    "the-silence-of-the-lambs-1991": {
+        director: "Jonathan Demme",
+        elenco: [
+            { actor: "Jodie Foster", personaje: "Clarice Starling" },
+            { actor: "Anthony Hopkins", personaje: "Dr. Hannibal Lecter" },
+            { actor: "Scott Glenn", personaje: "Jack Crawford" },
+            { actor: "Ted Levine", personaje: "Jame Gumb" },
+            { actor: "Anthony Heald", personaje: "Dr. Frederick Chilton" },
+            { actor: "Brooke Smith", personaje: "Catherine Martin" }
+        ]
+    },
+    "desperate-hours-1990": {
+        director: "Michael Cimino",
+        elenco: [
+            { actor: "Mickey Rourke", personaje: "Michael Bosworth" },
+            { actor: "Anthony Hopkins", personaje: "Tim Cornell" },
+            { actor: "Mimi Rogers", personaje: "Nora Cornell" },
+            { actor: "Lindsay Crouse", personaje: "Brenda Chandler" },
+            { actor: "Kelly Lynch", personaje: "Nancy Breyers" },
+            { actor: "Elias Koteas", personaje: "Wally Bosworth" }
+        ]
+    },
+    "a-chorus-of-disapproval-1989": {
+        director: "Michael Winner",
+        elenco: [
+            { actor: "Anthony Hopkins", personaje: "Dafydd Ap Llewellyn" },
+            { actor: "Jeremy Irons", personaje: "Guy Jones" },
+            { actor: "Prunella Scales", personaje: "Hannah Ap Llewellyn" },
+            { actor: "Lionel Jeffries", personaje: "Jarvis Huntley-Pike" },
+            { actor: "Richard Briers", personaje: "Ted Washbrook" },
+            { actor: "Sylvia Syms", personaje: "Rebecca Huntley-Pike" }
+        ]
+    },
+    "84-charing-cross-road-1987": {
+        director: "David Hugh Jones",
+        elenco: [
+            { actor: "Anne Bancroft", personaje: "Helene Hanff" },
+            { actor: "Anthony Hopkins", personaje: "Frank P. Doel" },
+            { actor: "Judi Dench", personaje: "Nora Doel" },
+            { actor: "Jean De Baer", personaje: "Maxine Stuart" },
+            { actor: "Maurice Denham", personaje: "George Martin" },
+            { actor: "Eleanor David", personaje: "Cecily Farr" }
+        ]
+    },
+    "the-bounty-1984": {
+        director: "Roger Donaldson",
+        elenco: [
+            { actor: "Mel Gibson", personaje: "Fletcher Christian" },
+            { actor: "Anthony Hopkins", personaje: "Teniente William Bligh" },
+            { actor: "Daniel Day-Lewis", personaje: "John Fryer" },
+            { actor: "Bernard Hill", personaje: "William Cole" },
+            { actor: "Liam Neeson", personaje: "Charles Churchill" },
+            { actor: "Phil Davis", personaje: "Edward Young" }
+        ]
+    },
+    "the-elephant-man-1980": {
+        director: "David Lynch",
+        elenco: [
+            { actor: "Anthony Hopkins", personaje: "Frederick Treves" },
+            { actor: "John Hurt", personaje: "John Merrick" },
+            { actor: "Anne Bancroft", personaje: "Sra. Kendal" },
+            { actor: "John Gielgud", personaje: "Carr Gomm" },
+            { actor: "Wendy Hiller", personaje: "Mothershead" },
+            { actor: "Freddie Jones", personaje: "Bytes" }
+        ]
+    },
+    "a-change-of-seasons-1980": {
+        director: "Richard Lang, Noel Black",
+        elenco: [
+            { actor: "Shirley MacLaine", personaje: "Karyn Evans" },
+            { actor: "Anthony Hopkins", personaje: "Adam Evans" },
+            { actor: "Bo Derek", personaje: "Lindsey Rutledge" },
+            { actor: "Michael Brandon", personaje: "Pete Lachapelle" },
+            { actor: "Mary Beth Hurt", personaje: "Kasey Evans" },
+            { actor: "Edward Winter", personaje: "Steven Rutledge" }
+        ]
+    },
+    "magic-1978": {
+        director: "Richard Attenborough",
+        elenco: [
+            { actor: "Anthony Hopkins", personaje: "Corky Withers / Fats (voz)" },
+            { actor: "Ann-Margret", personaje: "Peggy Ann Snow" },
+            { actor: "Burgess Meredith", personaje: "Ben Greene" },
+            { actor: "Ed Lauter", personaje: "Duke" },
+            { actor: "E.J. André", personaje: "Merlin" },
+            { actor: "Jerry Houser", personaje: "Taxista" }
+        ]
+    },
+    "a-bridge-too-far-1977": {
+        director: "Richard Attenborough",
+        elenco: [
+            { actor: "Dirk Bogarde", personaje: "Tte. Gral. Frederick Browning" },
+            { actor: "James Caan", personaje: "Sgto. Eddie Dohun" },
+            { actor: "Michael Caine", personaje: "Tte. Cnel. John O.E. Vandeleur" },
+            { actor: "Sean Connery", personaje: "Mayor Gral. Robert E. Urquhart" },
+            { actor: "Robert Redford", personaje: "Mayor Julian Cook" },
+            { actor: "Anthony Hopkins", personaje: "Tte. Cnel. John D. Frost" }
+        ]
+    },
+    "audrey-rose-1977": {
+        director: "Robert Wise",
+        elenco: [
+            { actor: "Marsha Mason", personaje: "Janice Templeton" },
+            { actor: "Anthony Hopkins", personaje: "Elliot Hoover" },
+            { actor: "John Beck", personaje: "Bill Templeton" },
+            { actor: "Susan Swift", personaje: "Ivy Templeton" },
+            { actor: "Norman Lloyd", personaje: "Dr. Steven Lipscomb" },
+            { actor: "John Hillerman", personaje: "Scott Velle" }
+        ]
+    },
+    "juggernaut-1974": {
+        director: "Richard Lester",
+        elenco: [
+            { actor: "Richard Harris", personaje: "Tte. Cnel. Anthony Fallon" },
+            { actor: "Omar Sharif", personaje: "Capitán Alex Brunel" },
+            { actor: "David Hemmings", personaje: "Charlie Braddock" },
+            { actor: "Anthony Hopkins", personaje: "Supt. John McCleod" },
+            { actor: "Shirley Knight", personaje: "Barbara Banister" },
+            { actor: "Ian Holm", personaje: "Nicholas Porter" }
+        ]
+    },
+    "young-winston-1972": {
+        director: "Richard Attenborough",
+        elenco: [
+            { actor: "Simon Ward", personaje: "Winston Churchill" },
+            { actor: "Robert Shaw", personaje: "Lord Randolph Churchill" },
+            { actor: "Anne Bancroft", personaje: "Lady Jennie Churchill" },
+            { actor: "Jack Hawkins", personaje: "Sr. Welldon" },
+            { actor: "Ian Holm", personaje: "George E. Buckle" },
+            { actor: "Anthony Hopkins", personaje: "David Lloyd George" }
+        ]
+    },
+    "when-eight-bells-toll-1971": {
+        director: "Étienne Périer",
+        elenco: [
+            { actor: "Anthony Hopkins", personaje: "Philip Calvert" },
+            { actor: "Robert Morley", personaje: "Tío Arthur" },
+            { actor: "Nathalie Delon", personaje: "Charlotte" },
+            { actor: "Jack Hawkins", personaje: "Sir Anthony Skouras" },
+            { actor: "Corin Redgrave", personaje: "Hunslett" },
+            { actor: "Derek Bond", personaje: "Lord Charnley" }
+        ]
+    },
+    "the-looking-glass-war-1970": {
+        director: "Frank Pierson",
+        elenco: [
+            { actor: "Anthony Hopkins", personaje: "John Avery" },
+            { actor: "Christopher Jones", personaje: "Leiser" },
+            { actor: "Pia Degermark", personaje: "La Chica" },
+            { actor: "Ralph Richardson", personaje: "LeClerc" },
+            { actor: "Paul Rogers", personaje: "Haldane" },
+            { actor: "Susan George", personaje: "Susan" }
+        ]
+    },
+    "the-lion-in-winter-1968": {
+        director: "Anthony Harvey",
+        elenco: [
+            { actor: "Peter O'Toole", personaje: "Enrique II" },
+            { actor: "Katharine Hepburn", personaje: "Leonor de Aquitania" },
+            { actor: "Anthony Hopkins", personaje: "Ricardo" },
+            { actor: "John Castle", personaje: "Godofredo" },
+            { actor: "Nigel Terry", personaje: "Juan" },
+            { actor: "Timothy Dalton", personaje: "Felipe II" }
+        ]
+    },
+    "international-velvet-1978": {
+        director: "Bryan Forbes",
+        elenco: [
+            { actor: "Tatum O'Neal", personaje: "Sarah Brown" },
+            { actor: "Christopher Plummer", personaje: "John Seaton" },
+            { actor: "Anthony Hopkins", personaje: "Capitán Johnson" },
+            { actor: "Nanette Newman", personaje: "Velvet Brown" },
+            { actor: "Peter Barkworth", personaje: "Piloto" },
+            { actor: "Dinsdale Landen", personaje: "Sr. Curtis" }
+        ]
+    },
+    "westworld-2016-serie": {
+        elenco: [
+            { actor: "Evan Rachel Wood", personaje: "Dolores Abernathy" },
+            { actor: "Thandiwe Newton", personaje: "Maeve Millay" },
+            { actor: "Jeffrey Wright", personaje: "Bernard Lowe" },
+            { actor: "Tessa Thompson", personaje: "Charlotte Hale" },
+            { actor: "Ed Harris", personaje: "El Hombre de Negro" },
+            { actor: "Anthony Hopkins", personaje: "Dr. Robert Ford" }
+        ]
+    },
+    "those-about-to-die-2024-serie": {
+        elenco: [
+            { actor: "Anthony Hopkins", personaje: "Emperador Vespasiano" },
+            { actor: "Tom Hughes", personaje: "Titus Flavianus" },
+            { actor: "Jojo Macari", personaje: "Domiciano" },
+            { actor: "Iwan Rheon", personaje: "Tenax" },
+            { actor: "Gabriella Pession", personaje: "Antonia" },
+            { actor: "Rupert Penry-Jones", personaje: "Marsus" }
+        ]
+    },
     "avengers-doomsday-2026": {
         director: "Joe Russo, Anthony Russo",
         elenco: [
@@ -53293,6 +54237,16 @@ botonesFiltroPedroPascal.forEach(boton => {
     });
 });
 inicializarFiltroTipoActor('seccion-pedro-pascal', 'btn-filtro-pedropascal');
+
+const botonesFiltroAnthonyHopkins = document.querySelectorAll('.btn-filtro-anthonyhopkins');
+botonesFiltroAnthonyHopkins.forEach(boton => {
+    boton.addEventListener('click', function() {
+        botonesFiltroAnthonyHopkins.forEach(b => b.classList.remove('activo'));
+        this.classList.add('activo');
+        aplicarFiltroTipoYDecadaActor('seccion-anthony-hopkins', 'btn-filtro-anthonyhopkins');
+    });
+});
+inicializarFiltroTipoActor('seccion-anthony-hopkins', 'btn-filtro-anthonyhopkins');
 
 const botonesFiltroZendaya = document.querySelectorAll('.btn-filtro-zendaya');
 botonesFiltroZendaya.forEach(boton => {
