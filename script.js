@@ -175,6 +175,31 @@ const listaMedia = [
     { titulo: "Lucifer Vol. 5: Infierno (Ovni)", categoria: "vertigo-dc-orden", editorial: "ovni", subtipo: "lucifer", tipo: "Cómic", poster: "https://i1.whakoom.com/large/1a/2b/d1716af53276403982cc190140e5c2d8.jpg" },
     { titulo: "Sandman: Obertura (Ovni)", categoria: "vertigo-dc-orden", editorial: "ovni", subtipo: "sandman", tipo: "Cómic", poster: "https://i1.whakoom.com/large/27/3e/916278257a26474fb2b9cbdd167d681d.jpg" },
 
+    // --- VERTIGO (sección propia): ediciones argentinas que no estaban cargadas. El resto vive en Vertigo (Argentina), Doom Patrol, Animal Man y Saga de Swamp Thing (atajos desde el hub) ---
+    // Preacher (otras ediciones)
+    { titulo: "Preacher (Pavón) #1", categoria: "vert-preacher", subtipo: "preacher", tipo: "Cómic", poster: "https://i1.whakoom.com/large/30/16/f810ab6392774c8e92776980c14c69eb.jpg" },
+    { titulo: "Preacher (Pavón) #2", categoria: "vert-preacher", subtipo: "preacher", tipo: "Cómic", poster: "https://i1.whakoom.com/large/30/2f/576f373b39ba40dfa4e7cc7fb3b0fafa.jpg" },
+    { titulo: "Preacher (Pavón) #3", categoria: "vert-preacher", subtipo: "preacher", tipo: "Cómic", poster: "https://i1.whakoom.com/large/01/2b/b5809a562ec84a72b33cbad9b2b2decf.jpg" },
+    { titulo: "Preacher: Las Portadas (Ovni)", categoria: "vert-preacher", editorial: "ovni", subtipo: "preacher", tipo: "Cómic", poster: "https://acdn-us.mitiendanube.com/stores/001/184/069/products/preacher_-_las_portadas_cov-3ece41e3fda8eb2fa917543111848854-640-0.webp" },
+    // Sandman (otras ediciones)
+    { titulo: "Sandman (ECC) #1", categoria: "vert-sandman", editorial: "ecc-sudamerica", subtipo: "sandman", tipo: "Cómic", poster: "https://i1.whakoom.com/large/3a/01/8de99949da8f4ae2953dbd5437ef6a61.jpg" },
+    { titulo: "Sandman (ECC) #2", categoria: "vert-sandman", editorial: "ecc-sudamerica", subtipo: "sandman", tipo: "Cómic", poster: "https://i1.whakoom.com/large/10/24/cd3adb2b9b11459f9e530ed8802c5142.jpg" },
+    { titulo: "Sandman (ECC) #3", categoria: "vert-sandman", editorial: "ecc-sudamerica", subtipo: "sandman", tipo: "Cómic", poster: "https://i1.whakoom.com/large/1a/26/854775b6e6d34aa99bb9afb9329b5772.jpg" },
+    { titulo: "Sandman (ECC) #4", categoria: "vert-sandman", editorial: "ecc-sudamerica", subtipo: "sandman", tipo: "Cómic", poster: "https://i1.whakoom.com/large/00/0f/0819d4598bac40438324c97b953f7a8a.jpg" },
+    { titulo: "Sandman (ECC) #5", categoria: "vert-sandman", editorial: "ecc-sudamerica", subtipo: "sandman", tipo: "Cómic", poster: "https://i1.whakoom.com/large/17/3e/8f3ab6e55c5b4f36ab3f04ccb873c04b.jpg" },
+    { titulo: "Sandman (ECC) #6", categoria: "vert-sandman", editorial: "ecc-sudamerica", subtipo: "sandman", tipo: "Cómic", poster: "https://i1.whakoom.com/large/3e/2e/a502bff5908a48f9867de98c3dda6b3c.jpg" },
+    { titulo: "Sandman (ECC) #7", categoria: "vert-sandman", editorial: "ecc-sudamerica", subtipo: "sandman", tipo: "Cómic", poster: "https://i1.whakoom.com/large/02/25/8e46d3bef6a546de86fd2a723b581d04.jpg" },
+    { titulo: "Sandman (ECC) #8", categoria: "vert-sandman", editorial: "ecc-sudamerica", subtipo: "sandman", tipo: "Cómic", poster: "https://i1.whakoom.com/large/0b/1f/b6291c6d0d044529a2e6d44e9349b99b.jpg" },
+    { titulo: "Sandman (ECC) #9", categoria: "vert-sandman", editorial: "ecc-sudamerica", subtipo: "sandman", tipo: "Cómic", poster: "https://i1.whakoom.com/large/23/27/0e94ddf0b8b34187aaed355fc6cb4775.jpg" },
+    { titulo: "Sandman (ECC) #10", categoria: "vert-sandman", editorial: "ecc-sudamerica", subtipo: "sandman", tipo: "Cómic", poster: "https://i1.whakoom.com/large/24/05/706a7612b20c4f51ab7cb09a4355271f.jpg" },
+    { titulo: "Sandman: Los Cazadores de Sueños (ECC)", categoria: "vert-sandman", editorial: "ecc-sudamerica", subtipo: "sandman", tipo: "Cómic", poster: "https://i1.whakoom.com/large/32/01/e2dcf69f493348338e480baec181f122.jpg" },
+    { titulo: "Sandman: Preludios y Nocturnos (Pavón) #1", categoria: "vert-sandman", subtipo: "sandman", tipo: "Cómic", poster: "https://i1.whakoom.com/large/08/30/a0d240e3e7124bf1a4c753b0c7255b58.jpg" },
+    { titulo: "Sandman: Preludios y Nocturnos (Pavón) #2", categoria: "vert-sandman", subtipo: "sandman", tipo: "Cómic", poster: "https://i1.whakoom.com/large/23/1a/cf3ee6bb055847c69fd5bee9d325a43b.jpg" },
+    { titulo: "Sandman: Preludios y Nocturnos (Pavón) #3", categoria: "vert-sandman", subtipo: "sandman", tipo: "Cómic", poster: "https://i1.whakoom.com/large/19/20/1d2c325df4fc48e3b297d7720ecfb981.jpg" },
+    // V de Vendetta (ediciones ECC)
+    { titulo: "V de Vendetta (ECC) #1", categoria: "vert-v-vendetta", editorial: "ecc-sudamerica", subtipo: "v-de-vendetta", tipo: "Cómic", poster: "https://i1.whakoom.com/large/0f/07/8109b72026634435a078cce3dd5a2952.jpg" },
+    { titulo: "V de Vendetta (ECC) #2", categoria: "vert-v-vendetta", editorial: "ecc-sudamerica", subtipo: "v-de-vendetta", tipo: "Cómic", poster: "https://i1.whakoom.com/large/3e/16/454a05742aa84ef58bc81c75856b422c.jpg" },
+
     // --- ANTES DE WATCHMEN (ECC) ---
     { titulo: "Antes de Watchmen: Minutemen #1", categoria: "antes-de-watchmen-orden", editorial: "ecc-sudamerica", subtipo: "watchmen", tipo: "Cómic", poster: "https://i1.whakoom.com/large/02/36/83fcbe86182c4b2b870d09c4ba5f374c.jpg" },
     { titulo: "Antes de Watchmen: Minutemen #2", categoria: "antes-de-watchmen-orden", editorial: "ecc-sudamerica", subtipo: "watchmen", tipo: "Cómic", poster: "https://i1.whakoom.com/large/00/36/0884365d6fa345c399f91caf50621a80.jpg" },
@@ -12274,6 +12299,81 @@ const colecciones = [
         peliculas: []
     },
     {
+        id: "vertigo-hub",
+        etiqueta: "Colección",
+        titulo: "Vertigo",
+        categoria: "comics",
+        poster: "https://i1.whakoom.com/large/3f/31/e7f3fe9cc75f4a4f8b4d3da0824b9cf7.jpg",
+        esContenedor: true,
+        peliculas: []
+    },
+    {
+        id: "atajo-vert-argentina",
+        titulo: "Vertigo (Argentina): Sandman, Hellblazer, Preacher, Transmetropolitan, 100 Balas y Lucifer (Ovni)",
+        categoria: "vertigo-hub",
+        poster: "https://i1.whakoom.com/large/3f/31/e7f3fe9cc75f4a4f8b4d3da0824b9cf7.jpg",
+        esContenedor: true,
+        atajoId: "vertigo-dc-orden",
+        peliculas: []
+    },
+    {
+        id: "atajo-vert-animal-man",
+        titulo: "Animal Man (Vertigo)",
+        categoria: "vertigo-hub",
+        poster: "https://acdn-us.mitiendanube.com/stores/001/184/069/products/animal_man_vol_01_cov_arg1-65d8d0e2917efd152e16154820963445-640-0.webp",
+        esContenedor: true,
+        atajoId: "animal-man-orden",
+        peliculas: []
+    },
+    {
+        id: "atajo-vert-doom-patrol",
+        titulo: "Doom Patrol de Grant Morrison (Vertigo)",
+        categoria: "vertigo-hub",
+        poster: "https://acdn-us.mitiendanube.com/stores/001/184/069/products/doom_patrol_vol_1_cov_arg-8474aae7748946314917788695777603-640-0.webp",
+        esContenedor: true,
+        atajoId: "doom-patrol-morrison-orden",
+        peliculas: []
+    },
+    {
+        id: "vert-preacher",
+        etiqueta: "Cómic",
+        titulo: "Preacher: otras ediciones (Pavón y Ovni)",
+        categoria: "vertigo-hub",
+        poster: "https://i1.whakoom.com/large/30/16/f810ab6392774c8e92776980c14c69eb.jpg",
+        esContenedor: true,
+        progresoCategoria: "vert-preacher",
+        peliculas: []
+    },
+    {
+        id: "atajo-vert-swamp-thing",
+        titulo: "Saga de Swamp Thing (Vertigo)",
+        categoria: "vertigo-hub",
+        poster: "https://acdn-us.mitiendanube.com/stores/001/184/069/products/swampthingvol011-421da42f50800df83f15908676751765-1024-1024.webp",
+        esContenedor: true,
+        atajoId: "swamp-thing-saga-orden",
+        peliculas: []
+    },
+    {
+        id: "vert-sandman",
+        etiqueta: "Cómic",
+        titulo: "Sandman: otras ediciones (ECC y Pavón)",
+        categoria: "vertigo-hub",
+        poster: "https://i1.whakoom.com/large/3a/01/8de99949da8f4ae2953dbd5437ef6a61.jpg",
+        esContenedor: true,
+        progresoCategoria: "vert-sandman",
+        peliculas: []
+    },
+    {
+        id: "vert-v-vendetta",
+        etiqueta: "Cómic",
+        titulo: "V de Vendetta: edición ECC",
+        categoria: "vertigo-hub",
+        poster: "https://i1.whakoom.com/large/0f/07/8109b72026634435a078cce3dd5a2952.jpg",
+        esContenedor: true,
+        progresoCategoria: "vert-v-vendetta",
+        peliculas: []
+    },
+    {
         id: "starwars-comics-hub",
         etiqueta: "Colección",
         titulo: "Star Wars (cómics argentinos)",
@@ -15513,6 +15613,10 @@ function renderizarColecciones() {
         "swc-canon": "seccion-swc-canon",
         "swc-legends": "seccion-swc-legends",
         "swc-otros": "seccion-swc-otros",
+        "vertigo-hub": "seccion-vertigo-hub",
+        "vert-preacher": "seccion-vert-preacher",
+        "vert-sandman": "seccion-vert-sandman",
+        "vert-v-vendetta": "seccion-vert-v-vendetta",
         // MANGA-MAP-BEGIN
         "manga-hub": "seccion-manga-hub",
         "mged-panini": "seccion-mged-panini",
@@ -16723,6 +16827,10 @@ function renderizarContenido() {
         "swc-canon": "seccion-swc-canon",
         "swc-legends": "seccion-swc-legends",
         "swc-otros": "seccion-swc-otros",
+        "vertigo-hub": "seccion-vertigo-hub",
+        "vert-preacher": "seccion-vert-preacher",
+        "vert-sandman": "seccion-vert-sandman",
+        "vert-v-vendetta": "seccion-vert-v-vendetta",
         // MANGA-MAP-BEGIN
         "manga-hub": "seccion-manga-hub",
         "mged-panini": "seccion-mged-panini",
@@ -18713,7 +18821,7 @@ const menuDoomsday = document.getElementById('menu-doomsday');
 // se abre desde Videojuegos, el "Volver" tiene que regresar a Videojuegos y no a
 // la sección de siempre. Si se entra por otro camino, todo sigue como antes.
 // ==========================================
-var ORIGENES_ATAJO_CON_RETORNO = ['seccion-videojuegos-explorar', 'seccion-halloween-explorar', 'seccion-independientes-hub'];
+var ORIGENES_ATAJO_CON_RETORNO = ['seccion-videojuegos-explorar', 'seccion-halloween-explorar', 'seccion-independientes-hub', 'seccion-vertigo-hub'];
 var atajoPendiente = null;      // { destino, origen } mientras se abre un atajo
 var origenesAtajo = {};         // idSeccionDestino -> idSeccionOrigen
 
@@ -70770,6 +70878,22 @@ if (btnVolverStarwarsHub) {
     }
 });
 
+// VERTIGO: botones "Volver" (subcolecciones -> hub Vertigo -> Cómics)
+const btnVolverVertigoHub = document.getElementById('btn-volver-vertigo-hub');
+if (btnVolverVertigoHub) {
+    btnVolverVertigoHub.addEventListener('click', () => {
+        cambiarSeccion(document.getElementById('seccion-comics'));
+    });
+}
+["vert-preacher", "vert-sandman", "vert-v-vendetta"].forEach(id => {
+    const btn = document.getElementById('btn-volver-' + id);
+    if (btn) {
+        btn.addEventListener('click', () => {
+            cambiarSeccion(document.getElementById('seccion-vertigo-hub'));
+        });
+    }
+});
+
 // MANGA-VOLVER-BEGIN (generado por tools/generar-manga.js)
 (function () {
     const ir = (idBtn, idSec) => { const b = document.getElementById(idBtn); if (b) b.addEventListener('click', () => cambiarSeccion(document.getElementById(idSec))); };
@@ -74911,6 +75035,18 @@ const RECOPILA_DC = {
     "Sandman: Los Libros de la Magia (Ovni)": "The Books of Magic #1-4 (1990-91)",
     "Sandman: La Cruzada de los Niños (Ovni)": "The Children's Crusade #1-2 (1993-94)",
     "Sandman: Obertura (Ovni)": "The Sandman: Overture #1-6 (2013-15)",
+    "Sandman (ECC) #1": "The Sandman #1-8 (1989)",
+    "Sandman (ECC) #2": "The Sandman #9-16 (1989-90)",
+    "Sandman (ECC) #3": "The Sandman #17-20 (1990)",
+    "Sandman (ECC) #4": "The Sandman #21-28 (1990-91)",
+    "Sandman (ECC) #5": "The Sandman #32-37 (1991-92)",
+    "Sandman (ECC) #6": "The Sandman #29-31, The Sandman #38-40, The Sandman #50, Sandman Special #1 y Vertigo Preview #1 (1991-93)",
+    "Sandman (ECC) #7": "The Sandman #41-49 (1992-93)",
+    "Sandman (ECC) #8": "The Sandman #51-56 (1993)",
+    "Sandman (ECC) #9": "The Sandman #57-69 y Vertigo Jam #1 (1993-95)",
+    "Sandman (ECC) #10": "The Sandman #70-75 (1995-96)",
+    "V de Vendetta (ECC) #1": "V for Vendetta #1-2 (1988-89)",
+    "V de Vendetta (ECC) #2": "V for Vendetta #3-4 (1988-89)",
     "Hellblazer de Jamie Delano: Pecados Originales (Ovni)": "Hellblazer #1-9 (1988)",
     "Hellblazer de Jamie Delano: Newcastle (Ovni)": "Hellblazer #10-13, The Horrorist #1-2 y Hellblazer Annual #1 (1988-96)",
     "Hellblazer de Jamie Delano: La Máquina del Miedo (Ovni)": "Hellblazer #14-24 (1989)",
