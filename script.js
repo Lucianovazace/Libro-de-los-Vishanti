@@ -2075,7 +2075,7 @@ const listaMedia = [
     { titulo: "A Knight of the Seven Kingdoms", categoria: "game-of-thrones", tipo: "Serie", ordenSalida: 3, crono: 2, poster: "https://image.tmdb.org/t/p/original/mBDO4PLEiFaBrj4RO0mWdW6tSUs.jpg" },
 
     // --- ASSASSIN'S CREED (con doble orden: lanzamiento / cronológico histórico) ---
-    { titulo: "Assassin's Creed", categoria: "assassins-creed", tipo: "Videojuego", ordenSalida: 1, crono: 5, fichaTecnicaId: "assassins-creed-1", poster: "https://m.media-amazon.com/images/M/MV5BNmI1NDQ4ZjYtZmFjMy00MjZkLTkyNzktYjE2NzU4MmVmNTg2XkEyXkFqcGc@._V1_.jpg" },
+    { titulo: "Assassin's Creed", categoria: "assassins-creed", tipo: "Videojuego", ordenSalida: 1, crono: 5, fichaTecnicaId: "assassins-creed-1", poster: "https://upload.wikimedia.org/wikipedia/en/5/52/Assassin%27s_Creed.jpg" },
     { titulo: "Assassin's Creed II", categoria: "assassins-creed", tipo: "Videojuego", ordenSalida: 2, crono: 6, fichaTecnicaId: "assassins-creed-2", poster: "https://cdn1.epicgames.com/salesEvent/salesEvent/AC2_GameName_Store_Portrait_1200x1600_1200x1600-2c5e000213988c5dde375bb2602e9986" },
     { titulo: "Assassin's Creed: Brotherhood", categoria: "assassins-creed", tipo: "Videojuego", ordenSalida: 3, crono: 7, fichaTecnicaId: "assassins-creed-brotherhood", poster: "https://images.g2a.com/323x433/1x1x1/assassins-creed-brotherhood-p10000043255/dc54b5ec98ab409c9c9332e3" },
     { titulo: "Assassin's Creed: Revelations", categoria: "assassins-creed", tipo: "Videojuego", ordenSalida: 4, crono: 8, fichaTecnicaId: "assassins-creed-revelations", poster: "https://upload.wikimedia.org/wikipedia/en/d/d9/Assassins_Creed_Revelations_Cover.jpg" },
@@ -3380,7 +3380,7 @@ const listaMedia = [
     { titulo: "The Matrix Resurrections", categoria: "matrix-saga", subtipo: "peliculas,todo", tipo: "Película", poster: "https://image.tmdb.org/t/p/w500/8c4a8kE7PizaGQQnditMmI1xbRp.jpg" },
 
     // --- PIXAR (con filtros por década) ---
-    { titulo: "Toy Story", categoria: "pixar", subtipo: "1990", tipo: "Película", fichaTecnicaId: "toy-story-1", poster: "https://m.media-amazon.com/images/I/71aBLaC4TzL.jpg" },
+    { titulo: "Toy Story", categoria: "pixar", subtipo: "1990", tipo: "Película", fichaTecnicaId: "toy-story-1", poster: "https://image.tmdb.org/t/p/w500/uXDfjJbdP4ijW5hWSBrPrlKpxab.jpg" },
     { titulo: "Bichos", categoria: "pixar", subtipo: "1990", tipo: "Película", poster: "https://image.tmdb.org/t/p/w500/Ah3J9OJVc2CNCuH2zMydXy9fmIC.jpg" },
     { titulo: "Toy Story 2", categoria: "pixar", subtipo: "1990", tipo: "Película", poster: "https://image.tmdb.org/t/p/w500/4rbcp3ng8n1MKHjpeqW0L7Fnpzz.jpg" },
     { titulo: "Monsters Inc.", categoria: "pixar", subtipo: "2000", tipo: "Película", poster: "https://image.tmdb.org/t/p/w500/wFSpyMsp7H0ttERbxY7Trlv8xry.jpg" },
@@ -9917,7 +9917,7 @@ const colecciones = [
         id: "batman-trilogia-nolan",
         titulo: "Batman – Trilogía de Nolan",
         categoria: "dc-multiverso",
-        poster: "https://i.pinimg.com/736x/d7/36/c2/d736c2ebc5976a2b9390199f015871a9.jpg",
+        poster: "https://image.tmdb.org/t/p/w500/sPX89Td70IDDjVr85jdSBb4rWGr.jpg",
         subtipo: "liveaction",
         tierra: 205,
         etiqueta: "Trilogía - Tierra 205",
@@ -9931,7 +9931,7 @@ const colecciones = [
         id: "batman-90s",
         titulo: "Batman – 90's",
         categoria: "dc-multiverso",
-        poster: "https://i.pinimg.com/474x/92/14/fd/9214fd62db2562734efa3e7698735033.jpg",
+        poster: "https://image.tmdb.org/t/p/w500/cij4dd21v2Rk2YtUQbV5kW69WB2.jpg",
         subtipo: "liveaction",
         tierra: 89,
         etiqueta: "Saga - Tierra 89",
@@ -10798,7 +10798,7 @@ const colecciones = [
         id: "oscar-2020",
         titulo: "2020",
         categoria: "oscar-anios",
-        poster: "https://m.media-amazon.com/images/M/MV5BYjBiYzg3NmYtODgzNS00Y2I4LTlmMGQtZmQ5ODA2ZTNmOTAyXkEyXkFqcGc@.V1_FMjpg_UX1000.jpg",
+        poster: "https://image.tmdb.org/t/p/w500/7IiTTgloJzvGI1TAYymCfbfl3vT.jpg",
         esContenedor: true,
         progresoCategoria: "oscar-2020",
         peliculas: []
@@ -10825,7 +10825,7 @@ const colecciones = [
         id: "oscar-2023",
         titulo: "2023",
         categoria: "oscar-anios",
-        poster: "https://m.media-amazon.com/images/M/MV5BZjM4NDAyZDMtYjA4ZC00MmZhLTllNzktZDZlMWFmYzBiYTEzXkEyXkFqcGc@.V1_FMjpg_UX1000.jpg",
+        poster: "https://image.tmdb.org/t/p/w500/u68AjlvlutfEIcpmbYpKcdi09ut.jpg",
         esContenedor: true,
         progresoCategoria: "oscar-2023",
         peliculas: []
@@ -10834,7 +10834,7 @@ const colecciones = [
         id: "oscar-2024",
         titulo: "2024",
         categoria: "oscar-anios",
-        poster: "https://m.media-amazon.com/images/M/MV5BOWQyNDA5NzYtODFlMi00MmQwLTlmYTMtYjI4NmYwYWNmMjYwXkEyXkFqcGc@.V1.jpg",
+        poster: "https://image.tmdb.org/t/p/w500/8Gxv8gSFCU0XGDykEGv7zR1n2ua.jpg",
         esContenedor: true,
         progresoCategoria: "oscar-2024",
         peliculas: []
@@ -10843,7 +10843,7 @@ const colecciones = [
         id: "oscar-2025",
         titulo: "2025",
         categoria: "oscar-anios",
-        poster: "https://m.media-amazon.com/images/M/MV5BZTRhM2Q5ZGQtYzM2NC00NWY2LWJlODUtMmE4MTJmYTUyNjU5XkEyXkFqcGc@.V1_FMjpg_UX1000.jpg",
+        poster: "https://image.tmdb.org/t/p/w500/cgXk2tNYhJZLXdBDO5DidAVzQ82.jpg",
         esContenedor: true,
         progresoCategoria: "oscar-2025",
         peliculas: []
@@ -10880,7 +10880,7 @@ const colecciones = [
         id: "assassins-creed",
         titulo: "Assassin's Creed",
         categoria: "videojuegos-explorar",
-        poster: "https://i.pinimg.com/736x/34/43/2b/34432bfe77291064ca1b5ad00f728088.jpg",
+        poster: "https://upload.wikimedia.org/wikipedia/en/5/52/Assassin%27s_Creed.jpg",
         esContenedor: true,
         peliculas: []
     },
@@ -10924,7 +10924,7 @@ const colecciones = [
         id: "grand-theft-auto",
         titulo: "Grand Theft Auto",
         categoria: "videojuegos-explorar",
-        poster: "https://i.pinimg.com/736x/e9/e6/90/e9e69071ab155fbc13975fa2b583ad82.jpg",
+        poster: "https://upload.wikimedia.org/wikipedia/en/e/e7/GTA_-_Box_Front.jpg",
         esVideojuego: true,
         peliculas: [
             { titulo: "GTA V", poster: "https://oyster.ignimgs.com/wordpress/stg.ign.com/2012/11/GTAV_poster_11.jpg" }
@@ -10934,7 +10934,7 @@ const colecciones = [
         id: "borderlands",
         titulo: "Borderlands",
         categoria: "videojuegos-explorar",
-        poster: "https://i.pinimg.com/736x/96/0f/16/960f161b198900948370b273e62d068e.jpg",
+        poster: "https://upload.wikimedia.org/wikipedia/en/0/01/Borderlandscover.jpg",
         esVideojuego: true,
         peliculas: [
             { titulo: "Borderlands (2009)", poster: "https://upload.wikimedia.org/wikipedia/en/0/01/Borderlandscover.jpg" },
@@ -10962,7 +10962,7 @@ const colecciones = [
         id: "tomb-raider",
         titulo: "Tomb Raider",
         categoria: "videojuegos-explorar",
-        poster: "https://i.pinimg.com/736x/74/6f/14/746f1469cf6d2f0f1284e7df65ea88ed.jpg",
+        poster: "https://upload.wikimedia.org/wikipedia/en/6/69/Tomb_Raider_%281996%29.png",
         esContenedor: true,
         esVideojuego: true,
         progresoCategoria: "tomb-raider",
@@ -10980,7 +10980,7 @@ const colecciones = [
         id: "matrix-saga",
         titulo: "The Matrix Saga",
         categoria: "franquicias",
-        poster: "https://i.pinimg.com/736x/d4/a1/62/d4a1624acca21d711b9b8c1d5d0c46ff.jpg",
+        poster: "https://image.tmdb.org/t/p/w500/dXNAPwY7VrqMAo51EKhhCJfaGb5.jpg",
         esContenedor: true,
         progresoCategoria: "matrix-saga",
         peliculas: []
@@ -10989,7 +10989,7 @@ const colecciones = [
         id: "pokemon",
         titulo: "Pokémon",
         categoria: "anime",
-        poster: "https://i.pinimg.com/736x/7f/10/9a/7f109adedbe9912c95bd5cf4c13365f1.jpg",
+        poster: "https://image.tmdb.org/t/p/w500/6SltxNQn0MR4PfimSAU07APqgvx.jpg",
         esContenedor: true,
         peliculas: []
     },
@@ -11014,7 +11014,7 @@ const colecciones = [
         id: "bigbangtheory-universo",
         titulo: "Universo The Big Bang Theory",
         categoria: "sitcoms",
-        poster: "https://i.pinimg.com/736x/51/99/36/519936a2c4423e4887a441b20aac8cac.jpg",
+        poster: "https://image.tmdb.org/t/p/w500/euKFiO5M125rpngFRBbSW83beeI.jpg",
         etiqueta: "Colección",
         esSerie: true,
         peliculas: [
@@ -11057,7 +11057,7 @@ const colecciones = [
         id: "pixar",
         titulo: "Pixar",
         categoria: "estudios",
-        poster: "https://i.pinimg.com/736x/b8/ff/71/b8ff71f17f6ef4e183e16c08daaa8d16.jpg",
+        poster: "https://image.tmdb.org/t/p/w500/uXDfjJbdP4ijW5hWSBrPrlKpxab.jpg",
         esContenedor: true,
         progresoCategoria: "pixar",
         peliculas: []
@@ -11066,7 +11066,7 @@ const colecciones = [
         id: "rapidos-y-furiosos",
         titulo: "Rápidos y Furiosos Saga",
         categoria: "franquicias",
-        poster: "https://i.pinimg.com/736x/a8/b0/5f/a8b05f8273dcee523b5e5d3da4139dbd.jpg",
+        poster: "https://image.tmdb.org/t/p/w500/gqY0ITBgT7A82poL9jv851qdnIb.jpg",
         etiqueta: "Saga",
         peliculas: [
             { titulo: "Rápido y Furioso", poster: "https://image.tmdb.org/t/p/w500/gqY0ITBgT7A82poL9jv851qdnIb.jpg" },
@@ -11086,7 +11086,7 @@ const colecciones = [
         id: "maze-runner",
         titulo: "Maze Runner Saga",
         categoria: "franquicias",
-        poster: "https://i.pinimg.com/736x/2d/11/37/2d11375e6307f12fa7d666ddf245ae4e.jpg",
+        poster: "https://image.tmdb.org/t/p/w500/ode14q7WtDugFDp78fo9lCsmay9.jpg",
         etiqueta: "Saga",
         peliculas: [
             { titulo: "The Maze Runner", poster: "https://image.tmdb.org/t/p/w500/ode14q7WtDugFDp78fo9lCsmay9.jpg" },
@@ -11098,7 +11098,7 @@ const colecciones = [
         id: "los-juegos-del-hambre",
         titulo: "Los Juegos del Hambre Saga",
         categoria: "franquicias",
-        poster: "https://i.pinimg.com/736x/d4/f2/ab/d4f2abfc5927a9adf286f394f4b756ca.jpg",
+        poster: "https://image.tmdb.org/t/p/w500/apa5G43Hha7kH7wJG0gkkHT7FA9.jpg",
         etiqueta: "Saga",
         peliculas: [
             { titulo: "Los Juegos del Hambre", poster: "https://cdng.europosters.eu/pod_public/750/266325.jpg" },
@@ -11131,7 +11131,7 @@ const colecciones = [
         id: "el-ultimo-maestro-del-aire",
         titulo: "El Último Maestro del Aire",
         categoria: "franquicias",
-        poster: "https://i.pinimg.com/736x/00/57/d6/0057d68a81285aa728adfce3ea38ce4e.jpg",
+        poster: "https://image.tmdb.org/t/p/w500/yaGt4GIutpbXHsv48tWceWg6s56.jpg",
         esContenedor: true,
         peliculas: []
     },
@@ -11160,7 +11160,7 @@ const colecciones = [
         id: "indiana-jones",
         titulo: "Indiana Jones",
         categoria: "franquicias",
-        poster: "https://i.pinimg.com/564x/48/53/c3/4853c31098c1fc686c415080b4b761a3.jpg",
+        poster: "https://image.tmdb.org/t/p/w500/ceG9VzoRAVGwivFU403Wc3AHRys.jpg",
         etiqueta: "Saga",
         peliculas: [
             { titulo: "Indiana Jones y Los Cazadores del Arca Perdida", fichaTecnicaId: "raiders-of-the-lost-ark-1981", poster: "https://www.vintagemovieposters.co.uk/wp-content/uploads/2020/05/IMG_5479-scaled.jpeg" },
@@ -11194,9 +11194,9 @@ const colecciones = [
         id: "toy-story",
         titulo: "Toy Story",
         categoria: "franquicias",
-        poster: "https://i.pinimg.com/736x/24/d6/52/24d652b3ce14247edb83207b95476b2b.jpg",
+        poster: "https://image.tmdb.org/t/p/w500/uXDfjJbdP4ijW5hWSBrPrlKpxab.jpg",
         peliculas: [
-            { titulo: "Toy Story", fichaTecnicaId: "toy-story-1", poster: "https://m.media-amazon.com/images/I/71aBLaC4TzL.jpg" },
+            { titulo: "Toy Story", fichaTecnicaId: "toy-story-1", poster: "https://image.tmdb.org/t/p/w500/uXDfjJbdP4ijW5hWSBrPrlKpxab.jpg" },
             { titulo: "Toy Story 2", poster: "https://image.tmdb.org/t/p/w500/4rbcp3ng8n1MKHjpeqW0L7Fnpzz.jpg" },
             { titulo: "Toy Story 3", poster: "https://image.tmdb.org/t/p/original/xNMYWGov98EySsv31FVEcnMKt9q.jpg" },
             { titulo: "Toy Story Toons: Vacaciones en Hawaii", fichaTecnicaId: "ts-hawaii", poster: "https://image.tmdb.org/t/p/original/zK0tA15d6Ltr1FK7sEXv9zIpzEJ.jpg" },
@@ -11214,7 +11214,7 @@ const colecciones = [
         id: "halloween-franquicias",
         titulo: "Halloween",
         categoria: "franquicias",
-        poster: "https://m.media-amazon.com/images/M/MV5BNDU5MWI4ZTctYTdlNi00MmQ1LTkzZGUtZmYxYWMyNmQ4MjdiXkEyXkFqcGc@._V1_FMjpg_UX1000_.jpg",
+        poster: "https://image.tmdb.org/t/p/w500/wijlZ3HaYMvlDTPqJoTCWKFkCPU.jpg",
         peliculas: [
             { titulo: "Toy Story de Terror", fichaTecnicaId: "ts-terror", poster: "https://image.tmdb.org/t/p/w500/oPBEnNP4Fg4gv9c0KBhchmtoG4H.jpg" },
             { titulo: "El Extraño Mundo de Jack", fichaTecnicaId: "extrano-mundo-de-jack", poster: "https://image.tmdb.org/t/p/w500/oQffRNjK8e19rF7xVYEN8ew0j7b.jpg" },
@@ -11284,7 +11284,7 @@ const colecciones = [
         id: "harry-potter",
         titulo: "Harry Potter",
         categoria: "mundo-magico",
-        poster: "https://i.pinimg.com/originals/d5/06/c4/d506c42eb2c4ae09648d2e5e704cc4da.jpg",
+        poster: "https://image.tmdb.org/t/p/w500/wuMc08IPKEatf9rnMNXvIDxqP4W.jpg",
         peliculas: [
             { titulo: "Harry Potter y La Piedra Filosofal", fichaTecnicaId: "hp-piedra-filosofal-2001", poster: "https://www.originalfilmart.com/cdn/shop/files/harry_potter_and_the_sorcerers_stone_2001_original_film_art_5000x.webp?v=1684872812" },
             { titulo: "Harry Potter y La Cámara Secreta", fichaTecnicaId: "hp-camara-secreta-2002", poster: "https://www.originalfilmart.com/cdn/shop/products/harry_potter_and_the_chamber_of_secrets_teaser_2002_original_film_art_5de45c44-7cae-43ab-acbe-16f0d3bebaa3_5000x.webp?v=1679945053" },
@@ -11300,7 +11300,7 @@ const colecciones = [
         id: "animales-fantasticos",
         titulo: "Animales Fantásticos",
         categoria: "mundo-magico",
-        poster: "https://i.pinimg.com/originals/e1/96/0d/e1960dbfbee3e952e1652929d87a6729.jpg",
+        poster: "https://image.tmdb.org/t/p/w500/h6NYfVUyM6CDURtZSnBpz647Ldd.jpg",
         peliculas: [
             { titulo: "Animales Fantásticos y Donde Encontrarlos", poster: "https://image.tmdb.org/t/p/w500/h6NYfVUyM6CDURtZSnBpz647Ldd.jpg" },
             { titulo: "Animales Fantásticos: Los Crímenes de Grindelwald", poster: "https://image.tmdb.org/t/p/w500/fMMrl8fD9gRCFJvsx0SuFwkEOop.jpg" },
@@ -11311,7 +11311,7 @@ const colecciones = [
         id: "mundo-magico-videojuegos",
         titulo: "Videojuegos",
         categoria: "mundo-magico",
-        poster: "https://i.pinimg.com/736x/c9/ce/0f/c9ce0f781e563fe27fada659b14390b6.jpg",
+        poster: "https://upload.wikimedia.org/wikipedia/en/f/fb/Hogwarts_legacyboxart.png",
         esVideojuego: true,
         peliculas: [
             { titulo: "Hogwarts Legacy", poster: "https://static.posters.cz/image/750/154092.jpg" }
@@ -11362,7 +11362,7 @@ const colecciones = [
         id: "denis-villeneuve",
         titulo: "Denis Villeneuve",
         categoria: "directores",
-        poster: "https://i.pinimg.com/736x/09/7f/bc/097fbc704e0f735dfb4d15603c33a126.jpg",
+        poster: "https://image.tmdb.org/t/p/w500/v1tRXZ4JtD2Iv6fjkPvT4GiwslV.jpg",
         esContenedor: true,
         etiqueta: "Director",
         peliculas: []
@@ -11391,7 +11391,7 @@ const colecciones = [
         id: "celine-song",
         titulo: "Celine Song",
         categoria: "directores",
-        poster: "https://m.media-amazon.com/images/M/MV5BNTRiYzNlMDUtYzgwNC00OGM0LWI0NTktYTExN2EyYzVkZWNkXkEyXkFqcGc@.V1.jpg",
+        poster: "https://image.tmdb.org/t/p/w500/k3waqVXSnvCZWfJYNtdamTgTtTA.jpg",
         esContenedor: true,
         etiqueta: "Director",
         progresoCategoria: "celine-song",
@@ -11411,7 +11411,7 @@ const colecciones = [
         id: "alfred-hitchcock",
         titulo: "Alfred Hitchcock",
         categoria: "directores",
-        poster: "https://i.pinimg.com/736x/0e/e3/87/0ee3876f88d5358917445a14ea1d3a49.jpg",
+        poster: "https://image.tmdb.org/t/p/w500/yz4QVqPx3h1hD1DfqqQkCq3rmxW.jpg",
         esContenedor: true,
         etiqueta: "Director",
         progresoCategoria: "alfred-hitchcock",
@@ -11421,7 +11421,7 @@ const colecciones = [
         id: "david-fincher",
         titulo: "David Fincher",
         categoria: "directores",
-        poster: "https://i.pinimg.com/474x/9f/18/d4/9f18d46b6d6689c6a4702503f91f441d.jpg",
+        poster: "https://image.tmdb.org/t/p/w500/jSziioSwPVrOy9Yow3XhWIBDjq1.jpg",
         esContenedor: true,
         etiqueta: "Director",
         progresoCategoria: "david-fincher",
@@ -11462,7 +11462,7 @@ const colecciones = [
         id: "james-gunn",
         titulo: "James Gunn",
         categoria: "directores",
-        poster: "https://m.media-amazon.com/images/M/MV5BNzkxMzdkMzItNjg2Mi00ZTY5LTg3ZTgtNDRlZThkOTE3NjEwXkEyXkFqcGc@._V1_CR0,2,1397,2096_.jpg",
+        poster: "https://image.tmdb.org/t/p/w500/r7vmZjiyZw9rpJMQJdXpjgiCOk9.jpg",
         esContenedor: true,
         etiqueta: "Director",
         progresoCategoria: "james-gunn",
@@ -11556,7 +11556,7 @@ const colecciones = [
         id: "peliculas-independientes",
         titulo: "Películas Independientes",
         categoria: "dc-animacion",
-        poster: "https://i.pinimg.com/736x/11/31/1a/11311a67b1434bde66509a6c966a4847.jpg",
+        poster: "https://image.tmdb.org/t/p/w500/itvuWm7DFWWzWgW0xgiaKzzWszP.jpg",
         peliculas: [
             { titulo: "Superman: Doomsday", poster: "https://image.tmdb.org/t/p/w500/itvuWm7DFWWzWgW0xgiaKzzWszP.jpg" },
             { titulo: "Justice League: The New Frontier", poster: "https://image.tmdb.org/t/p/w500/bj25ueeYNkz4e5t8oMMaAOWmwOc.jpg" },
@@ -11594,7 +11594,7 @@ const colecciones = [
         id: "series-independientes",
         titulo: "Series Independientes",
         categoria: "dc-animacion",
-        poster: "https://i.pinimg.com/736x/0c/63/37/0c6337f890f06802d7aefbf9c87cb788.jpg",
+        poster: "https://image.tmdb.org/t/p/w500/bz92ox9DKUTJr1Or1CqJ8zWffi2.jpg",
         peliculas: [
             // "Teen Titans" ahora es ficha explorable con sus 5 temporadas (ver colecciones)
             // "The Batman" ahora es "The Batman (2004)", ficha explorable con sus 5 temporadas (ver colecciones)
@@ -11777,7 +11777,7 @@ const colecciones = [
         id: "injustice",
         titulo: "Injustice",
         categoria: "dc-videojuegos",
-        poster: "https://i.pinimg.com/564x/95/9b/f5/959bf5176a963ae78455679cf0103473.jpg",
+        poster: "https://upload.wikimedia.org/wikipedia/en/f/f8/Injustice_Gods_Among_Us_Cover_Art.jpg",
         esVideojuego: true,
         peliculas: [
             { titulo: "Injustice: Gods Among Us", fichaTecnicaId: "injustice-1", poster: "https://upload.wikimedia.org/wikipedia/en/f/f8/Injustice_Gods_Among_Us_Cover_Art.jpg" },
@@ -11927,7 +11927,7 @@ const colecciones = [
         id: "insomniac",
         titulo: "Insomniac",
         categoria: "marvel-videojuegos",
-        poster: "https://i.pinimg.com/736x/e1/ec/6d/e1ec6d6a442eeb11e7cd0cf6b8669614.jpg",
+        poster: "https://upload.wikimedia.org/wikipedia/en/e/e1/Spider-Man_PS4_cover.jpg",
         esVideojuego: true,
         peliculas: [
             { titulo: "Marvel's Spider-Man", fichaTecnicaId: "marvel-spiderman-1", poster: "https://upload.wikimedia.org/wikipedia/en/e/e1/Spider-Man_PS4_cover.jpg" },
@@ -12058,7 +12058,7 @@ const colecciones = [
         id: "batman-vj-injustice",
         titulo: "Injustice",
         categoria: "batman-contiene-videojuegos",
-        poster: "https://i.pinimg.com/564x/95/9b/f5/959bf5176a963ae78455679cf0103473.jpg",
+        poster: "https://upload.wikimedia.org/wikipedia/en/f/f8/Injustice_Gods_Among_Us_Cover_Art.jpg",
         esContenedor: true,
         atajoId: "injustice",
         peliculas: []
@@ -12067,7 +12067,7 @@ const colecciones = [
         id: "batman-contiene-peliculas",
         titulo: "Películas (Live Action)",
         categoria: "batman-personaje",
-        poster: "https://i.pinimg.com/736x/d7/36/c2/d736c2ebc5976a2b9390199f015871a9.jpg",
+        poster: "https://image.tmdb.org/t/p/w500/cij4dd21v2Rk2YtUQbV5kW69WB2.jpg",
         esContenedor: true,
         peliculas: []
     },
@@ -12075,7 +12075,7 @@ const colecciones = [
         id: "batman-lv-nolan",
         titulo: "Trilogía de Nolan",
         categoria: "batman-contiene-peliculas",
-        poster: "https://i.pinimg.com/736x/d7/36/c2/d736c2ebc5976a2b9390199f015871a9.jpg",
+        poster: "https://image.tmdb.org/t/p/w500/sPX89Td70IDDjVr85jdSBb4rWGr.jpg",
         esContenedor: true,
         atajoId: "batman-trilogia-nolan",
         peliculas: []
@@ -12084,7 +12084,7 @@ const colecciones = [
         id: "batman-lv-90s",
         titulo: "Batman 90's",
         categoria: "batman-contiene-peliculas",
-        poster: "https://i.pinimg.com/474x/92/14/fd/9214fd62db2562734efa3e7698735033.jpg",
+        poster: "https://image.tmdb.org/t/p/w500/cij4dd21v2Rk2YtUQbV5kW69WB2.jpg",
         esContenedor: true,
         atajoId: "batman-90s",
         peliculas: []
@@ -12215,7 +12215,7 @@ const colecciones = [
         titulo: "Ben 10",
         esSerie: true,
         categoria: "ben10",
-        poster: "https://m.media-amazon.com/images/M/MV5BYWVjODZjNDgtYjk4ZS00OTg5LTg5NDQtZDMxZDQ4ZmM5MGJmXkEyXkFqcGc@.V1.jpg",
+        poster: "https://image.tmdb.org/t/p/w500/eogRp6oAPK0SEvQmCrQ78LTlSdp.jpg",
         peliculas: [
             { titulo: "Ben 10 Temporada 1", poster: "https://image.tmdb.org/t/p/original/3MhIDyWIE06LbVi79rbrNu4OpJb.jpg" },
             { titulo: "Ben 10 Temporada 2", poster: "https://static.wikia.nocookie.net/ben10/images/8/8e/Ben_10_The_Complete_Season_2_DVD_Cover.png/revision/latest?cb=20230422091907" },
@@ -13644,7 +13644,7 @@ const colecciones = [
         id: "dc-orden-lectura",
         titulo: "Orden de Lectura",
         categoria: "dc-comics-hub",
-        poster: "https://i.pinimg.com/736x/49/6e/b0/496eb0c67d1a0868e99633f9bcb7570d.jpg",
+        poster: "https://comicvine.gamespot.com/a/uploads/scale_medium/0/9116/2018282-1.jpg",
         esContenedor: true,
         etiqueta: "Cómic",
         peliculas: []
@@ -13719,7 +13719,7 @@ const colecciones = [
         id: "infinite-frontier-dc",
         titulo: "Actualidad (2021-Presente)",
         categoria: "dc-argentina",
-        poster: "https://i.pinimg.com/736x/69/bf/59/69bf59a119aa1edc43c9d9a4ae8964a7.jpg",
+        poster: "https://acdn-us.mitiendanube.com/stores/001/184/069/products/frontera-infinita-cov1-3dea1773da7ef4adbf16451886015034-640-0.webp",
         esContenedor: true,
         etiqueta: "Cómic",
         peliculas: []
@@ -14875,7 +14875,7 @@ const colecciones = [
         id: "marvel-edad-plata",
         titulo: "Edad de Plata (1961-1970)",
         categoria: "marvel-argentina",
-        poster: "https://i.pinimg.com/736x/7a/9f/c1/7a9fc1e17ed8c1524b7e5724a4e2dd9a.jpg",
+        poster: "https://i1.whakoom.com/large/09/2f/33c2ff95912f4358b88500bc4a97d59a.jpg",
         esContenedor: true,
         etiqueta: "Cómic",
         peliculas: []
@@ -14902,7 +14902,7 @@ const colecciones = [
         id: "marvel-edad-moderna-2",
         titulo: "Edad Moderna II (2000-2010)",
         categoria: "marvel-argentina",
-        poster: "https://i.pinimg.com/736x/f0/b7/bd/f0b7bd171bbcf1b9a095283f92b8775b.jpg",
+        poster: "https://i1.whakoom.com/large/2e/3c/eb9414b922ea4bb08da1f6cc6a5d3f00.jpg",
         esContenedor: true,
         etiqueta: "Cómic",
         peliculas: []
@@ -14920,7 +14920,7 @@ const colecciones = [
         id: "marvel-universo-ultimate",
         titulo: "Universo Ultimate",
         categoria: "marvel-argentina",
-        poster: "https://m.media-amazon.com/images/S/compressed.photo.goodreads.com/books/1699201514i/198212221.jpg",
+        poster: "https://i1.whakoom.com/large/2c/23/4231f0eef1bf48139259a54fe94e8ed6.jpg",
         esContenedor: true,
         etiqueta: "Cómic",
         peliculas: []
@@ -14993,7 +14993,7 @@ const colecciones = [
         etiqueta: "Anime",
         titulo: "Historia Canon",
         categoria: "dragonball",
-        poster: "https://i.pinimg.com/736x/ce/0a/2e/ce0a2ee7177fbfde6bb24596ee21ae5f.jpg",
+        poster: "https://image.tmdb.org/t/p/w500/tusvRAKTvKseubkfepvYkNHx5xH.jpg",
         peliculas: [
             { titulo: "Saga Saiyan", etiqueta: "Anime", poster: "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQxSr-aKYyKPVySvy3CpUF--Z9UM-IVdRuDam6yMP8zxu6MUkNLSgMkLG0&s=10" },
             { titulo: "Saga de Freezer", etiqueta: "Anime", poster: "https://static.wikia.nocookie.net/dragonball/images/2/2e/Arco_de_Freezer_Artwork_DBZ.png/revision/latest?cb=20180612015408&path-prefix=es" },
@@ -15065,7 +15065,7 @@ const colecciones = [
         etiqueta: "Anime",
         titulo: "Todo Dragon Ball",
         categoria: "dragonball",
-        poster: "https://i.pinimg.com/originals/6f/4d/73/6f4d73d1afc0702a6e9d31f36d1628bc.jpg?nii=t",
+        poster: "https://image.tmdb.org/t/p/w500/onCLyCOgszTIyyVs2XKYSkKPOPG.jpg",
         peliculas: [
             { titulo: "Saga Saiyan", etiqueta: "Anime", poster: "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQxSr-aKYyKPVySvy3CpUF--Z9UM-IVdRuDam6yMP8zxu6MUkNLSgMkLG0&s=10" },
             { titulo: "¡Devuélveme a mi Gohan!", poster: "https://image.tmdb.org/t/p/w500/86ECobJsXdqcBzAKWS56EbawbOK.jpg" },
