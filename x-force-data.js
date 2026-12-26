@@ -40,7 +40,7 @@ const XFORCE_PORTADAS = {
     "xf-necrosha-gathering": {"#1":"0e/24/32ad4b8b99c64d34a45e6aa9a4c5b7a6"},
     "xf-fearitself": {"#1":"16/04/990f9945421c490c9491c4d29c8827ba","#2":"3a/1c/03590188f465438c888b58dfbdb6feea","#3":"3f/0a/d89ceb04c256442c80d5fb775108fcb4"},
     "xf-fugitive": {"#1":"10/17/0b006523033e45cf838c53cb05cf8c82","#2":"25/1f/862c26d65c5a4e3ea904bd8f0a85fd95"},
-    "xf-v1-ann": {"Annual #1":"https://comicvine.gamespot.com/a/uploads/scale_medium/0/4/31529-4822-35112-1-x-force-annual.jpg","Annual #2":"https://comicvine.gamespot.com/a/uploads/scale_medium/0/4/49738-4822-64589-1-x-force-annual.jpg","Annual #3":"https://comicvine.gamespot.com/a/uploads/scale_medium/0/4/49739-4822-64590-1-x-force-annual.jpg"},
+    "xf-v1-ann": {"Annual #1":"https://comicvine.gamespot.com/a/uploads/scale_medium/0/4/31529-4822-35112-1-x-force-annual.jpg","Annual #2":"https://comicvine.gamespot.com/a/uploads/scale_medium/0/4/49738-4822-64589-1-x-force-annual.jpg","Annual #3":"https://comicvine.gamespot.com/a/uploads/scale_medium/0/4/49739-4822-64590-1-x-force-annual.jpg","Annual '99":"https://comicvine.gamespot.com/a/uploads/scale_medium/0/229/508156-2.jpg"},
     "xf-v3-ann": {"Annual #1":"https://comicvine.gamespot.com/a/uploads/scale_medium/5/52045/1048020-prv3958_cov.jpg"}
 };
 const XFORCE_SERIES = [
