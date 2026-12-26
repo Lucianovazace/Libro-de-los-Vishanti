@@ -69759,7 +69759,7 @@ function bgTextoCompartir() {
 // La grilla se genera con una semilla (fecha + categoría), así es la misma para todos. Las palabras salen de WORDLE_PALABRAS
 // (5 o 6 letras). Las pistas se arman solo con datos cargados: el nombre completo con la palabra tapada (ej. "_____ Allen") o,
 // si el nombre es la palabra sola, tipo · equipo · universo. Se acepta cualquier palabra que cumpla exactamente la misma pista.
-const CW_NIVELES = { facil: { txt: 'Fácil', max: 14, tam: 15, sem: 1 }, medio: { txt: 'Medio', max: 20, tam: 18, sem: 2 }, dificil: { txt: 'Difícil', max: 28, tam: 21, sem: 3 } };
+const CW_NIVELES = { facil: { txt: 'Fácil', max: 24, tam: 20, sem: 1 }, medio: { txt: 'Medio', max: 36, tam: 25, sem: 2 }, dificil: { txt: 'Difícil', max: 50, tam: 29, sem: 3 } };
 const CW_ES_HEROE = p => p.tipo !== 'Villano';
 // Pokémon: se priorizan los Pokémon; entrenadores, líderes, campeones y villanos humanos entran como mucho 2 por grilla en "Todo".
 const CW_PK_HUMANO = p => /Entrenador|Líder|Campe|Profesor|Alto Mando|Villano/.test(p.tipo);
@@ -70117,7 +70117,7 @@ function cwTodoLleno() { return Object.keys(cwPuzzle.celdas).every(k => cwLetras
 function cwResuelto() { return cwPuzzle.entradas.every(cwEntradaOk); }
 
 function cwClaveBase() { return catSuf() + '-' + cwTema + '-' + cwNivel; }
-function cwClaveLocal() { return 'crucigrama-dia' + cwClaveBase(); }
+function cwClaveLocal() { return 'crucigrama-dia2' + cwClaveBase(); }   // dia2: grillas más grandes (26/12/2026)
 function cwGuardarLocal() {
     if (cwModo !== 'diaria' || !cwPuzzle) return;
     try { localStorage.setItem(cwClaveLocal(), JSON.stringify({ fecha: wordleFechaHoy(), letras: cwLetras, fijas: cwFijas, pistas: cwPistas, terminado: cwTerminado })); } catch (e) {}
@@ -70194,7 +70194,7 @@ document.querySelectorAll('.cw-nivel').forEach(b => b.addEventListener('click', 
 function cwDibujar() {
     const cont = document.getElementById('cw-grilla');
     if (!cont || !cwPuzzle) return;
-    const ancho = Math.min(window.innerWidth - 24, 900);
+    const ancho = Math.min(window.innerWidth - 24, 1200);
     cont.style.setProperty('--cw-tam', Math.max(22, Math.min(38, Math.floor(ancho / cwPuzzle.cols) - 2)) + 'px');
     cont.style.setProperty('--cw-cols', cwPuzzle.cols);
     cont.innerHTML = '';
@@ -70272,6 +70272,10 @@ function cwVerCasillaActiva() {
         const el = document.querySelector('#cw-grilla .cw-sel'), dock = document.getElementById('cw-dock');
         if (!el || !dock || dock.offsetParent === null) return;
         const rc = el.getBoundingClientRect(), dk = dock.getBoundingClientRect();
+        // Grillas anchas: desplazar también en horizontal para que la casilla elegida quede a la vista.
+        const gr = document.getElementById('cw-grilla'), rg = gr.getBoundingClientRect();
+        if (rc.left < rg.left + 4) gr.scrollLeft -= rg.left - rc.left + rc.width;
+        else if (rc.right > rg.right - 4) gr.scrollLeft += rc.right - rg.right + rc.width;
         const cab = document.querySelector('header, .encabezado, #encabezado');
         const tope = cab && getComputedStyle(cab).position !== 'static' ? cab.getBoundingClientRect().bottom : 0;
         if (rc.bottom > dk.top - 6) window.scrollBy(0, rc.bottom - dk.top + 10);
