@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Libro de los Vishanti</title>
 <script>if(new Date().getMonth()===10)document.documentElement.classList.add('musicales-activo');</script>
-<link rel="stylesheet" href="style.css?v=202612221639">
+<link rel="stylesheet" href="style.css?v=20261226wf">
 <script src="https://www.gstatic.com/firebasejs/10.7.1/firebase-app-compat.js"></script>
 <script src="https://www.gstatic.com/firebasejs/10.7.1/firebase-auth-compat.js"></script>
 <script src="https://www.gstatic.com/firebasejs/10.7.1/firebase-firestore-compat.js"></script>
@@ -62728,6 +62728,11 @@
         <button class="btn-volver" id="btn-volver-futbol">← Volver a Juegos</button>
         <h2>Fútbol ⚽</h2>
         <div class="grilla-juegos">
+            <div class="tarjeta-juego" id="tarjeta-futbol-wordle">
+                <div class="icono-juego">🔤</div>
+                <h3>Wordle de Fútbol</h3>
+                <p>Adiviná el apellido del jugador en 6 intentos. Uno nuevo cada día.</p>
+            </div>
             <div class="tarjeta-juego" id="tarjeta-adivina-camiseta">
                 <div class="icono-juego">👕</div>
                 <h3>Adiviná la camiseta</h3>
@@ -62739,7 +62744,6 @@
             <h3>Más en construcción</h3>
             <p>Seguimos cargando jugadores y camisetas, club por club.</p>
             <ul>
-                <li>Wordle de jugadores: adiviná el apellido del crack.</li>
                 <li>Ahorcado de futbolistas, con solo la inicial a la vista.</li>
                 <li>Conexiones entre jugadores, clubes y campeonatos.</li>
             </ul>
@@ -62833,6 +62837,34 @@
     </section>
 
     <!-- SECCIÓN: JUEGO - WORDLE DE PERSONAJES -->
+    <section id="seccion-futbol-wordle" class="oculto">
+        <button class="btn-volver" id="btn-volver-futbol-wordle">← Volver a Fútbol</button>
+        <h2>Wordle de Fútbol ⚽</h2>
+        <div class="wordle-niveles wf-filtros">
+            <button type="button" class="btn-modal wf-filtro" data-filtro="todos">Todos</button>
+            <button type="button" class="btn-modal wf-filtro" data-filtro="arg">Fútbol argentino</button>
+            <button type="button" class="btn-modal wf-filtro" data-filtro="europa">Clubes de Europa</button>
+            <button type="button" class="btn-modal wf-filtro" data-filtro="sel">Selecciones</button>
+        </div>
+        <div class="wordle-niveles">
+            <button type="button" class="btn-modal wf-nivel" data-nivel="facil">Fácil</button>
+            <button type="button" class="btn-modal wf-nivel" data-nivel="medio">Medio</button>
+            <button type="button" class="btn-modal wf-nivel" data-nivel="dificil">Difícil</button>
+        </div>
+        <p class="subtitulo-juegos" id="wf-subtitulo"></p>
+        <div id="wf-tablero" class="wordle-tablero"></div>
+        <div id="wf-mensaje" class="mensaje-elenco"></div>
+        <div id="wf-pistas" class="wordle-pistas"></div>
+        <div id="wf-teclado" class="wordle-teclado"></div>
+        <div id="wf-final" class="wordle-final oculto">
+            <div id="wf-final-texto"></div>
+            <div class="wordle-acciones">
+                <button class="btn-modal" id="wf-btn-compartir" type="button">Copiar resultado</button>
+                <button class="btn-modal" id="wf-btn-azar" type="button">Jugar una al azar</button>
+            </div>
+            <p id="wf-promedio" class="subtitulo-juegos"></p>
+        </div>
+    </section>
     <section id="seccion-wordle" class="oculto">
         <button class="btn-volver" id="btn-volver-juegos-desde-wordle">← Volver a Juegos</button>
         <h2>Wordle de Personajes 🔤</h2>
@@ -66614,7 +66646,7 @@
 <!-- NOTIFICACIONES DE LOGROS -->
 <div id="contenedor-notificaciones-logros"></div>
 
-<script src="futbol-data.js"></script>
+<script src="futbol-data.js?v=20261226wf"></script>
 <script src="flash-data.js?v=20261222e1"></script>
 <script src="green-arrow-data.js?v=20261222e1"></script>
 <script src="batman-data.js?v=20261222dc1"></script>
@@ -66754,6 +66786,7 @@
 <script src="doctor-voodoo-data.js?v=20261224dv"></script>
 <script src="otras-series-marvel-data.js?v=20261222pr"></script>
 <script src="script.js?v=20261226cw"></script>
+<script src="futbol-wordle.js?v=20261226wf"></script>
 <script src="libros-fichas.js?v=202612221639"></script>
 <script src="libros-fichas-fantasia.js?v=202612221639"></script>
 <script src="libros-autores.js?v=202612221639"></script>
