@@ -9113,6 +9113,7 @@ if (typeof METALMEN_ENTRADAS !== "undefined") listaMedia.push(...METALMEN_ENTRAD
 if (typeof CHALLENGERS_ENTRADAS !== "undefined") listaMedia.push(...CHALLENGERS_ENTRADAS);
 if (typeof DEMON_ENTRADAS !== "undefined") listaMedia.push(...DEMON_ENTRADAS);
 if (typeof DEADMAN_ENTRADAS !== "undefined") listaMedia.push(...DEADMAN_ENTRADAS);
+if (typeof CREEPER_ENTRADAS !== "undefined") listaMedia.push(...CREEPER_ENTRADAS);
 if (typeof PLASTIC_MAN_ENTRADAS !== "undefined") listaMedia.push(...PLASTIC_MAN_ENTRADAS);
 // Runs USA de Marvel (ver RUNS_MARVEL_IDS)
 if (typeof SPIDERMAN_ENTRADAS !== "undefined") listaMedia.push(...SPIDERMAN_ENTRADAS);
@@ -9775,7 +9776,7 @@ function titulosFijosDe(colId) {
     return f ? f.titulos : null;
 }
 
-const RUNS_USA_IDS = ['rocket-raccoon-run-usa', 'moon-girl-run-usa', 'deadman-run-usa', 'demon-run-usa', 'emma-frost-run-usa', 'challengers-run-usa', 'metal-men-run-usa', 'psylocke-run-usa', 'colossus-run-usa', 'nightcrawler-run-usa', 'kitty-pryde-run-usa', 'sleepwalker-run-usa', 'beta-ray-bill-run-usa', 'quicksilver-run-usa', 'howard-the-duck-run-usa', 'doctor-voodoo-run-usa', 'werewolf-by-night-run-usa', 'man-thing-run-usa', 'jessica-jones-run-usa', 'wonder-man-run-usa', 'blackhawk-run-usa', 'wonder-girl-run-usa', 'huntress-run-usa', 'jonah-hex-run-usa', 'sgt-rock-run-usa', 'cyborg-run-usa', 'adam-strange-run-usa', 'kamandi-run-usa', 'captain-atom-run-usa', 'adam-warlock-run-usa', 'silver-sable-run-usa', 'cloak-dagger-run-usa', 'flash-run-usa', 'eventos-dc-run-usa', 'green-arrow-run-usa', 'batman-run-usa', 'superman-run-usa', 'wonder-woman-run-usa', 'nightwing-run-usa', 'red-hood-run-usa', 'justice-league-run-usa', 'supergirl-run-usa', 'aquaman-run-usa', 'teen-titans-run-usa', 'batgirl-run-usa', 'martian-manhunter-run-usa', 'shazam-run-usa', 'green-lantern-run-usa', 'robin-run-usa', 'harley-quinn-run-usa', 'catwoman-run-usa', 'joker-run-usa', 'suicide-squad-run-usa', 'deathstroke-run-usa', 'hawkman-run-usa', 'doom-patrol-run-usa', 'swamp-thing-run-usa', 'sandman-run-usa', 'jsa-run-usa', 'legion-run-usa', 'birds-of-prey-run-usa', 'zatanna-run-usa', 'power-girl-run-usa', 'constantine-run-usa', 'blue-beetle-run-usa', 'booster-gold-run-usa', 'lobo-run-usa', 'doctor-fate-run-usa', 'question-run-usa', 'plastic-man-run-usa', 'firestorm-run-usa', 'atom-run-usa', 'spectre-run-usa', 'black-lightning-run-usa', 'metamorpho-run-usa', 'static-run-usa', 'animal-man-run-usa', 'mister-miracle-run-usa', 'hourman-run-usa', 'starfire-run-usa', 'steel-run-usa', 'spiderman-run-usa', 'venom-run-usa', 'carnage-run-usa', 'spider-gwen-run-usa', 'miles-morales-run-usa', 'ultimate-spider-man-run-usa', 'spider-verse-run-usa', 'scarlet-spider-run-usa', 'spider-woman-run-usa', 'thor-run-usa', 'captain-america-run-usa', 'avengers-run-usa', 'iron-man-run-usa', 'hulk-run-usa', 'she-hulk-run-usa', 'daredevil-run-usa', 'fantastic-four-run-usa', 'doctor-strange-run-usa', 'x-men-run-usa', 'wolverine-run-usa', 'black-panther-run-usa', 'deadpool-run-usa', 'punisher-run-usa', 'ghost-rider-run-usa', 'guardianes-run-usa', 'x-force-run-usa', 'cyclops-run-usa', 'new-mutants-run-usa', 'eventos-marvel-run-usa', 'moon-knight-run-usa', 'ms-marvel-run-usa', 'silver-surfer-run-usa', 'nova-run-usa', 'shang-chi-run-usa', 'eternals-run-usa', 'vision-run-usa', 'runaways-run-usa', 'scarlet-witch-run-usa', 'storm-run-usa', 'thing-run-usa', 'hawkeye-run-usa', 'black-widow-run-usa', 'ant-man-run-usa', 'blade-run-usa', 'gambit-run-usa', 'rogue-run-usa', 'luke-cage-run-usa', 'iron-fist-run-usa', 'squirrel-girl-run-usa', 'namor-run-usa', 'elektra-run-usa', 'captain-britain-run-usa', 'thunderbolts-run-usa', 'black-cat-run-usa', 'defenders-run-usa', 'invaders-run-usa', 'hellstrom-run-usa', 'otras-series-marvel-run-usa', 'captain-marvel-run-usa', 'hercules-run-usa'];
+const RUNS_USA_IDS = ['rocket-raccoon-run-usa', 'moon-girl-run-usa', 'deadman-run-usa', 'demon-run-usa', 'creeper-run-usa', 'emma-frost-run-usa', 'challengers-run-usa', 'metal-men-run-usa', 'psylocke-run-usa', 'colossus-run-usa', 'nightcrawler-run-usa', 'kitty-pryde-run-usa', 'sleepwalker-run-usa', 'beta-ray-bill-run-usa', 'quicksilver-run-usa', 'howard-the-duck-run-usa', 'doctor-voodoo-run-usa', 'werewolf-by-night-run-usa', 'man-thing-run-usa', 'jessica-jones-run-usa', 'wonder-man-run-usa', 'blackhawk-run-usa', 'wonder-girl-run-usa', 'huntress-run-usa', 'jonah-hex-run-usa', 'sgt-rock-run-usa', 'cyborg-run-usa', 'adam-strange-run-usa', 'kamandi-run-usa', 'captain-atom-run-usa', 'adam-warlock-run-usa', 'silver-sable-run-usa', 'cloak-dagger-run-usa', 'flash-run-usa', 'eventos-dc-run-usa', 'green-arrow-run-usa', 'batman-run-usa', 'superman-run-usa', 'wonder-woman-run-usa', 'nightwing-run-usa', 'red-hood-run-usa', 'justice-league-run-usa', 'supergirl-run-usa', 'aquaman-run-usa', 'teen-titans-run-usa', 'batgirl-run-usa', 'martian-manhunter-run-usa', 'shazam-run-usa', 'green-lantern-run-usa', 'robin-run-usa', 'harley-quinn-run-usa', 'catwoman-run-usa', 'joker-run-usa', 'suicide-squad-run-usa', 'deathstroke-run-usa', 'hawkman-run-usa', 'doom-patrol-run-usa', 'swamp-thing-run-usa', 'sandman-run-usa', 'jsa-run-usa', 'legion-run-usa', 'birds-of-prey-run-usa', 'zatanna-run-usa', 'power-girl-run-usa', 'constantine-run-usa', 'blue-beetle-run-usa', 'booster-gold-run-usa', 'lobo-run-usa', 'doctor-fate-run-usa', 'question-run-usa', 'plastic-man-run-usa', 'firestorm-run-usa', 'atom-run-usa', 'spectre-run-usa', 'black-lightning-run-usa', 'metamorpho-run-usa', 'static-run-usa', 'animal-man-run-usa', 'mister-miracle-run-usa', 'hourman-run-usa', 'starfire-run-usa', 'steel-run-usa', 'spiderman-run-usa', 'venom-run-usa', 'carnage-run-usa', 'spider-gwen-run-usa', 'miles-morales-run-usa', 'ultimate-spider-man-run-usa', 'spider-verse-run-usa', 'scarlet-spider-run-usa', 'spider-woman-run-usa', 'thor-run-usa', 'captain-america-run-usa', 'avengers-run-usa', 'iron-man-run-usa', 'hulk-run-usa', 'she-hulk-run-usa', 'daredevil-run-usa', 'fantastic-four-run-usa', 'doctor-strange-run-usa', 'x-men-run-usa', 'wolverine-run-usa', 'black-panther-run-usa', 'deadpool-run-usa', 'punisher-run-usa', 'ghost-rider-run-usa', 'guardianes-run-usa', 'x-force-run-usa', 'cyclops-run-usa', 'new-mutants-run-usa', 'eventos-marvel-run-usa', 'moon-knight-run-usa', 'ms-marvel-run-usa', 'silver-surfer-run-usa', 'nova-run-usa', 'shang-chi-run-usa', 'eternals-run-usa', 'vision-run-usa', 'runaways-run-usa', 'scarlet-witch-run-usa', 'storm-run-usa', 'thing-run-usa', 'hawkeye-run-usa', 'black-widow-run-usa', 'ant-man-run-usa', 'blade-run-usa', 'gambit-run-usa', 'rogue-run-usa', 'luke-cage-run-usa', 'iron-fist-run-usa', 'squirrel-girl-run-usa', 'namor-run-usa', 'elektra-run-usa', 'captain-britain-run-usa', 'thunderbolts-run-usa', 'black-cat-run-usa', 'defenders-run-usa', 'invaders-run-usa', 'hellstrom-run-usa', 'otras-series-marvel-run-usa', 'captain-marvel-run-usa', 'hercules-run-usa'];
 // Runs de Marvel (subconjunto de RUNS_USA_IDS): cambian el botón "Volver" y la sincronización con los tomos (RECOPILA_MARVEL).
 const RUNS_MARVEL_IDS = ['rocket-raccoon-run-usa', 'moon-girl-run-usa', 'emma-frost-run-usa', 'psylocke-run-usa', 'colossus-run-usa', 'nightcrawler-run-usa', 'kitty-pryde-run-usa', 'sleepwalker-run-usa', 'beta-ray-bill-run-usa', 'quicksilver-run-usa', 'howard-the-duck-run-usa', 'doctor-voodoo-run-usa', 'werewolf-by-night-run-usa', 'man-thing-run-usa', 'jessica-jones-run-usa', 'wonder-man-run-usa', 'adam-warlock-run-usa', 'silver-sable-run-usa', 'cloak-dagger-run-usa', 'spiderman-run-usa', 'venom-run-usa', 'carnage-run-usa', 'spider-gwen-run-usa', 'miles-morales-run-usa', 'ultimate-spider-man-run-usa', 'spider-verse-run-usa', 'scarlet-spider-run-usa', 'spider-woman-run-usa', 'thor-run-usa', 'captain-america-run-usa', 'avengers-run-usa', 'iron-man-run-usa', 'hulk-run-usa', 'she-hulk-run-usa', 'daredevil-run-usa', 'fantastic-four-run-usa', 'doctor-strange-run-usa', 'x-men-run-usa', 'wolverine-run-usa', 'black-panther-run-usa', 'deadpool-run-usa', 'punisher-run-usa', 'ghost-rider-run-usa', 'guardianes-run-usa', 'x-force-run-usa', 'cyclops-run-usa', 'new-mutants-run-usa', 'eventos-marvel-run-usa', 'moon-knight-run-usa', 'ms-marvel-run-usa', 'silver-surfer-run-usa', 'nova-run-usa', 'shang-chi-run-usa', 'eternals-run-usa', 'vision-run-usa', 'runaways-run-usa', 'scarlet-witch-run-usa', 'storm-run-usa', 'thing-run-usa', 'hawkeye-run-usa', 'black-widow-run-usa', 'ant-man-run-usa', 'blade-run-usa', 'gambit-run-usa', 'rogue-run-usa', 'luke-cage-run-usa', 'iron-fist-run-usa', 'squirrel-girl-run-usa', 'namor-run-usa', 'elektra-run-usa', 'captain-britain-run-usa', 'thunderbolts-run-usa', 'black-cat-run-usa', 'defenders-run-usa', 'invaders-run-usa', 'hellstrom-run-usa', 'otras-series-marvel-run-usa', 'captain-marvel-run-usa', 'hercules-run-usa'];
 const colecciones = [
@@ -14401,6 +14402,16 @@ const colecciones = [
         peliculas: []
     },
     {
+        id: "creeper-run-usa",
+        titulo: "The Creeper (Jack Ryder) - Run completo en USA",
+        categoria: "dc-camino-heroe",
+        poster: "https://comicvine.gamespot.com/a/uploads/scale_medium/0/8182/193287-1770-114485-1-showcase.jpg",
+        esContenedor: true,
+        etiqueta: "Cómic",
+        progresoCategoria: "creeper-run-usa",
+        peliculas: []
+    },
+    {
         id: "metal-men-run-usa",
         titulo: "Metal Men - Run completo en USA",
         categoria: "dc-camino-heroe",
@@ -16708,6 +16719,7 @@ function abrirColeccion(colId) {
     'challengers-run-usa': { u: 'DC',     n: 'Línea aparte: Challengers of the Unknown (run completo USA)', r: 47.24 },
     'demon-run-usa': { u: 'DC',     n: 'Línea aparte: The Demon (Etrigan) (run completo USA)', r: 47.25 },
     'deadman-run-usa': { u: 'DC',     n: 'Línea aparte: Deadman (run completo USA)', r: 47.26 },
+    'creeper-run-usa': { u: 'DC',     n: 'Línea aparte: The Creeper (run completo USA)', r: 47.27 },
     'metal-men-run-usa': { u: 'DC',     n: 'Línea aparte: Metal Men (run completo USA)', r: 47.23 },
     'adam-strange-run-usa': { u: 'DC',     n: 'Línea aparte: Adam Strange (run completo USA)', r: 47.22 },
     'kamandi-run-usa': { u: 'DC',     n: 'Línea aparte: Kamandi (run completo USA)', r: 47.20 },
@@ -16766,6 +16778,7 @@ function abrirColeccion(colId) {
         'challengers-run-usa': '.btn-filtro-run[data-tipo="todos"]',
         'demon-run-usa': '.btn-filtro-run[data-tipo="todos"]',
         'deadman-run-usa': '.btn-filtro-run[data-tipo="todos"]',
+        'creeper-run-usa': '.btn-filtro-run[data-tipo="todos"]',
         'metal-men-run-usa': '.btn-filtro-run[data-tipo="todos"]',
         'adam-strange-run-usa': '.btn-filtro-run[data-tipo="todos"]',
         'kamandi-run-usa': '.btn-filtro-run[data-tipo="todos"]',
@@ -17224,6 +17237,7 @@ function renderizarContenido() {
         "challengers-run-usa": "seccion-challengers-run-usa",
         "demon-run-usa": "seccion-demon-run-usa",
         "deadman-run-usa": "seccion-deadman-run-usa",
+        "creeper-run-usa": "seccion-creeper-run-usa",
         "metal-men-run-usa": "seccion-metal-men-run-usa",
         "adam-strange-run-usa": "seccion-adam-strange-run-usa",
         "kamandi-run-usa": "seccion-kamandi-run-usa",
@@ -23147,6 +23161,7 @@ const SECCIONES_COMICS_CON_MENU_FILTROS = {
     "challengers-run-usa": ["grilla-challengers-run-usa"],
     "demon-run-usa": ["grilla-demon-run-usa"],
     "deadman-run-usa": ["grilla-deadman-run-usa"],
+    "creeper-run-usa": ["grilla-creeper-run-usa"],
     "metal-men-run-usa": ["grilla-metal-men-run-usa"],
     "adam-strange-run-usa": ["grilla-adam-strange-run-usa"],
     "kamandi-run-usa": ["grilla-kamandi-run-usa"],
@@ -59060,7 +59075,7 @@ function guardarTengoEnStorage() {
 // ==========================================
 function seriesDeRunsUsa() {
     const lista = [];
-    ['FLASH', 'GREEN_ARROW', 'GREEN_LANTERN', 'ROBIN', 'HARLEY_QUINN', 'CATWOMAN', 'JOKER', 'SUICIDE_SQUAD', 'DEATHSTROKE', 'HAWKMAN', 'DOOM_PATROL', 'SWAMP_THING', 'SANDMAN', 'JSA', 'LEGION', 'BIRDS_OF_PREY', 'ZATANNA', 'POWER_GIRL', 'CONSTANTINE', 'BLUE_BEETLE', 'BOOSTER_GOLD', 'LOBO', 'DOCTOR_FATE', 'QUESTION', 'PLASTIC_MAN', 'FIRESTORM', 'ATOM', 'SPECTRE', 'BLACK_LIGHTNING', 'METAMORPHO', 'STATIC', 'ANIMAL_MAN', 'MISTER_MIRACLE', 'HOURMAN', 'STARFIRE', 'STEEL', 'CAPATOM', 'BLACKHAWK', 'WONDERGIRL', 'HUNTRESS', 'JONAHHEX', 'SGTROCK', 'KAMANDI', 'CYBORG', 'ADAMSTRANGE', 'METALMEN', 'CHALLENGERS', 'DEMON', 'DEADMAN', 'EVENTOS_DC', 'BATMAN', 'SUPERMAN', 'WONDER_WOMAN', 'NIGHTWING', 'RED_HOOD', 'JUSTICE_LEAGUE', 'SUPERGIRL', 'AQUAMAN', 'TEEN_TITANS', 'BATGIRL', 'MARTIAN_MANHUNTER', 'SHAZAM'].forEach(n => {
+    ['FLASH', 'GREEN_ARROW', 'GREEN_LANTERN', 'ROBIN', 'HARLEY_QUINN', 'CATWOMAN', 'JOKER', 'SUICIDE_SQUAD', 'DEATHSTROKE', 'HAWKMAN', 'DOOM_PATROL', 'SWAMP_THING', 'SANDMAN', 'JSA', 'LEGION', 'BIRDS_OF_PREY', 'ZATANNA', 'POWER_GIRL', 'CONSTANTINE', 'BLUE_BEETLE', 'BOOSTER_GOLD', 'LOBO', 'DOCTOR_FATE', 'QUESTION', 'PLASTIC_MAN', 'FIRESTORM', 'ATOM', 'SPECTRE', 'BLACK_LIGHTNING', 'METAMORPHO', 'STATIC', 'ANIMAL_MAN', 'MISTER_MIRACLE', 'HOURMAN', 'STARFIRE', 'STEEL', 'CAPATOM', 'BLACKHAWK', 'WONDERGIRL', 'HUNTRESS', 'JONAHHEX', 'SGTROCK', 'KAMANDI', 'CYBORG', 'ADAMSTRANGE', 'METALMEN', 'CHALLENGERS', 'DEMON', 'DEADMAN', 'CREEPER', 'EVENTOS_DC', 'BATMAN', 'SUPERMAN', 'WONDER_WOMAN', 'NIGHTWING', 'RED_HOOD', 'JUSTICE_LEAGUE', 'SUPERGIRL', 'AQUAMAN', 'TEEN_TITANS', 'BATGIRL', 'MARTIAN_MANHUNTER', 'SHAZAM'].forEach(n => {
         try { const s = eval(n + '_SERIES'); if (Array.isArray(s)) lista.push(...s); } catch (e) { /* run no cargado */ }
     });
     return lista;
