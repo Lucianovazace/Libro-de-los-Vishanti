@@ -1,0 +1,57 @@
+// ============================================================
+// NEW GODS / CUARTO MUNDO (Jack Kirby) - RUN EN USA. Una tarjeta por número, series en orden de publicación.
+// Usa construirEntradasRun() y poblarBotonesVolumenRun() de flash-data.js (cargar después de flash-data.js y antes de script.js).
+// nombre + " " + número = título de la tarjeta y CLAVE del progreso del usuario: NO CAMBIAR una vez publicado. Prefijo de vol: "ng-"; constantes: NEWGODS_*, _CLNG.
+// Antes de cargar se chequeó contra listaMedia, script.js, index.html y todos los *-data.js: New Gods / Forever People / Orion no tenían ninguna serie cargada
+// (Mister Miracle tiene su propio run y Jimmy Olsen está en el run de Superman: no se duplican).
+// Cargado (numeración y portadas = Comic Vine, volúmenes 2505, 2501, 2889, 4000, 3990, 18669, 5513, 22114, 30838, 6788, 19262, 33109, 74703, 135351, 161692), orden de publicación:
+//   The New Gods (1971-72) #1-11; The Forever People (1971-72) #1-11; New Gods (1977-78, "Return of the New Gods") #12-19;
+//   Forever People (1988) #1-6; Cosmic Odyssey (1988) #1-4; New Gods (1989-91) #1-28; New Gods (1995-97) #1-15;
+//   Jack Kirby's Fourth World (1997-98, John Byrne) #1-20; New Gods Secret Files and Origins (1998); Orion (2000-02) #1-25;
+//   Death of the New Gods (2007-08) #1-8; Countdown Special: The New Gods (2008); Infinity Man and the Forever People (2014-15) #1-9;
+//   New Gods: Bloodlines (2021-22) #1-2; The New Gods (2025-26) #1-12.
+// Sin cargar: New Gods (1984) #1-6 (reimpresión Baxter de los números de 1971), tomos y omnibus (Fourth World Omnibus, Absolute, DC Finest), Orion by Walter Simonson (2018-19, recopilatorio),
+//   New Gods Special (2017, reimpresión), Jack Kirby's New Gods / Tales of the New Gods (TPB), Mister Miracle (run propio), Jimmy Olsen #133-148 (run de Superman) y apariciones en otras series.
+// Era: 1971-78 = pre-crisis; 1988-2008 = post-crisis; 2014-15 = nuevos-52; 2021-22 = infinite-frontier; 2025-26 = dawn-of-dc.
+// verificado:false: Forever People (1988), New Gods Secret Files, Countdown Special, New Gods: Bloodlines y The New Gods (2025) (años y cantidad solo por Comic Vine).
+// Portadas: casi todas son subidas de usuarios de Comic Vine (no del patrón estándar de volumen); ver el doc del Proyecto para las que no se pudieron confirmar a ojo.
+// ============================================================
+const _CLNG = "https://comicvine.gamespot.com/a/uploads/scale_medium/";
+const _ngMapa = (s) => { const o = {}; s.split(";").forEach(p => { const i = p.indexOf(","); o["#" + p.slice(0, i)] = _CLNG + p.slice(i + 1); }); return o; };
+const NEWGODS_PORTADAS = {
+    "ng-71": _ngMapa("1,0/4/10226-2505-11260-1-new-gods-the.jpg;2,0/4/10320-2505-11360-1-new-gods-the.jpg;3,0/4/10421-2505-11473-1-new-gods-the.jpg;4,0/4/10517-2505-11585-1-new-gods-the.jpg;5,0/4/10625-2505-11704-1-new-gods-the.jpg;6,0/4/10738-2505-11829-1-new-gods-the.jpg;7,8/84205/3464746-%24%28kgrhqiokp0fjfihw%28pdbstcssczh%21~~60_57.jpg;8,0/4/10961-2505-12101-1-new-gods-the.jpg;9,0/4/11072-2505-12247-1-new-gods-the.jpg;10,0/4/11189-2505-12395-1-new-gods-the.jpg;11,0/4/11308-2505-12544-1-new-gods-the.jpg"),
+    "ng-fp71": _ngMapa("1,6/67663/4436362-01.jpg;2,6/67663/4462830-02.jpg;3,6/67663/4482105-03.jpg;4,6/67663/4502539-04.jpg;5,6/67663/4508689-05.jpg;6,6/67663/4521639-06.jpg;7,6/67663/4534381-07.jpg;8,6/67663/4553155-08.jpg;9,6/67663/4553157-09.jpg;10,6/67663/4580807-10.jpg;11,6/67663/4580804-11.jpg"),
+    "ng-77": _ngMapa("12,0/4/15763-2889-17568-1-new-gods-the.jpg;13,0/4/15842-2889-17654-1-new-gods-the.jpg;14,0/4/16016-2889-17843-1-new-gods-the.jpg;15,0/4/16171-2889-18015-1-new-gods-the.jpg;16,0/4/16349-2889-18223-1-new-gods-the.jpg;17,0/4/16497-2889-18384-1-new-gods-the.jpg;18,0/4/16649-2889-18552-1-new-gods-the.jpg;19,0/4/16725-2889-18635-1-new-gods-the.jpg"),
+    "ng-fp88": _ngMapa("1,0/4/26300-4000-29207-1-forever-people.jpg;2,0/4/26403-4000-29317-1-forever-people.jpg;3,0/4/26511-4000-29433-1-forever-people.jpg;4,0/4/26608-4000-29537-1-forever-people.jpg;5,0/4/26721-4000-29659-1-forever-people.jpg;6,0/4/26826-4000-29776-1-forever-people.jpg"),
+    "ng-co": _ngMapa("1,0/4/27268-3990-30255-1-cosmic-odyssey.jpg;2,0/4/27384-3990-30382-1-cosmic-odyssey.jpg;3,0/4/27694-3990-30729-1-cosmic-odyssey.jpg;4,0/4/27806-3990-30850-1-cosmic-odyssey.jpg"),
+    "ng-89": _ngMapa("1,0/4262/131018-18669-110258-1-new-gods.jpg;2,0/9241/524515-0000.jpg;3,5/53346/1138597-ng03.jpg;4,5/53346/1139488-ng04.jpg;5,5/53346/1139493-ng05.jpg;6,5/53346/1139495-ng06.jpg;7,0/9116/1139536-7.jpg;8,5/53346/1139500-ng08.jpg;9,5/53346/1139501-ng09.jpg;10,5/53346/1139502-ng010.jpg;11,5/53346/1139546-ng011.jpg;12,6/69237/1267219-new_gods_v3__12___page_1.jpg;13,5/53346/1139547-ng013.jpg;14,5/53346/1139548-ng014.jpg;15,5/53346/1139549-ng015.jpg;16,5/53346/1139550-ng016.jpg;17,5/53346/1139551-ng017.jpg;18,5/53346/1139552-ng018.jpg;19,5/53346/1139554-ng019.jpg;20,5/53346/1139555-ng020.jpg;21,5/53346/1139556-ng021.jpg;22,5/53346/1139557-ng022.jpg;23,5/53346/1139558-ng023.jpg;24,5/53346/1139559-ng024.jpg;25,5/53346/1139560-ng025.jpg;26,6/69237/1267222-new_gods_v3__26___page_1.jpg;27,5/53346/1139561-ng027.jpg;28,5/53346/1139562-ng028.jpg"),
+    "ng-95": _ngMapa("1,3/30859/790621-newgods01_00.jpg;2,3/30859/790652-newgods02_00.jpg;3,2/27500/866220-new_gods_v3__3___page_1.jpg;4,2/27500/866225-new_gods_v3__4___page_1.jpg;5,2/27500/866229-new_gods_v3__5___page_1.jpg;6,2/27500/866231-new_gods_v3__6___page_1.jpg;7,2/27500/866237-new_gods_v3__7___page_1.jpg;8,2/27500/866249-new_gods_v3__8___page_1.jpg;9,2/27500/866256-new_gods_v3__9___page_1.jpg;10,2/27500/866258-new_gods_v3__10___page_1.jpg;11,2/27500/866259-new_gods_v3__11___page_1.jpg;12,0/4/38254-5513-42960-1-new-gods.jpg;13,0/4/38329-5513-43052-1-new-gods.jpg;14,0/4/38491-5513-43250-1-new-gods.jpg;15,0/4/38579-5513-43350-1-new-gods.jpg"),
+    "ng-kfw": _ngMapa("1,0/9338/447184-fourthworld.jpg;2,3/30859/741834-jkfw_02_00.jpg;3,6/69237/1265946-jack_kirby_s_fourth_world__3.jpg;4,3/30859/741839-jkfw_04_00.jpg;5,0/6535/611716-jackkirby5.jpg;6,8/84205/3464691-%24%28kgrhqvhjeqfcdwnuohobqicqdjlug~~60_57.jpg;7,3/30859/741840-jkfw_07_00.jpg;8,3/30859/741843-jkfw_08_00.jpg;9,3/30859/741849-jkfw_09_00.jpg;10,3/30859/741851-jkfw_10_00.jpg;11,3/30859/741864-jkfw_11_00.jpg;12,3/30859/741866-jkfw_12_00.jpg;13,3/30859/788411-jkfw_13_00.jpg;14,3/30859/788435-jkfw_14_00.jpg;15,3/30859/788439-jkfw_15_00.jpg;16,3/30859/788441-jkfw_16_00.jpg;17,3/30859/788442-jkfw_17_00.jpg;18,3/30859/788445-jkfw_18_00.jpg;19,3/30859/788447-jkfw_19_00.jpg;20,3/30859/788448-jkfw_20_00.jpg"),
+    "ng-sf": _ngMapa("1,5/50638/1079541-cover.jpg"),
+    "ng-or": _ngMapa("1,0/4/42505-6788-48488-1-orion.jpg;2,0/4/42506-6788-48489-1-orion.jpg;3,0/4/42507-6788-48490-1-orion.jpg;4,0/4/42508-6788-48491-1-orion.jpg;5,0/4/42509-6788-48492-1-orion.jpg;6,0/4/42510-6788-48493-1-orion.jpg;7,0/4/42511-6788-48494-1-orion.jpg;8,0/4/42512-6788-48495-1-orion.jpg;9,0/4/42513-6788-48496-1-orion.jpg;10,0/4/42514-6788-48497-1-orion.jpg;11,0/4/42515-6788-48498-1-orion.jpg;12,5/56044/2380312-orion__2000__12.jpeg;13,0/4/42517-6788-48500-1-orion.jpg;14,0/4/42518-6788-48501-1-orion.jpg;15,0/4/42519-6788-48502-1-orion.jpg;16,0/4/74392-6788-75590-1-orion.jpg;17,0/4/74393-6788-75591-1-orion.jpg;18,0/4/74394-6788-75592-1-orion.jpg;19,4/46347/1118765-orion_19__kebbin___00.jpg;20,6/67937/1246507-orion__20_cover.jpg;21,6/67937/1246517-orion__21___cover.jpg;22,6/67937/1246518-orion__22___c.jpg;23,6/67937/1246542-orion__23___c.jpg;24,6/67937/1246545-orion__24___c.jpg;25,6/67937/1246547-orion__25___c.jpg"),
+    "ng-dn": _ngMapa("1,0/574/213687-19262-115599-1-death-of-the-new-god.jpg;2,1/15776/8712557-death_of_the_new_gods_vol_1_2.jpg;3,6/66303/3292200-death-of-the-new-gods-3-660x1010.jpg;4,0/40/268234-19262-120847-2-death-of-the-new-god.jpg;5,6/66303/3292204-death_of_the_new_gods_vol_1_5.jpg;6,6/66303/3292205-death_of_the_new_gods_vol_1_6.jpg;7,6/66303/3292206-death_of_the_new_gods_vol_1_7.jpg;8,2/27500/721856-death_of_the_new_gods_08__2008___page_1.jpg"),
+    "ng-cd": _ngMapa("1,6/66792/1241178-001.jpg"),
+    "ng-if": _ngMapa("1,6/66303/3880950-infinity.jpg;2,6/66303/3944290-infinity.jpg;3,6/66303/4039362-infinity%20man.jpg;4,6/66303/4169944-infinity.jpg;5,6/66303/4239220-infinity%20man.jpg;6,6/67663/4291633-06.jpg;7,6/67663/4356781-07.jpg;8,6/66303/4425838-infinity.jpg;9,6/67663/4466569-09.jpg"),
+    "ng-bl": _ngMapa("1,6/67663/7911852-01.jpg;2,11138/111381413/8750711-9781779515599.jpg"),
+    "ng-25": _ngMapa("1,11/110017/9569034-wwww.jpg;2,11/110017/9599493-wwww.jpg;3,11/110017/9634716-wwww.jpg;4,11161/111615891/9663835-cover.jpg;5,11/110017/9693781-wwww.jpg;6,11/110017/9727399-wwww.jpg;7,11/110017/9755730-wwww.jpg;8,11/110017/9791793-wwww.jpg;9,11/110017/9831545-wwww.jpg;10,11161/111615891/9869517-cover.jpg;11,11/110017/9892324-wwww.jpg;12,11/110017/9917716-wwww.jpg")
+};
+const NEWGODS_SERIES = [
+    { vol: "ng-71", nombre: "The New Gods (1971)", anios: "1971-1972", era: "pre-crisis", rangos: [[1, 11]], soloNombre: true, verificado: true },
+    { vol: "ng-fp71", nombre: "The Forever People (1971)", anios: "1971-1972", era: "pre-crisis", rangos: [[1, 11]], soloNombre: true, verificado: true },
+    { vol: "ng-77", nombre: "New Gods (1977)", anios: "1977-1978", era: "pre-crisis", rangos: [[12, 19]], soloNombre: true, verificado: true },
+    { vol: "ng-fp88", nombre: "Forever People (1988)", anios: "1988", era: "post-crisis", rangos: [[1, 6]], soloNombre: true, verificado: false },
+    { vol: "ng-co", nombre: "Cosmic Odyssey (1988)", anios: "1988", era: "post-crisis", rangos: [[1, 4]], soloNombre: true, verificado: true },
+    { vol: "ng-89", nombre: "New Gods (1989)", anios: "1989-1991", era: "post-crisis", rangos: [[1, 28]], soloNombre: true, verificado: true },
+    { vol: "ng-95", nombre: "New Gods (1995)", anios: "1995-1997", era: "post-crisis", rangos: [[1, 15]], soloNombre: true, verificado: true },
+    { vol: "ng-kfw", nombre: "Jack Kirby's Fourth World (1997)", anios: "1997-1998", era: "post-crisis", rangos: [[1, 20]], soloNombre: true, verificado: true },
+    { vol: "ng-sf", nombre: "New Gods Secret Files and Origins (1998)", anios: "1998", era: "post-crisis", rangos: [[1, 1]], unico: true, soloNombre: true, verificado: false },
+    { vol: "ng-or", nombre: "Orion (2000)", anios: "2000-2002", era: "post-crisis", rangos: [[1, 25]], soloNombre: true, verificado: true },
+    { vol: "ng-dn", nombre: "Death of the New Gods (2007)", anios: "2007-2008", era: "post-crisis", rangos: [[1, 8]], soloNombre: true, verificado: true },
+    { vol: "ng-cd", nombre: "Countdown Special: The New Gods (2008)", anios: "2008", era: "post-crisis", rangos: [[1, 1]], unico: true, soloNombre: true, verificado: false },
+    { vol: "ng-if", nombre: "Infinity Man and the Forever People (2014)", anios: "2014-2015", era: "nuevos-52", rangos: [[1, 9]], soloNombre: true, verificado: true },
+    { vol: "ng-bl", nombre: "New Gods: Bloodlines (2021)", anios: "2021-2022", era: "infinite-frontier", rangos: [[1, 2]], soloNombre: true, verificado: false },
+    { vol: "ng-25", nombre: "The New Gods (2025)", anios: "2025-2026", era: "dawn-of-dc", rangos: [[1, 12]], soloNombre: true, verificado: false }
+];
+NEWGODS_SERIES.forEach(s => { s.portadas = NEWGODS_PORTADAS[s.vol]; });
+const NEWGODS_ENTRADAS = construirEntradasRun(NEWGODS_SERIES, "new-gods-run-usa");
+poblarBotonesVolumenRun("new-gods-run-usa", NEWGODS_SERIES);
