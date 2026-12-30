@@ -1965,7 +1965,7 @@ const listaMedia = [
     // "The Flash" ahora es una ficha explorable con sus 9 temporadas (ver colecciones)
     { titulo: "Flash vs Arrow", categoria: "arrowverse", tipoArrow: "eventos", crono: 5, tipo: "Evento", poster: "https://m.media-amazon.com/images/I/51VWso60-0L._AC_UF894,1000_QL80_.jpg" },
     // "Supergirl" ahora es una ficha explorable con sus 6 temporadas (ver colecciones)
-    { titulo: "Legends", categoria: "arrowverse", tipoArrow: "eventos", crono: 9, tipo: "Evento", poster: "https://i.pinimg.com/736x/b3/1a/41/b31a41a98c647c357a3ff53790666151.jpg" },
+    { titulo: "Legends", categoria: "arrowverse", tipoArrow: "eventos", crono: 9, tipo: "Evento", poster: "https://image.tmdb.org/t/p/w500/qNgAcg4gNYbZ9mySLB9ZX4ehZb6.jpg" },
     // "DC's Legends of Tomorrow" ahora es una ficha explorable con sus 5 temporadas (ver colecciones)
     { titulo: "Invasion!", categoria: "arrowverse", tipoArrow: "eventos", crono: 15, tipo: "Evento", poster: "https://cdn.hmv.com/r/w-640/hmv/files/d8/d8360880-fc10-4b55-a726-2f333d250df5.jpg" },
     { titulo: "Duet!", categoria: "arrowverse", tipoArrow: "eventos", crono: 16, tipo: "Evento", poster: "https://mundosuperman.com/wp-content/uploads/2017/03/53990.jpg" },
@@ -2987,7 +2987,7 @@ const listaMedia = [
     { titulo: "Men, Women and Children", categoria: "timothee-chalamet", subtipo: "2010", tipo: "Película", poster: "https://i0.wp.com/www.heyuguys.com/images/2014/11/Men-Women-and-Children-Poster.jpg?fit=961%2C1500&ssl=1" },
     { titulo: "Interstellar", categoria: "timothee-chalamet", subtipo: "2010", tipo: "Película", fichaTecnicaId: "interstellar-2014", poster: "https://image.tmdb.org/t/p/w500/yQvGrMoipbRoddT0ZR8tPoR7NfX.jpg" },
     { titulo: "Worst Friends", categoria: "timothee-chalamet", subtipo: "2010", tipo: "Película", poster: "https://image.tmdb.org/t/p/w500/31rVYAzJidrq1UIH6FcM5DrFzKN.jpg" },
-    { titulo: "One & Two", categoria: "timothee-chalamet", subtipo: "2010", tipo: "Película", poster: "https://m.media-amazon.com/images/M/MV5BMTQyZWE3YTQtMzdlYS00OGY3LWEzNDMtZmI3MTRlYTUwNzgwXkEyXkFqcGc@._V1_.jpg" },
+    { titulo: "One & Two", categoria: "timothee-chalamet", subtipo: "2010", tipo: "Película", poster: "https://image.tmdb.org/t/p/w500/dc70oCMrHE8hE9EOGdYZ7GjPZfn.jpg" },
     { titulo: "The Aderall Diaries", categoria: "timothee-chalamet", subtipo: "2010", tipo: "Película", poster: "https://image.tmdb.org/t/p/w500/tK0g8O8Lb45VGT4aqLGQx0lpUBv.jpg" },
     { titulo: "Hostiles", categoria: "timothee-chalamet", subtipo: "2010", tipo: "Película", poster: "https://image.tmdb.org/t/p/w500/rqoezyB51GfhiloOB5ZErg5HXas.jpg" },
     { titulo: "Beautiful Boy", categoria: "timothee-chalamet", subtipo: "2010", tipo: "Película", poster: "https://cdng.europosters.eu/pod_public/1300/322566.jpg" },
@@ -3212,7 +3212,7 @@ const listaMedia = [
     { titulo: "Full Frontal", categoria: "julia-roberts", subtipo: "2000", tipo: "Película", poster: "https://image.tmdb.org/t/p/w500/7FeoefSYELryi04Kz74xYTayPZk.jpg" },
     { titulo: "Confessions of a Dangerous Mind", categoria: "julia-roberts", subtipo: "2000", tipo: "Película", fichaTecnicaId: "confessions-of-a-dangerous-mind-2002", poster: "https://image.tmdb.org/t/p/w500/tRakrxuvFPqb1oR16GSZwSDdMC0.jpg" },
     { titulo: "Mona Lisa Smile", categoria: "julia-roberts", subtipo: "2000", tipo: "Película", poster: "https://image.tmdb.org/t/p/original/l1sMSItYV2Wa6v9BH5zQyp2QvqB.jpg" },
-    { titulo: "Closer", categoria: "julia-roberts", subtipo: "2000", tipo: "Película", poster: "https://m.media-amazon.com/images/I/51qYQTmJaQL._AC_UF894,1000_QL80_.jpg" },
+    { titulo: "Closer", categoria: "julia-roberts", subtipo: "2000", tipo: "Película", poster: "https://image.tmdb.org/t/p/w500/fGGaokx4k00S0J603VG53Qlr9jz.jpg" },
     { titulo: "Ocean's Twelve", categoria: "julia-roberts", subtipo: "2000", tipo: "Película", fichaTecnicaId: "oceans-twelve-2004", poster: "https://image.tmdb.org/t/p/original/Ad55M8newGWemFWCsMAkxO3fDwl.jpg" },
     { titulo: "The Ant Bully", categoria: "julia-roberts", subtipo: "2000", tipo: "Película", poster: "https://image.tmdb.org/t/p/original/oFuqX0inTvbA1XAFv2x3CQnI65m.jpg" },
     { titulo: "Charlotte's Web", categoria: "julia-roberts", subtipo: "2000", tipo: "Película", poster: "https://image.tmdb.org/t/p/original/fU0IR5HF8KxQbZijuWKPTrY81Qv.jpg" },
@@ -3280,7 +3280,7 @@ const listaMedia = [
     { titulo: "The Wolf of Wall Street", categoria: "leonardo-dicaprio", subtipo: "2010", tipo: "Película", poster: "https://image.tmdb.org/t/p/w500/kW9LmvYHAaS9iA0tHmZVq8hQYoq.jpg" },
     { titulo: "The Revenant", categoria: "leonardo-dicaprio", subtipo: "2010", tipo: "Película", poster: "https://image.tmdb.org/t/p/original/ji3ecJphATlVgWNY0B0RVXZizdf.jpg" },
     { titulo: "Once Upon a Time in Hollywood", categoria: "leonardo-dicaprio", fichaTecnicaId: "once-upon-a-time-in-hollywood-2019", subtipo: "2010", tipo: "Película", poster: "https://www.vintagemovieposters.co.uk/wp-content/uploads/2019/06/IMG_9717.jpeg" },
-    { titulo: "The Beach", categoria: "leonardo-dicaprio", subtipo: "2000", tipo: "Película", poster: "https://m.media-amazon.com/images/M/MV5BYTljNTg1YjktY2I3MS00MmQwLWJkYTAtYzcwZjRjM2ExNDJjXkEyXkFqcGc@.V1.jpg" },
+    { titulo: "The Beach", categoria: "leonardo-dicaprio", subtipo: "2000", tipo: "Película", poster: "https://image.tmdb.org/t/p/w500/4y7LxD8TSi6AtsM2xSYqUm1gu7u.jpg" },
     { titulo: "Don's Plum", categoria: "leonardo-dicaprio", subtipo: "2000", tipo: "Película", poster: "https://image.tmdb.org/t/p/w500/pXWiYyWaNUfZaud5maDWDFJ5AG7.jpg" },
     { titulo: "Gangs of New York", categoria: "leonardo-dicaprio", subtipo: "2000", tipo: "Película", poster: "https://image.tmdb.org/t/p/w500/lemqKtcCuAano5aqrzxYiKC8kkn.jpg" },
     { titulo: "Catch Me If You Can", categoria: "leonardo-dicaprio", subtipo: "2000", tipo: "Película", fichaTecnicaId: "catch-me-if-you-can-2002", poster: "https://image.tmdb.org/t/p/original/ctjEj2xM32OvBXCq8zAdK3ZrsAj.jpg" },
@@ -3357,7 +3357,7 @@ const listaMedia = [
     { titulo: "Pokémon Temporada 24: Viajes Maestros", categoria: "pokemon-canon", subtipo: "viajes", tipo: "Serie", poster: "https://image.tmdb.org/t/p/original/wrZARmey5XeSj35rK5hF8rYg8e8.jpg" },
     { titulo: "Pokémon Temporada 25: Viajes Definitivos", categoria: "pokemon-canon", subtipo: "viajes", tipo: "Serie", poster: "https://image.tmdb.org/t/p/w500/i6eNZRy0VcBrYfBufbI6NMmsstz.jpg" },
     { titulo: "Aventuras de un Maestro Pokémon", categoria: "pokemon-canon", subtipo: "viajes", tipo: "Película", poster: "https://image.tmdb.org/t/p/w500/i6eNZRy0VcBrYfBufbI6NMmsstz.jpg" },
-    { titulo: "Pokémon Temporada 26: Horizontes Pokémon", categoria: "pokemon-canon", subtipo: "horizontes", tipo: "Serie", poster: "https://m.media-amazon.com/images/M/MV5BNDRiNzNiNjAtMWU5OS00ODYwLWI0NTAtZjYwNjVhMDE1NDhmXkEyXkFqcGc@._V1_.jpg" },
+    { titulo: "Pokémon Temporada 26: Horizontes Pokémon", categoria: "pokemon-canon", subtipo: "horizontes", tipo: "Serie", poster: "https://image.tmdb.org/t/p/w500/amemXW39lMbNBJFRMJ5W7q9mLP2.jpg" },
 
     // --- BARRY KEOGHAN (con filtros por década) ---
     { titulo: "La Leyenda de el Caballero Verde", categoria: "barry-keoghan", subtipo: "2020", tipo: "Película", poster: "https://image.tmdb.org/t/p/w500/if4hw3Ou5Sav9Em7WWHj66mnywp.jpg" },
@@ -6113,7 +6113,7 @@ const listaMedia = [
     { titulo: "Peter Rabbit", categoria: "margot-robbie", subtipo: "2010", tipo: "Película", poster: "https://www.movieposters.com/cdn/shop/products/d859b47d3fdf1f8660e0f09f4afa7fa7_14b224a4-6698-4168-bde5-d98c55c626c1_1024x1024.jpg?v=1759439329" },
     { titulo: "Terminal", categoria: "margot-robbie", subtipo: "2010", tipo: "Película", poster: "https://image.tmdb.org/t/p/w500/xi7pA3lL6Wb78p6Y6PgWoHDMjrM.jpg" },
     { titulo: "Mary Queen of Scots", categoria: "margot-robbie", subtipo: "2010", tipo: "Película", poster: "https://mir-s3-cdn-cf.behance.net/project_modules/hd/5166b095985439.5ea4161223dcd.jpg" },
-    { titulo: "Dreamland", categoria: "margot-robbie", subtipo: "2010", tipo: "Película", poster: "https://m.media-amazon.com/images/M/MV5BNzNhNmZhZjQtZTI0ZC00NDFhLWFlZTUtODE4NjgwZmMyZjI2XkEyXkFqcGc@.V1_FMjpg_UX1000.jpg" },
+    { titulo: "Dreamland", categoria: "margot-robbie", subtipo: "2010", tipo: "Película", poster: "https://image.tmdb.org/t/p/w500/v8ax79K6TZEnMqSS5ePrNCnrK8R.jpg" },
     { titulo: "Once Upon a Time in Hollywood", categoria: "margot-robbie", fichaTecnicaId: "once-upon-a-time-in-hollywood-2019", subtipo: "2010", tipo: "Película", poster: "https://www.vintagemovieposters.co.uk/wp-content/uploads/2019/06/IMG_9717.jpeg" },
     { titulo: "Bombshell", categoria: "margot-robbie", subtipo: "2010", tipo: "Película", poster: "https://image.tmdb.org/t/p/w500/gbPfvwBqbiHpQkYZQvVwB6MVauV.jpg" },
     { titulo: "Birds of Prey and The Fantabulous Emancipation of One Harley Quinn", categoria: "margot-robbie", subtipo: "2020", tipo: "Película", fichaTecnicaId: "birds-of-prey-2020", poster: "https://ew.com/thmb/sT-h3pYSc53fKCWxtv5ro4Midno=/2000x0/filters:no_upscale():max_bytes(150000):strip_icc()/birds-of-prey-2000-90f0db5838084a8a8c2eca14edd37e1f.jpg" },
@@ -12012,7 +12012,7 @@ const colecciones = [
         poster: "https://i.pinimg.com/736x/b1/81/e1/b181e1dbfcc00f18ed6661181c07e16e.jpg",
         esVideojuego: true,
         peliculas: [
-            { titulo: "LEGO Marvel Super Heroes", fichaTecnicaId: "lego-marvel-sh1", poster: "https://m.media-amazon.com/images/M/MV5BOTA5ODA2NTI2M15BMl5BanBnXkFtZTgwNTcxMzU1MDE@._V1_.jpg" },
+            { titulo: "LEGO Marvel Super Heroes", fichaTecnicaId: "lego-marvel-sh1", poster: "https://upload.wikimedia.org/wikipedia/en/a/a7/Lego-Marvel-cover.jpg" },
             { titulo: "LEGO Marvel's Avengers", fichaTecnicaId: "lego-marvel-avengers", poster: "https://store-images.s-microsoft.com/image/apps.53351.69418729968339172.e0511a41-4d32-4c9b-b786-629dba4b131f.b93252f6-c40e-489f-91bd-89f392ba663a" },
             { titulo: "LEGO Marvel Super Heroes 2", fichaTecnicaId: "lego-marvel-sh2", poster: "https://static.wikia.nocookie.net/marveldatabase/images/8/84/LEGO_Marvel_Super_Heroes_2_box_art.jpg/revision/latest?cb=20170516213944" }
         ]
@@ -12313,7 +12313,7 @@ const colecciones = [
         peliculas: [
             { titulo: "Ben 10: Ultimate Alien Temporada 1", poster: "https://theworldofnerds.com/cdn/shop/files/61.png?v=1771398134&width=1946" },
             { titulo: "Ben 10: Ultimate Alien Temporada 2", poster: "https://image.tmdb.org/t/p/original/bHaQCAxuOSZhagTVceucxKaXeaT.jpg" },
-            { titulo: "Ben 10: Ultimate Alien Temporada 3", poster: "https://m.media-amazon.com/images/I/71WpGvJj4hL.AC_UF894,1000_QL80.jpg" }
+            { titulo: "Ben 10: Ultimate Alien Temporada 3", poster: "https://image.tmdb.org/t/p/w500/n4KwrlUKO9S4GvOdZzmnz4zOxx7.jpg" }
         ]
     },
     {
@@ -15811,7 +15811,7 @@ const colecciones = [
             { titulo: "LEGO Harry Potter: Years 5-7", fichaTecnicaId: "lego-hp-5-7", poster: "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRyjMxJglqEX0Bc2YSBdH-PoLSx-e_GyUB3m0imvP9yVLg798SYP2Y5gaw&s=10" },
             { titulo: "LEGO Batman 2: DC Super Heroes", fichaTecnicaId: "lego-batman-2", poster: "https://upload.wikimedia.org/wikipedia/en/4/43/Legobatman2.jpg" },
             { titulo: "LEGO The Lord of the Rings", fichaTecnicaId: "lego-lotr", poster: "https://upload.wikimedia.org/wikipedia/en/a/a0/Lego_Lord_of_the_Rings_cover.jpg" },
-            { titulo: "LEGO Marvel Super Heroes", fichaTecnicaId: "lego-marvel-sh1", poster: "https://m.media-amazon.com/images/M/MV5BOTA5ODA2NTI2M15BMl5BanBnXkFtZTgwNTcxMzU1MDE@._V1_.jpg" },
+            { titulo: "LEGO Marvel Super Heroes", fichaTecnicaId: "lego-marvel-sh1", poster: "https://upload.wikimedia.org/wikipedia/en/a/a7/Lego-Marvel-cover.jpg" },
             { titulo: "LEGO: The Hobbit", fichaTecnicaId: "lego-hobbit", poster: "https://upload.wikimedia.org/wikipedia/en/9/99/LegoTheHobbitVideoGameBoxart.jpg" },
             { titulo: "LEGO Batman 3: Beyond Gotham", fichaTecnicaId: "lego-batman-3", poster: "https://upload.wikimedia.org/wikipedia/en/2/2d/Lego_Batman_3_-_Beyond_Gotham_cover.jpg" },
             { titulo: "LEGO Jurassic World", fichaTecnicaId: "lego-jurassic-world", poster: "https://store-images.s-microsoft.com/image/apps.52089.68158406662702906.9c84b6a8-f1ed-4ffd-af04-0f6efe4c4473.5645ea6b-a4d9-4914-be1e-652b9d950fd7" },
